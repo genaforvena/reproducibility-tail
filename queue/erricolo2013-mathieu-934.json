@@ -13,8 +13,8 @@
  "code": {
   "url": "https://netlib.org/toms/934.zip",
   "commit": "netlib CALGO archive 934.zip (F90/Src: port-90.f90, constants.f90, bessel.f90, feigen.f90, Blanch_Complex.f90; F90/Drivers: Driver.f90, RES)",
-  "archive": "downloaded by scout 2026-11-27 from netlib.org/toms/934.zip (zip, 379364 bytes uncompressed in 15 files). Unzipped into /tmp/scout-934-F55F; no build or run by scout.",
-  "archive_sha256": "not computed by scout for the zip member list; the reference is quoted from the extracted RES file",
+  "archive": "downloaded by scout 2026-11-27 from netlib.org/toms/934.zip (zip, 82171 bytes, sha256 a713f88dc2e8757b24db6d3e5b04afd1b0a6d5cadf5a8439d9c848ce6ceec535; 379364 bytes uncompressed in 15 files). Unzipped into /tmp/scout-934-F55F; no build or run by scout.",
+  "archive_sha256": "a713f88dc2e8757b24db6d3e5b04afd1b0a6d5cadf5a8439d9c848ce6ceec535",
   "note": "Unpack 934.zip into an empty directory. The shipped Makefiles call nagfor; the rerun should compile F90/Src and F90/Drivers/Driver.f90 with gfortran (record the compiler and flags) and run the Driver. The claim uses only the first printed block of Driver's output (the angular function). The Wronskian_Table_I_Linux_Cluster.dat file and the radial function block are not part of the claim."
  },
  "field": "numerics (special functions: Mathieu functions for complex parameter q)",

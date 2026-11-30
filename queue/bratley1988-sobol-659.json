@@ -1,0 +1,45 @@
+{
+ "paper": {
+  "title": "Algorithm 659: Implementing Sobol's quasirandom sequence generator",
+  "authors": [
+   "P. Bratley",
+   "B. L. Fox"
+  ],
+  "year": 1988,
+  "venue": "ACM Transactions on Mathematical Software 14(1), March 1988, 88-100 (per the frame item; the ACM article was not fetched). The archive header also cites a remark on Algorithm 659, TOMS 29(1) 2003, 49.",
+  "doi": null,
+  "url": "https://www.netlib.org/toms/659.gz (article not fetched; ACM page not used)"
+ },
+ "code": {
+  "url": "https://www.netlib.org/toms/659.gz",
+  "commit": "netlib CALGO shell archive 659.gz (Fortran77/Dp/Src/src.f, Fortran77/Dp/Drivers/driver.f, data, res)",
+  "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/659.gz (gzip, 24296 bytes, sha256 819a914ef832bbeed0e8ca08f47acf2d270628f5f33f1c083bee57c58beec53c; 74905-byte shell archive unpacking to four files). Unpacked into /tmp/scout-659; no compilation or run by scout.",
+  "archive_sha256": "819a914ef832bbeed0e8ca08f47acf2d270628f5f33f1c083bee57c58beec53c",
+  "note": "The shell archive creates Fortran77/Dp/Drivers/{data,driver.f,res} and Fortran77/Dp/Src/src.f. driver.f calls INSOBL and GOSOBL from src.f, reads DIMEN and ATMOST from unit 5, and integrates F = product over j=1..DIMEN of ABS(4*QUASI(j)-2). The timing routine SECOND is commented out; no nonstandard library is needed. For the claim, feed only the first data line '20 10000' followed by '0 0' (the driver's normal stop) so the output is the first block of res. BLOCK DATA BDSOBL hard-codes the primitive polynomials and initial direction numbers, so the sequence is deterministic; no RNG or seed is involved."
+ },
+ "field": "numerics (quasi-Monte Carlo integration, Sobol low-discrepancy sequences)",
+ "stack": "Fortran",
+ "claim": {
+  "source": "artifact-reference",
+  "location": "Fortran77/Dp/Drivers/res inside 659.gz, first block (DIMENSION = 20, ATMOST = 10000): ' EI =   1.01214821'. driver.f computes it by INSOBL(FLAG,20,10000,TAUS) then 10000 calls to GOSOBL, accumulating the product of ABS(4*QUASI(j)-2) over the 20 coordinates and dividing by ATMOST.",
+  "reference": {
+   "file": "Fortran77/Dp/Drivers/res inside 659.gz (www.netlib.org/toms/659.gz)",
+   "sha256": "20fd8f0b4281d38000157c1e37c8503a921cb0461654ff2eb4006b6e1e5bf3e7",
+   "archive": "www.netlib.org/toms/659.gz, sha256 819a914ef832bbeed0e8ca08f47acf2d270628f5f33f1c083bee57c58beec53c"
+  },
+  "paper_value": "The ACM article was not read; the claim is the code's own shipped reference output, not a value located in the paper.",
+  "metric": "EI, the estimate of the integral printed by driver.f for DIMEN=20, ATMOST=10000, compared with the number in the first block of res.",
+  "determinism": "deterministic (direction numbers fixed by DATA statements in BLOCK DATA BDSOBL; no seed, RNG or clock in the computation)",
+  "tolerance": {
+   "abs": 1e-6,
+   "basis": "Fixed before any run. res prints nine significant digits (1.01214821), so print rounding is about 5e-9; differences in double-precision summation order across compilers are around 1e-14 relative. 1e-6 absolute is far above both but far below any wrong dimension, wrong point count or altered direction table, which changes the estimate by orders of magnitude. Not to be loosened after any run. G0 holds: the analytic integral of the integrand is (1/2)^20, about 9.5e-7, whereas the 10000-point quasi-random estimate is about 1.012, so the number can only be obtained by running the generator."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 2 minutes: compile two small fixed-form Fortran files with gfortran and run the driver for one input line (10000 points x 20 dimensions).",
+  "data_size": "none (DIMEN and ATMOST supplied on stdin; the data file holds 39 such lines but only the first is claimed)",
+  "data_licence": "Netlib CALGO archive; use under the ACM/TOMS redistribution terms of the archive. The rerun should record it."
+ },
+ "why": "The shipped driver computes a 20-dimensional integral with the Sobol sequence and prints the result next to an author-supplied expected value; the reference is not an echo of an input, and the estimate cannot be derived in closed form without running the method.",
+ "registered": "2026-11-30T12:12:00Z"
+}

@@ -33,7 +33,7 @@ here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 E="$root/reports/$ID/evidence"
 SCRATCH=/mnt/mishe-scratch/reproducibility-tail/$ID
-LOG="${LOG:-$E/recipe-run.log}"
+LOG="${LOG:-$E/recipe-run.txt}"
 mkdir -p "$E/reference" "$SCRATCH"
 cd "$root"
 exec > >(tee "$LOG") 2>&1
@@ -73,9 +73,9 @@ tools/sandbox.sh "$ID" -- sh -c 'cd /work/unpack/917/C/Drivers; \
   make > /work/make-pass1-stdout.txt 2>/work/make-pass1-stderr.txt; echo build_exit=$?; \
   timeout 300 ./test_boundary > /work/run-pass1-stdout.txt 2>/work/run-pass1-stderr.txt; \
   echo run_exit=$?; cp Results.dat /work/pass1-results.dat; wc -l Results.dat' \
-  > "$E/original-attempt.log" 2>&1
-cat "$E/original-attempt.log"
-grep -qx 'build_exit=0' "$E/original-attempt.log" && grep -qx 'run_exit=0' "$E/original-attempt.log" \
+  > "$E/original-attempt.txt" 2>&1
+cat "$E/original-attempt.txt"
+grep -qx 'build_exit=0' "$E/original-attempt.txt" && grep -qx 'run_exit=0' "$E/original-attempt.txt" \
   || { echo G1-FAILED; exit 1; }
 cp "$SCRATCH/pass1-results.dat" "$E/pass1-results.dat" || exit 1
 

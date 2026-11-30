@@ -41,7 +41,7 @@
     "tried": true,
     "outcome": "succeeded",
     "reason": "The authors' own C/Drivers/Makefile compiled the unchanged test_boundary.c and C/Src/wright.c with the host cc 13.3.0 and their documented -lm link, build_exit=0; the unchanged ./test_boundary finished with run_exit=0 and its first row matched the shipped results.dat exactly. No patch or workaround was needed.",
-    "log": "reports/lawrence2012-wrightomega-917/evidence/original-attempt.log"
+    "log": "reports/lawrence2012-wrightomega-917/evidence/original-attempt.txt"
   },
   "gates": {
     "G1": "pass",
@@ -53,26 +53,26 @@
   },
   "recipe": "reports/lawrence2012-wrightomega-917/recipe.sh",
   "evidence": [
-    "reports/lawrence2012-wrightomega-917/evidence/fetch.log",
+    "reports/lawrence2012-wrightomega-917/evidence/fetch.txt",
     "reports/lawrence2012-wrightomega-917/evidence/fetched-sizes.txt",
     "reports/lawrence2012-wrightomega-917/evidence/compiler.txt",
     "reports/lawrence2012-wrightomega-917/evidence/member-hashes.txt",
-    "reports/lawrence2012-wrightomega-917/evidence/unpack-inspect.log",
+    "reports/lawrence2012-wrightomega-917/evidence/unpack-inspect.txt",
     "reports/lawrence2012-wrightomega-917/evidence/reference/results.dat",
     "reports/lawrence2012-wrightomega-917/evidence/wright.c",
     "reports/lawrence2012-wrightomega-917/evidence/wright.h",
     "reports/lawrence2012-wrightomega-917/evidence/Src-Makefile",
     "reports/lawrence2012-wrightomega-917/evidence/test_boundary.c",
     "reports/lawrence2012-wrightomega-917/evidence/Drivers-Makefile",
-    "reports/lawrence2012-wrightomega-917/evidence/original-attempt.log",
+    "reports/lawrence2012-wrightomega-917/evidence/original-attempt.txt",
     "reports/lawrence2012-wrightomega-917/evidence/pass1-results.dat",
-    "reports/lawrence2012-wrightomega-917/evidence/pass2-run.log",
+    "reports/lawrence2012-wrightomega-917/evidence/pass2-run.txt",
     "reports/lawrence2012-wrightomega-917/evidence/pass2-results.dat",
     "reports/lawrence2012-wrightomega-917/evidence/diff-pass1-vs-reference.txt",
     "reports/lawrence2012-wrightomega-917/evidence/diff-pass2-vs-reference.txt",
     "reports/lawrence2012-wrightomega-917/evidence/diff-pass1-vs-pass2.txt",
     "reports/lawrence2012-wrightomega-917/evidence/values.txt",
-    "reports/lawrence2012-wrightomega-917/evidence/recipe-run.log",
+    "reports/lawrence2012-wrightomega-917/evidence/recipe-run.txt",
     "reports/lawrence2012-wrightomega-917/result.md"
   ],
   "replayed": [

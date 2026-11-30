@@ -1,0 +1,32 @@
+== fetch: 917.zip (sha256 checked) and its pinned members
+/work/917.zip: OK
+35896 /work/917.zip
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+3edc5cdf3310b6759991a6ff6a7e512bb475610858f9c17dac1fcb130d8b028e  /work/unpack/917/C/Src/wright.c
+bde34b6ac036236e9f5c5014c9d37e5b9881ad628703befc4b424c254f7bf163  /work/unpack/917/C/Src/wright.h
+6f66b764b2990853524a262828f92be7ceb7ef1190b7d3ad54f10d897bfa315c  /work/unpack/917/C/Src/Makefile
+acf54c0861ab19618f7ca42cb401a524376841da42bce7ce543b0f6ad181e294  /work/unpack/917/C/Drivers/test_boundary.c
+a38a81adbe6fcf4b568662783f149b29bb45f7edc6e74dd9b9cf0f5cba15eede  /work/unpack/917/C/Drivers/Makefile
+f384b2203cc20cc0f01ec7804d971564d39f72fad5f6fd48f7848b5cf1d61b82  /work/unpack/917/C/Drivers/results.dat
+/home/mesh-home/reproducibility-tail/reports/lawrence2012-wrightomega-917/evidence/reference/results.dat: OK
+/home/mesh-home/reproducibility-tail/reports/lawrence2012-wrightomega-917/evidence/wright.c: OK
+/home/mesh-home/reproducibility-tail/reports/lawrence2012-wrightomega-917/evidence/wright.h: OK
+/home/mesh-home/reproducibility-tail/reports/lawrence2012-wrightomega-917/evidence/test_boundary.c: OK
+/home/mesh-home/reproducibility-tail/reports/lawrence2012-wrightomega-917/evidence/Drivers-Makefile: OK
+/home/mesh-home/reproducibility-tail/reports/lawrence2012-wrightomega-917/evidence/Src-Makefile: OK
+== G1 original attempt: the authors' Makefile and unchanged driver
+build_exit=0
+run_exit=0
+3200 Results.dat
+== pass 2: fresh unpack of the same bytes, -O0 -ffp-contract=off
+build_exit=0
+run_exit=0
+3200 /work/pass2-results.dat
+== compare both passes with the authors' shipped results.dat
+pass1_diff_exit=0
+pass2_diff_exit=0
+passes_diff_exit=0
+== values: first boundary row, Re and Im, as registered
+VALUE Re omega(z) first boundary row (shipped C/Drivers/results.dat) -3.689001
+VALUE Im omega(z) first boundary row (shipped C/Drivers/results.dat) 3.962752
+== done; scratch at /mnt/mishe-scratch/reproducibility-tail/lawrence2012-wrightomega-917

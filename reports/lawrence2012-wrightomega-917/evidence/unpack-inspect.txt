@@ -1,0 +1,97 @@
+== Src Makefile
+
+all: wright.o
+
+
+.PHONY: clean
+clean:
+	rm -f wright.o
+== Drivers Makefile
+LD_FLAGS= -lm
+CPPFLAGS= -I../Src/
+
+all: driver test_boundary Results.dat
+
+driver: driver.o ../Src/wright.o
+	$(CC) -o $@ $^ $(LD_FLAGS)
+
+test_boundary: test_boundary.o ../Src/wright.o
+	$(CC) -o $@ $^ $(LD_FLAGS)
+
+Results.dat: test_boundary
+	./test_boundary
+
+diff_boundary: test_boundary
+	echo "Differences in results from driver:"
+	diff Results.dat results.dat
+
+.PHONY:clean
+clean:
+	rm -f *.o driver test_boundary Results.dat
+== results first rows
+-2.000000 6.283185 -3.689001 3.962752
+-1.970000 6.283185 -3.655495 3.967955
+-1.940000 6.283185 -3.622012 3.973195
+-1.910000 6.283185 -3.588553 3.978474
+-1.880000 6.283185 -3.555118 3.983791
+== driver head
+#include<complex.h>
+#include<stdio.h>
+#include<stdlib.h>
+#include<math.h>
+
+#include "wright.h"
+
+/* Test driver to evaluate the wright omega function along the */
+/* boundaries of the different regions of the approximations.  */
+
+int
+main(void)
+{
+  int i;
+  double complex z,w,e,r,cond;
+  double pi = M_PI;
+  int n=100;
+
+  double td;
+  double x[2],y[2];
+  double exp_num=160.0;
+  FILE *fp=fopen("Results.dat","w");
+
+  //region 1;
+  //x=(-2.0,1.0] ,y=2*pi
+  x[0]=nextafter(-2.0,1.0);
+  x[1]=1.0;
+  y[0] = nextafter(2.0*pi,-1.0);
+  td= (x[1]-x[0])/(double)n;
+  for(i=0;i<n;i++)
+    {
+      z = x[0]+td*(double)i +I*y[0];
+      wrightomega_ext(z,&w,&e,&r,&cond);
+      fprintf(fp,"%f %f %f %f\n",creal(z),cimag(z),creal(w),cimag(w));
+    }
+  
+  //region 2;
+  //x=1.0 ,y=(1.0,2*pi)
+  y[0]=nextafter(1.0,2.0);
+  y[1]=nextafter(2.0*pi,1.0);;
+  td= -(y[1]-y[0])/(double)n;
+  x[0] = 1.0;
+  for(i=0;i<n;i++)
+    {
+      z = x[0]+I*(y[1]+td*(double)i);
+      wrightomega_ext(z,&w,&e,&r,&cond);
+      fprintf(fp,"%f %f %f %f\n",creal(z),cimag(z),creal(w),cimag(w));
+    }
+    
+  //region 3;
+  //x=(-2.0,1.0] ,y=1.0
+  x[0]=nextafter(-2.0,1.0);
+  x[1]=1.0;
+  td= -(x[1]-x[0])/(double)n;
+  y[0] = nextafter(1.0,2.0);
+  for(i=0;i<n;i++)
+    {
+      z = x[1]+td*(double)i +y[0]*I;
+      wrightomega_ext(z,&w,&e,&r,&cond);
+      fprintf(fp,"%f %f %f %f\n",creal(z),cimag(z),creal(w),cimag(w));

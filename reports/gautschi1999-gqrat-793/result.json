@@ -1,0 +1,115 @@
+{
+  "paper": {
+    "short": "gautschi1999-gqrat-793",
+    "title": "Algorithm 793: GQRAT - Gauss Quadrature for Rational Functions",
+    "authors": [
+      "Walter Gautschi"
+    ],
+    "year": 1999,
+    "venue": "ACM Transactions on Mathematical Software 25(2), June 1999, pp. 213-239, per the frame item and archive header; the article itself was not fetched",
+    "doi": null
+  },
+  "field": "numerics (Gauss quadrature for rational functions)",
+  "field_class": "numerics",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The integral column of row n=1, m=2 in the shipped Fortran77/Drivers/Dp/res1: 0.33489746814958D+01 = 3.3489746814958. DPTEST1 hard-codes OM=1.1, N=1..10, M=2*N, forms modified Chebyshev moments with DABMOD, computes the rational Gauss rule with DGQRAT and prints SUM = sum WG(K)*F(ZG(K),OM); the value is computed, not an echo of the hard-coded EXACT = 4.467773646387766D0.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "rational_gauss_integral_n1_m2",
+        "paper": 3.3489746814958,
+        "tol_abs": 1e-12,
+        "ours": 3.3489746814958
+      }
+    ],
+    "reference": {
+      "file": "reports/gautschi1999-gqrat-793/evidence/shipped-res1.txt",
+      "sha256": "47b6cc814b6169f67a70fe77a131686dbf978005096babccec361168f667f25b",
+      "archive": "www.netlib.org/toms/793.gz, sha256 4954baa4bd810fed3667e2fec71114492077910babeb410a5bed16c25272d034 (member Fortran77/Drivers/Dp/res1, copied by the recipe)"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "G1 first: with conda-forge gfortran 16.2.0 installed in the sandbox fetch step, the authors' two unmodified Dp files compile but the documented link fails with undefined references to d1mach_ and i1mach_ (evidence/original-attempt-build.log, link_exit=1). Doc/PackingList declares SrcLibs:port and Doc/Makefile_dp links d1mach.o, but 793.gz ships no PORT library. impl/d1mach.f and impl/i1mach.f supply those routines from their documented IEEE/PORT meanings, outside the authors' tree and written before any numerical run; no author file is edited. The unmodified DPTEST1 driver then builds at -O2 and its n=1, m=2 integral is byte-for-byte the shipped 0.33489746814958D+01, with all ten integral rows matching res1. No claim, tolerance or author source was edited.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The documented Dp compile and link fails because the PORT library routines D1MACH and I1MACH, required by the authors' Makefile_dp and called by driver1.f and src.f, are not present in 793.gz. The failed attempt was logged before any shim was linked.",
+    "log": "reports/gautschi1999-gqrat-793/evidence/original-attempt-build.log"
+  },
+  "second_pass": null,
+  "queue_commit": "6353f7d93d04b7e7682ea3e32ecc7742b7e606b3",
+  "recipe": "reports/gautschi1999-gqrat-793/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: all ten integral rows of the produced stdout equal the shipped res1 rows; the claimed n=1 row is identical to its printed 15 significant digits, and EXACT (4.467773646387766D0) is far from the computed SUM, so the value is not an echo"
+  },
+  "environment": {
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "flags": "-O2",
+    "sandbox": "tools/sandbox.sh",
+    "archive": "www.netlib.org/toms/793.gz, sha256 4954baa4bd810fed3667e2fec71114492077910babeb410a5bed16c25272d034",
+    "licence": "Netlib CALGO archive; ACM TOMS redistribution terms, as recorded in the queue entry"
+  },
+  "evidence": {
+    "run_output": "reports/gautschi1999-gqrat-793/evidence/run-pass1-stdout.txt",
+    "run_log": "reports/gautschi1999-gqrat-793/evidence/run-pass1.log",
+    "build_log": "reports/gautschi1999-gqrat-793/evidence/recipe-run.log",
+    "original_attempt_log": "reports/gautschi1999-gqrat-793/evidence/original-attempt-build.log",
+    "archive_check": "reports/gautschi1999-gqrat-793/evidence/archive-sha256-check.txt",
+    "shipped_reference": "reports/gautschi1999-gqrat-793/evidence/shipped-res1.txt",
+    "stdout_sha256": "reports/gautschi1999-gqrat-793/evidence/stdout-sha256.txt",
+    "unpack_log": "reports/gautschi1999-gqrat-793/evidence/unpack.log",
+    "shim_sources": [
+      "reports/gautschi1999-gqrat-793/impl/d1mach.f",
+      "reports/gautschi1999-gqrat-793/impl/i1mach.f"
+    ]
+  },
+  "replayed": [
+    {
+      "utc": "2026-11-30T13:14:48Z",
+      "kind": "clean",
+      "values": {
+        "rational_gauss_integral_n1_m2": 3.3489746814958
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gautschi1999-gqrat-793/evidence/replay-2026-11-30T131448Z.log",
+      "seconds": 63
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "4954baa4bd810fed3667e2fec71114492077910babeb410a5bed16c25272d034",
+    "compared": 17,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 -c /work/impl/d1mach.f -o /work/build/d1mach.o",
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 -c /work/impl/i1mach.f -o /work/build/i1mach.o",
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 -c /work/tree/Fortran77/Src/Dp/src.f -o /work/build/src.o",
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 -c /work/tree/Fortran77/Drivers/Dp/driver1.f -o /work/build/driver1.o",
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 /work/build/driver1.o /work/build/src.o /work/build/d1mach.o /work/build/i1mach.o -o /work/build/test1"
+    ],
+    "manifests": {
+      "pre": "reports/gautschi1999-gqrat-793/evidence/manifest.pre",
+      "mid": "reports/gautschi1999-gqrat-793/evidence/manifest.mid",
+      "post": "reports/gautschi1999-gqrat-793/evidence/manifest.post"
+    }
+  }
+}

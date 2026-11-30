@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-123 papers attempted.
+124 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 26 |
-| B | authors' code with build fixes | 74 |
+| B | authors' code with build fixes | 75 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 2 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 110, other 4, statistics 6
-By stack: C/C++ 18, Fortran 91, Java 1, MATLAB/Octave 7, R 5, other 1
-By decade: 0 1, 1960 4, 1970 16, 1980 11, 1990 37, 2000 33, 2010 21
+By field: astronomy 1, biology 1, ecology 1, numerics 111, other 4, statistics 6
+By stack: C/C++ 18, Fortran 92, Java 1, MATLAB/Octave 7, R 5, other 1
+By decade: 0 1, 1960 4, 1970 16, 1980 11, 1990 38, 2000 33, 2010 21
 
-Data as of 2026-11-30T13:06:46Z (the newest replay or funnel entry).
+Data as of 2026-11-30T13:14:48Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-123 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+124 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **590 candidates considered from 4 of 4 frames: 122 attempted (21%), 0 unreachable, 468 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 85 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 28 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 86 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 28 (ran as documented).
 
 ## Results
 
@@ -170,6 +170,7 @@ Authors' original artifact, among all attempted papers: failed 85 (did not run),
 | [fullerton1972-gamma-435](reports/fullerton1972-gamma-435/result.md) | numerics · 1972 · Fortran | Shipped driver table, row A = 11.0000, X = 16.0000, column 'Computed / Gamma(A)' = 0.92250806, absolute tolerance 1e-6, registered by scout from the artifact's own reference output (Fortran/Sp/Drivers/res). The claim is the code's computed value, not the exact value 0.92260396. (computed_A11_X16) [shipped reference output] | 0.922508 ± 1e-06 | 0.922508 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [gao2005-mixedvol-846](reports/gao2005-mixedvol-846/result.md) | numerics · 2005 · C/C++ | The manual's worked three-polynomial system (Doc/userman.tex, 'Call Sequence and Output'), typed into a file MyPolynomials outside the archive and run as 'mixedvol -p MyPolynomials', prints a mixed volume of 119. Integer, tolerance 0, fixed in the queue entry before any run; the paper was not read, so the claim rests on the shipped manual's stated number. (mixed volume of the manual's 3-polynomial system (manual: 119)) [shipped reference output] | 119 ± 0 | 119 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [gautschi1994-orthpol-726](reports/gautschi1994-orthpol-726/result.md) | numerics · 1994 · Fortran | test1 driver, first block (modmom=.true., om2 = 0.100): DBETA(1), the K=1 row, = 0.5065840806382684475158495727 as printed in the shipped reference test1.out (Fortran D format). Registered by scout from the artifact's own output. Tolerance 1e-12 absolute, fixed before any run. (DBETA1_OM2_0p1) [shipped reference output] | 0.506584 ± 1e-12 | 0.506584 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [gautschi1999-gqrat-793](reports/gautschi1999-gqrat-793/result.md) | numerics · 1999 · Fortran | The integral column of row n=1, m=2 in the shipped Fortran77/Drivers/Dp/res1: 0.33489746814958D+01 = 3.3489746814958. DPTEST1 hard-codes OM=1.1, N=1..10, M=2*N, forms modified Chebyshev moments with DABMOD, computes the rational Gauss rule with DGQRAT and prints SUM = sum WG(K)*F(ZG(K),OM); the value is computed, not an echo of the hard-coded EXACT = 4.467773646387766D0. (rational_gauss_integral_n1_m2) [shipped reference output] | 3.34897 ± 1e-12 | 3.34897 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [gaviano2003-gkls-829](reports/gaviano2003-gkls-829/result.md) | numerics · 2003 · C/C++ | Shipped reference test001.txt: global minimizer of D-type function number 1, dimension 2, f = -1, at (-0.136, 0.824), tol 1e-3 absolute (D-type function 1, dim 2, global minimizer x1) | -0.136 ± 0.001 | -0.136 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |
 | [gaviano2003-gkls-829](reports/gaviano2003-gkls-829/result.md) | numerics · 2003 · C/C++ | Shipped reference test001.txt: global minimizer of D-type function number 1, dimension 2, f = -1, at (-0.136, 0.824), tol 1e-3 absolute (D-type function 1, dim 2, global minimizer x2) | 0.824 ± 0.001 | 0.824 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |
 | [geurts1997-colred-767](reports/geurts1997-colred-767/result.md) | numerics · 1997 · Fortran | R(0)(1,1), the (1,1) coefficient of the column reduced polynomial matrix R(s) = P(s) U(s) for COLRED example 2 (DP=3, MP=NP=2, tolerance 1.0D-10), as the shipped reference output (archive member Drivers/Dp/RES) prints it in the 'column reduced polynomial matrix R(s)' section: 151.9532407. (R(0)(1,1), COLRED example 2) [shipped reference output] | 151.953 ± 5e-08 | 151.953 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

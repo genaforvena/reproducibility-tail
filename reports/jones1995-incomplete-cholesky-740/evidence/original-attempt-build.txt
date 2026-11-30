@@ -1,0 +1,34 @@
+740.f:1791:3:
+
+ 1791 |  TEST DRIVER PROGRAM:
+      |   1
+Error: Non-numeric character in statement label at (1)
+740.f:1792:3:
+
+ 1792 |  FOR EACH MATRIX, A, THREE DIFFERENT ALGORITHMS
+      |   1
+Error: Non-numeric character in statement label at (1)
+740.f:1793:3:
+
+ 1793 |  FOR FINDING THE INCOMPLETE FACTORIZATION, L, ARE
+      |   1
+Error: Non-numeric character in statement label at (1)
+740.f:1794:3:
+
+ 1794 |  USED. FOR EACH METHOD, WE COMPUTE N=L*L(T).  WE
+      |   1
+Error: Non-numeric character in statement label at (1)
+740.f:1795:3:
+
+ 1795 |  THEN FIND M=A-N AND COMPUTE THE FROBENIUS NORM OF
+      |   1
+Error: Non-numeric character in statement label at (1)
+740.f:10:72:
+
+   10 |        PROGRAM DRIVER
+      |                                                                        1
+......
+ 1795 |  THEN FIND M=A-N AND COMPUTE THE FROBENIUS NORM OF
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+build_exit=1

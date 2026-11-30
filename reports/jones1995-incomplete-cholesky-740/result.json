@@ -1,0 +1,125 @@
+{
+  "paper": {
+    "short": "jones1995-incomplete-cholesky-740",
+    "title": "Algorithm 740: Compute Improved Incomplete Cholesky Factorizations",
+    "year": 1995,
+    "doi": null
+  },
+  "field": "numerics (sparse incomplete Cholesky factorization)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Frobenius norm of the lower symmetric half of A - L*L^T for the 20x20 arrowhead test matrix (STANDARD incomplete Cholesky variant), printed by the shipped no-input driver as 4.82D-01 in the c*** output block of the single source in netlib TOMS 740.gz; absolute tolerance 5e-4",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/jones1995-incomplete-cholesky-740/evidence/reference/output-block.txt",
+      "sha256": "97627df254f6fe8200020de86160e387a71a0fa5d4055beb91b99de60082a922",
+      "archive": "www.netlib.org/toms/740.gz, sha256 04d96e37307a71e4acebccbccd965ef4fdc803f678fbbc1e766c53d6854ca7a4; the reference is the c*** output block at lines 1790-1886 of the gunzipped source (sha256 687942558386081f7d54610f9f98b582ac0f3307b41e50772c4251636ced36c5)"
+    },
+    "values": [
+      {
+        "name": "arrowhead-standard-fnorm",
+        "paper": 0.482,
+        "tol_abs": 0.0005,
+        "ours": 0.482
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The single source file shipped in 740.gz contains the whole driver and all factorization subroutines plus the authors' c*** output block after the final END. Compiled whole with gfortran -O2 it fails at the output block ('Non-numeric character in statement label'); renaming it to .src also fails because the linker treats it as a script. The patch is a verbatim extraction of lines 1-1789 into src.f, proved by three source manifests and the recorded range. The driver's stdout is byte-identical to the shipped c*** output block (minus its c*** output marker line) in two clean builds: gfortran -O2 and gfortran -O0. Both print the arrowhead STANDARD Frobenius norm as 4.82D-01; COLUMN prints 3.22D-01 and ROW 1.10D+00 on the same matrix, as in the shipped reference.",
+  "queue_commit": "e414668f66e07360d106a6fb3f8d57f2789ef031",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' file as shipped will not compile: it embeds their expected-output text after the program's final END, so gfortran reports 'Non-numeric character in statement label' at the first output line. A second attempt naming the file 740.src fails at link with 'file format not recognized; treating as linker script'. Both logs are kept.",
+    "log": "reports/jones1995-incomplete-cholesky-740/evidence/original-attempt-build.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/jones1995-incomplete-cholesky-740/recipe.sh",
+  "evidence": [
+    "reports/jones1995-incomplete-cholesky-740/evidence/original-attempt-build.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/original-attempt-2-build.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/build.log",
+    "reports/jones1995-incomplete-cholesky-740/evidence/recipe-run.log",
+    "reports/jones1995-incomplete-cholesky-740/evidence/patch.log",
+    "reports/jones1995-incomplete-cholesky-740/evidence/pass1-run.log",
+    "reports/jones1995-incomplete-cholesky-740/evidence/pass1-stdout.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/pass2-run.log",
+    "reports/jones1995-incomplete-cholesky-740/evidence/pass2-stdout.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/values.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/diff-pass1-vs-reference.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/diff-pass2-vs-reference.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/diff-pass1-vs-pass2.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/reference/output-block.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/checked-sha.txt",
+    "reports/jones1995-incomplete-cholesky-740/evidence/gfortran-version.txt",
+    "reports/jones1995-incomplete-cholesky-740/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T14:03:38Z",
+      "kind": "clean",
+      "values": {
+        "arrowhead-standard-fnorm": 0.482
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/jones1995-incomplete-cholesky-740/evidence/replay-2026-11-30T140338Z.log",
+      "seconds": 63
+    },
+    {
+      "utc": "2026-11-30T14:04:51Z",
+      "kind": "clean",
+      "values": {
+        "arrowhead-standard-fnorm": 0.482
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/jones1995-incomplete-cholesky-740/evidence/replay-2026-11-30T140451Z.log",
+      "seconds": 62
+    }
+  ],
+  "patch": {
+    "kind": "extraction",
+    "archive_sha256": "04d96e37307a71e4acebccbccd965ef4fdc803f678fbbc1e766c53d6854ca7a4",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "src.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "gfortran -O2 -o driver src.f"
+    ],
+    "manifests": {
+      "pre": "reports/jones1995-incomplete-cholesky-740/evidence/manifest.pre",
+      "mid": "reports/jones1995-incomplete-cholesky-740/evidence/manifest.mid",
+      "post": "reports/jones1995-incomplete-cholesky-740/evidence/manifest.post"
+    },
+    "extraction": {
+      "file_sha256": "687942558386081f7d54610f9f98b582ac0f3307b41e50772c4251636ced36c5",
+      "file": "740.f",
+      "start": 1,
+      "end": 1789,
+      "extracted": "src.f",
+      "range_sha256": "7d7ff06806661f3fc59543eb63977cdbea4b6d8e5a28bcae7d4238c0c7e5427a"
+    }
+  }
+}

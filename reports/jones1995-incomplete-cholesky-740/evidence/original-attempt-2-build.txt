@@ -1,0 +1,4 @@
+/work/env/bin/x86_64-conda-linux-gnu-ld:/work/740.src: file format not recognized; treating as linker script
+/work/env/bin/x86_64-conda-linux-gnu-ld:/work/740.src:1: syntax error
+collect2: error: ld returned 1 exit status
+build_exit=1

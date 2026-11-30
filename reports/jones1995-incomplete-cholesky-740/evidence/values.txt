@@ -1,0 +1,1 @@
+VALUE arrowhead-standard-fnorm 0.482

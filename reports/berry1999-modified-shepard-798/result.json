@@ -1,0 +1,124 @@
+{
+  "paper": {
+    "short": "berry1999-modified-shepard-798",
+    "title": "Algorithm 798: High-Dimensional Interpolation Using the Modified Shepard Method",
+    "authors": [
+      "M. W. Berry",
+      "K. S. Minser"
+    ],
+    "year": 1999,
+    "venue": "ACM Transactions on Mathematical Software 25,3 (September 1999) p. 353, per the frame item; the article itself was not fetched",
+    "doi": null
+  },
+  "field": "numerics (scattered-data interpolation in up to five dimensions)",
+  "field_class": "numerics",
+  "stack": "C/C++",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "var1 at zero-based linear index 421 (1-based grid point 2,2,2) of the shipped C++/Test12.nc.uu, decoded from the 798.gz shar: float32 -0.000600692699663341. It is the interpolated value produced by QSHEPM/QSMVAL from the 4000 shipped nodes for test function 1; the closed-form true value at the same point is +1.0596e-5, so a constant or the input value cannot satisfy the claim. Registered tolerance 2e-6 absolute. Shipped reference output, not a number printed in the paper.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "modified_shepard_var1_2_2_2",
+        "paper": -0.000600692699663341,
+        "tol_abs": 2e-06,
+        "ours": -0.000600692699663341
+      }
+    ],
+    "reference": {
+      "file": "reports/berry1999-modified-shepard-798/evidence/Test12.nc.reference",
+      "sha256": "b02ebe0656c539a2fd6cd5bfae5ca7f6235baa1e4c942840e0c170e563881d51",
+      "archive": "www.netlib.org/toms/798.gz, sha256 2fc5f308abfb5c838fe56236cc324382bbd543a2176c7a2a71df4e4350e2c798; uuencoded as C++/Test12.nc.uu in the decompressed shar"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "G1 first: the registered 798.gz hash was checked, the shar was unpacked in the sandbox, and the authors' documented g++ build of main.cc, Interp.cc and Net.cc against netcdf was attempted unmodified. It failed at the first three includes: 'iostream.h: No such file or directory' (build_exit=1; evidence/original-attempt-build.txt). Three compatibility headers were added outside the authors' tree (impl/include/iostream.h, impl/include/strstream.h, impl/include/std/cmath.h) and the obsolete libgxx resource.h was skipped with -D__libgxx_sys_resource_h plus -include sys/resource.h; all are build-only. One source line was changed: the definition of Interpolator::TFUN3 at Interp.cc:1649 repeated the parameter name 'float DUM' three times (a compile error), while Interp.h:85 declares those three parameters unnamed and the function body never reads them, so they were renamed DUM1/DUM2/DUM3. No numerical statement, input, seed, claim or tolerance was edited. The patched authors' program compiled at -O2 and produced all ten Test*.nc outputs; it aborts at exit on the authors' delete[] of a stack array, after all output files have been written and closed. The claimed Test12.nc value matches the shipped reference exactly.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The shipped C++ sources use pre-ISO C++ headers (iostream.h, strstream.h, std/cmath.h) absent from a modern system and a duplicate dummy parameter name that modern g++ rejects; the unmodified documented build failed before producing an executable. The machine-specific netCDF archives were not shipped, as Doc/README states; the system libnetcdf was used instead.",
+    "log": "reports/berry1999-modified-shepard-798/evidence/original-attempt-build.txt"
+  },
+  "second_pass": null,
+  "queue_commit": "a00c520bf341992e83c4e5516e0734d64b3d37bb",
+  "recipe": "reports/berry1999-modified-shepard-798/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The decoded shipped reference has the registered sha256 b02ebe0656c... and length 32112 bytes; the produced Test12.nc has the same length and the same big-endian float32 bytes at the claimed offset. The shipped true-data file Test11.nc gives +1.0596e-5 at the same point, so the matched value is not an echo of an input."
+  },
+  "environment": {
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "flags": "-O2 -std=gnu++98 -fpermissive -I/work/include -D__libgxx_sys_resource_h -include sys/resource.h; link -lnetcdf (system libnetcdf.so.19, classic netCDF API)",
+    "sandbox": "tools/sandbox.sh",
+    "archive": "www.netlib.org/toms/798.gz, sha256 2fc5f308abfb5c838fe56236cc324382bbd543a2176c7a2a71df4e4350e2c798; shar sha256 d6a1313ead7168a51a2dc604dabb72f31d87d6013d03279bdba9767345be937e",
+    "licence": "Netlib CALGO archive; ACM TOMS redistribution terms, as recorded in the queue entry"
+  },
+  "evidence": [
+    "reports/berry1999-modified-shepard-798/evidence/archive-sha256-check.txt",
+    "reports/berry1999-modified-shepard-798/evidence/original-attempt-build.txt",
+    "reports/berry1999-modified-shepard-798/evidence/manifest.pre",
+    "reports/berry1999-modified-shepard-798/evidence/manifest.mid",
+    "reports/berry1999-modified-shepard-798/evidence/manifest.post",
+    "reports/berry1999-modified-shepard-798/evidence/record.txt",
+    "reports/berry1999-modified-shepard-798/evidence/patched-build.txt",
+    "reports/berry1999-modified-shepard-798/evidence/run-stdout.txt",
+    "reports/berry1999-modified-shepard-798/evidence/run-stderr.txt",
+    "reports/berry1999-modified-shepard-798/evidence/Test12.nc.uu",
+    "reports/berry1999-modified-shepard-798/evidence/Test12.nc"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T13:50:11Z",
+      "kind": "clean",
+      "values": {
+        "modified_shepard_var1_2_2_2": -0.000600692699663341
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/berry1999-modified-shepard-798/evidence/replay-2026-11-30T135011Z.log",
+      "seconds": 14
+    },
+    {
+      "utc": "2026-11-30T13:51:51Z",
+      "kind": "clean",
+      "values": {
+        "modified_shepard_var1_2_2_2": -0.000600692699663341
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/berry1999-modified-shepard-798/evidence/replay-2026-11-30T135151Z.log",
+      "seconds": 14
+    }
+  ],
+  "patch": {
+    "kind": "source",
+    "archive_sha256": "2fc5f308abfb5c838fe56236cc324382bbd543a2176c7a2a71df4e4350e2c798",
+    "compared": 13,
+    "ours": {
+      "modified": [
+        "Interp.cc"
+      ],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "g++ -O2 -std=gnu++98 -fpermissive -I/work/include -D__libgxx_sys_resource_h -include sys/resource.h -o /work/interpo main.cc Interp.cc Net.cc -lnetcdf"
+    ],
+    "manifests": {
+      "pre": "reports/berry1999-modified-shepard-798/evidence/manifest.pre",
+      "mid": "reports/berry1999-modified-shepard-798/evidence/manifest.mid",
+      "post": "reports/berry1999-modified-shepard-798/evidence/manifest.post"
+    }
+  }
+}

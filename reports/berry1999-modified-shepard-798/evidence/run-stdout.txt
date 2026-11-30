@@ -1,0 +1,73 @@
+Enter dimensions of interpolator: 
+Enter length of Axis 1: 
+Enter min and max of Axis 1: 
+Enter length of Axis 2: 
+Enter min and max of Axis 2: 
+Enter length of Axis 3: 
+Enter min and max of Axis 3: 
+Dimension is 3
+Axis 1: range = 20  min = 1  max = 20
+Axis 2: range = 20  min = 1  max = 20
+Axis 3: range = 20  min = 1  max = 20
+Testing? [Y][N] Y
+N = 4000 NWMAX = 50
+
+
+QSMTST3:  N = 4000
+Specify the number of nodes NQ for the least squares fit
+NQ = 17 is recommended.  9 < NQ < Min(50,N-1) or NQ = 0 to
+terminate.
+NQ = 17
+Specify the number of nodes NW for the weights
+NW = 32 is recommended.  1 < NW < Min(50,N-1)
+NW = 32
+Specify the number of rows, columns, and planes NR in the
+uniform grid of cells used to locate nearest neighbors.
+NR = (N/3)**(1/M) is recommended. 1 < NR < NRMAX
+NR = 3
+Axis: 1
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+Axis: 2
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+Axis: 3
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+
+                FUNCTION NO. 1
+  PREPROCESSING (LEAST SQUARES)  Time = 1.18287
+Interpolation:
+ERMAX = 0.000611289
+ERMEAN =  6.34179e-07
+RMSER = 1.35942e-05
+Interpolation Time:  0.017712
+
+                FUNCTION NO. 2
+  PREPROCESSING (LEAST SQUARES)  Time = 1.19259
+Interpolation:
+ERMAX = 0.152463
+ERMEAN =  0.00202232
+RMSER = 0.00853575
+Interpolation Time:  0.023471
+
+                FUNCTION NO. 3
+  PREPROCESSING (LEAST SQUARES)  Time = 1.18741
+Interpolation:
+ERMAX = 0.0156315
+ERMEAN =  9.71913e-05
+RMSER = 0.000535661
+Interpolation Time:  0.020537
+
+                FUNCTION NO. 4
+  PREPROCESSING (LEAST SQUARES)  Time = 1.17869
+Interpolation:
+ERMAX = 0.00121099
+ERMEAN =  6.4989e-07
+RMSER = 1.78584e-05
+Interpolation Time:  0.01745
+
+                FUNCTION NO. 5
+  PREPROCESSING (LEAST SQUARES)  Time = 1.17871
+Interpolation:
+ERMAX = 1.36876e-08
+ERMEAN =  7.34496e-12
+RMSER = 2.0184e-10
+Interpolation Time:  0.025185

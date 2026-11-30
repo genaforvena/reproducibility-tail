@@ -1,0 +1,54 @@
+main.cc:54:1: warning: ISO C++ forbids declaration of ‘main’ with no type [-Wreturn-type]
+   54 | main()
+      | ^~~~
+main.cc: In function ‘int main()’:
+main.cc:148:13: warning: deleting array ‘Axes_Ranges’
+  148 |   delete [] Axes_Ranges;
+      |             ^~~~~~~~~~~
+main.cc:148:3: warning: ‘void operator delete [](void*)’ called on pointer to an unallocated object [-Wfree-nonheap-object]
+  148 |   delete [] Axes_Ranges;
+      |   ^~~~~~~~~~~~~~~~~~~~~
+main.cc:82:10: note: returned from ‘void* __builtin_alloca_with_align(long unsigned int, long unsigned int)’
+   82 |    float Axes_Ranges[DIM+1][3];   // range of axes
+      |          ^~~~~~~~~~~
+Interp.cc: In member function ‘float** Interpolator::QSMTST3(int*, float (*)[3], char)’:
+Interp.cc:139:10: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  139 |    fscanf(fin,"%d",&N);        // get N from datafile - make sure legit
+      |    ~~~~~~^~~~~~~~~~~~~
+Interp.cc:163:13: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  163 |       fscanf(fin,"%f",&X[j][i]);
+      |       ~~~~~~^~~~~~~~~~~~~~~~~~~
+Interp.cc:166:12: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  166 |      fscanf(fin,"%f",&W[i]);  // get value of known nodes - store in W
+      |      ~~~~~~^~~~~~~~~~~~~~~~
+Interp.cc:202:11: warning: ignoring return value of ‘int scanf(const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  202 |      scanf("%d",&NQ);
+      |      ~~~~~^~~~~~~~~~
+Interp.cc:211:11: warning: ignoring return value of ‘int scanf(const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  211 |      scanf("%d",&NW);
+      |      ~~~~~^~~~~~~~~~
+Interp.cc:220:11: warning: ignoring return value of ‘int scanf(const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  220 |      scanf("%d",&NR);
+      |      ~~~~~^~~~~~~~~~
+In file included from /usr/include/c++/13/backward/strstream:50,
+                 from /work/include/strstream.h:3,
+                 from Net.cc:13:
+/usr/include/c++/13/backward/backward_warning.h:32:2: warning: #warning This file includes at least one deprecated or antiquated header which may be removed without further notice at a future date. Please use a non-deprecated interface with equivalent functionality instead. For a listing of replacement headers and interfaces, consult the file backward_warning.h. To disable this warning use -Wno-deprecated. [-Wcpp]
+   32 | #warning \
+      |  ^~~~~~~
+Net.cc: In constructor ‘Net::Net(int, int*, float (*)[3], float**, int, int)’:
+Net.cc:23:21: warning: deprecated conversion from string constant to ‘char*’ [-Wwrite-strings]
+   23 |   char *names[] = { "O3", "CO2", "N", "TMP", "PCP" };
+      |                     ^~~~
+Net.cc:23:27: warning: deprecated conversion from string constant to ‘char*’ [-Wwrite-strings]
+   23 |   char *names[] = { "O3", "CO2", "N", "TMP", "PCP" };
+      |                           ^~~~~
+Net.cc:23:34: warning: deprecated conversion from string constant to ‘char*’ [-Wwrite-strings]
+   23 |   char *names[] = { "O3", "CO2", "N", "TMP", "PCP" };
+      |                                  ^~~
+Net.cc:23:39: warning: deprecated conversion from string constant to ‘char*’ [-Wwrite-strings]
+   23 |   char *names[] = { "O3", "CO2", "N", "TMP", "PCP" };
+      |                                       ^~~~~
+Net.cc:23:46: warning: deprecated conversion from string constant to ‘char*’ [-Wwrite-strings]
+   23 |   char *names[] = { "O3", "CO2", "N", "TMP", "PCP" };
+      |                                              ^~~~~

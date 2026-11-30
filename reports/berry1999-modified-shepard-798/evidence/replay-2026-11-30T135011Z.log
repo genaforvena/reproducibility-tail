@@ -1,0 +1,15 @@
+== fetch: 798.gz (sha256 checked) and unpack the authors' shar
+/work/798.gz: OK
+shar_exit=0
+== G1 original attempt: authors' documented build, unmodified sources
+== patch: header shims outside the authors' tree plus one unused-dummy rename
+patch_exit=0
+== build and run the patched authors' program
+build_exit=0
+bash: line 1:    14 Aborted                 (core dumped) /work/interpo < input.3d.test > stdout.txt 2> stderr.txt
+run_finished
+record_exit=2
+berry1999-modified-shepard-798: patch kind source: compared 13; ours modified 1, removed 0, added 0; build tool modified 0, added 0, removed 0
+== compare produced netCDF value with the shipped reference artifact
+reference_sha256 b02ebe0656c539a2fd6cd5bfae5ca7f6235baa1e4c942840e0c170e563881d51
+VALUE modified_shepard_var1_2_2_2 -0.000600692699663341

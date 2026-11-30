@@ -46,7 +46,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -67,7 +67,20 @@
     "reports/erricolo2013-mathieu-934/evidence/manifest.mid",
     "reports/erricolo2013-mathieu-934/evidence/manifest.post"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-11-30T11:57:50Z",
+      "kind": "clean",
+      "values": {
+        "angular_re": 0.3779270959195549,
+        "angular_im": 0.10917827825327119
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/erricolo2013-mathieu-934/evidence/replay-2026-11-30T115750Z.log",
+      "seconds": 61
+    }
+  ],
   "patch": {
     "kind": "source",
     "archive_sha256": "a713f88dc2e8757b24db6d3e5b04afd1b0a6d5cadf5a8439d9c848ce6ceec535",

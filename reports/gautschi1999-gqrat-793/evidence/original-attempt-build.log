@@ -1,0 +1,24 @@
+/work/env/bin/x86_64-conda-linux-gnu-ld: driver1.o: in function `MAIN__':
+driver1.f:(.text+0x19): undefined reference to `i1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: driver1.f:(.text+0x33): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dlga_':
+src.f:(.text+0x10): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dgamma_':
+src.f:(.text+0x144): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dsti_':
+src.f:(.text+0x908): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x91a): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dabmod_':
+src.f:(.text+0xc10): undefined reference to `i1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0xc2e): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dgqrat_':
+src.f:(.text+0x132f): undefined reference to `i1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x134b): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `drecur_':
+src.f:(.text+0x19d0): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x1a9e): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x271d): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x2741): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o:src.f:(.text+0x2769): more undefined references to `d1mach_' follow
+collect2: error: ld returned 1 exit status
+link_exit=1

@@ -1,0 +1,86 @@
+== fetch: 793.gz (sha256 checked) and gfortran in /work/env if missing
+/work/793.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack the authors' shell archive in an empty tree
+/work/tree/Doc/Makefile_dp
+/work/tree/Doc/Makefile_sp
+/work/tree/Doc/PackingList
+/work/tree/Fortran77/Drivers/Dp/driver1.f
+/work/tree/Fortran77/Drivers/Dp/driver2.f
+/work/tree/Fortran77/Drivers/Dp/driver3.f
+/work/tree/Fortran77/Drivers/Dp/driver5.f
+/work/tree/Fortran77/Drivers/Dp/driver6.f
+/work/tree/Fortran77/Drivers/Dp/driver7.f
+/work/tree/Fortran77/Drivers/Dp/res1
+/work/tree/Fortran77/Drivers/Dp/res2
+/work/tree/Fortran77/Drivers/Dp/res3
+/work/tree/Fortran77/Drivers/Dp/res5
+/work/tree/Fortran77/Drivers/Dp/res6
+/work/tree/Fortran77/Drivers/Dp/res7
+/work/tree/Fortran77/Drivers/Sp/driver1.f
+/work/tree/Fortran77/Drivers/Sp/driver2.f
+/work/tree/Fortran77/Drivers/Sp/driver3.f
+/work/tree/Fortran77/Drivers/Sp/driver4.f
+/work/tree/Fortran77/Drivers/Sp/driver5.f
+/work/tree/Fortran77/Drivers/Sp/driver6.f
+/work/tree/Fortran77/Drivers/Sp/driver7.f
+/work/tree/Fortran77/Drivers/Sp/res1
+/work/tree/Fortran77/Drivers/Sp/res2
+/work/tree/Fortran77/Drivers/Sp/res3
+/work/tree/Fortran77/Drivers/Sp/res4
+/work/tree/Fortran77/Drivers/Sp/res5
+/work/tree/Fortran77/Drivers/Sp/res6
+/work/tree/Fortran77/Drivers/Sp/res7
+/work/tree/Fortran77/Src/Dp/src.f
+/work/tree/Fortran77/Src/Sp/src.f
+== patch step: copy the PORT shims to /work/impl (authors' tree untouched)
+== manifest mid, immediately before the build commands
+== G1 original attempt: authors' documented Dp compile and link, no PORT shims
+/work/env/bin/x86_64-conda-linux-gnu-ld: driver1.o: in function `MAIN__':
+driver1.f:(.text+0x19): undefined reference to `i1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: driver1.f:(.text+0x33): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dlga_':
+src.f:(.text+0x10): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dgamma_':
+src.f:(.text+0x144): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dsti_':
+src.f:(.text+0x908): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x91a): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dabmod_':
+src.f:(.text+0xc10): undefined reference to `i1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0xc2e): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dgqrat_':
+src.f:(.text+0x132f): undefined reference to `i1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x134b): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o: in function `drecur_':
+src.f:(.text+0x19d0): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x1a9e): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x271d): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x2741): undefined reference to `d1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: src.o:src.f:(.text+0x2769): more undefined references to `d1mach_' follow
+collect2: error: ld returned 1 exit status
+link_exit=1
+== build commands (authors' sources unmodified, PORT shims linked in)
+== manifest post (after the build)
+gautschi1999-gqrat-793: patch kind build-only: compared 17; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+== run the unmodified authors' DPTEST1 driver on its hard-coded data
+run_exit=0
+649 stdout.txt
+  0 stderr.txt
+649 total
+     n    m        integral         rel error   err const
+
+     1    2   0.33489746814958D+01  0.2504E+00  0.8161D+00
+     2    4   0.44369266068371D+01  0.6904E-02  0.1730D-01
+     3    6   0.44674130628545D+01  0.8071E-04  0.1524D-03
+     4    8   0.44677713487831D+01  0.5143E-06  0.7027D-06
+     5   10   0.44677736372189D+01  0.2052E-08  0.1995D-08
+     6   12   0.44677736463627D+01  0.5606E-11  0.3838D-11
+     7   14   0.44677736463877D+01  0.1491E-13  0.5334D-14
+     8   16   0.44677736463878D+01  0.5964E-15  0.5607D-17
+     9   18   0.44677736463878D+01  0.1789E-14  0.4614D-20
+    10   20   0.44677736463878D+01  0.3380E-14  0.3054D-23
+47b6cc814b6169f67a70fe77a131686dbf978005096babccec361168f667f25b  /home/mesh-home/reproducibility-tail/reports/gautschi1999-gqrat-793/evidence/shipped-res1.txt
+c5fde75d7dd916fd2e7a480631f957d292c2dfa4f0974943e76b557fdd460af7  /home/mesh-home/reproducibility-tail/reports/gautschi1999-gqrat-793/evidence/run-pass1-stdout.txt
+shipped 0.33489746814958D+01, ours 0.33489746814958D+01, difference 0 (tol 1e-12)
+VALUE rational_gauss_integral_n1_m2 3.34897468149580

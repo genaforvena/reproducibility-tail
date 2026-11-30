@@ -1,0 +1,3 @@
+ 5878 /work/446.gz
+31076 /work/pre/446.shar
+36954 total

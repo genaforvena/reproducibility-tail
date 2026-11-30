@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-132 papers attempted.
+133 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 31 |
+| A | authors' code, run clean | 32 |
 | B | authors' code with build fixes | 77 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 119, other 4, statistics 6
-By stack: C/C++ 19, Fortran 99, Java 1, MATLAB/Octave 7, R 5, other 1
-By decade: 0 1, 1960 4, 1970 18, 1980 11, 1990 42, 2000 35, 2010 21
+By field: astronomy 1, biology 1, ecology 1, numerics 120, other 4, statistics 6
+By stack: C/C++ 19, Fortran 100, Java 1, MATLAB/Octave 7, R 5, other 1
+By decade: 0 1, 1960 4, 1970 19, 1980 11, 1990 42, 2000 35, 2010 21
 
-Data as of 2026-11-30T14:59:30Z (the newest replay or funnel entry).
+Data as of 2026-11-30T15:04:32Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-132 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+133 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **618 candidates considered from 4 of 4 frames: 131 attempted (21%), 0 unreachable, 487 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 88 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 34 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 88 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 35 (ran as documented).
 
 ## Results
 
@@ -141,6 +141,7 @@ Authors' original artifact, among all attempted papers: failed 88 (did not run),
 | [boyd2005-prolate-lobatto-840](reports/boyd2005-prolate-lobatto-840/result.md) | numerics · 2005 · MATLAB/Octave | N=6, c=5: xprol(2) = -0.7456 and wprol(3) = 0.5305, the first vector printed in the shipped reference output Matlab/Dp/Drivers/Res, absolute tolerance 2e-4. (wprol(3), N=6, c=5) [shipped reference output] | 0.5305 ± 0.0002 | – | – | – | patched | ✓ ? ✓ ? | - | blocked | never clean |
 | [brankin1997-rksuite90-771](reports/brankin1997-rksuite90-771/result.md) | numerics · 1997 · Fortran | The example eg_simple_c0_a (complex scalar dependent variable, RKSUITE_90 step_integrate, method high, tol 5e-23 thresholds) prints 'The cost of the integration in calls to F was' with the value 117, as in the shipped eg_simple_c0_a.r. Integer count, tol_abs 2 (fixed in the queue entry before any run). (calls to F, eg_simple_c0_a) [shipped reference output] | 117 ± 2 | 117 | 0 | 0% | patched (build-only; the build tool rewrote 1 files) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [bratley1988-sobol-659](reports/bratley1988-sobol-659/result.md) | numerics · 1988 · Fortran | The estimate EI printed by the authors' own driver.f for DIMEN=20, ATMOST=10000, the first block of the shipped Fortran77/Dp/Drivers/res: ' EI = 1.01214821'. The driver initializes INSOBL and calls GOSOBL 10000 times over 20 coordinates, accumulating the product of ABS(4*QUASI(j)-2); the analytic integral (1/2)^20 is far from the printed estimate, so the number can only come from running the generator. (ei_20_10000) [shipped reference output] | 1.01215 ± 1e-06 | 1.01215 | 3.74308e-09 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
+| [broucke1973-chebyshev-series-446](reports/broucke1973-chebyshev-series-446/result.md) | numerics · 1973 · Fortran | In the shipped Fortran/Sp/Drivers/res member of Netlib 446.gz, TEST01 'Test CHEBY, which computes the Chebyshev series for several functions', first numeric row under the Sin(x)/Cos(x)/Sin(2x)/Cos(2x)/X^5 header printed by driver.f FORMAT 5(2x,f10.4), the second entry is 1.5304, the leading Chebyshev coefficient of cos(x) computed by CHEBY from ten nodes. Absolute tolerance 5e-5, fixed by the scout before any run; neighbouring coefficients are far away and the value is a transform output, not an input constant. (TEST01 cos(x) Chebyshev coefficient 0 (shipped res)) [shipped reference output] | 1.5304 ± 5e-05 | 1.5304 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [brown1996-lldrlf-762](reports/brown1996-lldrlf-762/result.md) | numerics · 1996 · Fortran | log(f(exp(W)|DFN,DFD)) at W = -1000 standard deviations, A = B = 1e-3, as printed by LLDRLF through the authors' driver1.f (shipped RES1, first block, line 'log(f(exp(W)|DFN,DFD))'). Registered tolerance: abs 1e-6. (logf_W-1000) [shipped reference output] | -1418.02 ± 1e-06 | -1418.02 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (function evaluation count (FEvals)) | 59 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (iteration count (it)) | 36 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |

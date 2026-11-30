@@ -1,0 +1,86 @@
+{
+  "paper": {
+    "short": "broucke1973-chebyshev-series-446",
+    "title": "Algorithm 446: Ten subroutines for the manipulation of Chebyshev series",
+    "year": 1973,
+    "doi": "10.1145/362003.362037"
+  },
+  "field": "numerics (Chebyshev series analysis and manipulation)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "In the shipped Fortran/Sp/Drivers/res member of Netlib 446.gz, TEST01 'Test CHEBY, which computes the Chebyshev series for several functions', first numeric row under the Sin(x)/Cos(x)/Sin(2x)/Cos(2x)/X^5 header printed by driver.f FORMAT 5(2x,f10.4), the second entry is 1.5304, the leading Chebyshev coefficient of cos(x) computed by CHEBY from ten nodes. Absolute tolerance 5e-5, fixed by the scout before any run; neighbouring coefficients are far away and the value is a transform output, not an input constant.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/broucke1973-chebyshev-series-446/evidence/reference/res.txt",
+      "sha256": "3c040961b3a50c08b85a3f5383a61b1998916300dca35620714658a0ab17bf50",
+      "archive": "www.netlib.org/toms/446.gz, sha256 77466d9b92f71be0d34c00699997ea7ea8c827333f9ceb96588771f680622f0d; res is a member of the gunzipped shell archive (sha256 71e1f3ad8666522ed67d5ebdc73e68c8904e61662d4645404fd63d10738df5ea)"
+    },
+    "values": [
+      {
+        "name": "TEST01 cos(x) Chebyshev coefficient 0 (shipped res)",
+        "paper": 1.5304,
+        "tol_abs": 5e-05,
+        "ours": 1.5304
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched www.netlib.org/toms/446.gz inside the sandbox with --fetch and checked the registered sha256 77466d9b...22f0d; gunzipped to a 31076-byte shell archive with sha256 71e1f3ad...5ea. The archive was never executed: impl/shar_unpack.py interprets only its cd and cat-heredoc lines and copies the four heredoc bodies verbatim. The unpacked res, driver.f and src.f hashes matched the scout's reference and the two source hashes recorded in the recipe. G1: the authors' unchanged Fortran/Sp/Drivers/driver.f and Fortran/Sp/Src/src.f built with conda-forge gfortran 16.2.0 at -O2 (build_exit=0, empty stderr) and ran under a 120 s timeout (run_exit=0, empty stderr); their driver prints to stdout, as their Makefile's Res target does. Pass 2 from a fresh unpack with -O0 also built and ran. The registered TEST01 coefficient parses to 1.5304 in the shipped reference and in both passes (difference 0), well inside 5e-5. The output is not byte-identical to the shipped res: modern gfortran prints some near-zero transform entries as 0.0000 where the 1973 reference prints -0.0000, the shipped res has two trailing spaces on the four-column TEST02/TEST03 rows and nine TEST01 rows where the current driver prints ten. These are presentation and signed-zero differences; none changes the claimed coefficient. A separate -O2 versus -O0 difference at output line 172 (TEST06 integral row: 0.1149 versus 0.8801) is recorded in evidence/diff-pass1-vs-pass2.txt and does not touch TEST01; it is left as an observation about the authors' integral routine, not a cause of this verdict.",
+  "queue_commit": "b0b9423e9c643ea314ca00690222434b6e2bdeb1",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own driver.f and Src/src.f built and ran as documented inside the sandbox with no patches: gfortran -O2 -o /work/driver-as-is <unpacked>/Fortran/Sp/Drivers/driver.f <unpacked>/Fortran/Sp/Src/src.f, then /work/driver-as-is with a 120 s timeout. build_exit=0, run_exit=0; the TEST01 coefficient printed by the run equals the shipped reference. The only new file is the parser that unpacks the shell archive without executing it.",
+    "log": "reports/broucke1973-chebyshev-series-446/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "numeric artifact match: the TEST01 first-row cos(x) coefficient parses as 1.5304 in the authors' shipped res (5832 B, sha256 3c040961...7f50), in the -O2 run and in the fresh -O0 run; all three agree exactly. Byte diffs are kept and described in result.md; the differences are signed zeros, trailing blanks and a missing tenth TEST01 row in the older reference, plus one TEST06 row that differs between -O2 and -O0."
+  },
+  "recipe": "reports/broucke1973-chebyshev-series-446/recipe.sh",
+  "evidence": [
+    "reports/broucke1973-chebyshev-series-446/evidence/fetch.log",
+    "reports/broucke1973-chebyshev-series-446/evidence/fetched-sizes.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/checked-sha.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/gfortran-version.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/unpack.log",
+    "reports/broucke1973-chebyshev-series-446/evidence/reference/res.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/original-attempt.log",
+    "reports/broucke1973-chebyshev-series-446/evidence/build1-stderr.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/pass1-output.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/pass1-stderr.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/pass2-unpack.log",
+    "reports/broucke1973-chebyshev-series-446/evidence/pass2-run.log",
+    "reports/broucke1973-chebyshev-series-446/evidence/build2-stderr.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/pass2-output.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/pass2-stderr.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/diff-pass1-vs-reference.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/diff-pass2-vs-reference.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/diff-pass1-vs-pass2.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/values.txt",
+    "reports/broucke1973-chebyshev-series-446/evidence/recipe-run.log",
+    "reports/broucke1973-chebyshev-series-446/impl/shar_unpack.py",
+    "reports/broucke1973-chebyshev-series-446/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T15:04:32Z",
+      "kind": "clean",
+      "values": {
+        "TEST01 cos(x) Chebyshev coefficient 0 (shipped res)": 1.5304
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/broucke1973-chebyshev-series-446/evidence/replay-2026-11-30T150432Z.log",
+      "seconds": 57
+    }
+  ]
+}

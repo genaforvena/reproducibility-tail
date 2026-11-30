@@ -1,0 +1,81 @@
+{
+  "paper": {
+    "short": "boland1972-product-trapezoidal-436",
+    "title": "Algorithm 436: Product Type Trapezoidal Integration",
+    "year": 1972,
+    "doi": null
+  },
+  "field": "numerics (product-type trapezoidal quadrature)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "TEST01 N=10 VINT printed as 2.65114 in the authors' shipped res member of Netlib 436.gz by their driver.f calling PTRAP(-4, 4, 10, fn00=1, gn00=1/(1+x*x)) with the fixed weight matrix AM(1,1)=AM(2,2)=2, AM(1,2)=AM(2,1)=1; absolute tolerance 5e-6",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/boland1972-product-trapezoidal-436/evidence/reference/res.txt",
+      "sha256": "2a9e1a5f0896bbf103b0a47575bb2cf975950b96b86ee096e3ef1784f94a9794",
+      "archive": "www.netlib.org/toms/436.gz, sha256 1cfe373ad36d7d0accdf885be9ff8fbcbe4483eec4fedf61fa5262a6b3898bdb; res is a member of the gunzipped shell archive (sha256 ffe0384563098fb9752913ba647f1d103fdfac378eeddb9c344e4d724568f9da)"
+    },
+    "values": [
+      {
+        "name": "TEST01 N=10 VINT (shipped res)",
+        "paper": 2.65114,
+        "tol_abs": 5e-06,
+        "ours": 2.65114
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The gzip was fetched in the sandbox and hash-checked, then gunzipped to the authors' shell archive, which was never executed: impl/shar_unpack.py copies its four heredocs verbatim into Fortran/Dp/Drivers and Fortran/Dp/Src. All four member hashes match the scout's registration. The authors' Makefile builds driver from driver.f and src.f and generates Res with ./driver. That pair built unchanged with conda-forge gfortran 16.2.0 in the sandbox (gfortran -O2 -o /work/driver-as-is driver.f ../Src/src.f) and ran with exit 0. Its TEST01 N=10 row is 2.65114, exactly the shipped reference value; all twenty printed VINT values agree at the printed six significant digits. Pass 2 unpacked the same archive bytes afresh with -O0 in a separate directory and produced byte-identical stdout. Full stdout differs from the shipped res by one extra blank line at line 46, kept in the diff evidence.",
+  "queue_commit": "dd8d0948e15eda3aa41d92d7d727e6961bf85635",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own driver.f and src.f built and ran as documented in the sandbox with no patches: gfortran -O2 -o /work/driver-as-is driver.f ../Src/src.f, then ./driver-as-is. build_exit=0 and run_exit=0; its TEST01 N=10 VINT equals the shipped res value 2.65114. The only new file is the parser that unpacks the shell archive without executing it.",
+    "log": "reports/boland1972-product-trapezoidal-436/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: both passes printed 2.65114 for the claimed TEST01 N=10 VINT and reproduced every other VINT row in res at six printed significant digits; the two stdout files are byte-identical. Only an extra blank line differs from res, shown in evidence/diff-pass1-vs-reference.txt."
+  },
+  "recipe": "reports/boland1972-product-trapezoidal-436/recipe.sh",
+  "evidence": [
+    "reports/boland1972-product-trapezoidal-436/evidence/gfortran-version.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/checked-sha.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/unpack.log",
+    "reports/boland1972-product-trapezoidal-436/evidence/reference/res.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/original-attempt.log",
+    "reports/boland1972-product-trapezoidal-436/evidence/pass1-stdout.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/pass1-stderr.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/pass2-run.log",
+    "reports/boland1972-product-trapezoidal-436/evidence/pass2-stdout.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/pass2-stderr.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/diff-pass1-vs-reference.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/diff-pass2-vs-reference.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/diff-pass1-vs-pass2.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/values.txt",
+    "reports/boland1972-product-trapezoidal-436/evidence/recipe-run.log",
+    "reports/boland1972-product-trapezoidal-436/impl/shar_unpack.py",
+    "reports/boland1972-product-trapezoidal-436/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T14:25:11Z",
+      "kind": "clean",
+      "values": {
+        "TEST01 N=10 VINT (shipped res)": 2.65114
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/boland1972-product-trapezoidal-436/evidence/replay-2026-11-30T142511Z.log",
+      "seconds": 58
+    }
+  ]
+}

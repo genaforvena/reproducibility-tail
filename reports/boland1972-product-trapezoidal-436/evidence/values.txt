@@ -1,0 +1,1 @@
+VALUE TEST01 N=10 VINT (shipped res) 2.65114

@@ -1,0 +1,45 @@
+{
+ "paper": {
+  "title": "Algorithm 793: GQRAT - Gauss Quadrature for Rational Functions",
+  "authors": [
+   "Walter Gautschi"
+  ],
+  "year": 1999,
+  "venue": "ACM Transactions on Mathematical Software 25(2), June 1999, pp. 213-239, per the frame item and archive header; article not fetched",
+  "doi": null,
+  "url": "https://www.netlib.org/toms/793.gz (code archive; ACM article not used)"
+ },
+ "code": {
+  "url": "https://www.netlib.org/toms/793.gz",
+  "commit": "netlib CALGO shell archive 793.gz",
+  "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/793.gz (gzip, 27462 bytes, sha256 4954baa4bd810fed3667e2fec71114492077910babeb410a5bed16c25272d034); shell archive unpacks Dp and Sp drivers, reference stdout files res1..res7, and src.f. Unpacked into /tmp/scout-793; no compilation or run by scout.",
+  "archive_sha256": "4954baa4bd810fed3667e2fec71114492077910babeb410a5bed16c25272d034",
+  "note": "Doc/PackingList records 'Driver_0: driver1.f @Src' and 'Res_0: stdout=res1'; Doc/Makefile_dp links driver1.o with d1mach.o and Fortran77/Src/Dp/src.f. driver1.f loops N=1..10, M=2*N, builds the rational modified Chebyshev moments with DABMOD, computes the Gauss rule with DGQRAT and sums WG(K)*F(ZG(K),OM) into SUM. D1MACH(3) from the netlib port library is a build dependency."
+ },
+ "field": "numerics (Gauss quadrature for rational functions)",
+ "stack": "Fortran",
+ "claim": {
+  "source": "artifact-reference",
+  "location": "Fortran77/Drivers/Dp/res1 inside 793.gz, first data row: '     1    2   0.33489746814958D+01  0.2504E+00  0.8161D+00'. Claimed value is the integral column 0.33489746814958D+01 = 3.3489746814958 for N=1, M=2. It is SUM = sum over K=1..N of WG(K)*F(ZG(K),OM) in driver1.f, written by WRITE(NOUT,FMT=9030) after DABMOD and DGQRAT.",
+  "reference": {
+   "file": "Fortran77/Drivers/Dp/res1 inside 793.gz (www.netlib.org/toms/793.gz), row n=1, m=2, integral column",
+   "sha256": "47b6cc814b6169f67a70fe77a131686dbf978005096babccec361168f667f25b (res1 file)",
+   "archive": "www.netlib.org/toms/793.gz, sha256 4954baa4bd810fed3667e2fec71114492077910babeb410a5bed16c25272d034"
+  },
+  "paper_value": "3.3489746814958 (shipped double-precision reference output; the ACM article was not read)",
+  "metric": "SUM, the N=1 rational Gauss quadrature approximation printed by DPTEST1, compared with the shipped res1 value.",
+  "determinism": "deterministic (OM=1, N=1..10, M=2*N and the moment signs are fixed in driver1.f; EPS = D1MACH(3)*100 is a machine constant, not a seed or clock)",
+  "tolerance": {
+   "rel": null,
+   "abs": 1e-12,
+   "basis": "Fixed before any run. res1 prints 15 significant digits (D23.14), so print rounding is about 5e-15; double-precision summation of two products has noise near 1e-15 relative. 1e-12 absolute is about 200 times the print unit and far above arithmetic noise, but far below the difference a wrong moment modification, wrong M or wrong integrand makes (the n=1 and n=2 rows differ by 1.1). Not to be loosened after any run. G0 holds: the driver hard-codes EXACT = 4.467773646387766D0, while the claimed computed SUM at n=1 is 3.3489746814958, so the value cannot be obtained by echoing the exact answer."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 2 minutes: compile driver1.f with the Dp src.f and a D1MACH provider, run with stdout captured; N stays at 10 and M at 20.",
+  "data_size": "none (all parameters hard-coded in driver1.f)",
+  "data_licence": "Netlib CALGO archive, ACM/TOMS redistribution terms; the rerun should record the licence it finds."
+ },
+ "why": "The shipped driver computes a rational Gauss rule from modified moments and prints the resulting integral next to the authors' reference output; the claimed early-iteration value differs from the hard-coded exact answer, so a rebuild has to run DABMOD and DGQRAT to produce it.",
+ "registered": "2026-11-30T12:51:00Z"
+}

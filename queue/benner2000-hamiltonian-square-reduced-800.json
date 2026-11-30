@@ -1,0 +1,54 @@
+{
+  "paper": {
+    "title": "Algorithm 800: Fortran 77 Subroutines for Computing the Eigenvalues of Hamiltonian Matrices I: The Square-Reduced Method",
+    "authors": [
+      "P. Benner",
+      "R. Byers",
+      "E. Barth"
+    ],
+    "year": 2000,
+    "venue": "ACM Transactions on Mathematical Software 26,1 (March 2000) pp. 49-77, per the frame item; the article itself was not fetched",
+    "doi": null,
+    "url": "https://www.netlib.org/toms/800.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/800.gz",
+    "commit": "Netlib CALGO 800.gz, shell archive with Fortran77/Dp/Drivers (driver1.f, data1, res1), Src/src.f and Doc/PackingList",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/800.gz (25382 bytes gzip, sha256 6c4266e7cda76be3cc3ca65ab26292eb9ada07cea2a71fcbd45efbca20ded231); gunzips to a 160652-byte shell archive (sha256 5e2e2645bbcde91a83b33a4f6a5dc48cdbd327aa246535399f9b9f8150073303). Extracted members include src.f (46538 B, sha256 48ad7323c95215091d9e4efaaea2278a91df40210ee9aeac78b1b9faf4cd98b7), driver1.f, data1 and the authors' res1. No compilation or run by scout.",
+    "archive_sha256": "6c4266e7cda76be3cc3ca65ab26292eb9ada07cea2a71fcbd45efbca20ded231",
+    "note": "Do not execute the shell archive. driver1.f reads data1 (a fixed 3x3 Hamiltonian with N=3, JOBSCL='A'), calls DHABL, DHASRD and DHAEVS, and prints the six Hamiltonian eigenvalues with FORMAT 9040 (1X,F8.4,A,F8.4,A). Doc/PackingList records 'Driver_0:driver1.f @Src', 'Data_0:stdin=data1' and 'Res_0:stdout=res1', so res1 is the authors' reference for that driver. src.f needs LAPACK/BLAS."
+  },
+  "field": "numerics (Hamiltonian eigenvalues by the square-reduced method with symplectic balancing)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In Fortran77/Dp/Drivers/res1 of the 800 shell archive, the block headed 'DHABL/DHASRD/DHAEVS EXAMPLE PROGRAM RESULTS' and 'The eigenvalues are' prints '  11.5734 + (  0.0000)i' as its first line. driver1.f prints it after DHABL('A',3,...), DHASRD('N',...) and DHAEVS('S',...) on the fixed matrix in data1; the format is F8.4 for the real part. The block goes on to print 0.9905, +/-2.6316i, -0.9905 and -11.5734.",
+    "reference": {
+      "file": "Fortran77/Dp/Drivers/res1 inside www.netlib.org/toms/800.gz (213 bytes)",
+      "sha256": "054d2a28c45de3d8813dfb7c47c35c75665123595e04866c99979a19d4044b95",
+      "archive": "www.netlib.org/toms/800.gz, sha256 6c4266e7cda76be3cc3ca65ab26292eb9ada07cea2a71fcbd45efbca20ded231"
+    },
+    "paper_value": "11.5734 (first eigenvalue real part in the authors' shipped res1; the ACM article was not read)",
+    "metric": "Real part of the first eigenvalue printed by the shipped example driver for the fixed 3x3 Hamiltonian matrix in data1 after symplectic balancing, square reduction and the symplectic QR iteration.",
+    "determinism": "deterministic: driver1.f reads a fixed data1, contains no RNG, clock, seed, timing or external input; every printed number is computed by DHABL/DHASRD/DHAEVS and printed at F8.4.",
+    "values": [
+      {
+        "name": "first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)",
+        "paper": 11.5734,
+        "tol_abs": 5e-05
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-05,
+      "basis": "Fixed before any run at 2026-11-30T13:44:16Z. The shipped value is printed with F8.4, so half a unit in the last printed decimal is 5e-5 and the reference interval is [11.57335, 11.57345]. Double-precision LAPACK on a different compiler should stay inside that interval; the tolerance catches a changed matrix, an omitted balancing step or a broken square reduction. G0 holds: 11.5734 is not an echo of any input value, and the shipped 0.9905 and 2.6316i at the same matrix show that the printed eigenvalues are results of the method, not a closed form visible in data1. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes on one CPU: compile src.f plus driver1.f with gfortran against LAPACK/BLAS (install inside the sandbox if absent) and run a 3x3 example driver.",
+    "data_size": "25382-byte gzip archive; all inputs are in the shipped data1 file, no external data.",
+    "data_licence": "Netlib CALGO archive, ACM TOMS redistribution terms; rerun should record the licence it finds"
+  },
+  "why": "The archive ships a no-input example driver and the authors' exact expected output; the first eigenvalue is produced only by the full balancing, square-reduction and eigenvalue pipeline and is printed to four decimals. It adds a 2000 Fortran numerical-linear-algebra entry alongside the queue's benchmark-function claims.",
+  "registered": "2026-11-30T13:44:16Z"
+}

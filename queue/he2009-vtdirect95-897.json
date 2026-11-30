@@ -1,0 +1,47 @@
+{
+ "paper": {
+  "title": "Algorithm 897: VTDIRECT95: Serial and Parallel Codes for the Global Optimization Algorithm DIRECT",
+  "authors": [
+   "Jian He",
+   "L. T. Watson",
+   "M. Sosonkina"
+  ],
+  "year": 2009,
+  "venue": "ACM Transactions on Mathematical Software 36(3), Article 17 (Jul 2009), per the frame item; the article itself was not fetched",
+  "doi": null,
+  "url": "https://www.netlib.org/toms/897.zip (code archive)"
+ },
+ "code": {
+  "url": "https://www.netlib.org/toms/897.zip",
+  "commit": "netlib CALGO shell archive 897.zip",
+  "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/897.zip (188402 bytes, sha256 c758bf4f9e6c9e96bdc3b9ad3ce74734d20daf7e07723210406ae86b865f9294). Serial source Fortran/Serial/{VTdirect.f95,shared_modules.f95,objfunc.f95,sample_main.f95} with five namelists and shipped reference output Fortran/Serial/serial/results.txt in Fortran/Serial/serial/. Downloaded to /mnt/mishe-scratch/reproducibility-tail/897.zip; no compilation or run by scout.",
+  "archive_sha256": "c758bf4f9e6c9e96bdc3b9ad3ce74734d20daf7e07723210406ae86b865f9294",
+  "note": "sample_main.f95 reads directQU.nml (N=3, LB=-2, UB=3, eval_lim=1150, c_switch=1) and calls VTdirect with Obj_QU. objfunc.f95 hard-codes e_i=0.3 in the quartic, so no RNG or seed is involved. VTdirect.f95 implements the deterministic DIRECT subdivision and possibly-optimal-box selection; it returns the executed iteration count through MAX_ITER and the shipped results.txt prints it."
+ },
+ "field": "numerics (global optimization, DIRECT Lipschitz partition algorithm)",
+ "stack": "Fortran",
+ "claim": {
+  "source": "artifact-reference",
+  "location": "897/Fortran/Serial/serial/results.txt inside 897.zip, section 'Test problem QU completed successfully with stopping rule 2.' The line 'the number of iterations is      103' is the iteration count printed for the 3-dimensional quartic case; the next lines print 1157 objective evaluations and minimum box diameter 3.0663415E-11. The claimed value is the integer 103, the number of DIRECT subdivision iterations VTdirect executed before eval_lim=1150 ended the run.",
+  "reference": {
+   "file": "Fortran/Serial/serial/results.txt inside www.netlib.org/toms/897.zip, QU section, 'the number of iterations is      103'",
+   "sha256": "archive sha256 c758bf4f9e6c9e96bdc3b9ad3ce74734d20daf7e07723210406ae86b865f9294; results.txt sha256 recorded by rerun if needed",
+   "archive": "www.netlib.org/toms/897.zip, sha256 c758bf4f9e6c9e96bdc3b9ad3ce74734d20daf7e07723210406ae86b865f9294"
+  },
+  "paper_value": "103 iterations for the QU test (shipped reference output; the paywalled/inaccessible article was not read and no paper-table value was checked)",
+  "metric": "Count of DIRECT subdivision iterations executed by serial VTdirect on the 3-dimensional quartic with directQU.nml, compared with the shipped results.txt value.",
+  "determinism": "deterministic (no RNG, no seed, no clock or external input on the claimed path; Obj_QU fixes e_i=0.3 and directQU.nml is shipped; DIRECT's box choices are fixed by the objective values)",
+  "tolerance": {
+   "rel": null,
+   "abs": 1,
+   "basis": "Fixed before any run. results.txt prints an integer with no rounding, but possibly-optimal-box ties can be resolved differently by compiler/platform floating-point details; one iteration absorbs a single such tie-break while still requiring the whole DIRECT run (a method that does not subdivide as DIRECT does would be off by many iterations). The nearby FMIN -87.5583 was NOT claimed: objfunc.f95 states its closed-form global minimum -29.186*N = -87.558 at (3,...,3), so that number fails G0; the iteration count is not derivable on paper. Not to be loosened after any run."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 2 minutes: compile the shipped Fortran 95 serial sources with gfortran and run sample_main.f95 with the five shipped namelists in their directory.",
+  "data_size": "188 KB archive; the test needs only the shipped namelists and .f95 files",
+  "data_licence": "Netlib CALGO archive, ACM TOMS redistribution terms; rerun should record the licence it finds"
+ },
+ "why": "The shipped serial driver runs deterministic DIRECT over the shipped quartic namelist and prints an iteration count that only exists after the method subdivides boxes; it cannot be read off the objective formula or the input file.",
+ "registered": "2026-11-30T12:54:10Z"
+}

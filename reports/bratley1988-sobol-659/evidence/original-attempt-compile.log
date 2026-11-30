@@ -1,0 +1,22 @@
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+/work/tree/Fortran77/Dp/Drivers/driver.f:37:27:
+
+   37 |       WRITE (OUTPUT,FMT='(1H1)')
+      |                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/tree/Fortran77/Dp/Drivers/driver.f:60:27:
+
+   60 |       WRITE (OUTPUT,FMT='(1H )')
+      |                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+gfortran exit=0
+run exit=0
+1
+ TEST SOBOL
+ DIMENSION =           20
+ ATMOST =        10000
+ I = ITERATION NUMBER
+ EI = ESTIMATE OF INTEGRAL
+ 
+  EI =    1.0121482137430844     
+STOP  RUN ENDS NORMALLY

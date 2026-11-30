@@ -1,0 +1,34 @@
+== fetch: 659.gz (sha256 checked) and gfortran in /work/env if missing
+/work/659.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack the authors' shell archive in an empty tree
+/work/tree/Fortran77/Dp/Drivers/data
+/work/tree/Fortran77/Dp/Drivers/driver.f
+/work/tree/Fortran77/Dp/Drivers/res
+/work/tree/Fortran77/Dp/Src/src.f
+== G1 original attempt: compile the unmodified authors' sources with gfortran -O2
+/work/tree/Fortran77/Dp/Drivers/driver.f:37:27:
+
+   37 |       WRITE (OUTPUT,FMT='(1H1)')
+      |                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/tree/Fortran77/Dp/Drivers/driver.f:60:27:
+
+   60 |       WRITE (OUTPUT,FMT='(1H )')
+      |                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+gfortran exit=0
+run exit=0
+1
+ TEST SOBOL
+ DIMENSION =           20
+ ATMOST =        10000
+ I = ITERATION NUMBER
+ EI = ESTIMATE OF INTEGRAL
+ 
+  EI =    1.0121482137430844     
+STOP  RUN ENDS NORMALLY
+== shipped reference and produced output
+20fd8f0b4281d38000157c1e37c8503a921cb0461654ff2eb4006b6e1e5bf3e7  /home/mesh-home/reproducibility-tail/reports/bratley1988-sobol-659/evidence/shipped-res.txt
+shipped 1.01214821, ours 1.0121482137430844, difference 3.74e-09 (tol 1e-06)
+VALUE ei_20_10000 1.0121482137430844

@@ -1,0 +1,84 @@
+{
+  "paper": {
+    "short": "bratley1988-sobol-659",
+    "title": "Algorithm 659: Implementing Sobol's quasirandom sequence generator",
+    "authors": [
+      "P. Bratley",
+      "B. L. Fox"
+    ],
+    "year": 1988,
+    "venue": "ACM Transactions on Mathematical Software 14(1), March 1988, 88-100 (per the frame item; the ACM article was not fetched)",
+    "doi": null
+  },
+  "field": "numerics (quasi-Monte Carlo integration, Sobol low-discrepancy sequences)",
+  "field_class": "numerics",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The estimate EI printed by the authors' own driver.f for DIMEN=20, ATMOST=10000, the first block of the shipped Fortran77/Dp/Drivers/res: ' EI = 1.01214821'. The driver initializes INSOBL and calls GOSOBL 10000 times over 20 coordinates, accumulating the product of ABS(4*QUASI(j)-2); the analytic integral (1/2)^20 is far from the printed estimate, so the number can only come from running the generator.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "ei_20_10000",
+        "paper": 1.01214821,
+        "tol_abs": 1e-06,
+        "ours": 1.0121482137430844
+      }
+    ],
+    "reference": {
+      "file": "reports/bratley1988-sobol-659/evidence/shipped-res.txt",
+      "sha256": "20fd8f0b4281d38000157c1e37c8503a921cb0461654ff2eb4006b6e1e5bf3e7",
+      "archive": "www.netlib.org/toms/659.gz sha256 819a914ef832bbeed0e8ca08f47acf2d270628f5f33f1c083bee57c58beec53c (member Fortran77/Dp/Drivers/res, copied by the recipe)"
+    }
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' two Fortran 77 files compile unmodified with gfortran 16.2.0 -O2 (only two H-edit-descriptor obsolescence warnings). Running the unmodified driver with the first line of the shipped data file, '20 10000', followed by its normal stop '0 0', prints EI = 1.0121482137430844; the shipped reference prints 1.01214821 at nine significant digits, difference 3.74e-09 against the registered 1e-06 tolerance. No source, input or tolerance was changed. The first attempt on this host, before installing a compiler, failed with 'gfortran: command not found'; that log is kept, and the compiler was installed in the sandbox during a --fetch step as the method requires before any patch or reimplementation.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "After installing conda-forge gfortran in the sandbox during the fetch step, the documented direct compile of the authors' unmodified src.f and driver.f succeeded and the unmodified driver produced the claimed first res block.",
+    "log": "reports/bratley1988-sobol-659/evidence/original-attempt.log"
+  },
+  "second_pass": null,
+  "queue_commit": "be8686253d1e25a1389bd434cd5fc36aafcdb894",
+  "recipe": "reports/bratley1988-sobol-659/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: all lines of the shipped first res block reproduced up to the extra printed digits of EI"
+  },
+  "environment": {
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "flags": "-O2",
+    "sandbox": "tools/sandbox.sh",
+    "archive": "www.netlib.org/toms/659.gz, sha256 819a914ef832bbeed0e8ca08f47acf2d270628f5f33f1c083bee57c58beec53c"
+  },
+  "evidence": {
+    "run_output": "reports/bratley1988-sobol-659/evidence/run-pass1.out",
+    "build_log": "reports/bratley1988-sobol-659/evidence/original-attempt.log",
+    "original_attempt_log": "reports/bratley1988-sobol-659/evidence/original-attempt.log",
+    "no_compiler_attempt_log": "reports/bratley1988-sobol-659/evidence/original-attempt-build.log",
+    "compiled_attempt_log": "reports/bratley1988-sobol-659/evidence/original-attempt-compile.log",
+    "archive_check": "reports/bratley1988-sobol-659/evidence/archive-sha256-check.txt",
+    "shipped_reference": "reports/bratley1988-sobol-659/evidence/shipped-res.txt",
+    "unpack_log": "reports/bratley1988-sobol-659/evidence/unpack.log"
+  },
+  "replayed": [
+    {
+      "utc": "2026-11-30T12:48:28Z",
+      "kind": "clean",
+      "values": {
+        "ei_20_10000": 1.0121482137430844
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/bratley1988-sobol-659/evidence/replay-2026-11-30T124828Z.log",
+      "seconds": 64
+    }
+  ]
+}

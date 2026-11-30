@@ -14,7 +14,7 @@
   "url": "https://netlib.org/toms/816.gz",
   "commit": "netlib CALGO archive 816.gz (shell archive; C++/Dp/Src/r2d2lri.h and r2d2lri.cpp; C++/Dp/Drivers/r2d2lri_sample.cpp and res; Doc/Readme.txt)",
   "archive": "downloaded by scout 2026-11-27 from netlib.org/toms/816.gz (66691 bytes). Unpacked with /bin/sh in an empty directory /tmp/scout-414-bOZh/x; no build or run by scout.",
-  "archive_sha256": "not computed by scout",
+  "archive_sha256": "3f1ed69f1d9bf292f60a9f858a523f00e43be8dca368697f138ad7c2c9d6a83a",
   "note": "Unpack 816.gz with gunzip, then run the shar with /bin/sh in an empty directory. Build C++/Dp/Src/r2d2lri.cpp with C++/Dp/Drivers/r2d2lri_sample.cpp using any C++ compiler (record it). Run the sample and compare the block 'Requested accuracy = 6 significant figures' with the shipped res file. The rerun must not change the requested accuracy or the integrand. The 'I1' block and the 2-, 4- and 10-figure blocks are not part of the claim."
  },
  "field": "numerics (two-dimensional adaptive cubature for an improper integral)",

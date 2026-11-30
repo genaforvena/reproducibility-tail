@@ -1,0 +1,46 @@
+{
+ "paper": {
+  "title": "Algorithm 740: Compute Improved Incomplete Cholesky Factorizations",
+  "authors": [
+   "M. T. Jones",
+   "P. E. Plassmann"
+  ],
+  "year": 1995,
+  "venue": "ACM Transactions on Mathematical Software 21,1 (March 1995) pp. 18-19, per the frame item; the article itself was not fetched",
+  "doi": null,
+  "url": "https://www.netlib.org/toms/740.gz (code archive)"
+ },
+ "code": {
+  "url": "https://www.netlib.org/toms/740.gz",
+  "commit": "Netlib CALGO 740.gz, single self-extracting Fortran source (C*** src.f) with an embedded c*** expected-output block",
+  "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/740.gz (8760 bytes gzip, sha256 04d96e37307a71e4acebccbccd965ef4fdc803f678fbbc1e766c53d6854ca7a4); decompresses to a 61669-byte source (sha256 687942558386081f7d54610f9f98b582ac0f3307b41e50772c4251636ced36c5) whose c*** output block at lines 1790-1886 is the authors' shipped reference output. No compilation or run by scout.",
+  "archive_sha256": "04d96e37307a71e4acebccbccd965ef4fdc803f678fbbc1e766c53d6854ca7a4",
+  "note": "The source is one self-contained Fortran program: a no-input test driver (TSTNUM=1..4, IPRINT=0) plus the three factorization variants STANDARD, COLUMN and ROW and the matrix builders CBAND, CARROW, CLAPL and CSIMPLE. For each test it computes N=L*L(T), M=A-N, and prints the Frobenius norm of the lower symmetric half of M and the largest absolute entry with FORMAT 2000/2200 (1PD12.2), or a 'LESS THAN 1E-12' line when the value is tiny. The claimed arrowhead case is TSTNUM=2: N=20, CARROW(N,6,...), 97 nonzeros below the diagonal."
+ },
+ "field": "numerics (sparse incomplete Cholesky factorization)",
+ "stack": "Fortran",
+ "claim": {
+  "source": "artifact-reference",
+  "location": "In the 740.gz source, the shipped `c*** output` block begins at decompressed line 1790. In the 'FACTORING AN ARROWHEAD MATRIX' section, the STANDARD algorithm line is `THE FROBENIUS NORM IS     4.82D-01` (source line 1831). The driver obtains it by factoring the fixed 20x20 arrowhead matrix (TSTNUM=2, N=20, half-bandwidth 6, 97 off-diagonal entries below the diagonal), forming N=L*L(T) and M=A-N, then taking the Frobenius norm of the lower symmetric half of M; FORMAT 2000 is (1X,'THE FROBENIUS NORM IS ',1PD12.2). The same block gives 3.22D-01 for COLUMN and 1.10D+00 for ROW at the same matrix.",
+  "reference": {
+   "file": "c*** output block at lines 1790-1886 of the single source inside www.netlib.org/toms/740.gz",
+   "sha256": "expected-output block (lines 1790-1886, 3336 bytes) sha256 97627df254f6fe8200020de86160e387a71a0fa5d4055beb91b99de60082a922; whole decompressed source sha256 687942558386081f7d54610f9f98b582ac0f3307b41e50772c4251636ced36c5",
+   "archive": "www.netlib.org/toms/740.gz, sha256 04d96e37307a71e4acebccbccd965ef4fdc803f678fbbc1e766c53d6854ca7a4"
+  },
+  "paper_value": "4.82D-01 = 0.482 (Frobenius norm in the authors' shipped expected output; the ACM article was not read)",
+  "metric": "Frobenius norm of the lower symmetric half of A - L*L^T for the 20x20 arrowhead test matrix, STANDARD incomplete Cholesky variant, as printed by the shipped no-input test driver.",
+  "determinism": "deterministic: the four test matrices are built by shipped fixed routines (CBAND/CARROW/CLAPL/CSIMPLE), IPRINT=0, no stdin, no RNG, seed, clock or external data. The driver prints no timings, so there is no machine-dependent quantity in the claimed output.",
+  "tolerance": {
+   "rel": null,
+   "abs": 0.0005,
+   "basis": "Fixed before any run at 2026-11-30T13:33:23Z. FORMAT 2000 prints 1PD12.2 (three significant digits): 4.82D-01 has its last printed digit at 0.001, so half a unit is 5e-4 and the reference interval is [0.4815, 0.4825]. IEEE-754 binary64 arithmetic on the original SPARC and on current x86-64 should stay well inside that interval. G0 holds: A - L*L^T only exists after the incomplete factorization runs, it is not a closed form of the input matrix, and the shipped COLUMN (3.22D-01) and ROW (1.10D+00) values at the same matrix rule out guessing the STANDARD number from the input. Not to be loosened after any run."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 5 minutes on one CPU: compile one self-contained Fortran source with gfortran and run a no-input driver over four tiny dense test problems (orders 50, 20, 25 and 4).",
+  "data_size": "8760-byte gzip archive, 61669-byte decompressed source; every test matrix is generated internally, no external data.",
+  "data_licence": "Netlib CALGO archive, ACM TOMS redistribution terms; rerun should record the licence it finds"
+ },
+ "why": "The archive ships both a deterministic no-input test driver and the authors' exact expected output; the claimed STANDARD norm differs from the COLUMN and ROW norms on the same matrix, so reproducing it requires running the authors' incomplete Cholesky factorization. It adds a 1995 Fortran sparse-linear-algebra entry alongside the queue's mainly benchmark-function claims.",
+ "registered": "2026-11-30T13:33:23Z"
+}

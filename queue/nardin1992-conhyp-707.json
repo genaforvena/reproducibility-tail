@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 707: CONHYP: a numerical evaluator of the confluent hypergeometric function for complex arguments of large magnitudes",
+    "authors": ["Mark Nardin", "W. F. Perger", "Atul Bhalla"],
+    "year": 1992,
+    "venue": "ACM Transactions on Mathematical Software 18,3 (Sep 1992) 345-349",
+    "doi": "10.1145/131766.131774",
+    "url": "https://www.netlib.org/toms/707.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/707.gz",
+    "commit": "Netlib CALGO 707 single plain-text archive: FUNCTION CONHYP and FUNCTION CHGF, BITS/STORE and the E* extended-precision routines, PROGRAM SAMPLE and appended DATA",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/707.gz (7380 bytes gzip, sha256 246a64c3aae233bb87c784ce596156e848bd310823620829b8e69e53e4d99d39); gunzips to a 69316-byte plain-text file, not a shell archive. No code run by scout.",
+    "archive_sha256": "246a64c3aae233bb87c784ce596156e848bd310823620829b8e69e53e4d99d39",
+    "note": "Source lines 1-1004 contain PROGRAM SAMPLE; OPEN(5,FILE='DATA') at line 985 reads five values appended as lines 1005-1009 of the same file: A=(-15.0D0,55.0D0), B=(20.0D0,25.0D0), Z=(-100.0D0,200.0D0), LNCHF=0, IP=10. Lines 998-1002 set AR=2.31145634403113D-12, AI=-1.96169649634905D-11 and print ' EXPECTED RESULT=' after the computed CHF. Rerun must split the appended DATA lines into a file named DATA before compiling the source prefix. All inputs are literal; no external dataset."
+  },
+  "field": "numerics (complex confluent hypergeometric function)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped 707 archive, PROGRAM SAMPLE lines 996-1002: CHF = CONHYP(A,B,Z,LNCHF,IP) is printed with FORMAT (1X,' RESULT FROM CONHYP=',1P,2D25.12), then the authors' hard-coded AR=2.31145634403113D-12 is printed under ' EXPECTED RESULT=' with the same format. The claim is the real part on that expected line for the appended DATA set.",
+    "reference": {
+      "file": "PROGRAM SAMPLE and appended DATA in www.netlib.org/toms/707.gz (69316-byte decompressed plain text)",
+      "sha256": "246a64c3aae233bb87c784ce596156e848bd310823620829b8e69e53e4d99d39",
+      "archive": "www.netlib.org/toms/707.gz, sha256 246a64c3aae233bb87c784ce596156e848bd310823620829b8e69e53e4d99d39"
+    },
+    "paper_value": "2.31145634403113D-12 (2.31145634403113e-12; authors' shipped EXPECTED RESULT real part. The paywalled ACM article body was not read.)",
+    "metric": "Real part of the confluent hypergeometric function returned by CONHYP(A,B,Z,LNCHF=0,IP=10) for A=-15+55i, B=20+25i, Z=-100+200i. CHGF sums the Kummer series with extended-precision real arrays and a final division. The value is tiny because of massive cancellation (intermediate terms reach ~1e87), so it must be computed by the method; it is neither an input echo nor the log representation selected by LNCHF=1.",
+    "determinism": "deterministic for a given machine: all five inputs are literal constants in the appended DATA; no RNG, clock or external data. BITS() inspects machine precision but IP=10 fixes the number of array positions used; compiler-level rounding may move the last few digits, which the tolerance absorbs.",
+    "values": [
+      {
+        "name": "Re CONHYP(A=-15+55i, B=20+25i, Z=-100+200i, LNCHF=0, IP=10)",
+        "paper": 2.31145634403113e-12,
+        "tol_abs": 5e-23
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-23,
+      "basis": "Fixed before any run at 2026-11-30T15:47:40Z. An independent 160-digit Decimal evaluation of the same Kummer series by scout (throwaway script, not the paper's code) gives the real part 2.3114563440284188e-12 after terms fall below 1e-124; the shipped expected constant differs by 2.7e-24, about 1.2e-12 relative. A 5e-23 absolute tolerance is about 18 times that authored-algorithm deviation and about 2e-11 relative: it absorbs compiler-level variation in BITS/DATAN2 and last digits while rejecting a log output, a wrong branch or a different function. Never loosen after a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 15 minutes on one CPU: split the appended DATA lines from the source, compile the prefix with a modern Fortran compiler and run SAMPLE; read the RESULT FROM CONHYP line. No external data and no large compute on this input.",
+    "data_size": "7380-byte gzip archive, 69316-byte decompressed plain text, five literal input values.",
+    "data_licence": "Netlib CALGO archive, ACM redistribution terms; rerun should record the licence it finds."
+  },
+  "why": "A 1992 Fortran algorithm for large complex arguments ships its own sample driver with an authored expected result for a cancellation-heavy input, giving a deterministic numeric claim that requires running its extended-precision Kummer series.",
+  "registered": "2026-11-30T15:47:40Z"
+}

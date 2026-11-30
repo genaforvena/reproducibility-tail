@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 815: FORTRAN subroutines for computing approximate solutions of feedback set problems using GRASP",
+    "authors": ["P. Festa", "P. M. Pardalos", "M. G. C. Resende"],
+    "year": 2001,
+    "venue": "ACM Transactions on Mathematical Software 27,4 (Dec 2001) 456",
+    "doi": "10.1145/504210.504214",
+    "url": "https://www.netlib.org/toms/815.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/815.gz",
+    "commit": "Netlib CALGO 815.gz shell archive: Fortran/Sp/driver1.f, Fortran/Sp/src1.f, Fortran/Sp/data1, Fortran/Sp/res1.1 (GFAS) and the driver2/src2/res1.2 GFVS pair",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/815.gz (587720 bytes gzip, sha256 dcc569f98fa1a05d2ec85997a54b516073380f9736f15272ebd3949193703c36); gunzips to a 4776279-byte shell archive. The shipped res1.1 is 527 bytes (sha256 8f45b91b17ee9c4c9ff95ff983ab3550cd1c70fb991b35581043ffdca0b1aa37), data1 129 bytes (sha256 574e8c0e2402769831f40f528fe6e9c824938ff71b160e378d417d057ec89fda), driver1.f sha256 82938076cced909aae14f473ada089f0de97a89201fa778f2127ef387a8ae100 and src1.f sha256 56fcb194aa629cf795c4d46c6cea1ad2c4668aa1baa1cea7925eda7b6b7be9c1. No compilation or run by scout.",
+    "archive_sha256": "dcc569f98fa1a05d2ec85997a54b516073380f9736f15272ebd3949193703c36",
+    "note": "driver1.f calls dflset (seedd=270001, alpha=-1, maxitr=10, prttyp=1, look4=0), reads the graph from unit 5 and calls gfas, then prints the cutset with outarc. alpha<0 makes each GRASP iteration draw alpha from randp(seed); randp is Schrage's portable integer generator, so the run is seeded and deterministic. Starting from 270001, 100 warmup draws give 2065020212, the seed printed in shipped res1.2 (the GFVS twin), confirming the default-seed path."
+  },
+  "field": "combinatorial optimisation (GRASP heuristic for the feedback arc/vertex set problem)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped res1.1: the 'GRASP solution' block line '     size of feedback arc cutset:              3', produced by driver1.f on data1 with dflset defaults. The iteration line 'itr = 2 cutset size = 3 ***' is the same value; the seed line, arc list and any timing are not the claim.",
+    "reference": {
+      "file": "Fortran/Sp/res1.1 member of www.netlib.org/toms/815.gz (527 bytes)",
+      "sha256": "8f45b91b17ee9c4c9ff95ff983ab3550cd1c70fb991b35581043ffdca0b1aa37",
+      "archive": "www.netlib.org/toms/815.gz, sha256 dcc569f98fa1a05d2ec85997a54b516073380f9736f15272ebd3949193703c36"
+    },
+    "paper_value": "3 (authors' shipped res1.1, GFAS cutset size for the 10-vertex/22-arc sample graph; the article body was not read)",
+    "metric": "Size of the best feedback arc cutset found by the ten-iteration GRASP construction plus local search on data1: the number of arcs whose deletion makes the directed graph acyclic. Integer count, not a timing or residual.",
+    "determinism": "deterministic with fixed seed: driver1.f takes defaults seedd=270001 and alpha=-1; gfas warms up randp with 100 draws and samples alpha from the same portable integer generator, with no clock or external randomness.",
+    "values": [
+      {
+        "name": "GFAS best cutset size (shipped res1.1, driver1.f on data1)",
+        "paper": 3,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0,
+      "basis": "Fixed before any run at 2026-11-30T14:59:30Z. The reference is an exact integer cardinality returned by a seeded search, not a rounded measurement; 0 is the same choice made for the seeded integer bin count in TOMS 864. G0 holds: the graph has no closed-form answer, so the value can only be obtained by running the GRASP driver. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes on one CPU: extract the small Fortran/Sp subset of the shar, compile driver1.f with src1.f, feed data1 on stdin and read the 'size of feedback arc cutset' line. Do not run the large embedded fsp-data test set.",
+    "data_size": "587720-byte gzip archive; the claim uses only the 129-byte data1 graph plus the small Fortran sources.",
+    "data_licence": "Netlib CALGO archive, ACM redistribution terms; rerun should record the licence it finds."
+  },
+  "why": "A 2001 Fortran GRASP package ships a driver, its exact input graph and the printed reference result, with a portable seeded RNG: an integer heuristic outcome a rerun can check byte-for-byte without machine-dependent constants.",
+  "registered": "2026-11-30T14:59:30Z"
+}

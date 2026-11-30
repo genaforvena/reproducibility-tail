@@ -1,0 +1,94 @@
+{
+  "paper": {
+    "short": "costantini1997-bvspis-770",
+    "title": "Algorithm 770: BVSPIS: A Package for Computing Boundary-Valued Shape-Preserving Interpolating Splines",
+    "year": 1997,
+    "doi": "10.1145/264029.264050"
+  },
+  "field": "numerics (boundary-valued shape-preserving cubic spline interpolation)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The shipped Drivers/Dp/RES member of Netlib 770.gz prints -0.159087947 in EXAMPLE N.1 under VALUES OF THE FIRST DERIVATIVES AT THE KNOTS / I D(I), row 0: the D(0) spline coefficient computed by the authors' double-precision DBVSDR driver from the fixed 11 points in data1 (N=3, K=1, OPT=210, EPS=KMAX=MAXSTP=0). Absolute tolerance 1e-7",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/costantini1997-bvspis-770/evidence/reference/RES.txt",
+      "sha256": "d708ce225e1f7de6024d2ee17faacb56e37df6eef42c5f3063c06a612cd71ccb",
+      "archive": "www.netlib.org/toms/770.gz, sha256 a0dd6e64ff4b9577d695cf1afe84190b00ee20c2013026e645b3fe5141f7f75c; RES is a member of the gunzipped shell archive (sha256 bcba5a2d68b989f3929561aa109d33a18ce132c1649a90cd94907dd88d01cb62)"
+    },
+    "values": [
+      {
+        "name": "EXAMPLE 1 D(0) (shipped RES)",
+        "paper": -0.159087947,
+        "tol_abs": 1e-07,
+        "ours": -0.159087947
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The gzip was fetched in the sandbox and hash-checked (a0dd6e64...f75c), then gunzipped to the authors' shell archive (bcba5a2d...cb62), which was never executed: impl/shar_unpack.py parses its cd and `cat << \\SHAR_EOF > 'NAME'` heredocs and copies their bytes verbatim. All four members hashes registered by the scout matched; Src/Dp/src.f hashed d7f91531...db69. The authors' Dp driver.f and Src/Dp/src.f built unchanged with conda-forge gfortran 16.2.0 (gfortran -O2) and ran with build_exit=0 and run_exit=0. The driver writes its computed results to RES; run in a directory with copies of the authors' data1/data2, that RES is byte-identical (9468 bytes, sha256 d708ce22...61ccb, empty diff) to the shipped Drivers/Dp/RES, including the claimed row -0.159087947. Pass 2 unpacked the same archive bytes afresh, built with -O0 in a separate directory, and produced a byte-identical RES; the three diff files are empty. No source was patched or reimplemented.",
+  "queue_commit": "d6a174c193b3e2dbfce2b68c5f3b4fb73a51b28c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own Drivers/Dp/driver.f and Src/Dp/src.f built and ran as documented inside the sandbox with no patches: gfortran -O2 -o /work/driver-as-is <unpacked>/Drivers/Dp/driver.f <unpacked>/Src/Dp/src.f, then /work/driver-as-is in a directory holding the authors' data1 and data2. build_exit=0, run_exit=0; the RES it wrote equals the shipped reference byte for byte. The only new file is the parser that unpacks the shell archive without executing it.",
+    "log": "reports/costantini1997-bvspis-770/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: both passes produced a 9468-byte RES with sha256 d708ce225e1f7de6024d2ee17faacb56e37df6eef42c5f3063c06a612cd71ccb, byte-identical to the shipped reference, and printed EXAMPLE 1 D(0) = -0.159087947; all three diff files are empty."
+  },
+  "recipe": "reports/costantini1997-bvspis-770/recipe.sh",
+  "evidence": [
+    "reports/costantini1997-bvspis-770/evidence/gfortran-version.txt",
+    "reports/costantini1997-bvspis-770/evidence/checked-sha.txt",
+    "reports/costantini1997-bvspis-770/evidence/unpack.log",
+    "reports/costantini1997-bvspis-770/evidence/reference/RES.txt",
+    "reports/costantini1997-bvspis-770/evidence/original-attempt.log",
+    "reports/costantini1997-bvspis-770/evidence/build1-stderr.txt",
+    "reports/costantini1997-bvspis-770/evidence/pass1-RES.txt",
+    "reports/costantini1997-bvspis-770/evidence/pass1-stderr.txt",
+    "reports/costantini1997-bvspis-770/evidence/pass2-run.log",
+    "reports/costantini1997-bvspis-770/evidence/pass2-unpack.log",
+    "reports/costantini1997-bvspis-770/evidence/build2-stderr.txt",
+    "reports/costantini1997-bvspis-770/evidence/pass2-RES.txt",
+    "reports/costantini1997-bvspis-770/evidence/pass2-stderr.txt",
+    "reports/costantini1997-bvspis-770/evidence/diff-pass1-vs-reference.txt",
+    "reports/costantini1997-bvspis-770/evidence/diff-pass2-vs-reference.txt",
+    "reports/costantini1997-bvspis-770/evidence/diff-pass1-vs-pass2.txt",
+    "reports/costantini1997-bvspis-770/evidence/values.txt",
+    "reports/costantini1997-bvspis-770/evidence/recipe-run.log",
+    "reports/costantini1997-bvspis-770/evidence/replay-not-run-2026-11-30T143705Z.log",
+    "reports/costantini1997-bvspis-770/evidence/replay-2026-11-30T143944Z.log",
+    "reports/costantini1997-bvspis-770/impl/shar_unpack.py",
+    "reports/costantini1997-bvspis-770/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T14:37:05Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/costantini1997-bvspis-770/evidence/replay-not-run-2026-11-30T143705Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 60
+    },
+    {
+      "utc": "2026-11-30T14:39:44Z",
+      "kind": "clean",
+      "values": {
+        "EXAMPLE 1 D(0) (shipped RES)": -0.159087947
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/costantini1997-bvspis-770/evidence/replay-2026-11-30T143944Z.log",
+      "seconds": 66
+    }
+  ]
+}

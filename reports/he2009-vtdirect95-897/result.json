@@ -1,0 +1,83 @@
+{
+  "paper": {
+    "short": "he2009-vtdirect95-897",
+    "title": "Algorithm 897: VTDIRECT95: Serial and Parallel Codes for the Global Optimization Algorithm DIRECT",
+    "authors": [
+      "Jian He",
+      "L. T. Watson",
+      "M. Sosonkina"
+    ],
+    "year": 2009,
+    "venue": "ACM Transactions on Mathematical Software 36(3), Article 17 (Jul 2009), per the frame item; the article itself was not fetched",
+    "doi": null
+  },
+  "field": "numerics (global optimization, DIRECT Lipschitz partition algorithm)",
+  "field_class": "numerics",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The QU section of the shipped Fortran/Serial/serial/results.txt prints 'the number of iterations is     103' for the 3-dimensional quartic with directQU.nml (N=3, LB=-2, UB=3, eval_lim=1150, c_switch=1). The registered claim is the integer count 103, tolerance 1 iteration absolute; it exists only after DIRECT subdivides boxes and cannot be read off the objective or the namelist. Shipped reference output, not a number printed in the paper.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "qu_direct_iterations",
+        "paper": 103,
+        "tol_abs": 1,
+        "ours": 98
+      }
+    ],
+    "reference": {
+      "file": "reports/he2009-vtdirect95-897/evidence/shipped-results.txt",
+      "sha256": "4182f2ce3152de721a12eb51deb3e12f1f1a18594e2c3be23ecd79867a1c9326",
+      "archive": "www.netlib.org/toms/897.zip, sha256 c758bf4f9e6c9e96bdc3b9ad3ce74734d20daf7e07723210406ae86b865f9294 (member Fortran/Serial/serial/results.txt, copied by the recipe)"
+    }
+  },
+  "basis": "original",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "G1 first: conda-forge gfortran 16.2.0 in the sandbox, authors' documented serial build with no patch (gfortran -O2 -o main shared_modules.f95 VTdirect.f95 sample_main.f95; objfunc.f95 is INCLUDEd by sample_main.f95) builds and the unmodified SAMPLE_MAIN runs to completion from serial/ with the five shipped namelists. Its QU stopping-rule-2 iteration count is 98 versus the shipped results.txt value 103, a difference of 5 against a registered tolerance of 1. The run is deterministic: identical stdout sha256 81384597... from two compiler versions. No author file, claim or tolerance was edited, and no patch was applied.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' documented serial build and run succeeded without any patch, but the QU iteration count of 98 lies outside the registered 103 +/- 1 tolerance. Both the build and the full stdout are logged; the mismatch is a numerical result, not a build failure.",
+    "log": "reports/he2009-vtdirect95-897/evidence/original-attempt-run.log"
+  },
+  "second_pass": {
+    "description": "Different environment: the same unmodified sources rebuilt and rerun with conda-forge gfortran 9.5.0 at -O2 in a separate conda prefix (/work/env9). QU iterations 98 again, and stdout byte-identical to the gfortran 16.2.0 run (sha256 81384597... for both). A further environment sweep with gfortran 16.2.0 at -O0, -O1, -O2 and -O3 also gave 98 in every case.",
+    "value": 98,
+    "logs": [
+      "reports/he2009-vtdirect95-897/evidence/second-pass-compiler9.log",
+      "reports/he2009-vtdirect95-897/evidence/second-pass-environments.log",
+      "reports/he2009-vtdirect95-897/evidence/stdout-sha256.txt"
+    ]
+  },
+  "queue_commit": "f62f2b75715bfdd2ada9c8459dffb9c433337723",
+  "recipe": "reports/he2009-vtdirect95-897/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "artifact match: the produced QU section agrees with the shipped reference on the stopping rule (2), minimum -8.7558300E+01, best box (3,3,3) and global-minimum flags, but differs by 5 iterations (98 vs 103), 4 objective evaluations (1161 vs 1157) and minimum box diameter (2.7597073E-10 vs 3.0663415E-11). The minimum value -87.5583 is the closed-form quartic optimum and is deliberately not the claim."
+  },
+  "environment": {
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0; second pass GNU Fortran (conda-forge gcc 9.5.0-19) 9.5.0",
+    "flags": "-O2 (first pass); -O0/-O1/-O2/-O3 sweep and gfortran 9.5.0 -O2 (second pass)",
+    "sandbox": "tools/sandbox.sh",
+    "archive": "www.netlib.org/toms/897.zip, sha256 c758bf4f9e6c9e96bdc3b9ad3ce74734d20daf7e07723210406ae86b865f9294",
+    "licence": "Netlib CALGO archive; ACM TOMS redistribution terms, as recorded in the queue entry"
+  },
+  "cause_detail": "VTdirect.f95 line 292 sets EPS4N = 4*N*EPSILON(1.0_R8) for real equality tests, and lines 454-488 identify potentially optimal boxes as the convex hull of (diameter, function value) points before subdivision. A rounding-level change in that hull test selects a different box set and changes the subdivision path, which propagates into the iteration count, evaluation count and final box diameter. The same 98 is stable across four optimization levels of gfortran 16.2.0 and across gfortran 9.5.0, so this is not a compiler-flag choice made to match a number; the shipped 103 was produced under an unrecorded environment. The specific rounding difference in the shipped run is not established.",
+  "evidence": {
+    "first_pass_stdout": "reports/he2009-vtdirect95-897/evidence/run-pass1-stdout.txt",
+    "second_pass_stdout": "reports/he2009-vtdirect95-897/evidence/run-pass9-stdout.txt",
+    "first_pass_run_log": "reports/he2009-vtdirect95-897/evidence/original-attempt-run.log",
+    "first_pass_build_log": "reports/he2009-vtdirect95-897/evidence/original-attempt-build.log",
+    "recipe_log": "reports/he2009-vtdirect95-897/evidence/recipe-run.log",
+    "archive_check": "reports/he2009-vtdirect95-897/evidence/archive-sha256-check.txt",
+    "stdout_sha256": "reports/he2009-vtdirect95-897/evidence/stdout-sha256.txt",
+    "unpack_log": "reports/he2009-vtdirect95-897/evidence/unpack.log"
+  },
+  "replayed": []
+}

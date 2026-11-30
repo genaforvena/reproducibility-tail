@@ -1,0 +1,36 @@
+== fetch: netlib 832.zip (sha256 checked); gfortran into /work/env (micromamba, conda-forge)
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+no_f77_in_env
+fetch_ok
+== unpack the archive into pre/ (no network)
+pre/832/UMFPACK/Demo/Makefile
+pre/832/UMFPACK/Make/Make.include
+unpack_ok
+6b816cb5239a07adff9595229edc4d88fa0ab679c3c63f16ea56f034a97535e8  /home/mesh-home/reproducibility-tail/reports/davis2004-umfpack-832/evidence/umf4.out.reference
+== manifest.pre: the authors' tree right after unpacking, before any change
+246
+== G1 original attempt, in a copy: stock make hb, no F77 override, no gfortran alias
+hb_exit=2
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+f77 -O -o readhb readhb.f 
+make: f77: No such file or directory
+make: *** [Makefile:110: readhb] Error 127
+== patch step (no source change): create the demo's output directory, which make hb writes tmp/A into
+patch_step_ok
+== manifest.mid: immediately before the build commands
+== build (the authors' documented 'make hb' in UMFPACK/Demo; F77 names gfortran)
+hb_exit=0
+== manifest.post: after the build
+== G3: a second pass from a clean directory (fresh unpack, the same make hb command)
+hb_exit=0
+== values: the first 'numeric factorization flops' line after the west0067 run, pass 1, pass 2 and the shipped reference (host, text only)
+REFERENCE flops_west0067 14192.0   # numeric factorization flops          1.41920e+04                    -      -
+PASS1 flops_west0067 14192.0   # numeric factorization flops          1.41920e+04                    -      -
+PASS2 flops_west0067 14192.0   # numeric factorization flops          1.41920e+04                    -      -
+VALUE flops_west0067 14192.0
+G3 value agree
+== G3 log comparison: the west0067 block, timing lines removed, pass 1 vs pass 2
+G3 block identical (timing lines removed)
+== record the build-only proof (exit 0 means no source file changed before the build)
+davis2004-umfpack-832: patch kind build-only: compared 246; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+recipe_done

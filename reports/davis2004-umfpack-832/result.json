@@ -45,13 +45,25 @@
     "G1": "pass",
     "G2": "na",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
   "recipe": "reports/davis2004-umfpack-832/recipe.sh",
   "queue_commit": "8300bf24f31b7ae268fc3bab72965135781548bd",
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-11-30T12:22:15Z",
+      "kind": "clean",
+      "values": {
+        "flops_west0067": 14192.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/davis2004-umfpack-832/evidence/replay-2026-11-30T122215Z.log",
+      "seconds": 137
+    }
+  ],
   "evidence": [
     "evidence/fetch.log",
     "evidence/original-attempt.log",

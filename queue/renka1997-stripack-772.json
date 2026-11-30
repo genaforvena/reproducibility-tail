@@ -1,0 +1,45 @@
+{
+ "paper": {
+  "title": "Algorithm 772: STRIPACK: Delaunay Triangulation and Voronoi Diagram on the Surface of a Sphere",
+  "authors": [
+   "Robert J. Renka"
+  ],
+  "year": 1997,
+  "venue": "ACM Transactions on Mathematical Software 23(3), pp. 416-441 (Sep 1997), per the frame item; the article itself was not fetched",
+  "doi": null,
+  "url": "https://www.netlib.org/toms/772.gz (code archive; ACM article paywalled and not used)"
+ },
+ "code": {
+  "url": "https://www.netlib.org/toms/772.gz",
+  "commit": "netlib CALGO shell archive 772.gz",
+  "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/772.gz (gzip, 53239 bytes, sha256 a4b762a45aa02de47291d7ba1c1290ce3ff46fd1b9c33b1b44f85a2a5f6fa918); 230450-byte /bin/sh archive unpacking to Fortran77/Drivers/Sp/{driver.f,res,res_3.eps,res_4.eps} and Fortran77/Src/Sp/src.f. Unpacked into /tmp/scout-772; no compilation or run by scout.",
+  "archive_sha256": "a4b762a45aa02de47291d7ba1c1290ce3ff46fd1b9c33b1b44f85a2a5f6fa918",
+  "note": "driver.f is STRITEST (07/30/98). It hard-codes N=9 nodes: the north pole plus eight points at 60 degrees latitude and longitudes 0,45,...,315 degrees (DEL=360/(N-1)). It calls TRMESH for the Delaunay triangulation, CRLIST for the Voronoi circumcenters, SCOORD to convert them to latitude/longitude, and prints the Voronoi region of node 1. src.f (sha256 27577f5e...) supplies the library. The claim needs TRMESH + CRLIST + SCOORD, not an input echo: the latitude is printed only after the triangulation and circumcenter computation."
+ },
+ "field": "numerics (Delaunay triangulation and Voronoi diagram on the sphere)",
+ "stack": "Fortran",
+ "claim": {
+  "source": "artifact-reference",
+  "location": "Fortran77/Drivers/Sp/res inside 772.gz, section 'Voronoi region for node 1' (lines 84-95). Line 88 is '            8    73.826469   -157.500000         0.282281'. The claimed value is the LATITUDE column 73.826469 on that line (Voronoi vertex for triangle 8). STRITEST computes it by TRMESH (Delaunay triangulation of the 9 nodes), CRLIST (circumcenters of the triangles) and SCOORD (Cartesian to spherical conversion), then writes it with format 5X,I5,2F15.6,F15.6.",
+  "reference": {
+   "file": "Fortran77/Drivers/Sp/res inside 772.gz (www.netlib.org/toms/772.gz), line 88, latitude column of the Voronoi region for node 1",
+   "sha256": "f6c4679e65216d08b728ae6fda201345b822da3034fb83855da258d4618899d8 (res file)",
+   "archive": "www.netlib.org/toms/772.gz, sha256 a4b762a45aa02de47291d7ba1c1290ce3ff46fd1b9c33b1b44f85a2a5f6fa918"
+  },
+  "paper_value": "73.826469 (shipped reference output; the paywalled article was not read, so no paper-table value was checked)",
+  "metric": "Latitude in degrees of the first Voronoi vertex printed for node 1 (triangle 8) by STRITEST, compared with the shipped res value.",
+  "determinism": "deterministic (all 9 nodes and all algorithm constants are hard-coded in driver.f and src.f; no seed, RNG, clock or input file in the claimed path)",
+  "tolerance": {
+   "rel": null,
+   "abs": 0.001,
+   "basis": "Fixed before any run. res prints six decimals, so print rounding is about 5e-7 degrees; the code uses REAL (single precision), whose accumulation over the triangulation and spherical conversions is of order 1e-5 degrees. 1e-3 is about 2000 times the print unit and 100 times single-precision noise, so compiler/platform differences in the last printed digits should not flip it, while a wrong triangle, wrong node or untriangulated input changes the latitude by many degrees. Not to be loosened after any run. G0: the number is computed by TRMESH + CRLIST + SCOORD from the node coordinates; it is not an echo of an input value."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 2 minutes: compile the two fixed-form Fortran files with gfortran and run STRITEST on the hard-coded 9-node data set.",
+  "data_size": "none (nodes hard-coded in driver.f)",
+  "data_licence": "Netlib CALGO archive, ACM/TOMS redistribution terms; the rerun should record the licence it finds."
+ },
+ "why": "The shipped driver builds a Delaunay triangulation and Voronoi diagram on the sphere and prints a circumcenter latitude that only appears after TRMESH/CRLIST/SCOORD run, so a rebuild cannot obtain it by reading the code.",
+ "registered": "2026-11-30T12:43:00Z"
+}

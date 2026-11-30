@@ -41,5 +41,5 @@
   "data_licence": "Netlib CALGO archive, ACM/TOMS redistribution terms; the rerun should record the licence it finds."
  },
  "why": "The shipped driver builds a Delaunay triangulation and Voronoi diagram on the sphere and prints a circumcenter latitude that only appears after TRMESH/CRLIST/SCOORD run, so a rebuild cannot obtain it by reading the code.",
- "registered": "2026-11-30T12:43:00Z"
+ "registered": "2026-11-30T12:41:00Z"
 }

@@ -41,5 +41,5 @@
   "data_licence": "Netlib CALGO archive, ACM/TOMS redistribution terms; the rerun should record the licence it finds."
  },
  "why": "The shipped driver computes a rational Gauss rule from modified moments and prints the resulting integral next to the authors' reference output; the claimed early-iteration value differs from the hard-coded exact answer, so a rebuild has to run DABMOD and DGQRAT to produce it.",
- "registered": "2026-11-30T12:51:00Z"
+ "registered": "2026-11-30T12:43:00Z"
 }

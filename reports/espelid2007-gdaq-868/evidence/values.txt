@@ -1,0 +1,2 @@
+VALUE da3glob q_estimate(3) (shipped Matlab/Drivers/simple_test.m) 0.0134924856494894
+reference_q=0.01349248564949 pass1=0.013492485649489407 pass2=0.013492485649489407 tol=1e-12

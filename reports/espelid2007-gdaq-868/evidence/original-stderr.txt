@@ -1,0 +1,3 @@
+error: syntax error near line 488, column 0 in file /work/tree/868/Matlab/Src/da3glob.m
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit

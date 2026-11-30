@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-135 papers attempted.
+136 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 34 |
-| B | authors' code with build fixes | 77 |
+| B | authors' code with build fixes | 78 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 122, other 4, statistics 6
-By stack: C/C++ 20, Fortran 101, Java 1, MATLAB/Octave 7, R 5, other 1
-By decade: 0 1, 1960 4, 1970 19, 1980 11, 1990 43, 2000 36, 2010 21
+By field: astronomy 1, biology 1, ecology 1, numerics 123, other 4, statistics 6
+By stack: C/C++ 20, Fortran 101, Java 1, MATLAB/Octave 8, R 5, other 1
+By decade: 0 1, 1960 4, 1970 19, 1980 11, 1990 43, 2000 37, 2010 21
 
-Data as of 2026-11-30T15:27:09Z (the newest replay or funnel entry).
+Data as of 2026-11-30T15:35:29Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-135 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+136 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **626 candidates considered from 4 of 4 frames: 135 attempted (22%), 0 unreachable, 491 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 88 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 37 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 89 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 37 (ran as documented).
 
 ## Results
 
@@ -169,6 +169,7 @@ Authors' original artifact, among all attempted papers: failed 88 (did not run),
 | [drezner1993-dmv-725](reports/drezner1993-dmv-725/result.md) | numerics · 1993 · Fortran | The shipped no-input driver in 725.f prints CALCULATED 0.72437 for case 1 (M=2, K=0, H=(1,1), R=((1,0.25),(0.25,1)), EPS=1.D-5, CUT=15). Its DATA RESULT(1)=.72437 is the authors' TRUE value for that case; only the DMV Cholesky/inverse and progressive Gaussian quadrature can produce the calculated number. Registered tolerance 1e-5 absolute. Shipped reference output, not a number printed in the paper. (dmv_bivariate_prob_case1) [shipped reference output] | 0.72437 ± 1e-05 | 0.72437 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [erricolo2013-mathieu-934](reports/erricolo2013-mathieu-934/result.md) | numerics · 2013 · Fortran | First block of the shipped F90/Drivers/RES: Mathieu angular function of even parity, n=1, q=(-0.9,0.9), x=1.0, is (0.3779270959195549,0.1091782782532712). Registered artifact-reference claim, abs tol 1e-10. (angular_re) [shipped reference output] | 0.377927 ± 1e-10 | 0.377927 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [erricolo2013-mathieu-934](reports/erricolo2013-mathieu-934/result.md) | numerics · 2013 · Fortran | First block of the shipped F90/Drivers/RES: Mathieu angular function of even parity, n=1, q=(-0.9,0.9), x=1.0, is (0.3779270959195549,0.1091782782532712). Registered artifact-reference claim, abs tol 1e-10. (angular_im) [shipped reference output] | 0.109178 ± 1e-10 | 0.109178 | -1.38778e-17 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
+| [espelid2007-gdaq-868](reports/espelid2007-gdaq-868/result.md) | numerics · 2007 · MATLAB/Octave | The printed q vector in Matlab/Drivers/simple_test.m of Netlib 868.zip has third entry 0.01349248564949, the da3glob(@simple_example,[0,1],1e-12,0,1) result. The shipped nfun for that call is 337. The claim is that q, not the exact integral, quadl's result or the trace. Absolute tolerance 1e-12, fixed by the scout at 2026-11-27T19:04:40Z before any run. (da3glob q_estimate(3) (shipped Matlab/Drivers/simple_test.m)) [shipped reference output] | 0.0134925 ± 1e-12 | 0.0134925 | -6.00214e-16 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [fairweather1969-romint-351](reports/fairweather1969-romint-351/result.md) | numerics · 1969 · Fortran | ROMINT (Romberg, EPS=1e-6, MAXE=5) on exp(-x^2) over [0, 4.3]: VAL and N in the TEST02 last row of the shipped res (VAL 0.886227, N 65). Paper value from the shipped reference (artifact-reference), VAL tol_abs 1e-5, N exact. (VAL) [shipped reference output] | 0.886227 ± 1e-05 | 0.886227 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fairweather1969-romint-351](reports/fairweather1969-romint-351/result.md) | numerics · 1969 · Fortran | ROMINT (Romberg, EPS=1e-6, MAXE=5) on exp(-x^2) over [0, 4.3]: VAL and N in the TEST02 last row of the shipped res (VAL 0.886227, N 65). Paper value from the shipped reference (artifact-reference), VAL tol_abs 1e-5, N exact. (N) [shipped reference output] | 65 ± 0 | 65 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fay2010-interval-npmle-example1](reports/fay2010-interval-npmle-example1/result.md) | statistics · 2010 · R | summary(icfit(L, R), digits = 12): NPMLE probability of (2,3] for example1, JSS p. 29 (P((2,3])) | 0.285714 ± 1e-06 | 0.285714 | -2.85716e-13 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |

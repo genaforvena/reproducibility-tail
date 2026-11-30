@@ -1,0 +1,45 @@
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:75:72:
+
+   75 |       IF ( WT - PI256 + ROC ) 100, 100, 101
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:102:72:
+
+  102 |       IF ( WHI - PI256 - ROC ) 110, 110, 111
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:103:72:
+
+  103 | 110   IF ( WHI - PI256 + ROC ) 200, 200, 201
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:104:72:
+
+  104 | 111   IF ( WHI - PI2   - ROC ) 220, 220, 230
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:140:72:
+
+  140 |       IF ( WHI - PI2 + ROC ) 300, 300, 400
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:155:72:
+
+  155 | 300   IF ( HI - HL ) 301, 301, 400
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:156:72:
+
+  156 | 301   IF ( ABS ( ERR ) - EPS * HI / B ) 500, 500, 400
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:159:72:
+
+  159 | 400   IF ( N - 30 ) 401, 600, 600
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+/work/pass2/unpacked/Fortran/Sp/Src/src.f:175:72:
+
+  175 |       IF ( N ) 700, 700, 105
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)

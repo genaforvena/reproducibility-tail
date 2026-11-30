@@ -1,0 +1,85 @@
+{
+  "paper": {
+    "short": "linz1972-fourier-cosine-integral-427",
+    "title": "Algorithm 427: Fourier cosine integral [D1]",
+    "year": 1972,
+    "doi": "10.1145/355602.361318"
+  },
+  "field": "numerics (Fourier cosine integral by adaptive Filon/Simpson quadrature)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "In the authors' shipped Fortran/Sp/Drivers/res member of Netlib 427.gz, TEST01 (f(x)=1/(X*X+1), effect of the upper limit T) first data row prints W=1, T=5, VALUE=0.571638 under FORMAT 4(2x,g14.6). The VALUE column is computed by the authors' FRCOS adaptive quadrature from literal constants in driver.f (ET=1e-4, HL=1); the neighbouring EXACT column 0.577864 is a closed-form integral and is not the claim. Absolute tolerance 5e-5, fixed by the scout before any run.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/linz1972-fourier-cosine-integral-427/evidence/reference/res.txt",
+      "sha256": "6a234cb699e95b7fa65222417b014d7032ca4ad715b0265a2d3a6c9ecf76e16b",
+      "archive": "www.netlib.org/toms/427.gz, sha256 a8f57b8577622d980335a9537488bd3b4f4c3de1697c28f448a55c711e03d7e4; res is a member of the gunzipped shell archive (sha256 bbf9151c099a43fa8489c3421666d5562502f159bec2cb921e1ca57c41068bcc)"
+    },
+    "values": [
+      {
+        "name": "TEST01 W=1 T=5 VALUE (shipped res)",
+        "paper": 0.571638,
+        "tol_abs": 5e-05,
+        "ours": 0.571638
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched www.netlib.org/toms/427.gz inside the sandbox with --fetch and checked the registered sha256 a8f57b85...7e4; gunzipped to a 12589-byte shell archive with sha256 bbf9151c...bcc. The archive was never executed: impl/shar_unpack.py interprets only its cd and cat-heredoc lines and copies the four heredoc bodies verbatim. The unpacked res, driver.f and src.f hashes matched the scout's reference and the two source hashes recorded in the recipe. G1: the authors' unchanged Fortran/Sp/Drivers/driver.f and Fortran/Sp/Src/src.f built with conda-forge gfortran 16.2.0 at -O2 (build_exit=0; only Fortran-2018 deleted-feature warnings) and ran under a 120 s timeout (run_exit=0). Their driver prints to stdout, as their Makefile's Res target does; that output is byte-identical (758 B, sha256 6a234cb6...16b, empty diff) to the shipped res. A second pass unpacked the same archive bytes afresh and built at -O0; its output is also byte-identical to the reference and to pass 1 (all three diff files empty). Both passes print TEST01 W=1 T=5 VALUE = 0.571638, difference 0 against the registered paper value and tolerance 5e-5. The first recipe attempt failed before printing a value because the row parser tried to float() the TEST01 header words; the log is kept in evidence/recipe-failed-2026-11-30T1453Z.log and the parser was fixed to skip non-numeric rows. The scout's queue note says 3136 gzip bytes; the fetched bytes hash-check and are 4196 bytes, a note-size discrepancy only.",
+  "queue_commit": "b0b9423e9c643ea314ca00690222434b6e2bdeb1",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own driver.f and Src/src.f built and ran as documented inside the sandbox with no patches: gfortran -O2 -o /work/driver-as-is <unpacked>/Fortran/Sp/Drivers/driver.f <unpacked>/Fortran/Sp/Src/src.f, then /work/driver-as-is with a 120 s timeout. build_exit=0, run_exit=0; the printed output equals the shipped res byte for byte. The only new file is the parser that unpacks the shell archive without executing it.",
+    "log": "reports/linz1972-fourier-cosine-integral-427/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: both the -O2 and the -O0 pass produced a 758-byte stdout stream with sha256 6a234cb699e95b7fa65222417b014d7032ca4ad715b0265a2d3a6c9ecf76e16b, byte-identical to the shipped Fortran/Sp/Drivers/res, and printed TEST01 W=1 T=5 VALUE = 0.571638; all three diff files are empty."
+  },
+  "recipe": "reports/linz1972-fourier-cosine-integral-427/recipe.sh",
+  "evidence": [
+    "reports/linz1972-fourier-cosine-integral-427/evidence/gfortran-version.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/checked-sha.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/unpack.log",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/reference/res.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/original-attempt.log",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/build1-stderr.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/pass1-output.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/pass1-stderr.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/pass2-run.log",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/pass2-unpack.log",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/build2-stderr.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/pass2-output.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/pass2-stderr.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/diff-pass1-vs-reference.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/diff-pass2-vs-reference.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/diff-pass1-vs-pass2.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/values.txt",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/recipe-failed-2026-11-30T1453Z.log",
+    "reports/linz1972-fourier-cosine-integral-427/evidence/recipe-run.log",
+    "reports/linz1972-fourier-cosine-integral-427/impl/shar_unpack.py",
+    "reports/linz1972-fourier-cosine-integral-427/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T14:53:37Z",
+      "kind": "clean",
+      "values": {
+        "TEST01 W=1 T=5 VALUE (shipped res)": 0.571638
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/linz1972-fourier-cosine-integral-427/evidence/replay-2026-11-30T145337Z.log",
+      "seconds": 59
+    }
+  ]
+}

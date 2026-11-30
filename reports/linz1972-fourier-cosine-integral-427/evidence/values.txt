@@ -1,0 +1,1 @@
+VALUE TEST01 W=1 T=5 VALUE (shipped res) 0.571638

@@ -1,0 +1,111 @@
+{
+  "paper": {
+    "short": "renka1997-stripack-772",
+    "title": "Algorithm 772: STRIPACK: Delaunay Triangulation and Voronoi Diagram on the Surface of a Sphere",
+    "authors": [
+      "Robert J. Renka"
+    ],
+    "year": 1997,
+    "venue": "ACM Transactions on Mathematical Software 23(3), pp. 416-441 (Sep 1997), per the frame item; the article itself was not fetched",
+    "doi": null
+  },
+  "field": "numerics (Delaunay triangulation and Voronoi diagram on the sphere)",
+  "field_class": "numerics",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The latitude printed in the shipped Fortran77/Drivers/Sp/res for the Voronoi region of node 1, triangle 8: 73.826469. STRITEST hard-codes nine nodes, calls TRMESH, CRLIST and SCOORD, and prints the circumcenter latitude with format 5X,I5,2F15.6,F15.6; the value exists only after the triangulation and spherical conversion, not in the input.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "voronoi_lat_tri8_9nodes",
+        "paper": 73.826469,
+        "tol_abs": 0.001,
+        "ours": 73.826462
+      }
+    ],
+    "reference": {
+      "file": "reports/renka1997-stripack-772/evidence/shipped-res.txt",
+      "sha256": "f6c4679e65216d08b728ae6fda201345b822da3034fb83855da258d4618899d8",
+      "archive": "www.netlib.org/toms/772.gz sha256 a4b762a45aa02de47291d7ba1c1290ce3ff46fd1b9c33b1b44f85a2a5f6fa918 (member Fortran77/Drivers/Sp/res, copied by the recipe)"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "G1 first: the authors' unmodified driver.f and src.f compile but do not link; the driver calls I1MACH(1) and I1MACH(2) for its I/O units and 772.gz does not ship that routine (evidence/original-attempt-link.log, two undefined references to i1mach_, link_exit=1). Per the method the Fortran toolchain was installed during the fetch step before any patch: conda-forge gfortran 16.2.0 under /work/env. impl/i1mach.f supplies the PORT/SLATEC unit-number function from its documented specification (units 1=5, 2=6), written before any run and not tuned to the output; it lives outside the authors' tree and is linked in. The unmodified sources and this stub then build with -O2 and the unmodified STRITEST driver, on its hard-coded nine nodes, prints triangle 8 latitude 73.826462 against the shipped 73.826469: difference 7e-06 at the registered tolerance 1e-3. The shipped res file sha256 matches the registered value; no claim, tolerance or author source was changed. Three source manifests (pre/mid/post) compare the two author source files and are byte-identical, so the patch is build-only and G2 needs no paper check.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' documented Fortran link fails because the required PORT/SLATEC unit-number routine I1MACH is absent from 772.gz; the driver calls I1MACH(1) and I1MACH(2). Log kept before any patch was applied.",
+    "log": "reports/renka1997-stripack-772/evidence/original-attempt-link.log"
+  },
+  "second_pass": null,
+  "queue_commit": "6353f7d93d04b7e7682ea3e32ecc7742b7e606b3",
+  "recipe": "reports/renka1997-stripack-772/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: the produced res has the same nine Voronoi rows and the same 'No errors encountered' ending as the shipped res; latitude differs only in the last printed digits (7e-06 vs tol 1e-3)"
+  },
+  "environment": {
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "flags": "-O2",
+    "sandbox": "tools/sandbox.sh",
+    "archive": "www.netlib.org/toms/772.gz, sha256 a4b762a45aa02de47291d7ba1c1290ce3ff46fd1b9c33b1b44f85a2a5f6fa918",
+    "licence": "Netlib CALGO archive; ACM TOMS redistribution terms, as recorded in the queue entry"
+  },
+  "evidence": {
+    "run_output": "reports/renka1997-stripack-772/evidence/run-pass1-res.txt",
+    "run_log": "reports/renka1997-stripack-772/evidence/run-pass1.log",
+    "build_log": "reports/renka1997-stripack-772/evidence/recipe-run.log",
+    "original_attempt_log": "reports/renka1997-stripack-772/evidence/original-attempt-link.log",
+    "archive_check": "reports/renka1997-stripack-772/evidence/archive-sha256-check.txt",
+    "shipped_reference": "reports/renka1997-stripack-772/evidence/shipped-res.txt",
+    "res_sha256": "reports/renka1997-stripack-772/evidence/res-sha256.txt",
+    "unpack_log": "reports/renka1997-stripack-772/evidence/unpack.log",
+    "stub_source": "reports/renka1997-stripack-772/impl/i1mach.f"
+  },
+  "replayed": [
+    {
+      "utc": "2026-11-30T13:02:33Z",
+      "kind": "clean",
+      "values": {
+        "voronoi_lat_tri8_9nodes": 73.826462
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/renka1997-stripack-772/evidence/replay-2026-11-30T130233Z.log",
+      "seconds": 66
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "a4b762a45aa02de47291d7ba1c1290ce3ff46fd1b9c33b1b44f85a2a5f6fa918",
+    "compared": 2,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 -c /work/impl/i1mach.f -o /work/build/i1mach.o",
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 -c /work/tree/Fortran77/Src/Sp/src.f -o /work/build/src.o",
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 -c /work/tree/Fortran77/Drivers/Sp/driver.f -o /work/build/driver.o",
+      "export PATH=/work/env/bin:$PATH; gfortran -O2 /work/build/driver.o /work/build/src.o /work/build/i1mach.o -o /work/build/stritest"
+    ],
+    "manifests": {
+      "pre": "reports/renka1997-stripack-772/evidence/manifest.pre",
+      "mid": "reports/renka1997-stripack-772/evidence/manifest.mid",
+      "post": "reports/renka1997-stripack-772/evidence/manifest.post"
+    }
+  }
+}

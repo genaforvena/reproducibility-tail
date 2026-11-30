@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 751: TRIPACK",
+    "authors": ["R. J. Renka"],
+    "year": 1996,
+    "venue": "ACM Transactions on Mathematical Software 22,1 (Mar 1996) 1-8",
+    "doi": "10.1145/225545.225546",
+    "url": "https://www.netlib.org/toms/751.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/751.gz",
+    "commit": "Netlib CALGO 751.gz shell archive: RES, RES.eps, driver.f (TRITEST Fortran 77 test driver), src.f (TRIPACK sources)",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/751.gz (52693 bytes gzip, sha256 d0ffe23c752698fc288affdba3efd2e4745661d4dee3fbdf277f2c04b33e436c; fetch with curl -L, the www URL 301s to netlib.org); gunzips to a 213292-byte shell archive (sha256 3afdebc1ce3b1a903824156a2eb9cd2a04ff5f242f028bffb6a28bfc8bc67da3). Its shipped RES member is 3742 bytes (sha256 3e46d7d94355dd54828e6ce31d32317cc3293bbda738fc9d05ed8cb90367c381). No compilation or run by scout.",
+    "archive_sha256": "d0ffe23c752698fc288affdba3efd2e4745661d4dee3fbdf277f2c04b33e436c",
+    "note": "driver.f hard-codes N=12, NCC=1, LCC(1)=9 and the 12 node coordinates, calls TRMESH and TRMTST, and writes the checked value to RES with FORMAT 410 (5X,'Maximum triangle aspect ratio = ',E10.3). The aspect ratio comes from CIRCUM via AR = 2*|SA| / ((|e1|+|e2|+|e3|)*CR), maximized by TRMTST over the Delaunay triangles before ADDCST is called. No RNG, clock or host constants in that path."
+  },
+  "field": "numerics (constrained two-dimensional Delaunay triangulation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped RES, line 5: '     Maximum triangle aspect ratio =  0.480E+00', immediately after the TRIPACK Test: N = 12 heading and before the adjacency sets. driver.f line 381 writes it with WRITE (LOUT,410) ARMAX after TRMESH and TRMTST on the hard-coded 12-node test set.",
+    "reference": {
+      "file": "RES member of www.netlib.org/toms/751.gz (3742 bytes)",
+      "sha256": "3e46d7d94355dd54828e6ce31d32317cc3293bbda738fc9d05ed8cb90367c381",
+      "archive": "www.netlib.org/toms/751.gz, sha256 d0ffe23c752698fc288affdba3efd2e4745661d4dee3fbdf277f2c04b33e436c"
+    },
+    "paper_value": "0.480E+00 (authors' shipped RES; the ACM article body was not read)",
+    "metric": "Maximum aspect ratio of a triangle in the unconstrained Delaunay triangulation of the 12 hard-coded test nodes: radius of the inscribed circle divided by the circumradius (0 for a null triangle, 0.5 for equilateral), computed by CIRCUM and maximized by TRMTST.",
+    "determinism": "deterministic: the driver's 12 nodes, constraint curve and tolerance TOL=1.E-2 are literal constants; the aspect-ratio path uses only arithmetic and SQRT, with no random number, clock or machine-dependent constant.",
+    "values": [
+      {
+        "name": "Maximum triangle aspect ratio (shipped RES, TRITEST N=12)",
+        "paper": 0.48,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.0005,
+      "basis": "Fixed before any run at 2026-11-30T15:07:40Z. The shipped RES prints three decimals in E10.3, so 5e-4 is half a unit in the last printed digit: it absorbs formatting rounding and ordinary single-precision variation without masking a different triangulation or a wrong aspect-ratio formula. G0 holds: the value is the maximum over the Delaunay triangles the method constructs, not an input echo and not a closed form derivable from the 12 coordinates by inspection. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes on one CPU: extract the small shar, compile driver.f with src.f, run TRITEST on the built-in 12-node data and read the 'Maximum triangle aspect ratio' line from the produced RES. No external input set.",
+    "data_size": "52693-byte gzip archive; the shipped RES is 3742 bytes; all inputs are literal constants in driver.f.",
+    "data_licence": "Netlib CALGO archive, ACM redistribution terms; rerun should record the licence it finds."
+  },
+  "why": "A 1996 Fortran TRIPACK package ships a driver, its exact 12-node input and the printed aspect ratio computed from its own Delaunay triangulation: a deterministic old-Fortran numeric value that tests real code rather than a hand-derived constant.",
+  "registered": "2026-11-30T15:07:40Z"
+}

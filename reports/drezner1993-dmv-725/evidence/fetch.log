@@ -1,0 +1,5 @@
+/work/725.gz: OK
+19591 /work/725.f
+24aa4cdae69ab16ad5b196e623f7b839eb1a2049cd698e2f75c71ca436bba2f4  /work/725.f
+bash: line 1: gfortran: command not found
+GFORTRAN_MISSING

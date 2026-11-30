@@ -1,0 +1,89 @@
+{
+  "paper": {
+    "short": "drezner1993-dmv-725",
+    "title": "Algorithm 725: A Program for the Evaluation of the Bivariate Normal Distribution and Related Functions at Eigenvalues",
+    "authors": [
+      "Zvi Drezner"
+    ],
+    "year": 1993,
+    "venue": "ACM Transactions on Mathematical Software 19(4), December 1993, p. 546, per the frame item and archive header; the article itself was not fetched",
+    "doi": null
+  },
+  "field": "numerics (multivariate normal probabilities, Gaussian quadrature)",
+  "field_class": "numerics",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The shipped no-input driver in 725.f prints CALCULATED 0.72437 for case 1 (M=2, K=0, H=(1,1), R=((1,0.25),(0.25,1)), EPS=1.D-5, CUT=15). Its DATA RESULT(1)=.72437 is the authors' TRUE value for that case; only the DMV Cholesky/inverse and progressive Gaussian quadrature can produce the calculated number. Registered tolerance 1e-5 absolute. Shipped reference output, not a number printed in the paper.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "dmv_bivariate_prob_case1",
+        "paper": 0.72437,
+        "tol_abs": 1e-05,
+        "ours": 0.72437
+      }
+    ],
+    "reference": {
+      "file": "reports/drezner1993-dmv-725/evidence/shipped-725.f",
+      "sha256": "24aa4cdae69ab16ad5b196e623f7b839eb1a2049cd698e2f75c71ca436bba2f4",
+      "archive": "www.netlib.org/toms/725.gz, sha256 c51be5c304d6a5894fb34dd7ce360816eff7e0250112bdae900d67f9b3d563b3 (whole decompressed 725.f, including the DATA RESULT TRUE column at lines 11-13, copied by the recipe)"
+    }
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "G1 first: conda-forge gfortran 16.2.0 was installed in /work/env during the sandbox fetch step (the host has no gfortran), the registered 725.gz hash was checked, and its one self-contained Fortran source was gunzipped. The unmodified 725.f compiled at -O2 with only Fortran-2018 deleted-feature warnings (build_exit=0) and its no-input driver ran to completion (run_exit=0, empty stderr). The first case printed CALCULATED 0.72437 against shipped TRUE 0.72437, DIFF -9.24D-07; all twelve printed CALCULATED values match their shipped TRUE values to five decimals. No author file, claim or tolerance was edited; no patch, stub or reimplementation was needed.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own single-source program built and ran as shipped in the sandbox; the claimed first-case probability matched the shipped TRUE value within the registered tolerance. All compiler diagnostics were warnings about old shared-DO labels, not build failures.",
+    "log": "reports/drezner1993-dmv-725/evidence/original-attempt-run.log"
+  },
+  "second_pass": null,
+  "queue_commit": "5318fd758e2dd99bf1da60b6ffc246da5137ee49",
+  "recipe": "reports/drezner1993-dmv-725/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: all twelve CALCULATED values equal their shipped TRUE values at the printed five decimals; the claimed case-1 DIFF is -9.24D-07 (true value about 0.724369076), far inside the 1e-5 tolerance. The other shipped TRUE values (0.74520, 0.95618, ...) differ from 0.72437, so the value is not an echo of the input or a constant."
+  },
+  "environment": {
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "flags": "-O2",
+    "sandbox": "tools/sandbox.sh",
+    "archive": "www.netlib.org/toms/725.gz, sha256 c51be5c304d6a5894fb34dd7ce360816eff7e0250112bdae900d67f9b3d563b3",
+    "decompressed_source": "725.f, 19591 bytes, sha256 24aa4cdae69ab16ad5b196e623f7b839eb1a2049cd698e2f75c71ca436bba2f4",
+    "licence": "Netlib CALGO archive; ACM TOMS redistribution terms, as recorded in the queue entry"
+  },
+  "evidence": {
+    "fetch_log": "reports/drezner1993-dmv-725/evidence/fetch.log",
+    "compiler_install_log": "reports/drezner1993-dmv-725/evidence/compiler-install.log",
+    "archive_check": "reports/drezner1993-dmv-725/evidence/archive-sha256-check.txt",
+    "shipped_reference": "reports/drezner1993-dmv-725/evidence/shipped-725.f",
+    "shipped_reference_sha256": "reports/drezner1993-dmv-725/evidence/shipped-source-sha256.txt",
+    "original_attempt_build_log": "reports/drezner1993-dmv-725/evidence/original-attempt-build.log",
+    "original_attempt_run_log": "reports/drezner1993-dmv-725/evidence/original-attempt-run.log",
+    "run_output": "reports/drezner1993-dmv-725/evidence/run-pass1-stdout.txt",
+    "recipe_log": "reports/drezner1993-dmv-725/evidence/recipe-run.log",
+    "recipe_build_log": "reports/drezner1993-dmv-725/evidence/recipe-build.log",
+    "recipe_run_log": "reports/drezner1993-dmv-725/evidence/recipe-run-output.log",
+    "stdout_sha256": "reports/drezner1993-dmv-725/evidence/stdout-sha256.txt"
+  },
+  "replayed": [
+    {
+      "utc": "2026-11-30T13:38:36Z",
+      "kind": "clean",
+      "values": {
+        "dmv_bivariate_prob_case1": 0.72437
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/drezner1993-dmv-725/evidence/replay-2026-11-30T133836Z.log",
+      "seconds": 70
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+/work/725.f:24:72:
+
+   24 |       DO 200 IH=1,2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 200 at (1)
+/work/725.f:25:72:
+
+   25 |       DO 200 IR=1,2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 200 at (1)
+/work/725.f:168:72:
+
+  168 |       DO 40 J=1,L
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 40 at (1)
+/work/725.f:251:72:
+
+  251 |       DO 20 J=1,M
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/725.f:252:72:
+
+  252 |  20   R1(I,J)=R(I,J)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+/work/725.f:267:72:
+
+  267 |       DO 30 J=I,M
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 30 at (1)
+/work/725.f:268:72:
+
+  268 |  30   R1(J,I)=R1(I,J)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+/work/725.f:274:72:
+
+  274 |  40   LIST(I)=1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+/work/725.f:277:72:
+
+  277 |       DO 50 J=1,M
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 50 at (1)
+/work/725.f:278:72:
+
+  278 |  50   R1(I,J)=R1(I,J)*H1(I)*H1(J)*0.5D0
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 50 at (1)
+/work/725.f:284:72:
+
+  284 |  70   Y(I)=X(L,K)-H2(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 70 at (1)
+/work/725.f:286:72:
+
+  286 |       DO 80 J=1,M
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 80 at (1)
+/work/725.f:287:72:
+
+  287 |  80   SUM=SUM-Y(I)*Y(J)*R1(I,J)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+/work/725.f:291:72:
+
+  291 |  90   SUM=SUM*COEF(LIST(I),K)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 90 at (1)

@@ -1,0 +1,22 @@
+== fetch: 725.gz (sha256 checked), unpack, gfortran 16 in /work/env if missing
+/work/725.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== G1 original attempt: authors' unmodified self-contained source
+build_exit=0
+run_exit=0
+   M    CALCULATED     TRUE       DIFF.    IER
+   2     0.72437     0.72437   -9.24D-07    5
+   2     0.74520     0.74520    3.62D-06    5
+   2     0.95618     0.95618    1.64D-06    6
+   2     0.95855     0.95855    2.74D-06    6
+   3     0.63439     0.63439    3.17D-06    5
+   3     0.67778     0.67778   -3.81D-07    5
+   3     0.93656     0.93656   -2.42D-06    6
+   3     0.94253     0.94253    3.53D-06    6
+   4     0.56299     0.56299    2.72D-06    5
+   4     0.62670     0.62670   -1.04D-06    5
+   4     0.91819     0.91819    3.20D-07    6
+   4     0.92845     0.92845    6.81D-07    6
+== compare with the shipped reference (DATA RESULT(1) = .72437)
+first case CALCULATED 0.72437, shipped TRUE 0.72437, registered tol 1e-5 absolute
+VALUE dmv_bivariate_prob_case1 0.72437

@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-125 papers attempted.
+126 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 26 |
+| A | authors' code, run clean | 27 |
 | B | authors' code with build fixes | 75 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 112, other 4, statistics 6
-By stack: C/C++ 18, Fortran 93, Java 1, MATLAB/Octave 7, R 5, other 1
-By decade: 0 1, 1960 4, 1970 16, 1980 11, 1990 38, 2000 34, 2010 21
+By field: astronomy 1, biology 1, ecology 1, numerics 113, other 4, statistics 6
+By stack: C/C++ 18, Fortran 94, Java 1, MATLAB/Octave 7, R 5, other 1
+By decade: 0 1, 1960 4, 1970 16, 1980 11, 1990 39, 2000 34, 2010 21
 
-Data as of 2026-11-30T13:33:23Z (the newest replay or funnel entry).
+Data as of 2026-11-30T13:38:36Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-125 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+126 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **595 candidates considered from 4 of 4 frames: 124 attempted (21%), 0 unreachable, 471 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 86 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 29 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 86 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 30 (ran as documented).
 
 ## Results
 
@@ -161,6 +161,7 @@ Authors' original artifact, among all attempted papers: failed 86 (did not run),
 | [donnelly1973-bivnor-462](reports/donnelly1973-bivnor-462/result.md) | numerics · 1973 · Fortran | BIVNOR(h=0.8, k=-1.5, r=-0.9), the standard bivariate normal CDF, as the shipped reference output (archive file Fortran/Dp/Drivers/res) prints it in its first row: 0.147355, printed with g14.6 (six significant digits). (BIVNOR(0.8, -1.5, -0.9)) [shipped reference output] | 0.147355 ± 5e-07 | 0.147355 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [dorrer1968-fdist-322](reports/dorrer1968-fdist-322/result.md) | numerics · 1968 · Fortran | Shipped test driver (PROGRAM tstprob, 322.txt lines 190-192 and 210): the upper-tail probability p = 1 - PROB(nf1, nf2, f) for two F-ratios in the 0.05 block of the DATA tables, F=161.45 with (1,1) df (entry 51) and F=2.9782 with (10,10) df (entry 63), against the printed expected 0.05. tol_abs 5e-4, fixed in the queue entry. Artifact-reference claim: the shipped expected values, not a value read from the CACM article. (p for F=161.45 with (1,1) df) | 0.05 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
 | [dorrer1968-fdist-322](reports/dorrer1968-fdist-322/result.md) | numerics · 1968 · Fortran | Shipped test driver (PROGRAM tstprob, 322.txt lines 190-192 and 210): the upper-tail probability p = 1 - PROB(nf1, nf2, f) for two F-ratios in the 0.05 block of the DATA tables, F=161.45 with (1,1) df (entry 51) and F=2.9782 with (10,10) df (entry 63), against the printed expected 0.05. tol_abs 5e-4, fixed in the queue entry. Artifact-reference claim: the shipped expected values, not a value read from the CACM article. (p for F=2.9782 with (10,10) df) | 0.05 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
+| [drezner1993-dmv-725](reports/drezner1993-dmv-725/result.md) | numerics · 1993 · Fortran | The shipped no-input driver in 725.f prints CALCULATED 0.72437 for case 1 (M=2, K=0, H=(1,1), R=((1,0.25),(0.25,1)), EPS=1.D-5, CUT=15). Its DATA RESULT(1)=.72437 is the authors' TRUE value for that case; only the DMV Cholesky/inverse and progressive Gaussian quadrature can produce the calculated number. Registered tolerance 1e-5 absolute. Shipped reference output, not a number printed in the paper. (dmv_bivariate_prob_case1) [shipped reference output] | 0.72437 ± 1e-05 | 0.72437 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [erricolo2013-mathieu-934](reports/erricolo2013-mathieu-934/result.md) | numerics · 2013 · Fortran | First block of the shipped F90/Drivers/RES: Mathieu angular function of even parity, n=1, q=(-0.9,0.9), x=1.0, is (0.3779270959195549,0.1091782782532712). Registered artifact-reference claim, abs tol 1e-10. (angular_re) [shipped reference output] | 0.377927 ± 1e-10 | 0.377927 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [erricolo2013-mathieu-934](reports/erricolo2013-mathieu-934/result.md) | numerics · 2013 · Fortran | First block of the shipped F90/Drivers/RES: Mathieu angular function of even parity, n=1, q=(-0.9,0.9), x=1.0, is (0.3779270959195549,0.1091782782532712). Registered artifact-reference claim, abs tol 1e-10. (angular_im) [shipped reference output] | 0.109178 ± 1e-10 | 0.109178 | -1.38778e-17 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [fairweather1969-romint-351](reports/fairweather1969-romint-351/result.md) | numerics · 1969 · Fortran | ROMINT (Romberg, EPS=1e-6, MAXE=5) on exp(-x^2) over [0, 4.3]: VAL and N in the TEST02 last row of the shipped res (VAL 0.886227, N 65). Paper value from the shipped reference (artifact-reference), VAL tol_abs 1e-5, N exact. (VAL) [shipped reference output] | 0.886227 ± 1e-05 | 0.886227 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |

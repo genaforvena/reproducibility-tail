@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 436: Product Type Trapezoidal Integration",
+    "authors": ["W. R. Boland"],
+    "year": 1972,
+    "venue": "Communications of the ACM 15,12 (December 1972) p. 1070, per the frame item; the article itself was not fetched",
+    "doi": null,
+    "url": "https://www.netlib.org/toms/436.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/436.gz",
+    "commit": "Netlib CALGO 436.gz shell archive: Makefile, driver.f, res, src.f",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/436.gz (2166 bytes gzip, sha256 1cfe373ad36d7d0accdf885be9ff8fbcbe4483eec4fedf61fa5262a6b3898bdb); gunzips to a 7680-byte shell archive (sha256 ffe0384563098fb9752913ba647f1d103fdfac378eeddb9c344e4d724568f9da). Members: Makefile (380 B, sha256 195c3ecd34503798d460d990c195db61234578fcf2044dab97945beb4a634c37), driver.f (3922 B, sha256 53d77f5a13da30c2ace8d6e191d8028716f532028b94b7b917fc509c13f329c5), res (890 B, sha256 2a9e1a5f0896bbf103b0a47575bb2cf975950b96b86ee096e3ef1784f94a9794), src.f (980 B, sha256 8b234af925daff5740a0a5bb5380a153db80fe5955ec0398170061ef02f081f6). No compilation or run by scout.",
+    "archive_sha256": "1cfe373ad36d7d0accdf885be9ff8fbcbe4483eec4fedf61fa5262a6b3898bdb",
+    "note": "Do not execute the shell archive: extract its four members. Makefile builds driver from driver.f and src.f and targets Res by running ./driver >Res; diffres compares Res with the shipped res. The scalar functions and both test cases are defined in driver.f, so no external data or input file is needed."
+  },
+  "field": "numerics (product-type trapezoidal quadrature)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped res member, the TEST01 table headed 'N    VINT' has the row '      10     2.65114    '. driver.f's TEST01 calls PTRAP(a=-4.0D+00, b=4.0D+00, n=10, fn00=1, gn00=1/(1+x*x), vint) and writes it with FORMAT (2x,i6,2x,g14.6); the shipped row is the value returned by the quadrature rule, not the separately printed closed-form Exact: 2.65164.",
+    "reference": {
+      "file": "res member inside www.netlib.org/toms/436.gz (890 bytes)",
+      "sha256": "2a9e1a5f0896bbf103b0a47575bb2cf975950b96b86ee096e3ef1784f94a9794",
+      "archive": "www.netlib.org/toms/436.gz, sha256 1cfe373ad36d7d0accdf885be9ff8fbcbe4483eec4fedf61fa5262a6b3898bdb"
+    },
+    "paper_value": "2.65114 (TEST01, N=10 VINT in the authors' shipped res; the CACM article was not read)",
+    "metric": "Composite product-type trapezoidal approximation from -4 to 4 of 1/(1+x^2) with N=10 panels, as computed by PTRAP in src.f with weights AM(1,1)=AM(2,2)=2, AM(1,2)=AM(2,1)=1.",
+    "determinism": "deterministic: driver.f fixes a, b and N, uses no RNG, clock, seed, input file or external data, and prints the computed double-precision result at G14.6.",
+    "values": [
+      {
+        "name": "TEST01 N=10 VINT (shipped res)",
+        "paper": 2.65114,
+        "tol_abs": 5e-06
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-06,
+      "basis": "Fixed before any run at 2026-11-30T13:57:29Z. G14.6 prints six significant digits, so the last printed unit at 2.65114 is 1e-5 and half of it is 5e-6; the reference interval is [2.651135, 2.651145]. A wrong panel count, a wrong weight matrix or a broken function evaluation moves the value by far more than that, while ordinary compiler variation in ten double-precision evaluations should stay inside. G0 holds: 2.65114 is the output of PTRAP on fixed data, not an echo of an input, and the adjacent Exact: 2.65164 is deliberately not the claim because it is a closed-form arctangent. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes on one CPU: extract the four members, compile driver.f and src.f with gfortran, run the 10-point driver and compare with res.",
+    "data_size": "2166-byte gzip archive; all inputs are literal constants in driver.f, no external data.",
+    "data_licence": "Netlib CALGO archive, ACM redistribution terms; rerun should record the licence it finds."
+  },
+  "why": "The archive ships a self-contained Fortran driver and the authors' expected output with a deterministic value printed to six significant digits; it adds a 1972 Fortran quadrature entry to a queue already dominated by later libraries.",
+  "registered": "2026-11-30T13:57:29Z"
+}

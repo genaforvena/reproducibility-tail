@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 752: SRFPACK",
+    "authors": ["R. J. Renka"],
+    "year": 1996,
+    "venue": "ACM Transactions on Mathematical Software 22,1 (Mar 1996) 9-17",
+    "doi": "10.1145/225545.225547",
+    "url": "https://www.netlib.org/toms/752.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/752.gz",
+    "commit": "Netlib CALGO 752.gz shell archive: Drivers/Fortran77/Sp/RES, RES.eps, driver.f and Src/Fortran77/Sp/srfpack.f",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/752.gz (61186 bytes gzip, sha256 8498c5eed29ae3b10033d5fd1a998d4c8dc93b88b0068e25249d40b51af08ae0); gunzips to a 262372-byte shell archive. No code run by scout.",
+    "archive_sha256": "8498c5eed29ae3b10033d5fd1a998d4c8dc93b88b0068e25249d40b51af08ae0",
+    "note": "driver.f hard-codes N=12 nodes whose convex hull is the unit square with a 0.3 by 0.3 square constraint region, sets MAXITZ=10, DZMAX=1.E-3, MAXITG=10, DGMAX=1.E-3, TOL=1.E-3 and IMAX=3, fills Z from test function FT at the six non-constraint nodes, runs ZINIT, then three outer iterations of ZGRADG, GRADG and GETSIG, and evaluates INTRC1 on a 13x13 grid, excluding extrapolated points. It writes DMAX with FORMAT 350 (E15.8). SRFPACK calls TRIPACK routines (TRMESH, ADDCST, BNODES), so the rerun must also fetch Netlib 751.gz for the triangulation library."
+  },
+  "field": "numerics (constrained surface interpolation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped RES (Drivers/Fortran77/Sp/RES), the line '     ZGRADG/GETSIG Test:  Maximum interpolation error =  0.51644452E-01', immediately after the INTRC1 extrapolation count and before the tension-factor table. driver.f's WRITE (LOUT,350) DMAX at the end of the ZGRADG/GETSIG test produces it.",
+    "reference": {
+      "file": "Drivers/Fortran77/Sp/RES member of www.netlib.org/toms/752.gz (2178 bytes)",
+      "sha256": "3a7f65e1e22d0596ab9da674c1d3917e48fd4698c5de2d072fe10e9b10f11882",
+      "archive": "www.netlib.org/toms/752.gz, sha256 8498c5eed29ae3b10033d5fd1a998d4c8dc93b88b0068e25249d40b51af08ae0"
+    },
+    "paper_value": "0.51644452E-01 (authors' shipped RES; the ACM article body was not read)",
+    "metric": "Maximum absolute interpolation error over the 13x13 grid: max |FT(PX,PY) - ZZ(I,J)| from INTRC1 after the ZGRADG/GRADG/GETSIG tension-factor iteration on the 12 hard-coded nodes and the square constraint region, ignoring grid points flagged as extrapolations.",
+    "determinism": "deterministic: all nodes, the test function, grid and the iteration limits and tolerances are literal constants in driver.f; the path uses only arithmetic and no RNG, clock or machine constants. The authors' RES notes that the other printed errors are near machine precision, but this final error comes from the nonzero-tension surface and is not a closed form or an input echo.",
+    "values": [
+      {
+        "name": "ZGRADG/GETSIG maximum interpolation error (shipped RES)",
+        "paper": 0.051644452,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.0005,
+      "basis": "Fixed before any run at 2026-11-30T15:25:42Z. The driver's own ZGRADG, GRADG and GETSIG convergence tolerances are all 1.E-3; 5e-4 is half the smallest of those authored tolerances, so it absorbs an iteration-boundary difference from compiler roundoff while still rejecting a wrong surface, tension setting or interpolation routine. A half-unit-in-the-last-printed-digit band (5e-9) would be unjustifiably tight for an iterative quantity. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 15 minutes on one CPU: unpack the shar, compile driver.f with srfpack.f and the TRIPACK sources from Netlib 751.gz, run on the built-in 12-node test set and read the ZGRADG/GETSIG line; no external dataset.",
+    "data_size": "61186-byte gzip archive (262372-byte shar); shipped RES is 2178 bytes; all inputs are literal in driver.f, plus the small 751.gz TRIPACK dependency.",
+    "data_licence": "Netlib CALGO archive, ACM redistribution terms; rerun should record the licence it finds."
+  },
+  "why": "A 1996 Fortran SRFPACK package ships a driver with fixed data and a reference RES containing an interpolation error produced by its own tension-factor iteration: a deterministic old-Fortran value that needs the method, on an already-fetched TRIPACK dependency.",
+  "registered": "2026-11-30T15:25:42Z"
+}

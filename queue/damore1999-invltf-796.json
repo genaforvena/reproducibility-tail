@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 796: A Fortran Software Package for the Numerical Inversion of the Laplace Transform Based on a Fourier Series Method",
+    "authors": ["L. D'Amore", "G. Laccetti", "A. Murli"],
+    "year": 1999,
+    "venue": "ACM Transactions on Mathematical Software 25,3 (Sep 1999) 306-315",
+    "doi": "10.1145/326147.326149",
+    "url": "https://www.netlib.org/toms/796.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/796.gz",
+    "commit": "Netlib CALGO 796.gz shell archive: d1mach.f, database.f, invltf.f, main.f (self-contained test driver) and res (authors' shipped reference output)",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/796.gz (49259 bytes gzip, sha256 1bb8b3c551d121ab7e64236e2ec2f1cb431ce059cfb8ce63887ca1a5668ca61c); gunzips to a 253744-byte shell archive. No code run by scout.",
+    "archive_sha256": "1bb8b3c551d121ab7e64236e2ec2f1cb431ce059cfb8ce63887ca1a5668ca61c",
+    "note": "main.f loops the built-in test functions 1..34, skipping 9, 36, 37 and 38 (NAG-dependent), with TOL=0.1D-5, SIGMA0=0 except for functions 18/23/29, SSBAR=0 and 44 hard-coded t values (1..20 step 0.5, then 30..50 step 5). For each t it calls INVLTF(TOL,t,FZ,SIGMA0,SSBAR,NMAX,FZINV,ERR,IFZEVAL,WORK,IFAIL) and writes the FCAL column of res. All inputs are literal; no external dataset. The NAG-requiring exact-value branches are commented out in FZ/FEX in the shipped source."
+  },
+  "field": "numerics (numerical Laplace transform inversion)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped res, block 'TEST FUNCTION ----->   4', row ' 12.0 0.10126247E+02 0.10126248E+02 .202E-06 .783E-09 .102E-06 .205E-05 .793E-08  33    0' (source line 2224 of the shar). The second numeric field is the FCAL column defined in the res header as 'COMPUTED VALUE OF THE INVERSE TRANSFORM'; the third is FEX, the exact value.",
+    "reference": {
+      "file": "res member of www.netlib.org/toms/796.gz (195437 bytes)",
+      "sha256": "17904b8e1947e43864feab1eb48bc694471fe0f7f2cf585a9a1a0f5cba07f117",
+      "archive": "www.netlib.org/toms/796.gz, sha256 1bb8b3c551d121ab7e64236e2ec2f1cb431ce059cfb8ce63887ca1a5668ca61c"
+    },
+    "paper_value": "0.10126247E+02 (10.126247, authors' shipped FCAL; the ACM article body was not read)",
+    "metric": "Value FCAL returned by the Fourier-series inversion INVLTF for test function 4 at t=12.0 with TOL=1e-6, SIGMA0=0, SSBAR=0: the computed inverse Laplace transform, distinct from the FEX column (10.126248). It requires running the acceleration/quadrature method and is not an input echo; the exact-value column is not the claim.",
+    "determinism": "deterministic: test function, t array, tolerance and convergence parameters are literal constants in main.f and the shipped FZ; no RNG, clock or machine constants are on the FCAL path. IFAIL is 0 on the claimed row and N=33 function evaluations is recorded but not claimed.",
+    "values": [
+      {
+        "name": "FCAL test function 4, t=12.0 (shipped res)",
+        "paper": 10.126247,
+        "tol_abs": 0.000005
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.000005,
+      "basis": "Fixed before any run at 2026-11-30T15:27:09Z. The driver asks INVLTF for relative tolerance 1e-6; at the claimed magnitude 10.126247 that is about 1e-5 absolute, and 5e-6 is half of it. This absorbs ordinary compiler-level variation inside the method's own requested accuracy, is far above the last printed digit and rejects a different inversion or a copied exact value. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 15 minutes on one CPU: unpack the shar, compile main.f with invltf.f, database.f and d1mach.f, run the built-in loop and read the test-4 t=12.0 FCAL column. No external data or NAG routines on the selected path.",
+    "data_size": "49259-byte gzip archive (253744-byte shar); shipped res is 195437 bytes; all inputs are literal in main.f.",
+    "data_licence": "Netlib CALGO archive, ACM redistribution terms; rerun should record the licence it finds."
+  },
+  "why": "A 1999 Fortran Laplace-inversion package ships its own driver and a large reference output with computed inverse-transform values, giving a deterministic numeric claim that needs the Fourier-series method on a self-contained test set.",
+  "registered": "2026-11-30T15:27:09Z"
+}

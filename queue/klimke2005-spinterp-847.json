@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 847: spinterp — Piecewise Multilinear Hierarchical Sparse Grid Interpolation in MATLAB",
+    "authors": ["A. Klimke", "B. Wohlmuth"],
+    "year": 2005,
+    "venue": "ACM Transactions on Mathematical Software 31,4 (Dec 2005) 561-579",
+    "doi": "10.1145/1114268.1114275",
+    "url": "https://www.netlib.org/toms/847.zip (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/847.zip",
+    "commit": "Netlib CALGO 847.zip shell archive: Matlab/Sp/Src (spvals.m, spinterp.m, spset.m and private helpers), Matlab/Sp/Drivers (spdemo.m and others), Doc (userman.pdf, spexamples_v2.1.pdf, LICENSE.txt)",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/847.zip (1037861 bytes, sha256 406d855ee0542b6a31feb13d3768ebfa315ce0b0dbb79d03ebde03dbc3ace3ea); 42 entries unpacked. No code run by scout.",
+    "archive_sha256": "406d855ee0542b6a31feb13d3768ebfa315ce0b0dbb79d03ebde03dbc3ace3ea",
+    "note": "spdemo.m evaluates f = 1./((x*2-0.3).^4 +(y*3-0.7).^2+1) on [0,2]x[-1,1] in d=2 with spset('Vectorized','on') and all other spvals defaults (GridType Clenshaw-Curtis, RelTol 1e-2, AbsTol 1e-6, MinDepth 2, MaxDepth 8), then displays the returned struct z. spvals.m line 173 sets accuracy = max(maxsurplus./(zmax-zmin)) from deterministic Clenshaw-Curtis grid evaluations, and line 212 stores it as z.estRelError. No RNG in that path; spdemo uses inline(), not rand."
+  },
+  "field": "numerics (sparse-grid interpolation)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the authors' shipped Doc/spexamples_v2.1.pdf, section 'spdemo.m' (page 2), the transcript of '>> spdemo' prints 'estRelError: 0.0090' in the displayed sparse-grid struct, after 'maxLevel: 8' and before 'fevalRange: [0.0049 0.9975]'.",
+    "reference": {
+      "file": "Doc/spexamples_v2.1.pdf member of www.netlib.org/toms/847.zip (342482 bytes)",
+      "sha256": "c1bec62a9f8728e9bac6f9de2d77c21f5d026b3e177a881a879b75095383c13a",
+      "archive": "www.netlib.org/toms/847.zip, sha256 406d855ee0542b6a31feb13d3768ebfa315ce0b0dbb79d03ebde03dbc3ace3ea"
+    },
+    "paper_value": "0.0090 (authors' shipped reference PDF; the ACM article body was not read)",
+    "metric": "Estimated relative interpolation error z.estRelError from spvals.m for spdemo.m's two-dimensional rational function on the Clenshaw-Curtis sparse grid: the largest hierarchical surplus divided by the evaluated function range; it needs the sparse-grid computation and is not an input echo or a closed form.",
+    "determinism": "deterministic: spdemo.m's inline function and spset options are literal, the Clenshaw-Curtis grid and surplus computation in spvals.m use no random numbers, and rand appears only in the separate spcompare.m/timespvals.m examples (whose numbers are not claimed). fevalTime and surplusCompTime are machine-dependent and are excluded.",
+    "values": [
+      {
+        "name": "estRelError (spdemo.m, shipped spexamples_v2.1.pdf)",
+        "paper": 0.009,
+        "tol_abs": 0.00005
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.00005,
+      "basis": "Fixed before any run at 2026-11-30T15:23:59Z. The PDF prints four decimals (0.0090), so 5e-5 is half a unit in the last printed digit: it absorbs display rounding and ordinary floating-point variation without masking a different grid, function or surplus computation. The reference PDF notes MATLAB 7.0 on an AMD Athlon, but the claimed field is a dimensionless error estimate, not one of the machine-dependent timing fields. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes on one CPU: unpack the archive and run spdemo.m in Octave (or MATLAB), then read z.estRelError; no external dataset and no plotting output is needed for the claimed field.",
+    "data_size": "1037861-byte zip, 1.28 MB unpacked; all inputs are literal in spdemo.m, and the reference file is a 342482-byte PDF inside the archive.",
+    "data_licence": "Netlib CALGO archive; rerun should record the licence found in Doc/LICENSE.txt."
+  },
+  "why": "A 2005 MATLAB sparse-grid package ships the author's reference-output PDF containing a computed interpolation-error estimate, giving a deterministic numeric value on an intentionally old MATLAB/Octave stack with no external data.",
+  "registered": "2026-11-30T15:23:59Z"
+}

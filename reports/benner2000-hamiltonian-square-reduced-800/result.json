@@ -1,0 +1,69 @@
+{
+  "paper": {
+    "short": "benner2000-hamiltonian-square-reduced-800",
+    "title": "Algorithm 800: Fortran 77 Subroutines for Computing the Eigenvalues of Hamiltonian Matrices I: The Square-Reduced Method",
+    "year": 2000,
+    "doi": null
+  },
+  "field": "numerics (Hamiltonian eigenvalues by the square-reduced method with symplectic balancing)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "First eigenvalue real part printed as 11.5734 in the authors' shipped Fortran77/Dp/Drivers/res1 by driver1.f on the fixed 3x3 Hamiltonian in data1 after DHABL, DHASRD and DHAEVS; absolute tolerance 5e-5",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/benner2000-hamiltonian-square-reduced-800/evidence/reference/res1.txt",
+      "sha256": "054d2a28c45de3d8813dfb7c47c35c75665123595e04866c99979a19d4044b95",
+      "archive": "www.netlib.org/toms/800.gz, sha256 6c4266e7cda76be3cc3ca65ab26292eb9ada07cea2a71fcbd45efbca20ded231; res1 is the Fortran77/Dp/Drivers/res1 member of the gunzipped shell archive (sha256 5e2e2645bbcde91a83b33a4f6a5dc48cdbd327aa246535399f9b9f8150073303)"
+    },
+    "values": [
+      {
+        "name": "first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)",
+        "paper": 11.5734,
+        "tol_abs": 5e-05,
+        "ours": 11.5734
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The shell archive was never executed; a parser copied its heredoc bytes verbatim into the authors' directory layout. Doc/PackingList prescribes Driver_0:driver1.f @Src, Data_0:stdin=data1, Res_0:stdout=res1 and SrcLibs:lapack blas. The authors' driver1.f and Src/src.f built unchanged with gfortran -O2 -llapack -lblas inside the sandbox and printed the claimed 11.5734 from data1. A second pass from freshly unpacked bytes with -O0 also printed 11.5734; the two stdout files are byte-identical. All six printed eigenvalues match res1 to the printed four decimals; only signed zeros differ on three lines (-0.0000 versus 0.0000), which does not affect the claimed real part.",
+  "queue_commit": "65b6c02c710b6bfba47551ee539e287554676dc0",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own driver and source built and ran as documented in the sandbox: gfortran -O2 -o driver-as-is driver1.f ../Src/src.f -llapack -lblas, then driver-as-is < data1. No source was edited, patched or replaced; the only new file is the parser that unpacks the shipped shell archive without executing it. Both build_exit and run_exit were 0 and the first eigenvalue matched the shipped res1 exactly.",
+    "log": "reports/benner2000-hamiltonian-square-reduced-800/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "artifact match: both passes printed 11.5734 for the claimed eigenvalue and reproduced every other printed eigenvalue at four decimals; stdout from the two passes is byte-identical. Signed-zero spellings differ from res1 on three other lines, recorded in evidence/diff-pass1-vs-reference.txt."
+  },
+  "recipe": "reports/benner2000-hamiltonian-square-reduced-800/recipe.sh",
+  "evidence": [
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/gfortran-version.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/checked-sha.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/unpack.log",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/reference/res1.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/original-attempt.log",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/pass1-stdout.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/pass1-stderr.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/pass2-run.log",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/pass2-stdout.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/pass2-stderr.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/diff-pass1-vs-reference.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/diff-pass2-vs-reference.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/diff-pass1-vs-pass2.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/values.txt",
+    "reports/benner2000-hamiltonian-square-reduced-800/evidence/recipe-run.log",
+    "reports/benner2000-hamiltonian-square-reduced-800/impl/shar_unpack.py",
+    "reports/benner2000-hamiltonian-square-reduced-800/result.md"
+  ],
+  "replayed": []
+}

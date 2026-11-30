@@ -1,0 +1,1 @@
+VALUE first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1) 11.5734

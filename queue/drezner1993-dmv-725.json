@@ -1,0 +1,45 @@
+{
+ "paper": {
+  "title": "Algorithm 725: A Program for the Evaluation of the Bivariate Normal Distribution and Related Functions at Eigenvalues",
+  "authors": [
+   "Zvi Drezner"
+  ],
+  "year": 1993,
+  "venue": "ACM Transactions on Mathematical Software 19(4), December 1993, p. 546, per the frame item and the archive header; the article itself was not fetched",
+  "doi": null,
+  "url": "https://www.netlib.org/toms/725.gz (code archive)"
+ },
+ "code": {
+  "url": "https://www.netlib.org/toms/725.gz",
+  "commit": "Netlib CALGO single-file gzip source 725.gz (Algorithm 725)",
+  "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/725.gz (6649 bytes, sha256 c51be5c304d6a5894fb34dd7ce360816eff7e0250112bdae900d67f9b3d563b3); decompressed to /tmp/rtail-scout/725.f (19591 bytes, sha256 24aa4cdae69ab16ad5b196e623f7b839eb1a2049cd698e2f75c71ca436bba2f4). The one source file contains the test driver, DMV, DMV1, SOLVE and the shipped LINPACK helpers DPOFA, DPODI, DAXPY, DSCAL and DDOT; no compilation or run by scout.",
+  "archive_sha256": "c51be5c304d6a5894fb34dd7ce360816eff7e0250112bdae900d67f9b3d563b3",
+  "note": "The driver at lines 19-39 requires no input: loops M=2..4, IH=1..2, IR=1..2 set H(L)=IH and R(L,J)=0.25*IR with unit diagonal, then call DMV(M,0,H,R,PROB,1.D-5,IER,ERR,15.D0) and print M, PROB, the hard-coded RESULT(NUMBER), DIFF and IER. K=0 means progressive Gaussian quadrature up to KMAX=10 with EPS=1e-5 and CUT=15; the solver is pure double-precision arithmetic and the archive has no RNG, clock or external data."
+ },
+ "field": "numerics (multivariate normal probabilities, Gaussian quadrature)",
+ "stack": "Fortran",
+ "claim": {
+  "source": "artifact-reference",
+  "location": "725.f lines 11-13, DATA RESULT/.72437,.74520,.../, is the shipped 'TRUE' column; the driver builds case NUMBER=1 at lines 23-34 with M=2, K=0, H=(1,1), R=((1,0.25),(0.25,1)), EPS=1e-5, CUT=15, and line 37 prints PROB and RESULT(1) with FORMAT(I4,2F12.5,...). The claimed value is the first shipped reference probability 0.72437 for the bivariate normal integral with upper limits (1,1) and correlation 0.25.",
+  "reference": {
+   "file": "725.f (decompressed from www.netlib.org/toms/725.gz), line 12 DATA RESULT, first entry .72437, printed as the TRUE value of case M=2, IH=1, IR=1",
+   "sha256": "archive sha256 c51be5c304d6a5894fb34dd7ce360816eff7e0250112bdae900d67f9b3d563b3; decompressed 725.f sha256 24aa4cdae69ab16ad5b196e623f7b839eb1a2049cd698e2f75c71ca436bba2f4",
+   "archive": "www.netlib.org/toms/725.gz, sha256 c51be5c304d6a5894fb34dd7ce360816eff7e0250112bdae900d67f9b3d563b3"
+  },
+  "paper_value": 0.72437,
+  "metric": "Calculated bivariate normal probability PROB for H=(1,1), correlation 0.25, compared with the driver's shipped reference value 0.72437.",
+  "determinism": "deterministic (all inputs hard-coded in the driver; no RNG, seed, clock or external data; progressive quadrature stops on a fixed EPS from double-precision sums)",
+  "tolerance": {
+   "rel": null,
+   "abs": 0.00001,
+   "basis": "Fixed before any run. The shipped reference prints five decimals and the driver requests EPS=1e-5, so 1e-5 absolute covers rounding of the reference and the requested quadrature error but is far smaller than the gap to the next shipped case (0.74520). G0 holds: a bivariate normal probability at (1,1) with correlation 0.25 has no elementary closed form; the value is produced only by the shipped Cholesky/inverse and Gaussian quadrature. Not to be loosened after any run."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 1 minute: compile the single self-contained Fortran source with gfortran and run its no-input test driver for 12 small cases.",
+  "data_size": "6.6 KB archive; no external data",
+  "data_licence": "Netlib CALGO archive, ACM TOMS redistribution terms; rerun should record the licence it finds"
+ },
+ "why": "The archived driver ships both the computation and its own hard-coded true values, and the first bivariate probability needs the authors' quadrature and matrix routines to produce: it is not a closed form or an echo of the input.",
+ "registered": "2026-11-30T13:06:46Z"
+}

@@ -41,7 +41,7 @@
     "G1": "pass",
     "G2": "na",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "artifact match: both passes printed 11.5734 for the claimed eigenvalue and reproduced every other printed eigenvalue at four decimals; stdout from the two passes is byte-identical. Signed-zero spellings differ from res1 on three other lines, recorded in evidence/diff-pass1-vs-reference.txt."
   },
@@ -65,5 +65,17 @@
     "reports/benner2000-hamiltonian-square-reduced-800/impl/shar_unpack.py",
     "reports/benner2000-hamiltonian-square-reduced-800/result.md"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-11-30T14:16:58Z",
+      "kind": "clean",
+      "values": {
+        "first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)": 11.5734
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benner2000-hamiltonian-square-reduced-800/evidence/replay-2026-11-30T141658Z.log",
+      "seconds": 60
+    }
+  ]
 }

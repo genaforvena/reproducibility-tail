@@ -1,0 +1,21 @@
+In file included from C++/Dp/Src/r2d2lri.cpp:13:
+C++/Dp/Src/r2d2lri.h:231: warning: "INFINITY" redefined
+  231 | #define  INFINITY    HUGE_VAL
+      | 
+In file included from /usr/include/c++/13/cmath:47,
+                 from /usr/include/c++/13/math.h:36,
+                 from C++/Dp/Src/r2d2lri.h:226:
+/usr/include/math.h:91: note: this is the location of the previous definition
+   91 | #  define INFINITY (__builtin_inff ())
+      | 
+In file included from C++/Dp/Drivers/r2d2lri_sample.cpp:21:
+C++/Dp/Src/r2d2lri.h:231: warning: "INFINITY" redefined
+  231 | #define  INFINITY    HUGE_VAL
+      | 
+In file included from /usr/include/c++/13/cmath:47,
+                 from /usr/include/c++/13/math.h:36,
+                 from C++/Dp/Src/r2d2lri.h:226:
+/usr/include/math.h:91: note: this is the location of the previous definition
+   91 | #  define INFINITY (__builtin_inff ())
+      | 
+g++ exit=0

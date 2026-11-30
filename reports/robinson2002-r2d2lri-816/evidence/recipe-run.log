@@ -1,0 +1,62 @@
+== fetch and verify: 816.gz from netlib, sha256 checked, unpack with /bin/sh
+/work/816.gz: OK
+/bin/sh: 1: C: not found
+/bin/sh: 2: C: not found
+/bin/sh: 3: C: not found
+/mnt/mishe-scratch/reproducibility-tail/robinson2002-r2d2lri-816/tree/C++/Dp/Drivers/r2d2lri_sample.cpp
+/mnt/mishe-scratch/reproducibility-tail/robinson2002-r2d2lri-816/tree/C++/Dp/Drivers/res
+/mnt/mishe-scratch/reproducibility-tail/robinson2002-r2d2lri-816/tree/C++/Dp/Src/r2d2lri.cpp
+/mnt/mishe-scratch/reproducibility-tail/robinson2002-r2d2lri-816/tree/C++/Dp/Src/r2d2lri.h
+/mnt/mishe-scratch/reproducibility-tail/robinson2002-r2d2lri-816/tree/Doc/Readme.txt
+== manifest pre (right after unpack, before any patch)
+== G1 original attempt: documented single-directory g++ build, authors' files as shipped
+In file included from r2d2lri.cpp:13:
+r2d2lri.h:228:10: fatal error: iostream.h: No such file or directory
+  228 | #include <iostream.h>
+      |          ^~~~~~~~~~~~
+compilation terminated.
+In file included from r2d2lri_sample.cpp:21:
+r2d2lri.h:228:10: fatal error: iostream.h: No such file or directory
+  228 | #include <iostream.h>
+      |          ^~~~~~~~~~~~
+compilation terminated.
+g++ exit=1
+== patch step: compatibility headers outside the tree (no edited source byte)
+total 16
+-rw------- 1 mesh-home mesh-home  19 Nov 30 12:36 fstream.h
+-rw------- 1 mesh-home mesh-home  19 Nov 30 12:36 iomanip.h
+-rw------- 1 mesh-home mesh-home  20 Nov 30 12:36 iostream.h
+-rw------- 1 mesh-home mesh-home 320 Nov 30 12:36 prelude.h
+== manifest mid (immediately before the build)
+== build: unmodified authors' sources, compatibility headers included from /work/compat
+In file included from C++/Dp/Src/r2d2lri.cpp:13:
+C++/Dp/Src/r2d2lri.h:231: warning: "INFINITY" redefined
+  231 | #define  INFINITY    HUGE_VAL
+      | 
+In file included from /usr/include/c++/13/cmath:47,
+                 from /usr/include/c++/13/math.h:36,
+                 from C++/Dp/Src/r2d2lri.h:226:
+/usr/include/math.h:91: note: this is the location of the previous definition
+   91 | #  define INFINITY (__builtin_inff ())
+      | 
+In file included from C++/Dp/Drivers/r2d2lri_sample.cpp:21:
+C++/Dp/Src/r2d2lri.h:231: warning: "INFINITY" redefined
+  231 | #define  INFINITY    HUGE_VAL
+      | 
+In file included from /usr/include/c++/13/cmath:47,
+                 from /usr/include/c++/13/math.h:36,
+                 from C++/Dp/Src/r2d2lri.h:226:
+/usr/include/math.h:91: note: this is the location of the previous definition
+   91 | #  define INFINITY (__builtin_inff ())
+      | 
+g++ exit=0
+== run: the authors' sample driver, no edited integrand or requested accuracy
+run exit=0
+== manifest post (after build and run)
+== build-only record (exit 0 means only the build environment differs)
+robinson2002-r2d2lri-816: patch kind build-only: compared 3; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+== shipped reference and produced output
+9bf7c708fd3f70e8929e0805196cb842669042a95b2a6855e33880d25c3c4a9e  /home/mesh-home/reproducibility-tail/reports/robinson2002-r2d2lri-816/evidence/shipped-res.txt
+diff exit=1 (only the two I1 actual-error digits are expected to differ)
+shipped 3.14159259152384e+00, ours 3.14159259152384e+00, difference 0 (tol 1e-08)
+VALUE i30_6fig 3.14159259152384e+00

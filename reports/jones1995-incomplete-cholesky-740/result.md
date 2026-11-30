@@ -68,11 +68,11 @@ Both drivers run with stdin closed and a 120-second timeout.
 ## Evidence
 
 - `evidence/original-attempt-build.txt`, `evidence/original-attempt-2-build.txt` — G1 failures.
-- `evidence/patch.log`, `evidence/manifest.pre`, `evidence/manifest.mid`, `evidence/manifest.post`, `evidence/source-range.f`, `evidence/record.log` — extraction proof.
-- `evidence/build.log`, `evidence/pass1-run.log`, `evidence/pass2-run.log`, `evidence/pass1-stdout.txt`, `evidence/pass2-stdout.txt` — build and both runs.
+- `evidence/patch.txt`, `evidence/manifest.pre`, `evidence/manifest.mid`, `evidence/manifest.post`, `evidence/source-range.f`, `evidence/record.txt` — extraction proof.
+- `evidence/build.txt`, `evidence/pass1-run.txt`, `evidence/pass2-run.txt`, `evidence/pass1-stdout.txt`, `evidence/pass2-stdout.txt` — build and both runs.
 - `evidence/diff-*.txt` — identity of both outputs with the shipped reference and with each other.
 - `evidence/reference/output-block.txt` — the shipped reference, sha256 `97627df254f6fe8200020de86160e387a71a0fa5d4055beb91b99de60082a922` (the registered hash of lines 1790–1886).
-- `evidence/values.txt`, `evidence/recipe-run.log` — the `VALUE` line and the full recipe trace.
+- `evidence/values.txt`, `evidence/recipe-run.txt` — the `VALUE` line and the full recipe trace.
 
 The queue entry's cost estimate was under five minutes on one CPU; each pass completes in
 well under a second, and the fetch/install step is the dominant cost.

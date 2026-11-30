@@ -1,0 +1,43 @@
+== fetch: 740.gz (sha256 checked), gunzipped to /work/pre/740/740.f; gfortran into /work/env if missing
+/work/740.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+687942558386081f7d54610f9f98b582ac0f3307b41e50772c4251636ced36c5  /work/pre/740/740.f
+== shipped reference: the authors' c*** output block, lines 1790-1886 of the same file
+/home/mesh-home/reproducibility-tail/reports/jones1995-incomplete-cholesky-740/evidence/reference/output-block.txt: OK
+c*** output
+== G1 original attempts: the authors' file compiled whole, without any extraction
+Error: Non-numeric character in statement label at (1)
+Error: Non-numeric character in statement label at (1)
+Error: Non-numeric character in statement label at (1)
+Error: Non-numeric character in statement label at (1)
+/work/env/bin/x86_64-conda-linux-gnu-ld:/work/740.src: file format not recognized; treating as linker script
+/work/env/bin/x86_64-conda-linux-gnu-ld:/work/740.src:1: syntax error
+build_exit=1
+== manifest pre: the unpacked archive bytes as shipped, before any patch
+687942558386081f7d54610f9f98b582ac0f3307b41e50772c4251636ced36c5  740.f
+== patch step: copy the verbatim program range 1:1789 into src.f in a fresh build copy
+ 61669 740.f
+ 58333 src.f
+120002 total
+== manifest mid: immediately before the build
+687942558386081f7d54610f9f98b582ac0f3307b41e50772c4251636ced36c5  740.f
+7d7ff06806661f3fc59543eb63977cdbea4b6d8e5a28bcae7d4238c0c7e5427a  src.f
+== build: the extracted program with the authors' driver, gfortran -O2
+build_exit=0
+== manifest post: after the build
+687942558386081f7d54610f9f98b582ac0f3307b41e50772c4251636ced36c5  740.f
+7d7ff06806661f3fc59543eb63977cdbea4b6d8e5a28bcae7d4238c0c7e5427a  src.f
+== record the extraction proof (skipped on the first run, before result.json exists)
+record_exit=0
+jones1995-incomplete-cholesky-740: patch kind extraction: compared 1; ours modified 0, removed 0, added 1; build tool modified 0, added 0, removed 0
+== run pass 1: the built driver with stdin closed
+run_exit=0
+== run pass 2: clean extraction build, gfortran -O0, separate directory
+run_exit=0
+== compare the two passes with the shipped c*** output block (minus its marker line)
+pass1_diff_exit=0
+pass2_diff_exit=0
+passes_diff_exit=0
+== value: the arrowhead STANDARD Frobenius norm printed by the shipped driver
+VALUE arrowhead-standard-fnorm 0.482
+== done; scratch at /mnt/mishe-scratch/reproducibility-tail/jones1995-incomplete-cholesky-740

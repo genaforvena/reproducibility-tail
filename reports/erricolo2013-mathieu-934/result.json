@@ -1,0 +1,101 @@
+{
+  "paper": {
+    "short": "erricolo2013-mathieu-934",
+    "title": "Algorithm 934: Fortran 90 subroutines to compute Mathieu functions for complex values of the parameter",
+    "year": 2013,
+    "doi": null
+  },
+  "field": "numerics (special functions: Mathieu functions for complex parameter q)",
+  "field_class": "numerics",
+  "stack": "Fortran 90 (TOMS 934 archive: F90/Src and F90/Drivers)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "First block of the shipped F90/Drivers/RES: Mathieu angular function of even parity, n=1, q=(-0.9,0.9), x=1.0, is (0.3779270959195549,0.1091782782532712). Registered artifact-reference claim, abs tol 1e-10.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "angular_re",
+        "paper": 0.3779270959195549,
+        "tol_abs": 1e-10,
+        "ours": 0.3779270959195549
+      },
+      {
+        "name": "angular_im",
+        "paper": 0.1091782782532712,
+        "tol_abs": 1e-10,
+        "ours": 0.10917827825327119
+      }
+    ],
+    "reference": {
+      "file": "reports/erricolo2013-mathieu-934/evidence/shipped-reference.txt",
+      "archive": "https://netlib.org/toms/934.zip",
+      "sha256": "f9777972b689357a12a2c7094da50a467077ac80aff9b7fe5e8b3b7c4bf43cf6"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Clean sandbox run from the 934.zip whose sha256 is registered in the queue entry. Both original attempts failed (nagfor absent; gfortran rejects the shipped two-argument ZABS calls), then the ZABS identifier was renamed to ZABS_AMOS by reports/erricolo2013-mathieu-934/impl/rename_zabs.py. gfortran 16.2.0 -O2 built the authors' sources and Driver; two clean passes printed the same first angular value, (0.37792709591955492,0.10917827825327119), which matches the shipped RES value to 2.1e-17 in each component (tolerance 1e-10).",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The shipped Doc/Makefile needs nagfor, which is not installed; compiling the untouched authors' source with gfortran 16.2.0 fails with 'Too many arguments in call to zabs' at 128 two-argument call sites because gfortran resolves ZABS to its one-argument intrinsic. Both failures are in the log.",
+    "log": "reports/erricolo2013-mathieu-934/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/erricolo2013-mathieu-934/recipe.sh",
+  "queue_commit": "267e5a5",
+  "evidence": [
+    "reports/erricolo2013-mathieu-934/evidence/shipped-reference.txt",
+    "reports/erricolo2013-mathieu-934/evidence/recipe-run.first.log",
+    "reports/erricolo2013-mathieu-934/evidence/recipe-run.log",
+    "reports/erricolo2013-mathieu-934/evidence/values.first.txt",
+    "reports/erricolo2013-mathieu-934/evidence/values.txt",
+    "reports/erricolo2013-mathieu-934/evidence/fetch.log",
+    "reports/erricolo2013-mathieu-934/evidence/original-attempt.log",
+    "reports/erricolo2013-mathieu-934/evidence/patch.log",
+    "reports/erricolo2013-mathieu-934/evidence/build.log",
+    "reports/erricolo2013-mathieu-934/evidence/record.log",
+    "reports/erricolo2013-mathieu-934/evidence/manifest.pre",
+    "reports/erricolo2013-mathieu-934/evidence/manifest.mid",
+    "reports/erricolo2013-mathieu-934/evidence/manifest.post"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "source",
+    "archive_sha256": "a713f88dc2e8757b24db6d3e5b04afd1b0a6d5cadf5a8439d9c848ce6ceec535",
+    "compared": 7,
+    "ours": {
+      "modified": [
+        "934/F90/Src/bessel.f90"
+      ],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "gfortran -O2 -c constants.f90",
+      "gfortran -O2 -c port-90.f90",
+      "gfortran -O2 -c bessel.f90",
+      "gfortran -O2 -c feigen.f90",
+      "gfortran -O2 -c Blanch_Complex.f90",
+      "gfortran -O2 -I../Src ../Src/*.o Driver.f90 -o driver"
+    ],
+    "manifests": {
+      "pre": "reports/erricolo2013-mathieu-934/evidence/manifest.pre",
+      "mid": "reports/erricolo2013-mathieu-934/evidence/manifest.mid",
+      "post": "reports/erricolo2013-mathieu-934/evidence/manifest.post"
+    }
+  }
+}

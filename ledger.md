@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-119 papers attempted.
+120 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 25 |
-| B | authors' code with build fixes | 71 |
+| B | authors' code with build fixes | 72 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 2 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 106, other 4, statistics 6
-By stack: C/C++ 17, Fortran 88, Java 1, MATLAB/Octave 7, R 5, other 1
-By decade: 0 1, 1960 4, 1970 16, 1980 10, 1990 36, 2000 32, 2010 20
+By field: astronomy 1, biology 1, ecology 1, numerics 107, other 4, statistics 6
+By stack: C/C++ 17, Fortran 89, Java 1, MATLAB/Octave 7, R 5, other 1
+By decade: 0 1, 1960 4, 1970 16, 1980 10, 1990 36, 2000 32, 2010 21
 
 Data as of 2026-11-30T11:27:38Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-11-30T11:27:38Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-119 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+120 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **577 candidates considered from 4 of 4 frames: 117 attempted (20%), 0 unreachable, 460 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 82 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 27 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 83 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 27 (ran as documented).
 
 ## Results
 
@@ -160,6 +160,8 @@ Authors' original artifact, among all attempted papers: failed 82 (did not run),
 | [donnelly1973-bivnor-462](reports/donnelly1973-bivnor-462/result.md) | numerics · 1973 · Fortran | BIVNOR(h=0.8, k=-1.5, r=-0.9), the standard bivariate normal CDF, as the shipped reference output (archive file Fortran/Dp/Drivers/res) prints it in its first row: 0.147355, printed with g14.6 (six significant digits). (BIVNOR(0.8, -1.5, -0.9)) [shipped reference output] | 0.147355 ± 5e-07 | 0.147355 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [dorrer1968-fdist-322](reports/dorrer1968-fdist-322/result.md) | numerics · 1968 · Fortran | Shipped test driver (PROGRAM tstprob, 322.txt lines 190-192 and 210): the upper-tail probability p = 1 - PROB(nf1, nf2, f) for two F-ratios in the 0.05 block of the DATA tables, F=161.45 with (1,1) df (entry 51) and F=2.9782 with (10,10) df (entry 63), against the printed expected 0.05. tol_abs 5e-4, fixed in the queue entry. Artifact-reference claim: the shipped expected values, not a value read from the CACM article. (p for F=161.45 with (1,1) df) | 0.05 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
 | [dorrer1968-fdist-322](reports/dorrer1968-fdist-322/result.md) | numerics · 1968 · Fortran | Shipped test driver (PROGRAM tstprob, 322.txt lines 190-192 and 210): the upper-tail probability p = 1 - PROB(nf1, nf2, f) for two F-ratios in the 0.05 block of the DATA tables, F=161.45 with (1,1) df (entry 51) and F=2.9782 with (10,10) df (entry 63), against the printed expected 0.05. tol_abs 5e-4, fixed in the queue entry. Artifact-reference claim: the shipped expected values, not a value read from the CACM article. (p for F=2.9782 with (10,10) df) | 0.05 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
+| [erricolo2013-mathieu-934](reports/erricolo2013-mathieu-934/result.md) | numerics · 2013 · Fortran | First block of the shipped F90/Drivers/RES: Mathieu angular function of even parity, n=1, q=(-0.9,0.9), x=1.0, is (0.3779270959195549,0.1091782782532712). Registered artifact-reference claim, abs tol 1e-10. (angular_re) [shipped reference output] | 0.377927 ± 1e-10 | 0.377927 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
+| [erricolo2013-mathieu-934](reports/erricolo2013-mathieu-934/result.md) | numerics · 2013 · Fortran | First block of the shipped F90/Drivers/RES: Mathieu angular function of even parity, n=1, q=(-0.9,0.9), x=1.0, is (0.3779270959195549,0.1091782782532712). Registered artifact-reference claim, abs tol 1e-10. (angular_im) [shipped reference output] | 0.109178 ± 1e-10 | 0.109178 | -1.38778e-17 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [fairweather1969-romint-351](reports/fairweather1969-romint-351/result.md) | numerics · 1969 · Fortran | ROMINT (Romberg, EPS=1e-6, MAXE=5) on exp(-x^2) over [0, 4.3]: VAL and N in the TEST02 last row of the shipped res (VAL 0.886227, N 65). Paper value from the shipped reference (artifact-reference), VAL tol_abs 1e-5, N exact. (VAL) [shipped reference output] | 0.886227 ± 1e-05 | 0.886227 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fairweather1969-romint-351](reports/fairweather1969-romint-351/result.md) | numerics · 1969 · Fortran | ROMINT (Romberg, EPS=1e-6, MAXE=5) on exp(-x^2) over [0, 4.3]: VAL and N in the TEST02 last row of the shipped res (VAL 0.886227, N 65). Paper value from the shipped reference (artifact-reference), VAL tol_abs 1e-5, N exact. (N) [shipped reference output] | 65 ± 0 | 65 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fay2010-interval-npmle-example1](reports/fay2010-interval-npmle-example1/result.md) | statistics · 2010 · R | summary(icfit(L, R), digits = 12): NPMLE probability of (2,3] for example1, JSS p. 29 (P((2,3])) | 0.285714 ± 1e-06 | 0.285714 | -2.85716e-13 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |

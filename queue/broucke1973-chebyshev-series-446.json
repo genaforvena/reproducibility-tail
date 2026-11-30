@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 446: Ten subroutines for the manipulation of Chebyshev series",
+    "authors": ["R. Broucke"],
+    "year": 1973,
+    "venue": "Communications of the ACM 16,4 (April 1973) 254; corrections by Piessens and Mertens, CACM 18,5 (May 1975) 276",
+    "doi": "10.1145/362003.362037",
+    "url": "https://www.netlib.org/toms/446.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/446.gz",
+    "commit": "Netlib CALGO 446.gz shell archive: Makefile, driver.f, res, Src/src.f (with the Piessens/Mertens corrections noted in comments)",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/446.gz (5878 bytes gzip, sha256 77466d9b92f71be0d34c00699997ea7ea8c827333f9ceb96588771f680622f0d); gunzips to a 31076-byte shell archive (sha256 71e1f3ad8666522ed67d5ebdc73e68c8904e61662d4645404fd63d10738df5ea). The shipped res member is 5832 bytes (sha256 3c040961b3a50c08b85a3f5383a61b1998916300dca35620714658a0ab17bf50). No compilation or run by scout.",
+    "archive_sha256": "77466d9b92f71be0d34c00699997ea7ea8c827333f9ceb96588771f680622f0d",
+    "note": "The .gz is a shell archive. driver.f TEST01 calls CHEBY(NF=5, NPL=10, NPLMAX=10, N2=18, FUNCTN, X, FXJ, GC) and prints X(1..10,1..5) with FORMAT 5(2x,f10.4); FUNCTN supplies sin(x), cos(x), sin(2x), cos(2x), x^5 at the Chebyshev nodes. The shipped res is the authors' reference output."
+  },
+  "field": "numerics (Chebyshev series analysis and manipulation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped res, TEST01 'Test CHEBY, which computes the Chebyshev series for several functions', header 'Sin(x)      Cos(x)    Sin(2x)     Cos(2x)       X^5', first printed row '     -0.0000      1.5304     -0.0000      0.4478      0.0000'; the claim is the second entry, 1.5304, the degree-0 Chebyshev coefficient of cos(x) computed by CHEBY (driver.f FORMAT 5(2x,f10.4)).",
+    "reference": {
+      "file": "res member of www.netlib.org/toms/446.gz (5832 bytes)",
+      "sha256": "3c040961b3a50c08b85a3f5383a61b1998916300dca35620714658a0ab17bf50",
+      "archive": "www.netlib.org/toms/446.gz, sha256 77466d9b92f71be0d34c00699997ea7ea8c827333f9ceb96588771f680622f0d"
+    },
+    "paper_value": "1.5304 (authors' shipped res, TEST01 cos(x) first Chebyshev coefficient; the article body was not read)",
+    "metric": "Leading Chebyshev coefficient of cos(x) on [-1,1], computed by CHEBY from the function values at ten Chebyshev nodes using the discrete cosine transform coded in Src/src.f (including the Piessens/Mertens endpoint and symmetry corrections).",
+    "determinism": "deterministic: FUNCTN and all dimensions are literal constants in driver.f and src.f; double-precision arithmetic throughout, no RNG, clock or seed.",
+    "values": [
+      {
+        "name": "TEST01 cos(x) Chebyshev coefficient 0 (shipped res)",
+        "paper": 1.5304,
+        "tol_abs": 5e-05
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-05,
+      "basis": "Fixed before any run at 2026-11-30T14:29:04Z. res prints F10.4, so 5e-5 is exactly half a unit in the last printed decimal; neighbouring coefficients (Sin(x) -0.0000, Cos(2x) 0.4478, row 2 Cos(x) -0.0000) are far away. G0 holds: 1.5304 is an output of CHEBY's transform, not an input constant and not a hand-computable elementary closed form. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes on one CPU: extract the small shar, compile driver.f with Src/src.f, run the six tests and compare the TEST01 cos(x) column with res.",
+    "data_size": "5878-byte gzip archive; all inputs are literal constants in the driver, no external data.",
+    "data_licence": "Netlib CALGO archive, ACM redistribution terms; rerun should record the licence it finds."
+  },
+  "why": "A 1973 Fortran package with a corrected Chebyshev analysis routine ships a driver, fixed function definitions and a reference table with a four-decimal computed transform coefficient; it adds an older, strange stack to the queue.",
+  "registered": "2026-11-30T14:29:41Z"
+}

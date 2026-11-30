@@ -1,0 +1,6 @@
+/work/env/bin/gfortran -O0  -c -o driver1.o driver1.f
+/work/env/bin/gfortran -O0  -c -o src1.o src1.f
+/work/env/bin/gfortran -O0 driver1.o src1.o -o obj1
+obj1 < data1 > res1.1
+make_exit=0
+8f45b91b17ee9c4c9ff95ff983ab3550cd1c70fb991b35581043ffdca0b1aa37  res1.1

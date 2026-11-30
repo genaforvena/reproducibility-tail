@@ -1,0 +1,16 @@
+/work/env/bin/gfortran -O0  -c -o driver1.o driver1.f
+/work/env/bin/gfortran -O0  -c -o src1.o src1.f
+/work/env/bin/gfortran -O0 driver1.o src1.o -o obj1
+obj1 < data1 > res1.1
+/bin/sh: 1: obj1: not found
+make: *** [Makefile:10: res1.1] Error 127
+make_exit=2
+total 204
+-rw------- 1 mesh-home mesh-home    411 Nov 30 15:53 Makefile
+-rw------- 1 mesh-home mesh-home    130 Nov 30 15:53 data1
+-rw------- 1 mesh-home mesh-home   8130 Nov 30 15:53 driver1.f
+-rw------- 1 mesh-home mesh-home   4624 Nov 30 15:53 driver1.o
+-rwx------ 1 mesh-home mesh-home  35384 Nov 30 15:53 obj1
+-rw------- 1 mesh-home mesh-home      0 Nov 30 15:53 res1.1
+-rw------- 1 mesh-home mesh-home 117705 Nov 30 15:53 src1.f
+-rw------- 1 mesh-home mesh-home  25984 Nov 30 15:53 src1.o

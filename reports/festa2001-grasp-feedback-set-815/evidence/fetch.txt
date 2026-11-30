@@ -1,0 +1,3 @@
+587720 /work/815.gz
+dcc569f98fa1a05d2ec85997a54b516073380f9736f15272ebd3949193703c36  /work/815.gz
+/work/815.gz: gzip compressed data, was "815.sh", last modified: Fri Jun 10 12:39:38 2005, from Unix, original size modulo 2^32 4776279

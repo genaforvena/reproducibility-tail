@@ -1,0 +1,31 @@
+== fetch: 815.gz (sha256 checked), gfortran 16 into /work/env if missing
+/work/815.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack: verbatim here-document bodies, no shell archive executed
+574e8c0e2402769831f40f528fe6e9c824938ff71b160e378d417d057ec89fda  Fortran/Sp/Drivers/data1
+8f45b91b17ee9c4c9ff95ff983ab3550cd1c70fb991b35581043ffdca0b1aa37  Fortran/Sp/Drivers/res1.1
+82938076cced909aae14f473ada089f0de97a89201fa778f2127ef387a8ae100  Fortran/Sp/Drivers/driver1.f
+56fcb194aa629cf795c4d46c6cea1ad2c4668aa1baa1cea7925eda7b6b7be9c1  Fortran/Sp/Src/src1.f
+/home/mesh-home/reproducibility-tail/reports/festa2001-grasp-feedback-set-815/evidence/reference/res1.1: OK
+== G1 original attempt: authors' Doc/Makefile exactly as shipped
+make_exit=2
+== manifest pre (after unpack, before the patch step)
+== patch step: none (compiler name and run PATH only; no source file touched)
+== manifest mid (immediately before the build commands)
+== build pass 1: unchanged authors' sources, gfortran -O0
+build_exit=0
+== manifest post (after the build)
+festa2001-grasp-feedback-set-815: patch kind build-only: compared 5; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+== run pass 1: authors' driver on data1, timeout 300
+run_exit=0
+8f45b91b17ee9c4c9ff95ff983ab3550cd1c70fb991b35581043ffdca0b1aa37  out.txt
+cmp_exit=0
+     size of feedback arc cutset:              3
+== pass 2: fresh build directory, -O2 -ffp-contract=off
+build_exit=0
+run_exit=0
+8f45b91b17ee9c4c9ff95ff983ab3550cd1c70fb991b35581043ffdca0b1aa37  out.txt
+cmp_exit=0
+     size of feedback arc cutset:              3
+OBSERVED pass1=3 pass2=3 (both outputs byte-identical to shipped res1.1)
+VALUE GFAS best cutset size (shipped res1.1, driver1.f on data1) 3

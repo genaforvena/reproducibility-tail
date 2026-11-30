@@ -1,0 +1,109 @@
+{
+  "paper": {
+    "short": "festa2001-grasp-feedback-set-815",
+    "title": "Algorithm 815: FORTRAN subroutines for computing approximate solutions of feedback set problems using GRASP",
+    "year": 2001,
+    "venue": "ACM Transactions on Mathematical Software 27,4 (Dec 2001) 456",
+    "doi": "10.1145/504210.504214",
+    "note": "The ACM article was not read; the shipped Fortran artifact and its reference output are the oracle (artifact-reference)."
+  },
+  "field": "combinatorial optimisation (GRASP heuristic for the feedback arc set problem)",
+  "field_class": "other",
+  "stack": "Fortran 77-style single-precision source from netlib TOMS 815.gz; built with GNU Fortran 16.2.0 (conda-forge) in the sandbox",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The authors' shipped Fortran/Sp/Drivers/res1.1, produced by driver1.f on data1 with dflset defaults (seedd=270001, alpha=-1, maxitr=10, prttyp=1, look4=0), prints 'size of feedback arc cutset: 3'. The registered claim is that integer cardinality, with abs tol 0 fixed by the scout at 2026-11-30T14:59:30Z. Deterministic: the Schrage integer generator is seeded and has no clock input.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/festa2001-grasp-feedback-set-815/evidence/reference/res1.1",
+      "sha256": "8f45b91b17ee9c4c9ff95ff983ab3550cd1c70fb991b35581043ffdca0b1aa37",
+      "archive": "www.netlib.org/toms/815.gz sha256 dcc569f98fa1a05d2ec85997a54b516073380f9736f15272ebd3949193703c36; member Fortran/Sp/Drivers/res1.1 of the gunzipped shell archive"
+    },
+    "values": [
+      {
+        "name": "GFAS best cutset size (shipped res1.1, driver1.f on data1)",
+        "paper": 3,
+        "tol_abs": 0,
+        "ours": 3
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched https://www.netlib.org/toms/815.gz inside the sandbox (587720 bytes, sha256 dcc569f9...c36, matching the scout's pin), gunzipped to the shell archive and extracted here-document bodies verbatim with awk without executing the archive. Four pinned members hash-checked: data1, res1.1, driver1.f, src1.f. G1: the shipped Doc/Makefile was tried first with no overrides and failed because /opt/NAGWare/bin/f95 is absent (make_exit=2, evidence/original-attempt.txt). gfortran 16.2.0 was installed in the sandbox fetch step via micromamba; the same Makefile with FC=/work/env/bin/gfortran and FFLAGS=-O0 compiled and, with its run directory on PATH (the shipped rule invokes obj1 without ./), produced a byte-identical res1.1. The recorded build compiles the same unchanged sources directly with gfortran -O0 and runs driver1.f on data1; pass 2 repeats the run from a fresh build with -O2 -ffp-contract=off. Both generated outputs are byte-identical to the shipped res1.1 (same sha256), and both print cutset size 3.",
+  "queue_commit": "8506e8697e9a4fe8e00c67138a7a68aef137d661",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' Doc/Makefile names NAGWare f95 at /opt/NAGWare/bin/f95 with NAG-specific flags; that compiler is absent, so make failed with exit 2 before compiling. After installing gfortran in the sandbox and substituting the compiler name (and putting the build directory on PATH for the shipped unqualified obj1 command), no source file was edited and the generated res1.1 was byte-identical to the shipped reference. Hence basis patched with a build-only patch.",
+    "log": "reports/festa2001-grasp-feedback-set-815/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "Second pass with -O2 -ffp-contract=off in a fresh directory reproduced the same integer and the same output bytes as the shipped res1.1."
+  },
+  "recipe": "reports/festa2001-grasp-feedback-set-815/recipe.sh",
+  "evidence": [
+    "reports/festa2001-grasp-feedback-set-815/evidence/fetch.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/archive-sha256-check.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/toolchain.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/member-hashes.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/reference/res1.1",
+    "reports/festa2001-grasp-feedback-set-815/evidence/reference/data1",
+    "reports/festa2001-grasp-feedback-set-815/evidence/original-attempt.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/retry-make-path-fix.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/retry-make-success.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/manifests/manifest.pre",
+    "reports/festa2001-grasp-feedback-set-815/evidence/manifests/manifest.mid",
+    "reports/festa2001-grasp-feedback-set-815/evidence/manifests/manifest.post",
+    "reports/festa2001-grasp-feedback-set-815/evidence/build-pass1.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/run-pass1.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/run-pass2.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/pass2.txt",
+    "reports/festa2001-grasp-feedback-set-815/evidence/recipe-run.txt",
+    "reports/festa2001-grasp-feedback-set-815/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T15:55:59Z",
+      "kind": "clean",
+      "values": {
+        "GFAS best cutset size (shipped res1.1, driver1.f on data1)": 3.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/festa2001-grasp-feedback-set-815/evidence/replay-2026-11-30T155559Z.log",
+      "seconds": 63
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "dcc569f98fa1a05d2ec85997a54b516073380f9736f15272ebd3949193703c36",
+    "compared": 5,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "gfortran -O0 -c /work/tree/Fortran/Sp/Src/src1.f -o src1.o",
+      "gfortran -O0 -c /work/tree/Fortran/Sp/Drivers/driver1.f -o driver1.o",
+      "gfortran -O0 src1.o driver1.o -o obj1"
+    ],
+    "manifests": {
+      "pre": "reports/festa2001-grasp-feedback-set-815/evidence/manifest.pre",
+      "mid": "reports/festa2001-grasp-feedback-set-815/evidence/manifest.mid",
+      "post": "reports/festa2001-grasp-feedback-set-815/evidence/manifest.post"
+    }
+  }
+}

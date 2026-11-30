@@ -1,0 +1,5 @@
+build_exit=0
+run_exit=0
+8f45b91b17ee9c4c9ff95ff983ab3550cd1c70fb991b35581043ffdca0b1aa37  out.txt
+cmp_exit=0
+     size of feedback arc cutset:              3

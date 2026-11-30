@@ -1,0 +1,12 @@
+build_exit=0
+ The value of the Mathieu angular function of even parity of
+ order n=           1
+ for q=            (-0.90000000000000002,0.90000000000000002)
+ and argument x=   1.0000000000000000     
+ is              (0.37792709591955492,0.10917827825327119)
+ The value of the Mathieu radial function of even parity of
+ order n=           1
+ kind=           4
+ for q=            (-0.90000000000000002,0.90000000000000002)
+ and argument x=   1.0000000000000000     
+ is                (9.9669815219814808,4.4953531820694366)

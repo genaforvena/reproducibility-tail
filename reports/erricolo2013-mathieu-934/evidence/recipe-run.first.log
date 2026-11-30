@@ -1,0 +1,403 @@
+== fetch: 934.zip (sha256 checked), gfortran via micromamba into /work/env
+a713f88dc2e8757b24db6d3e5b04afd1b0a6d5cadf5a8439d9c848ce6ceec535  934.zip
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+fetch_ok
+== unpack (into /work/pre, giving /work/pre/934/...) and manifest.pre (before anything else touches it)
+/work/pre/934/934.head
+/work/pre/934/Doc/Makefile
+/work/pre/934/F90/Drivers/Driver.f90
+/work/pre/934/F90/Drivers/RES
+/work/pre/934/F90/Drivers/Wronskian_Table_I_Linux_Cluster.dat
+/work/pre/934/F90/Src/Blanch_Complex.f90
+/work/pre/934/F90/Src/bessel.f90
+/work/pre/934/F90/Src/constants.f90
+/work/pre/934/F90/Src/feigen.f90
+/work/pre/934/F90/Src/port-90.f90
+== G1 original attempt 1: the shipped Doc/Makefile (F95=nagfor), as documented; logged whatever it does
+== G1 original attempt 2: scout's documented gfortran compile of the untouched authors' source
+nagfor -gline -u -dcfuns -nan -C -C=undefined -o Driver Driver.o bessel.o Blanch_Complex.o constants.o feigen.o port-90.o 
+make: nagfor: No such file or directory
+make: *** [Makefile:12: Driver] Error 127
+original_make_exit=2
+bessel.f90:191:11:
+
+  191 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3259:11:
+
+ 3259 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4630:11:
+
+ 4630 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4644:12:
+
+ 4644 |       ACZ = ZABS(CZR,CZI)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6818:11:
+
+ 6818 |    50 ZM = ZABS(AR,AI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6759:21:
+
+ 6759 |       BM = 1.0D0/ZABS(BR,BI)
+      |                     1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4763:12:
+
+ 4763 |         IF (ZABS(CKR,CKI).GT.ASCLE) GO TO 140
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2135:11:
+
+ 2135 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6853:11:
+
+ 6853 |       ZM = ZABS(AR,AI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5304:12:
+
+ 5304 |       AW2 = ZABS(W2R,W2I)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5428:13:
+
+ 5428 |       AZTH = ZABS(ZTHR,ZTHI)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6321:13:
+
+ 6321 |       AARG = ZABS(ARGR,ARGI)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6331:13:
+
+ 6331 |       APHI = ZABS(PHIR,PHII)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6394:13:
+
+ 6394 |       AARG = ZABS(ARGR,ARGI)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6400:13:
+
+ 6400 |       APHI = ZABS(PHIR,PHII)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4238:11:
+
+ 4238 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4272:13:
+
+ 4272 |         AP = ZABS(P2R,P2I)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4305:13:
+
+ 4305 |         AP = ZABS(P2R,P2I)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4308:14:
+
+ 4308 |         ACK = ZABS(CKR,CKI)
+      |              1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4310:22:
+
+ 4310 |         FKAP = AP/ZABS(P1R,P1I)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4404:11:
+
+ 4404 |       AP = ZABS(P2R,P2I)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3393:12:
+
+ 3393 |       CAZ = ZABS(ZR,ZI)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3675:11:
+
+ 3675 |       TM = ZABS(CSR,CSI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3692:11:
+
+ 3692 |       TM = ZABS(P2R,P2I)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3827:13:
+
+ 3827 |         AS = ZABS(S2R,S2I)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4123:13:
+
+ 4123 |         AS = ZABS(S1R,S1I)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4176:13:
+
+ 4176 |         AS = ZABS(S2R,S2I)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4445:11:
+
+ 4445 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4467:12:
+
+ 4467 |       AP2 = ZABS(P2R,P2I)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4468:12:
+
+ 4468 |       AP1 = ZABS(P1R,P1I)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4495:12:
+
+ 4495 |       AP2 = ZABS(P2R,P2I)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4498:15:
+
+ 4498 |       AK = ZABS(T1R,T1I)*0.5D0
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4541:13:
+
+ 4541 |         AK = ZABS(PTR,PTI)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6476:12:
+
+ 6476 |       ACW = ZABS(CWR(2),CWI(2))
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:6503:12:
+
+ 6503 |       ACT = ZABS(CTR,CTI)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5614:20:
+
+ 5614 |       RAST = FN/ZABS(STR,STI)
+      |                    1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5636:22:
+
+ 5636 |         RAST = FN/ZABS(STR,STI)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5656:15:
+
+ 5656 |         APHI = ZABS(PHIR,PHII)
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5685:23:
+
+ 5685 |       RAST = 1.0D0/ZABS(ZR,ZI)
+      |                       1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5850:20:
+
+ 5850 |       RAST = FN/ZABS(STR,STI)
+      |                    1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5871:22:
+
+ 5871 |         RAST = FN/ZABS(STR,STI)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5892:15:
+
+ 5892 |         APHI = ZABS(PHIR,PHII)
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5893:15:
+
+ 5893 |         AARG = ZABS(ARGR,ARGI)
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:1864:11:
+
+ 1864 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:1442:11:
+
+ 1442 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4576:12:
+
+ 4576 |       AS1 = ZABS(S1R,S1I)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4577:12:
+
+ 4577 |       AS2 = ZABS(S2R,S2I)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:4591:12:
+
+ 4591 |       AS1 = ZABS(S1R,S1I)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:5936:22:
+
+ 5936 |       RAZ = 1.0D0/ZABS(ZR,ZI)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3969:12:
+
+ 3969 |       STR = ZABS(CYR(1),CYI(1))
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3995:22:
+
+ 3995 |       RAZ = 1.0D0/ZABS(ZR,ZI)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:724:11:
+
+  724 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:1618:12:
+
+ 1618 |       AZN = ZABS(ZNR,ZNI)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:1641:12:
+
+ 1641 |       AS2 = ZABS(S2R,S2I)
+      |            1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2378:22:
+
+ 2378 |         RAST = FN/ZABS(STR,STI)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2398:15:
+
+ 2398 |         APHI = ZABS(PHIR(J),PHII(J))
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2446:23:
+
+ 2446 |       RAZR = 1.0D0/ZABS(ZRR,ZRI)
+      |                       1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2469:20:
+
+ 2469 |       RAST = FN/ZABS(STR,STI)
+      |                    1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2485:13:
+
+ 2485 |       APHI = ZABS(PHIDR,PHIDI)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2600:22:
+
+ 2600 |         RAST = FN/ZABS(STR,STI)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2620:15:
+
+ 2620 |         APHI = ZABS(PHIDR,PHIDI)
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2844:22:
+
+ 2844 |         RAST = FN/ZABS(STR,STI)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2864:15:
+
+ 2864 |         APHI = ZABS(PHIR(J),PHII(J))
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2865:15:
+
+ 2865 |         AARG = ZABS(ARGR(J),ARGI(J))
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2932:23:
+
+ 2932 |       RAZR = 1.0D0/ZABS(ZRR,ZRI)
+      |                       1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2953:20:
+
+ 2953 |       RAST = FN/ZABS(STR,STI)
+      |                    1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:2969:13:
+
+ 2969 |       APHI = ZABS(PHIDR,PHIDI)
+      |             1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3094:22:
+
+ 3094 |         RAST = FN/ZABS(STR,STI)
+      |                      1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3114:15:
+
+ 3114 |         APHI = ZABS(PHIDR,PHIDI)
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:3115:15:
+
+ 3115 |         AARG = ZABS(ARGDR,ARGDI)
+      |               1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:1056:11:
+
+ 1056 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+bessel.f90:1325:11:
+
+ 1325 |       AZ = ZABS(ZR,ZI)
+      |           1
+Error: Too many arguments in call to 'zabs' at (1)
+original_gfortran_exit=1
+== source patch: rename the shipped ZABS identifier (gfortran intrinsic collision), cut from the fetched archive
+renamed 128 ZABS identifiers to ZABS_AMOS in bessel.f90
+== manifest.mid (after the source patch, immediately before the build)
+== build (patched authors' sources, gfortran -O2; module order from the use statements in F90/Src)
+build_exit=0
+ The value of the Mathieu angular function of even parity of
+ order n=           1
+ for q=            (-0.90000000000000002,0.90000000000000002)
+ and argument x=   1.0000000000000000     
+ is              (0.37792709591955492,0.10917827825327119)
+ The value of the Mathieu radial function of even parity of
+ order n=           1
+ kind=           4
+ for q=            (-0.90000000000000002,0.90000000000000002)
+ and argument x=   1.0000000000000000     
+ is                (9.9669815219814808,4.4953531820694366)
+== manifest.post (after build)
+record_exit=2
+== VALUE lines: first 'is (re,im)' line of Driver's output (the angular block; RES prints the same format)
+VALUE angular_re 0.3779270959195549
+VALUE angular_im 0.10917827825327119

@@ -20,7 +20,7 @@ By field: astronomy 1, biology 1, ecology 1, numerics 124, other 4, statistics 6
 By stack: C/C++ 21, Fortran 101, Java 1, MATLAB/Octave 8, R 5, other 1
 By decade: 0 1, 1960 4, 1970 19, 1980 11, 1990 43, 2000 37, 2010 22
 
-Data as of 2026-11-30T15:47:40Z (the newest replay or funnel entry).
+Data as of 2026-11-30T15:48:44Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,21 +28,21 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 137 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**627 candidates considered from 4 of 4 frames: 136 attempted (22%), 0 unreachable, 491 rejected.**
+**628 candidates considered from 4 of 4 frames: 136 attempted (22%), 0 unreachable, 492 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 40 | 20 | 50% | 0 | 0 | 20 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
-| toms-calgo-index | 570 | 520 | 517 | 99% | 135 | 0 | 382 |
+| toms-calgo-index | 570 | 520 | 518 | 100% | 135 | 0 | 383 |
 
 | why a candidate was not attempted | candidates |
 |---|---|
 | paywalled | 138 |
 | figure-only | 20 |
 | no-numeric-claim | 83 |
-| claim-not-located | 138 |
+| claim-not-located | 139 |
 | no-method-description | 0 |
 | stochastic-no-seed | 25 |
 | no-code | 4 |
@@ -59,7 +59,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | stack | considered | attempted |
 |---|---|---|
 | C/C++ | 72 (11%) | 21 (15%) |
-| Fortran | 426 (68%) | 104 (76%) |
+| Fortran | 427 (68%) | 104 (76%) |
 | Java | 3 (0%) | 1 (1%) |
 | MATLAB/Octave | 53 (8%) | 8 (6%) |
 | Python | 2 (0%) | 0 (0%) |

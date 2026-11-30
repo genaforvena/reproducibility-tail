@@ -1,0 +1,2 @@
+VALUE Re omega(z) first boundary row (shipped C/Drivers/results.dat) -3.689001
+VALUE Im omega(z) first boundary row (shipped C/Drivers/results.dat) 3.962752

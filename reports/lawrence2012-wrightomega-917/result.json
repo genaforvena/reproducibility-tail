@@ -1,0 +1,92 @@
+{
+  "paper": {
+    "short": "lawrence2012-wrightomega-917",
+    "title": "Algorithm 917: Complex Double-Precision Evaluation of the Wright omega Function",
+    "year": 2012,
+    "doi": null
+  },
+  "field": "numerics (special functions, complex double-precision evaluation)",
+  "stack": "C/C++",
+  "field_class": "numerics",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "The first row of the authors' shipped C/Drivers/results.dat in Netlib 917.zip is '-2.000000 6.283185 -3.689001 3.962752' (columns: Re z, Im z, Re omega(z), Im omega(z)). test_boundary.c generates that row at z = nextafter(-2.0,1.0) + i*nextafter(2*pi,-1.0), region 1 boundary, i=0, by calling wrightomega_ext; the claimed values are the computed Re and Im columns, compared componentwise with an absolute tolerance of 1e-5 fixed by the scout at 2026-11-27T19:05:12Z. Deterministic: no random numbers and the inputs are hard-coded. The ACM article was not fetched; this is a shipped-reference (artifact match) claim.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/lawrence2012-wrightomega-917/evidence/reference/results.dat",
+      "sha256": "f384b2203cc20cc0f01ec7804d971564d39f72fad5f6fd48f7848b5cf1d61b82",
+      "archive": "https://netlib.org/toms/917.zip, sha256 8b5a2600d54a8376f24485680bb352f8afa0dcdfbdfdd5c8ace4d07e28eb39eb, 35896 bytes; results.dat is member 917/C/Drivers/results.dat of that zip"
+    },
+    "values": [
+      {
+        "name": "Re omega(z) first boundary row (shipped C/Drivers/results.dat)",
+        "paper": -3.689001,
+        "tol_abs": 1e-05,
+        "ours": -3.689001
+      },
+      {
+        "name": "Im omega(z) first boundary row (shipped C/Drivers/results.dat)",
+        "paper": 3.962752,
+        "tol_abs": 1e-05,
+        "ours": 3.962752
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched https://netlib.org/toms/917.zip in the sandbox with --fetch; 35896 bytes, sha256 8b5a2600...eb39eb recorded, and six pinned members hash-checked after unpacking with Python zipfile (never executed as a script). G1: in /work/unpack/917/C/Drivers ran the authors' unchanged Makefile target 'make' (its all target compiles test_boundary.c with -I../Src, links ../Src/wright.o with -lm, and runs ./test_boundary), build_exit=0, then ran ./test_boundary under a 300 s timeout, run_exit=0, producing 3200 rows. The generated Results.dat is byte-identical to the shipped results.dat (both sha256 f384b220...d61b82). Pass 2 unpacked the same archive bytes afresh into /work/pass2 and compiled the same two unchanged sources with cc -std=gnu99 -O0 -ffp-contract=off -I../Src -lm; build_exit=0, run_exit=0, 3200 rows, again byte-identical to the reference and to pass 1. The first row printed -2.000000 6.283185 -3.689001 3.962752 in both passes. No source patch, stub, dependency install or reimplementation was used.",
+  "queue_commit": "136bc891feb2cce38c8af45d829dbb88d14a96fb",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own C/Drivers/Makefile compiled the unchanged test_boundary.c and C/Src/wright.c with the host cc 13.3.0 and their documented -lm link, build_exit=0; the unchanged ./test_boundary finished with run_exit=0 and its first row matched the shipped results.dat exactly. No patch or workaround was needed.",
+    "log": "reports/lawrence2012-wrightomega-917/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "Artifact match: the first boundary row and all 3200 rows of the generated Results.dat are byte-identical to the shipped C/Drivers/results.dat in pass 1 (authors' Makefile) and pass 2 (fresh unpack, -O0 -ffp-contract=off); both compiled and ran without modifying a source file."
+  },
+  "recipe": "reports/lawrence2012-wrightomega-917/recipe.sh",
+  "evidence": [
+    "reports/lawrence2012-wrightomega-917/evidence/fetch.log",
+    "reports/lawrence2012-wrightomega-917/evidence/fetched-sizes.txt",
+    "reports/lawrence2012-wrightomega-917/evidence/compiler.txt",
+    "reports/lawrence2012-wrightomega-917/evidence/member-hashes.txt",
+    "reports/lawrence2012-wrightomega-917/evidence/unpack-inspect.log",
+    "reports/lawrence2012-wrightomega-917/evidence/reference/results.dat",
+    "reports/lawrence2012-wrightomega-917/evidence/wright.c",
+    "reports/lawrence2012-wrightomega-917/evidence/wright.h",
+    "reports/lawrence2012-wrightomega-917/evidence/Src-Makefile",
+    "reports/lawrence2012-wrightomega-917/evidence/test_boundary.c",
+    "reports/lawrence2012-wrightomega-917/evidence/Drivers-Makefile",
+    "reports/lawrence2012-wrightomega-917/evidence/original-attempt.log",
+    "reports/lawrence2012-wrightomega-917/evidence/pass1-results.dat",
+    "reports/lawrence2012-wrightomega-917/evidence/pass2-run.log",
+    "reports/lawrence2012-wrightomega-917/evidence/pass2-results.dat",
+    "reports/lawrence2012-wrightomega-917/evidence/diff-pass1-vs-reference.txt",
+    "reports/lawrence2012-wrightomega-917/evidence/diff-pass2-vs-reference.txt",
+    "reports/lawrence2012-wrightomega-917/evidence/diff-pass1-vs-pass2.txt",
+    "reports/lawrence2012-wrightomega-917/evidence/values.txt",
+    "reports/lawrence2012-wrightomega-917/evidence/recipe-run.log",
+    "reports/lawrence2012-wrightomega-917/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T15:43:54Z",
+      "kind": "clean",
+      "values": {
+        "Re omega(z) first boundary row (shipped C/Drivers/results.dat)": -3.689001,
+        "Im omega(z) first boundary row (shipped C/Drivers/results.dat)": 3.962752
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/lawrence2012-wrightomega-917/evidence/replay-2026-11-30T154354Z.log",
+      "seconds": 3
+    }
+  ]
+}

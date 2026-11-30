@@ -1,0 +1,3 @@
+ 52693 /work/751.gz
+213292 /work/pre/751.shar
+265985 total

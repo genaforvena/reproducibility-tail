@@ -1,0 +1,87 @@
+{
+  "paper": {
+    "short": "renka1996-tripack-751",
+    "title": "Algorithm 751: TRIPACK",
+    "year": 1996,
+    "doi": "10.1145/225545.225546"
+  },
+  "field": "numerics (constrained two-dimensional Delaunay triangulation)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "In the shipped RES member of Netlib 751.gz, line 8, 'Maximum triangle aspect ratio =  0.480E+00', written by driver.f FORMAT 410 (5X,'Maximum triangle aspect ratio = ',E10.3) from TRMTST's maximum over the Delaunay triangles of CIRCUM's inscribed-radius/circumradius ratio on the 12 hard-coded test nodes, before ADDCST. Absolute tolerance 5e-4, fixed by the scout at 2026-11-30T15:07:40Z before any run; the value is a triangulation output, not an input echo, and the path has no RNG, clock or host constant.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/renka1996-tripack-751/evidence/reference/RES.txt",
+      "sha256": "3e46d7d94355dd54828e6ce31d32317cc3293bbda738fc9d05ed8cb90367c381",
+      "archive": "www.netlib.org/toms/751.gz, sha256 d0ffe23c752698fc288affdba3efd2e4745661d4dee3fbdf277f2c04b33e436c; RES is a member of the gunzipped shell archive (sha256 3afdebc1ce3b1a903824156a2eb9cd2a04ff5f242f028bffb6a28bfc8bc67da3)"
+    },
+    "values": [
+      {
+        "name": "Maximum triangle aspect ratio (shipped RES, TRITEST N=12)",
+        "paper": 0.48,
+        "tol_abs": 0.0005,
+        "ours": 0.48
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched www.netlib.org/toms/751.gz inside the sandbox with --fetch and checked the registered sha256 d0ffe23c...436c; gunzipped to a 213292-byte shell archive with sha256 3afdebc1...67da3. The archive was never executed: impl/shar_unpack.py interprets only its cd and cat-heredoc lines and copies four heredoc bodies verbatim. The unpacked RES, driver.f and src.f hashes matched the scout's reference and the recipe's pins. G1: the authors' unchanged Drivers/Fortran77/Sp/driver.f and Src/Fortran77/Sp/src.f built with conda-forge gfortran 16.2.0 at -O2 (build_exit=0, empty stderr) and ran under a 120 s timeout (run_exit=0, empty stderr and stdout); TRITEST writes RES in the working directory and its aspect-ratio line is 0.480E+00. Pass 2 from a fresh unpack of the same archive bytes with -O0 also succeeded and produced the same value. All three 3742-byte RES files are byte-identical; the three diff files are empty. The recipe's parser requires one aspect-ratio line in each and exact agreement across the three before printing the VALUE line.",
+  "queue_commit": "d6a5da4249ab029751b331f1b0b342c07c8c43b9",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own driver.f and Src/src.f built and ran as documented inside the sandbox with no patches: gfortran -O2 -o /work/driver-as-is <unpacked>/Drivers/Fortran77/Sp/driver.f <unpacked>/Src/Fortran77/Sp/src.f, then /work/driver-as-is with a 120 s timeout in a clean directory. build_exit=0, run_exit=0; the RES aspect ratio printed by the run equals the shipped reference. The only new file is the parser that unpacks the shell archive without executing it.",
+    "log": "reports/renka1996-tripack-751/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: the aspect ratio parses as 0.48 in the authors' shipped RES (3742 B, sha256 3e46d7d9...e381), in the -O2 run and in the fresh -O0 run; all three agree exactly and their RES files are byte-identical."
+  },
+  "recipe": "reports/renka1996-tripack-751/recipe.sh",
+  "evidence": [
+    "reports/renka1996-tripack-751/evidence/fetch.log",
+    "reports/renka1996-tripack-751/evidence/fetched-sizes.txt",
+    "reports/renka1996-tripack-751/evidence/gfortran-version.txt",
+    "reports/renka1996-tripack-751/evidence/unpack.log",
+    "reports/renka1996-tripack-751/evidence/reference/RES.txt",
+    "reports/renka1996-tripack-751/evidence/driver.f",
+    "reports/renka1996-tripack-751/evidence/original-attempt.log",
+    "reports/renka1996-tripack-751/evidence/build1-stderr.txt",
+    "reports/renka1996-tripack-751/evidence/pass1-RES.txt",
+    "reports/renka1996-tripack-751/evidence/pass1-stderr.txt",
+    "reports/renka1996-tripack-751/evidence/out-pass1-stdout.txt",
+    "reports/renka1996-tripack-751/evidence/pass2-run.log",
+    "reports/renka1996-tripack-751/evidence/pass2-unpack.log",
+    "reports/renka1996-tripack-751/evidence/build2-stderr.txt",
+    "reports/renka1996-tripack-751/evidence/pass2-RES.txt",
+    "reports/renka1996-tripack-751/evidence/pass2-stderr.txt",
+    "reports/renka1996-tripack-751/evidence/diff-pass1-vs-reference.txt",
+    "reports/renka1996-tripack-751/evidence/diff-pass2-vs-reference.txt",
+    "reports/renka1996-tripack-751/evidence/diff-pass1-vs-pass2.txt",
+    "reports/renka1996-tripack-751/evidence/values.txt",
+    "reports/renka1996-tripack-751/evidence/recipe-run.log",
+    "reports/renka1996-tripack-751/impl/shar_unpack.py",
+    "reports/renka1996-tripack-751/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T15:13:17Z",
+      "kind": "clean",
+      "values": {
+        "Maximum triangle aspect ratio (shipped RES, TRITEST N=12)": 0.48
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/renka1996-tripack-751/evidence/replay-2026-11-30T151317Z.log",
+      "seconds": 61
+    }
+  ]
+}

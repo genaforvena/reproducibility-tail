@@ -1,0 +1,1 @@
+VALUE Maximum triangle aspect ratio (shipped RES, TRITEST N=12) 0.48

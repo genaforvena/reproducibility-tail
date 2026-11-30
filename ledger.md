@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-133 papers attempted.
+134 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 32 |
+| A | authors' code, run clean | 33 |
 | B | authors' code with build fixes | 77 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 120, other 4, statistics 6
-By stack: C/C++ 19, Fortran 100, Java 1, MATLAB/Octave 7, R 5, other 1
-By decade: 0 1, 1960 4, 1970 19, 1980 11, 1990 42, 2000 35, 2010 21
+By field: astronomy 1, biology 1, ecology 1, numerics 121, other 4, statistics 6
+By stack: C/C++ 19, Fortran 101, Java 1, MATLAB/Octave 7, R 5, other 1
+By decade: 0 1, 1960 4, 1970 19, 1980 11, 1990 43, 2000 35, 2010 21
 
-Data as of 2026-11-30T15:07:40Z (the newest replay or funnel entry).
+Data as of 2026-11-30T15:13:17Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-133 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+134 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **619 candidates considered from 4 of 4 frames: 132 attempted (21%), 0 unreachable, 487 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 88 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 35 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 88 (did not run), not-possible 3 (no code exists to run), partial 7 (ran only through a workaround or for part of the claim), succeeded 36 (ran as documented).
 
 ## Results
 
@@ -322,6 +322,7 @@ Authors' original artifact, among all attempted papers: failed 88 (did not run),
 | [purcell2011-fig5-hopf](reports/purcell2011-fig5-hopf/result.md) | biology · 2011 · MATLAB/Octave | Input concentration I (nM) of the Hopf bifurcation of equilibrium c1, Figure 5 caption (~7 nM) (Hopf input I (nM)) | 7 ± 0.5 | 7.1875 | 0.1875 | 38% | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-11-26 ok |
 | [rbg08-pds-table1-counts](reports/rbg08-pds-table1-counts/result.md) | astronomy · 2008 · Fortran | Table 1 counts, alpha = 5 deg, r2 = 0.4 h^-1 Gpc, N_p = 1000, no preselection (withdrawn by scout at 5fc5049) (N_A) | 1317 ± 132 | – | – | – | - | · · · · | - | blocked | never clean |
 | [rbg08-pds-table1-counts](reports/rbg08-pds-table1-counts/result.md) | astronomy · 2008 · Fortran | Table 1 counts, alpha = 5 deg, r2 = 0.4 h^-1 Gpc, N_p = 1000, no preselection (withdrawn by scout at 5fc5049) (N_C) | 52 ± 5 | – | – | – | - | · · · · | - | blocked | never clean |
+| [renka1996-tripack-751](reports/renka1996-tripack-751/result.md) | numerics · 1996 · Fortran | In the shipped RES member of Netlib 751.gz, line 8, 'Maximum triangle aspect ratio =  0.480E+00', written by driver.f FORMAT 410 (5X,'Maximum triangle aspect ratio = ',E10.3) from TRMTST's maximum over the Delaunay triangles of CIRCUM's inscribed-radius/circumradius ratio on the 12 hard-coded test nodes, before ADDCST. Absolute tolerance 5e-4, fixed by the scout at 2026-11-30T15:07:40Z before any run; the value is a triangulation output, not an input echo, and the path has no RNG, clock or host constant. (Maximum triangle aspect ratio (shipped RES, TRITEST N=12)) [shipped reference output] | 0.48 ± 0.0005 | 0.48 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [renka1997-ssrfpack-773](reports/renka1997-ssrfpack-773/result.md) | numerics · 1997 · Fortran | FF(I=16,J=16) of the SSRFTEST output grid (MFLAG=1, VT=TRUE, SCALE=TRUE, 33 nodes), i.e. line 562 of the shipped reference RES. Paper value 0.4441613 (the shipped reference output; the paper text was not reachable), absolute tolerance 1e-6 (fixed before any run). Registered 2026-11-27T03:36Z. (FF(16,16) of SSRFTEST grid) [shipped reference output] | 0.444161 ± 1e-06 | – | – | – | original | ✓ · ✓ · | - | blocked | never clean |
 | [renka1997-stripack-772](reports/renka1997-stripack-772/result.md) | numerics · 1997 · Fortran | The latitude printed in the shipped Fortran77/Drivers/Sp/res for the Voronoi region of node 1, triangle 8: 73.826469. STRITEST hard-codes nine nodes, calls TRMESH, CRLIST and SCOORD, and prints the circumcenter latitude with format 5X,I5,2F15.6,F15.6; the value exists only after the triangulation and spherical conversion, not in the input. (voronoi_lat_tri8_9nodes) [shipped reference output] | 73.8265 ± 0.001 | 73.8265 | -7e-06 | 1% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [renka1999-cshep2d-790](reports/renka1999-cshep2d-790/result.md) | numerics · 1999 · Fortran | The Max Error for interpolation function 1, node set 1 (N=100, NI=33, NC=17, NW=30, NR=6), printed by CS2TST to res1_2, is 0.0451, as in the shipped reference output. Absolute tolerance 5e-5 (half of the last printed unit). (CS2TST node set 1, function 1, Max Error (4 decimal print)) [shipped reference output] | 0.0451 ± 5e-05 | 0.0451 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |

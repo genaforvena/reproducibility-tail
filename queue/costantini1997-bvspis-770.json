@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Algorithm 770: BVSPIS: A Package for Computing Boundary-Valued Shape-Preserving Interpolating Splines",
+    "authors": ["P. Costantini"],
+    "year": 1997,
+    "venue": "ACM Transactions on Mathematical Software 23,2 (June 1997) pp. 252-254 (algorithm); pp. 229-251 (accompanying paper 'Boundary-valued shape-preserving interpolating splines')",
+    "doi": "10.1145/264029.264050",
+    "url": "https://www.netlib.org/toms/770.gz (code archive)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/770.gz",
+    "commit": "Netlib CALGO 770.gz shell archive: Doc/, Drivers/Dp/ and Drivers/Sp/subdirectories with drivers, data and shipped RES files",
+    "archive": "Downloaded by scout 2026-11-30 from www.netlib.org/toms/770.gz (58249 bytes gzip, sha256 a0dd6e64ff4b9577d695cf1afe84190b00ee20c2013026e645b3fe5141f7f75c); gunzips to a 285471-byte shell archive (sha256 bcba5a2d68b989f3929561aa109d33a18ce132c1649a90cd94907dd88d01cb62). Extracted members include Doc/readme.doc (1235 B, sha256 0bcd66eba9358b1c29bc42177964f134ae9db14ae8b8d0803c899c9df986026a), Drivers/Dp/driver.f (24228 B, sha256 dcbcb986dbc46b95891d651875ee2ff263f0b09f60232aa82145a3777586b3ea), Drivers/Dp/data1 (368 B, sha256 cf4bce4ed7d3f1aa3c8f3b6e7cb4c111506859321de9c4c70cd791fe63288947), Drivers/Dp/RES (9468 B, sha256 d708ce225e1f7de6024d2ee17faacb56e37df6eef42c5f3063c06a612cd71ccb). No compilation or run by scout.",
+    "archive_sha256": "a0dd6e64ff4b9577d695cf1afe84190b00ee20c2013026e645b3fe5141f7f75c",
+    "note": "The .gz is a shell archive: extract it, do not execute paper code as scout. Build Drivers/Dp/driver.f with Src/Dp/src.f in the same directory; the driver reads data1 and data2 from the working directory and writes its computed output to RES. The shipped Drivers/Dp/RES is the authors' double-precision reference output."
+  },
+  "field": "numerics (boundary-valued shape-preserving cubic spline interpolation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped Drivers/Dp/RES, under 'EXAMPLE  N. 1' and the table headed 'VALUES OF THE FIRST DERIVATIVES AT THE KNOTS' / 'I  D(I)', the row '          0      -0.159087947'. driver.f example 1 reads the 11 points in data1, sets N=3 (degree), K=1 (continuity), OPT=210 (slopes as the best approximation to Bessel estimates, no boundary conditions, no constraints), EPS=KMAX=MAXSTP=0, calls DBVSSC, then calls DWRTO/DWRT1A; FORMAT 50 is (9X,I2,5X,F13.9), so D(0) is printed to nine decimal places.",
+    "reference": {
+      "file": "Drivers/Dp/RES member of www.netlib.org/toms/770.gz (9468 bytes)",
+      "sha256": "d708ce225e1f7de6024d2ee17faacb56e37df6eef42c5f3063c06a612cd71ccb",
+      "archive": "www.netlib.org/toms/770.gz, sha256 a0dd6e64ff4b9577d695cf1afe84190b00ee20c2013026e645b3fe5141f7f75c"
+    },
+    "paper_value": "-0.159087947 (authors' shipped double-precision RES, EXAMPLE 1, first derivative at knot 0; the paper's article body was not read)",
+    "metric": "First-derivative spline coefficient D(0) at x(0)=0 computed by DBVSSC from the fixed nonuniform data1 points, for the classical cubic Bessel interpolant (degree 3, continuity 1, optimal Bessel slopes).",
+    "determinism": "deterministic: all example inputs are literal constants in driver.f and data1, no RNG, clock or seed is used; 'four random points' in example 5 means four hard-coded abscissae (1.27, -0.5, 5.7, 3.5), not a random generator.",
+    "values": [
+      {
+        "name": "EXAMPLE 1 D(0) (shipped Drivers/Dp/RES)",
+        "paper": -0.159087947,
+        "tol_abs": 1e-07
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 1e-07,
+      "basis": "Fixed before any run at 2026-11-30T14:08:51Z. RES prints nine decimals (F13.9), so 1e-7 allows for last-digit compiler/rounding variation while remaining far below the spacing of the neighbouring knot derivatives (the same table prints 0.756827151 at knot 1 and -0.935488313 at knot 5). A wrong degree, option, slope rule or input point moves D(0) by orders of magnitude more than 1e-7. G0 holds: -0.159087947 is the computed spline coefficient, not an input value and not a closed-form answer. Not to be loosened after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes on one CPU: extract the shar, compile the double-precision driver with the supplied source, run it on data1 and data2, compare the printed D(0) with RES.",
+    "data_size": "58249-byte gzip archive; inputs are fixed constants in data1 and driver.f, no external data.",
+    "data_licence": "Netlib CALGO archive, ACM redistribution terms; rerun should record the licence it finds."
+  },
+  "why": "The 1997 Fortran package ships a self-contained double-precision driver, fixed input data and expected output with a nine-decimal computed coefficient; it adds an older Fortran spline entry to a queue otherwise dominated by later libraries.",
+  "registered": "2026-11-30T14:08:51Z"
+}

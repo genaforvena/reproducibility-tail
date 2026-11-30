@@ -1,0 +1,86 @@
+{
+  "paper": {
+    "short": "martello2007-binpack3d-864",
+    "title": "Algorithm 864: General and Robot-Packable Variants of the Three-Dimensional Bin Packing Problem",
+    "year": 2007,
+    "doi": "10.1145/1206040.1206047"
+  },
+  "field": "numerics (combinatorial optimization: exact three-dimensional bin packing)",
+  "stack": "C/C++",
+  "field_class": "numerics",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "In line 3 of the shipped C/Dp/Drivers/res1 member of Netlib 864.zip, ' 1 : lb 18 z 18 node         0 iter         2 time   0.02'. driver.c line 436 prints z=ub after binpack3d is called on test v=1; maketest ran after srand(v+n)=36 from data1 (n=35, bdim=40, type=4, nodelimit=iterlimit=timelimit=packingtype=0), and the same row prints lb=18, certifying the bin count as optimal. The registered quantity is the computed z, not the machine-dependent time column. Absolute tolerance 0, fixed by the scout at 2026-11-30T14:46:48Z before any run.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/martello2007-binpack3d-864/evidence/reference/res1.txt",
+      "sha256": "84982b26f3c44b209ba266187f203945a54bccc5f8411a825b8d34f31fa1f379",
+      "archive": "www.netlib.org/toms/864.zip, sha256 749fa0e1dccf0d64b5aa39630c9dd188eaaaa282c5d6e3020241c1407e83110e; res1 is member 864/C/Dp/Drivers/res1 of that zip"
+    },
+    "values": [
+      {
+        "name": "TEST 1 z (shipped C/Dp/Drivers/res1)",
+        "paper": 18,
+        "tol_abs": 0,
+        "ours": 18
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched www.netlib.org/toms/864.zip inside the sandbox with --fetch; sha256 749fa0e1...810e and 90408 bytes matched the registration, as did the four pinned members (src.c c9b44eb2...96e, driver.c 57a0f6fd...2cf, data1 21c80565...110, res1 84982b26...379). The zip was unpacked with Python zipfile, never executed. G1: built the authors' unchanged C/Dp/Src/src.c and C/Dp/Drivers/driver.c with their documented 'gcc -ansi -o 3dbpp -O5 ... -lm' in a sandbox (build_exit=0; only -Wunused-result warnings in driver.c), then ran it with the authors' data1 on stdin under a 600 s timeout (run_exit=0). TEST 1 printed 'lb 18 z 18 node 0 iter 2 time 0.00' against shipped 'time 0.02'. Pass 2 unpacked the same zip bytes afresh, used -ansi -O0, and ran with the same input: build_exit=0, run_exit=0, stdout byte-identical to pass 1 and differing from res1 only in the machine-dependent time column. The registered z is 18 in all three. The archive's Doc/readme.txt says the code may be used free of charge for research and academic purposes only.",
+  "queue_commit": "f5176924bf38f5a1065813d6f92e8e656c042b78",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' own driver.c and src.c compiled unchanged with their documented gcc -ansi -O5 command and the driver finished with data1 on stdin in the sandbox: build_exit=0, run_exit=0, empty run stderr. The computed TEST 1 z was 18, equal to the shipped res1 value. No source patch, stub or reimplementation was used.",
+    "log": "reports/martello2007-binpack3d-864/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "artifact match: TEST 1 z parses as 18 in the authors' shipped res1 (952 B, sha256 84982b26...379), in the -ansi -O5 run and in the fresh -ansi -O0 run; lb, node and iter columns also agree. Only the explicitly excluded CPU-time column differs from the shipped output."
+  },
+  "recipe": "reports/martello2007-binpack3d-864/recipe.sh",
+  "evidence": [
+    "reports/martello2007-binpack3d-864/evidence/fetch.log",
+    "reports/martello2007-binpack3d-864/evidence/fetched-sizes.txt",
+    "reports/martello2007-binpack3d-864/evidence/gcc-version.txt",
+    "reports/martello2007-binpack3d-864/evidence/member-hashes.txt",
+    "reports/martello2007-binpack3d-864/evidence/reference/res1.txt",
+    "reports/martello2007-binpack3d-864/evidence/data1.txt",
+    "reports/martello2007-binpack3d-864/evidence/src.c",
+    "reports/martello2007-binpack3d-864/evidence/driver.c",
+    "reports/martello2007-binpack3d-864/evidence/original-attempt.log",
+    "reports/martello2007-binpack3d-864/evidence/build1-stderr.txt",
+    "reports/martello2007-binpack3d-864/evidence/pass1-stdout.txt",
+    "reports/martello2007-binpack3d-864/evidence/pass1-stderr.txt",
+    "reports/martello2007-binpack3d-864/evidence/pass2-run.log",
+    "reports/martello2007-binpack3d-864/evidence/build2-stderr.txt",
+    "reports/martello2007-binpack3d-864/evidence/pass2-stdout.txt",
+    "reports/martello2007-binpack3d-864/evidence/pass2-stderr.txt",
+    "reports/martello2007-binpack3d-864/evidence/diff-pass1-vs-reference.txt",
+    "reports/martello2007-binpack3d-864/evidence/diff-pass2-vs-reference.txt",
+    "reports/martello2007-binpack3d-864/evidence/diff-pass1-vs-pass2.txt",
+    "reports/martello2007-binpack3d-864/evidence/values.txt",
+    "reports/martello2007-binpack3d-864/evidence/recipe-run.log",
+    "reports/martello2007-binpack3d-864/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-11-30T15:20:24Z",
+      "kind": "clean",
+      "values": {
+        "TEST 1 z (shipped C/Dp/Drivers/res1)": 18.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/martello2007-binpack3d-864/evidence/replay-2026-11-30T152024Z.log",
+      "seconds": 6
+    }
+  ]
+}

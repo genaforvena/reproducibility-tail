@@ -1,0 +1,29 @@
+/work/pre/864/C/Dp/Drivers/driver.c: In function ‘readtest’:
+/work/pre/864/C/Dp/Drivers/driver.c:321:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  321 |   fscanf(in,"%d %d %d %d", &n, &w, &h, &d);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/pre/864/C/Dp/Drivers/driver.c:324:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  324 |     fscanf(in,"%d %d %d", &w, &h, &d);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/pre/864/C/Dp/Drivers/driver.c: In function ‘main’:
+/work/pre/864/C/Dp/Drivers/driver.c:407:5: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  407 |     scanf("%d", &n);
+      |     ^~~~~~~~~~~~~~~
+/work/pre/864/C/Dp/Drivers/driver.c:409:5: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  409 |     scanf("%d", &bdim);
+      |     ^~~~~~~~~~~~~~~~~~
+/work/pre/864/C/Dp/Drivers/driver.c:411:5: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  411 |     scanf("%d", &type);
+      |     ^~~~~~~~~~~~~~~~~~
+/work/pre/864/C/Dp/Drivers/driver.c:413:5: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  413 |     scanf("%d", &nodelimit);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+/work/pre/864/C/Dp/Drivers/driver.c:415:5: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  415 |     scanf("%d", &iterlimit);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+/work/pre/864/C/Dp/Drivers/driver.c:417:5: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  417 |     scanf("%d", &timelimit);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+/work/pre/864/C/Dp/Drivers/driver.c:419:5: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  419 |     scanf("%d", &packingtype);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~

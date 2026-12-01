@@ -12,17 +12,17 @@
     "commit": "ACM CALGO archive 792.zip, fetched 2026-12-01; contains the Fortran 77 CS2TST driver, CSHEP2D source and fixed test data",
     "archive": "ACM CALGO 792.zip, sha256 6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b",
     "archive_sha256": "6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b",
-    "note": "The Original/Fortran77/Drivers/Sp/driver.f CS2TST program uses Algorithm 792's TESTDT and TSTFN1 routines plus the included src_790.f CSHEP2D interpolator. Fixed stdin data selects node set 1, functions 1–10, NC=17, NW=30, NR=6. The shipped stdout reference is Original/Fortran77/Drivers/Sp/res. No candidate code was executed during scouting."
+    "note": "The Original/Fortran77/Drivers/Sp/driver.f CS2TST program uses Algorithm 792's TESTDT and TSTFN1 routines plus the included src_790.f CSHEP2D interpolator. Fixed stdin data selects node set 1, functions 1–10, NC=17, NW=30, NR=6. The shipped stdout reference is Original/Fortran77/Drivers/Sp/res1_2. The sibling res file is an interactive prompt transcript. No candidate code was executed during scouting."
   },
   "field": "numerics (scattered-data interpolation accuracy tests)",
   "stack": "Fortran",
   "claim": {
     "source": "artifact-reference",
     "determinism": "deterministic",
-    "location": "Shipped reference output Original/Fortran77/Drivers/Sp/res inside 792.zip, node set 1 block, final line: Average SSE/SSM over the test functions = 0.004865.",
+    "location": "Shipped reference output Original/Fortran77/Drivers/Sp/res1_2 inside 792.zip, node set 1 block, final line: Average SSE/SSM over the test functions = 0.004865.",
     "reference": {
-      "file": "Original/Fortran77/Drivers/Sp/res inside 792.zip",
-      "sha256": "d67ebee4d5072e5b789790358ff50fc6bf1ce6ed2418495715d03bee754eb7bc",
+      "file": "Original/Fortran77/Drivers/Sp/res1_2 inside 792.zip",
+      "sha256": "2b2fb1ee4f8d6e40606c3cc0f74aebbc4fffb367952ed8101a9c4df397a48164",
       "archive": "https://calgo.acm.org/792.zip, sha256 6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b"
     },
     "metric": "Mean across ten fixed test functions of SSE/SSM on the 33-by-33 interpolation grid, using node set 1 and CSHEP2D parameters NC=17, NW=30, NR=6; printed by the shipped CS2TST driver.",
@@ -31,12 +31,12 @@
       {
         "name": "Mean SSE/SSM, node set 1, functions 1–10",
         "paper": "0.004865",
-        "tol_abs": 0.00001
+        "tol_abs": 0.0000005
       }
     ],
     "tolerance": {
-      "abs": 0.00001,
-      "basis": "The reference prints the aggregate to six decimal places, so print rounding is at most 5e-7. The 1e-5 absolute tolerance allows modest compiler and floating-point variation while remaining far below a materially different interpolation error; fixed before any run and not to be loosened afterward."
+      "abs": 0.0000005,
+      "basis": "This exact-string claim prints six decimal places, so the method contract requires an absolute tolerance equal to half a unit in the last printed decimal (5e-7). This is the fixed exact-string tolerance; the raw output token must match character for character."
     }
   },
   "cost": {

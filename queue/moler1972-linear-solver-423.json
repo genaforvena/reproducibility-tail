@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Algorithm 423: Linear Equation Solver",
+    "authors": [
+      "Cleve B. Moler"
+    ],
+    "year": 1972,
+    "venue": "ACM Collected Algorithms; Communications of the ACM 15(4), April 1972, p. 274",
+    "doi": null,
+    "url": "https://dblp.org/rec/journals/cacm/Moler72a"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/423.gz",
+    "commit": "Netlib TOMS archive 423.gz",
+    "archive": "Fetched 2026-12-01; shell-archive source inspected as text only, not executed.",
+    "archive_sha256": "5c020b84d8b6b5c18e98793674ad2d4308bdee1a6d53bc5d5b58898046341560",
+    "note": "Contains DECOMP/SOLVE Fortran source, a fixed 3 by 3 test driver and its reference output."
+  },
+  "field": "numerics (linear algebra)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: the driver constructs the same 3 by 3 matrix and right-hand side on every run.",
+    "location": "Shipped Fortran/Sp/Drivers/res, section SOLVE returns the solution. The driver calls DECOMP then SOLVE on the constructed matrix and right-hand side; the second solution component is printed as 2.00000. This checks the published solver artifact’s computed output; the known solution is used as the test oracle, not as the numerical contribution.",
+    "reference": {
+      "file": "Fortran/Sp/Drivers/res",
+      "sha256": "104e0e4ccf8110934b4587bd91dd224e0cd4974840a245ca63522b0fa4f7ef88",
+      "archive": "https://netlib.org/toms/423.gz, SHA256 5c020b84d8b6b5c18e98793674ad2d4308bdee1a6d53bc5d5b58898046341560"
+    },
+    "paper_value": 2.0,
+    "metric": "Second component of the solution returned by SOLVE for the bundled driver system.",
+    "values": [
+      {
+        "name": "Driver solution component 2",
+        "paper": 2.0,
+        "tol_abs": 5e-06
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-06,
+      "basis": "Fixed before any run at 2026-12-01T10:01:00Z. The shipped reference prints five digits after the decimal; half one unit in its last printed place preserves the value while allowing output rounding."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute for the fixed 3 by 3 test case.",
+    "data_size": "Netlib archive is 2,376 compressed bytes; no external data.",
+    "data_licence": "Public Netlib TOMS archive; no separate code licence is stated in the archive."
+  },
+  "why": "The archive contains the original Fortran solver, a fixed test driver and shipped output, so its numeric solver result can be checked without running a paper implementation chosen after the fact.",
+  "registered": "2026-12-01T10:01:00Z"
+}

@@ -1,0 +1,73 @@
+{
+  "paper": {
+    "short": "kodama2008-cylindrical-functions-877",
+    "title": "A Subroutine Package for Cylindrical Functions of Complex Order and Nonnegative Argument",
+    "year": 2008,
+    "doi": "10.1145/1377596.1377600"
+  },
+  "field": "numerics (special functions)",
+  "field_class": "numerics",
+  "stack": "Fortran 95 (Netlib TOMS 877 archive: Fortran95/Dp/Src/pack_bes.f95 and Fortran95/Dp/Drivers/test_program.f95)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Shipped reference output: maximum Wronskian error for equation (1) in Test 1 of the bundled double-precision test program, 2.36E-13.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "TEST1_EQ1_WRONSKIAN_ERR_MAX",
+        "paper": 2.36e-13,
+        "tol_abs": 5e-14,
+        "ours": 2.05e-13
+      }
+    ],
+    "reference": {
+      "file": "reports/kodama2008-cylindrical-functions-877/evidence/shipped-test_program_08.out",
+      "archive": "https://netlib.org/toms/877.zip, SHA256 b62faf3d8f6c467bb8889583b3a609a45b617921e2d864f0e8122d5907105e72, file 877/Fortran95/Dp/Drivers/test_program_08.out",
+      "sha256": "53d63f9650e07ea3208b7a497cad9eb24aec084862f0c58f23eb363de64ed50a"
+    }
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The archive README documents concatenating pack_bes.f95 then test_program.f95, compiling, and running the resulting test_program. In the sandbox I concatenated those unmodified files in that order, compiled with conda-forge gfortran_linux-64 14.2.0, and ran all Tests 1-9. Exit 0; runtime 21.95 seconds. Test 1 equation (1) reports 2.05E-13 against the shipped 2.36E-13; absolute difference 3.1e-14 is within the registered 5e-14 tolerance. No source was changed.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' documented full test program compiled and completed all nine tests successfully.",
+    "log": "reports/kodama2008-cylindrical-functions-877/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/kodama2008-cylindrical-functions-877/recipe.sh",
+  "queue_commit": "7d01dc1",
+  "evidence": [
+    "reports/kodama2008-cylindrical-functions-877/evidence/877.zip",
+    "reports/kodama2008-cylindrical-functions-877/evidence/environment.txt",
+    "reports/kodama2008-cylindrical-functions-877/evidence/original-stdout.log",
+    "reports/kodama2008-cylindrical-functions-877/evidence/original-time.log",
+    "reports/kodama2008-cylindrical-functions-877/evidence/original-test_program_08.out",
+    "reports/kodama2008-cylindrical-functions-877/evidence/shipped-test_program_08.out",
+    "reports/kodama2008-cylindrical-functions-877/evidence/recipe-run.log",
+    "reports/kodama2008-cylindrical-functions-877/evidence/replay-2026-12-01T133327Z.log",
+    "reports/kodama2008-cylindrical-functions-877/evidence/original-attempt.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T13:33:27Z",
+      "kind": "clean",
+      "values": {
+        "TEST1_EQ1_WRONSKIAN_ERR_MAX": 2.05e-13
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/kodama2008-cylindrical-functions-877/evidence/replay-2026-12-01T133327Z.log",
+      "seconds": 79
+    }
+  ]
+}

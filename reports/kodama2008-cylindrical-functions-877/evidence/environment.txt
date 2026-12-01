@@ -1,0 +1,5 @@
+OS=Linux x86_64
+micromamba=2.10.0
+GNU Fortran (conda-forge gcc 14.2.0-2) 14.2.0
+package=gfortran_linux-64=14.2.0 (conda-forge)
+b62faf3d8f6c467bb8889583b3a609a45b617921e2d864f0e8122d5907105e72  /work/877.zip

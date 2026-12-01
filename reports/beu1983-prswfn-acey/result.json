@@ -1,0 +1,123 @@
+{
+  "paper": {
+    "short": "beu1983-prswfn-acey",
+    "title": "Prolate radial spheroidal wave functions",
+    "year": 1983,
+    "doi": "10.1016/0010-4655(83)90060-7"
+  },
+  "field": "physics (prolate radial spheroidal wave functions)",
+  "field_class": "physics",
+  "stack": "Fortran IV (authors' CPC ACEY/PRSWFN package)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Appendix test-run output row M=0, L=0, C=1; R1(1.005), the first-kind prolate radial spheroidal function at xi=1.005.",
+    "source": "paper-text",
+    "location": "Appended TEST RUN OUTPUT table, row M=0, L=0, C=1, column R1(1.005).",
+    "values": [
+      {
+        "name": "R1(m=0,l=0,c=1,xi=1.005)",
+        "paper": 0.94675,
+        "tol_abs": 5e-06,
+        "ours": 0.94675
+      }
+    ],
+    "determinism": "deterministic"
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The published CPC archive ACEY_v1_0 was found in the Elsevier Data Repository (archive SHA-256 bd8fe5c7470bd87dcbdc6a0f3e21dbfc47b0434c9ff07149d8076dc565a554be). The combined card file does not compile unchanged: the first three records are metadata, sequence-number columns must be ignored, one statement is shifted into the label field, and two 1.E 65 literals are malformed. After installing GNU Fortran 16.2.0 in the sandbox, the source was copied into a cleaned fixed-form source with only those layout/literal repairs; the source also needs -fdefault-real-8 for the 1E65 thresholds. The authors' test program then printed R1(1.005)=9.4675E-01 for M=0,L=0,C=1, matching the registered 0.94675 within 5e-6. The paper's method section (spherical Bessel series and coefficient/eigenvalue procedure, equations (1)-(14)) and its test-run output row were checked against this run.",
+  "queue_commit": "4cfba24853d0afa803c1a08508393e3b4835eb57",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The untouched combined archive file failed as a Fortran source file: no compiler was initially installed, and with GNU Fortran 16.2.0 the first three metadata records and trailing 8-column sequence numbers were parsed as source; subsequent compilation identified malformed fixed-form statement alignment and 1.E 65 literals.",
+    "log": "reports/beu1983-prswfn-acey/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/beu1983-prswfn-acey/recipe.sh",
+  "evidence": [
+    "reports/beu1983-prswfn-acey/evidence/original-attempt.log",
+    "reports/beu1983-prswfn-acey/evidence/run.stdout",
+    "reports/beu1983-prswfn-acey/evidence/manifest.pre",
+    "reports/beu1983-prswfn-acey/evidence/manifest.mid",
+    "reports/beu1983-prswfn-acey/evidence/manifest.post",
+    "reports/beu1983-prswfn-acey/evidence/replay-2026-12-01T182631Z.log",
+    "reports/beu1983-prswfn-acey/evidence/replay-not-run-2026-12-01T181854Z.log",
+    "reports/beu1983-prswfn-acey/evidence/replay-not-run-2026-12-01T182324Z.log",
+    "reports/beu1983-prswfn-acey/evidence/replay-2026-12-01T182500Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T18:18:54Z",
+      "kind": "not-run",
+      "exit": 2,
+      "log": "reports/beu1983-prswfn-acey/evidence/replay-not-run-2026-12-01T181854Z.log",
+      "why": "recipe exited 2 before printing any value",
+      "seconds": 63
+    },
+    {
+      "utc": "2026-12-01T18:23:24Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/beu1983-prswfn-acey/evidence/replay-not-run-2026-12-01T182324Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 58
+    },
+    {
+      "utc": "2026-12-01T18:25:00Z",
+      "kind": "clean",
+      "values": {
+        "R1(m=0,l=0,c=1,xi=1.005)": 0.94675
+      },
+      "ok": false,
+      "why": "recipe exited 2 after printing values",
+      "log": "reports/beu1983-prswfn-acey/evidence/replay-2026-12-01T182500Z.log",
+      "seconds": 62
+    },
+    {
+      "utc": "2026-12-01T18:26:31Z",
+      "kind": "clean",
+      "values": {
+        "R1(m=0,l=0,c=1,xi=1.005)": 0.94675
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/beu1983-prswfn-acey/evidence/replay-2026-12-01T182631Z.log",
+      "seconds": 59
+    }
+  ],
+  "patch": {
+    "kind": "source",
+    "archive_sha256": "bd8fe5c7470bd87dcbdc6a0f3e21dbfc47b0434c9ff07149d8076dc565a554be",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "PRSWFN.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "/work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -ffixed-line-length-72 -fdefault-real-8 /work/source/PRSWFN.f -o /work/prswfn",
+      "/work/prswfn"
+    ],
+    "manifests": {
+      "pre": "reports/beu1983-prswfn-acey/evidence/manifest.pre",
+      "mid": "reports/beu1983-prswfn-acey/evidence/manifest.mid",
+      "post": "reports/beu1983-prswfn-acey/evidence/manifest.post"
+    }
+  }
+}

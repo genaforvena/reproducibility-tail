@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-162 papers attempted.
+163 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 38 |
-| B | authors' code with build fixes | 94 |
+| B | authors' code with build fixes | 95 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 1 |
 | X | not reproduced, cause diagnosed | 4 |
 | - | blocked or not yet run | 24 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 147, other 5, physics 1, statistics 6
-By stack: C/C++ 22, Fortran 122, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
-By decade: 0 1, 1960 7, 1970 21, 1980 13, 1990 51, 2000 42, 2010 27
+By field: astronomy 1, biology 1, ecology 1, numerics 147, other 5, physics 2, statistics 6
+By stack: C/C++ 22, Fortran 123, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
+By decade: 0 1, 1960 7, 1970 21, 1980 14, 1990 51, 2000 42, 2010 27
 
-Data as of 2026-12-01T18:12:00Z (the newest replay or funnel entry).
+Data as of 2026-12-01T18:26:31Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-162 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+163 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **692 candidates considered from 4 of 4 frames: 158 attempted (23%), 12 unreachable, 522 rejected.**
 
@@ -86,7 +86,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the identifier ADQJ. The publisher summary host does not resolve, Wayback has no archived summary, and exact-ID search found no paper or archive; with no method description, there is nothing available to rebuild. | publisher-supplement, wayback | 2026-12-01 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the identifier AASA. Wayback has no archived summary or download route, the live CPC host does not resolve, and exact-ID search found no paper or code record; no method description is available to rebuild. | wayback, publisher-supplement | 2026-12-01 |
 
-Authors' original artifact, among all attempted papers: failed 106 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 107 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
 
 ## Results
 
@@ -147,6 +147,7 @@ Authors' original artifact, among all attempted papers: failed 106 (did not run)
 | [berntsen1992-dcutri-706](reports/berntsen1992-dcutri-706/result.md) | numerics · 1992 · Fortran | Live sample PROGRAM DTEST1 (archive line 1367) run unedited on the TOMS 706 sample integrand exp(x^2+y^2) over triangle (0,0),(2,0),(0,2), EPSREL=1e-5, MAXPTS=2000, prints RESULT=11.181284417019 (tol 1e-9), NEVAL=185 and IFAIL=0 (exact). Registered by scout 73030b9 (artifact-reference). (IFAIL) [shipped reference output] | 0 ± 0 | – | – | – | patched | ✓ ✗ ✓ · | - | blocked | never clean |
 | [berntsen1993-dcutet-720](reports/berntsen1993-dcutet-720/result.md) | numerics · 1993 · Fortran | DTEST1 sample program: RESULT, the integral of exp(x*x+y*y+z*z) over the reference tetrahedron (0,0,0),(1,0,0),(0,1,0),(0,0,1), EPSREL 1e-5, EPSABS 0, MAXPTS 1000. Shipped sample output 'Output produced on a SUN 3/50': RESULT = 0.22779999698986. Absolute tolerance 1e-5. (DTEST1 RESULT (integral of exp(x^2+y^2+z^2) over the reference tetrahedron)) [shipped reference output] | 0.2278 ± 1e-05 | 0.2278 | -2.41474e-15 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |
 | [berry1999-modified-shepard-798](reports/berry1999-modified-shepard-798/result.md) | numerics · 1999 · C/C++ | var1 at zero-based linear index 421 (1-based grid point 2,2,2) of the shipped C++/Test12.nc.uu, decoded from the 798.gz shar: float32 -0.000600692699663341. It is the interpolated value produced by QSHEPM/QSMVAL from the 4000 shipped nodes for test function 1; the closed-form true value at the same point is +1.0596e-5, so a constant or the input value cannot satisfy the claim. Registered tolerance 2e-6 absolute. Shipped reference output, not a number printed in the paper. (modified_shepard_var1_2_2_2) [shipped reference output] | -0.000600693 ± 2e-06 | -0.000600693 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
+| [beu1983-prswfn-acey](reports/beu1983-prswfn-acey/result.md) | physics · 1983 · Fortran | Appendix test-run output row M=0, L=0, C=1; R1(1.005), the first-kind prolate radial spheroidal function at xi=1.005. (R1(m=0,l=0,c=1,xi=1.005)) | 0.94675 ± 5e-06 | 0.94675 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [blom1996-vlugr3-759](reports/blom1996-vlugr3-759/result.md) | numerics · 1996 · Fortran | The shipped EXMPL_28 final-time maximum solution error at T=1.0 on level 4. (max error at T=1 level 4) [shipped reference output] | 0.047 ± 5e-05 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [boland1972-gauss-simpson-439](reports/boland1972-gauss-simpson-439/result.md) | numerics · 1972 · Fortran | TEST01 (integral of F(X)*G(X) from -1 to 1, F=1, G=1/(1+x**2)), table row N = 10, VINT = 2.65082, as printed by the shipped reference output Fortran/Dp/Drivers/res. Registered by scout from the artifact's own output. Tolerance 1e-5 absolute, fixed before any run. (TEST01_VINT_N10) [shipped reference output] | 2.65082 ± 1e-05 | 2.65082 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [boland1972-product-trapezoidal-436](reports/boland1972-product-trapezoidal-436/result.md) | numerics · 1972 · Fortran | TEST01 N=10 VINT printed as 2.65114 in the authors' shipped res member of Netlib 436.gz by their driver.f calling PTRAP(-4, 4, 10, fn00=1, gn00=1/(1+x*x)) with the fixed weight matrix AM(1,1)=AM(2,2)=2, AM(1,2)=AM(2,1)=1; absolute tolerance 5e-6 (TEST01 N=10 VINT (shipped res)) [shipped reference output] | 2.65114 ± 5e-06 | 2.65114 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |

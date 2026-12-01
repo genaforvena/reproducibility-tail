@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "Algorithm 628: An Algorithm for Constructing Canonical Bases of Polynomial Ideals",
+    "authors": [
+      "Franz Winkler",
+      "Bruno Buchberger",
+      "Friedrich Lichtenberger",
+      "Helmut Rolletschek"
+    ],
+    "year": 1985,
+    "venue": "ACM Transactions on Mathematical Software 11(1), March 1985, pp. 66-78",
+    "doi": "10.1145/3147.214316",
+    "url": "https://doi.org/10.1145/3147.214316"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/628.gz",
+    "commit": "Netlib TOMS archive 628.gz",
+    "archive": "Fetched 2026-12-01; Fortran source and embedded manual inspected as text only; no code run.",
+    "archive_sha256": "fba15d82874a9e4cbfa0c35bb3fff0ea1ec5151fa10c78c170427ad2de785e97",
+    "note": "The archive contains the GROEB/GBASIS Fortran package, input-format documentation and sample inputs; the paper supplies a separate three-variable example with its computed Gröbner basis."
+  },
+  "field": "numerics (computer algebra; polynomial ideals)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the polynomial system, rational coefficients and lexicographic term ordering are fixed.",
+    "location": "Section 3, Example 1. For the displayed three-polynomial system and lexicographic term ordering, the paper gives the first polynomial of the computed Gröbner basis as z^7 - (1/2)z^6 + (1/16)z^5 + (13/4)z^4 + (75/16)z^3 - (171/8)z^2 + (133/8)z - 15/4.",
+    "paper_value": 1,
+    "metric": "Coefficient of z^7 in the first polynomial of the lexicographic Gröbner basis for Section 3, Example 1.",
+    "values": [
+      {
+        "name": "Leading coefficient of first basis polynomial",
+        "paper": 1,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "Fixed before any run at 2026-12-01T10:57:30Z. The reported rational coefficient is exactly 1; half a unit makes this an exact integer check while allowing numeric formatting."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes for the paper's three-variable, three-polynomial example; if old SAC-1 support needs reconstruction, the bounded rebuild may take longer.",
+    "data_size": "Netlib archive is 16,795 compressed bytes (99,579 bytes uncompressed); the example input is transcribed from the paper; no external dataset.",
+    "data_licence": "No external data. The paper and Netlib archive do not state a separate code licence; ACM software copyright terms apply."
+  },
+  "why": "The public Netlib archive contains the original Fortran Gröbner-basis package, and the paper gives a deterministic exact-output example whose result requires the algorithm to compute.",
+  "registered": "2026-12-01T10:57:30Z"
+}

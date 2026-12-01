@@ -31,7 +31,7 @@
   "verdict": "blocked",
   "cause": null,
   "attempt": "The shipped source was unpacked without executing the shell archive. The documented single-precision EXMPL build was attempted after installing GNU Fortran 16.2.0 in the sandbox. Passing all of USER.f caused duplicate definitions; extracting only the authors' documented DERIVF routine allowed the build. Three runs stopped at T=0.05 with the source's 'wat nu?' STOP after GMRES returned IERR=2, before the registered T=1 value. The passes used -O2/ILUBS3, -O0/ILUBSn, and -O0/-fno-automatic/ILUBSn. No value was inferred.",
-  "queue_commit": "8005126bf46e3193a8023fb26e2f8a44fe494f81",
+  "queue_commit": "b0979a3f99d2d89a49b274607c6822e519d2a00b",
   "original_attempt": {
     "tried": true,
     "outcome": "partial",

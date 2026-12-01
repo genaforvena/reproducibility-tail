@@ -1,5 +1,5 @@
---- /home/mesh-home/reproducibility-tail/reports/krogh2014-fortran-message-processor-936/evidence/reference-tmessy.out	2026-12-01 15:35:10.703501129 +0000
-+++ /home/mesh-home/reproducibility-tail/reports/krogh2014-fortran-message-processor-936/evidence/pass1-output.txt	2026-12-01 15:35:11.315807104 +0000
+--- /home/mesh-home/reproducibility-tail/reports/krogh2014-fortran-message-processor-936/evidence/reference-tmessy.out	2026-12-01 16:07:47.953559127 +0000
++++ /home/mesh-home/reproducibility-tail/reports/krogh2014-fortran-message-processor-936/evidence/pass1-output.txt	2026-12-01 16:07:48.703934097 +0000
 @@ -145,157 +145,13 @@
  KSTEP=13 T=.0663568416 H=.0278940 LSC=2 EIMIN=.159 EAVE=.0271 KSC=1
  SIGMA(8) RQ=79.1000

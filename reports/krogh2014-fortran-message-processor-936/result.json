@@ -41,7 +41,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The authors' fixed input produced 17.123457 in two independent process runs. The full driver output differs later at the table-format example; see evidence/full-output-diff.txt."
   },
@@ -63,7 +63,19 @@
     "reports/krogh2014-fortran-message-processor-936/evidence/conda-list.json",
     "reports/krogh2014-fortran-message-processor-936/evidence/recipe-run.log"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-01T16:06:33Z",
+      "kind": "clean",
+      "values": {
+        "formatted r3": 17.123457
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/krogh2014-fortran-message-processor-936/evidence/replay-2026-12-01T160633Z.log",
+      "seconds": 75
+    }
+  ],
   "patch": {
     "kind": "build-only",
     "archive_sha256": "451050b09ec9c2039c58c9a33703c3457ecee3d8db4348abaa41311093001fb4",

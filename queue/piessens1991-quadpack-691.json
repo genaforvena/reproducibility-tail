@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "Algorithm 691: Improving QUADPACK Automatic Integration Routines",
+    "authors": [
+      "Robert Piessens",
+      "Elise de Doncker"
+    ],
+    "year": 1991,
+    "venue": "ACM Transactions on Mathematical Software 17(2), June 1991, pp. 218-232",
+    "doi": null,
+    "url": "https://netlib.org/toms/691.gz (public archive; ACM article text not fetched)"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/691.gz",
+    "commit": "Netlib TOMS archive 691.gz, fetched 2026-12-01; 33,657 bytes, SHA256 01b45773f813b674e036401bcc01a8523aa94cd6a1f65700d2bf194630ca0af2",
+    "archive": "Netlib TOMS 691.gz, SHA256 01b45773f813b674e036401bcc01a8523aa94cd6a1f65700d2bf194630ca0af2",
+    "archive_sha256": "01b45773f813b674e036401bcc01a8523aa94cd6a1f65700d2bf194630ca0af2",
+    "note": "The archive contains single- and double-precision QUADPACK routines and embedded TEST/DTEST drivers. DTEST evaluates the integral of sqrt(x/(1-x))*log(x) on (0,1) with DQXGS and DQXG at fixed relative tolerances. The driver block includes the reference integral -0.606789763508705...; archive inspected as text only, no candidate code run."
+  },
+  "field": "numerics (adaptive quadrature)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: fixed integrand, interval, tolerances and driver parameters; no random input",
+    "location": "Embedded DTEST block in Netlib 691.gz: the driver prints exact integral -0.606789763508705... and calls DQXGS at RTOL=1e-13 (loop I=13); compare that call result Y.",
+    "reference": {
+      "file": "DTEST test-program block in 691.gz",
+      "sha256": "c5003545ef8dc4d5a705259f2efe60cda6ec4cffb2ef74e09e9e651f7bbc4f0e",
+      "archive": "https://netlib.org/toms/691.gz, SHA256 01b45773f813b674e036401bcc01a8523aa94cd6a1f65700d2bf194630ca0af2"
+    },
+    "metric": "Double-precision DQXGS numerical approximation Y to the fixed improper integral, using ATOL=1e-20 and RTOL=1e-13.",
+    "paper_value": "Not attributed to the article; this is the exact integral reference embedded in the shipped DTEST driver.",
+    "values": [
+      {
+        "name": "DQXGS integral estimate at RTOL=1e-13",
+        "paper": -0.606789763508705,
+        "tol_abs": 1e-12
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-12,
+      "basis": "The embedded reference prints 15 decimal places and the driver requests RTOL=1e-13 with ATOL=1e-20; 1e-12 absolute allows a small cross-compiler cushion while remaining about 1.65e-12 relative, fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for the fixed double-precision quadrature driver.",
+    "data_size": "No external data; the Fortran archive expands to 180,037 bytes and includes the integrand and test driver.",
+    "data_licence": "Public Netlib-hosted ACM algorithm archive; redistribution terms are not stated in the inspected files."
+  },
+  "why": "The shipped DTEST driver numerically computes an adaptive quadrature estimate for an endpoint-singular integrand and includes its exact integral as a reference. The known integral is the oracle; the claimed value is the algorithm-computed estimate.",
+  "registered": "2026-12-01T14:52:00Z"
+}

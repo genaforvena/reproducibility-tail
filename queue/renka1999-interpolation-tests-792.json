@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "Algorithm 792: Accuracy Tests of ACM Algorithms for Interpolation of Scattered Data in the Plane",
+    "authors": ["Robert J. Renka", "Ron Brown"],
+    "year": 1999,
+    "venue": "ACM Transactions on Mathematical Software 25(1), March 1999, pp. 78–94",
+    "doi": null,
+    "url": "https://calgo.acm.org/792.zip (ACM article not read; public CALGO archive inspected)"
+  },
+  "code": {
+    "url": "https://calgo.acm.org/792.zip",
+    "commit": "ACM CALGO archive 792.zip, fetched 2026-12-01; contains the Fortran 77 CS2TST driver, CSHEP2D source and fixed test data",
+    "archive": "ACM CALGO 792.zip, sha256 6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b",
+    "archive_sha256": "6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b",
+    "note": "The Original/Fortran77/Drivers/Sp/driver.f CS2TST program uses Algorithm 792's TESTDT and TSTFN1 routines plus the included src_790.f CSHEP2D interpolator. Fixed stdin data selects node set 1, functions 1–10, NC=17, NW=30, NR=6. The shipped stdout reference is Original/Fortran77/Drivers/Sp/res. No candidate code was executed during scouting."
+  },
+  "field": "numerics (scattered-data interpolation accuracy tests)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Shipped reference output Original/Fortran77/Drivers/Sp/res inside 792.zip, node set 1 block, final line: Average SSE/SSM over the test functions = 0.004865.",
+    "reference": {
+      "file": "Original/Fortran77/Drivers/Sp/res inside 792.zip",
+      "sha256": "d67ebee4d5072e5b789790358ff50fc6bf1ce6ed2418495715d03bee754eb7bc",
+      "archive": "https://calgo.acm.org/792.zip, sha256 6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b"
+    },
+    "metric": "Mean across ten fixed test functions of SSE/SSM on the 33-by-33 interpolation grid, using node set 1 and CSHEP2D parameters NC=17, NW=30, NR=6; printed by the shipped CS2TST driver.",
+    "paper_value": "The article was not read. This is the fixed numeric value from the shipped CALGO reference output, not a value attributed to the paper.",
+    "values": [
+      {
+        "name": "Mean SSE/SSM, node set 1, functions 1–10",
+        "paper": "0.004865",
+        "tol_abs": 0.00001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.00001,
+      "basis": "The reference prints the aggregate to six decimal places, so print rounding is at most 5e-7. The 1e-5 absolute tolerance allows modest compiler and floating-point variation while remaining far below a materially different interpolation error; fixed before any run and not to be loosened afterward."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute: one Fortran 77 driver evaluating ten functions on a 33-by-33 grid with 100 nodes.",
+    "data_size": "No external data; the five fixed test-node sets and driver inputs are included in the archive.",
+    "data_licence": "ACM CALGO Software License Agreement: royalty-free, nonexclusive noncommercial research use, with the included conditions; rerun should honor that license."
+  },
+  "why": "The archived CS2TST driver computes interpolation errors for fixed scattered nodes and ten test functions, and its shipped reference records their aggregate SSE/SSM, which requires running the interpolation method to reproduce.",
+  "registered": "2026-12-01T12:10:00Z"
+}

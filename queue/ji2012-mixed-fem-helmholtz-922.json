@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "Algorithm 922: A Mixed Finite Element Method for Helmholtz Transmission Eigenvalues",
+    "authors": ["Xia Ji", "Jiguang Sun", "Tiara Turner"],
+    "year": 2012,
+    "venue": "ACM Transactions on Mathematical Software 38(4), Article 29 (2012)",
+    "doi": "10.1145/2331130.2331137",
+    "url": "https://pages.mtu.edu/~jiguangs/Homepage_of_Jiguang_Sun/Publications_files/preprint/MixedFEMHTE.pdf"
+  },
+  "code": {
+    "url": "https://calgo.acm.org/922.zip",
+    "commit": "ACM CALGO archive 922.zip, fetched 2026-12-01; MATLAB source, fixed unit-square and half-circle meshes, and user manual",
+    "archive": "ACM CALGO 922.zip, sha256 de1aaf1c2f82294dede937b02d3d5e383b82b38df7fe15daa1a076d43aec59be",
+    "archive_sha256": "de1aaf1c2f82294dede937b02d3d5e383b82b38df7fe15daa1a076d43aec59be",
+    "note": "The main driver is Matlab/Drivers/mixFemTE.m. For the registered case, use the bundled unitsquare.mat mesh and the default constant index n=16 in Src/Rindex.m. The driver calls sptarn via sptarnite.m; sptarn is not included in the archive and must be supplied by the compatible MATLAB environment or replaced consistently by rerun. No candidate code was executed during scouting."
+  },
+  "field": "numerics (finite element computation of Helmholtz transmission eigenvalues)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Table I, unit square row with constant index of refraction n=16, first transmission eigenvalue: 1.8873.",
+    "metric": "Smallest positive real Helmholtz transmission eigenvalue k for the unit-square mesh and constant index n(x)=16, computed by the mixed finite element generalized eigenproblem.",
+    "values": [
+      {
+        "name": "first transmission eigenvalue, unit square, n=16",
+        "paper": 1.8873,
+        "tol_abs": 0.001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.001,
+      "basis": "The paper prints four decimal places (rounding half-unit 0.00005). The 0.001 absolute tolerance allows small differences among compatible sparse eigensolver implementations while remaining much smaller than a materially different first eigenvalue; fixed before any run and not to be loosened afterward."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes for the included small unit-square mesh and four requested eigenvalues; sparse matrix assembly and the generalized eigenvalue solve are bounded to this mesh.",
+    "data_size": "No external data; unitsquare.mat is about 4 KB and is included in the archive.",
+    "data_licence": "ACM CALGO Software License Agreement: royalty-free, nonexclusive noncommercial research use, with the included conditions; rerun should honor that license."
+  },
+  "why": "The paper reports a numeric transmission eigenvalue for the exact constant-index unit-square case supported by the archive's fixed mesh, and reproducing it requires assembling and solving the mixed finite element eigenproblem.",
+  "registered": "2026-12-01T12:09:10Z"
+}

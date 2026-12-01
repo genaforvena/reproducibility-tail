@@ -1,0 +1,13 @@
+Original authors' artifact attempt (G1)
+
+Command:
+SANDBOX_WALL_SECONDS=600 tools/sandbox.sh kodama2008-cylindrical-functions-877 -- bash -c 'cd /work/877/Fortran95/Dp; cat Src/pack_bes.f95 Drivers/test_program.f95 > /work/original.f95; /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran /work/original.f95 -o /work/test_program; cd /work; /usr/bin/time -p /work/test_program > /work/program.stdout 2> /work/original.log'
+
+Exit: 0
+Compiler: GNU Fortran 14.2.0 (conda-forge gfortran_linux-64=14.2.0)
+Runtime (from original-time.log):
+real 21.95
+user 21.92
+sys 0.00
+
+Program stdout is preserved in original-stdout.log. The full generated file is original-test_program_08.out; the shipped reference is shipped-test_program_08.out. In Test 1, Table 1-2, equation (1), the generated file reports 2.05E-13 and the shipped reference reports 2.36E-13. Test 9 completed and the generated file ends with "The termination of test 9 without trouble".

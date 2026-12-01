@@ -1,0 +1,34 @@
+                   CONVERGENCE HISTORY FOR FGMRES
+
+Errors are displayed in unit:  6
+Warnings are displayed in unit:  6
+Matrix size:     689
+Local matrix size:     689
+Restart:       5
+Iterative modified Gram-Schmidt
+Default initial guess x_0 = 0
+Maximum number of iterations:   100
+Recurrence residual at restart
+Tolerance for convergence: 0.10E-13
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Optimal size for the workspace:  11076
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.12E+00         --
+    2           0.39E-02         --
+    3           0.13E-03         --
+    4           0.59E-05         --
+    5           0.22E-06         --
+    6           0.11E-07         --
+    7           0.42E-09         --
+    8           0.18E-10         --
+    9           0.89E-12         --
+   10           0.33E-13         --
+   11           0.17E-14       0.18E-14
+
+Convergence achieved
+               B.E. on the system:   0.18E-14
+info(1) =  0
+Number of iterations (info(2)):    11

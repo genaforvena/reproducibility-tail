@@ -1,0 +1,477 @@
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     144
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   288
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 124262
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.99E+00       --
+    2           0.31E+00       --
+    3           0.18E+00       --
+    4           0.86E-01       --
+    5           0.60E-01       --
+    6           0.58E-01       --
+    7           0.50E-01       0.50E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.50E-01
+B.E. on the unpreconditioned system: 0.12E+00
+info(1) =  0
+Number of iterations (info(2)):     7
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     143
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   286
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 123280
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.96E+00       --
+    2           0.92E+00       --
+    3           0.83E+00       --
+    4           0.83E+00       --
+    5           0.76E+00       --
+    6           0.62E+00       --
+    7           0.55E+00       --
+    8           0.51E+00       --
+    9           0.45E+00       --
+   10           0.36E+00       --
+   11           0.17E+00       --
+   12           0.26E-01       0.26E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.26E-01
+B.E. on the unpreconditioned system: 0.33E-01
+info(1) =  0
+Number of iterations (info(2)):    12
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     142
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   284
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 122300
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.98E+00       --
+    2           0.85E+00       --
+    3           0.64E+00       --
+    4           0.44E+00       --
+    5           0.42E+00       --
+    6           0.41E+00       --
+    7           0.38E+00       --
+    8           0.28E+00       --
+    9           0.21E+00       --
+   10           0.16E+00       --
+   11           0.14E+00       --
+   12           0.13E+00       --
+   13           0.13E+00       --
+   14           0.10E+00       --
+   15           0.66E-01       --
+   16           0.37E-01       0.37E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.37E-01
+B.E. on the unpreconditioned system: 0.35E-01
+info(1) =  0
+Number of iterations (info(2)):    16
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     140
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   280
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 120346
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.85E+00       --
+    2           0.83E+00       --
+    3           0.77E+00       --
+    4           0.70E+00       --
+    5           0.60E+00       --
+    6           0.60E+00       --
+    7           0.56E+00       --
+    8           0.51E+00       --
+    9           0.42E+00       --
+   10           0.34E+00       --
+   11           0.24E+00       --
+   12           0.18E+00       --
+   13           0.18E+00       --
+   14           0.13E+00       --
+   15           0.91E-01       --
+   16           0.59E-01       --
+   17           0.39E-01       0.39E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.39E-01
+B.E. on the unpreconditioned system: 0.44E-01
+info(1) =  0
+Number of iterations (info(2)):    17
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     139
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   278
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 119372
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.95E+00       --
+    2           0.95E+00       --
+    3           0.91E+00       --
+    4           0.88E+00       --
+    5           0.88E+00       --
+    6           0.88E+00       --
+    7           0.87E+00       --
+    8           0.81E+00       --
+    9           0.74E+00       --
+   10           0.47E+00       --
+   11           0.26E+00       --
+   12           0.15E+00       --
+   13           0.15E+00       --
+   14           0.12E+00       --
+   15           0.86E-01       --
+   16           0.71E-01       --
+   17           0.65E-01       --
+   18           0.54E-01       --
+   19           0.44E-01       0.44E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.44E-01
+B.E. on the unpreconditioned system: 0.39E-01
+info(1) =  0
+Number of iterations (info(2)):    19
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     144
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   288
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 124262
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.88E+00       --
+    2           0.81E+00       --
+    3           0.80E+00       --
+    4           0.80E+00       --
+    5           0.72E+00       --
+    6           0.69E+00       --
+    7           0.57E+00       --
+    8           0.50E+00       --
+    9           0.50E+00       --
+   10           0.38E+00       --
+   11           0.21E+00       --
+   12           0.12E+00       --
+   13           0.94E-01       --
+   14           0.94E-01       --
+   15           0.78E-01       --
+   16           0.61E-01       --
+   17           0.55E-01       --
+   18           0.50E-01       --
+   19           0.41E-01       0.41E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.41E-01
+B.E. on the unpreconditioned system: 0.50E-01
+info(1) =  0
+Number of iterations (info(2)):    19
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     143
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   286
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 123280
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.96E+00       --
+    2           0.89E+00       --
+    3           0.87E+00       --
+    4           0.73E+00       --
+    5           0.66E+00       --
+    6           0.50E+00       --
+    7           0.44E+00       --
+    8           0.43E+00       --
+    9           0.38E+00       --
+   10           0.25E+00       --
+   11           0.17E+00       --
+   12           0.13E+00       --
+   13           0.12E+00       --
+   14           0.11E+00       --
+   15           0.84E-01       --
+   16           0.64E-01       --
+   17           0.58E-01       --
+   18           0.44E-01       0.44E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.44E-01
+B.E. on the unpreconditioned system: 0.40E-01
+info(1) =  0
+Number of iterations (info(2)):    18
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     142
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   284
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 122300
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.94E+00       --
+    2           0.92E+00       --
+    3           0.87E+00       --
+    4           0.77E+00       --
+    5           0.70E+00       --
+    6           0.69E+00       --
+    7           0.68E+00       --
+    8           0.67E+00       --
+    9           0.63E+00       --
+   10           0.41E+00       --
+   11           0.24E+00       --
+   12           0.14E+00       --
+   13           0.14E+00       --
+   14           0.12E+00       --
+   15           0.95E-01       --
+   16           0.63E-01       --
+   17           0.54E-01       --
+   18           0.49E-01       0.49E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.49E-01
+B.E. on the unpreconditioned system: 0.44E-01
+info(1) =  0
+Number of iterations (info(2)):    18
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     140
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   280
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 120346
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.99E+00       --
+    2           0.98E+00       --
+    3           0.98E+00       --
+    4           0.86E+00       --
+    5           0.65E+00       --
+    6           0.40E+00       --
+    7           0.25E+00       --
+    8           0.15E+00       --
+    9           0.13E+00       --
+   10           0.13E+00       --
+   11           0.11E+00       --
+   12           0.10E+00       --
+   13           0.99E-01       --
+   14           0.89E-01       --
+   15           0.85E-01       --
+   16           0.69E-01       --
+   17           0.60E-01       --
+   18           0.41E-01       0.41E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.41E-01
+B.E. on the unpreconditioned system: 0.51E-01
+info(1) =  0
+Number of iterations (info(2)):    18
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     139
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   278
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 119372
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.91E+00       --
+    2           0.89E+00       --
+    3           0.79E+00       --
+    4           0.66E+00       --
+    5           0.62E+00       --
+    6           0.59E+00       --
+    7           0.59E+00       --
+    8           0.58E+00       --
+    9           0.56E+00       --
+   10           0.46E+00       --
+   11           0.26E+00       --
+   12           0.15E+00       --
+   13           0.15E+00       --
+   14           0.12E+00       --
+   15           0.91E-01       --
+   16           0.59E-01       --
+   17           0.49E-01       0.49E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.49E-01
+B.E. on the unpreconditioned system: 0.41E-01
+info(1) =  0
+Number of iterations (info(2)):    17
+                    CONVERGENCE HISTORY FOR GMRES
+
+Errors are displayed in unit:  6
+Warnings are not displayed:
+Matrix size:     689
+Local matrix size:     689
+Restart:     144
+Left preconditioning
+Iterative classical Gram-Schmidt
+Default initial guess x_0 = 0
+True residual computed at restart
+Maximum number of iterations:   288
+Tolerance for convergence: 0.50E-01
+Backward error on the unpreconditioned system Ax = b:
+    the residual is normalised by ||b||
+Backward error on the preconditioned system (P1)A(P2)y = (P1)b:
+    the preconditioned residual is normalised by ||(P1)b||
+Optimal size for the local workspace: 124262
+
+Convergence history: b.e. on the preconditioned system
+ Iteration   Arnoldi b.e.    True b.e.
+    1           0.95E+00       --
+    2           0.92E+00       --
+    3           0.90E+00       --
+    4           0.84E+00       --
+    5           0.81E+00       --
+    6           0.66E+00       --
+    7           0.46E+00       --
+    8           0.37E+00       --
+    9           0.37E+00       --
+   10           0.30E+00       --
+   11           0.19E+00       --
+   12           0.11E+00       --
+   13           0.10E+00       --
+   14           0.10E+00       --
+   15           0.73E-01       --
+   16           0.67E-01       --
+   17           0.65E-01       --
+   18           0.57E-01       --
+   19           0.40E-01       0.40E-01
+
+Convergence achieved
+B.E. on the preconditioned system:   0.40E-01
+B.E. on the unpreconditioned system: 0.52E-01
+info(1) =  0
+Number of iterations (info(2)):    19

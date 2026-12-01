@@ -1,0 +1,9 @@
+mpif90  -c dTestfgmres.f
+mpif90  -c dPackgmres.f
+mpif90  -c dPackfgmres.f
+mpif90  -o dTestfgmres dTestfgmres.o dPackgmres.o dPackfgmres.o -llapack  -lblas 
+mpif90  -c dDriver.f
+mpif90  -o dDriver dDriver.o dPackgmres.o dPackfgmres.o -llapack  -lblas 
+mpif90  -c dParDriver.f
+mpif90  -o dParDriver dParDriver.o dPackgmres.o dPackfgmres.o -llapack  -lblas 
+exit=0

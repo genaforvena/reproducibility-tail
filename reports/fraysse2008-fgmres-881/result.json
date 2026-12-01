@@ -1,0 +1,95 @@
+{
+  "paper": {
+    "short": "fraysse2008-fgmres-881",
+    "title": "Algorithm 881: A Set of Flexible GMRES Routines for Real and Complex Arithmetics on High-Performance Computers",
+    "year": 2008,
+    "doi": "10.1145/1377612.1377617"
+  },
+  "field": "numerics (iterative linear solvers)",
+  "field_class": "numerics",
+  "stack": "Fortran 77 (authors' CALGO 881 package)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The number of outer FGMRES iterations reported by the bundled deterministic double-precision test driver.",
+    "source": "artifact-reference",
+    "location": "Test/Test_dFGMRES/sol_Testfgmres.Driver.ref, first result block; the count is info(2) for the bundled input Test/Test_dFGMRES/in.Driver.ref.",
+    "reference": {
+      "file": "reports/fraysse2008-fgmres-881/evidence/shipped-reference.txt",
+      "sha256": "293530417886707bdbdba5a753c78f266471c6215032815ccda24bc6ae1948da",
+      "archive": "https://netlib.org/toms/881.zip, SHA256 b001474869a2fdb7243b88d80ed13f893fc882fe3c69c1c9a26a9570445fe49d"
+    },
+    "values": [
+      {
+        "name": "Double-precision driver outer iterations",
+        "paper": 11,
+        "tol_abs": 0.5,
+        "ours": 11
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Exact command: reports/fraysse2008-fgmres-881/recipe.sh. It fetches Netlib 881.zip, checks the registered SHA256, installs GNU Fortran 16.2.0, GNU Make 4.4.1, OpenMPI 5.0.11, BLAS 2.312 and LAPACK 3.11.0 from conda-forge with micromamba 2.10.0, runs the authors' unchanged makefile, then runs dDriver with the shipped in.Driver.ref input. Both recorded recipe runs report info(2)=11. The computed full output is not byte-identical to the shipped output (floating-point solution entries differ); the registered iteration-count claim matches exactly. Evidence includes the computed output, shipped output, input, and reference diff.",
+  "queue_commit": "a803ddd5b9f30313fa0179e0923c40f19ab05fd9",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' supplied makefile initially could not start because its selected mpif90 compiler wrapper was absent. After installing the missing MPI, BLAS and LAPACK toolchain inside the sandbox fetch step, the same unmodified makefile completed all three default targets. The bundled dDriver then ran with its supplied input and produced the registered count.",
+    "log": "reports/fraysse2008-fgmres-881/evidence/original-make.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The rerun reports info(2)=11, equal to the first result block in the authors' shipped sol_Testfgmres.Driver.ref. The registered reference file hash matches the queue entry. The full output differs in floating-point solution entries, so only the pre-registered integer iteration count is claimed."
+  },
+  "recipe": "reports/fraysse2008-fgmres-881/recipe.sh",
+  "evidence": [
+    "reports/fraysse2008-fgmres-881/evidence/archive-check.txt",
+    "reports/fraysse2008-fgmres-881/evidence/archive-files.txt",
+    "reports/fraysse2008-fgmres-881/evidence/driver-input.txt",
+    "reports/fraysse2008-fgmres-881/evidence/shipped-reference.txt",
+    "reports/fraysse2008-fgmres-881/evidence/original-attempt-missing-mpi.txt",
+    "reports/fraysse2008-fgmres-881/evidence/original-make.txt",
+    "reports/fraysse2008-fgmres-881/evidence/compiler-install.txt",
+    "reports/fraysse2008-fgmres-881/evidence/environment-pins.txt",
+    "reports/fraysse2008-fgmres-881/evidence/micromamba-version.txt",
+    "reports/fraysse2008-fgmres-881/evidence/toolchain-version.txt",
+    "reports/fraysse2008-fgmres-881/evidence/mpi-version.txt",
+    "reports/fraysse2008-fgmres-881/evidence/build.log",
+    "reports/fraysse2008-fgmres-881/evidence/driver-run.log",
+    "reports/fraysse2008-fgmres-881/evidence/computed-driver.ref",
+    "reports/fraysse2008-fgmres-881/evidence/computed-output-sha256.txt",
+    "reports/fraysse2008-fgmres-881/evidence/reference-diff.txt",
+    "reports/fraysse2008-fgmres-881/evidence/recipe-fetch-failure.txt",
+    "reports/fraysse2008-fgmres-881/evidence/pass1-output-hash.txt",
+    "reports/fraysse2008-fgmres-881/evidence/pass2-output-hash.txt"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T11:35:14Z",
+      "kind": "clean",
+      "values": {
+        "Double-precision driver outer iterations": 11.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fraysse2008-fgmres-881/evidence/replay-2026-12-01T113514Z.log",
+      "seconds": 80
+    },
+    {
+      "utc": "2026-12-01T11:36:39Z",
+      "kind": "clean",
+      "values": {
+        "Double-precision driver outer iterations": 11.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fraysse2008-fgmres-881/evidence/replay-2026-12-01T113639Z.log",
+      "seconds": 79
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "title": "modred: A Parallelized Model Reduction Library",
+    "authors": [
+      "Brandt A. Belson",
+      "Jonathan H. Tu",
+      "Clarence W. Rowley"
+    ],
+    "year": 2014,
+    "venue": "ACM Transactions on Mathematical Software 40(4), June 2014, Article 30",
+    "doi": null,
+    "url": "https://netlib.org/toms/945.zip (public CALGO code archive; article text not inspected)"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/945.zip",
+    "commit": "Netlib CALGO 945.zip archive; tests/testokid.py computes the SISO OKID Markov parameters using src/okid.py",
+    "archive": "Fetched by scout 2026-12-01; 129150 bytes; archive inspected as text only, no code run.",
+    "archive_sha256": "185c04612a422935cce71c17d4ca063ab3f1a1401f02f80eec8c511069027e88",
+    "note": "The archive includes the Python 2.7 package, fixed SISO inputs and outputs, a MATLAB-produced expected Markov-parameter array, and a test that computes OKID then compares against that array. setup.py labels the package Free BSD."
+  },
+  "field": "numerics (model reduction and system identification)",
+  "stack": "Python",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: the SISO inputs.txt and outputs.txt are fixed archive files; testokid.py uses no random values for this test.",
+    "location": "Shipped SISO reference file tests/files_okid/SISO/Markovs_Matlab_output1.txt, line 2; tests/testokid.py test_OKID computes the SISO array and compares it with this reference.",
+    "reference": {
+      "file": "945/tests/files_okid/SISO/Markovs_Matlab_output1.txt, line 2 (380 bytes)",
+      "sha256": "e9071103b9ccdb60b2799d5dc61b42e7ce45c319c6bcb74789445052e3bbfe2a",
+      "archive": "https://netlib.org/toms/945.zip, SHA256 185c04612a422935cce71c17d4ca063ab3f1a1401f02f80eec8c511069027e88"
+    },
+    "paper_value": 0.6601476490963686,
+    "metric": "Second SISO Markov parameter computed by OKID from the archive's fixed input and output series.",
+    "values": [
+      {
+        "name": "SISO second OKID Markov parameter",
+        "paper": 0.6601476490963686,
+        "tol_abs": 0.001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.001,
+      "basis": "Fixed before any run; this is the absolute tolerance explicitly used by the archive's test assertion (atol=1e-3, with rtol=1e-3 also applied)."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 minutes: the archive is small and the serial OKID case uses only 50 fixed samples; setup requires a Python 2.7-compatible environment and NumPy.",
+    "data_size": "No external data; all fixed SISO inputs, outputs and reference values are bundled in the 129150-byte archive (383735 bytes uncompressed).",
+    "data_licence": "Bundled test vectors; setup.py identifies the package as Free BSD, though the archive has no separate license file."
+  },
+  "why": "The archived Python OKID implementation must compute the SISO Markov parameters from fixed input and output series and match a shipped MATLAB reference within the test's stated tolerance. No paper code was run during selection.",
+  "registered": "2026-12-01T08:18:04Z"
+}

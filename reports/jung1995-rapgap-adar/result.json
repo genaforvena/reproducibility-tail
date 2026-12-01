@@ -1,0 +1,70 @@
+{
+  "paper": {
+    "short": "jung1995-rapgap-adar",
+    "title": "Hard diffractive scattering in high energy ep collisions and the Monte Carlo generator RAPGAP",
+    "year": 1995,
+    "doi": "10.1016/0010-4655(94)00150-Z"
+  },
+  "field": "high-energy particle physics",
+  "field_class": "physics",
+  "stack": "Fortran (authors' RAPGAP 1.0 archive)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Monte Carlo integrated cross section for the archived default e-p process (IPRO=13), seed 213123, 5,000 events.",
+    "source": "artifact-reference",
+    "location": "The archived output block at decompressed `adar` lines 22452–22456.",
+    "reference": {
+      "file": "reports/jung1995-rapgap-adar/evidence/rapgap-reference.out",
+      "sha256": "a042060d2d406c54de3af66fafaf4cf99be1dc4369b857bec6080171aeb91010",
+      "archive": "Elsevier Data Repository v1, adar_v1_0.gz SHA-256 33a201d408c0d9c9ecc5586dd747733afa364fd44fa5a195a0a7917065b7f188"
+    },
+    "values": [
+      {
+        "name": "RAPGAP default-process cross section (nb), seed 213123, 5000 events",
+        "paper": 12.20982,
+        "tol_abs": 5e-06,
+        "ours": null
+      }
+    ],
+    "determinism": "stochastic (fixed seed 213123)"
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The archived listing was tested unchanged in the sandbox, then a single contiguous source range was extracted for a compile attempt. The original source failed because it includes non-source archive text; the extracted range failed with duplicate DVNOPT, RANUMS, ARINIT, and AREXEC definitions. No simulation ran and no scientific value was produced.",
+  "queue_commit": "4245f92f0daf9a6052b35e473a94f2b26c720427",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "After installing GNU Fortran 16.2.0 in the sandbox, compiling the combined source-and-output listing as a single Fortran unit failed on archive text and duplicate routine definitions.",
+    "log": "reports/jung1995-rapgap-adar/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "fail",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "No value produced; resolving duplicate source definitions would require a source patch and a paper fidelity check."
+  },
+  "recipe": "reports/jung1995-rapgap-adar/recipe.sh",
+  "evidence": [
+    "reports/jung1995-rapgap-adar/evidence/adar_v1_0.gz",
+    "reports/jung1995-rapgap-adar/evidence/rapgap-reference.out",
+    "reports/jung1995-rapgap-adar/evidence/original-attempt.log",
+    "reports/jung1995-rapgap-adar/evidence/extraction-attempt.log"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "source",
+    "archive_sha256": "33a201d408c0d9c9ecc5586dd747733afa364fd44fa5a195a0a7917065b7f188",
+    "note": "An attempted single-range extraction did not build. The archive's duplicate routine definitions require source selection beyond the documented extraction exception; the necessary paper fidelity check has not been made."
+  },
+  "blocked_on": {
+    "gate": "G2",
+    "missing": "A paper-based check to determine which duplicate routines in the combined listing correspond to the registered RAPGAP run, followed by a checked build and execution.",
+    "evidence": "evidence/extraction-attempt.log records the duplicate definitions and failed compile; evidence/adar_v1_0.gz preserves the registered archive bytes.",
+    "trigger": "Resume when a readable paper-based source description is available for checking the needed source selection.",
+    "ready_alternative": "macak1999-spats-adkn is the next unclaimed queue entry."
+  }
+}

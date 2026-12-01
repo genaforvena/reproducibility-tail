@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-139 papers attempted.
+140 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 35 |
-| B | authors' code with build fixes | 80 |
+| B | authors' code with build fixes | 81 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 125, other 5, statistics 6
-By stack: C/C++ 21, Fortran 102, Java 1, MATLAB/Octave 9, R 5, other 1
-By decade: 0 1, 1960 4, 1970 19, 1980 11, 1990 43, 2000 39, 2010 22
+By field: astronomy 1, biology 1, ecology 1, numerics 126, other 5, statistics 6
+By stack: C/C++ 21, Fortran 103, Java 1, MATLAB/Octave 9, R 5, other 1
+By decade: 0 1, 1960 5, 1970 19, 1980 11, 1990 43, 2000 39, 2010 22
 
-Data as of 2026-12-01T07:28:41Z (the newest replay or funnel entry).
+Data as of 2026-12-01T07:44:42Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-139 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+140 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **633 candidates considered from 4 of 4 frames: 138 attempted (22%), 0 unreachable, 495 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 90 (did not run), not-possible 3 (no code exists to run), partial 8 (ran only through a workaround or for part of the claim), succeeded 38 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 91 (did not run), not-possible 3 (no code exists to run), partial 8 (ran only through a workaround or for part of the claim), succeeded 38 (ran as documented).
 
 ## Results
 
@@ -105,6 +105,7 @@ Authors' original artifact, among all attempted papers: failed 90 (did not run),
 | [amestoy2004-amd-837](reports/amestoy2004-amd-837/result.md) | numerics · 2004 · C/C++ | The shipped demo output Demo/amd_demo.out, can_24 section, prints LDL' flop count for real A: 647 (exact integer equality) (LDL' flop count for real A, can_24 demo (amd_demo.out)) | 647 ± 0 | 647 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [armstrong1984-lav-615](reports/armstrong1984-lav-615/result.md) | numerics · 1984 · Fortran | SUM OF ABSOLUTE VALUES for the LAV subset of size 3 (DL1BL3, BLISS vol II p.294) as printed by the authors' SUBL1 run on its shipped TAPE5 data, registered 3.877 (tol 1e-3). Registered by scout in the queue entry (claim commit eda92af). (SUM_ABS_SIZE3) [shipped reference output] | 3.877 ± 0.001 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [atkinson1998-laplace-788](reports/atkinson1998-laplace-788/result.md) | numerics · ? · Fortran | U(0.1112, 1.3695) from NEUMAN on data1 (boundary function 3, curve 1, EPS 1e-7, NTHETA 5, NR 10), as printed in the shipped RES1 (D format, 11 decimals). Registered tolerance abs 5e-12 (half unit of the printed 11th decimal). (neuman_u_0p1112_1p3695) [shipped reference output] | -0.776557 ± 5e-12 | -0.776557 | 5.861e-08 | 1172200% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
+| [bach1969-crf-365](reports/bach1969-crf-365/result.md) | numerics · 1969 · Fortran | The real component of TEST01's final estimate ZE for F(z)=z+1, starting at (2.0,0.5) with hs=0.25, hm=1e-4 and dm=1e-5, as printed in the shipped res. The exact root is not the claim. (TEST01 real component of final estimate ZE) [shipped reference output] | -0.999964 ± 1e-06 | -0.999964 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [bai1997-srrit-776](reports/bai1997-srrit-776/result.md) | numerics · 1997 · Fortran | WR, first converged real eigenvalue, of the BWM problem (test matrix size 200, after 2000 SRRIT iterations) printed by the authors' double-precision driver, registered as -1235.506919564 (tol_abs 1e-6). Revised by scout in 9e8879b from the earlier RWK 496 location, which prints 1.0 first; the value is in the BWM block. (WR, first converged eigenvalue, BWM 200x200 (double precision)) [shipped reference output] | -1235.51 ± 1e-06 | -1235.51 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [benner2000-hamiltonian-square-reduced-800](reports/benner2000-hamiltonian-square-reduced-800/result.md) | numerics · 2000 · Fortran | First eigenvalue real part printed as 11.5734 in the authors' shipped Fortran77/Dp/Drivers/res1 by driver1.f on the fixed 3x3 Hamiltonian in data1 after DHABL, DHASRD and DHAEVS; absolute tolerance 5e-5 (first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)) [shipped reference output] | 11.5734 ± 5e-05 | 11.5734 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [benner2006-hapack-854](reports/benner2006-hapack-854/result.md) | numerics · 2006 · Fortran | WR(1), the real part of the first stable eigenvalue of the DHAESU example (tdhaesu.f reading dhaesu.dat, N=5), as the shipped reference output dhaesu.res prints it in 'The stable eigenvalues', row i=1: -3.1941 (4 decimals). (WR(1), DHAESU example first stable eigenvalue) [shipped reference output] | -3.1941 ± 0.0001 | -3.1941 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

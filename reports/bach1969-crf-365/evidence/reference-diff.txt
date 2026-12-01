@@ -1,0 +1,11 @@
+--- res	2026-12-01 07:36:14.781865340 +0000
++++ /work/Res	2026-12-01 07:38:20.658767324 +0000
+@@ -31,7 +31,7 @@
+   Final estimate ZE =         0.809016      0.587773    
+   Final stepsize HE =         0.610352E-04
+   Initial deviation DS =       48.6562    
+-  Final deviation DE =        0.892002E-04
++  Final deviation DE =        0.892580E-04
+   Number of iterations, N =     23
+  
+ TOMS365_PRB:

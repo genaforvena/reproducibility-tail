@@ -1,0 +1,7 @@
+Process notes retained for reproducibility:
+
+1. Initial compiler probe used `micromamba run -p /work/env gfortran`; this environment exposes the compiler as `x86_64-conda-linux-gnu-gfortran`, so the probe returned `exec: gfortran: not found`. The compiler version and the successful invocation are in toolchain-version.txt and replay evidence.
+2. The first recipe draft extracted from a fixed line offset and printed `extract.sh: 1: C: not found`. The recipe was corrected to locate the archive's `#! /bin/sh` marker, then the clean rerun and replay both extracted without that warning.
+3. An initial manifest record command used an expanded ID where the checker expects the command text as written in recipe.sh; it classified the run as `source`. The command was recorded exactly as written (`"$ID"`), and the verifier then reported `build-only` with three files compared and no changed files.
+
+These are harness/recipe authoring corrections, not paper-code failures. The original Makefile failures remain in original-attempt.txt and make-retry.log.

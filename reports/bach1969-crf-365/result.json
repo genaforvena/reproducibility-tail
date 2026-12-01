@@ -1,0 +1,104 @@
+{
+  "paper": {
+    "short": "bach1969-crf-365",
+    "title": "Algorithm 365: Complex Root Finding",
+    "year": 1969,
+    "doi": null,
+    "note": "The ACM article text was not read; the claim uses the authors' shipped Netlib reference output."
+  },
+  "field": "numerics (complex root finding)",
+  "field_class": "numerics",
+  "stack": "Fortran (TOMS 365 archive: CRF routine, test driver, Makefile, and shipped res)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The real component of TEST01's final estimate ZE for F(z)=z+1, starting at (2.0,0.5) with hs=0.25, hm=1e-4 and dm=1e-5, as printed in the shipped res. The exact root is not the claim.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/bach1969-crf-365/evidence/reference-res.txt",
+      "sha256": "68fa046f3c8e86ae440d6a4764575a519b8d27e7df67ed3cd52719c555293875",
+      "archive": "https://netlib.org/toms/365.gz sha256 ddee5e89d632444d0068c977110c20343e08180a8f378639da3d24ca182e93f6"
+    },
+    "values": [
+      {
+        "name": "TEST01 real component of final estimate ZE",
+        "paper": -0.999964,
+        "tol_abs": 1e-06,
+        "ours": -0.999964
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' documented archive extraction and Makefile were tried first in the sandbox; the build stopped because the default f77 command is absent. Following G1, GNU Fortran 16.2.0 was installed in scratch via micromamba and the Makefile was retried with F77 set; compilation of driver.f succeeded, then make stopped because its prerequisite src.f is not in Drivers (the archive places it in ../Src). With source unchanged, the driver and ../Src/src.f were compiled directly and both tests ran. TEST01 printed real ZE=-0.999964, matching the registered claim. The output also differs from shipped res in TEST02's final deviation (0.892580E-04 versus 0.892002E-04); this unclaimed field is recorded in evidence.",
+  "queue_commit": "d833359a565fe4f48900d7eadc69ab8b7b2a2818",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The first documented Makefile run failed because f77 was absent. After installing GNU Fortran per G1, retrying the Makefile with F77 set compiled the test driver but failed because Makefile expects src.f in Drivers while the archive stores it under ../Src. The source-preserving direct build completed.",
+    "log": "reports/bach1969-crf-365/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "Clean replay from empty scratch at 2026-12-01T07:44:42Z independently fetched, hash-checked, rebuilt GNU Fortran 16.2.0, ran both tests and agreed exactly with the recorded TEST01 value."
+  },
+  "recipe": "reports/bach1969-crf-365/recipe.sh",
+  "evidence": [
+    "reports/bach1969-crf-365/evidence/365.gz",
+    "reports/bach1969-crf-365/evidence/reference-res.txt",
+    "reports/bach1969-crf-365/evidence/original-attempt.txt",
+    "reports/bach1969-crf-365/evidence/make-retry.txt",
+    "reports/bach1969-crf-365/evidence/compiler-install.txt",
+    "reports/bach1969-crf-365/evidence/fallback-build.txt",
+    "reports/bach1969-crf-365/evidence/pass1-output.txt",
+    "reports/bach1969-crf-365/evidence/reference-diff.txt",
+    "reports/bach1969-crf-365/evidence/attempt-notes.txt",
+    "reports/bach1969-crf-365/evidence/recipe-output.txt",
+    "reports/bach1969-crf-365/evidence/toolchain-version.txt",
+    "reports/bach1969-crf-365/evidence/micromamba-version.txt",
+    "reports/bach1969-crf-365/evidence/manifest.pre",
+    "reports/bach1969-crf-365/evidence/manifest.mid",
+    "reports/bach1969-crf-365/evidence/manifest.post",
+    "reports/bach1969-crf-365/evidence/replay-2026-12-01T074442Z.txt"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T07:44:42Z",
+      "kind": "clean",
+      "values": {
+        "TEST01 real component of final estimate ZE": -0.999964
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/bach1969-crf-365/evidence/replay-2026-12-01T074442Z.txt",
+      "seconds": 54
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "ddee5e89d632444d0068c977110c20343e08180a8f378639da3d24ca182e93f6",
+    "compared": 3,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "tools/sandbox.sh \"$ID\" -- bash -lc 'set -euo pipefail; cd /work/Fortran/Sp/Drivers; /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -o driver driver.f ../Src/src.f; /work/bin/micromamba run -p /work/env ./driver > /work/Res'"
+    ],
+    "manifests": {
+      "pre": "reports/bach1969-crf-365/evidence/manifest.pre",
+      "mid": "reports/bach1969-crf-365/evidence/manifest.mid",
+      "post": "reports/bach1969-crf-365/evidence/manifest.post"
+    }
+  }
+}

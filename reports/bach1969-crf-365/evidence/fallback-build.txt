@@ -1,0 +1,35 @@
+../Src/src.f:74:72:
+
+   74 |       IF ( W0 - DM ) 18, 18, 1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:98:72:
+
+   98 |       IF ( W(1) - W(3) ) 5, 5, 6
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:99:72:
+
+   99 | 5     IF ( W(1) - W(2) ) 7, 8, 8
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:100:72:
+
+  100 | 6     IF ( W(2) - W(3) ) 8, 8, 9
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:106:72:
+
+  106 | 10    IF ( W0 - W(NR) ) 11, 12, 12
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:117:72:
+
+  117 |       IF ( W0 - DM ) 18, 18, 4
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:135:72:
+
+  135 |       IF ( I - 7 ) 16, 16, 17
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)

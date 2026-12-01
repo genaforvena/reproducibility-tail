@@ -1,0 +1,2 @@
+/work/env/bin/x86_64-conda-linux-gnu-gfortran  -c driver.f
+make: *** No rule to make target 'src.f', needed by 'src.o'.  Stop.

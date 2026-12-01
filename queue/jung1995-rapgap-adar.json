@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "Hard diffractive scattering in high energy ep collisions and the Monte Carlo generator RAPGAP",
+    "authors": [
+      "Hannes Jung"
+    ],
+    "year": 1995,
+    "venue": "Computer Physics Communications 86 (1995), starting at p.147",
+    "doi": "10.1016/0010-4655(94)00150-Z",
+    "url": "https://www.sciencedirect.com/science/article/pii/001046559400150Z"
+  },
+  "code": {
+    "url": "https://elsevier.digitalcommonsdata.com/datasets/9yhckznt8m/1",
+    "commit": "Elsevier Data Repository v1, DOI 10.17632/9yhckznt8m.1; CPC archive adar_v1_0.gz SHA-256 33a201d408c0d9c9ecc5586dd747733afa364fd44fa5a195a0a7917065b7f188",
+    "archive": "adar_v1_0.gz, SHA-256 33a201d408c0d9c9ecc5586dd747733afa364fd44fa5a195a0a7917065b7f188",
+    "note": "The public 262 KB gzip decompresses to a flat Fortran source-and-output file (1,819,098 bytes). Its RGMAIN main program fixes seed 213123 and generates 5,000 events; the embedded output is at lines 22452–22456 of the decompressed bytes. The source calls ARIADNE/JETSET routines; archive inspected but no code was run."
+  },
+  "field": "physics (high-energy particle physics)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "stochastic (fixed seed 213123)",
+    "location": "Embedded run output shipped at the end of `adar_v1_0.gz`, decompressed file `adar`, lines 22452–22456: the cross-section summary for e- p+ → q g q_bar p, followed by the 5,000 generated and written event counts.",
+    "reference": {
+      "file": "reports/jung1995-rapgap-adar/evidence/rapgap-reference.out",
+      "sha256": "a042060d2d406c54de3af66fafaf4cf99be1dc4369b857bec6080171aeb91010",
+      "archive": "Elsevier Data Repository v1, adar_v1_0.gz SHA-256 33a201d408c0d9c9ecc5586dd747733afa364fd44fa5a195a0a7917065b7f188; byte-for-byte output block from decompressed file `adar`, lines 22452–22456."
+    },
+    "metric": "Monte Carlo integrated cross section for the archived default e-p process (IPRO=13, gamma-gluon fusion to light q qbar) with the bundled 5,000-event run and seed 213123.",
+    "paper_value": "Not used; the reference is the authors’ archived run output.",
+    "values": [
+      {
+        "name": "RAPGAP default-process cross section (nb), seed 213123, 5000 events",
+        "paper": 12.20982,
+        "tol_abs": 5e-06
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-06,
+      "basis": "The archived output prints 12.20982 nb to five decimal places. Tolerance is half a unit in the last printed decimal (5e-6 nb), fixed before any run. The separately printed Monte Carlo standard error is 0.09201425 nb; it is not the comparison tolerance because the seed and event count are fixed."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "About 11 minutes for 5,000 events at the archive summary’s historical 0.13 s/event; allow under 30 minutes for modern compiler and dependency setup.",
+    "data_size": "None; event generation uses fixed inputs and no external dataset.",
+    "data_licence": "CPC licence shown on the Elsevier Data Repository record; no external data."
+  },
+  "why": "The archived fixed-seed event generator computes a Monte Carlo cross section, and the source archive ships its own 5,000-event output reference. The central value cannot be obtained by echoing an input.",
+  "registered": "2026-12-01T17:36:06Z"
+}

@@ -20,7 +20,7 @@ By field: astronomy 1, biology 1, ecology 1, numerics 145, other 5, statistics 6
 By stack: C/C++ 22, Fortran 119, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
 By decade: 0 1, 1960 6, 1970 21, 1980 13, 1990 49, 2000 42, 2010 27
 
-Data as of 2026-12-01T16:42:00Z (the newest replay or funnel entry).
+Data as of 2026-12-01T16:45:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,11 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 159 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**676 candidates considered from 4 of 4 frames: 155 attempted (23%), 5 unreachable, 516 rejected.**
+**677 candidates considered from 4 of 4 frames: 155 attempted (23%), 6 unreachable, 516 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 40 | 25 | 62% | 0 | 5 | 20 |
+| cpc-library | 2767 | 40 | 26 | 65% | 0 | 6 | 20 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
@@ -51,7 +51,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | restricted-data | 0 |
 | gpu | 1 |
 | other | 23 |
-| unreachable-code | 5 |
+| unreachable-code | 6 |
 | unreachable-data | 0 |
 
 Survivorship: each stack's count (and share) among all candidates considered, and among those attempted.
@@ -64,7 +64,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 55 (8%) | 9 (6%) |
 | Python | 3 (0%) | 1 (1%) |
 | R | 7 (1%) | 1 (1%) |
-| not-stated | 50 (7%) | 0 (0%) |
+| not-stated | 51 (8%) | 0 (0%) |
 | other | 21 (3%) | 1 (1%) |
 
 ### Unreachable
@@ -78,6 +78,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the ADXS identifier. Neither the publisher summary nor an archived summary is accessible, so code availability and a method description sufficient for rebuilding cannot be established. | wayback, publisher-supplement | 2026-12-01 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the ABFU identifier. The summary host does not resolve, and neither exact nor www Wayback lookup returned a capture, leaving no paper description from which to rebuild the method. | wayback, publisher-supplement | 2026-12-01 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the ADJT identifier. The publisher summary does not resolve, and the Wayback availability lookup returned no capture, leaving no paper description from which to rebuild the method. | wayback, publisher-supplement | 2026-12-01 |
+| None | None · not-stated | unreachable-code: The CPC frame item exposes only the AAEJ identifier. The publisher summary does not resolve, and Wayback returned no archived copy, leaving no paper description from which to rebuild the method. | wayback, publisher-supplement | 2026-12-01 |
 
 Authors' original artifact, among all attempted papers: failed 103 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
 

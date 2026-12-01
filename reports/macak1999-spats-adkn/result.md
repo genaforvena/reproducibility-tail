@@ -8,7 +8,7 @@ The paper's test run on p. 254 reports **36,430** Al particles collected at the 
 
 ## Original attempt (G1)
 
-The archive was extracted from the registered SHA-256 `cd28d8b10b25c47319ecae088bb191afa214dab92b94136bd482027c58415fb4`. The documented command `g++ -O2 SPATS.C -lm -o SPATS` failed under g++ 13.3.0 because the authors' `FUNCTION.H:75` defines global `abs(double)`, conflicting with C++ standard declarations; double-valued call sites are ambiguous. Full log: `evidence/original-attempt-compile.log`.
+The archive was extracted from the registered SHA-256 `cd28d8b10b25c47319ecae088bb191afa214dab92b94136bd482027c58415fb4`. The documented command `g++ -O2 SPATS.C -lm -o SPATS` failed under g++ 13.3.0 because the authors' `FUNCTION.H:75` defines global `abs(double)`, conflicting with C++ standard declarations; double-valued call sites are ambiguous. Full log: `evidence/original-attempt-compile.txt`.
 
 ## Compatibility patch and bounded sample
 

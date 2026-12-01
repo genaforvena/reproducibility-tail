@@ -24,12 +24,12 @@
   "basis": "patched",
   "verdict": "blocked",
   "cause": null,
-  "attempt": "The original authors' source does not compile with the available g++ 13.3.0: FUNCTION.H defines global abs(double), which conflicts with current C++ headers, and double-valued abs calls are ambiguous (evidence/original-attempt-compile.log). A compiler-only macro workaround also failed because it rewrote std::abs references inside standard headers (evidence/compile-compat-*.stdout). A narrow source patch renamed the authors' helper abs to spats_abs and four bare double-valued calls in SPATS_GE.C and SPATS_SC.C; this compiled with g++ 13.3.0 (evidence/compile-renamed.stdout, source-patch.diff). The authors' archived 500,000-particle sample then ran for 230.30 CPU seconds without completing or printing output and was stopped before exceeding the scout's 45 CPU-minute estimate (evidence/sample.time, sample.stdout). This is only a sample-cost diagnostic; it did not produce the registered 50,000,000-particle value. Linear scaling of the observed lower bound projects more than 383 CPU minutes for the registered run, so no full run was started. The registered value and verdict comparison remain UNKNOWN.",
+  "attempt": "The original authors' source does not compile with the available g++ 13.3.0: FUNCTION.H defines global abs(double), which conflicts with current C++ headers, and double-valued abs calls are ambiguous (evidence/original-attempt-compile.txt). A compiler-only macro workaround also failed because it rewrote std::abs references inside standard headers (evidence/compile-compat-*.stdout). A narrow source patch renamed the authors' helper abs to spats_abs and four bare double-valued calls in SPATS_GE.C and SPATS_SC.C; this compiled with g++ 13.3.0 (evidence/compile-renamed.stdout, source-patch.diff). The authors' archived 500,000-particle sample then ran for 230.30 CPU seconds without completing or printing output and was stopped before exceeding the scout's 45 CPU-minute estimate (evidence/sample.time, sample.stdout). This is only a sample-cost diagnostic; it did not produce the registered 50,000,000-particle value. Linear scaling of the observed lower bound projects more than 383 CPU minutes for the registered run, so no full run was started. The registered value and verdict comparison remain UNKNOWN.",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
     "reason": "The authors' archive was unpacked and the documented g++ -O2 SPATS.C -lm -o SPATS command was attempted before any patch. g++ 13.3.0 rejects FUNCTION.H:75 because the authors define global double abs(double) after C++ headers declare std::abs(double); subsequent double-valued abs calls are ambiguous.",
-    "log": "reports/macak1999-spats-adkn/evidence/original-attempt-compile.log"
+    "log": "reports/macak1999-spats-adkn/evidence/original-attempt-compile.txt"
   },
   "gates": {
     "G1": "pass",
@@ -56,7 +56,7 @@
   "queue_commit": "0703b68b927c13b07072272b2a249385fd7c4f07",
   "evidence": [
     "reports/macak1999-spats-adkn/evidence/adkn_v1_0.tar.gz",
-    "reports/macak1999-spats-adkn/evidence/original-attempt-compile.log",
+    "reports/macak1999-spats-adkn/evidence/original-attempt-compile.txt",
     "reports/macak1999-spats-adkn/evidence/compile-compat-preinclude.stdout",
     "reports/macak1999-spats-adkn/evidence/compile-compat-headers.stdout",
     "reports/macak1999-spats-adkn/evidence/compile-compat-allheaders.stdout",

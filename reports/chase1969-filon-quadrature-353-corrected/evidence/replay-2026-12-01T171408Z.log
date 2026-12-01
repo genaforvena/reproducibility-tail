@@ -1,0 +1,54 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100  4406  100  4406    0     0   5267      0 --:--:-- --:--:-- --:--:--  5264
+353.gz: OK
+../Src/src.f:105:72:
+
+  105 |       ASSIGN 67 TO MSWTCH
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+../Src/src.f:111:72:
+
+  111 |       IF ( LS ) 1, 1, 2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:116:72:
+
+  116 | 3     IF ( LC ) 4, 4, 5
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:160:19:
+
+  160 |       GO TO MSWTCH, ( 67, 70 )
+      |                   1
+Warning: Deleted feature: Assigned GOTO statement at (1)
+../Src/src.f:170:72:
+
+  170 |       ASSIGN 70 TO MSWTCH
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+../Src/src.f:173:72:
+
+  173 |       IF ( T - TMAX ) 74, 74, 75
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:250:72:
+
+  250 |       IF ( LLC + LLS - 3 ) 92, 92, 100
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:255:72:
+
+  255 |       IF ( N - MAX ) 95, 95, 100
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:281:72:
+
+  281 | 23    IF ( ABS ( PREVQT - QUANT ) - REPS ) 25, 25, 29
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+chase1969-filon-quadrature-353-corrected: patch kind build-only: compared 3; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+VALUE FSER1 approximate integral, F(X)=1, M=1 -0.428771E-07

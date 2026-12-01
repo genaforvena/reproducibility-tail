@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Prolate radial spheroidal wave functions",
+    "authors": [
+      "T.A. Beu",
+      "R.I. Câmpeanu"
+    ],
+    "year": 1983,
+    "venue": "Computer Physics Communications 30(2), 177–185 (1983)",
+    "doi": "10.1016/0010-4655(83)90060-7",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/0010465583900607"
+  },
+  "code": {
+    "url": "https://cpc.cs.qub.ac.uk/summaries/ACEY.html",
+    "commit": "CPC Program Library catalog item ACEY (historical); no accessible archive/version located.",
+    "note": "The paper identifies program PRSWFN, catalog number ACEY, and describes its six Fortran IV subprograms and numerical method in detail. The CPC summary host no longer resolves and no public source archive was found in the inspected records. Full paper and method: https://www.researchgate.net/profile/Radu-Campeanu/publication/252665757_Prolate_radial_spheroidal_wave_functions/links/5a25f9640f7e9b71dd09d9ed/Prolate-radial-spheroidal-wave-functions.pdf. Rerun may need to reimplement from the paper."
+  },
+  "field": "physics (mathematical physics; spheroidal wave functions)",
+  "stack": "Fortran IV",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Appended TEST RUN OUTPUT table: row M=0, L=0, C=1; column R1(1.005), the first-kind prolate radial spheroidal function at xi=1.005.",
+    "metric": "R1(xi), the dimensionless first-kind prolate radial spheroidal wave function computed by PRSWFN for m=0, l=0, c=1 and xi=1.005.",
+    "paper_value": "9.4675E-01",
+    "values": [
+      {
+        "name": "R1(m=0,l=0,c=1,xi=1.005)",
+        "paper": 0.94675,
+        "tol_abs": 5e-06
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-06,
+      "basis": "The paper prints 9.4675E-01 to five significant digits in its test-run output. The absolute tolerance is half a unit in the last printed decimal place (5e-6), fixed before any run; it captures only rounding at the published precision."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes of CPU for this single deterministic function value; a bounded reimplementation may require up to one wake.",
+    "data_size": "None; all parameters are fixed in the paper’s test deck.",
+    "data_licence": "No external data. The authors’ historical code archive was not located; the paper text is publicly readable at the linked full-text URL."
+  },
+  "why": "The paper publishes the test-deck output and enough equations and subroutine descriptions to reimplement the function calculation if the historical CPC archive remains unavailable; the claimed value requires evaluating the numerical method.",
+  "registered": "2026-12-01T17:28:55Z"
+}

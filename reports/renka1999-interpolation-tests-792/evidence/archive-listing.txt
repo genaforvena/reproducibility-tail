@@ -1,0 +1,18 @@
+/work/792.zip: OK
+/work/pre/792/792.index
+/work/pre/792/Archive/792.shar
+/work/pre/792/CALGO_CD/Doc/Makefile.Sp
+/work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/data
+/work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/driver.f
+/work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/res
+/work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/res1_2
+/work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/src_790.f
+/work/pre/792/CALGO_CD/Fortran77/Sp/Src/src.f
+/work/pre/792/CALGO_CD/copyright.htm
+/work/pre/792/Original/Doc/PackingList
+/work/pre/792/Original/Fortran77/Drivers/Sp/data
+/work/pre/792/Original/Fortran77/Drivers/Sp/driver.f
+/work/pre/792/Original/Fortran77/Drivers/Sp/res
+/work/pre/792/Original/Fortran77/Drivers/Sp/res1_2
+/work/pre/792/Original/Fortran77/Drivers/Sp/src_790.f
+/work/pre/792/Original/Fortran77/Src/Sp/src.f

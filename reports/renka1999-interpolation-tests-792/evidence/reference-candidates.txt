@@ -1,0 +1,31 @@
+=== /work/pre/792/Original/Fortran77/Drivers/Sp/res1_2
+2b2fb1ee4f8d6e40606c3cc0f74aebbc4fffb367952ed8101a9c4df397a48164  /work/pre/792/Original/Fortran77/Drivers/Sp/res1_2
+  23 1034 /work/pre/792/Original/Fortran77/Drivers/Sp/res1_2
+9:                 Function    Max Error    Mean Error    SSE/SSM
+23:            Average SSE/SSM over the test functions =  0.004865
+                     8          0.2982       0.02706   0.008277
+                     9         12.7220       0.76454   0.003507
+                    10          0.2634       0.01735   0.022579
+
+
+            Average SSE/SSM over the test functions =  0.004865
+=== /work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/res
+d67ebee4d5072e5b789790358ff50fc6bf1ce6ed2418495715d03bee754eb7bc  /work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/res
+ 41 662 /work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/res
+     Specify the number of rows and columns NR in the uniform grid
+     of cells used to locate nearest neighbors.  NR = Sqrt(N/3) is
+     recommended.  1 LE NR LE 10.
+
+          NR = 
+
+=== /work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/res1_2
+2b2fb1ee4f8d6e40606c3cc0f74aebbc4fffb367952ed8101a9c4df397a48164  /work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/res1_2
+  23 1034 /work/pre/792/CALGO_CD/Fortran77/Sp/Drivers/res1_2
+9:                 Function    Max Error    Mean Error    SSE/SSM
+23:            Average SSE/SSM over the test functions =  0.004865
+                     8          0.2982       0.02706   0.008277
+                     9         12.7220       0.76454   0.003507
+                    10          0.2634       0.01735   0.022579
+
+
+            Average SSE/SSM over the test functions =  0.004865

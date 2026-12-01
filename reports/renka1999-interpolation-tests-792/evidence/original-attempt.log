@@ -1,0 +1,4 @@
+sh: 1: gfortran: not found
+/usr/bin/make
+/work/pre/792/CALGO_CD/Doc/Makefile.Sp:1: makefile.inc: No such file or directory
+make: *** No rule to make target 'makefile.inc'.  Stop.

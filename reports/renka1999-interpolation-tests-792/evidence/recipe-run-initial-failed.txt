@@ -1,0 +1,9 @@
+Command: bash reports/renka1999-interpolation-tests-792/recipe.sh
+
+Captured output from the first recipe execution:
+/work/792.zip: OK
+== manifest pre: after unpack, before any patch
+== manifest mid: no source patch; immediately before build
+gfortran: command not found
+
+Cause: the first recipe version did not put the sandbox-local compiler on PATH. The recipe was corrected to call the pinned compiler by absolute path; the subsequent recipe run completed, and its output is in recipe-run.log.

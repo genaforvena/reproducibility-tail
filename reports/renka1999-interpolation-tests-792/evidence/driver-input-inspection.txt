@@ -1,0 +1,32 @@
+36:      OPEN (LOUT,FILE='res1_2')
+48:      READ (*,100,ERR=1) KS
+61:      READ (*,100,ERR=1) KFF
+67:      READ (*,100,ERR=1) KFL
+77:     .        'least squares fits.'/5X,'NC = 17 is ',
+79:     .        10X,'NC = '/)
+80:      READ (*,100,ERR=2) NC
+87:      READ (*,100,ERR=2) NW
+93:     .        ' to locate nearest neighbors.  NR = Sqrt(N/',
+95:     .        '.'//10X,'NR = '/)
+96:      READ (*,100,ERR=3) NR
+192:     .        4X,'NC = ',I2,4X,'NW = ',I2,4X,'NR = ',I2///
+     1	1
+     2	1
+     3	10
+     4	17
+     5	30
+     6	6
+     7	2
+     8	1
+     9	10
+    10	17
+    11	30
+    12	6
+    13	3
+    14	1
+    15	10
+    16	17
+    17	24
+    18	3
+    19	4
+    20	1

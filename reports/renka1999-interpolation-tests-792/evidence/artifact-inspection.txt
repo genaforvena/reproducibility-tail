@@ -1,0 +1,133 @@
+include makefile.inc
+all: res
+Libs1= $(PORT)
+Objs1= driver.o src_790.o src.o
+
+driver1: $(Objs1)
+	$(F77LINK) $(F77LINKOPTS) -o driver1 $(Objs1)  $(Libs1)
+res: driver1 data 
+	driver1 <data >res
+
+
+
+--- input ---
+1
+1
+10
+17
+30
+6
+2
+1
+10
+17
+30
+6
+3
+1
+10
+17
+24
+3
+4
+1
+10
+17
+30
+6
+5
+1
+10
+17
+30
+5
+
+--- reference head ---
+
+
+
+             CS2TST:  CSHEP2D Test Program
+
+     Specify a node set number in the range 1 to  5:
+
+
+
+     Specify the first test function (1 to 10):
+
+
+
+     Specify the last test function ( 1 to 10):
+
+
+
+     N = 100
+
+     Specify the number of nodes NC for the least squares fits.
+     NC = 17 is recommended.  NC GE 9.
+
+          NC = 
+
+
+
+
+     Specify the number of nodes NW for the weights.  NW = 30 is
+     recommended.  1  LE  NW  LE  MIN(40,N-1).
+
+          NW = 
+
+
+
+
+     Specify the number of rows and columns NR in the uniform grid
+     of cells used to locate nearest neighbors.  NR = Sqrt(N/3) is
+     recommended.  1 LE NR LE 10.
+
+          NR = 
+
+
+--- source headers ---
+C
+C                          CS2TST
+C                         11/20/98
+C
+C   This program computes interpolation errors using the
+C scattered data package CSHEP2D for each of ten test
+C functions and a 33 by 33 uniform grid of interpolation
+C points in the unit square.
+C
+C   This program uses Subroutines TESTDT and TSTFN1 from
+C ACM Algorithm SURVEY to generate a node set and and the
+C test function values.
+C
+      INTEGER   NMAX, NRMAX, NI
+      PARAMETER (NMAX=100, NRMAX=10, NI=33)
+C
+C Array storage:
+C
+      DOUBLE PRECISION X(NMAX), Y(NMAX), W(NMAX), RW(NMAX),
+     .                 A(9,NMAX), P(NI), FT(NI,NI)
+      INTEGER          LCELL(NRMAX,NRMAX), LNEXT(NMAX)
+C
+      DOUBLE PRECISION DEL, DUM, DX, DY, ERMAX, ERMEAN, PW,
+     .                 RMAX, SSA, SSE, SSM, SUM, XMIN, YMIN
+      DOUBLE PRECISION CS2VAL
+      INTEGER          I, IER, J, K, KF, KFF, KFL, KS, LOUT,
+     .                 N, NC, NFUN, NP, NR, NSET, NW, NWMAX
+C
+C Data:
+C
+      SUBROUTINE CSHEP2 (N,X,Y,F,NC,NW,NR, LCELL,LNEXT,XMIN,
+     .                   YMIN,DX,DY,RMAX,RW,A,IER)
+      INTEGER N, NC, NW, NR, LCELL(NR,NR), LNEXT(N), IER
+      DOUBLE PRECISION  X(N), Y(N), F(N), XMIN, YMIN, DX,
+     .                  DY, RMAX, RW(N), A(9,N)
+C
+C***********************************************************
+C
+C                                               From CSHEP2D
+C                                            Robert J. Renka
+C                                  Dept. of Computer Science
+C                                       Univ. of North Texas
+C                                           renka@cs.unt.edu
+C                                                   02/13/97
+C

@@ -1,0 +1,7 @@
+/work/792.zip: OK
+== manifest pre: after unpack, before any patch
+== manifest mid: no source patch; immediately before build
+== manifest post: after build
+renka1999-interpolation-tests-792: patch kind build-only: compared 7; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+            Average SSE/SSM over the test functions =  0.004865
+VALUE Mean SSE/SSM, node set 1, functions 1–10 0.004865

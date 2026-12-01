@@ -1,0 +1,117 @@
+{
+  "paper": {
+    "short": "renka1999-interpolation-tests-792",
+    "title": "Algorithm 792: Accuracy Tests of ACM Algorithms for Interpolation of Scattered Data in the Plane",
+    "year": 1999,
+    "doi": "-"
+  },
+  "field": "numerics (scattered-data interpolation accuracy tests)",
+  "field_class": "numerics",
+  "stack": "Fortran 77 (ACM CALGO 792 CS2TST and CSHEP2D)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Shipped reference output Original/Fortran77/Drivers/Sp/res1_2 inside 792.zip, node set 1 block, final line: Average SSE/SSM over the test functions = 0.004865.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "Mean SSE/SSM, node set 1, functions 1–10",
+        "paper": "0.004865",
+        "tol_abs": 5e-07,
+        "ours": "0.004865"
+      }
+    ],
+    "reference": {
+      "file": "reports/renka1999-interpolation-tests-792/evidence/reference/res1_2",
+      "sha256": "2b2fb1ee4f8d6e40606c3cc0f74aebbc4fffb367952ed8101a9c4df397a48164",
+      "archive": "https://calgo.acm.org/792.zip, sha256 6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "attempt": "The authors’ Makefile.Sp failed because makefile.inc is absent, even after sandbox-local GNU Fortran 16.2.0 was installed. As a build workaround, the unchanged author sources were compiled with the pinned compiler and run on the included fixed input. The produced res1_2 matched the registered shipped reference byte-for-byte; the exact output token is 0.004865.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "After installing sandbox-local GNU Fortran 16.2.0, the authors' Makefile.Sp still fails because its included makefile.inc is absent. The unchanged author sources were then compiled and run directly as a build workaround.",
+    "log": "reports/renka1999-interpolation-tests-792/evidence/original-attempt-after-toolchain.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "shipped res1_2 and direct author-source run have identical SHA256"
+  },
+  "environment": {
+    "micromamba": "2.10.0",
+    "gfortran": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "archive_sha256": "6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b"
+  },
+  "recipe": "reports/renka1999-interpolation-tests-792/recipe.sh",
+  "queue_commit": "bb355e8",
+  "evidence": [
+    "reports/renka1999-interpolation-tests-792/evidence/archive-listing.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/artifact-inspection.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/original-attempt.log",
+    "reports/renka1999-interpolation-tests-792/evidence/original-attempt-after-toolchain.log",
+    "reports/renka1999-interpolation-tests-792/evidence/toolchain-fetch.log",
+    "reports/renka1999-interpolation-tests-792/evidence/toolchain-pins.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/reference-check.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/reference-candidates.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/direct-build-run.log",
+    "reports/renka1999-interpolation-tests-792/evidence/produced-output.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/reference-output.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/produced-res1_2",
+    "reports/renka1999-interpolation-tests-792/evidence/produced-hash.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/manifest.pre",
+    "reports/renka1999-interpolation-tests-792/evidence/manifest.mid",
+    "reports/renka1999-interpolation-tests-792/evidence/manifest.post",
+    "reports/renka1999-interpolation-tests-792/evidence/reference/res",
+    "reports/renka1999-interpolation-tests-792/evidence/reference/res1_2",
+    "reports/renka1999-interpolation-tests-792/evidence/recipe-run-initial-failed.txt",
+    "reports/renka1999-interpolation-tests-792/evidence/recipe-run-1.log",
+    "reports/renka1999-interpolation-tests-792/evidence/recipe-run-2.log",
+    "reports/renka1999-interpolation-tests-792/evidence/recipe-run-3.log",
+    "reports/renka1999-interpolation-tests-792/evidence/recipe-run-4.log",
+    "reports/renka1999-interpolation-tests-792/evidence/replay-2026-12-01T144315Z.log",
+    "reports/renka1999-interpolation-tests-792/evidence/replay-2026-12-01T144000Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T14:43:15Z",
+      "kind": "clean",
+      "values": {
+        "Mean SSE/SSM, node set 1, functions 1–10": "0.004865"
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/renka1999-interpolation-tests-792/evidence/replay-2026-12-01T144315Z.log",
+      "seconds": 71
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "6ae5ad98ef5624dbf46bfaa4e738729b2a230847137ab62adcf6aaf411e9487b",
+    "compared": 7,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O2 -o driver /work/tree/792/Original/Fortran77/Drivers/Sp/driver.f /work/tree/792/Original/Fortran77/Drivers/Sp/src_790.f /work/tree/792/Original/Fortran77/Src/Sp/src.f"
+    ],
+    "manifests": {
+      "pre": "reports/renka1999-interpolation-tests-792/evidence/manifest.pre",
+      "mid": "reports/renka1999-interpolation-tests-792/evidence/manifest.mid",
+      "post": "reports/renka1999-interpolation-tests-792/evidence/manifest.post"
+    }
+  },
+  "cross_check": "The sandbox-produced res1_2 SHA256 matches the shipped reference res1_2 SHA256."
+}

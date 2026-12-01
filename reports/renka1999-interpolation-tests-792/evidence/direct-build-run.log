@@ -1,0 +1,12 @@
+
+          NW = 
+
+
+
+
+     Specify the number of rows and columns NR in the uniform grid
+     of cells used to locate nearest neighbors.  NR = Sqrt(N/3) is
+     recommended.  1 LE NR LE 10.
+
+          NR = 
+

@@ -1,0 +1,17 @@
+make clean
+make[1]: Entering directory '/work/source/900/Fortran90/Drivers/Example0d'
+rm -fv *~ *.o *.mod *.exe *.txt *.eps *.avi
+cd /home/torres/Desktop/ACMTOMS-RERESUBMISSION-TORRES/programs/src ; rm -fv *~ *.o *.mod
+/bin/sh: 1: cd: can't cd to /home/torres/Desktop/ACMTOMS-RERESUBMISSION-TORRES/programs/src
+rm -fv mpif.h 
+make[1]: Leaving directory '/work/source/900/Fortran90/Drivers/Example0d'
+make compile
+make[1]: Entering directory '/work/source/900/Fortran90/Drivers/Example0d'
+make example0d.exe
+make[2]: Entering directory '/work/source/900/Fortran90/Drivers/Example0d'
+make[2]: *** No rule to make target '/home/torres/Desktop/ACMTOMS-RERESUBMISSION-TORRES/programs/src/module_precision.f90', needed by 'module_precision.o'.  Stop.
+make[2]: Leaving directory '/work/source/900/Fortran90/Drivers/Example0d'
+make[1]: *** [Makefile:80: compile] Error 2
+make[1]: Leaving directory '/work/source/900/Fortran90/Drivers/Example0d'
+make: *** [Makefile:71: default] Error 2
+exit=2

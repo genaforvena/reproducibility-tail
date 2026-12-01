@@ -1,0 +1,97 @@
+{
+  "paper": {
+    "short": "torres2010-kalman-900",
+    "title": "Algorithm 900: A Discrete Time Kalman Filter Package for Large Scale Problems",
+    "year": 2010,
+    "doi": "10.1145/1644001.1644012"
+  },
+  "field": "numerics (Kalman filtering and data assimilation)",
+  "field_class": "numerics",
+  "stack": "Fortran 90 (authors' CALGO 900 package)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The Example0d extended Kalman filter estimate at t=4.4 from the authors' shipped deterministic reference output.",
+    "source": "artifact-reference",
+    "location": "900/Fortran90/Drivers/Example0d/Results/ekf.txt, line 45; the registered value is the state estimate following the observation correction at t=4.4.",
+    "reference": {
+      "file": "reports/torres2010-kalman-900/evidence/shipped-ekf.txt",
+      "sha256": "fc32cb78659884edac41b81e6f9301f0465b1b98e55a846d76c420d19fcd29b7",
+      "archive": "https://www.netlib.org/toms/900.zip, SHA256 23ce886156d61a8df6c391d769fdea70c12f18c6e498fd99b7f0776fd88d4a24"
+    },
+    "values": [
+      {
+        "name": "Example0d EKF state at t=4.4",
+        "paper": 1.14536462170984,
+        "tol_abs": 1e-10,
+        "ours": 1.14536462170984
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched the registered archive and installed GNU Fortran 16.2.0, OpenMPI, BLAS, LAPACK and ScaLAPACK in sandbox scratch. The authors' unmodified Makefile first failed because its SRC points to an absent absolute path. With build-variable overrides to use the bundled Src tree and installed libraries plus -fallow-argument-mismatch for legacy MPI argument interfaces, the authors' unchanged Example0d sources built and ran. Source manifests are recorded as a build-only patch.",
+  "queue_commit": "50b4b3d8b17820441babb0f6b81f693636c1cfcc",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' supplied Makefile was tried in the sandbox with the required GNU Fortran/MPI toolchain installed. It failed before compilation because SRC names /home/torres/Desktop/ACMTOMS-RERESUBMISSION-TORRES/programs/src instead of the Src directory bundled in the archive.",
+    "log": "reports/torres2010-kalman-900/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The rerun output at t=4.4 is 1.14536462170984, exactly equal to the authors' shipped Example0d ekf.txt line 45."
+  },
+  "recipe": "reports/torres2010-kalman-900/recipe.sh",
+  "evidence": [
+    "reports/torres2010-kalman-900/evidence/archive-check.txt",
+    "reports/torres2010-kalman-900/evidence/shipped-ekf.txt",
+    "reports/torres2010-kalman-900/evidence/original-attempt.txt",
+    "reports/torres2010-kalman-900/evidence/compiler-install.txt",
+    "reports/torres2010-kalman-900/evidence/toolchain-version.txt",
+    "reports/torres2010-kalman-900/evidence/micromamba-version.txt",
+    "reports/torres2010-kalman-900/evidence/build.log",
+    "reports/torres2010-kalman-900/evidence/run.log",
+    "reports/torres2010-kalman-900/evidence/computed-ekf.txt"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T09:12:21Z",
+      "kind": "clean",
+      "values": {
+        "Example0d EKF state at t=4.4": 1.14536462170984
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/torres2010-kalman-900/evidence/replay-2026-12-01T091221Z.log",
+      "seconds": 158
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "23ce886156d61a8df6c391d769fdea70c12f18c6e498fd99b7f0776fd88d4a24",
+    "compared": 45,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "make compile SRC=/work/source/900/Fortran90/Src FC=mpifort FLAGS=\"-I/work/env/include -L/work/env/lib -Wl,-rpath,/work/env/lib -fallow-argument-mismatch\" BLAS=/work/env/lib/libblas.so LAPACK=/work/env/lib/liblapack.so SCALAPACK=/work/env/lib/libscalapack.so BLACSF77= BLACSMPI="
+    ],
+    "manifests": {
+      "pre": "reports/torres2010-kalman-900/evidence/manifest.pre",
+      "mid": "reports/torres2010-kalman-900/evidence/manifest.mid",
+      "post": "reports/torres2010-kalman-900/evidence/manifest.post"
+    }
+  }
+}

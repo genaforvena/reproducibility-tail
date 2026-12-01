@@ -25,7 +25,7 @@
     "location": "Shipped EXMPL_28 reference, final four lines at T=0.100E+01: level 4 maximum error printed as 0.470E-01.",
     "reference": {
       "file": "EXMPL_28",
-      "sha256": "4e7e21b4266fde22b904c35cb306c17e6366d2f82cf66892100f234f74fb44ca",
+      "sha256": "40105c07343d997a97f3e0ea6755dfd1027b6c3d53474c0b079a972ff01f08dd",
       "archive": "https://netlib.org/toms/759.gz, SHA256 2ea3d6f6b3e2077272e3cc89f222d4a6796cfe82132ab1f4a8a876aed4e04a01"
     },
     "metric": "Maximum solution error reported by the example at final time T=1.0 on adaptive grid level 4.",

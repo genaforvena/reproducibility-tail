@@ -1,0 +1,98 @@
+{
+  "paper": {
+    "short": "moler1972-linear-solver-423",
+    "title": "Algorithm 423: Linear Equation Solver",
+    "year": 1972,
+    "doi": null
+  },
+  "field": "numerics (linear algebra)",
+  "field_class": "numerics",
+  "stack": "Fortran (authors' TOMS 423 package, Makefile target Res)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Second component of the solution returned by SOLVE for the bundled driver system; shipped reference 2.00000, absolute tolerance 5e-6.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/moler1972-linear-solver-423/evidence/reference/res",
+      "sha256": "104e0e4ccf8110934b4587bd91dd224e0cd4974840a245ca63522b0fa4f7ef88",
+      "archive": "https://netlib.org/toms/423.gz, SHA256 5c020b84d8b6b5c18e98793674ad2d4308bdee1a6d53bc5d5b58898046341560"
+    },
+    "values": [
+      {
+        "name": "Driver solution component 2",
+        "paper": 2.0,
+        "tol_abs": 5e-06,
+        "ours": 2.0
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered archive was fetched and verified. The authors' documented `make Res` first failed because the sandbox had no `f77`; after installing GNU Fortran 16.2.0 in scratch, the unchanged Makefile still failed because it expects `src.f` in Drivers while the archive stores it under Src. A clean build tree received a byte-for-byte extraction of the archived 92-line Src/src.f at Drivers/src.f; the authors' Makefile then built and ran unchanged. The output was exactly equal to the shipped reference (SHA256 104e0e4ccf8110934b4587bd91dd224e0cd4974840a245ca63522b0fa4f7ef88), including solution component 2 = 2.00000. G2 extraction proof and both clean runs are recorded in evidence.",
+  "queue_commit": "2ec4f06b3007619e4e5d0f524d87c998d2ec6be8",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' Makefile initially could not find f77; with GNU Fortran installed, it then failed because no target can make src.f in Drivers although the archive stores it in Src.",
+    "log": "reports/moler1972-linear-solver-423/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Exact byte comparison of the rebuilt Res output to the authors’ shipped Drivers/res reference; both clean executions agree."
+  },
+  "recipe": "reports/moler1972-linear-solver-423/recipe.sh",
+  "evidence": [
+    "reports/moler1972-linear-solver-423/evidence/archive-fetch.log",
+    "reports/moler1972-linear-solver-423/evidence/fetch-inspect.txt",
+    "reports/moler1972-linear-solver-423/evidence/original-attempt.log",
+    "reports/moler1972-linear-solver-423/evidence/original-source-location-failure.log",
+    "reports/moler1972-linear-solver-423/evidence/environment-pins.txt",
+    "reports/moler1972-linear-solver-423/evidence/reference/res",
+    "reports/moler1972-linear-solver-423/evidence/manifest.pre",
+    "reports/moler1972-linear-solver-423/evidence/manifest.mid",
+    "reports/moler1972-linear-solver-423/evidence/manifest.post",
+    "reports/moler1972-linear-solver-423/evidence/source-range.f",
+    "reports/moler1972-linear-solver-423/evidence/build.log",
+    "reports/moler1972-linear-solver-423/evidence/replay.log",
+    "reports/moler1972-linear-solver-423/evidence/recipe-run.log"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "extraction",
+    "archive_sha256": "5c020b84d8b6b5c18e98793674ad2d4308bdee1a6d53bc5d5b58898046341560",
+    "compared": 3,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "Drivers/src.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "make Res"
+    ],
+    "manifests": {
+      "pre": "reports/moler1972-linear-solver-423/evidence/manifest.pre",
+      "mid": "reports/moler1972-linear-solver-423/evidence/manifest.mid",
+      "post": "reports/moler1972-linear-solver-423/evidence/manifest.post"
+    },
+    "extraction": {
+      "file_sha256": "6600f810a1e7c45282321122a444981e44e0f46359c33dfb3d9278f91ac195ac",
+      "file": "src.f",
+      "start": 1,
+      "end": 92,
+      "extracted": "Drivers/src.f",
+      "range_sha256": "6600f810a1e7c45282321122a444981e44e0f46359c33dfb3d9278f91ac195ac"
+    }
+  }
+}

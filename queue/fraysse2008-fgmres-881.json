@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "title": "Algorithm 881: A Set of Flexible GMRES Routines for Real and Complex Arithmetics on High-Performance Computers",
+    "authors": [
+      "Valérie Frayssé",
+      "Luc Giraud",
+      "Serge Gratton"
+    ],
+    "year": 2008,
+    "venue": "ACM Transactions on Mathematical Software 35(2), Article 13, July 2008",
+    "doi": "10.1145/1377612.1377617",
+    "url": "https://doi.org/10.1145/1377612.1377617"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/881.zip",
+    "commit": "Netlib TOMS archive 881.zip",
+    "archive": "Fetched 2026-12-01; inspected as text only, no code run.",
+    "archive_sha256": "b001474869a2fdb7243b88d80ed13f893fc882fe3c69c1c9a26a9570445fe49d",
+    "note": "Archive contains original Fortran 77 FGMRES routines and double-precision test driver with fixed input and reference output."
+  },
+  "field": "numerics (iterative linear solvers)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: double-precision driver, matrix construction, input, and control settings are fixed.",
+    "location": "Shipped Test/Test_dFGMRES/sol_Testfgmres.Driver.ref, first result block. For input Test/Test_dFGMRES/in.Driver.ref (n=689, restart=5, then fixed control flags), the double-precision FGMRES driver reports info(2)=11 iterations; this count is computed by the solver, not a copied input.",
+    "reference": {
+      "file": "881/Test/Test_dFGMRES/sol_Testfgmres.Driver.ref",
+      "sha256": "293530417886707bdbdba5a753c78f266471c6215032815ccda24bc6ae1948da",
+      "archive": "https://netlib.org/toms/881.zip, SHA256 b001474869a2fdb7243b88d80ed13f893fc882fe3c69c1c9a26a9570445fe49d"
+    },
+    "paper_value": 11,
+    "metric": "Number of outer FGMRES iterations reported as info(2) for the bundled double-precision test-driver case.",
+    "values": [
+      {
+        "name": "Double-precision driver outer iterations",
+        "paper": 11,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "Fixed before any run at 2026-12-01T10:00:00Z. The value is an integer iteration count, so half a count accepts only the registered integer."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes for the 689 by 689 deterministic test case on one CPU.",
+    "data_size": "Netlib archive is 336,299 bytes; no external data.",
+    "data_licence": "Public Netlib TOMS archive; archive does not state a separate code licence."
+  },
+  "why": "The public archive includes the original Fortran FGMRES routines plus a deterministic double-precision test and shipped output containing a computed iteration count.",
+  "registered": "2026-12-01T10:00:00Z"
+}

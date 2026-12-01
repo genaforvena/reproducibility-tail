@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-159 papers attempted.
+160 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 93 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 1 |
-| X | not reproduced, cause diagnosed | 3 |
+| X | not reproduced, cause diagnosed | 4 |
 | - | blocked or not yet run | 23 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 145, other 5, statistics 6
-By stack: C/C++ 22, Fortran 119, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
-By decade: 0 1, 1960 6, 1970 21, 1980 13, 1990 49, 2000 42, 2010 27
+By field: astronomy 1, biology 1, ecology 1, numerics 146, other 5, statistics 6
+By stack: C/C++ 22, Fortran 120, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
+By decade: 0 1, 1960 6, 1970 21, 1980 13, 1990 50, 2000 42, 2010 27
 
 Data as of 2026-12-01T16:45:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-01T16:45:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-159 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+160 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **677 candidates considered from 4 of 4 frames: 155 attempted (23%), 6 unreachable, 516 rejected.**
 
@@ -80,7 +80,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the ADJT identifier. The publisher summary does not resolve, and the Wayback availability lookup returned no capture, leaving no paper description from which to rebuild the method. | wayback, publisher-supplement | 2026-12-01 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the AAEJ identifier. The publisher summary does not resolve, and Wayback returned no archived copy, leaving no paper description from which to rebuild the method. | wayback, publisher-supplement | 2026-12-01 |
 
-Authors' original artifact, among all attempted papers: failed 103 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 104 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
 
 ## Results
 
@@ -342,6 +342,7 @@ Authors' original artifact, among all attempted papers: failed 103 (did not run)
 | [piessens1973-bromin-453](reports/piessens1973-bromin-453/result.md) | numerics · 1973 · Fortran | The shipped driver's TEST01 (N = 6, S = 0.00000) prints the 12 values in the shipped res file (XR, XI, WR, WI for three abscissas); the run must reproduce them to absolute tolerance 1e-3 (fixed in the queue entry). The claim is artifact-reference: the paper's own values were not located (paywalled), so this checks the shipped code against its shipped output. (TEST01 N=6 S=0 row 3 XI) [shipped reference output] | 7.65179 ± 0.001 | 7.65179 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [piessens1973-bromin-453](reports/piessens1973-bromin-453/result.md) | numerics · 1973 · Fortran | The shipped driver's TEST01 (N = 6, S = 0.00000) prints the 12 values in the shipped res file (XR, XI, WR, WI for three abscissas); the run must reproduce them to absolute tolerance 1e-3 (fixed in the queue entry). The claim is artifact-reference: the paper's own values were not located (paywalled), so this checks the shipped code against its shipped output. (TEST01 N=6 S=0 row 3 WR) [shipped reference output] | -9.31577 ± 0.001 | -9.31577 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [piessens1973-bromin-453](reports/piessens1973-bromin-453/result.md) | numerics · 1973 · Fortran | The shipped driver's TEST01 (N = 6, S = 0.00000) prints the 12 values in the shipped res file (XR, XI, WR, WI for three abscissas); the run must reproduce them to absolute tolerance 1e-3 (fixed in the queue entry). The claim is artifact-reference: the paper's own values were not located (paywalled), so this checks the shipped code against its shipped output. (TEST01 N=6 S=0 row 3 WI) [shipped reference output] | 13.1079 ± 0.001 | 13.1079 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
+| [piessens1991-quadpack-691](reports/piessens1991-quadpack-691/result.md) | numerics · 1991 · Fortran | The DQXGS numerical approximation for the integral of sqrt(x/(1-x))*log(x) on (0,1), at RTOL=1e-13 and ATOL=1e-20, compared with the exact integral printed in the authors' DTEST driver. (DQXGS integral estimate at RTOL=1e-13) [shipped reference output] | -0.60679 ± 1e-12 | -0.606789 | 1.23326e-06 | 123325991% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [preusser1990-c1c2-684](reports/preusser1990-c1c2-684/result.md) | numerics · 1990 · Fortran | PROGRAM DFC1C2 (default REAL build) prints COMPUTED VALUE for Z(44,3) on the example's rectangular grid that agrees with the author's expected constant 3.035646151154, tolerance 1e-3 absolute, fixed in the queue entry. (Z(44,3) of DFC1C2 (default REAL build)) [shipped reference output] | 3.03565 ± 0.001 | 3.03551 | -0.000138949 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [punzo2016-wine-cnm-bic](reports/punzo2016-wine-cnm-bic/result.md) | statistics · 2016 · R | Section 7.3 (wine data), Table 11, CNMs row: BIC-selected (G, parsimonious structure) over G in {1,2,3,4} and the 14 structures, labels ignored, seed 1 (selected_G) | 3 ± 0 | 3 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |
 | [punzo2016-wine-cnm-bic](reports/punzo2016-wine-cnm-bic/result.md) | statistics · 2016 · R | Section 7.3 (wine data), Table 11, CNMs row: BIC-selected (G, parsimonious structure) over G in {1,2,3,4} and the 14 structures, labels ignored, seed 1 (selected_structure_index) | 7 ± 0 | 7 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |
@@ -407,7 +408,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-code | 1 |
 | missing-data | 0 |
 | unstated-parameter | 1 |
-| numerical-discrepancy | 3 |
+| numerical-discrepancy | 4 |
 | nondeterminism | 0 |
 | platform | 0 |
 | other | 5 |

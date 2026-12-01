@@ -1,0 +1,67 @@
+691.f:4:2:
+
+    4 | This disk contains 8 files:
+      |  1
+Error: Non-numeric character in statement label at (1)
+691.f:6:2:
+
+    6 | README : this information file
+      |  1
+Error: Non-numeric character in statement label at (1)
+691.f:8:2:
+
+    8 | stest.for : which contains simple test routines (single precision)
+      |  1
+Error: Non-numeric character in statement label at (1)
+691.f:13:2:
+
+   13 | squad.for : which contains quadrature routines (single precision)
+      |  1
+Error: Non-numeric character in statement label at (1)
+691.f:24:2:
+
+   24 | saux.for : which contains auxiliary routines (single precision)
+      |  1
+Error: Non-numeric character in statement label at (1)
+691.f:30:2:
+
+   30 | dtest.for : which contains simple test routines (double precision)
+      |  1
+Error: Non-numeric character in statement label at (1)
+691.f:35:2:
+
+   35 | dquad.for : which contains quadrature routines (double precision)
+      |  1
+Error: Non-numeric character in statement label at (1)
+691.f:46:2:
+
+   46 | daux.for : which contains auxiliary routines (double precision)
+      |  1
+Error: Non-numeric character in statement label at (1)
+691.f:2356:0:
+
+ 2356 |      *       22H -0.606789763508705...)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+691.f:2362:0:
+
+ 2362 |      *  13H       RESULT )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+691.f:2370:51:
+
+ 2370 | 60       FORMAT(4X,6H10**(-,I2,1H),I17,9X,D7.2,4X,I2,F20.15)
+      |                                                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+691.f:2377:0:
+
+ 2377 |      *  13H       RESULT )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+691.f:2346:72:
+
+ 2346 |       DOUBLE PRECISION F,A,B,ATOL,RTOL,TEE,Y,WORK(4600)
+      |                                                                        1
+......
+ 4634 |       REAL F,A,B,ATOL,RTOL,TEE,Y,WORK(4600)
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+gfortran -std=legacy -o direct 691.f
+exit=1

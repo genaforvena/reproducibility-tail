@@ -1,0 +1,108 @@
+{
+  "paper": {
+    "short": "piessens1991-quadpack-691",
+    "title": "Algorithm 691: Improving QUADPACK Automatic Integration Routines",
+    "year": 1991,
+    "doi": null
+  },
+  "field": "numerics (adaptive quadrature)",
+  "field_class": "numerics",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The DQXGS numerical approximation for the integral of sqrt(x/(1-x))*log(x) on (0,1), at RTOL=1e-13 and ATOL=1e-20, compared with the exact integral printed in the authors' DTEST driver.",
+    "source": "artifact-reference",
+    "location": "Embedded DTEST block in Netlib 691.gz: the DQXGS call uses RTOL=10**(-13), ATOL=1e-20; compare its printed Y to the driver's exact integral.",
+    "reference": {
+      "file": "reports/piessens1991-quadpack-691/evidence/shipped-dtest-block.f",
+      "sha256": "c5003545ef8dc4d5a705259f2efe60cda6ec4cffb2ef74e09e9e651f7bbc4f0e",
+      "archive": "https://netlib.org/toms/691.gz, SHA256 01b45773f813b674e036401bcc01a8523aa94cd6a1f65700d2bf194630ca0af2"
+    },
+    "values": [
+      {
+        "name": "DQXGS integral estimate at RTOL=1e-13",
+        "paper": -0.606789763508705,
+        "tol_abs": 1e-12,
+        "ours": -0.606788530248796
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The authors' archive is a concatenation of a README and multiple precision source files, so direct compilation fails on prose and two main programs. A verbatim extraction of the archive's documented double-precision source range compiles and runs. DQXGS returns -0.606788530248796 at RTOL=1e-13 with IER=4, outside the registered 1e-12 tolerance from the driver's exact integral. The same value and IER were observed with GNU Fortran 16.2.0 and 12.4.0.",
+  "queue_commit": "6a38aae167868508346c6b1a7ead1e27fbaa6872",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "Direct compilation of the archive as supplied fails because its opening lines are an un-commented README and it contains both double- and single-precision main test programs. The archive documents the separate source sections; extracting the double-precision range is required to build the authors' DTEST driver.",
+    "log": "reports/piessens1991-quadpack-691/evidence/original-attempt.txt"
+  },
+  "second_pass": {
+    "description": "Independent confirmation using a separately installed GNU Fortran 12.4.0 environment after the GNU Fortran 16.2.0 pass; same archive, source extraction, flags and DQXGS result.",
+    "value": -0.606788530248796,
+    "ier": 4,
+    "evidence": "reports/piessens1991-quadpack-691/evidence/run-12.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "The exact integral printed in the authors' DTEST block is -0.606789763508705. DQXGS returns -0.606788530248796 with IER=4 at RTOL=1e-13 in both GNU Fortran 16.2.0 and 12.4.0 environments; the absolute difference is 1.233259909e-6, exceeding the registered 1e-12 tolerance. Other routines in the same driver match the printed exact integral, but are outside this claim."
+  },
+  "recipe": "reports/piessens1991-quadpack-691/recipe.sh",
+  "evidence": [
+    "reports/piessens1991-quadpack-691/evidence/691.gz",
+    "reports/piessens1991-quadpack-691/evidence/shipped-dtest-block.f",
+    "reports/piessens1991-quadpack-691/evidence/original-attempt.txt",
+    "reports/piessens1991-quadpack-691/evidence/compiler-16.txt",
+    "reports/piessens1991-quadpack-691/evidence/compiler-12.txt",
+    "reports/piessens1991-quadpack-691/evidence/micromamba-version.txt",
+    "reports/piessens1991-quadpack-691/evidence/build.log",
+    "reports/piessens1991-quadpack-691/evidence/run-16.txt",
+    "reports/piessens1991-quadpack-691/evidence/run-12.txt"
+  ],
+  "environment": {
+    "compiler_1": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "compiler_2": "GNU Fortran (conda-forge gcc 12.4.0-2) 12.4.0",
+    "flags": "-std=legacy",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "replayed": [],
+  "patch": {
+    "kind": "extraction",
+    "archive_sha256": "01b45773f813b674e036401bcc01a8523aa94cd6a1f65700d2bf194630ca0af2",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "dtest.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "/work/bin/micromamba run -p /work/env16 gfortran -std=legacy -o dtest16 dtest.f",
+      "/work/bin/micromamba run -p /work/env12 gfortran -std=legacy -o dtest12 dtest.f"
+    ],
+    "manifests": {
+      "pre": "reports/piessens1991-quadpack-691/evidence/manifest.pre",
+      "mid": "reports/piessens1991-quadpack-691/evidence/manifest.mid",
+      "post": "reports/piessens1991-quadpack-691/evidence/manifest.post"
+    },
+    "extraction": {
+      "file_sha256": "07724ac01618afd57e34115fed304c3ade1c6d6a0600a03ad8645cf340619c6e",
+      "file": "691.f",
+      "start": 88,
+      "end": 2439,
+      "extracted": "dtest.f",
+      "range_sha256": "6eba3cfa88a0e93703f252bee8a4f07ed8c897e317970f919fc59486603adbc6"
+    }
+  }
+}

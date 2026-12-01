@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-156 papers attempted.
+157 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 38 |
-| B | authors' code with build fixes | 91 |
+| B | authors' code with build fixes | 92 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 1 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 22 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 142, other 5, statistics 6
-By stack: C/C++ 22, Fortran 116, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
-By decade: 0 1, 1960 6, 1970 20, 1980 13, 1990 48, 2000 42, 2010 26
+By field: astronomy 1, biology 1, ecology 1, numerics 143, other 5, statistics 6
+By stack: C/C++ 22, Fortran 117, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
+By decade: 0 1, 1960 6, 1970 21, 1980 13, 1990 48, 2000 42, 2010 26
 
-Data as of 2026-12-01T14:52:00Z (the newest replay or funnel entry).
+Data as of 2026-12-01T15:15:19Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-156 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+157 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **670 candidates considered from 4 of 4 frames: 155 attempted (23%), 0 unreachable, 515 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 102 (did not run), not-possible 3 (no code exists to run), partial 10 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 103 (did not run), not-possible 3 (no code exists to run), partial 10 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
 
 ## Results
 
@@ -177,6 +177,7 @@ Authors' original artifact, among all attempted papers: failed 102 (did not run)
 | [fairweather1969-romint-351](reports/fairweather1969-romint-351/result.md) | numerics · 1969 · Fortran | ROMINT (Romberg, EPS=1e-6, MAXE=5) on exp(-x^2) over [0, 4.3]: VAL and N in the TEST02 last row of the shipped res (VAL 0.886227, N 65). Paper value from the shipped reference (artifact-reference), VAL tol_abs 1e-5, N exact. (VAL) [shipped reference output] | 0.886227 ± 1e-05 | 0.886227 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fairweather1969-romint-351](reports/fairweather1969-romint-351/result.md) | numerics · 1969 · Fortran | ROMINT (Romberg, EPS=1e-6, MAXE=5) on exp(-x^2) over [0, 4.3]: VAL and N in the TEST02 last row of the shipped res (VAL 0.886227, N 65). Paper value from the shipped reference (artifact-reference), VAL tol_abs 1e-5, N exact. (N) [shipped reference output] | 65 ± 0 | 65 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fay2010-interval-npmle-example1](reports/fay2010-interval-npmle-example1/result.md) | statistics · 2010 · R | summary(icfit(L, R), digits = 12): NPMLE probability of (2,3] for example1, JSS p. 29 (P((2,3])) | 0.285714 ± 1e-06 | 0.285714 | -2.85716e-13 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
+| [fence1973-routing-problem-456](reports/fence1973-routing-problem-456/result.md) | numerics · 1973 · Fortran | The integer length of the optimal connection for the first fixed driver case: 15 nodes, start node 1, end node 1, and five trials, as printed in the shipped res. (Route length, start=1 end=1) [shipped reference output] | 291 ± 0.5 | 291 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [festa2001-grasp-feedback-set-815](reports/festa2001-grasp-feedback-set-815/result.md) | other · 2001 · Fortran | The authors' shipped Fortran/Sp/Drivers/res1.1, produced by driver1.f on data1 with dflset defaults (seedd=270001, alpha=-1, maxitr=10, prttyp=1, look4=0), prints 'size of feedback arc cutset: 3'. The registered claim is that integer cardinality, with abs tol 0 fixed by the scout at 2026-11-30T14:59:30Z. Deterministic: the Schrage integer generator is seeded and has no clock input. (GFAS best cutset size (shipped res1.1, driver1.f on data1)) [shipped reference output] | 3 ± 0 | 3 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [fraysse2008-fgmres-881](reports/fraysse2008-fgmres-881/result.md) | numerics · 2008 · Fortran | The number of outer FGMRES iterations reported by the bundled deterministic double-precision test driver. (Double-precision driver outer iterations) [shipped reference output] | 11 ± 0.5 | 11 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-01 ok |
 | [fritsch1973-lambertw-443](reports/fritsch1973-lambertw-443/result.md) | numerics · 1973 · Fortran | TEST01 of the shipped driver: WEW_A(x = 1.0), the Computed column, is 0.56714326 (printed to 8 decimals in the shipped res). Registered by scout from the artifact's own reference output, not a paper table. Tolerance 1e-7 absolute, fixed before any run. (W_WEW_A_AT_1) [shipped reference output] | 0.567143 ± 1e-07 | 0.567143 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

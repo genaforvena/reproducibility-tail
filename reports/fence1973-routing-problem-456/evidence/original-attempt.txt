@@ -1,0 +1,7 @@
+Exact original command: tools/sandbox.sh fence1973-routing-problem-456 -- sh -c 'cd /work/original/Fortran/Sp/Drivers && make'
+Result: exit 2; f77 was absent.
+
+G1 compiler retry command: tools/sandbox.sh fence1973-routing-problem-456 -- sh -c 'export PATH=/work/env/bin:$PATH F77=/work/env/bin/gfortran; cd /work/original/Fortran/Sp/Drivers && make'
+Result: exit 2; driver.f compiled, then make could not find prerequisite src.f in Drivers. The archive stores it under ../Src.
+
+Compiler pin: GNU Fortran 16.2.0 from conda-forge, installed with micromamba 2.10.0 inside the sandbox fetch step. The unchanged author driver and ../Src/src.f were subsequently compiled directly and produced the registered value.

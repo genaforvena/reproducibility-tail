@@ -1,0 +1,28 @@
+81a721f6df0e4e61c53fcdf39d85fb68376a2432021fca4e1dd7bd365ccaf35c  /work/456.gz
+/work/456.gz: gzip compressed data, was "456", last modified: Thu Dec 15 13:28:03 2005, from Unix, original size modulo 2^32 14389
+  43  20  20  20  20  20  20  41  4c  47  4f  52  49  54  48  4d
+   C                           A   L   G   O   R   I   T   H   M
+  20  34  35  36  2c  20  43  4f  4c  4c  45  43  54  45  44  20
+       4   5   6   ,       C   O   L   L   E   C   T   E   D    
+  41  4c  47  4f  52  49  54  48  4d  53  20  46  52  4f  4d  20
+   A   L   G   O   R   I   T   H   M   S       F   R   O   M    
+  41  43  4d  2e  0a  43  20  20  20  20  20  20  54  48  49  53
+   A   C   M   .  \n   C                           T   H   I   S
+  20  57  4f  52  4b  20  50  55  42  4c  49  53  48  45  44  20
+       W   O   R   K       P   U   B   L   I   S   H   E   D    
+  49  4e  20  43  4f  4d  4d  55  4e  49  43  41  54  49  4f  4e
+   I   N       C   O   M   M   U   N   I   C   A   T   I   O   N
+  53  20  4f  46  20  54  48  45  20  41  43  4d  0a  43  20  20
+   S       O   F       T   H   E       A   C   M  \n   C        
+  20  20  20  20  56  4f  4c  2e  20  31  36  2c  20  4e  4f  2e
+                   V   O   L   .       1   6   ,       N   O   .
+  20  39  2c  20  53  65  70  74  65  6d  62  65  72  2c  20  31
+       9   ,       S   e   p   t   e   m   b   e   r   ,       1
+  39  37  33  2c  20  50  50  2e  35  37  32  2d  2d  35  37  34
+   9   7   3   ,       P   P   .   5   7   2   -   -   5   7   4
+  2e  0a  23  21  20  2f  62  69  6e  2f  73  68  0a  23  20  54
+   .  \n   #   !       /   b   i   n   /   s   h  \n   #       T
+  68  69  73  20  69  73  20  61  20  73  68  65  6c  6c  20  61
+   h   i   s       i   s       a       s   h   e   l   l       a
+  72  63  68  69  76  65  2c  20
+   r   c   h   i   v   e   ,    

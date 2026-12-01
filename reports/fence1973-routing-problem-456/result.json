@@ -1,0 +1,105 @@
+{
+  "paper": {
+    "short": "fence1973-routing-problem-456",
+    "title": "Algorithm 456: Routing Problem",
+    "year": 1973,
+    "doi": null,
+    "note": "The ACM article text was not read; the claim uses the authors' shipped Netlib reference output."
+  },
+  "field": "numerics (discrete routing optimization)",
+  "field_class": "numerics",
+  "stack": "Fortran (TOMS 456 archive: ROUTNG routine, fixed driver, Makefile, and shipped res)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The integer length of the optimal connection for the first fixed driver case: 15 nodes, start node 1, end node 1, and five trials, as printed in the shipped res.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/fence1973-routing-problem-456/evidence/reference-res",
+      "sha256": "39f3a62a0e8cd4d83fc1a6a6d5face17ca4d46926b1e5c993e19c330a10723e4",
+      "archive": "https://netlib.org/toms/456.gz, sha256 81a721f6df0e4e61c53fcdf39d85fb68376a2432021fca4e1dd7bd365ccaf35c"
+    },
+    "values": [
+      {
+        "name": "Route length, start=1 end=1",
+        "paper": 291,
+        "tol_abs": 0.5,
+        "ours": 291
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' Makefile was tried first in the sandbox and failed because its default f77 compiler is absent. Following G1, GNU Fortran 16.2.0 was installed in scratch via micromamba and the Makefile was retried with F77 set; driver.f compiled, then make stopped because it expects src.f beside the driver while the archive stores it under ../Src. The source-preserving build workaround compiled the unchanged driver.f with ../Src/src.f. The resulting full driver output matched the shipped res byte-for-byte in two runs; the first case printed route length 291.",
+  "queue_commit": "77ad3f9f1709db4b67e62b64c30c134f0ef87306",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The initial Makefile run failed because f77 was absent. After installing GNU Fortran per G1, retrying with F77 set compiled the driver but failed because the Makefile's src.f prerequisite is in Drivers while the archive stores src.f in ../Src. The unchanged sources ran successfully with a direct compiler invocation.",
+    "log": "reports/fence1973-routing-problem-456/evidence/original-attempt.txt"
+  },
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "81a721f6df0e4e61c53fcdf39d85fb68376a2432021fca4e1dd7bd365ccaf35c",
+    "compared": 3,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "tools/sandbox.sh \"$ID\" -- bash -lc 'set -euo pipefail; cd /work/tree/Fortran/Sp/Drivers; /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -std=legacy -O2 -o driver driver.f ../Src/src.f'"
+    ],
+    "manifests": {
+      "pre": "reports/fence1973-routing-problem-456/evidence/manifest.pre",
+      "mid": "reports/fence1973-routing-problem-456/evidence/manifest.mid",
+      "post": "reports/fence1973-routing-problem-456/evidence/manifest.post"
+    }
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "Two recipe runs matched the shipped reference byte-for-byte; clean replay at 2026-12-01T15:15:19Z rebuilt from empty scratch and agreed with the recorded value."
+  },
+  "recipe": "reports/fence1973-routing-problem-456/recipe.sh",
+  "evidence": [
+    "reports/fence1973-routing-problem-456/evidence/456.gz",
+    "reports/fence1973-routing-problem-456/evidence/reference-res",
+    "reports/fence1973-routing-problem-456/evidence/original-attempt.txt",
+    "reports/fence1973-routing-problem-456/evidence/original-make.log",
+    "reports/fence1973-routing-problem-456/evidence/original-make-retry.log",
+    "reports/fence1973-routing-problem-456/evidence/archive-sha256.txt",
+    "reports/fence1973-routing-problem-456/evidence/reference-sha256.txt",
+    "reports/fence1973-routing-problem-456/evidence/manifest.pre",
+    "reports/fence1973-routing-problem-456/evidence/manifest.mid",
+    "reports/fence1973-routing-problem-456/evidence/manifest.post",
+    "reports/fence1973-routing-problem-456/evidence/pass1-output.txt",
+    "reports/fence1973-routing-problem-456/evidence/pass2-output.txt",
+    "reports/fence1973-routing-problem-456/evidence/micromamba-version.txt",
+    "reports/fence1973-routing-problem-456/evidence/toolchain-version.txt",
+    "reports/fence1973-routing-problem-456/evidence/conda-list.json",
+    "reports/fence1973-routing-problem-456/evidence/recipe-run.log",
+    "reports/fence1973-routing-problem-456/evidence/replay-2026-12-01T151519Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T15:15:19Z",
+      "kind": "clean",
+      "values": {
+        "Route length, start=1 end=1": 291.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fence1973-routing-problem-456/evidence/replay-2026-12-01T151519Z.log",
+      "seconds": 55
+    }
+  ]
+}

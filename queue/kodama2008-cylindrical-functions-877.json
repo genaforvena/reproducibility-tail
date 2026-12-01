@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "A Subroutine Package for Cylindrical Functions of Complex Order and Nonnegative Argument",
+    "authors": [
+      "Masao Kodama"
+    ],
+    "year": 2008,
+    "venue": "ACM Transactions on Mathematical Software 34(4), Article 22, July 2008",
+    "doi": "10.1145/1377596.1377600",
+    "url": "https://doi.org/10.1145/1377596.1377600"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/877.zip",
+    "commit": "Netlib TOMS archive 877.zip",
+    "archive": "Fetched 2026-12-01; inspected as text only, no code run.",
+    "archive_sha256": "b62faf3d8f6c467bb8889583b3a609a45b617921e2d864f0e8122d5907105e72",
+    "note": "Archive contains Fortran 95 source, fixed test drivers and processor-specific shipped outputs."
+  },
+  "field": "numerics (special functions)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: the fixed double-precision driver uses deterministic Wronskian tests and fixed iteration grids.",
+    "location": "Shipped Fortran95/Dp/Drivers/test_program_08.out, Test 1, Table 1-2, equation (1): maximum Wronskian error err_max=2.36E-13. The value is calculated from the algorithm over the fixed grid, not copied from an input.",
+    "reference": {
+      "file": "877/Fortran95/Dp/Drivers/test_program_08.out",
+      "sha256": "53d63f9650e07ea3208b7a497cad9eb24aec084862f0c58f23eb363de64ed50a",
+      "archive": "https://netlib.org/toms/877.zip, SHA256 b62faf3d8f6c467bb8889583b3a609a45b617921e2d864f0e8122d5907105e72"
+    },
+    "paper_value": 2.36e-13,
+    "metric": "Maximum absolute Wronskian error for equation (1) in Test 1 of the bundled double-precision test driver.",
+    "values": [
+      {
+        "name": "Test 1 equation (1) maximum Wronskian error",
+        "paper": 2.36e-13,
+        "tol_abs": 5e-14
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-14,
+      "basis": "Fixed before any run at 2026-12-01T11:43:30Z. This accepts the shipped double-precision diagnostic within about 21% of its magnitude while allowing small compiler and processor rounding differences."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 minutes for the bundled double-precision test grid on one CPU.",
+    "data_size": "Netlib zip is 136,894 bytes; no external data.",
+    "data_licence": "Public Netlib TOMS archive; no separate code licence is stated in the archive."
+  },
+  "why": "The public archive includes the original Fortran 95 special-function package, fixed test driver and shipped double-precision numerical output.",
+  "registered": "2026-12-01T11:43:30Z"
+}

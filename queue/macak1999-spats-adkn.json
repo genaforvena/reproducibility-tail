@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "Monte Carlo simulations of the transport of sputtered particles",
+    "authors": [
+      "Karol Macàk",
+      "Peter Macàk",
+      "Ulf Helmersson"
+    ],
+    "year": 1999,
+    "venue": "Computer Physics Communications 120 (1999), 238–254",
+    "doi": "10.1016/S0010-4655(99)00245-3",
+    "url": "https://doi.org/10.1016/S0010-4655(99)00245-3"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/jytj9t69b7/1",
+    "commit": "Mendeley Data v1, DOI 10.17632/jytj9t69b7.1; CPC archive adkn_v1_0.tar.gz, SHA-256 cd28d8b10b25c47319ecae088bb191afa214dab92b94136bd482027c58415fb4",
+    "archive": "adkn_v1_0.tar.gz, SHA-256 cd28d8b10b25c47319ecae088bb191afa214dab92b94136bd482027c58415fb4. Contains SPATS C/C++ source, a 500,000-particle sample input and output, and input tables; it does not contain the paper's 50,000,000-particle test run. The paper prints that test input and output."
+  },
+  "field": "physics (plasma physics; magnetron sputtering)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": "GNU libc random() default seed 1. The archived SPATS source calls random() without any srand/srandom call; the GNU C Library documents that its default random() sequence is the one produced by seed 1. Pin the GNU libc random implementation. The paper reports Linux RedHat 4.0 as a tested system, and the archive comments identify Linux GNU g++.",
+    "location": "Test run, p. 254: printed SPATS.IN uses NumberOfParticles=50000000 and probe at (0,0,-16) cm with radius 0.56 cm; printed SPATS.OUT reports 'Number of particles collected here 36430 (0.07286%)'.",
+    "metric": "Integer count of sputtered Al particles collected at the probe in the paper's 50,000,000-particle Monte Carlo run.",
+    "paper_value": "36430",
+    "values": [
+      {
+        "name": "Particles collected at probe (50,000,000 generated, seed 1)",
+        "paper": 36430,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.5,
+      "basis": "The published metric is an integer particle count. With the implicit seed 1 and GNU libc random stream pinned, a correct run should return the same integer; half a particle is the maximum rounding tolerance and cannot admit a neighboring count. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "About 45 CPU minutes, estimated by scaling the paper's 8 minutes per 1,000,000 generated particles on a Sun UltraSPARC to the current CPU; the 50,000,000-particle run is below the one-hour cap if the current core is at least 9x faster. Confirm runtime in the sandbox before starting the full run.",
+    "data_size": "64.3 KB source archive plus paper-printed input; no external dataset.",
+    "data_licence": "CPC (Mendeley Data lists the CPC licence); no external data."
+  },
+  "why": "The source implements the paper's three-dimensional Monte Carlo sputtered-particle transport simulation, and the paper prints a complete 50,000,000-particle test input and its computed probe count.",
+  "registered": "2026-12-01T18:57:29Z"
+}

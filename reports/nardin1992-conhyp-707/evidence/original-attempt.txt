@@ -1,0 +1,6 @@
+sample.f:911:17:
+
+  911 |         CN=CMPLX(1.0D75,1.0D75)
+      |                 1
+Error: Result of CMPLX overflows its kind at (1)
+exit=1

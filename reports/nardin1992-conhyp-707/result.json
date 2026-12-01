@@ -1,0 +1,106 @@
+{
+  "paper": {
+    "short": "nardin1992-conhyp-707",
+    "title": "Algorithm 707: CONHYP",
+    "year": 1992,
+    "doi": "10.1145/131766.131774",
+    "note": "The ACM article body was not read; this claim uses the authors’ shipped sample reference."
+  },
+  "field": "numerics (complex confluent hypergeometric function)",
+  "field_class": "numerics",
+  "stack": "Fortran (authors’ CONHYP source and SAMPLE driver)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Real part of CONHYP(A,B,Z,LNCHF=0,IP=10) for A=-15+55i, B=20+25i and Z=-100+200i, using the five literal values appended to the authors’ sample source.",
+    "source": "artifact-reference",
+    "location": "The authors’ PROGRAM SAMPLE lines 998-1002 print the computed complex CONHYP result and its hard-coded EXPECTED RESULT for the appended DATA set.",
+    "reference": {
+      "file": "reports/nardin1992-conhyp-707/evidence/707.gz",
+      "sha256": "246a64c3aae233bb87c784ce596156e848bd310823620829b8e69e53e4d99d39",
+      "archive": "https://www.netlib.org/toms/707.gz, sha256 246a64c3aae233bb87c784ce596156e848bd310823620829b8e69e53e4d99d39"
+    },
+    "values": [
+      {
+        "name": "Re CONHYP(A=-15+55i, B=20+25i, Z=-100+200i, LNCHF=0, IP=10)",
+        "paper": 2.31145634403113e-12,
+        "tol_abs": 5e-23,
+        "ours": 2.311456344031e-12
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched and hash-checked the registered CALGO 707 archive, split the appended five-line DATA input from the sample source, then compiled and ran the authors’ unchanged code with GNU Fortran 16.2.0 and -fno-range-check. The compiler flag was required because the authors’ CMPLX(1.0D75,1.0D75) sentinel overflows the modern compiler’s default kind during constant folding.",
+  "queue_commit": "24d97bc4923fa7107754c3f5d9bc2744a0de5df3",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors’ source and driver were first compiled with GNU Fortran 16.2.0 and standard defaults. Compilation failed because CMPLX(1.0D75,1.0D75) overflows its kind during constant folding. The same source compiled and ran with -fno-range-check; the build-only patch is recorded from three source manifests.",
+    "log": "reports/nardin1992-conhyp-707/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The computed line and the authors’ EXPECTED RESULT line both print 2.311456344031D-12 for the real part; the difference from the registered paper value is about 1.3e-25, within 5e-23."
+  },
+  "recipe": "reports/nardin1992-conhyp-707/recipe.sh",
+  "evidence": [
+    "reports/nardin1992-conhyp-707/evidence/707.gz",
+    "reports/nardin1992-conhyp-707/evidence/707.txt",
+    "reports/nardin1992-conhyp-707/evidence/original-attempt.txt",
+    "reports/nardin1992-conhyp-707/evidence/compile.txt",
+    "reports/nardin1992-conhyp-707/evidence/run-output.txt",
+    "reports/nardin1992-conhyp-707/evidence/compiler-install.txt",
+    "reports/nardin1992-conhyp-707/evidence/toolchain-version.txt",
+    "reports/nardin1992-conhyp-707/evidence/micromamba-version.txt"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T08:51:09Z",
+      "kind": "clean",
+      "values": {},
+      "ok": false,
+      "why": "recipe printed no VALUE line for ['Re CONHYP(A=-15+55i, B=20+25i, Z=-100+200i, LNCHF=0, IP=10)']",
+      "log": "reports/nardin1992-conhyp-707/evidence/replay-2026-12-01T085109Z.log",
+      "seconds": 65
+    },
+    {
+      "utc": "2026-12-01T08:52:40Z",
+      "kind": "clean",
+      "values": {
+        "Re CONHYP(A=-15+55i, B=20+25i, Z=-100+200i, LNCHF=0, IP=10)": 2.311456344031e-12
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/nardin1992-conhyp-707/evidence/replay-2026-12-01T085240Z.log",
+      "seconds": 70
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "246a64c3aae233bb87c784ce596156e848bd310823620829b8e69e53e4d99d39",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "/work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -fno-range-check -o sample sample.f"
+    ],
+    "manifests": {
+      "pre": "reports/nardin1992-conhyp-707/evidence/manifest.pre",
+      "mid": "reports/nardin1992-conhyp-707/evidence/manifest.mid",
+      "post": "reports/nardin1992-conhyp-707/evidence/manifest.post"
+    }
+  }
+}

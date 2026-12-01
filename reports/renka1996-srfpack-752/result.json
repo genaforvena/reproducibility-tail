@@ -1,0 +1,75 @@
+{
+  "paper": {
+    "short": "renka1996-srfpack-752",
+    "title": "Algorithm 752: SRFPACK",
+    "year": 1996,
+    "doi": "10.1145/225545.225547",
+    "note": "The ACM article body was not read; the claim uses the authors’ shipped Netlib reference output."
+  },
+  "field": "numerics (constrained surface interpolation)",
+  "field_class": "numerics",
+  "stack": "Fortran (SRFPACK and TRIPACK source with the authors’ driver and shipped RES)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Maximum absolute interpolation error from INTRC1 over the 13x13 grid after the ZGRADG/GRADG/GETSIG tension-factor iteration on the authors’ 12-node test set, excluding extrapolated grid points.",
+    "source": "artifact-reference",
+    "location": "The shipped Drivers/Fortran77/Sp/RES line “ZGRADG/GETSIG Test: Maximum interpolation error”, produced by driver.f WRITE (LOUT,350) DMAX.",
+    "reference": {
+      "file": "reports/renka1996-srfpack-752/evidence/reference-RES.txt",
+      "sha256": "3a7f65e1e22d0596ab9da674c1d3917e48fd4698c5de2d072fe10e9b10f11882",
+      "archive": "https://www.netlib.org/toms/752.gz, sha256 8498c5eed29ae3b10033d5fd1a998d4c8dc93b88b0068e25249d40b51af08ae0"
+    },
+    "values": [
+      {
+        "name": "ZGRADG/GETSIG maximum interpolation error (shipped RES)",
+        "paper": 0.051644452,
+        "tol_abs": 0.0005,
+        "ours": 0.051644452
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched and hash-checked the authors’ archive and TRIPACK dependency, extracted both shell archives in the sandbox, then compiled and ran the authors’ unchanged driver and sources with GNU Fortran 16.2.0. The shipped and computed RES files are byte-for-byte identical.",
+  "queue_commit": "3e79b25a8f2f5051685214ae587a2344f995934f",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The initial f77 invocation failed because no compiler alias was present. Per G1, GNU Fortran 16.2.0 was installed in sandbox scratch and the unchanged authors’ artifact was retried with standard compiler defaults; it ran and produced the registered value.",
+    "log": "reports/renka1996-srfpack-752/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The generated RES is byte-for-byte identical to the authors’ shipped reference; both contain 0.51644452E-01."
+  },
+  "recipe": "reports/renka1996-srfpack-752/recipe.sh",
+  "evidence": [
+    "reports/renka1996-srfpack-752/evidence/752.gz",
+    "reports/renka1996-srfpack-752/evidence/751.gz",
+    "reports/renka1996-srfpack-752/evidence/reference-RES.txt",
+    "reports/renka1996-srfpack-752/evidence/computed-RES.txt",
+    "reports/renka1996-srfpack-752/evidence/original-attempt.txt",
+    "reports/renka1996-srfpack-752/evidence/compiler-install.txt",
+    "reports/renka1996-srfpack-752/evidence/toolchain-version.txt",
+    "reports/renka1996-srfpack-752/evidence/micromamba-version.txt",
+    "reports/renka1996-srfpack-752/evidence/compile.txt"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T08:27:55Z",
+      "kind": "clean",
+      "values": {
+        "ZGRADG/GETSIG maximum interpolation error (shipped RES)": 0.051644452
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/renka1996-srfpack-752/evidence/replay-2026-12-01T082755Z.log",
+      "seconds": 68
+    }
+  ]
+}

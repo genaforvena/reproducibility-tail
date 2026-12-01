@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "A program for solving separable elliptic equations",
+    "authors": ["Linda Kaufman", "Daniel D. Warner"],
+    "year": 1990,
+    "venue": "ACM Transactions on Mathematical Software 16(4), 1990, pp. 325-351",
+    "doi": null,
+    "url": "https://netlib.org/toms/685.gz (public TOMS archive)"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/685.gz",
+    "commit": "Netlib TOMS archive 685.gz; plain-text Fortran source with test and example drivers, input data, and shipped outputs",
+    "archive": "Fetched 2026-12-01; 55709 bytes gzip; decompressed to 259170 bytes/8275 lines. Inspected as text only; no code run.",
+    "archive_sha256": "db8ae3b2c41913ead5ff83d0be7d2cefe41e489b3bb6c4a648e62fa0b626b0ec",
+    "note": "The archive includes the SERRG2D solver, TOMS EXAMPLE main program, TOMS EXAMPLE.DAT inputs and TOMS EXAMPLE.OUT reference output. Example driver comments identify it as solving examples 1 through 5 in the paper. EXAMPLE.DAT includes example 1 with order K=2 and exponent KK=5 (33-point mesh); EXAMPLE.OUT reports maximum solution error .150E-02."
+  },
+  "field": "numerics (separable elliptic partial differential equations)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: the solver inputs, example functions, mesh, and reference output are fixed in the archive; no random source is used.",
+    "location": "Shipped reference section TOMS EXAMPLE.OUT in 685.gz: example 1, order 2, mesh 33, uniform error .150E-02. The TOMS EXAMPLE main program states it solves examples 1 through 5 from the paper; EXAMPLE.DAT supplies the fixed input row (2, 5, 1).",
+    "reference": {
+      "file": "TOMS EXAMPLE.OUT (appended in 685.gz)",
+      "sha256": "0d5a8299c0550a3d0df9b193c772ce33bbb0ddd4647da3b0fdc7845c6415c89d",
+      "archive": "https://netlib.org/toms/685.gz, SHA256 db8ae3b2c41913ead5ff83d0be7d2cefe41e489b3bb6c4a648e62fa0b626b0ec"
+    },
+    "paper_value": 0.0015,
+    "metric": "Maximum absolute solution error evaluated at 10000 uniformly spaced points for example 1 with a quadratic B-spline approximation (order 2) on a uniform 33-point mesh.",
+    "values": [
+      {
+        "name": "Example 1 order 2 mesh 33 uniform maximum solution error",
+        "paper": 0.0015,
+        "tol_abs": 0.000005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.000005,
+      "basis": "Fixed before any run at 2026-12-01T09:00:53Z. The shipped value is printed as .150E-02 (three significant digits), so half the last printed unit is 0.000005; this accepts output rounding while requiring the computed error to match the reference at its stated precision."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 30 minutes on one CPU to compile the Fortran archive and run the fixed example driver; the selected mesh is small. No external data or large compute is required.",
+    "data_size": "55709-byte gzip archive, 259170-byte decompressed source and embedded input/output text; no external dataset.",
+    "data_licence": "Public Netlib TOMS archive; paper/archive copyright and redistribution terms should be recorded by rerun before any redistribution."
+  },
+  "why": "The public Fortran archive contains the original solver, fixed example input and a shipped error reference for a numerical output that requires solving the PDE and evaluating the approximation error.",
+  "registered": "2026-12-01T09:00:53Z"
+}

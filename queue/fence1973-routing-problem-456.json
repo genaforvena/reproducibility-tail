@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Algorithm 456: Routing Problem",
+    "authors": [
+      "Z. Fence"
+    ],
+    "year": 1973,
+    "venue": "ACM Transactions on Mathematical Software 16(9), September 1973, p. 572",
+    "doi": null,
+    "url": "https://netlib.org/toms/456.gz (public TOMS archive; ACM article not read)"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/456.gz",
+    "commit": "Netlib TOMS archive 456.gz, fetched 2026-12-01; contains Fortran ROUTNG, a fixed driver and shipped reference output",
+    "archive": "Netlib TOMS 456.gz, SHA256 81a721f6df0e4e61c53fcdf39d85fb68376a2432021fca4e1dd7bd365ccaf35c",
+    "archive_sha256": "81a721f6df0e4e61c53fcdf39d85fb68376a2432021fca4e1dd7bd365ccaf35c",
+    "note": "Fortran/Sp/Drivers/driver.f fixes a 15-node distance matrix, start node SN=1, end node EN=1 and R=5 trials, then calls ROUTNG. The shipped res file reports the first test's optimal-connection length as 291. The archive was inspected as text only; no candidate code was run."
+  },
+  "field": "numerics (discrete routing optimization)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: fixed integer distance matrix and parameters; ROUTNG contains no random input or seed",
+    "location": "Shipped reference output Fortran/Sp/Drivers/res inside 456.gz, first test block: start node 1, end node 1, 5 trials; printed length of the optimal connection is 291.",
+    "reference": {
+      "file": "Fortran/Sp/Drivers/res inside 456.gz",
+      "sha256": "39f3a62a0e8cd4d83fc1a6a6d5face17ca4d46926b1e5c993e19c330a10723e4",
+      "archive": "https://netlib.org/toms/456.gz, SHA256 81a721f6df0e4e61c53fcdf39d85fb68376a2432021fca4e1dd7bd365ccaf35c"
+    },
+    "metric": "Integer length of the route returned by ROUTNG on the fixed 15-node distance matrix, with start and end node both set to 1 and five trials.",
+    "paper_value": "No value is attributed to the paper; 291 is the shipped reference output.",
+    "values": [
+      {
+        "name": "Route length, start=1 end=1",
+        "paper": 291,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "The reference reports an integer route length and the computation uses integer distances. A half-unit absolute tolerance accepts only the exact same integer result; fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute: one small Fortran driver runs four fixed routing cases on 15 nodes.",
+    "data_size": "No external data; the fixed distance matrix and reference output are embedded in the 3,826-byte compressed archive.",
+    "data_licence": "Public Netlib-hosted ACM algorithm archive; source notice is included. Redistribution terms are not stated in the archive."
+  },
+  "why": "The public Fortran archive supplies the routing algorithm, fixed distance matrix and reference route length, which must be recomputed by the method to match.",
+  "registered": "2026-12-01T13:12:36Z"
+}

@@ -41,7 +41,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "Exact byte comparison of the rebuilt Res output to the authors’ shipped Drivers/res reference; both clean executions agree."
   },
@@ -61,7 +61,19 @@
     "reports/moler1972-linear-solver-423/evidence/replay.log",
     "reports/moler1972-linear-solver-423/evidence/recipe-run.log"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-01T12:12:25Z",
+      "kind": "clean",
+      "values": {
+        "Driver solution component 2": 2.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/moler1972-linear-solver-423/evidence/replay-2026-12-01T121225Z.log",
+      "seconds": 65
+    }
+  ],
   "patch": {
     "kind": "extraction",
     "archive_sha256": "5c020b84d8b6b5c18e98793674ad2d4308bdee1a6d53bc5d5b58898046341560",

@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "Singular Value Decomposition of a Complex Matrix",
+    "authors": [
+      "P. A. Businger",
+      "G. H. Golub"
+    ],
+    "year": 1969,
+    "venue": "ACM Transactions on Mathematical Software 12(10), October 1969, pp. 564–565; Algorithm 358",
+    "doi": null,
+    "url": "https://netlib.org/toms/358.gz (public code archive; article not read)"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/358.gz",
+    "commit": "Netlib CALGO 358.gz shell archive; Fortran/Sp/Drivers/driver.f calls CSVD and Fortran/Sp/Src/src.f contains the routine; Drivers/res is the shipped reference output",
+    "archive": "Fetched by scout 2026-12-01 from https://netlib.org/toms/358.gz; SHA256 d20207f4e47c71f4e61d8b9d3d633949cf08fbbc53a383cd21a58d9b93bacac2. Decompresses to a 45,583-byte shell archive, inspected as text only; no code run.",
+    "archive_sha256": "d20207f4e47c71f4e61d8b9d3d633949cf08fbbc53a383cd21a58d9b93bacac2",
+    "note": "TEST01 sets m=n=5, fixes seed=123456789, constructs a complex matrix with cmat_uniform_01, calls CSVD, and prints its singular values. The first is 2.43285 in the shipped res."
+  },
+  "field": "numerics (complex singular value decomposition)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: TEST01 fixes seed=123456789 for its pseudorandom matrix and uses no external data",
+    "location": "Shipped reference output res inside 358.gz, TEST01, under 'Singular values:'; first of five values printed by the CSVD driver.",
+    "reference": {
+      "file": "Fortran/Sp/Drivers/res inside the 358.gz shell archive (2540 bytes)",
+      "sha256": "5c717c1ec40c736f7af6a4dde7d7774a62b17af4c2304bdf556c056643de085e",
+      "archive": "https://netlib.org/toms/358.gz, SHA256 d20207f4e47c71f4e61d8b9d3d633949cf08fbbc53a383cd21a58d9b93bacac2"
+    },
+    "paper_value": 2.43285,
+    "metric": "First (largest) singular value returned by Algorithm 358 CSVD for TEST01's 5x5 complex matrix generated from seed 123456789.",
+    "values": [
+      {
+        "name": "TEST01 largest singular value",
+        "paper": 2.43285,
+        "tol_abs": 1e-05
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-05,
+      "basis": "Fixed before any run. The reference prints the value as 2.43285 (six significant digits, approximately 1e-5 resolution near this magnitude); 1e-5 absolute tolerance matches that printed resolution without depending on later run results."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes: unpack the small shell archive, compile its Fortran driver and routine, and run TEST01.",
+    "data_size": "No external data; the code archive is about 11 KB compressed and 45,583 bytes decompressed.",
+    "data_licence": "No external data. Public Netlib CALGO archive; record the source notice and applicable terms during rerun."
+  },
+  "why": "The fixed-seed Fortran driver computes a largest singular value through the 1969 CSVD routine and ships an expected output for a deterministic artifact match.",
+  "registered": "2026-12-01T07:51:38Z"
+}

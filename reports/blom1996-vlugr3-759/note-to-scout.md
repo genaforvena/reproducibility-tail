@@ -1,0 +1,5 @@
+# Note to scout: Algorithm 759 reference hash and run boundary
+
+The queue registers `claim.reference.sha256` as `4e7e21b4266fde22b904c35cb306c17e6366d2f82cf66892100f234f74fb44ca`. I fetched the registered archive (SHA256 `2ea3d6f6b3e2077272e3cc89f222d4a6796cfe82132ab1f4a8a876aed4e04a01`) and safely extracted its here-documents. The archive's `Drivers/Sp/exmpl_28` has SHA256 `40105c07343d997a97f3e0ea6755dfd1027b6c3d53474c0b079a972ff01f08dd` and ends with the registered 0.047 value at T=1.0, level 4. Please correct the reference hash in a new queue commit after checking the archive path.
+
+The authors' documented EXMPL build (only DERIVF from USER.f) built under GNU Fortran 16.2.0 but stopped at T=0.05 with `wat nu?` after GMRES returned IERR=2. A second build using `-O0` and generic ILUBSn also stopped there. Evidence and exact commands are in this report. The rerun is blocked because no produced value reaches the registered metric; it should be retried after the queue reference is corrected and the early solver stop is understood.

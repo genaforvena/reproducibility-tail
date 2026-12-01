@@ -1,0 +1,436 @@
+/work/tree/Src/Sp/derivf.f:115:72:
+
+  115 |          DO 20 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/tree/Src/Sp/derivf.f:128:72:
+
+  128 |          DO 40 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 40 at (1)
+/work/tree/Src/Sp/derivf.f:141:72:
+
+  141 |          DO 50 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 50 at (1)
+/work/tree/Src/Sp/derivf.f:154:72:
+
+  154 |          DO 60 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 60 at (1)
+/work/tree/Src/Sp/derivf.f:167:72:
+
+  167 |          DO 70 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/tree/Src/Sp/derivf.f:180:72:
+
+  180 |          DO 80 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 80 at (1)
+/work/tree/Src/Sp/derivf.f:193:72:
+
+  193 |          DO 90 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 90 at (1)
+/work/tree/Src/Sp/derivf.f:206:72:
+
+  206 |          DO 100 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 100 at (1)
+/work/tree/Src/Sp/derivf.f:219:72:
+
+  219 |          DO 110 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 110 at (1)
+/work/tree/Src/Sp/derivf.f:232:72:
+
+  232 |          DO 120 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 120 at (1)
+/work/tree/Src/Sp/src.f:1468:72:
+
+ 1468 |       DO 210 I = 1, MXCLEV
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 210 at (1)
+/work/tree/Src/Sp/src.f:2958:72:
+
+ 2958 |       DO 20 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/tree/Src/Sp/src.f:2974:72:
+
+ 2974 |             DO 40 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 40 at (1)
+/work/tree/Src/Sp/src.f:2982:72:
+
+ 2982 |             DO 50 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 50 at (1)
+/work/tree/Src/Sp/src.f:2993:72:
+
+ 2993 |             DO 60 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 60 at (1)
+/work/tree/Src/Sp/src.f:3001:72:
+
+ 3001 |             DO 70 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/tree/Src/Sp/src.f:3012:72:
+
+ 3012 |             DO 80 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 80 at (1)
+/work/tree/Src/Sp/src.f:3023:72:
+
+ 3023 |             DO 90 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 90 at (1)
+/work/tree/Src/Sp/src.f:3036:72:
+
+ 3036 |             DO 210 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 210 at (1)
+/work/tree/Src/Sp/src.f:3051:72:
+
+ 3051 |       DO 310 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 310 at (1)
+/work/tree/Src/Sp/src.f:4151:72:
+
+ 4151 |       DO 10 LB = 1, NIBPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+/work/tree/Src/Sp/src.f:4893:72:
+
+ 4893 |       DO 10 I = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+/work/tree/Src/Sp/src.f:5022:72:
+
+ 5022 |       DO 30 IPT = 2, NPTS-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 30 at (1)
+/work/tree/Src/Sp/src.f:5056:72:
+
+ 5056 |             DO 50 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 50 at (1)
+/work/tree/Src/Sp/src.f:5064:72:
+
+ 5064 |             DO 60 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 60 at (1)
+/work/tree/Src/Sp/src.f:5075:72:
+
+ 5075 |             DO 70 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/tree/Src/Sp/src.f:5083:72:
+
+ 5083 |             DO 80 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 80 at (1)
+/work/tree/Src/Sp/src.f:5094:72:
+
+ 5094 |             DO 90 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 90 at (1)
+/work/tree/Src/Sp/src.f:5105:72:
+
+ 5105 |             DO 100 LB = LLBND(IB), LLBND(IB+1)-1
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 100 at (1)
+/work/tree/Src/Sp/src.f:5192:72:
+
+ 5192 |       DO 10 LB = IBS, IBE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+/work/tree/Src/Sp/src.f:6020:72:
+
+ 6020 |       DO 10 I = 1, LENU
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+/work/tree/Src/Sp/src.f:6137:72:
+
+ 6137 |             DO 20 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/tree/Src/Sp/src.f:6152:72:
+
+ 6152 |             DO 30 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 30 at (1)
+/work/tree/Src/Sp/src.f:6167:72:
+
+ 6167 |             DO 40 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 40 at (1)
+/work/tree/Src/Sp/src.f:6182:72:
+
+ 6182 |             DO 50 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 50 at (1)
+/work/tree/Src/Sp/src.f:6197:72:
+
+ 6197 |             DO 60 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 60 at (1)
+/work/tree/Src/Sp/src.f:6212:72:
+
+ 6212 |             DO 70 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/tree/Src/Sp/src.f:6591:72:
+
+ 6591 |             DO 20 JC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/tree/Src/Sp/src.f:6602:72:
+
+ 6602 |             DO 30 JC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 30 at (1)
+/work/tree/Src/Sp/src.f:6613:72:
+
+ 6613 |             DO 40 JC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 40 at (1)
+/work/tree/Src/Sp/src.f:6624:72:
+
+ 6624 |             DO 50 JC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 50 at (1)
+/work/tree/Src/Sp/src.f:6635:72:
+
+ 6635 |             DO 60 JC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 60 at (1)
+/work/tree/Src/Sp/src.f:6645:72:
+
+ 6645 |             DO 70 JC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/tree/Src/Sp/src.f:7211:72:
+
+ 7211 |       DO 10 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+/work/tree/Src/Sp/src.f:7226:72:
+
+ 7226 |          DO 60 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 60 at (1)
+/work/tree/Src/Sp/src.f:7230:72:
+
+ 7230 |          DO 70 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/tree/Src/Sp/src.f:7861:72:
+
+ 7861 |          DO 20 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/tree/Src/Sp/src.f:7876:72:
+
+ 7876 |          DO 21 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 21 at (1)
+/work/tree/Src/Sp/src.f:7889:72:
+
+ 7889 |          DO 22 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 22 at (1)
+/work/tree/Src/Sp/src.f:7902:72:
+
+ 7902 |          DO 23 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 23 at (1)
+/work/tree/Src/Sp/src.f:7917:72:
+
+ 7917 |          DO 70 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/tree/Src/Sp/src.f:7930:72:
+
+ 7930 |          DO 80 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 80 at (1)
+/work/tree/Src/Sp/src.f:7943:72:
+
+ 7943 |          DO 90 IPT = 1, NPTS
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 90 at (1)
+/work/tree/Src/Sp/src.f:8040:72:
+
+ 8040 |       DO 10 I = 1, LENU
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+/work/tree/Src/Sp/src.f:8118:72:
+
+ 8118 |             DO 20 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/tree/Src/Sp/src.f:8129:72:
+
+ 8129 |             DO 30 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 30 at (1)
+/work/tree/Src/Sp/src.f:8140:72:
+
+ 8140 |             DO 40 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 40 at (1)
+/work/tree/Src/Sp/src.f:8151:72:
+
+ 8151 |             DO 50 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 50 at (1)
+/work/tree/Src/Sp/src.f:8163:72:
+
+ 8163 |             DO 60 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 60 at (1)
+/work/tree/Src/Sp/src.f:8174:72:
+
+ 8174 |             DO 70 IC = 1, NPDE
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/tree/Src/Sp/src.f:9978:72:
+
+ 9978 |       DO 1 IPLN = 0, NZ
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 1 at (1)
+/work/tree/Src/Sp/src.f:9979:72:
+
+ 9979 |       DO 1 IROW = 0, NY
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 1 at (1)
+/work/tree/Src/Sp/src.f:9980:72:
+
+ 9980 |       DO 1 ICOL = 0, NX
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 1 at (1)
+/work/tree/Src/Sp/src.f:10012:72:
+
+10012 |          DO 110 J = 0, NY, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 110 at (1)
+/work/tree/Src/Sp/src.f:10013:72:
+
+10013 |          DO 110 I = 0, NX, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 110 at (1)
+/work/tree/Src/Sp/src.f:10022:72:
+
+10022 |          DO 130 J = IMUL, NY, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 130 at (1)
+/work/tree/Src/Sp/src.f:10023:72:
+
+10023 |          DO 130 I = 0, NX, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 130 at (1)
+/work/tree/Src/Sp/src.f:10032:72:
+
+10032 |          DO 150 J = 0, NY, IMUL
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+/work/tree/Src/Sp/src.f:10033:72:
+
+10033 |          DO 150 I = IMUL, NX, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+/work/tree/Src/Sp/src.f:10044:72:
+
+10044 |       DO 170 J = 0, NY
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 170 at (1)
+/work/tree/Src/Sp/src.f:10045:72:
+
+10045 |       DO 170 I = 0, NX
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 170 at (1)
+/work/tree/Src/Sp/src.f:10051:72:
+
+10051 |       DO 201 IROW = 0, NY
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 201 at (1)
+/work/tree/Src/Sp/src.f:10052:72:
+
+10052 |       DO 201 ICOL = 0, NX
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 201 at (1)
+/work/tree/Src/Sp/src.f:10079:72:
+
+10079 |          DO 310 J = 0, NY, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 310 at (1)
+/work/tree/Src/Sp/src.f:10080:72:
+
+10080 |          DO 310 I = 0, NX, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 310 at (1)
+/work/tree/Src/Sp/src.f:10087:72:
+
+10087 |          DO 320 J = IMUL, NY, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 320 at (1)
+/work/tree/Src/Sp/src.f:10088:72:
+
+10088 |          DO 320 I = 0, NX, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 320 at (1)
+/work/tree/Src/Sp/src.f:10095:72:
+
+10095 |          DO 330 J = 0, NY, IMUL
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 330 at (1)
+/work/tree/Src/Sp/src.f:10096:72:
+
+10096 |          DO 330 I = IMUL, NX, IMUL*2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 330 at (1)
+/work/tree/Src/Sp/src.f:10105:72:
+
+10105 |       DO 350 J = 0, NY
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 350 at (1)
+/work/tree/Src/Sp/src.f:10106:72:
+
+10106 |       DO 350 I = 0, NX
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 350 at (1)
+/work/tree/Src/Sp/blas1.f:144:72:
+
+  144 |    10 ASSIGN 30 TO NEXT
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+/work/tree/Src/Sp/blas1.f:149:20:
+
+  149 |    20    GO TO NEXT,(30, 50, 70, 110)
+      |                    1
+Warning: Deleted feature: Assigned GOTO statement at (1)
+/work/tree/Src/Sp/blas1.f:151:72:
+
+  151 |       ASSIGN 50 TO NEXT
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+/work/tree/Src/Sp/blas1.f:160:72:
+
+  160 |       ASSIGN 70 TO NEXT
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+/work/tree/Src/Sp/blas1.f:166:72:
+
+  166 |       ASSIGN 110 TO NEXT
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+/work/tree/Src/Sp/blas1.f:202:72:
+
+  202 |    95    SUM = SUM + SX(J)**2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+cp: cannot stat 'exmpl_28': No such file or directory

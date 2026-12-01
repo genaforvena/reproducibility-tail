@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-158 papers attempted.
+159 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 1 |
 | X | not reproduced, cause diagnosed | 3 |
-| - | blocked or not yet run | 22 |
+| - | blocked or not yet run | 23 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 144, other 5, statistics 6
-By stack: C/C++ 22, Fortran 118, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
-By decade: 0 1, 1960 6, 1970 21, 1980 13, 1990 48, 2000 42, 2010 27
+By field: astronomy 1, biology 1, ecology 1, numerics 145, other 5, statistics 6
+By stack: C/C++ 22, Fortran 119, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
+By decade: 0 1, 1960 6, 1970 21, 1980 13, 1990 49, 2000 42, 2010 27
 
 Data as of 2026-12-01T15:39:19Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-01T15:39:19Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-158 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+159 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **671 candidates considered from 4 of 4 frames: 155 attempted (23%), 0 unreachable, 516 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 103 (did not run), not-possible 3 (no code exists to run), partial 11 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 103 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
 
 ## Results
 
@@ -136,6 +136,7 @@ Authors' original artifact, among all attempted papers: failed 103 (did not run)
 | [berntsen1992-dcutri-706](reports/berntsen1992-dcutri-706/result.md) | numerics · 1992 · Fortran | Live sample PROGRAM DTEST1 (archive line 1367) run unedited on the TOMS 706 sample integrand exp(x^2+y^2) over triangle (0,0),(2,0),(0,2), EPSREL=1e-5, MAXPTS=2000, prints RESULT=11.181284417019 (tol 1e-9), NEVAL=185 and IFAIL=0 (exact). Registered by scout 73030b9 (artifact-reference). (IFAIL) [shipped reference output] | 0 ± 0 | – | – | – | patched | ✓ ✗ ✓ · | - | blocked | never clean |
 | [berntsen1993-dcutet-720](reports/berntsen1993-dcutet-720/result.md) | numerics · 1993 · Fortran | DTEST1 sample program: RESULT, the integral of exp(x*x+y*y+z*z) over the reference tetrahedron (0,0,0),(1,0,0),(0,1,0),(0,0,1), EPSREL 1e-5, EPSABS 0, MAXPTS 1000. Shipped sample output 'Output produced on a SUN 3/50': RESULT = 0.22779999698986. Absolute tolerance 1e-5. (DTEST1 RESULT (integral of exp(x^2+y^2+z^2) over the reference tetrahedron)) [shipped reference output] | 0.2278 ± 1e-05 | 0.2278 | -2.41474e-15 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |
 | [berry1999-modified-shepard-798](reports/berry1999-modified-shepard-798/result.md) | numerics · 1999 · C/C++ | var1 at zero-based linear index 421 (1-based grid point 2,2,2) of the shipped C++/Test12.nc.uu, decoded from the 798.gz shar: float32 -0.000600692699663341. It is the interpolated value produced by QSHEPM/QSMVAL from the 4000 shipped nodes for test function 1; the closed-form true value at the same point is +1.0596e-5, so a constant or the input value cannot satisfy the claim. Registered tolerance 2e-6 absolute. Shipped reference output, not a number printed in the paper. (modified_shepard_var1_2_2_2) [shipped reference output] | -0.000600693 ± 2e-06 | -0.000600693 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
+| [blom1996-vlugr3-759](reports/blom1996-vlugr3-759/result.md) | numerics · 1996 · Fortran | The shipped EXMPL_28 final-time maximum solution error at T=1.0 on level 4. (max error at T=1 level 4) [shipped reference output] | 0.047 ± 5e-05 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [boland1972-gauss-simpson-439](reports/boland1972-gauss-simpson-439/result.md) | numerics · 1972 · Fortran | TEST01 (integral of F(X)*G(X) from -1 to 1, F=1, G=1/(1+x**2)), table row N = 10, VINT = 2.65082, as printed by the shipped reference output Fortran/Dp/Drivers/res. Registered by scout from the artifact's own output. Tolerance 1e-5 absolute, fixed before any run. (TEST01_VINT_N10) [shipped reference output] | 2.65082 ± 1e-05 | 2.65082 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [boland1972-product-trapezoidal-436](reports/boland1972-product-trapezoidal-436/result.md) | numerics · 1972 · Fortran | TEST01 N=10 VINT printed as 2.65114 in the authors' shipped res member of Netlib 436.gz by their driver.f calling PTRAP(-4, 4, 10, fn00=1, gn00=1/(1+x*x)) with the fixed weight matrix AM(1,1)=AM(2,2)=2, AM(1,2)=AM(2,1)=1; absolute tolerance 5e-6 (TEST01 N=10 VINT (shipped res)) [shipped reference output] | 2.65114 ± 5e-06 | 2.65114 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [boland1972-simpson-437](reports/boland1972-simpson-437/result.md) | numerics · 1972 · Fortran | VINT for TEST02 at N = 10 printed by Fortran/Dp/Drivers/driver.f (product Simpson, integral of exp(-x)*cos(x) from 0 to pi), against the shipped reference output Drivers/res (0.521610), tolerance abs 1e-6 (TEST02 product Simpson, N=10) [shipped reference output] | 0.52161 ± 1e-06 | 0.52161 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

@@ -1,0 +1,66 @@
+{
+  "paper": {
+    "short": "blom1996-vlugr3-759",
+    "title": "VLUGR3: A Vectorizable Adaptive-Grid Solver for PDEs in 3D. Part II. Code Description",
+    "year": 1996,
+    "doi": null
+  },
+  "field": "numerics (adaptive-grid PDE solver)",
+  "field_class": "numerics",
+  "stack": "Fortran (Netlib TOMS 759 archive)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The shipped EXMPL_28 final-time maximum solution error at T=1.0 on level 4.",
+    "source": "artifact-reference",
+    "location": "Drivers/Sp/exmpl_28, final four lines: T=0.100E+01, level=4, maximum error 0.470E-01.",
+    "reference": {
+      "file": "reports/blom1996-vlugr3-759/evidence/shipped-exmpl_28.txt",
+      "sha256": "40105c07343d997a97f3e0ea6755dfd1027b6c3d53474c0b079a972ff01f08dd",
+      "archive": "https://netlib.org/toms/759.gz, registered archive SHA256 2ea3d6f6b3e2077272e3cc89f222d4a6796cfe82132ab1f4a8a876aed4e04a01; queue reference SHA256 discrepancy documented in note-to-scout.md"
+    },
+    "values": [
+      {
+        "name": "max error at T=1 level 4",
+        "paper": 0.047,
+        "tol_abs": 5e-05,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The shipped source was unpacked without executing the shell archive. The documented single-precision EXMPL build was attempted after installing GNU Fortran 16.2.0 in the sandbox. Passing all of USER.f caused duplicate definitions; extracting only the authors' documented DERIVF routine allowed the build. Both runs then stopped at T=0.05 with the source's 'wat nu?' STOP after GMRES returned IERR=2, before the registered T=1 value. No value was inferred.",
+  "queue_commit": "8005126bf46e3193a8023fb26e2f8a44fe494f81",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The original documented driver was built from the authors' sources with the documented USER.f restriction (DERIVF only), but its solver stopped at T=0.05 before producing the registered T=1 metric. The first compiler check found no Fortran compiler; after installing GNU Fortran in sandbox fetch mode, a direct build with all USER.f routines failed on duplicate definitions, so the documented DERIVF-only extraction was applied.",
+    "log": "reports/blom1996-vlugr3-759/evidence/run-pass1.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Both passes stop before the claim; the shipped reference file contains the registered value."
+  },
+  "recipe": "reports/blom1996-vlugr3-759/recipe.sh",
+  "evidence": [
+    "reports/blom1996-vlugr3-759/evidence/archive-check.txt",
+    "reports/blom1996-vlugr3-759/evidence/original-attempt.txt",
+    "reports/blom1996-vlugr3-759/evidence/build.log",
+    "reports/blom1996-vlugr3-759/evidence/run-pass1.txt",
+    "reports/blom1996-vlugr3-759/evidence/run-pass1-output.txt",
+    "reports/blom1996-vlugr3-759/evidence/run-pass1-info.txt",
+    "reports/blom1996-vlugr3-759/evidence/run-pass2.txt",
+    "reports/blom1996-vlugr3-759/evidence/run-pass2-output.txt",
+    "reports/blom1996-vlugr3-759/evidence/run-pass2-info.txt",
+    "reports/blom1996-vlugr3-759/evidence/gfortran-version.txt",
+    "reports/blom1996-vlugr3-759/evidence/conda-list.json",
+    "reports/blom1996-vlugr3-759/evidence/shipped-exmpl_28.txt",
+    "reports/blom1996-vlugr3-759/evidence/reference-hash-discrepancy.txt"
+  ],
+  "replayed": []
+}

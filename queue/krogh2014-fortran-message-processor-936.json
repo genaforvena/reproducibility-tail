@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Algorithm 936: A {Fortran} Message Processor",
+    "authors": [
+      "Fred T. Krogh"
+    ],
+    "year": 2014,
+    "venue": "ACM Transactions on Mathematical Software 40(2), February 2014, Article 15",
+    "doi": "10.1145/2532780.2532799",
+    "url": "https://doi.org/10.1145/2532780.2532799"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/936.zip",
+    "commit": "Netlib TOMS archive 936.zip, fetched 2026-12-01",
+    "archive": "Netlib TOMS 936.zip",
+    "archive_sha256": "451050b09ec9c2039c58c9a33703c3457ecee3d8db4348abaa41311093001fb4",
+    "note": "Archive contains Fortran 90 source, a deterministic example driver, and its shipped tmessy.out reference. Archive and driver inspected as data only; candidate code was not run."
+  },
+  "field": "numerics (Fortran message formatting)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: the driver supplies fixed integer and real arrays; no random inputs or seed",
+    "location": "Shipped reference 936/Fortran90/Drivers/tmessy.out, line beginning rdat(1:6) is: the message processor formats its third real argument as 17.123457.",
+    "reference": {
+      "file": "936/Fortran90/Drivers/tmessy.out",
+      "sha256": "befec4e15f415e72e8250b221b44329282f85fbbab08468c3463dd164da9efad",
+      "archive": "https://netlib.org/toms/936.zip, SHA256 451050b09ec9c2039c58c9a33703c3457ecee3d8db4348abaa41311093001fb4"
+    },
+    "metric": "Numeric value printed for r3 by the message processor from fixed input 17.123456789_rk, rounded to six significant digits.",
+    "paper_value": 17.123457,
+    "values": [
+      {
+        "name": "formatted r3",
+        "paper": 17.123457,
+        "tol_abs": 1e-06
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-06,
+      "basis": "The shipped output rounds to six significant digits. One unit in the last displayed digit accounts for text-to-number comparison while remaining fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute; one small fixed Fortran 90 formatting driver.",
+    "data_size": "No external data; source, driver, and output are contained in a 223,060-byte zip archive.",
+    "data_licence": "Public Netlib-hosted ACM algorithm archive; redistribution terms are not stated in the archive."
+  },
+  "why": "The public Fortran 90 archive includes a deterministic driver and shipped output that exercise the message processor on fixed numeric inputs.",
+  "registered": "2026-12-01T14:17:51+00:00"
+}

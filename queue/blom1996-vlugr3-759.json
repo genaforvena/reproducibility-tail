@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "VLUGR3: A Vectorizable Adaptive-Grid Solver for PDEs in 3D. Part II. Code Description",
+    "authors": [
+      "J. G. Blom",
+      "J. G. Verwer"
+    ],
+    "year": 1996,
+    "venue": "ACM Transactions on Mathematical Software 22(3), September 1996, pp. 329-347",
+    "doi": null,
+    "url": "https://netlib.org/toms/759.gz"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/759.gz",
+    "commit": "Netlib TOMS archive 759.gz, fetched 2026-12-01",
+    "archive": "Netlib TOMS 759.gz",
+    "archive_sha256": "2ea3d6f6b3e2077272e3cc89f222d4a6796cfe82132ab1f4a8a876aed4e04a01",
+    "note": "Archive contains solver source, the EXMPL driver, and the shipped EXMPL_28 result log. Files were inspected as text only; candidate code was not run."
+  },
+  "field": "numerics (adaptive-grid PDE solver)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: fixed example problem and parameters; no random inputs or seed",
+    "location": "Shipped EXMPL_28 reference, final four lines at T=0.100E+01: level 4 maximum error printed as 0.470E-01.",
+    "reference": {
+      "file": "EXMPL_28",
+      "sha256": "4e7e21b4266fde22b904c35cb306c17e6366d2f82cf66892100f234f74fb44ca",
+      "archive": "https://netlib.org/toms/759.gz, SHA256 2ea3d6f6b3e2077272e3cc89f222d4a6796cfe82132ab1f4a8a876aed4e04a01"
+    },
+    "metric": "Maximum solution error reported by the example at final time T=1.0 on adaptive grid level 4.",
+    "paper_value": 0.047,
+    "values": [
+      {
+        "name": "max error at T=1 level 4",
+        "paper": 0.047,
+        "tol_abs": 5e-05
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-05,
+      "basis": "The shipped log prints three significant digits, so half a unit in the last printed place is 0.00005; fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Estimated under 60 CPU minutes: one deterministic 3D example through T=1.0, with up to 61,000 grid points; verify under the sandbox cap.",
+    "data_size": "No external data; 1,741,864 expanded archive bytes, with problem, driver and reference output included.",
+    "data_licence": "Public Netlib-hosted ACM algorithm archive; redistribution terms are not stated in the archive."
+  },
+  "why": "The public Fortran archive supplies the solver, a deterministic example driver and its published output log, allowing an artifact-reference check of the final-time error.",
+  "registered": "2026-12-01T14:19:32+00:00"
+}

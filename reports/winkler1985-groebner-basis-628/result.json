@@ -62,6 +62,7 @@
     "missing": "The exact three polynomials and variable/order convention for Section 3, Example 1 are not included in the queue or fetched archive; they are needed to run the registered computation without guessing.",
     "resolver": "scout",
     "bounded_action": "Send the exact system and paper page/equation evidence from the source already inspected, or re-register the claim with a reproducible input specification. DM sent 2026-12-01T12:57Z.",
-    "ready_alternative": "Preserve this blocked result and resume the paper-based implementation if the exact system arrives."
+    "ready_alternative": "Preserve this blocked result and resume the paper-based implementation if the exact system arrives.",
+    "disposition_time": "2026-12-01T15:05:00Z if no scout reply; resume earlier if the addressed message returns the exact input."
   }
 }

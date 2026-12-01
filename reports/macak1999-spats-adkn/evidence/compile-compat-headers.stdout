@@ -1,0 +1,351 @@
+In file included from <command-line>:
+/work/abs-compat.h:5:13: error: ‘spats_abs’ has not been declared in ‘std’
+    5 | #define abs spats_abs
+      |             ^~~~~~~~~
+/work/abs-compat.h:5:13: error: ‘spats_abs’ has not been declared in ‘std’
+    5 | #define abs spats_abs
+      |             ^~~~~~~~~
+In file included from SPATS.C:33:
+FUNCTION.H: In function ‘void Create_Inv_Function(double*, double*, int)’:
+FUNCTION.H:135:16: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  135 |   Write_Array( "Sorted.txt", x, _Sum , NData);
+      |                ^~~~~~~~~~~~
+FUNCTION.H:145:16: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  145 |   Write_Array( "Res.txt", _qx, fx , NData);
+      |                ^~~~~~~~~
+In file included from SPATS.C:297:
+SPATS_GE.C: In function ‘void density_allocate(int)’:
+SPATS_GE.C:190:13: warning: format ‘%i’ expects argument of type ‘int’, but argument 2 has type ‘long unsigned int’ [-Wformat=]
+  190 |   printf(" %i kB allocated for density array \n",
+      |            ~^
+      |             |
+      |             int
+      |            %li
+  191 |                  (_gas*2+2)*Nx*Ny*Nz*Nt*sizeof(double) / 1024);
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                        |
+      |                                                        long unsigned int
+In file included from SPATS.C:298:
+SPATS_IO.C: In function ‘void readdata()’:
+SPATS_IO.C:137:23: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  137 |    fscanf( finput,"%20s%g", &inputstr, &inputnum ) ;
+      |                    ~~~^     ~~~~~~~~~
+      |                       |     |
+      |                       char* char (*)[20]
+SPATS_IO.C:173:25: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[7]’ [-Wformat=]
+  173 |       fscanf( finput,"%3s",&Telem);
+      |                       ~~^  ~~~~~~
+      |                         |  |
+      |                         |  char (*)[7]
+      |                         char*
+SPATS_IO.C:180:25: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[7]’ [-Wformat=]
+  180 |       fscanf( finput,"%3s",&Tgas);
+      |                       ~~^  ~~~~~
+      |                         |  |
+      |                         |  char (*)[7]
+      |                         char*
+SPATS_IO.C:187:28: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  187 |    {    fscanf( finput,"%20s", &inputstr );
+      |                         ~~~^   ~~~~~~~~~
+      |                            |   |
+      |                            |   char (*)[20]
+      |                            char*
+SPATS_IO.C:196:28: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  196 |    {    fscanf( finput,"%20s", &inputstr );
+      |                         ~~~^   ~~~~~~~~~
+      |                            |   |
+      |                            |   char (*)[20]
+      |                            char*
+SPATS_IO.C:203:30: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  203 |           fscanf( finput,"%20s", &inputstr );
+      |                           ~~~^   ~~~~~~~~~
+      |                              |   |
+      |                              |   char (*)[20]
+      |                              char*
+SPATS_IO.C:210:30: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  210 |           fscanf( finput,"%20s", &inputstr );
+      |                           ~~~^   ~~~~~~~~~
+      |                              |   |
+      |                              |   char (*)[20]
+      |                              char*
+SPATS_IO.C:216:30: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  216 |           fscanf( finput,"%20s", &inputstr );
+      |                           ~~~^   ~~~~~~~~~
+      |                              |   |
+      |                              |   char (*)[20]
+      |                              char*
+SPATS_IO.C:236:54: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  236 |                                   fscanf( finput,"%20s", &inputstr );
+      |                                                   ~~~^   ~~~~~~~~~
+      |                                                      |   |
+      |                                                      |   char (*)[20]
+      |                                                      char*
+SPATS_IO.C:239:54: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  239 |                                   fscanf( finput,"%20s", &inputstr );
+      |                                                   ~~~^   ~~~~~~~~~
+      |                                                      |   |
+      |                                                      |   char (*)[20]
+      |                                                      char*
+SPATS_IO.C:244:54: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  244 |                                   fscanf( finput,"%20s", &inputstr );
+      |                                                   ~~~^   ~~~~~~~~~
+      |                                                      |   |
+      |                                                      |   char (*)[20]
+      |                                                      char*
+SPATS_IO.C:270:36: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  270 |                 fscanf( finput,"%20s", &inputstr ) ;
+      |                                 ~~~^   ~~~~~~~~~
+      |                                    |   |
+      |                                    |   char (*)[20]
+      |                                    char*
+SPATS_IO.C: In function ‘int findelement(char*, int*, double*, double*)’:
+SPATS_IO.C:295:25: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[3]’ [-Wformat=]
+  295 |     fscanf(elem_file, "%s", &Element_name );
+      |                        ~^   ~~~~~~~~~~~~~
+      |                         |   |
+      |                         |   char (*)[3]
+      |                         char*
+SPATS_IO.C: In function ‘void output()’:
+SPATS_IO.C:434:25: warning: format ‘%i’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+  434 |     fprintf( foutput7,"%i   %f\n",i,
+      |                        ~^         ~
+      |                         |         |
+      |                         int       long int
+      |                        %li
+SPATS_IO.C: In function ‘void readtarget(int)’:
+SPATS_IO.C:514:24: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  514 |     fscanf( finput,"%20s%g", &inputstr, &inputnum ) ;
+      |                     ~~~^     ~~~~~~~~~
+      |                        |     |
+      |                        char* char (*)[20]
+SPATS_IO.C: In function ‘void readdensity()’:
+SPATS_IO.C:533:24: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[20]’ [-Wformat=]
+  533 |     fscanf( finput,"%20s", &inputstr ) ;
+      |                     ~~~^   ~~~~~~~~~
+      |                        |   |
+      |                        |   char (*)[20]
+      |                        char*
+SPATS_IO.C: In function ‘int readcurrent()’:
+SPATS_IO.C:672:1: warning: no return statement in function returning non-void [-Wreturn-type]
+  672 | }
+      | ^
+In file included from SPATS.C:299:
+SPATS_SC.C: In function ‘int Read_phi_table(char*, char*)’:
+SPATS_SC.C:260:21: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[80]’ [-Wformat=]
+  260 |   fscanf( in1 , "%20s%i" , &inputstr, &PHI_IND_ENERGY_MAX );
+      |                  ~~~^      ~~~~~~~~~
+      |                     |      |
+      |                     char*  char (*)[80]
+SPATS_SC.C:261:21: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[80]’ [-Wformat=]
+  261 |   fscanf( in1 , "%20s%i" , &inputstr, &PHI_IND_B_MAX      );
+      |                  ~~~^      ~~~~~~~~~
+      |                     |      |
+      |                     char*  char (*)[80]
+SPATS_SC.C:262:21: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[80]’ [-Wformat=]
+  262 |   fscanf( in1 , "%20s%i" , &inputstr, &PHI_ENERGY_MAX     );
+      |                  ~~~^      ~~~~~~~~~
+      |                     |      |
+      |                     char*  char (*)[80]
+SPATS_SC.C:263:21: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[80]’ [-Wformat=]
+  263 |   fscanf( in1 , "%20s%i" , &inputstr, &PHI_B_MAX          );
+      |                  ~~~^      ~~~~~~~~~
+      |                     |      |
+      |                     char*  char (*)[80]
+SPATS_SC.C: In function ‘int Read_potential(char*)’:
+SPATS_SC.C:313:20: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[80]’ [-Wformat=]
+  313 |   fscanf( in , "%20s%f" , &inputstr, &Inp );
+      |                 ~~~^      ~~~~~~~~~
+      |                    |      |
+      |                    char*  char (*)[80]
+SPATS_SC.C: In function ‘void scattering_init()’:
+SPATS_SC.C:455:22: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  455 |     Write_phi_table( "Phi.dat","Sigma.dat");
+      |                      ^~~~~~~~~
+SPATS_SC.C:455:32: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  455 |     Write_phi_table( "Phi.dat","Sigma.dat");
+      |                                ^~~~~~~~~~~
+SPATS_SC.C:464:23: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  464 |      Write_phi_table( "Phi.dat","Sigma.dat");
+      |                       ^~~~~~~~~
+SPATS_SC.C:464:33: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  464 |      Write_phi_table( "Phi.dat","Sigma.dat");
+      |                                 ^~~~~~~~~~~
+SPATS_SC.C:479:22: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  479 |     Write_phi_table( "Phi.dat","Sigma.dat");
+      |                      ^~~~~~~~~
+SPATS_SC.C:479:32: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  479 |     Write_phi_table( "Phi.dat","Sigma.dat");
+      |                                ^~~~~~~~~~~
+In file included from SPATS.C:300:
+SPATS_TR.C: In function ‘double Find_Q_for(char*)’:
+SPATS_TR.C:302:25: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘char (*)[3]’ [-Wformat=]
+  302 |     fscanf(elem_file, "%s", &Element_name );
+      |                        ~^   ~~~~~~~~~~~~~
+      |                         |   |
+      |                         |   char (*)[3]
+      |                         char*
+SPATS_TR.C: In function ‘void generate_init()’:
+SPATS_TR.C:355:24: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  355 |         Write_F_E(     "F_E.TXT");
+      |                        ^~~~~~~~~
+SPATS_TR.C:356:20: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  356 |         Trim_test( "Vystup.dat" );
+      |                    ^~~~~~~~~~~~
+SPATS_TR.C:361:21: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+  361 |         Write_F_E_T("F_E.TXT");
+      |                     ^~~~~~~~~
+SPATS.C: In function ‘void statistics()’:
+SPATS.C:545:32: warning: format ‘%i’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+  545 |      fprintf( foutputm,"      %i   \n", NumberOfCollisions );
+      |                               ~^        ~~~~~~~~~~~~~~~~~~
+      |                                |        |
+      |                                int      long int
+      |                               %li
+SPATS_GE.C: In function ‘int add_density(vector, vector, double, double)’:
+SPATS_GE.C:534:1: warning: control reaches end of non-void function [-Wreturn-type]
+  534 | }
+      | ^
+SPATS_IO.C: In function ‘void readdata()’:
+SPATS_IO.C:137:10: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  137 |    fscanf( finput,"%20s%g", &inputstr, &inputnum ) ;
+      |    ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:165:14: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  165 |        fscanf( finput,"%g", &inputnum ) ;
+      |        ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:167:14: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  167 |        fscanf( finput,"%g", &inputnum ) ;
+      |        ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:173:13: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  173 |       fscanf( finput,"%3s",&Telem);
+      |       ~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:180:13: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  180 |       fscanf( finput,"%3s",&Tgas);
+      |       ~~~~~~^~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:187:15: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  187 |    {    fscanf( finput,"%20s", &inputstr );
+      |         ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:196:15: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  196 |    {    fscanf( finput,"%20s", &inputstr );
+      |         ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:203:17: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  203 |           fscanf( finput,"%20s", &inputstr );
+      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:210:17: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  210 |           fscanf( finput,"%20s", &inputstr );
+      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:216:17: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  216 |           fscanf( finput,"%20s", &inputstr );
+      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:236:41: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  236 |                                   fscanf( finput,"%20s", &inputstr );
+      |                                   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:239:41: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  239 |                                   fscanf( finput,"%20s", &inputstr );
+      |                                   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:244:41: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  244 |                                   fscanf( finput,"%20s", &inputstr );
+      |                                   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:256:16: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  256 |          fscanf( finput , "%g", &inputnum );
+      |          ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:270:23: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  270 |                 fscanf( finput,"%20s", &inputstr ) ;
+      |                 ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C: In function ‘int findelement(char*, int*, double*, double*)’:
+SPATS_IO.C:295:11: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  295 |     fscanf(elem_file, "%s", &Element_name );
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:297:13: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  297 |       fscanf(elem_file, "%i %g %g %g %g %g %g %g", Z, &q1, &q2, &q1, &q1, &q1, &q1, &q3 );
+      |       ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C: In function ‘void TargetDistribution()’:
+SPATS_IO.C:489:11: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  489 |     fscanf( finput,"%g %g \n", &inputnum1, &inputnum2 ) ;
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C: In function ‘void readtarget(int)’:
+SPATS_IO.C:514:11: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  514 |     fscanf( finput,"%20s%g", &inputstr, &inputnum ) ;
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C: In function ‘void readdensity()’:
+SPATS_IO.C:533:11: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  533 |     fscanf( finput,"%20s", &inputstr ) ;
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:534:24: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  534 |     Token( "N" , fscanf( finput,"%i %i %i", &Nx, &Ny, &Nz ) );
+      |                  ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:7:74: note: in definition of macro ‘Token’
+    7 | #define Token( String , Action )  if ( strcmp( inputstr, String ) == 0 ) Action ;
+      |                                                                          ^~~~~~
+SPATS_IO.C:536:29: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  536 |                       fscanf( finput,"%g %g %g %g %g %g", &inputnum1,
+      |                       ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  537 |                                                           &inputnum2,
+      |                                                           ~~~~~~~~~~~
+  538 |                                                           &inputnum3,
+      |                                                           ~~~~~~~~~~~
+  539 |                                                           &inputnum4,
+      |                                                           ~~~~~~~~~~~
+  540 |                                                           &inputnum5,
+      |                                                           ~~~~~~~~~~~
+  541 |                                                           &inputnum6 );
+      |                                                           ~~~~~~~~~~~~
+SPATS_IO.C:543:28: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  543 |       Token( "Time", fscanf( finput,"%g %i", &inputnum7, &Nt ) );
+      |                      ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:7:74: note: in definition of macro ‘Token’
+    7 | #define Token( String , Action )  if ( strcmp( inputstr, String ) == 0 ) Action ;
+      |                                                                          ^~~~~~
+SPATS_IO.C: In function ‘int readgasprofile()’:
+SPATS_IO.C:596:17: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  596 |           fscanf( _in1, "%g \n", &inputnum1 );
+      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:599:17: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  599 |           fscanf( _in2, "%g \n", &inputnum2 );
+      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_IO.C:605:9: warning: control reaches end of non-void function [-Wreturn-type]
+  605 |   fclose( _in2 );
+      |   ~~~~~~^~~~~~~~
+SPATS_IO.C: In function ‘int readcurrent()’:
+SPATS_IO.C:627:11: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  627 |     fscanf( finput,"%g %g \n", &inputnum1, &inputnum2 ) ;
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_SC.C: In function ‘int Read_phi_table(char*, char*)’:
+SPATS_SC.C:260:9: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  260 |   fscanf( in1 , "%20s%i" , &inputstr, &PHI_IND_ENERGY_MAX );
+      |   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_SC.C:261:9: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  261 |   fscanf( in1 , "%20s%i" , &inputstr, &PHI_IND_B_MAX      );
+      |   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_SC.C:262:9: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  262 |   fscanf( in1 , "%20s%i" , &inputstr, &PHI_ENERGY_MAX     );
+      |   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_SC.C:263:9: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  263 |   fscanf( in1 , "%20s%i" , &inputstr, &PHI_B_MAX          );
+      |   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_SC.C:268:14: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  268 |        fscanf( in1, "%f", &Inp );
+      |        ~~~~~~^~~~~~~~~~~~~~~~~~~
+SPATS_SC.C:271:11: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  271 |     fscanf(in1,"\n");
+      |     ~~~~~~^~~~~~~~~~
+SPATS_SC.C:285:11: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  285 |     fscanf(in2,"%f %f ", &Inp1 , &Inp );
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_SC.C: In function ‘int Read_potential(char*)’:
+SPATS_SC.C:313:9: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  313 |   fscanf( in , "%20s%f" , &inputstr, &Inp );
+      |   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_SC.C:318:14: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  318 |        fscanf( in, "%f %f ", &Inp1, &Inp );
+      |        ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_TR.C: In function ‘int Read_Trim_file(char*)’:
+SPATS_TR.C:204:13: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  204 |       fscanf( sp_in,"%g %g %g",&q1,&q2,&q3);
+      |       ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_TR.C: In function ‘double Find_Q_for(char*)’:
+SPATS_TR.C:302:11: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  302 |     fscanf(elem_file, "%s", &Element_name );
+      |     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SPATS_TR.C:304:13: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  304 |       fscanf(elem_file, "%g %i %g %g %g %g", &q1, &Melem, &q1, &q_28, &q1, &q_20 );
+      |       ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

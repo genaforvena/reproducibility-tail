@@ -1,0 +1,51 @@
+--- /mnt/mishe-scratch/reproducibility-tail/macak1999-spats-adkn/pristine/SPATS99-4/FUNCTION.H	1999-03-19 11:55:20.000000000 +0000
++++ /mnt/mishe-scratch/reproducibility-tail/macak1999-spats-adkn/patched/FUNCTION.H	2026-12-01 19:50:35.518468890 +0000
+@@ -72,7 +72,7 @@
+ };
+ 
+ 
+-double abs( double _x )
++double spats_abs( double _x )
+ {
+   if ( _x > 0 ) return _x ;
+   return -_x ;
+--- /mnt/mishe-scratch/reproducibility-tail/macak1999-spats-adkn/pristine/SPATS99-4/SPATS_GE.C	1999-03-19 11:55:21.000000000 +0000
++++ /mnt/mishe-scratch/reproducibility-tail/macak1999-spats-adkn/patched/SPATS_GE.C	2026-12-01 19:50:35.518468890 +0000
+@@ -543,7 +543,7 @@
+   if (Ny == 1)                /*radial symmetry problem */
+   {
+     _i_x = (int) floor( sqrt( _r.x*_r.x + _r.y*_r.y )/dx );
+-    _i_z = (int) floor(abs(_r.z) /dz );
++    _i_z = (int) floor(spats_abs(_r.z) /dz );
+     _i_t = (int) floor( _time/dt );
+   
+     if (( _i_x > -1 ) && ( _i_x < Nx ) &&
+@@ -577,7 +577,7 @@
+   if (Ny == 1)                /*radial symmetry problem */
+   {
+     _i_x = (int) floor( sqrt( r.x*r.x + r.y*r.y )/dx );
+-    _i_z = (int) floor(abs(r.z) /dz );
++    _i_z = (int) floor(spats_abs(r.z) /dz );
+     _i_t = (int) floor( Time/dt );
+   
+     if (( _i_x > -1 ) && ( _i_x < Nx ) &&
+--- /mnt/mishe-scratch/reproducibility-tail/macak1999-spats-adkn/pristine/SPATS99-4/SPATS_SC.C	1999-03-19 11:55:21.000000000 +0000
++++ /mnt/mishe-scratch/reproducibility-tail/macak1999-spats-adkn/patched/SPATS_SC.C	2026-12-01 19:50:35.518468890 +0000
+@@ -141,7 +141,7 @@
+      if (Fvalue > 0) Upper = Middle ;
+      else            Lower = Middle;
+ 
+-   } while (abs(Fvalue) > EPS);
++   } while (spats_abs(Fvalue) > EPS);
+ 
+                                 /* Integration of the sputtering particle orbit.*/    
+    for ( R = Middle+dR/2, Sum=0; R < RMax ; R += dR )
+@@ -227,7 +227,7 @@
+        Phi_CM   = Phi_table[i][j];
+        Phi_labO = Phi_lab;
+        Phi_lab  = atan( mg*sin( Phi_CM )/( mi + mg*cos( Phi_CM ) ) );
+-    } while ((abs(Phi_lab) > PHI_MIN) && (j < PHI_IND_B_MAX));
++    } while ((spats_abs(Phi_lab) > PHI_MIN) && (j < PHI_IND_B_MAX));
+ 
+     Bmax = BI(j);
+ 

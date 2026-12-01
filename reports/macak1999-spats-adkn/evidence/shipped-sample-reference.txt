@@ -1,0 +1,33 @@
+Total number of particles :    500000 
+pressure                  :    1    mTorr
+
+ Number of particles at the chamber :
+   - chamber top              2921    (  0.58 % ) 
+   - chamber wall           390252    ( 78.05 % ) 
+   - chamber bottom          56275    ( 11.26 % ) 
+
+ Number of particles at targets :
+
+           	    target                     target wall
+
+ target 0 : *       50552   ( 10.11 % )               0    (  0.00 % )
+
+Mean free path                 14.2645  cm 
+Mean initial energy            12.8838  eV 
+Mean  final  energy            9.3201  eV 
+
+ Measurement at point    ( 0, 0, -16 )  ( in cm )
+
+ Radius of measured area     0.56  cm 
+ Number of particles collected here   330  ( 0.066 %  )
+ Mean energy                10.1744  eV 
+ Mean number of collisions  2.6303  
+ Mean arrival time          64.255 * 10^-6 s 
+
+Average density of Al atoms :    9.563375e+16 particles/m3
+         ( in measured reagon )
+
+Average density of Ar atoms :    3.220612e+19 particles/m3
+
+Average concentration counted from these densities: 0.00296943
+

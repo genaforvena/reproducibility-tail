@@ -1,0 +1,21 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 36  116k   36 43216    0     0  29330      0  0:00:04  0:00:01  0:00:03 29318100  116k  100  116k    0     0  74680      0  0:00:01  0:00:01 --:--:-- 74658
+338-
+339-                                                                    Table I.
+340-           domain                 index of refraction n                     1st           2nd                 3rd      4th
+341-        disk (r = 1/2)                     16                             1.9986         2.6334             2.6343   3.2641
+342:         unit square                       16                             1.8873         2.4596             2.4599   2.8928
+343-
+344-
+345-                                             −1
+346-                                                                                    disk with r=1/2
+347-                                                                                    unit square
+348-
+349-                                            −1.5
+350-
+351-
+352-
+353-
+354-                                             −2
+64575d513d86f405c5bed88135b683cebb2c15fed1747784e5015b691c55afb6  /work/paper.pdf

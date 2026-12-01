@@ -1,0 +1,77 @@
+{
+  "paper": {
+    "short": "ji2012-mixed-fem-helmholtz-922",
+    "title": "Algorithm 922: A Mixed Finite Element Method for Helmholtz Transmission Eigenvalues",
+    "year": 2012,
+    "doi": "10.1145/2331130.2331137"
+  },
+  "field": "numerics (finite element computation of Helmholtz transmission eigenvalues)",
+  "field_class": "numerics",
+  "stack": "MATLAB source (ACM CALGO 922 archive; run using Octave 9.4.0)",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Table I, unit square row at constant index n=16, first transmission eigenvalue 1.8873; registered absolute tolerance 0.001.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "first transmission eigenvalue, unit square, n=16",
+        "paper": 1.8873,
+        "tol_abs": 0.001,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The archive's documented driver assembled the generalized eigenproblem but could not call the absent sptarn function. A separately kept compatibility implementation based on paper equation (1.1) returned 1.9094 for the bundled mesh. A direct full generalized eigensolve of the same assembled matrices independently returned the same first four values. The result is outside the registered tolerance, but the paper does not identify the mesh resolution used for Table I, so this claim cannot be matched to the archive's bundled mesh as registered.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "After installing sandbox-local Octave 9.4.0, the authors' documented driver reached sptarnite and stopped because the archive does not contain its required sptarn function.",
+    "log": "reports/ji2012-mixed-fem-helmholtz-922/evidence/original-attempt-6.log"
+  },
+  "patch": {
+    "kind": "missing-solver-compatibility",
+    "file": "reports/ji2012-mixed-fem-helmholtz-922/impl/sptarn.m",
+    "basis": "paper equation (1.1) and the authored interval scan in sptarnite.m; no new model parameter"
+  },
+  "observations": {
+    "bundled_mesh_first_four": [1.9094, 2.5032, 2.5058, 2.9679],
+    "direct_spectrum_agrees": true,
+    "reason_blocked": "Table I does not specify the mesh resolution that produced 1.8873, so its value cannot be bound to the bundled unitsquare.mat mesh."
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "direct generalized eigensolve agrees with patched interval solver"
+  },
+  "environment": {
+    "micromamba": "2.10.0",
+    "micromamba_archive_sha256": "9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b",
+    "octave": "9.4.0",
+    "explicit_lock_sha256": "0d6a1f9a3ae1909985300bf7db7a89421213d9df2753dc85dd1c627d150bb893"
+  },
+  "recipe": "reports/ji2012-mixed-fem-helmholtz-922/recipe.sh",
+  "queue_commit": "f4ca9b4128a821cdfe0ebf830a6fe835d59a3190",
+  "evidence": [
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/original-attempt-1.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/original-attempt-2.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/original-attempt-3.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/original-attempt-4.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/original-attempt-5.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/original-attempt-6.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/octave-smoke.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/toolchain-install.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/octave-explicit-linux-64.lock",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/paper-table-extract.txt",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/mesh-dimensions.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/patched-attempt-1.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/direct-spectrum.log",
+    "reports/ji2012-mixed-fem-helmholtz-922/evidence/recipe-run.log"
+  ],
+  "replayed": []
+}

@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-154 papers attempted.
+155 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 1 |
 | X | not reproduced, cause diagnosed | 3 |
-| - | blocked or not yet run | 21 |
+| - | blocked or not yet run | 22 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 140, other 5, statistics 6
-By stack: C/C++ 22, Fortran 115, Java 1, MATLAB/Octave 9, Python 1, R 5, other 1
-By decade: 0 1, 1960 6, 1970 20, 1980 13, 1990 47, 2000 42, 2010 25
+By field: astronomy 1, biology 1, ecology 1, numerics 141, other 5, statistics 6
+By stack: C/C++ 22, Fortran 115, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
+By decade: 0 1, 1960 6, 1970 20, 1980 13, 1990 47, 2000 42, 2010 26
 
 Data as of 2026-12-01T13:41:25+00:00 (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-01T13:41:25+00:00 (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-154 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+155 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **665 candidates considered from 4 of 4 frames: 152 attempted (23%), 0 unreachable, 513 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 101 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 102 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
 
 ## Results
 
@@ -243,6 +243,7 @@ Authors' original artifact, among all attempted papers: failed 101 (did not run)
 | [hutchinson1986-cubgcv-642](reports/hutchinson1986-cubgcv-642/result.md) | numerics · 1986 · Fortran | CUBGCV TEST DRIVER printed output (seed DSEED=1.2345D4): VAR, GCV, MSR and Y, SE at I = 1, 21, 41, from the shipped printed output, absolute tolerance 1e-4 (the print rounding unit). (TEST driver CUBGCV SE(21)) [shipped reference output] | 0.0525 ± 0.0001 | 0.0525 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [hutchinson1986-cubgcv-642](reports/hutchinson1986-cubgcv-642/result.md) | numerics · 1986 · Fortran | CUBGCV TEST DRIVER printed output (seed DSEED=1.2345D4): VAR, GCV, MSR and Y, SE at I = 1, 21, 41, from the shipped printed output, absolute tolerance 1e-4 (the print rounding unit). (TEST driver CUBGCV Y(41)) [shipped reference output] | -0.6242 ± 0.0001 | -0.6242 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [hutchinson1986-cubgcv-642](reports/hutchinson1986-cubgcv-642/result.md) | numerics · 1986 · Fortran | CUBGCV TEST DRIVER printed output (seed DSEED=1.2345D4): VAR, GCV, MSR and Y, SE at I = 1, 21, 41, from the shipped printed output, absolute tolerance 1e-4 (the print rounding unit). (TEST driver CUBGCV SE(41)) [shipped reference output] | 0.0541 ± 0.0001 | 0.0541 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
+| [ji2012-mixed-fem-helmholtz-922](reports/ji2012-mixed-fem-helmholtz-922/result.md) | numerics · 2012 · MATLAB/Octave | Table I, unit square row at constant index n=16, first transmission eigenvalue 1.8873; registered absolute tolerance 0.001. (first transmission eigenvalue, unit square, n=16) | 1.8873 ± 0.001 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc tinyAR log-likelihood) [shipped reference output] | -12.6213 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc tinyMA log-likelihood) [shipped reference output] | -13.5318 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc tinyARMA log-likelihood) [shipped reference output] | -12.7673 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |

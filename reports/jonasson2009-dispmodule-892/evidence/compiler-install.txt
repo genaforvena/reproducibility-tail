@@ -1,0 +1,90 @@
+Fetch Shard Index for conda-forge/linux-64                                                      ⧖ Starting
+Fetch Shard Index for conda-forge/linux-64                                                ✔ Done (2.2 sec)
+Fetch Shard Index for conda-forge/noarch                                                        ⧖ Starting
+Fetch Shard Index for conda-forge/noarch                                                  ✔ Done (2.1 sec)
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                    ✔ Done (26.3 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.1 sec)
+
+Transaction
+
+  Prefix: /work/env
+
+  Updating specs:
+
+   - gfortran_linux-64=13.2.0
+   - make=4.4.1
+
+
+  Package                    Version  Build         Channel          Size
+───────────────────────────────────────────────────────────────────────────
+  Install:
+───────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                4.5  20_gnu        conda-forge      29kB
+  + binutils_impl_linux-64      2.40  ha1999f0_7    conda-forge       6MB
+  + binutils_linux-64           2.40  hb3c18ed_9    conda-forge      29kB
+  + gcc_impl_linux-64         13.2.0  h9eb54c0_13   conda-forge      66MB
+  + gcc_linux-64              13.2.0  h50dba11_9    conda-forge      32kB
+  + gfortran_impl_linux-64    13.2.0  h9efe08d_13   conda-forge      16MB
+  + gfortran_linux-64         13.2.0  h586811b_9    conda-forge      30kB
+  + kernel-headers_linux-64   6.12.0  he073ed8_6    conda-forge       2MB
+  + ld_impl_linux-64            2.40  hf3520f5_7    conda-forge     708kB
+  + libgcc                    16.2.0  ha9f2e26_7    conda-forge       1MB
+  + libgcc-devel_linux-64     13.2.0  hdb50d1a_113  conda-forge       3MB
+  + libgcc-ng                 16.2.0  h69a702a_7    conda-forge      29kB
+  + libgfortran5              16.2.0  h6b99dfc_7    conda-forge       3MB
+  + libgomp                   16.2.0  he0feb66_7    conda-forge     641kB
+  + libsanitizer              13.2.0  h6ddb7a1_13   conda-forge       4MB
+  + libstdcxx                 16.2.0  h934c35e_7    conda-forge       7MB
+  + libstdcxx-ng              16.2.0  hdf11a46_7    conda-forge      29kB
+  + make                       4.4.1  h1114479_4    conda-forge     553kB
+  + sysroot_linux-64            2.39  hc4b9eeb_6    conda-forge      42MB
+  + tzdata                     2026e  h5d301ff_0    conda-forge     119kB
+
+  Summary:
+
+  Install: 20 packages
+
+  Total download: 151MB
+
+───────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking ld_impl_linux-64-2.40-hf3520f5_7
+Linking libgomp-16.2.0-he0feb66_7
+Linking _openmp_mutex-4.5-20_gnu
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking libgfortran5-16.2.0-h6b99dfc_7
+Linking libstdcxx-16.2.0-h934c35e_7
+Linking libgcc-ng-16.2.0-h69a702a_7
+Linking make-4.4.1-h1114479_4
+Linking libstdcxx-ng-16.2.0-hdf11a46_7
+Linking libsanitizer-13.2.0-h6ddb7a1_13
+Linking kernel-headers_linux-64-6.12.0-he073ed8_6
+Linking libgcc-devel_linux-64-13.2.0-hdb50d1a_113
+Linking tzdata-2026e-h5d301ff_0
+Linking sysroot_linux-64-2.39-hc4b9eeb_6
+Linking binutils_impl_linux-64-2.40-ha1999f0_7
+Linking gcc_impl_linux-64-13.2.0-h9eb54c0_13
+Linking binutils_linux-64-2.40-hb3c18ed_9
+Linking gfortran_impl_linux-64-13.2.0-h9efe08d_13
+Linking gcc_linux-64-13.2.0-h50dba11_9
+Linking gfortran_linux-64-13.2.0-h586811b_9
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate /work/env
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /work/env mycommand
+

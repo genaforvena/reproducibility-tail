@@ -1,0 +1,111 @@
+{
+  "paper": {
+    "short": "jonasson2009-dispmodule-892",
+    "title": "{DISPMODULE}, a {Fortran} 95 Module for Pretty-printing Matrices",
+    "year": 2009,
+    "doi": null
+  },
+  "field": "numerics (Fortran 95 numeric display/formatting module)",
+  "field_class": "numerics",
+  "stack": "Fortran 95 DISPMODULE module and shipped dispdemo.f90 driver",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The demo prints A(3,3)=EXP(5) as 148.413 in the shipped expected output.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/jonasson2009-dispmodule-892/evidence/expected-demo-output.txt",
+      "sha256": "df62f96114c7936eed8c30395b48fdd2b4e9cc161accb6c7f888cc09756b5614",
+      "archive": "https://netlib.org/toms/892.zip, SHA256 70f26e7ed0be87e933f744034d1581af98edfe408079fd71e6a137a8fdf0d44d"
+    },
+    "values": [
+      {
+        "name": "Demo A(3,3) formatted display",
+        "paper": 148.413,
+        "tol_abs": 0.0005,
+        "ours": 148.413
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered archive and fixed expected output were fetched and hash checked in the sandbox. The authors’ README documents `make demo`, but the archive contains no Makefile; that original command failed. With GNU Fortran 13.2.0 installed in scratch, the unchanged authors’ module and demo compiled directly and ran in the sandbox. The output’s A(3,3) entry is 148.413, equal to the shipped reference. Three source manifests establish that no source changed before build; the workaround is recorded as build-only.",
+  "queue_commit": "2fd49e730c15fae864859bbe9260a17b2fe3596a",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The README documents `make demo`, but the registered archive contains no Makefile and make reports no rule for target demo. The unchanged source was then compiled directly with the pinned compiler.",
+    "log": "reports/jonasson2009-dispmodule-892/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/jonasson2009-dispmodule-892/recipe.sh",
+  "evidence": [
+    "reports/jonasson2009-dispmodule-892/evidence/archive-check.txt",
+    "reports/jonasson2009-dispmodule-892/evidence/expected-demo-output.txt",
+    "reports/jonasson2009-dispmodule-892/evidence/original-attempt.log",
+    "reports/jonasson2009-dispmodule-892/evidence/compiler-install.txt",
+    "reports/jonasson2009-dispmodule-892/evidence/micromamba-version.txt",
+    "reports/jonasson2009-dispmodule-892/evidence/toolchain-version.txt",
+    "reports/jonasson2009-dispmodule-892/evidence/manifest.pre",
+    "reports/jonasson2009-dispmodule-892/evidence/manifest.mid",
+    "reports/jonasson2009-dispmodule-892/evidence/manifest.post",
+    "reports/jonasson2009-dispmodule-892/evidence/demo-output.txt",
+    "reports/jonasson2009-dispmodule-892/evidence/archive-inspection.txt",
+    "reports/jonasson2009-dispmodule-892/evidence/replay-2026-12-01T111449Z.log",
+    "reports/jonasson2009-dispmodule-892/evidence/replay-2026-12-01T111604Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T11:14:49Z",
+      "kind": "clean",
+      "values": {
+        "Demo A(3,3) formatted display": 148.413
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/jonasson2009-dispmodule-892/evidence/replay-2026-12-01T111449Z.log",
+      "seconds": 62
+    },
+    {
+      "utc": "2026-12-01T11:16:04Z",
+      "kind": "clean",
+      "values": {
+        "Demo A(3,3) formatted display": 148.413
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/jonasson2009-dispmodule-892/evidence/replay-2026-12-01T111604Z.log",
+      "seconds": 71
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "70f26e7ed0be87e933f744034d1581af98edfe408079fd71e6a137a8fdf0d44d",
+    "compared": 19,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "x86_64-conda-linux-gnu-gfortran -ffree-line-length-none -O2 ../Src/dispmodule.f90 dispdemo.f90 -o dispdemo"
+    ],
+    "manifests": {
+      "pre": "reports/jonasson2009-dispmodule-892/evidence/manifest.pre",
+      "mid": "reports/jonasson2009-dispmodule-892/evidence/manifest.mid",
+      "post": "reports/jonasson2009-dispmodule-892/evidence/manifest.post"
+    }
+  }
+}

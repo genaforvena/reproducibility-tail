@@ -1,0 +1,261 @@
+--- README ---
+README file for DISPMODULE package
+
+The files in the package are all contained in the same folder. They are the following:
+
+FORTRAN 95 MODULES (THE "ALGORITHM IMPLEMENTATION"):
+  dispmodule.f90            Principal module of package
+  disp_i1mod.f90            Add-on module for 1-byte integers
+  disp_i2mod.f90            Add-on module for 2-byte integers
+  disp_i4mod.f90            Add-on module for 4-byte integers
+  disp_i8mod.f90            Add-on module for 8-byte integers
+  disp_l1mod.f90            Add-on module for 1-byte logicals
+  disp_r16mod.f90           Add-on module for quad precision reals
+  dispmodule_absoft.f90     Version of principal module for the Absoft compiler (see below)
+  disp_i1mod_absoft.f90     Version of 1-byte integer module for the Absoft compiler (see below)
+
+DOCUMENTATION
+  dispmodule-userman.doc    User manual in Word 2003 format
+  dispmodule-userman.pdf    User manual in pdf format
+  dispmodule-userman.html   User manual in html
+  dispmodule-userman.txt    User manual in plain text format
+  dispmodule.doc            Paper submitted for final publication in TOMS in Sept. 2008
+  changelog.txt		    Textfile detailing changes since version 0.00 (submitted to TOMS
+                            originally)
+  README                    This file
+
+EXAMPLE DRIVER
+  dispdemo.f90              Fortran 95 main program demonstrating usage
+  expected-demo-output.txt  File with expected output from the demo program
+
+TESTING MATERIAL AND SHELL SCRIPTS
+  test_dispmodule.f90       Principal test. Checks correctness of principal module
+  test_dispmodule_fpp.F90   Checks correctness of add-on modules (needs Fortran preprocessor)
+  test_naninf.f90           Checks displaying of nans and infinities with non-ieee compilers
+  test_naninf_ieee.f90      Checks displaying of nans and infinities on ieee supporting compilers
+  test_naninf_mod.f90       Module used by test_naninf.f90 and test_naninf_ieee.f90
+  mexdispdemo.f90           Program for testing displaying from a Matlab mex-file
+  test-all.sh               A shell script that runs a full set of tests
+  make-package.sh           Shell script that copies all files to dispmodule.tgz and
+                            dispmodule-vX.XX.tgz
+
+MAKEFILE ("COMMAND FILE")
+  Makefile                  Makefile (gnu-make) for example driver and test programs.
+
+EVIDENCE OF PORTABILITY AND CONFORMANCE TO FORTRAN 95 STANDARD
+  portability-evidence.txt  Results of running test-all.sh on several different compiler/platform
+                            combinations
+
+POSSIBLE MAKE COMMANDS
+
+  The default compiler name is f95 and the default platform is Unix/Linux. It is assumed that gnu
+  make is used (on some systems one should use gmake instead of make). If this is the case one may
+  issue:
+
+    make demo               Compile, link and run example driver
+    make check              Compile, link and run "principal test"
+    make check-all-kinds    Compile, link and run checks of principal and add-on-modules
+    make check-quadprec     Compile, link and run checks of quadruple precision display
+    make check-naninf       Compile, link and run checks of nan and infinities display
+    make check-naninf-ieee  Compile, link and run checks of nan and infinities display (ieee compilers)
+
+  For other compilers or on Microsoft Windows with make installed (e.g. cygwin / mingw), one can
+  issue, for example:
+
+    make demo compiler=g95 platform=windows
+    make check compiler=nag
+    make check compiler=ifort
+
+  It may also be necessary to edit the makefile. Apart from "compiler" and "platform" it is
+  possible to set values of the makefile variables "optimize", "debug", "fflags" and more. See the
+  makefile itself for more information and examples.
+
+VERSION FOR ABSOFT COMPILER
+  There are some bugs in the most recent version of the Absoft compiler (version 10.1) that prevent
+  the standard version of dispmodule to work:
+  
+   (a) The function REAL cannot be used in specification expressions.
+   (b) MERGE does not work for string arrays.
+   (c) Specification functions cannot have assumed shape array arguments.
+   (d) Integer*2, Integer*8 and Logical*1 have serious errors.
+
+  In the files dispmodule_absoft.f90 and disp_i1mod_absoft.f90 these bugs have been programmed
+  around, apart from (d). To circumvent (c) assumed size arrays have been used instead, but
+  unfortunately the gfortran compiler is also buggy, and with that arguments to specification
+  cannot be assumed size and must be assumed shape! (Bug-reports have been submitted for both
+  compilers.) So unfortunately it is not possible to create a version of dispmodule compatible with
+  all current compilers...
+  
+Author: Kristjan Jonasson, Dept. of Computer Science, University of Iceland (jonasson@hi.is).
+--- demo ---
+PROGRAM DISPDEMO
+  !
+  ! Example driver for DISPMODULE. To test this program issue from a command window:
+  !
+  !    $ make demo compiler=xxx platform=yyy
+  !    $ dispdemo
+  !
+  ! where $ is the shell prompt, xxx is the compiler name (e.g. gfortran) and platform is
+  ! either windows or unix. The default compiler name is f95 and the default platform is
+  ! unix. In some cases it may be necessary to edit the makefile (for example to change
+  ! the object file extension from .o to .obj). On some platforms, use gmake instead of make.
+  !
+  ! The program should display the output shown in comments at the bottom of this file.
+  ! The examples given here are from the paper submitted to TOMS in April 2008 with two
+  ! minor changes: Advance = 'double' has been set here, and the unit for the fourth example
+  ! is -3 (for the screen) instead of 8.
+  !
+  USE DISPMODULE
+  ! USE DISP_R16MOD
+  IMPLICIT NONE
+  INTEGER, PARAMETER :: RK = SELECTED_REAL_KIND(6), N = 3
+  REAL(RK) :: A(N,N), B(N,N), X
+  INTEGER I, J, K(5)
+  CALL DISP_SET(ADVANCE = 'DOUBLE')
+  FORALL(I=1:N, J=1:N)
+    A(I,J) = EXP(REAL(I+J-1, RK))
+    B(I,J) = EXP(REAL(I**J, RK))
+  END FORALL
+  CALL DISP('A = ', A)
+  CALL DISP(B)
+  CALL DISP(A(1:2,:),'F0.5')
+  CALL DISP('MATRIX', A, STYLE='UNDERLINE & NUMBER', UNIT=-3, DIGMAX=4)
+  K = (/-3,0,12,14,0/)
+  CALL DISP('K', K, STYLE='PAD', ORIENT='ROW', SEP=' ', ZEROAS='.')
+  X = 1.5
+  CALL DISP('The square of '//TOSTRING(X)//' is '//TOSTRING(X*X))
+  CALL DISP_SET(MATSEP = ' | ')
+  CALL DISP((/11,12,13/), ADVANCE='NO')
+  CALL DISP((/.TRUE., .FALSE., .TRUE./), ADVANCE='NO')
+  CALL DISP((/'A','B','C'/))
+END PROGRAM DISPDEMO
+--- module header ---
+! DISPMODULE, A FORTRAN 95 MODULE FOR PRETTY-PRINTING MATRICES.
+! Version number 1.02 6-Sept-2008
+!
+! NOTE: THE MAIN MODULE, DISPMODULE, IS LATER IN THIS FILE. 
+!
+! The usage documentation for DISPMODULE is in a separate document, that exists
+! in several formats:
+!
+!   dispmodule_userman.doc   Word 2003 doc file
+!   dispmodule_userman.pdf   PDF file
+!   dispmodule_userman.html  HTML file
+!   dispmodule_userman.txt   Text file
+!    
+! Copyright (c) 2008, Kristján Jónasson, Dept. of Computer Science, University of
+! Iceland (jonasson@hi.is). This software is free. For details see the file README.
+
+
+MODULE PUTSTRMODULE ! DUMMY VERSION
+  ! An auxilliary module that accompanies DISPMODULE. This module contains dummy versions of the
+  ! subroutines putstr and putnl that do nothing. It is needed to avoid an "undefined symbol" link
+  ! error for these. In addition it defines the named constant (or parameter) DEFAULT_UNIT = -3,
+  ! which makes the asterisk unit (usually the screen) the default to display on.
+  !
+  ! The purpose of having this module is to make displaying possible in situations where ordinary
+  ! print- and write-statements do not work. Then this module should be replaced by one defining
+  ! functional versions of putstr and putnl. An example is given by the commented out PUTSTRMODULE 
+  ! for Matlab mex files below.
+  !
+  integer, parameter :: DEFAULT_UNIT = -3
+  !
+CONTAINS
+  subroutine putstr(s)
+    character(*), intent(in) :: s
+    integer ldummy, ldummy1  ! these variables exist to avoid unused variable warnings
+    ldummy = len(s)
+    ldummy1 = ldummy
+    ldummy = ldummy1      
+  end subroutine putstr
+  subroutine putnl()
+  end subroutine putnl
+END MODULE PUTSTRMODULE
+
+
+
+! MODULE PUTSTRMODULE  ! for Matlab mex files.
+!   ! This module contains functional versions of subroutines putstr and putnl. It also sets
+!   ! DEFAULT_UNIT = -2, which makes putstr/putnl the default to display with. Using this module,
+!   ! instead of the dummy module above allows DISPMODULE to be used with Matlab mex files.
+!   ! used (commented in) instead of the one above (which should then be commented out), then
+!   ! DISPMODULE can be used with Matlab mex files. A shorter version (given in the user manual)
+!   ! may be used with g95, but the one below works for both g95 and gfortran.
+!   !
+!   use, intrinsic :: ISO_C_BINDING
+!   integer, parameter :: default_unit = -2
+!   interface
+!     subroutine mexprintf(s) bind(C, name = 'mexPrintf')
+!       import c_char
+!       character(c_char) s(*)
+!     end subroutine mexprintf
+!   end interface
+! CONTAINS
+!   subroutine putstr(s)
+!     character(*), intent(in) :: s
+!     call mexprintf(s//char(0))
+!   end subroutine putstr
+!   subroutine putnl()
+!     call mexprintf(char(10)//char(0))
+!   end subroutine putnl
+! END MODULE PUTSTRMODULE
+
+
+
+MODULE DISPMODULE_UTIL
+  ! Dispmodule_util contains utilities that are used by Dispmodule, and the add-on modules
+  ! disp_i1mod, disp_i2mod,..., disp_l1mod and disp_r16mod. Note that the entities that are
+  ! declared public below are not exported to the user. The private statements in dispmodule and
+  ! the add-on modules prevent that from happening.
+
+  use putstrmodule
+  implicit none
+
+  ! ***************** PUBLIC ENTITIES (ONLY PUBLIC TO DISPMODULE, NOT TO USER PROGRAMS) *****************
+  private
+  public disp_settings, defset, factory_settings, tosset, tosfac, errormsg, tostring_settings
+  public nnblk, upper, readfmt, replace_w, trim_real, get_SE, preparebox, copytobox, boxlist, boxnode
+  public copyseptobox, finishbox, tostring_get_complex, disp_errmsg, tostring_get, find_editdesc_real
+  public check_settings, tostring_check_settings, replace_zeronaninf, settings, trim_s_real
+
+  ! *********************************** GENERAL DECLARATIONS ********************************************
+  type disp_settings
+    ! Settings used by subroutine disp and the utility procedures.
+    character(6) :: advance     = 'YES'
+    character(9) :: matsep      = '   '
+    character(3) :: orient      = 'COL'
+    character(9) :: sep         = '  '
+    character(9) :: style       = 'LEFT'
+    character(4) :: trim        = 'AUTO'
+    character(9) :: zeroas      = ''
+    integer      :: digmax      = 6
+    integer      :: matseplen   = 3
+--- compiler ---
+--- expected ---
+A =  2.718   7.389   20.086
+     7.389  20.086   54.598
+    20.086  54.598  148.413
+
+2.71828E+00  2.71828E+00  2.71828E+00
+7.38906E+00  5.45981E+01  2.98096E+03
+2.00855E+01  8.10308E+03  5.32048E+11
+
+2.71828   7.38906  20.08554
+7.38906  20.08554  54.59815
+
+       MATRIX       
+--------------------
+     1     2      3 
+1   2.7   7.4   20.1
+2   7.4  20.1   54.6
+3  20.1  54.6  148.4
+
+------K-----
+-3 . 12 14 .
+
+The square of 1.5 is 2.25
+
+11 | T | A
+12 | F | B
+13 | T | C
+

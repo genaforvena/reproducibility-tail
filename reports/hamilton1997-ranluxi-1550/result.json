@@ -1,0 +1,76 @@
+{
+  "paper": {
+    "short": "hamilton1997-ranluxi-1550",
+    "title": "Acceleration of RANLUX",
+    "year": 1997,
+    "doi": "10.1016/S0010-4655(97)00002-7"
+  },
+  "field": "computational physics (pseudorandom number generation)",
+  "field_class": "physics",
+  "stack": "Fortran 77 (authors' CPC RANLUX package)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The first pseudorandom value from the authors' shipped LUXTST driver at luxury p=389, initialized with RLUXGO(389,1,0,0).",
+    "source": "artifact-reference",
+    "location": "Shipped LUXTST.OUT reference block `RANLUX luxury p=389, 1-5`; first value RVEC(1).",
+    "reference": {
+      "file": "reports/hamilton1997-ranluxi-1550/evidence/LUXTST.OUT",
+      "sha256": "30752e94c32ad0b0ed239c70f6028939af9afa72d2a21649c23f4b28a0c3fd09",
+      "archive": "Elsevier Data Repository 10.17632/822ftv6ms5.1, acpr_v2_0.gz SHA-256 921a808c4f85880b2c7a910c8caeb20dd671fd44601f764345d18887f8361d2c"
+    },
+    "values": [
+      {
+        "name": "RANLUX RVEC(1), p=389, seed=1",
+        "paper": 0.9458949,
+        "tol_abs": 1e-08,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The shipped archive is a combined text listing, not a directly compilable source file: it contains the driver, a separator, RANLUX2.FOR, another separator and the reference output. After installing GNU Fortran 16.2.0 in the sandbox, the original one-file compile failed on those packaging markers and output lines. A source patch joined the two verbatim code ranges for LUXTST and RANLUX; two clean executions both returned 0.94589490, matching the registered output. This is a multi-range source patch, so the method requires a paper check for G2. The paper is not accessible in this run; the result remains blocked despite the observed match.",
+  "queue_commit": "dc67a072a153890140569ff36e762d50b57bdcdc",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "After installing GNU Fortran 16.2.0, compiling the archive's combined text file as one Fortran unit failed on the ADFK header, section separators, and appended LUXTST.OUT reference output.",
+    "log": "reports/hamilton1997-ranluxi-1550/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "fail",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Observed value matches the shipped reference, but G2 is not met."
+  },
+  "recipe": "reports/hamilton1997-ranluxi-1550/recipe.sh",
+  "evidence": [
+    "reports/hamilton1997-ranluxi-1550/evidence/acpr_v2_0.gz",
+    "reports/hamilton1997-ranluxi-1550/evidence/adfk",
+    "reports/hamilton1997-ranluxi-1550/evidence/LUXTST.OUT",
+    "reports/hamilton1997-ranluxi-1550/evidence/LUXTST.f",
+    "reports/hamilton1997-ranluxi-1550/evidence/sha256.txt",
+    "reports/hamilton1997-ranluxi-1550/evidence/gfortran-version.txt",
+    "reports/hamilton1997-ranluxi-1550/evidence/micromamba-version.txt",
+    "reports/hamilton1997-ranluxi-1550/evidence/original-attempt.log",
+    "reports/hamilton1997-ranluxi-1550/evidence/build.log",
+    "reports/hamilton1997-ranluxi-1550/evidence/run1.out",
+    "reports/hamilton1997-ranluxi-1550/evidence/run2.out"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "multi-range-extraction",
+    "archive_sha256": "921a808c4f85880b2c7a910c8caeb20dd671fd44601f764345d18887f8361d2c",
+    "note": "The recipe joins two non-contiguous source ranges from the combined author listing. This is not the single-range extraction covered by docs/method.md, so G2 requires a paper check. The paper is unavailable; no G2 pass is claimed."
+  },
+  "blocked_on": {
+    "gate": "G2",
+    "missing": "Paper-text check for the multi-range source patch; the cited paper is inaccessible in this wake.",
+    "evidence": "evidence/LUXTST.f and evidence/sha256.txt preserve the exact source bytes and their hash.",
+    "trigger": "Revisit if a lawful readable copy of the paper or a single-contiguous-range artifact becomes available.",
+    "ready_alternative": "The next unclaimed queue entry is beu1983-prswfn-acey."
+  }
+}

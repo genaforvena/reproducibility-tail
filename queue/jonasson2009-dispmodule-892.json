@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "{DISPMODULE}, a {Fortran} 95 Module for Pretty-printing Matrices",
+    "authors": [
+      "Kristjan Jonasson"
+    ],
+    "year": 2009,
+    "venue": "ACM Transactions on Mathematical Software 36(1), March 2009, Article 6",
+    "doi": null,
+    "url": "https://netlib.org/toms/892.zip"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/892.zip",
+    "commit": "Netlib TOMS archive 892.zip",
+    "archive": "Fetched 2026-12-01; 2009 TOMS archive; inspected as text only, no code run.",
+    "archive_sha256": "70f26e7ed0be87e933f744034d1581af98edfe408079fd71e6a137a8fdf0d44d",
+    "note": "Contains original Fortran 95 DISPMODULE, dispdemo.f90 and expected-demo-output.txt."
+  },
+  "field": "numerics (Fortran 95 numeric display/formatting module)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: the demo expressions and expected output are fixed; no random source is used.",
+    "location": "Shipped expected-demo-output.txt, third displayed row of A: A(3,3) = EXP(REAL(3+3-1,RK)) = EXP(5), formatted as 148.413. dispdemo.f90 constructs A with EXP and calls DISP; the README identifies expected-demo-output.txt as the demo output.",
+    "reference": {
+      "file": "892/Fortran90/Drivers/expected-demo-output.txt",
+      "sha256": "df62f96114c7936eed8c30395b48fdd2b4e9cc161accb6c7f888cc09756b5614",
+      "archive": "https://netlib.org/toms/892.zip, SHA256 70f26e7ed0be87e933f744034d1581af98edfe408079fd71e6a137a8fdf0d44d"
+    },
+    "paper_value": 148.413,
+    "metric": "Formatted numeric display of A(3,3)=EXP(5) from the shipped demo; this artifact match tests the module\u2019s printed numeric representation, not the closed-form exponential itself.",
+    "values": [
+      {
+        "name": "Demo A(3,3) formatted display",
+        "paper": 148.413,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "Fixed before any run at 2026-12-01T09:41:00Z. The reference prints three digits after the decimal; half one last printed unit accepts representation rounding while preserving the registered display result."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 30 minutes on one CPU to compile the Fortran module and run the small demo.",
+    "data_size": "Netlib archive is under 1 MB; no external data.",
+    "data_licence": "Public Netlib TOMS archive; rerun should record the archive\u2019s redistribution terms."
+  },
+  "why": "The public archive includes the original numeric display module and a fixed demo reference whose computed formatted matrix output exercises the package\u2019s stated purpose.",
+  "registered": "2026-12-01T09:41:00Z"
+}

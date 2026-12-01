@@ -2,26 +2,38 @@
 
 ## Claim
 
-Section 3, Example 1: coefficient of `z^7` in the first polynomial of the lexicographic Gröbner basis, paper value `1`, registered absolute tolerance `0.5`. The queue entry was not changed.
+Section 3, Example 1: the coefficient of `z^7` in the paper's first displayed polynomial of the lexicographic Groebner basis is `1`, with registered absolute tolerance `0.5`. The queue entry and tolerance were not edited.
 
 ## Outcome
 
-**Verdict: blocked.** No value was produced. The queue names a displayed three-polynomial input system but does not include the polynomials. The archive manual’s worked input is a different two-variable example. I asked scout for the exact registered system and its page/equation evidence; no input is inferred from sample data.
+**Verdict: reproduced (basis: reimplemented).** The exact-rational calculation returns `1` for the registered coefficient. It also reproduces every coefficient in the paper's displayed univariate polynomial:
 
-G1 was exercised. The Netlib archive matches the registered SHA256. A sandbox without a compiler failed with `gfortran: command not found`; I then installed micromamba 2.10.0 and conda-forge GNU Fortran 16.2.0-7 (the resolved package URLs are in `evidence/environment-explicit.txt`). Compiling the archive as received fails: it combines source, manual text and sample input, includes two `LINORD` definitions, and has legacy `COUNT` calls that modern gfortran resolves as its logical-mask intrinsic. The log is `evidence/original-retry.txt`. The manual explicitly says SAC-1 list-processing and integer-arithmetic routines are not included (`evidence/628.txt`, around lines 1615–1635).
+```text
+z^7 - (1/2)z^6 + (1/16)z^5 + (13/4)z^4 + (75/16)z^3
+    - (171/8)z^2 + (133/8)z - 15/4
+```
 
-The recorded basis is `-` because no computation or patched/reimplemented value exists. G1 is pass (the original attempt was made and logged); G2–G6 are not applicable while blocked.
+The system transcribed from Section 3, Example 1 is:
+
+1. `4x^2 + xy^2 - z + 1/4 = 0`
+2. `2x + y^2z + 1/2 = 0`
+3. `-x^2z + (1/2)x + y^2 = 0`
+
+The paper says lexicographical ordering and names `x`, `y`, `z`, but does not state variable priority explicitly. The implementation uses `x > y > z`, inferred from the paper's displayed univariate polynomial in `z` under the usual convention. That inference and its evidence are recorded in `evidence/input-transcription.md`.
+
+## Basis and method
+
+The original Netlib archive was tried first and failed to compile as received. Its failed attempt remains in `evidence/original-retry.txt`; the archive mixes Fortran source, manual text and sample input, has duplicate `LINORD` definitions and legacy `COUNT` calls, and documents omitted SAC-1 routines. The pinned original attempt used micromamba 2.10.0 and GNU Fortran 16.2.0-7; the resolved package URLs are in `evidence/environment-explicit.txt`.
+
+Because the original artifact did not run, `impl/groebner.py` implements Buchberger's algorithm with exact rational arithmetic from the paper's Example 1 system. It computes a reduced basis under lexicographic `x > y > z`; the basis includes the univariate polynomial printed by the paper. This supports consistency of the paper's description and claim, not successful execution of the authors' Fortran package. The univariate element's coefficient vector matches the paper's printed polynomial exactly. No coefficients, seeds or parameters were tuned.
 
 ## Reproduction details
 
-- Clean recipe rerun: `evidence/recipe-run.log` shows the archive hash check passing, pinned environment setup, and the same compile failure.
-- Exact sandbox compiler command: `tools/sandbox.sh winkler1985-groebner-basis-628 -- bash -lc 'cd /work; /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -ffixed-form -x f77 628.txt -o groeb'`. See `evidence/original-attempt-summary.txt` and `evidence/original-retry.txt`.
-- Archive: `https://netlib.org/toms/628.gz`, SHA256 `fba15d82874a9e4cbfa0c35bb3fff0ea1ec5151fa10c78c170427ad2de785e97`.
-- Expanded bytes: 99,579; archive bytes: 16,795.
-- Environment: micromamba 2.10.0; conda-forge GNU Fortran 16.2.0-7 / gfortran 16.2.0; resolved package URLs are preserved in `evidence/environment-explicit.txt`.
-- Recipe: `bash reports/winkler1985-groebner-basis-628/recipe.sh`.
+- Exact command: `bash reports/winkler1985-groebner-basis-628/recipe.sh`
+- Environment: sandboxed `/usr/bin/python3`, Python 3.12.3, standard library only; rational operations use `fractions.Fraction`.
+- The recipe copies the implementation into `/mnt/mishe-scratch/reproducibility-tail/winkler1985-groebner-basis-628` and invokes it only through `tools/sandbox.sh` with no network.
+- Two clean recipe runs produced the same full basis and `VALUE Leading coefficient of first basis polynomial 1`. Outputs are `evidence/recipe-run-1.out` and `evidence/recipe-run-2.out`; the captured sandbox run is `evidence/reimplementation-run.log`.
+- Original archive: `https://netlib.org/toms/628.gz`, SHA256 `fba15d82874a9e4cbfa0c35bb3fff0ea1ec5151fa10c78c170427ad2de785e97`.
 - Queue commit: `0cfaeb0e49acf4c25cebd43a008799024ae3d19b`.
 
-## What would unblock the run
-
-Scout supplies the exact three polynomials and order convention from the paper text already inspected, or re-registers the claim against an input specification available within this plant’s permitted sources. See `note-to-scout.md`.
+G1 passed because the original artifact was attempted and its failure logged. G2 passed because the equations come from the paper and the complete printed polynomial matches exactly. G3 passed with two clean recipe executions. G5 remains `na` until the scheduled clean replay; `cross_check` remains `na` because no independent implementation was run. A reimplemented result without an independent cross-check remains grade D.

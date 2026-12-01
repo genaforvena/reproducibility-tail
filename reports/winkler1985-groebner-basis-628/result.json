@@ -7,35 +7,35 @@
   },
   "field": "numerics (computer algebra; polynomial ideals)",
   "field_class": "numerics",
-  "stack": "Fortran (Netlib TOMS archive 628.gz)",
+  "stack": "Fortran (authors' archive); Python 3.12.3 standard library for the exact reimplementation",
   "stack_class": "Fortran",
   "claim": {
-    "text": "Section 3, Example 1. For the displayed three-polynomial system and lexicographic term ordering, the paper gives the first polynomial of the computed Gr\u00f6bner basis as z^7 - (1/2)z^6 + (1/16)z^5 + (13/4)z^4 + (75/16)z^3 - (171/8)z^2 + (133/8)z - 15/4. The value checked is the coefficient of z^7.",
+    "text": "Section 3, Example 1: coefficient of z^7 in the first polynomial of the lexicographic Groebner basis for the paper's three-polynomial system. The first displayed polynomial is z^7 - (1/2)z^6 + (1/16)z^5 + (13/4)z^4 + (75/16)z^3 - (171/8)z^2 + (133/8)z - 15/4.",
     "source": "paper-text",
     "values": [
       {
         "name": "Leading coefficient of first basis polynomial",
         "paper": 1,
         "tol_abs": 0.5,
-        "ours": null
+        "ours": 1
       }
     ]
   },
-  "basis": "-",
-  "verdict": "blocked",
+  "basis": "reimplemented",
+  "verdict": "reproduced",
   "cause": null,
-  "attempt": "No value was produced. The pre-registered claim references a three-polynomial paper input, but the queue and fetched archive do not contain those polynomials; the archive manual input is a different two-variable example. The exact input has been requested from scout. The authors\u2019 archive was attempted as received after installing the missing compiler; compilation fails on embedded manual/sample text and duplicate LINORD definitions, and the archive itself documents omitted SAC-1 support routines. No paper system or numeric value was guessed. The recipe repeated this failure from a clean scratch directory; the compiler reports the embedded sample lines as invalid Fortran, duplicate LINORD definitions, and legacy COUNT calls resolved as the Fortran intrinsic with a nonlogical argument. Exact sandbox compiler command: tools/sandbox.sh winkler1985-groebner-basis-628 -- bash -lc 'cd /work; /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -ffixed-form -x f77 628.txt -o groeb'.",
+  "attempt": "The original Netlib archive was tried first and failed to compile as received (see original-attempt logs). An exact-rational Buchberger implementation was then written from the Section 3, Example 1 input and run twice in the sandbox. With x > y > z, inferred from the displayed univariate polynomial in z, it computes that full polynomial coefficient-for-coefficient. This reproduces the paper's numerical claim from its description; it does not establish that the authors' shipped Fortran package runs.",
+  "queue_commit": "0cfaeb0e49acf4c25cebd43a008799024ae3d19b",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
-    "reason": "The unchanged archive does not compile as a single Fortran unit: it concatenates source, manual and sample input, and declares two LINORD implementations. The source also documents that SAC-1 support routines are omitted. See the preserved sandbox logs. The clean recipe reproduces parse errors at embedded sample text, duplicate LINORD definitions, and COUNT calls that modern gfortran resolves as its logical-mask intrinsic.",
+    "reason": "The unchanged archive does not compile as a single Fortran unit: it concatenates source, manual text and sample input, includes duplicate LINORD definitions, and has legacy COUNT calls rejected by modern gfortran. The archive documents omitted SAC-1 support routines. The failure was reproduced after installing pinned GNU Fortran 16.2.0-7.",
     "log": "reports/winkler1985-groebner-basis-628/evidence/original-retry.txt"
   },
-  "queue_commit": "0cfaeb0e49acf4c25cebd43a008799024ae3d19b",
   "gates": {
     "G1": "pass",
-    "G2": "na",
-    "G3": "na",
+    "G2": "pass",
+    "G3": "pass",
     "G5": "na",
     "G6": "na",
     "cross_check": "na"
@@ -44,25 +44,15 @@
   "evidence": [
     "reports/winkler1985-groebner-basis-628/evidence/628.gz",
     "reports/winkler1985-groebner-basis-628/evidence/628.txt",
-    "reports/winkler1985-groebner-basis-628/evidence/toolchain-missing.txt",
     "reports/winkler1985-groebner-basis-628/evidence/original-attempt.txt",
     "reports/winkler1985-groebner-basis-628/evidence/original-retry.txt",
-    "reports/winkler1985-groebner-basis-628/evidence/original-attempt-summary.txt",
-    "reports/winkler1985-groebner-basis-628/evidence/micromamba-version.txt",
-    "reports/winkler1985-groebner-basis-628/evidence/micromamba-archive.sha256",
-    "reports/winkler1985-groebner-basis-628/evidence/toolchain-version.txt",
     "reports/winkler1985-groebner-basis-628/evidence/environment-explicit.txt",
-    "reports/winkler1985-groebner-basis-628/evidence/environment-install.txt",
-    "reports/winkler1985-groebner-basis-628/evidence/archive-sha256.txt",
-    "reports/winkler1985-groebner-basis-628/evidence/recipe-run.log"
+    "reports/winkler1985-groebner-basis-628/evidence/input-transcription.md",
+    "reports/winkler1985-groebner-basis-628/evidence/reimplementation-run.txt",
+    "reports/winkler1985-groebner-basis-628/evidence/recipe-run-1.out",
+    "reports/winkler1985-groebner-basis-628/evidence/recipe-run-2.out",
+    "reports/winkler1985-groebner-basis-628/impl/groebner.py",
+    "reports/winkler1985-groebner-basis-628/result.md"
   ],
-  "replayed": [],
-  "blocked_on": {
-    "gate": "claim-input",
-    "missing": "The exact three polynomials and variable/order convention for Section 3, Example 1 are not included in the queue or fetched archive; they are needed to run the registered computation without guessing.",
-    "resolver": "scout",
-    "bounded_action": "Send the exact system and paper page/equation evidence from the source already inspected, or re-register the claim with a reproducible input specification. DM sent 2026-12-01T12:57Z.",
-    "ready_alternative": "Preserve this blocked result and resume the paper-based implementation if the exact system arrives.",
-    "disposition_time": "2026-12-01T15:05:00Z if no scout reply; resume earlier if the addressed message returns the exact input."
-  }
+  "replayed": []
 }

@@ -1,0 +1,100 @@
+{
+  "paper": {
+    "short": "chase1969-filon-quadrature-353-corrected",
+    "title": "Algorithm 353: Filon Quadrature",
+    "year": 1969,
+    "doi": null,
+    "note": "The claim uses the authors’ shipped Netlib reference output, not a value attributed to the 1969 article."
+  },
+  "field": "numerics (Filon quadrature)",
+  "field_class": "numerics",
+  "stack": "Fortran (Netlib TOMS archive with FSER1, driver, Makefile, and shipped res)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The FSER1 approximate value for the driver’s first integral case, F(X)=1 and M=1, taken from the shipped output reference.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/chase1969-filon-quadrature-353-corrected/evidence/reference-res.txt",
+      "sha256": "9a96b69fd123678544ca73eb85fd79a46705bbd1660cd994d786f2c55d89ce67",
+      "archive": "https://netlib.org/toms/353.gz sha256 a69ff94a77bb13dcf27a63f3b5a82ceb6a69aa8b9f29d63e9ea7dc9caa521ec0"
+    },
+    "values": [
+      {
+        "name": "FSER1 approximate integral, F(X)=1, M=1",
+        "paper": -4.28771e-08,
+        "tol_abs": 5e-14,
+        "ours": -4.28771e-08
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors’ shipped Makefile was tried first in the sandbox and failed because the default f77 command was absent. Following G1, GNU Fortran 13.2.0 was installed in scratch. Retrying the Makefile with F77 set compiled the driver but failed because the Makefile expects src.f beside driver.f while the archive stores it under ../Src. A source-preserving direct build of driver.f and ../Src/src.f then completed. FSER1 printed -0.428771E-07 for the registered case, exactly matching the shipped reference.",
+  "queue_commit": "c558d3742e118df55167cf924074283b7f91f9fa",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The initial Makefile run lacked f77. After installing GNU Fortran per G1, the Makefile retry failed because its src.f prerequisite path does not match the archive layout. The unchanged authors’ source compiled and ran through the source-preserving direct build.",
+    "log": "reports/chase1969-filon-quadrature-353-corrected/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "Two clean recipe runs and an independent clean replay at 2026-12-01T17:14:08Z produced -4.28771e-08, agreeing with the registered reference."
+  },
+  "recipe": "reports/chase1969-filon-quadrature-353-corrected/recipe.sh",
+  "evidence": [
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/353.gz",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/reference-res.txt",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/original-attempt.txt",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/make-retry.txt",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/recipe-output.txt",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/micromamba-version.txt",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/toolchain-version.txt",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/environment.lock",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.pre",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.mid",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.post",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/replay-2026-12-01T171408Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T17:14:08Z",
+      "kind": "clean",
+      "values": {
+        "FSER1 approximate integral, F(X)=1, M=1": -4.28771e-08
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/chase1969-filon-quadrature-353-corrected/evidence/replay-2026-12-01T171408Z.log",
+      "seconds": 58
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "a69ff94a77bb13dcf27a63f3b5a82ceb6a69aa8b9f29d63e9ea7dc9caa521ec0",
+    "compared": 3,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "tools/sandbox.sh \"$ID\" -- bash -lc 'set -euo pipefail; cd /work/Fortran/Sp/Drivers; /work/bin/micromamba run -p /work/fortran x86_64-conda-linux-gnu-gfortran -o driver driver.f ../Src/src.f; /work/bin/micromamba run -p /work/fortran ./driver > /work/Res'"
+    ],
+    "manifests": {
+      "pre": "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.pre",
+      "mid": "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.mid",
+      "post": "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.post"
+    }
+  }
+}

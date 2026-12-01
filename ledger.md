@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-151 papers attempted.
+152 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 37 |
-| B | authors' code with build fixes | 89 |
+| B | authors' code with build fixes | 90 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 21 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 137, other 5, statistics 6
-By stack: C/C++ 22, Fortran 112, Java 1, MATLAB/Octave 9, Python 1, R 5, other 1
-By decade: 0 1, 1960 6, 1970 20, 1980 11, 1990 47, 2000 41, 2010 25
+By field: astronomy 1, biology 1, ecology 1, numerics 138, other 5, statistics 6
+By stack: C/C++ 22, Fortran 113, Java 1, MATLAB/Octave 9, Python 1, R 5, other 1
+By decade: 0 1, 1960 6, 1970 20, 1980 12, 1990 47, 2000 41, 2010 25
 
-Data as of 2026-12-01T12:12:25Z (the newest replay or funnel entry).
+Data as of 2026-12-01T12:29:13Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-151 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+152 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **658 candidates considered from 4 of 4 frames: 150 attempted (23%), 0 unreachable, 508 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 99 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 40 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 100 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 40 (ran as documented).
 
 ## Results
 
@@ -353,6 +353,7 @@ Authors' original artifact, among all attempted papers: failed 99 (did not run),
 | [rios2013-dwsolver-928](reports/rios2013-dwsolver-928/result.md) | numerics · 2013 · C/C++ | Final master objective of the book_test example, printed as '#### Master objective value = -3.666667e+01' in the shipped Doc/exampleOutput.pdf (registered -36.666667, tol_abs 1e-5). Blocked: the shipped reference does not come from the shipped book_test input (3-row master in the log, 5-row master from the input). See note-to-scout.md. (final master objective, book_test) [shipped reference output] | -36.6667 ± 1e-05 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
 | [robinson2002-r2d2lri-816](reports/robinson2002-r2d2lri-816/result.md) | numerics · 2002 · C/C++ | The computed value of I30 printed by the authors' r2d2lri_sample.cpp for 'Requested accuracy = 6 significant figures' in the block 'COMPUTATION OF I30 TO 2, 4, 6 AND 10 FIGURES' of the shipped C++/Dp/Drivers/res: 3.14159259152384e+00. The integrand and requested accuracy are the authors'; the I1 block and the 2-, 4- and 10-figure blocks are outside the claim. (i30_6fig) [shipped reference output] | 3.14159 ± 1e-08 | 3.14159 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [saylor1973-adip-460](reports/saylor1973-adip-460/result.md) | numerics · 1973 · Fortran | The DMU printed by the shipped driver for ITNS = 1 agrees with the shipped reference output value 0.0775958 within absolute tolerance 1e-7 (registered before any run; the claim is the code's own printed output, not a value read from the paper). (DMU_ITNS1) [shipped reference output] | 0.0775958 ± 1e-07 | 0.0775958 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
+| [schrauf1988-gbsol-664](reports/schrauf1988-gbsol-664/result.md) | numerics · 1988 · Fortran | Third bundled test's GBSOL error status JERR for M=21, NA=7, N=1000; shipped sample output reports 1, absolute tolerance 0.5. (GBSOL JERR, test 3) [shipped reference output] | 1 ± 0.5 | 1 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [shellman2003-befix-825](reports/shellman2003-befix-825/result.md) | numerics · 2003 · C/C++ | The 'average number of evaluations' printed for the first BEFix block of the large test (65025 cases, epsilon = 0.0001, q = 1, residual criterion) by the shipped driver, as in line 42 of the shipped reference C/Drivers/bigtest.res (inside 825.gz). Registered value 20.417255, absolute tolerance 1e-6, fixed before any run. The claim is the code's own printed output, not a table value from the paper. (BEFIX_AVG_EVALS_EPS1E-4_Q1) [shipped reference output] | 20.4173 ± 1e-06 | 20.4173 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [smith1991-fmpack-693](reports/smith1991-fmpack-693/result.md) | numerics · 1991 · Fortran | SQRT(3) to 40 decimal places, as printed by the authors' PROGRAM TEST (FPSET(40), FPI2M(3), FPSQRT, FPPRNT with JFORM2=40), registered as the exact string 1.7320508075688772935274463415058723669428 with tol_abs 5e-41. Registered by scout in the queue entry (claim commit 67bfb41); the exact-string rule is the owner-approved narrow one (commit 2e57688). (SQRT(3) to 40 decimal places) [shipped reference output] | 1.7320508075688772935274463415058723669428 ± 5e-41 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [smith2001-fm-814](reports/smith2001-fm-814/result.md) | numerics · 2001 · Fortran | SampleFM (sample 3, Zeta(3) by Gosper's series at 60 digits in the FM package) prints Zeta(3) = 1.202056903159594285...; the value rounded to double, 1.2020569031595942, must agree within absolute tolerance 1e-15 (fixed in the queue entry). (Zeta(3) sample 3) [shipped reference output] | 1.20206 ± 1e-15 | 1.20206 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

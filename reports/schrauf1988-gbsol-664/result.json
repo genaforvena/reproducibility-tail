@@ -1,0 +1,115 @@
+{
+  "paper": {
+    "short": "schrauf1988-gbsol-664",
+    "title": "Algorithm 664: Gauss algorithm to solve systems with large banded matrices",
+    "year": 1988,
+    "doi": null
+  },
+  "field": "numerics (linear algebra; banded systems)",
+  "field_class": "numerics",
+  "stack": "Fortran (authors' TOMS 664 test driver and GBSOL solver)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Third bundled test's GBSOL error status JERR for M=21, NA=7, N=1000; shipped sample output reports 1, absolute tolerance 0.5.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/schrauf1988-gbsol-664/evidence/third-test-reference.txt",
+      "sha256": "9df19e8b549e02f0b996bf9b922055c5197eaf647979c32042a47c68d6d21699",
+      "archive": "https://netlib.org/toms/664.gz, SHA256 0c56194025ccab0cae2fb334d3ad6513f69f1b81b61088d7d28c8f86b6ee427c"
+    },
+    "values": [
+      {
+        "name": "GBSOL JERR, test 3",
+        "paper": 1,
+        "tol_abs": 0.5,
+        "ours": 1
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered archive hash matched. The authors’ source and appended sample output are concatenated in one file, so compiling the complete file failed on the sample text. An extraction patch copied source lines 1–1287 byte for byte; the original six-test driver then ran with GNU Fortran 16.2.0 and reported JERR=1 for its third test (M=21, NA=7, N=1000), matching the registered artifact reference. Two clean executions of recipe.sh each emitted the same VALUE line; their logs are recipe-run-1.log and recipe-run-2.log.",
+  "queue_commit": "6c5d3507e8d9f8fe87ee3cde3fdde8e37bd9c375",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "With GNU Fortran 16.2.0 installed, compiling the complete archived file failed because the appended sample output after the final Fortran END statement is not source code.",
+    "log": "reports/schrauf1988-gbsol-664/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The six-test authors’ driver ran after a byte-for-byte extraction; its third case is the registered undersized-storage status test."
+  },
+  "recipe": "reports/schrauf1988-gbsol-664/recipe.sh",
+  "evidence": [
+    "reports/schrauf1988-gbsol-664/evidence/compiler-install.txt",
+    "reports/schrauf1988-gbsol-664/evidence/toolchain-version.txt",
+    "reports/schrauf1988-gbsol-664/evidence/environment-explicit.txt",
+    "reports/schrauf1988-gbsol-664/evidence/reference-check.txt",
+    "reports/schrauf1988-gbsol-664/evidence/third-test-reference.txt",
+    "reports/schrauf1988-gbsol-664/evidence/original-attempt.log",
+    "reports/schrauf1988-gbsol-664/evidence/manifests/manifest.pre",
+    "reports/schrauf1988-gbsol-664/evidence/manifests/manifest.mid",
+    "reports/schrauf1988-gbsol-664/evidence/manifests/manifest.post",
+    "reports/schrauf1988-gbsol-664/evidence/source-range.f",
+    "reports/schrauf1988-gbsol-664/evidence/build.log",
+    "reports/schrauf1988-gbsol-664/evidence/run.log",
+    "reports/schrauf1988-gbsol-664/evidence/recipe-run-1.log",
+    "reports/schrauf1988-gbsol-664/evidence/recipe-run-2.log",
+    "reports/schrauf1988-gbsol-664/evidence/replay-2026-12-01T122913Z.log",
+    "reports/schrauf1988-gbsol-664/evidence/manifest.pre",
+    "reports/schrauf1988-gbsol-664/evidence/manifest.mid",
+    "reports/schrauf1988-gbsol-664/evidence/manifest.post"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T12:29:13Z",
+      "kind": "clean",
+      "values": {
+        "GBSOL JERR, test 3": 1.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/schrauf1988-gbsol-664/evidence/replay-2026-12-01T122913Z.log",
+      "seconds": 64
+    }
+  ],
+  "patch": {
+    "kind": "extraction",
+    "archive_sha256": "0c56194025ccab0cae2fb334d3ad6513f69f1b81b61088d7d28c8f86b6ee427c",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "driver.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "/work/bin/micromamba run -p /work/fortran x86_64-conda-linux-gnu-gfortran -std=legacy -o /work/driver /work/pre/driver.f"
+    ],
+    "manifests": {
+      "pre": "reports/schrauf1988-gbsol-664/evidence/manifest.pre",
+      "mid": "reports/schrauf1988-gbsol-664/evidence/manifest.mid",
+      "post": "reports/schrauf1988-gbsol-664/evidence/manifest.post"
+    },
+    "extraction": {
+      "file_sha256": "9df929acdc78937538f8c1715654f4d50935589b9cfdd47fe228fd82a8c922c7",
+      "file": "664.f",
+      "start": 1,
+      "end": 1287,
+      "extracted": "driver.f",
+      "range_sha256": "f24788452df25e7d28e16f09d4e2d0ee5e2e0324b36fa9b9f3dade663ed5f622"
+    }
+  }
+}

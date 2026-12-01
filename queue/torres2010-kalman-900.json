@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Algorithm 900: A Discrete Time Kalman Filter Package for Large Scale Problems",
+    "authors": ["German A. Torres"],
+    "year": 2010,
+    "doi": "10.1145/1644001.1644012",
+    "url": "https://doi.org/10.1145/1644001.1644012"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/900.zip",
+    "commit": "Netlib CALGO 900.zip, SHA256 23ce886156d61a8df6c391d769fdea70c12f18c6e498fd99b7f0776fd88d4a24"
+  },
+  "field": "numerics (Kalman filtering and data assimilation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "In the shipped 900/Fortran90/Drivers/Example0d/Results/ekf.txt, line 45 (t = 4.4): the extended Kalman filter estimate is 1.14536462170984. The Example0d driver writes time and its EKF state on each step. The first observation is at t = 0.4 and observations recur every 0.5; the seed is fixed at -1 in module_random.f90.",
+    "reference": {
+      "file": "900/Fortran90/Drivers/Example0d/Results/ekf.txt",
+      "sha256": "fc32cb78659884edac41b81e6f9301f0465b1b98e55a846d76c420d19fcd29b7",
+      "archive": "https://www.netlib.org/toms/900.zip, SHA256 23ce886156d61a8df6c391d769fdea70c12f18c6e498fd99b7f0776fd88d4a24"
+    },
+    "paper_value": "1.14536462170984 (authors' shipped Example0d EKF reference at t=4.4)",
+    "metric": "Scalar state estimate written by the extended Kalman filter after the observation correction at t=4.4 in the deterministic Example0d run.",
+    "determinism": "deterministic: the driver sets IDUM=-1; model, initial state, observation schedule and all inputs are fixed in the archive.",
+    "values": [
+      {
+        "name": "Example0d EKF state at t=4.4",
+        "paper": 1.14536462170984,
+        "tol_abs": 1e-10
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 1e-10,
+      "basis": "Fixed before any rerun. The reference prints 15 significant decimal digits; 1e-10 absolute allows small compiler and floating-point differences through the first observation correction while remaining far below the reported precision and the state magnitude. Never loosen after a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes on one CPU for the 250-step Example0d Fortran driver; no 2D MPI case is needed.",
+    "data_size": "37.4 MiB Netlib archive; no external dataset.",
+    "data_licence": "The archive README does not state a licence; rerun should record the terms it finds."
+  },
+  "why": "The archived Example0d reference pins an EKF state after a seeded noisy observation correction, so the value requires executing the filter and is not an input echo or closed-form constant.",
+  "registered": "2026-12-01T07:11:43Z"
+}

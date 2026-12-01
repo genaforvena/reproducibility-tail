@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -54,5 +54,17 @@
     "reports/winkler1985-groebner-basis-628/impl/groebner.py",
     "reports/winkler1985-groebner-basis-628/result.md"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-01T13:24:56Z",
+      "kind": "clean",
+      "values": {
+        "Leading coefficient of first basis polynomial": 1.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/winkler1985-groebner-basis-628/evidence/replay-2026-12-01T132456Z.log",
+      "seconds": 0
+    }
+  ]
 }

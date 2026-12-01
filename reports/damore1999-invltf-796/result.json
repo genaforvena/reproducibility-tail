@@ -1,0 +1,103 @@
+{
+  "paper": {
+    "short": "damore1999-invltf-796",
+    "title": "Algorithm 796: A Fortran Software Package for the Numerical Inversion of the Laplace Transform Based on a Fourier Series Method",
+    "year": 1999,
+    "doi": "10.1145/326147.326149",
+    "note": "The ACM article body was not read; the claim uses the authors' shipped Netlib reference output."
+  },
+  "field": "numerics (numerical Laplace transform inversion)",
+  "field_class": "numerics",
+  "stack": "Fortran (TOMS 796 archive: INVLTF, Laplace transform pairs, test driver, and shipped res)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The computed inverse Laplace value FCAL for test function 4 at t=12.0, as printed in the authors' shipped res.",
+    "source": "artifact-reference",
+    "location": "In the shipped res, block TEST FUNCTION -----> 4, row at t=12.0. The FCAL column is the computed value; FEX is the exact value and is not the claim.",
+    "reference": {
+      "file": "reports/damore1999-invltf-796/evidence/reference-res.txt",
+      "sha256": "17904b8e1947e43864feab1eb48bc694471fe0f7f2cf585a9a1a0f5cba07f117",
+      "archive": "https://www.netlib.org/toms/796.gz, sha256 1bb8b3c551d121ab7e64236e2ec2f1cb431ce059cfb8ce63887ca1a5668ca61c"
+    },
+    "values": [
+      {
+        "name": "FCAL test function 4, t=12.0 (shipped res)",
+        "paper": 10.126247,
+        "tol_abs": 5e-06,
+        "ours": 10.126248
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' archive was fetched and hash-checked, then its unchanged shell archive was extracted in the sandbox. The first documented-style f77 compile failed because f77 was absent. After installing GNU Fortran 16.2.0 in scratch, a default-flag build ran but produced FCAL=-45996.569 for test function 4 at t=12 while FEX remained 10.126248. Rebuilding the same sources with -fno-automatic produced FCAL=10.126248 and IFAIL=0, within the registered 5e-6 tolerance. This compiler flag restores the static local-storage behavior expected by legacy Fortran code; the particular local responsible was not isolated. Three manifests show no source changes before build. The result is patched (build-only), with original and workaround outputs preserved.",
+  "queue_commit": "3e79b25a8f2f5051685214ae587a2344f995934f",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The first f77 invocation failed because no compiler alias was installed. Per G1, GNU Fortran 16.2.0 was installed in sandbox scratch and the unchanged program was retried with default compiler flags; it ran but did not compute the registered FCAL value. The source-preserving -fno-automatic build is recorded as a build-only workaround.",
+    "log": "reports/damore1999-invltf-796/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "Default GNU Fortran storage behavior gave FCAL=-45996.569; adding -fno-automatic with the same compiler and sources gave FCAL=10.126248. This is a controlled build-environment comparison; the specific affected local remains unisolated."
+  },
+  "recipe": "reports/damore1999-invltf-796/recipe.sh",
+  "evidence": [
+    "reports/damore1999-invltf-796/evidence/796.gz",
+    "reports/damore1999-invltf-796/evidence/reference-res.txt",
+    "reports/damore1999-invltf-796/evidence/original-attempt.txt",
+    "reports/damore1999-invltf-796/evidence/default-gfortran-output.txt",
+    "reports/damore1999-invltf-796/evidence/fno-automatic-output.txt",
+    "reports/damore1999-invltf-796/evidence/fno-automatic-build.txt",
+    "reports/damore1999-invltf-796/evidence/compiler-install.txt",
+    "reports/damore1999-invltf-796/evidence/toolchain-version.txt",
+    "reports/damore1999-invltf-796/evidence/micromamba-version.txt",
+    "reports/damore1999-invltf-796/evidence/manifest.pre",
+    "reports/damore1999-invltf-796/evidence/manifest.mid",
+    "reports/damore1999-invltf-796/evidence/manifest.post",
+    "reports/damore1999-invltf-796/evidence/recipe-output.txt",
+    "reports/damore1999-invltf-796/evidence/replay-2026-12-01T080656Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T08:06:56Z",
+      "kind": "clean",
+      "values": {
+        "FCAL test function 4, t=12.0 (shipped res)": 10.126248
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/damore1999-invltf-796/evidence/replay-2026-12-01T080656Z.log",
+      "seconds": 73
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "1bb8b3c551d121ab7e64236e2ec2f1cb431ce059cfb8ce63887ca1a5668ca61c",
+    "compared": 4,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "tools/sandbox.sh damore1999-invltf-796 -- bash -lc 'set -euo pipefail; cd /work/source; /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -fno-automatic -o main main.f invltf.f d1mach.f database.f; /work/bin/micromamba run -p /work/env ./main > /work/run-output.txt'"
+    ],
+    "manifests": {
+      "pre": "reports/damore1999-invltf-796/evidence/manifest.pre",
+      "mid": "reports/damore1999-invltf-796/evidence/manifest.mid",
+      "post": "reports/damore1999-invltf-796/evidence/manifest.post"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "alphaCertified: Certifying Solutions to Polynomial Systems",
+    "authors": [
+      "Jonathan D. Hauenstein",
+      "Frank Sottile"
+    ],
+    "year": 2012,
+    "venue": "ACM Transactions on Mathematical Software 38(4), Article 28; Algorithm 921",
+    "doi": null,
+    "url": "https://netlib.org/toms/921.zip (public CALGO archive)"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/921.zip",
+    "commit": "Netlib CALGO 921.zip; nested 921/Download/alphaCertifiedCode.tar.gz contains the alphaCertified C source",
+    "archive": "Fetched 2026-12-01; 36023426 bytes; inspected as text only, no code run. The nested source archive is 39170 bytes.",
+    "archive_sha256": "8e1f311c531a1687fbbf1e14a283ad8c34acb061f34ab1b9c3923c0f53a705da",
+    "note": "Conics/Conic2 is a fixed bundled example. The supplied instructions run alphaCertified Conic2.poly nonsingular_solutions settings > output. It requires GMP 4.3.2 and MPFR 2.4.2 per the reference output."
+  },
+  "field": "numerics (certification of solutions to polynomial systems)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: the Conic2 polynomial system, nonsingular_solutions input, and settings are fixed bundled files; no random values are used by alphaCertified for this certification step.",
+    "location": "Shipped result 921/Conics/Conic2/output, line reporting “Certified real distinct solutions: 4”; the bundled Conics/index.html lines 71-80 documents the alphaCertified command for these inputs.",
+    "reference": {
+      "file": "921/Conics/Conic2/output (1808 bytes)",
+      "sha256": "8d07d2cc855867867a05e72821410a50279a54863dcbadfa755b6dae2db6dc65",
+      "archive": "https://netlib.org/toms/921.zip, SHA256 8e1f311c531a1687fbbf1e14a283ad8c34acb061f34ab1b9c3923c0f53a705da"
+    },
+    "paper_value": 4,
+    "metric": "Number of distinct real solutions certified from the four fixed Conic2 approximate solutions.",
+    "values": [
+      {
+        "name": "Conic2 certified real distinct solutions",
+        "paper": 4,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "Fixed before any run. The claimed value is an integer count; a half-count absolute tolerance requires an exact integer match."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 30 minutes: compile the small C source and certify four fixed points at 256-bit precision.",
+    "data_size": "Under 20 KB for Conic2.poly, nonsingular_solutions, settings, and output; 39 KB nested C source archive. No external dataset is needed.",
+    "data_licence": "Bundled example data in public Netlib archive. alphaCertified source is copyright 2010; bundled COPYRIGHT allows compiling for educational/research purposes and sets redistribution conditions. Rerun can fetch and build without redistributing source."
+  },
+  "why": "The archive supplies alphaCertified C source, fixed polynomial and solution inputs, and a reference count that the certification method must compute.",
+  "registered": "2026-12-01T08:41:37Z"
+}

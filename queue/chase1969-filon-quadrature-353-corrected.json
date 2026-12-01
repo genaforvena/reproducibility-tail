@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "Algorithm 353: Filon Quadrature",
+    "authors": [
+      "S. M. Chase",
+      "L. D. Fosdick"
+    ],
+    "year": 1969,
+    "venue": "Communications of the ACM 12(8), August 1969, pp. 457-458",
+    "doi": null,
+    "url": "https://netlib.org/toms/353.gz (article citation in archive; full text not fetched)"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/353.gz",
+    "commit": "Netlib TOMS archive 353.gz, fetched 2026-12-01; 4,406 bytes, SHA256 a69ff94a77bb13dcf27a63f3b5a82ceb6a69aa8b9f29d63e9ea7dc9caa521ec0",
+    "archive": "Netlib TOMS 353.gz, sha256 a69ff94a77bb13dcf27a63f3b5a82ceb6a69aa8b9f29d63e9ea7dc9caa521ec0",
+    "archive_sha256": "a69ff94a77bb13dcf27a63f3b5a82ceb6a69aa8b9f29d63e9ea7dc9caa521ec0",
+    "note": "The shell archive contains Fortran/Sp/Src/src.f (FSER1), Fortran/Sp/Drivers/driver.f, and Fortran/Sp/Drivers/res. The driver is credited to John Burkardt (2006), supplies fixed endpoints and integrands, and invokes FSER1. The registered value is the driver\u2019s shipped reference output, not a result attributed to the 1969 article. No candidate code was executed during scouting."
+  },
+  "field": "numerics (Filon quadrature)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Fortran/Sp/Drivers/res inside Netlib 353.gz, TEST01 first approximate-value row (F(X)=1, M=1): -0.428771E-07, recorded as numeric value -4.28771e-8.",
+    "reference": {
+      "file": "Fortran/Sp/Drivers/res inside 353.gz",
+      "sha256": "9a96b69fd123678544ca73eb85fd79a46705bbd1660cd994d786f2c55d89ce67",
+      "archive": "https://netlib.org/toms/353.gz, sha256 a69ff94a77bb13dcf27a63f3b5a82ceb6a69aa8b9f29d63e9ea7dc9caa521ec0"
+    },
+    "metric": "The FSER1 approximate value for the driver\u2019s first integral case, F(X)=1 and M=1, taken from the shipped output reference.",
+    "paper_value": "Not a value attributed to the paper; this is the value in the shipped test reference.",
+    "values": [
+      {
+        "name": "FSER1 approximate integral, F(X)=1, M=1",
+        "paper": -4.28771e-08,
+        "tol_abs": 5e-14
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-14,
+      "basis": "Fixed from the shipped reference before this corrected entry is run. Its printed value -0.428771E-07 has six significant digits, so half a unit at the final printed place is 5e-14. This numeric tolerance checks the displayed artifact value at its stated precision."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute; one small fixed Fortran driver case.",
+    "data_size": "No external data; the driver and inputs are included in the 15 KB uncompressed shell archive.",
+    "data_licence": "No separate data; the Netlib archive does not state a software licence in the inspected files."
+  },
+  "why": "The included FSER1 routine must compute the driver\u2019s approximate quadrature value, and the archive ships the reference output. The claim uses that reference as an artifact oracle, not the closed-form integral or a value attributed to the 1969 paper.",
+  "registered": "2026-12-01T15:05:00Z"
+}

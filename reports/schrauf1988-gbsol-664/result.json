@@ -47,7 +47,6 @@
   },
   "recipe": "reports/schrauf1988-gbsol-664/recipe.sh",
   "evidence": [
-    "reports/schrauf1988-gbsol-664/evidence/compiler-install.txt",
     "reports/schrauf1988-gbsol-664/evidence/toolchain-version.txt",
     "reports/schrauf1988-gbsol-664/evidence/environment-explicit.txt",
     "reports/schrauf1988-gbsol-664/evidence/reference-check.txt",

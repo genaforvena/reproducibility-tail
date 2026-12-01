@@ -1,0 +1,74 @@
+/work/pre/664.f:1290:3:
+
+ 1290 |  -----------------------------------------------------------------------
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1291:3:
+
+ 1291 |  F I R S T   T E S T   W I T H O U T   D I R E C T - A C C E S S   I / O
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1292:3:
+
+ 1292 |  -----------------------------------------------------------------------
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1297:3:
+
+ 1297 |  FIRST DIMENSION OF A:                             M     =        21
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1298:3:
+
+ 1298 |  SECOND DIMENSION OF A:                            NA    =      1000
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1300:3:
+
+ 1300 |  NUMBER OF EQUATIONS:                              N     =      1000
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1301:3:
+
+ 1301 |  NUMBER OF ELEMENTS IN THE BAND OF THE MATRIX A:   M*N   =     21000
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1305:3:
+
+ 1305 |  MEMORY REQUIREMENTS:
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1307:3:
+
+ 1307 |  NUMBER OF FORTRAN STORAGE UNITS NEEDED
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1308:3:
+
+ 1308 |  TO STORE THE MATRIX A AND THE RHS B:         2*(M*NA+N) =     44000
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1310:3:
+
+ 1310 |  NUMBER OF FORTRAN STORAGE UNITS NEEDED
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1311:3:
+
+ 1311 |  TO STORE THE MATRIX A:                         2*(M*NA) =     42000
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:1317:3:
+
+ 1317 |  SIGNDT =  1.
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/pre/664.f:94:72:
+
+   94 |       PARAMETER (NP=1000,NAP=1000)
+      |                                                                        1
+......
+ 1317 |  SIGNDT =  1.
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+exit=1

@@ -15,7 +15,6 @@ mkdir -p "$SCR/pre" "$SCR/bin"
 
 # Fetch the registered archive, keep its decompressed bytes, and install a pinned compiler in scratch.
 tools/sandbox.sh --fetch "$ID" -- bash -c "set -eu; curl -fsSL --retry 2 -o /work/664.gz '$URL'; echo '$SHA  /work/664.gz' | sha256sum -c -; gzip -dc /work/664.gz > /work/pre/664.f; curl -fsSL -o /work/mm.tar.bz2 https://micro.mamba.pm/api/micromamba/linux-64/2.10.0; echo '$MM_SHA  /work/mm.tar.bz2' | sha256sum -c -; tar -xjf /work/mm.tar.bz2 -C /work/bin --strip-components=1 bin/micromamba; MAMBA_ROOT_PREFIX=/work/mamba /work/bin/micromamba create -y -q -p /work/fortran -c conda-forge gfortran_linux-64=16.2.0 > /work/compiler-install.txt 2>&1; /work/bin/micromamba run -p /work/fortran x86_64-conda-linux-gnu-gfortran --version > /work/toolchain-version.txt; /work/bin/micromamba list -p /work/fortran --explicit > /work/environment-explicit.txt; sed -n '1291,1536p' /work/pre/664.f > /work/third-test-reference.txt; sha256sum /work/third-test-reference.txt > /work/reference-check.txt"
-cp "$SCR/compiler-install.txt" "$E/compiler-install.txt"
 cp "$SCR/toolchain-version.txt" "$E/toolchain-version.txt"
 cp "$SCR/environment-explicit.txt" "$E/environment-explicit.txt"
 cp "$SCR/reference-check.txt" "$E/reference-check.txt"

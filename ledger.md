@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-147 papers attempted.
+148 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
-| - | blocked or not yet run | 20 |
+| - | blocked or not yet run | 21 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 133, other 5, statistics 6
-By stack: C/C++ 22, Fortran 108, Java 1, MATLAB/Octave 9, Python 1, R 5, other 1
-By decade: 0 1, 1960 6, 1970 19, 1980 11, 1990 46, 2000 39, 2010 25
+By field: astronomy 1, biology 1, ecology 1, numerics 134, other 5, statistics 6
+By stack: C/C++ 22, Fortran 109, Java 1, MATLAB/Octave 9, Python 1, R 5, other 1
+By decade: 0 1, 1960 6, 1970 19, 1980 11, 1990 47, 2000 39, 2010 25
 
 Data as of 2026-12-01T10:32:16Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-01T10:32:16Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-147 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+148 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **650 candidates considered from 4 of 4 frames: 146 attempted (22%), 0 unreachable, 504 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 96 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 39 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 97 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 39 (ran as documented).
 
 ## Results
 
@@ -253,6 +253,7 @@ Authors' original artifact, among all attempted papers: failed 96 (did not run),
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc mediumARMA1 log-likelihood) [shipped reference output] | -52.084 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc mediumARMA2 log-likelihood) [shipped reference output] | -53.7619 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |
 | [jones1995-incomplete-cholesky-740](reports/jones1995-incomplete-cholesky-740/result.md) | numerics · 1995 · Fortran | Frobenius norm of the lower symmetric half of A - L*L^T for the 20x20 arrowhead test matrix (STANDARD incomplete Cholesky variant), printed by the shipped no-input driver as 4.82D-01 in the c*** output block of the single source in netlib TOMS 740.gz; absolute tolerance 5e-4 (arrowhead-standard-fnorm) [shipped reference output] | 0.482 ± 0.0005 | 0.482 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
+| [kaufmann1990-serrg2-685](reports/kaufmann1990-serrg2-685/result.md) | numerics · 1990 · Fortran | Example 1, order 2, mesh 33, uniform maximum solution error, fixed input row (2,5,1) from the shipped TOMS EXAMPLE.DAT; reference .150E-02. (Example1_order2_mesh33_uniform_max_error) [shipped reference output] | 0.0015 ± 5e-06 | – | – | – | patched | ✓ ✗ ✓ · | - | blocked | never clean |
 | [kearfott1990-intbis-681](reports/kearfott1990-intbis-681/result.md) | numerics · 1990 · Fortran | Number of roots found by ROOTS for test problem no. 1 (cubic-parabola), as printed by the shipped GENBIS sample output. Registered tolerance: abs 0. (test problem 1 cubic-parabola, number of roots found) [shipped reference output] | 3 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [kim2012-sfsdp-920](reports/kim2012-sfsdp-920/result.md) | numerics · 2012 · MATLAB/Octave | SFSDPplus, 3 sensors and 4 anchors, with the inputs printed in the manual (distanceMatrix0, xMatrix0, eps 1e-7, minDegree 4, objSW 1, free 0): the SDP-stage rmsd is 6.21e-02 (manual transcript, Doc/SFSDPmanual/UserManual.tex, section SFSDPplus.m). tol_abs 5e-4, fixed in the queue entry. (sdp_rmsd_printed) | 0.0621 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
 | [klimke2005-spinterp-847](reports/klimke2005-spinterp-847/result.md) | numerics · 2005 · MATLAB/Octave | In the authors' shipped Doc/spexamples_v2.1.pdf, section 'spdemo.m' (page 2), the transcript of '>> spdemo' prints 'estRelError: 0.0090' in the displayed sparse-grid struct, after 'maxLevel: 8' and before 'fevalRange: [0.0049 0.9975]'. (estRelError (spdemo.m, shipped spexamples_v2.1.pdf)) [shipped reference output] | 0.009 ± 5e-05 | 0.00898587 | -1.41287e-05 | 28% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |

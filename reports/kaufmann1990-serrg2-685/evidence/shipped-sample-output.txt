@@ -1,0 +1,61 @@
+C-----TOMS EXAMPLE.OUT (OUTPUT FROM EXAMPLE)
+This is the output file produced on a Vax 750. The problem number
+corresponds to the examples in the TOMS papers.
+The order is the order of the approximation. If the mesh size is given
+as p then 2**p points have been put on a side. The error in the
+solution for a uniform mesh is the maximum determined at
+10000 uniformly spaced points. The error in the solution should
+decrease by a factor of 4 when the order is 2, by a factor of
+16 when the order is 4, and a factor of 64 when the order is 6.
+For  example 2 a graded mesh was also tried.
+ EXAMPLE    ORDER    MESH   UNIFORM ERROR    GRADED ERROR
+    1          2       9       .222E-01
+    1          2      17       .619E-02
+    1          2      33       .150E-02
+    1          2      65       .387E-03
+    1          4       9       .254E-04
+    1          4      17       .150E-05
+    1          4      33       .923E-07
+    1          6       9       .260E-07
+    1          6      17       .347E-09
+    1          6      33       .514E-11
+    2          2       9       .896E-03         .153E-02
+    2          2      17       .319E-03         .422E-03
+    2          2      33       .109E-03         .111E-03
+    2          2      65       .341E-04         .287E-04
+    2          4       9       .572E-04         .418E-05
+    2          4      17       .194E-04         .242E-06
+    2          4      33       .694E-05         .147E-07
+    2          6       9       .177E-04         .186E-06
+    2          6      17       .609E-05         .375E-08
+    2          6      33       .215E-05         .780E-10
+    3          2       9       .830E-01
+    3          2      17       .220E-01
+    3          2      33       .559E-02
+    3          2      65       .140E-02
+    3          4       9       .603E-03
+    3          4      17       .342E-04
+    3          4      33       .208E-05
+    3          6       9       .105E-04
+    3          6      17       .131E-06
+    3          6      33       .193E-08
+    4          2       9       .712E-01
+    4          2      17       .203E-01
+    4          2      33       .538E-02
+    4          2      65       .138E-02
+    4          4       9       .572E-03
+    4          4      17       .341E-04
+    4          4      33       .208E-05
+    4          6       9       .997E-05
+    4          6      17       .138E-06
+    4          6      33       .210E-08
+    5          2       9       .106E+00
+    5          2      17       .259E-01
+    5          2      33       .644E-02
+    5          2      65       .161E-02
+    5          4       9       .122E-02
+    5          4      17       .686E-04
+    5          4      33       .417E-05
+    5          6       9       .206E-04
+    5          6      17       .271E-06
+    5          6      33       .413E-08

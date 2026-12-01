@@ -1,0 +1,79 @@
+{
+  "paper": {
+    "short": "kaufmann1990-serrg2-685",
+    "title": "A program for solving separable elliptic equations",
+    "year": 1990,
+    "doi": null
+  },
+  "field": "numerics (separable elliptic partial differential equations)",
+  "field_class": "numerics",
+  "stack": "Fortran (Netlib TOMS archive 685.gz)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Example 1, order 2, mesh 33, uniform maximum solution error, fixed input row (2,5,1) from the shipped TOMS EXAMPLE.DAT; reference .150E-02.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "Example1_order2_mesh33_uniform_max_error",
+        "paper": 0.0015,
+        "tol_abs": 0.000005,
+        "ours": null
+      }
+    ],
+    "reference": {
+      "file": "reports/kaufmann1990-serrg2-685/evidence/shipped-sample-output.txt",
+      "sha256": "0d5a8299c0550a3d0df9b193c772ce33bbb0ddd4647da3b0fdc7845c6415c89d",
+      "archive": "https://netlib.org/toms/685.gz, SHA256 db8ae3b2c41913ead5ff83d0be7d2cefe41e489b3bb6c4a648e62fa0b626b0ec"
+    }
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The archive as received cannot be compiled as one source unit because it concatenates the test and example drivers with input and output text (evidence/original-attempt.log). Compiling the example driver and solver with source untouched fails because STKDMP calls FRMATI as a subroutine while it is declared and documented as an integer function (evidence/original-separated-compile.log; archive lines 5253-5255 and 6499-6518). The source patch in impl/prepare.py corrects that call and declaration, following the function's own comments. The sandboxed patched run prints 0.150D-02 for the registered row (evidence/run.txt); two complete recipe runs emitted 0.0015. G2 remains unverified because the required paper-text check for this source patch was not available in the permitted local sources. The observation is preserved, but the result is blocked rather than accepted as reproduced.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' archive was compiled as received; embedded TOMS TEST.DAT and TOMS EXAMPLE.DAT rows and reference text are not Fortran statements. A separated, unmodified example compile also fails at the FRMATI function/subroutine interface.",
+    "log": "reports/kaufmann1990-serrg2-685/evidence/original-attempt.log"
+  },
+  "queue_commit": "389862ac5626e48c9b8aafa30eb48c8cbb61b637",
+  "patch": {
+    "kind": "source",
+    "archive_sha256": "db8ae3b2c41913ead5ff83d0be7d2cefe41e489b3bb6c4a648e62fa0b626b0ec",
+    "note": "The solver and selected example driver are retained from the archive; STKDMP's CALL FRMATI(WI) is changed to WI = FRMATI(WI), and FRMATI is explicitly declared INTEGER in STKDMP. The archive documents FRMATI as an integer function that returns the width and sets IWIDTH. This is a source patch and does not receive the build-only G2 exemption.",
+    "build_commands": [
+      "x86_64-conda-linux-gnu-gfortran -std=legacy -fallow-argument-mismatch -o /work/patched-example /work/patched-example.f"
+    ]
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "fail",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/kaufmann1990-serrg2-685/recipe.sh",
+  "evidence": [
+    "reports/kaufmann1990-serrg2-685/evidence/original-compile.log",
+    "reports/kaufmann1990-serrg2-685/evidence/original-attempt.log",
+    "reports/kaufmann1990-serrg2-685/evidence/original-separated-compile.log",
+    "reports/kaufmann1990-serrg2-685/evidence/fetch-and-pins.log",
+    "reports/kaufmann1990-serrg2-685/evidence/patched-source.sha256",
+    "reports/kaufmann1990-serrg2-685/evidence/build.log",
+    "reports/kaufmann1990-serrg2-685/evidence/run.txt",
+    "reports/kaufmann1990-serrg2-685/evidence/patched-run.out",
+    "reports/kaufmann1990-serrg2-685/evidence/shipped-sample-output.txt",
+    "reports/kaufmann1990-serrg2-685/impl/prepare.py"
+  ],
+  "replayed": [],
+  "blocked_on": {
+    "gate": "G2",
+    "missing": "A paper-text check of the source patch and the claim's parameter interpretation.",
+    "resolver": "rerun",
+    "ready_alternative": "Keep the numeric match as an observed result and preserve blocked status until paper text can be checked within the plant's source-access boundary.",
+    "observed_outside_gate": {
+      "Example1_order2_mesh33_uniform_max_error": 0.0015
+    }
+  }
+}

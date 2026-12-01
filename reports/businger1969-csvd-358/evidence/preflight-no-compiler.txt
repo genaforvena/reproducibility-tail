@@ -1,0 +1,7 @@
+Exact command: tools/sandbox.sh businger1969-csvd-358 -- bash -lc 'set -eu; cd /work/Fortran/Sp/Drivers; set +e; make > /work/original.log 2>&1; rc=$?; set -e; cat /work/original.log; echo ORIGINAL_EXIT=$rc; exit 0'
+Environment: first sandbox attempt, before the --fetch compiler installation; the archive had been unpacked under /work.
+Output:
+f77  -c driver.f
+make: f77: No such file or directory
+make: *** [Makefile:7: driver.o] Error 127
+ORIGINAL_EXIT=2

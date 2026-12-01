@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-144 papers attempted.
+145 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 36 |
-| B | authors' code with build fixes | 84 |
+| B | authors' code with build fixes | 85 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 130, other 5, statistics 6
-By stack: C/C++ 21, Fortran 107, Java 1, MATLAB/Octave 9, R 5, other 1
-By decade: 0 1, 1960 5, 1970 19, 1980 11, 1990 46, 2000 39, 2010 23
+By field: astronomy 1, biology 1, ecology 1, numerics 131, other 5, statistics 6
+By stack: C/C++ 21, Fortran 108, Java 1, MATLAB/Octave 9, R 5, other 1
+By decade: 0 1, 1960 6, 1970 19, 1980 11, 1990 46, 2000 39, 2010 23
 
-Data as of 2026-12-01T09:12:21Z (the newest replay or funnel entry).
+Data as of 2026-12-01T09:35:36Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-144 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+145 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **641 candidates considered from 4 of 4 frames: 142 attempted (22%), 0 unreachable, 499 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 94 (did not run), not-possible 3 (no code exists to run), partial 8 (ran only through a workaround or for part of the claim), succeeded 39 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 95 (did not run), not-possible 3 (no code exists to run), partial 8 (ran only through a workaround or for part of the claim), succeeded 39 (ran as documented).
 
 ## Results
 
@@ -147,6 +147,7 @@ Authors' original artifact, among all attempted papers: failed 94 (did not run),
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (function evaluation count (FEvals)) | 59 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (iteration count (it)) | 36 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (least function value) | 2.00536e-09 ± 1e-08 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
+| [businger1969-csvd-358](reports/businger1969-csvd-358/result.md) | numerics · 1969 · Fortran | The first (largest) singular value returned by Algorithm 358 CSVD for TEST01's fixed-seed 5x5 complex matrix. (TEST01 largest singular value) [shipped reference output] | 2.43285 ± 1e-05 | 2.43285 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [cabay1997-vecpade-766](reports/cabay1997-vecpade-766/result.md) | numerics · 1997 · Fortran | ? (System S, z**1 coefficient matrix, entry (2,3), times 37 (RES1 value -131)) | -131 ± 0.5 | -131 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [caliari2008-padua2d-886](reports/caliari2008-padua2d-886/result.md) | numerics · 2008 · Fortran | Normalized true error of the Padua interpolant at degree 60 for the Franke function F1 on the unit square (drvrec, FAMILY 1, NTG1 100), Table I of the pre-publication draft: 2E-11. Absolute tolerance 5e-12 (the printed value stands for [1.5E-11, 2.5E-11]). Registered 2026-11-27T03:28Z. (normalized true error, F1, degree 60, square) | 2e-11 ± 5e-12 | 2.468e-11 | 4.68e-12 | 94% ⚠ | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [carlson1981-elliptic-577](reports/carlson1981-elliptic-577/result.md) | numerics · 1981 · Fortran | RJ(2,3,4,5) from the Algorithm 577 subroutine RJ, called with ERRTOL = 1.D-3 by the RJ test driver (check value in the driver comment: 0.14297 57966 71567 53833 23308). Registered tol_abs 1.4297579667156755e-4 (ERRTOL 1e-3 times the value). (rj_2345) [shipped reference output] | 0.142976 ± 0.000142976 | 0.142976 | -2.77556e-17 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |

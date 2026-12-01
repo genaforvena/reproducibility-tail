@@ -1,0 +1,111 @@
+{
+  "paper": {
+    "short": "businger1969-csvd-358",
+    "title": "Singular Value Decomposition of a Complex Matrix",
+    "year": 1969,
+    "doi": null
+  },
+  "field": "numerics (complex singular value decomposition)",
+  "field_class": "numerics",
+  "stack": "Fortran (Algorithm 358 authors' artifact)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The first (largest) singular value returned by Algorithm 358 CSVD for TEST01's fixed-seed 5x5 complex matrix.",
+    "source": "artifact-reference",
+    "location": "Fortran/Sp/Drivers/res in the registered Netlib 358.gz archive, TEST01 under 'Singular values:'; first of five values.",
+    "reference": {
+      "file": "reports/businger1969-csvd-358/evidence/shipped-res.txt",
+      "sha256": "5c717c1ec40c736f7af6a4dde7d7774a62b17af4c2304bdf556c056643de085e",
+      "archive": "https://netlib.org/toms/358.gz, SHA256 d20207f4e47c71f4e61d8b9d3d633949cf08fbbc53a383cd21a58d9b93bacac2"
+    },
+    "values": [
+      {
+        "name": "TEST01 largest singular value",
+        "paper": 2.43285,
+        "tol_abs": 1e-05,
+        "ours": 2.43285
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered archive and shipped reference hash matched. The authors' Makefile first failed with its default f77 alias absent; with GNU Fortran 16.2.0 available and F77 set to that compiler, the authors' Makefile still failed because it expects src.f in Drivers while the archive stores it under sibling Src. The authors' unchanged driver and routine compiled directly from their shipped paths and TEST01 printed 2.43285. The build-only source manifests are recorded.",
+  "queue_commit": "9f383f2c67264937af14db825cc60cab34c85924",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' supplied Makefile was tried in the sandbox with GNU Fortran 16.2.0 configured as F77. It failed before compiling src.f because the Makefile expects src.f in Drivers, but the archive stores it in sibling Src.",
+    "log": "reports/businger1969-csvd-358/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The rerun's first TEST01 singular value is 2.43285, equal to the first value in the authors' shipped res reference; its SHA256 matches the queue registration."
+  },
+  "recipe": "reports/businger1969-csvd-358/recipe.sh",
+  "evidence": [
+    "reports/businger1969-csvd-358/evidence/archive-check.txt",
+    "reports/businger1969-csvd-358/evidence/archive-size.txt",
+    "reports/businger1969-csvd-358/evidence/reference-hash.txt",
+    "reports/businger1969-csvd-358/evidence/shipped-res.txt",
+    "reports/businger1969-csvd-358/evidence/preflight-no-compiler.txt",
+    "reports/businger1969-csvd-358/evidence/original-attempt.txt",
+    "reports/businger1969-csvd-358/evidence/micromamba-version.txt",
+    "reports/businger1969-csvd-358/evidence/compiler-install.txt",
+    "reports/businger1969-csvd-358/evidence/toolchain-version.txt",
+    "reports/businger1969-csvd-358/evidence/run-output.txt"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T09:31:44Z",
+      "kind": "clean",
+      "values": {
+        "TEST01 largest singular value": 2.43285
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/businger1969-csvd-358/evidence/replay-2026-12-01T093144Z.log",
+      "seconds": 57
+    },
+    {
+      "utc": "2026-12-01T09:35:36Z",
+      "kind": "clean",
+      "values": {
+        "TEST01 largest singular value": 2.43285
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/businger1969-csvd-358/evidence/replay-2026-12-01T093536Z.log",
+      "seconds": 64
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "d20207f4e47c71f4e61d8b9d3d633949cf08fbbc53a383cd21a58d9b93bacac2",
+    "compared": 3,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "tools/sandbox.sh \"$ID\" -- bash -lc \"cd /work/Fortran/Sp/Drivers && /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -c ../Src/src.f -o src.o\"",
+      "tools/sandbox.sh \"$ID\" -- bash -lc \"cd /work/Fortran/Sp/Drivers && /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -c driver.f -o driver.o\"",
+      "tools/sandbox.sh \"$ID\" -- bash -lc \"cd /work/Fortran/Sp/Drivers && /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -o driver driver.o src.o\""
+    ],
+    "manifests": {
+      "pre": "reports/businger1969-csvd-358/evidence/manifest.pre",
+      "mid": "reports/businger1969-csvd-358/evidence/manifest.mid",
+      "post": "reports/businger1969-csvd-358/evidence/manifest.post"
+    }
+  }
+}

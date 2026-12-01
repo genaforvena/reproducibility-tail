@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-146 papers attempted.
+147 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 36 |
-| B | authors' code with build fixes | 86 |
+| B | authors' code with build fixes | 87 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 132, other 5, statistics 6
-By stack: C/C++ 21, Fortran 108, Java 1, MATLAB/Octave 9, Python 1, R 5, other 1
-By decade: 0 1, 1960 6, 1970 19, 1980 11, 1990 46, 2000 39, 2010 24
+By field: astronomy 1, biology 1, ecology 1, numerics 133, other 5, statistics 6
+By stack: C/C++ 22, Fortran 108, Java 1, MATLAB/Octave 9, Python 1, R 5, other 1
+By decade: 0 1, 1960 6, 1970 19, 1980 11, 1990 46, 2000 39, 2010 25
 
-Data as of 2026-12-01T10:01:00Z (the newest replay or funnel entry).
+Data as of 2026-12-01T10:20:18Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-146 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+147 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **645 candidates considered from 4 of 4 frames: 145 attempted (22%), 0 unreachable, 500 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 95 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 39 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 96 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 39 (ran as documented).
 
 ## Results
 
@@ -206,6 +206,7 @@ Authors' original artifact, among all attempted papers: failed 95 (did not run),
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 function evaluations) [shipped reference output] | 55 ± 0 | 55 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 gradient evaluations) [shipped reference output] | 45 ± 0 | 45 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [hanson2004-givens-830](reports/hanson2004-givens-830/result.md) | numerics · 2004 · Fortran | The first element of the scaled x-vector in the first test of the shipped reference output res1 (rotm_battery.f90 on data3): 14.519450 (E16.8 print), compared with tolerance 1e-5 absolute. (rotm-x1-scaled) [shipped reference output] | 14.5195 ± 1e-05 | 14.5195 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [hauenstein2012-alphacertified-921](reports/hauenstein2012-alphacertified-921/result.md) | numerics · 2012 · C/C++ | The bundled Conics/Conic2 example certifies four distinct real solutions from its four fixed approximate solutions, as reported in the shipped output file. The registered absolute tolerance is 0.5 because the value is an integer count. (Conic2_certified_real_distinct_solutions) [shipped reference output] | 4 ± 0.5 | 4 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [he2009-vtdirect95-897](reports/he2009-vtdirect95-897/result.md) | numerics · 2009 · Fortran | The QU section of the shipped Fortran/Serial/serial/results.txt prints 'the number of iterations is     103' for the 3-dimensional quartic with directQU.nml (N=3, LB=-2, UB=3, eval_lim=1150, c_switch=1). The registered claim is the integer count 103, tolerance 1 iteration absolute; it exists only after DIRECT subdivides boxes and cannot be read off the objective or the namelist. Shipped reference output, not a number printed in the paper. (qu_direct_iterations) [shipped reference output] | 103 ± 1 | 98 | -5 | 500% ⚠ | original | ✓ · ✓ · | X | not-reproduced | never clean |
 | [hong2003-snied-823](reports/hong2003-snied-823/result.md) | numerics · 2003 · Fortran | EI = SUM/I at I = 4096 printed by TSNIED (Snied, IFLAG=1, DIMEN=2), the last EI line of the shipped reference Drivers/res1. Paper value 0.9999468969847435 (artifact-reference), absolute tolerance 1e-9 (fixed in the queue entry before any run). (EI at I=4096, Snied IFLAG=1, DIMEN=2) [shipped reference output] | 0.999947 ± 1e-09 | – | – | – | original | ✓ · ✓ · | - | blocked | never clean |
 | [houstis1972-product-438](reports/houstis1972-product-438/result.md) | numerics · 1972 · Fortran | TEST01 of the shipped driver: VINT returned by P2PGS for N = 10 on the integral of F(X)*G(X) with F = 1, G = 1/(1+x**2), is 2.65082 in the shipped res file. Registered by scout from the artifact's own reference output. Tolerance 2e-5 absolute, fixed before any run. (VINT_TEST01_N10) [shipped reference output] | 2.65082 ± 2e-05 | 2.65082 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

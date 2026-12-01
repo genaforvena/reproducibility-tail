@@ -1,0 +1,93 @@
+{
+  "paper": {
+    "short": "hauenstein2012-alphacertified-921",
+    "title": "alphaCertified: Certifying Solutions to Polynomial Systems",
+    "year": 2012,
+    "doi": null
+  },
+  "field": "numerics (certification of solutions to polynomial systems)",
+  "field_class": "numerics",
+  "stack": "C (alphaCertified, linked with GMP and MPFR)",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "The bundled Conics/Conic2 example certifies four distinct real solutions from its four fixed approximate solutions, as reported in the shipped output file. The registered absolute tolerance is 0.5 because the value is an integer count.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "Conic2_certified_real_distinct_solutions",
+        "paper": 4,
+        "tol_abs": 0.5,
+        "ours": 4
+      }
+    ],
+    "reference": {
+      "file": "reports/hauenstein2012-alphacertified-921/evidence/shipped-reference.output",
+      "sha256": "8d07d2cc855867867a05e72821410a50279a54863dcbadfa755b6dae2db6dc65",
+      "archive": "https://netlib.org/toms/921.zip, sha256 8e1f311c531a1687fbbf1e14a283ad8c34acb061f34ab1b9c3923c0f53a705da; reference member 921/Conics/Conic2/output"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' Makefile and source were fetched from the registered CALGO archive and run in the sandbox. The unchanged make failed at the header include because its Makefile expects GMP 4.3.2 and MPFR 2.4.2 under absent /home paths. With GMP 6.3.0 and MPFR 4.2.1 installed in scratch, the documented Conic2 command ran using the unchanged source and a compiler shim that removes the Makefile's hardcoded -static flag; it reported four certified real distinct solutions, matching the shipped reference.",
+  "queue_commit": "3a2afe732e10f1ef2239e85dd1a95efd5f9dd905",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' unmodified Makefile uses -I/home/GMP_4_3_2/include and -I/home/MPFR_2_4_2/include. make exits 2 because mpfr.h is not found at those paths; the failure is logged before any workaround.",
+    "log": "reports/hauenstein2012-alphacertified-921/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/hauenstein2012-alphacertified-921/recipe.sh",
+  "evidence": [
+    "reports/hauenstein2012-alphacertified-921/evidence/recipe-pass1.log",
+    "reports/hauenstein2012-alphacertified-921/evidence/recipe-pass2.log",
+    "reports/hauenstein2012-alphacertified-921/evidence/original-attempt.log",
+    "reports/hauenstein2012-alphacertified-921/evidence/ours.output",
+    "reports/hauenstein2012-alphacertified-921/evidence/shipped-reference.output"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T10:20:18Z",
+      "kind": "clean",
+      "values": {
+        "Conic2_certified_real_distinct_solutions": 4.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/hauenstein2012-alphacertified-921/evidence/replay-2026-12-01T102018Z.log",
+      "seconds": 93
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "8e1f311c531a1687fbbf1e14a283ad8c34acb061f34ab1b9c3923c0f53a705da",
+    "compared": 16,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "make -C /work/921/Download/unpacked/Code COMP=/work/bin/gcc-no-static GMP=/work/env MPFR=/work/env 'LIB=-lm -L/work/env/lib -lmpfr -lgmp -Wl,-rpath,/work/env/lib'",
+      "cd /work/921/Conics && LD_LIBRARY_PATH=/work/env/lib /work/921/Download/unpacked/Code/alphaCertified Conic2.poly Conic2/nonsingular_solutions settings > /work/ours.output"
+    ],
+    "manifests": {
+      "pre": "reports/hauenstein2012-alphacertified-921/evidence/manifest.pre",
+      "mid": "reports/hauenstein2012-alphacertified-921/evidence/manifest.mid",
+      "post": "reports/hauenstein2012-alphacertified-921/evidence/manifest.post"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "Green function for crystal surfaces I",
+    "authors": ["Bernd Wenzien", "Jörg Bormet", "Matthias Scheffler"],
+    "year": 1995,
+    "venue": "Computer Physics Communications 88 (1995), 230–248",
+    "doi": "10.1016/0010-4655(94)00127-8",
+    "url": "https://nomad-laboratory.de/uploads/publications/th/Comp-Phys-Commun-88-230-1995.pdf"
+  },
+  "code": {
+    "url": "https://cpc.cs.qub.ac.uk/summaries/ADAE.html",
+    "commit": "CPC catalogue ADAE, program fhi93g0, Fortran 77; the paper says it was distributed as fhi93g0.tar.Z under the standard CPC non-profit-use license. The summary host does not resolve and no public archive URL was located, so the rerun may need to reimplement from the paper.",
+    "archive": "fhi93g0.tar.Z (4,288 Kbytes, as reported in the paper); archive hash unavailable because no public download endpoint was found.",
+    "note": "The article includes the test-run inputs, output and method description. The source program was not run or requested by scout. If the CPC archive remains inaccessible, rerun must label its basis reimplemented and preserve the original-attempt limitation."
+  },
+  "field": "physics (surface electronic structure and local density of states)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 6, test-run output, File on UNIT ISO, energy 8.80000 eV, k-parallel = (0,0), layer index ILT=1, sublayer 1: TOTAL = .69920D-01.",
+    "metric": "The k-resolved local density of states (sum over s, p, and d contributions) for the first reported layer in the Na/Al(111)-(sqrt(3) x sqrt(3)) R 30-degree test case at E=8.8 eV and the Gamma point.",
+    "values": [
+      {
+        "name": "total k-resolved LDOS, layer 1, E=8.8 eV, Gamma",
+        "paper": 0.069920,
+        "tol_abs": 0.00001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.00001,
+      "basis": "The paper prints the output to six decimal places, whose rounding half-unit is 5e-7. The fixed 1e-5 absolute tolerance allows modest numerical differences in a faithful implementation while remaining about 0.015% of the reported value; it is set before any run and must not be loosened afterward."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes for the single-energy, single-k-point test case; the paper reports 20 seconds on an IBM RISC System/6000 model 350 in 1995.",
+    "data_size": "No external dataset; the paper includes the test-case input and potential parameters. The listed source archive size is 4,288 Kbytes.",
+    "data_licence": "No separate data. The CPC program is described as available under a standard non-profit-use license; if the source cannot be retrieved from an authorized public endpoint, rerun may reimplement from the paper."
+  },
+  "why": "The paper gives both a detailed layer-KKR method and a complete named test case with a printed LDOS result; producing the reported value requires computing the surface Green function and is feasible at the paper's one-energy, one-k-point scale.",
+  "registered": "2026-12-01T22:15:00Z"
+}

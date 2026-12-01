@@ -1,0 +1,3 @@
+847.zip: OK
+GNU Octave, version 10.3.0
+VALUE estRelError (spdemo.m, shipped spexamples_v2.1.pdf) 0.00898587131271844

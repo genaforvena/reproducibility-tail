@@ -1,0 +1,69 @@
+{
+  "paper": {
+    "short": "klimke2005-spinterp-847",
+    "title": "Algorithm 847: spinterp — Piecewise Multilinear Hierarchical Sparse Grid Interpolation in MATLAB",
+    "year": 2005,
+    "doi": "10.1145/1114268.1114275",
+    "note": "The ACM article body was not read; the authors’ shipped reference PDF is the oracle."
+  },
+  "field": "numerics (sparse-grid interpolation)",
+  "field_class": "numerics",
+  "stack": "MATLAB/Octave (authors’ MATLAB source, run with Octave 10.3.0)",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "In the authors' shipped Doc/spexamples_v2.1.pdf, section 'spdemo.m' (page 2), the transcript of '>> spdemo' prints 'estRelError: 0.0090' in the displayed sparse-grid struct, after 'maxLevel: 8' and before 'fevalRange: [0.0049 0.9975]'.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/klimke2005-spinterp-847/evidence/reference.pdf",
+      "sha256": "c1bec62a9f8728e9bac6f9de2d77c21f5d026b3e177a881a879b75095383c13a",
+      "archive": "https://www.netlib.org/toms/847.zip sha256 406d855ee0542b6a31feb13d3768ebfa315ce0b0dbb79d03ebde03dbc3ace3ea"
+    },
+    "values": [
+      {
+        "name": "estRelError (spdemo.m, shipped spexamples_v2.1.pdf)",
+        "paper": 0.009,
+        "tol_abs": 5e-05,
+        "ours": 0.00898587131271844
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched Netlib TOMS 847.zip inside sandbox (1037861 bytes; SHA256 406d855ee0542b6a31feb13d3768ebfa315ce0b0dbb79d03ebde03dbc3ace3ea). Initial authors’ run could not start because Octave was absent; installed Octave 10.3.0 in scratch with micromamba and ran unchanged spdemo.m, which completed. Since spdemo is a function and keeps z local while plotting, the recipe reads z.estRelError through a small wrapper repeating the shipped spdemo.m lines 16–26 exactly: inline function, d=2, spset Vectorized=on, and spvals on [0 2]x[-1 1]. No archive source was changed. The value 0.00898587131271844 differs from the registered 0.0090 by 0.00001412868728156, within 0.00005.",
+  "queue_commit": "3e79b25a8f2f5051685214ae587a2344f995934f",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The first sandbox attempt failed before execution because octave was not installed. Following G1, Octave 10.3.0 was installed in the sandbox; the unchanged MATLAB spdemo.m then ran to completion under Octave. The recipe uses a wrapper to expose the value held in spdemo’s local z variable.",
+    "log": "reports/klimke2005-spinterp-847/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "Clean replay from an empty scratch directory independently fetched and verified the archive, rebuilt Octave 10.3.0, reran the wrapper and agreed with the recorded value."
+  },
+  "recipe": "reports/klimke2005-spinterp-847/recipe.sh",
+  "evidence": [
+    "reports/klimke2005-spinterp-847/evidence/reference.pdf",
+    "reports/klimke2005-spinterp-847/evidence/original-attempt.txt",
+    "reports/klimke2005-spinterp-847/evidence/recipe-run.txt",
+    "reports/klimke2005-spinterp-847/evidence/replay-2026-12-01T072207Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T07:22:07Z",
+      "kind": "clean",
+      "values": {
+        "estRelError (spdemo.m, shipped spexamples_v2.1.pdf)": 0.00898587131271844
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/klimke2005-spinterp-847/evidence/replay-2026-12-01T072207Z.log",
+      "seconds": 106
+    }
+  ]
+}

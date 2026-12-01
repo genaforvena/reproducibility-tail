@@ -1,0 +1,10 @@
+Initial sandbox attempt (before installing any toolchain):
+  tools/sandbox.sh klimke2005-spinterp-847 -- bash -lc 'octave --quiet --eval "run(\"/work/847/Matlab/Sp/Drivers/spdemo.m\")"'
+Output:
+  bash: line 1: octave: command not found
+
+After the sandbox --fetch step installed Octave 10.3.0, the original source was
+unpacked from the hash-checked archive and run unchanged:
+  micromamba run -p /work/octave octave --quiet --eval 'addpath(genpath("/work/archive/847/Matlab/Sp")); run("/work/archive/847/Matlab/Sp/Drivers/spdemo.m")'
+It exited 0 and displayed `estRelError = 8.9859e-03` (the run also emitted
+expected Octave compatibility warnings for legacy MATLAB constructs).

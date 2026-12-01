@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Algorithm 664: Gauss algorithm to solve systems with large banded matrices",
+    "authors": [
+      "Geza Schrauf"
+    ],
+    "year": 1988,
+    "venue": "ACM Transactions on Mathematical Software 14(3), 1988, p.257",
+    "doi": null,
+    "url": "https://netlib.org/toms/664.gz"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/664.gz",
+    "commit": "Netlib TOMS archive 664.gz",
+    "archive": "Fetched 2026-12-01; Fortran source, test driver and appended sample output inspected as text only; no code run.",
+    "archive_sha256": "0c56194025ccab0cae2fb334d3ad6513f69f1b81b61088d7d28c8f86b6ee427c",
+    "note": "Contains GBSOL and support routines, a deterministic six-test driver, and the sample output appended after the source."
+  },
+  "field": "numerics (linear algebra; banded systems)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: the archived test driver constructs fixed band-matrix cases and fixed right-hand sides.",
+    "location": "Appended sample output in archive 664, third test ('VALUE OF NA IS TOO SMALL'), corresponding to the driver's third GBSOL call. For M=21, NA=7, N=1000, the solver reports JERR=1 and the output explains that NA is below (M+1)/2+2=13. This checks the solver's computed error status on its archived invalid-storage test; no numerical output is copied from an input.",
+    "reference": {
+      "file": "664 (appended sample output block, test 3)",
+      "sha256": "9df19e8b549e02f0b996bf9b922055c5197eaf647979c32042a47c68d6d21699",
+      "archive": "https://netlib.org/toms/664.gz, SHA256 0c56194025ccab0cae2fb334d3ad6513f69f1b81b61088d7d28c8f86b6ee427c"
+    },
+    "paper_value": 1,
+    "metric": "GBSOL error status JERR for the bundled test driver's third case with deliberately undersized band storage.",
+    "values": [
+      {
+        "name": "GBSOL JERR, test 3",
+        "paper": 1,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "Fixed before any run at 2026-12-01T10:32:16Z. JERR is an integer status; half a unit accepts only the registered value 1. The claim tests the archived solver's required error-handling behavior, so the known input condition is the specification rather than a closed-form numerical answer."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute for the archived six tests on a CPU; the largest system has 1,000 equations and 21 bands.",
+    "data_size": "Netlib archive is 1,263,360 compressed bytes; no external data.",
+    "data_licence": "Public Netlib TOMS archive; no separate code licence is stated in the archive."
+  },
+  "why": "The public archive includes the original Fortran solver, its fixed test driver and a shipped sample output containing the computed error status for the undersized-storage case.",
+  "registered": "2026-12-01T10:32:16Z"
+}

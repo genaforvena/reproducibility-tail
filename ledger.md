@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-145 papers attempted.
+146 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 36 |
-| B | authors' code with build fixes | 85 |
+| B | authors' code with build fixes | 86 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 0 |
 | X | not reproduced, cause diagnosed | 3 |
 | - | blocked or not yet run | 20 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 131, other 5, statistics 6
-By stack: C/C++ 21, Fortran 108, Java 1, MATLAB/Octave 9, R 5, other 1
-By decade: 0 1, 1960 6, 1970 19, 1980 11, 1990 46, 2000 39, 2010 23
+By field: astronomy 1, biology 1, ecology 1, numerics 132, other 5, statistics 6
+By stack: C/C++ 21, Fortran 108, Java 1, MATLAB/Octave 9, Python 1, R 5, other 1
+By decade: 0 1, 1960 6, 1970 19, 1980 11, 1990 46, 2000 39, 2010 24
 
-Data as of 2026-12-01T09:41:00Z (the newest replay or funnel entry).
+Data as of 2026-12-01T09:51:08Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-145 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+146 papers have been attempted in total. 6 of them were chosen before frames existed (fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **642 candidates considered from 4 of 4 frames: 143 attempted (22%), 0 unreachable, 499 rejected.**
 
@@ -75,7 +75,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 |---|---|---|---|---|
 | none yet | | | | |
 
-Authors' original artifact, among all attempted papers: failed 95 (did not run), not-possible 3 (no code exists to run), partial 8 (ran only through a workaround or for part of the claim), succeeded 39 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 95 (did not run), not-possible 3 (no code exists to run), partial 9 (ran only through a workaround or for part of the claim), succeeded 39 (ran as documented).
 
 ## Results
 
@@ -107,6 +107,7 @@ Authors' original artifact, among all attempted papers: failed 95 (did not run),
 | [atkinson1998-laplace-788](reports/atkinson1998-laplace-788/result.md) | numerics · ? · Fortran | U(0.1112, 1.3695) from NEUMAN on data1 (boundary function 3, curve 1, EPS 1e-7, NTHETA 5, NR 10), as printed in the shipped RES1 (D format, 11 decimals). Registered tolerance abs 5e-12 (half unit of the printed 11th decimal). (neuman_u_0p1112_1p3695) [shipped reference output] | -0.776557 ± 5e-12 | -0.776557 | 5.861e-08 | 1172200% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [bach1969-crf-365](reports/bach1969-crf-365/result.md) | numerics · 1969 · Fortran | The real component of TEST01's final estimate ZE for F(z)=z+1, starting at (2.0,0.5) with hs=0.25, hm=1e-4 and dm=1e-5, as printed in the shipped res. The exact root is not the claim. (TEST01 real component of final estimate ZE) [shipped reference output] | -0.999964 ± 1e-06 | -0.999964 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [bai1997-srrit-776](reports/bai1997-srrit-776/result.md) | numerics · 1997 · Fortran | WR, first converged real eigenvalue, of the BWM problem (test matrix size 200, after 2000 SRRIT iterations) printed by the authors' double-precision driver, registered as -1235.506919564 (tol_abs 1e-6). Revised by scout in 9e8879b from the earlier RWK 496 location, which prints 1.0 first; the value is in the BWM block. (WR, first converged eigenvalue, BWM 200x200 (double precision)) [shipped reference output] | -1235.51 ± 1e-06 | -1235.51 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [belson2014-modred-945](reports/belson2014-modred-945/result.md) | numerics · 2014 · Python | The second SISO Markov parameter computed by the authors' OKID implementation from the fixed archived SISO input and output series. (SISO second OKID Markov parameter) [shipped reference output] | 0.660148 ± 0.001 | 0.660148 | 2.67564e-14 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [benner2000-hamiltonian-square-reduced-800](reports/benner2000-hamiltonian-square-reduced-800/result.md) | numerics · 2000 · Fortran | First eigenvalue real part printed as 11.5734 in the authors' shipped Fortran77/Dp/Drivers/res1 by driver1.f on the fixed 3x3 Hamiltonian in data1 after DHABL, DHASRD and DHAEVS; absolute tolerance 5e-5 (first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)) [shipped reference output] | 11.5734 ± 5e-05 | 11.5734 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [benner2006-hapack-854](reports/benner2006-hapack-854/result.md) | numerics · 2006 · Fortran | WR(1), the real part of the first stable eigenvalue of the DHAESU example (tdhaesu.f reading dhaesu.dat, N=5), as the shipped reference output dhaesu.res prints it in 'The stable eigenvalues', row i=1: -3.1941 (4 decimals). (WR(1), DHAESU example first stable eigenvalue) [shipped reference output] | -3.1941 ± 0.0001 | -3.1941 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [benner2016-shheig-961](reports/benner2016-shheig-961/result.md) | numerics · 2016 · Fortran | The ALPHAR, ALPHAI and BETA vectors printed by the shipped DGHFDF example driver (TDGHFDF.f, input examples/DGHFDF.dat: real 8 by 8 skew-Hamiltonian/Hamiltonian pencil) agree elementwise with the shipped reference output examples/DGHFDF.res within absolute tolerance 1e-3 (registered before any run; the claim is the code's own reference output, not a value from the paper). Z, Q and U are not part of the claim. (ALPHAR_1) [shipped reference output] | 0.7353 ± 0.001 | 0.7353 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |

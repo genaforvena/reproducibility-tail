@@ -1,0 +1,252 @@
+running install
+running build
+running build_py
+creating build
+creating build/lib
+creating build/lib/modred
+copying __init__.py -> build/lib/modred
+creating build/lib/modred/src
+copying src/util.py -> build/lib/modred/src
+copying src/pod.py -> build/lib/modred/src
+copying src/parallel.py -> build/lib/modred/src
+copying src/dmd.py -> build/lib/modred/src
+copying src/__init__.py -> build/lib/modred/src
+copying src/reductions.py -> build/lib/modred/src
+copying src/bpod.py -> build/lib/modred/src
+copying src/vectors.py -> build/lib/modred/src
+copying src/okid.py -> build/lib/modred/src
+copying src/era.py -> build/lib/modred/src
+copying src/ltigalerkinproj.py -> build/lib/modred/src
+copying src/vectorspace.py -> build/lib/modred/src
+creating build/lib/modred/examples
+copying examples/tutorial_ex5.py -> build/lib/modred/examples
+copying examples/tutorial_ex4.py -> build/lib/modred/examples
+copying examples/__init__.py -> build/lib/modred/examples
+copying examples/rom_ex1.py -> build/lib/modred/examples
+copying examples/runall.py -> build/lib/modred/examples
+copying examples/hermite.py -> build/lib/modred/examples
+copying examples/tutorial_ex3.py -> build/lib/modred/examples
+copying examples/main_CGL.py -> build/lib/modred/examples
+copying examples/tutorial_ex6.py -> build/lib/modred/examples
+copying examples/tutorial_ex1.py -> build/lib/modred/examples
+copying examples/custom_vector.py -> build/lib/modred/examples
+copying examples/tutorial_ex2.py -> build/lib/modred/examples
+copying examples/rom_ex2.py -> build/lib/modred/examples
+creating build/lib/modred/tests
+copying tests/helper.py -> build/lib/modred/tests
+copying tests/load_prof_parallel.py -> build/lib/modred/tests
+copying tests/testpod.py -> build/lib/modred/tests
+copying tests/__init__.py -> build/lib/modred/tests
+copying tests/alltests.py -> build/lib/modred/tests
+copying tests/testexamples.py -> build/lib/modred/tests
+copying tests/testparallel.py -> build/lib/modred/tests
+copying tests/testvectors.py -> build/lib/modred/tests
+copying tests/testdmd.py -> build/lib/modred/tests
+copying tests/testutil.py -> build/lib/modred/tests
+copying tests/testbpod.py -> build/lib/modred/tests
+copying tests/benchmark.py -> build/lib/modred/tests
+copying tests/scaling.py -> build/lib/modred/tests
+copying tests/testvectorspace.py -> build/lib/modred/tests
+copying tests/testltigalerkinproj.py -> build/lib/modred/tests
+copying tests/testokid.py -> build/lib/modred/tests
+copying tests/testera.py -> build/lib/modred/tests
+creating build/lib/modred/tests/files_okid
+creating build/lib/modred/tests/files_okid/SISO
+copying tests/files_okid/SISO/outputs.txt -> build/lib/modred/tests/files_okid/SISO
+copying tests/files_okid/SISO/Markovs_true_output1.txt -> build/lib/modred/tests/files_okid/SISO
+copying tests/files_okid/SISO/inputs.txt -> build/lib/modred/tests/files_okid/SISO
+copying tests/files_okid/SISO/Markovs_Matlab_output1.txt -> build/lib/modred/tests/files_okid/SISO
+creating build/lib/modred/tests/files_okid/SIMO
+copying tests/files_okid/SIMO/Markovs_true_output2.txt -> build/lib/modred/tests/files_okid/SIMO
+copying tests/files_okid/SIMO/outputs.txt -> build/lib/modred/tests/files_okid/SIMO
+copying tests/files_okid/SIMO/Markovs_true_output1.txt -> build/lib/modred/tests/files_okid/SIMO
+copying tests/files_okid/SIMO/inputs.txt -> build/lib/modred/tests/files_okid/SIMO
+copying tests/files_okid/SIMO/Markovs_true_output3.txt -> build/lib/modred/tests/files_okid/SIMO
+copying tests/files_okid/SIMO/Markovs_Matlab_output1.txt -> build/lib/modred/tests/files_okid/SIMO
+copying tests/files_okid/SIMO/Markovs_Matlab_output3.txt -> build/lib/modred/tests/files_okid/SIMO
+copying tests/files_okid/SIMO/Markovs_Matlab_output2.txt -> build/lib/modred/tests/files_okid/SIMO
+creating build/lib/modred/tests/files_okid/MISO
+copying tests/files_okid/MISO/outputs.txt -> build/lib/modred/tests/files_okid/MISO
+copying tests/files_okid/MISO/Markovs_true_output1.txt -> build/lib/modred/tests/files_okid/MISO
+copying tests/files_okid/MISO/inputs.txt -> build/lib/modred/tests/files_okid/MISO
+copying tests/files_okid/MISO/Markovs_Matlab_output1.txt -> build/lib/modred/tests/files_okid/MISO
+creating build/lib/modred/tests/files_okid/MIMO
+copying tests/files_okid/MIMO/Markovs_true_output2.txt -> build/lib/modred/tests/files_okid/MIMO
+copying tests/files_okid/MIMO/outputs.txt -> build/lib/modred/tests/files_okid/MIMO
+copying tests/files_okid/MIMO/Markovs_true_output1.txt -> build/lib/modred/tests/files_okid/MIMO
+copying tests/files_okid/MIMO/inputs.txt -> build/lib/modred/tests/files_okid/MIMO
+copying tests/files_okid/MIMO/Markovs_true_output3.txt -> build/lib/modred/tests/files_okid/MIMO
+copying tests/files_okid/MIMO/Markovs_Matlab_output1.txt -> build/lib/modred/tests/files_okid/MIMO
+copying tests/files_okid/MIMO/Markovs_Matlab_output3.txt -> build/lib/modred/tests/files_okid/MIMO
+copying tests/files_okid/MIMO/Markovs_Matlab_output2.txt -> build/lib/modred/tests/files_okid/MIMO
+running install_lib
+creating /work/env/lib/python2.7/site-packages/modred
+creating /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/tutorial_ex5.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/tutorial_ex4.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/__init__.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/rom_ex1.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/runall.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/hermite.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/tutorial_ex3.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/main_CGL.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/tutorial_ex6.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/tutorial_ex1.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/custom_vector.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/tutorial_ex2.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/examples/rom_ex2.py -> /work/env/lib/python2.7/site-packages/modred/examples
+copying build/lib/modred/__init__.py -> /work/env/lib/python2.7/site-packages/modred
+creating /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/helper.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/load_prof_parallel.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testpod.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/__init__.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/alltests.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testexamples.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testparallel.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testvectors.py -> /work/env/lib/python2.7/site-packages/modred/tests
+creating /work/env/lib/python2.7/site-packages/modred/tests/files_okid
+creating /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+copying build/lib/modred/tests/files_okid/SIMO/Markovs_true_output2.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+copying build/lib/modred/tests/files_okid/SIMO/outputs.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+copying build/lib/modred/tests/files_okid/SIMO/Markovs_true_output1.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+copying build/lib/modred/tests/files_okid/SIMO/inputs.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+copying build/lib/modred/tests/files_okid/SIMO/Markovs_true_output3.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+copying build/lib/modred/tests/files_okid/SIMO/Markovs_Matlab_output1.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+copying build/lib/modred/tests/files_okid/SIMO/Markovs_Matlab_output3.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+copying build/lib/modred/tests/files_okid/SIMO/Markovs_Matlab_output2.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SIMO
+creating /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MISO
+copying build/lib/modred/tests/files_okid/MISO/outputs.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MISO
+copying build/lib/modred/tests/files_okid/MISO/Markovs_true_output1.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MISO
+copying build/lib/modred/tests/files_okid/MISO/inputs.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MISO
+copying build/lib/modred/tests/files_okid/MISO/Markovs_Matlab_output1.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MISO
+creating /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SISO
+copying build/lib/modred/tests/files_okid/SISO/outputs.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SISO
+copying build/lib/modred/tests/files_okid/SISO/Markovs_true_output1.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SISO
+copying build/lib/modred/tests/files_okid/SISO/inputs.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SISO
+copying build/lib/modred/tests/files_okid/SISO/Markovs_Matlab_output1.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/SISO
+creating /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/files_okid/MIMO/Markovs_true_output2.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/files_okid/MIMO/outputs.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/files_okid/MIMO/Markovs_true_output1.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/files_okid/MIMO/inputs.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/files_okid/MIMO/Markovs_true_output3.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/files_okid/MIMO/Markovs_Matlab_output1.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/files_okid/MIMO/Markovs_Matlab_output3.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/files_okid/MIMO/Markovs_Matlab_output2.txt -> /work/env/lib/python2.7/site-packages/modred/tests/files_okid/MIMO
+copying build/lib/modred/tests/testdmd.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testutil.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testbpod.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/benchmark.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/scaling.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testvectorspace.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testltigalerkinproj.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testokid.py -> /work/env/lib/python2.7/site-packages/modred/tests
+copying build/lib/modred/tests/testera.py -> /work/env/lib/python2.7/site-packages/modred/tests
+creating /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/util.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/pod.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/parallel.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/dmd.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/__init__.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/reductions.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/bpod.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/vectors.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/okid.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/era.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/ltigalerkinproj.py -> /work/env/lib/python2.7/site-packages/modred/src
+copying build/lib/modred/src/vectorspace.py -> /work/env/lib/python2.7/site-packages/modred/src
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/tutorial_ex5.py to tutorial_ex5.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/tutorial_ex4.py to tutorial_ex4.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/__init__.py to __init__.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/rom_ex1.py to rom_ex1.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/runall.py to runall.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/hermite.py to hermite.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/tutorial_ex3.py to tutorial_ex3.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/main_CGL.py to main_CGL.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/tutorial_ex6.py to tutorial_ex6.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/tutorial_ex1.py to tutorial_ex1.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/custom_vector.py to custom_vector.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/tutorial_ex2.py to tutorial_ex2.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/examples/rom_ex2.py to rom_ex2.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/__init__.py to __init__.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/helper.py to helper.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/load_prof_parallel.py to load_prof_parallel.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testpod.py to testpod.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/__init__.py to __init__.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/alltests.py to alltests.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testexamples.py to testexamples.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testparallel.py to testparallel.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testvectors.py to testvectors.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testdmd.py to testdmd.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testutil.py to testutil.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testbpod.py to testbpod.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/benchmark.py to benchmark.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/scaling.py to scaling.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testvectorspace.py to testvectorspace.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testltigalerkinproj.py to testltigalerkinproj.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testokid.py to testokid.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/tests/testera.py to testera.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/util.py to util.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/pod.py to pod.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/parallel.py to parallel.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/dmd.py to dmd.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/__init__.py to __init__.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/reductions.py to reductions.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/bpod.py to bpod.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/vectors.py to vectors.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/okid.py to okid.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/era.py to era.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/ltigalerkinproj.py to ltigalerkinproj.pyc
+byte-compiling /work/env/lib/python2.7/site-packages/modred/src/vectorspace.py to vectorspace.pyc
+running install_egg_info
+Writing /work/env/lib/python2.7/site-packages/modred-1.0.0-py2.7.egg-info
+E....ss.......EEE.....................................
+======================================================================
+ERROR: test_compute_modes (testpod.TestPODArraysFunctions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/work/env/lib/python2.7/site-packages/modred/tests/testpod.py", line 35, in test_compute_modes
+    weights_full = N.triu(weights_full) + N.triu(weights_full, 1).H
+AttributeError: 'numpy.ndarray' object has no attribute 'H'
+
+======================================================================
+ERROR: test_all (testdmd.TestDMDArraysFunctions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/work/env/lib/python2.7/site-packages/modred/tests/testdmd.py", line 54, in test_all
+    weights_full = N.triu(weights_full) + N.triu(weights_full, 1).H
+AttributeError: 'numpy.ndarray' object has no attribute 'H'
+
+======================================================================
+ERROR: test_compute_decomp (testdmd.TestDMDHandles)
+Test DMD decomposition (ritz values, build coefficients, mode
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/work/env/lib/python2.7/site-packages/modred/tests/testdmd.py", line 324, in test_compute_decomp
+    vec_array[:, 1:], util.InnerProductBlock(N.vdot))
+  File "/work/env/lib/python2.7/site-packages/modred/tests/testdmd.py", line 246, in _helper_compute_DMD_from_data
+    U_list, adv_vecs).dot(W).dot(N.diag(Sigma**-0.5)))
+  File "/work/env/lib/python2.7/site-packages/modred/tests/../src/util.py", line 112, in __call__
+    dtype=type(self.inner_product(vecs1[0],vecs2[0])))
+ValueError: vectors have different lengths
+
+======================================================================
+ERROR: test_compute_modes (testdmd.TestDMDHandles)
+Test building of modes.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/work/env/lib/python2.7/site-packages/modred/tests/testdmd.py", line 365, in test_compute_modes
+    vec_array[:, 1:], util.InnerProductBlock(N.vdot))
+  File "/work/env/lib/python2.7/site-packages/modred/tests/testdmd.py", line 246, in _helper_compute_DMD_from_data
+    U_list, adv_vecs).dot(W).dot(N.diag(Sigma**-0.5)))
+  File "/work/env/lib/python2.7/site-packages/modred/tests/../src/util.py", line 112, in __call__
+    dtype=type(self.inner_product(vecs1[0],vecs2[0])))
+ValueError: vectors have different lengths
+
+----------------------------------------------------------------------
+Ran 54 tests in 8.831s
+
+FAILED (errors=4, skipped=2)
+Warning: without mpi4py module, only serial behavior is tested
+install_exit=0 test_exit=0

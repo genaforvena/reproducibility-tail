@@ -1,0 +1,78 @@
+{
+  "paper": {
+    "short": "belson2014-modred-945",
+    "title": "modred: A Parallelized Model Reduction Library",
+    "year": 2014,
+    "doi": null
+  },
+  "field": "numerics (model reduction and system identification)",
+  "field_class": "numerics",
+  "stack": "Python 2.7 authors' modred package",
+  "stack_class": "Python",
+  "claim": {
+    "text": "The second SISO Markov parameter computed by the authors' OKID implementation from the fixed archived SISO input and output series.",
+    "source": "artifact-reference",
+    "location": "Archive tests/files_okid/SISO/Markovs_Matlab_output1.txt, line 2; tests/testokid.py test_OKID computes and compares the full SISO array.",
+    "reference": {
+      "file": "reports/belson2014-modred-945/evidence/shipped-reference.txt",
+      "sha256": "e9071103b9ccdb60b2799d5dc61b42e7ce45c319c6bcb74789445052e3bbfe2a",
+      "archive": "https://netlib.org/toms/945.zip, SHA256 185c04612a422935cce71c17d4ca063ab3f1a1401f02f80eec8c511069027e88"
+    },
+    "values": [
+      {
+        "name": "SISO second OKID Markov parameter",
+        "paper": 0.6601476490963686,
+        "tol_abs": 0.001,
+        "ours": 0.6601476490963953
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The archive was installed and run in the sandbox with Python 2.7.18 and NumPy 1.16.6. The authors' documented full test command ran 54 tests but reported four errors in unrelated POD/DMD cases and skipped two MPI-only cases. The registered OKID test passed alone. Repeated evaluation through the unchanged authors' OKID routine returned 0.6601476490963953.",
+  "queue_commit": "0aad6d762e72d52adaa85f42b2578e32ba16db43",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The authors' README install and full test command ran after Python 2.7.18 and NumPy 1.16.6 were installed in sandbox scratch. The full suite completed 54 tests but reported four errors in unrelated POD/DMD tests and skipped two distributed tests; the claim-specific OKID test later passed in isolation.",
+    "log": "reports/belson2014-modred-945/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The isolated authors' test_OKID assertion passed against the shipped MATLAB SISO Markov array; the unchanged OKID routine's second SISO parameter was 0.6601476490963953, within 2.7e-14 of the registered reference value."
+  },
+  "recipe": "reports/belson2014-modred-945/recipe.sh",
+  "evidence": [
+    "reports/belson2014-modred-945/evidence/archive-check.txt",
+    "reports/belson2014-modred-945/evidence/micromamba-check.txt",
+    "reports/belson2014-modred-945/evidence/environment-explicit.txt",
+    "reports/belson2014-modred-945/evidence/environment-install.txt",
+    "reports/belson2014-modred-945/evidence/micromamba-version.txt",
+    "reports/belson2014-modred-945/evidence/toolchain-version.txt",
+    "reports/belson2014-modred-945/evidence/condaforge-resolution.txt",
+    "reports/belson2014-modred-945/evidence/original-attempt.txt",
+    "reports/belson2014-modred-945/evidence/okid-only.log",
+    "reports/belson2014-modred-945/evidence/value.log",
+    "reports/belson2014-modred-945/evidence/shipped-reference.txt",
+    "reports/belson2014-modred-945/evidence/value-pass-1.log",
+    "reports/belson2014-modred-945/evidence/value-pass-2.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-01T09:51:08Z",
+      "kind": "clean",
+      "values": {
+        "SISO second OKID Markov parameter": 0.6601476490963953
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/belson2014-modred-945/evidence/replay-2026-12-01T095108Z.log",
+      "seconds": 53
+    }
+  ]
+}

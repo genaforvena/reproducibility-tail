@@ -28,11 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 166 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**718 candidates considered from 4 of 4 frames: 160 attempted (22%), 27 unreachable, 531 rejected.**
+**719 candidates considered from 4 of 4 frames: 160 attempted (22%), 28 unreachable, 531 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 80 | 67 | 84% | 5 | 27 | 35 |
+| cpc-library | 2767 | 80 | 68 | 85% | 5 | 28 | 35 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
@@ -51,7 +51,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | restricted-data | 0 |
 | gpu | 1 |
 | other | 23 |
-| unreachable-code | 27 |
+| unreachable-code | 28 |
 | unreachable-data | 0 |
 
 Survivorship: each stack's count (and share) among all candidates considered, and among those attempted.
@@ -64,7 +64,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 55 (8%) | 9 (6%) |
 | Python | 3 (0%) | 1 (1%) |
 | R | 7 (1%) | 1 (1%) |
-| not-stated | 72 (10%) | 0 (0%) |
+| not-stated | 73 (10%) | 0 (0%) |
 | other | 21 (3%) | 1 (1%) |
 
 ### Unreachable
@@ -100,6 +100,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the identifier AECE. The publisher summary and apparent program URL do not resolve; exact Wayback captures are absent, and exact-ID searches did not identify paper metadata, source code, or a method description to rebuild. | publisher-supplement, wayback | 2026-12-01 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the identifier ACFE. The publisher summary and apparent program URL do not resolve; exact Wayback captures are absent, and exact-ID searches did not identify paper metadata, source code, or a method description to rebuild. | publisher-supplement, wayback | 2026-12-01 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the identifier ACPH. The publisher summary and apparent program URL do not resolve; exact Wayback captures are absent, and exact-ID searches did not identify paper metadata, source code, or a method description to rebuild. | publisher-supplement, wayback | 2026-12-01 |
+| None | None · not-stated | unreachable-code: The CPC frame item exposes only the identifier AADN. The publisher summary and apparent program URL do not resolve; exact Wayback captures are absent, and exact-ID searches did not identify paper metadata, source code, or a method description to rebuild. | publisher-supplement, wayback | 2026-12-01 |
 
 Authors' original artifact, among all attempted papers: failed 110 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
 

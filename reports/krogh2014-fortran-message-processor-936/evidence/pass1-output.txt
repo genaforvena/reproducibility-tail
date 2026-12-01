@@ -1,0 +1,157 @@
+Default line lengths have been changed from 128 to 75.  This change makes
+it easier to show some of the features of messy that would not be
+illustrated as nicely with the longer line lengths. Below is an example of
+a non-stopping error in the integration program diva.
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+tmessy reports error: Stop level=2 Print level=5 Error index=2
+At: TN=0., KSTEP=1, with H=2.328306436538696E-10, Error tolerances are too
+small.  (Estimated Error) / (Requested Error) for equation 1 is
+44408.92097466651.  Tolerance 1 for F(6) = 9.999999999999999E-21. 
+Replacing F(6) with 1.421085471189328E-14.
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+
+You might get the next line, using an i0 format, but there is no similar
+format for the following line of reals with 8 sig. digits.  The next output
+is for the same data when 4 digits after the decimal are requested.
+
+idat(1:6) is: i1=0 i2=0 i3=17 i4=-17 i5=8922 i6=-8922
+rdat(1:6) is: r1=0. r2=0. r3=17.123457 r4=-.17123457 r5=4.1234568E+6
+r6=3.1234568E-4
+rdat(1:6) is: r1=0. r2=0. r3=17.1235 r4=-0.1712 r5=4123456.7890 r6=.0003
+rdtat(1:6) is: r1=  0.0000 r2= -0.0000 r3= 17.1235, r4= -0.1712 r5=********
+r6=  0.0003
+
+To show how Fortran handles cases with (a possibly) negative 0, here are
+results for the same idat(2) and rdat(2) with a Fortran  print statement
+  0 -0.00
+ messy avoids printing the "-", Fortran may not.
+
+rdat as a vector with a starting index of -3:  0.0000000E+0 -0.0000000E+0
+-1:  1.7123457E+1 -1.7123457E-1  4.1234568E+6  3.1234568E-4
+
+Next we check the close calls on the rounding.  In order to protect against
+a close call giving a bad format we sometimes get more digits and/or a
+wider field that would be absolutely necessary.  We are asking for 4
+significant figures.  Imagine what you would want to see for the numbers:
+9.994, 9.9996, .99994999, .999999999999999, 9.99949999
+
+rdat(1:5) is:  r1=9.994 r2=10.000 r3=0.9999 r4=1.0000 r5= 9.999
+
+An idat as a vector:      0     0    17   -17  8922 -8922     7   123     5
+10:   -12    16   -26    13   267    48     9
+Then last rdat:  9.9940  9.9996  0.9999  1.0000  9.9995
+
+Integer vector as array:
+1:    0   17 8922    7    5   16   13   48
+Same with no offset:      0     0    17   -17  8922 -8922     7   123     5
+10:   -12    16   -26    13   267    48     9
+Same with offset:   0     0    17   -17  8922 -8922     7   123     5   -12
+20:    16   -26    13   267    48     9
+
+The last vectors could be printed like this as well:
+An idat as a vector:
+ 1:     0     0    17   -17  8922 -8922     7   123     5   -12    16   -26
+13:    13   267    48     9
+Then last rdat:
+1:  9.9940  9.9996  0.9999  1.0000  9.9995
+
+imat: Col  1 Col  2 Col  3 Col  4 Col  5 Col  6 Col  7 Col  8 Col  9 Col 10 
+Row 1    -29     30    -30     29    -27     25    -21     17    -13      8
+Row 2     16    -11      6     -1     -4     10    -15     19    -23     26
+Row 3     20    -24     27    -29     30    -30     29    -28     25    -22
+Row 4    -27     24    -21     17    -12      7     -2     -4      9    -14
+Row 5     -5     10    -15     20    -23     26    -28     30    -30     29
+      Col 11 Col 12 Col 13 Col 14 Col 15 
+Row 1     -2     -3      8    -13     18
+Row 2    -28     30    -30     30    -28
+Row 3     18    -13      8     -3     -2
+Row 4     18    -22     25    -28     29
+Row 5    -28     26    -22     18    -14
+
+This would be more compact with shorter column labels.  Thus:
+
+imat:  1C  2C  3C  4C  5C  6C  7C  8C  9C 10C 11C 12C 13C 14C 15C 
+Row 1 -29  30 -30  29 -27  25 -21  17 -13   8  -2  -3   8 -13  18
+Row 2  16 -11   6  -1  -4  10 -15  19 -23  26 -28  30 -30  30 -28
+Row 3  20 -24  27 -29  30 -30  29 -28  25 -22  18 -13   8  -3  -2
+Row 4 -27  24 -21  17 -12   7  -2  -4   9 -14  18 -22  25 -28  29
+Row 5  -5  10 -15  20 -23  26 -28  30 -30  29 -28  26 -22  18 -14
+
+How about just some of this data with fancier labels?
+
+imat:    Earth   Air  Fire Water 
+Hydrogen   -29    30   -30    29
+Copper      16   -11     6    -1
+Iron        20   -24    27   -29
+Gold       -27    24   -21    17
+Lead        -5    10   -15    20
+
+Just default real matrix printing (6 significant digits).
+rmat:   Col  1     Col  2     Col  3     Col  4     Col  5     Col  6   
+Row 1 -28.841925  29.844804 -29.915131  29.050708 -27.278546  24.654020
+Row 2  15.872481 -11.142123   6.063611  -0.795631  -4.497210   9.649528
+Row 3  20.106875 -23.712996  26.578164 -28.612851  29.753481 -29.964413
+Row 4 -26.937830  24.192017 -20.690283  16.542046 -11.876924   6.840687
+Row 5  -5.282269  10.399484 -15.191749  19.509322 -23.217293  26.199800
+        Col  7     Col  8     Col  9     Col 10     Col 11     Col 12   
+Row 1 -21.259136  17.199974 -12.603370   7.612951  -2.384653  -2.918157
+Row 2 -14.500330  18.898045 -22.705257  25.803005 -28.094494  29.508122
+Row 3  29.239055 -27.600072  25.098678 -21.813033  17.845803 -13.320949
+Row 4  -1.590702  -3.708988   8.892785 -13.798711  18.273472 -22.177248
+Row 5 -28.363649  29.641228 -29.992615  29.406832 -27.902182  25.525680
+        Col 13     Col 14     Col 15   
+Row 1   8.129785 -13.087384  17.636045
+Row 2 -29.999718  29.553922 -28.184663
+Row 3   8.379860  -3.176928  -2.125273
+Row 4  25.388058 -27.805574  29.354257
+Row 5 -22.351585  18.479077 -14.029158
+
+Same, but testing strange labels and indexes.
+rmat:
+        < -2>      < -1>      < +0>      < +1>      < +2>      < +3>   
+-3R: -28.841925  29.844804 -29.915131  29.050708 -27.278546  24.654020
+-2R:  15.872481 -11.142123   6.063611  -0.795631  -4.497210   9.649528
+-1R:  20.106875 -23.712996  26.578164 -28.612851  29.753481 -29.964413
++0R: -26.937830  24.192017 -20.690283  16.542046 -11.876924   6.840687
++1R:  -5.282269  10.399484 -15.191749  19.509322 -23.217293  26.199800
+        < +4>      < +5>      < +6>      < +7>      < +8>      < +9>   
+-3R: -21.259136  17.199974 -12.603370   7.612951  -2.384653  -2.918157
+-2R: -14.500330  18.898045 -22.705257  25.803005 -28.094494  29.508122
+-1R:  29.239055 -27.600072  25.098678 -21.813033  17.845803 -13.320949
++0R:  -1.590702  -3.708988   8.892785 -13.798711  18.273472 -22.177248
++1R: -28.363649  29.641228 -29.992615  29.406832 -27.902182  25.525680
+        <+10>      <+11>      <+12>   
+-3R:   8.129785 -13.087384  17.636045
+-2R: -29.999718  29.553922 -28.184663
+-1R:   8.379860  -3.176928  -2.125273
++0R:  25.388058 -27.805574  29.354257
++1R: -22.351585  18.479077 -14.029158
+
+Row 2 of rmat:  15.872481 -11.142123   6.063611  -0.795631  -4.497210
+ 6:   9.649528 -14.500330  18.898045 -22.705257  25.803005 -28.094494
+12:  29.508122 -29.999718  29.553922 -28.184663
+
+Using tabs to display public integers in messy_ty:
+fpprec=16     line_len=75   munit=6       eunit=6       maxerr=25002 
+lstop=3       lprint=3      errcnt=1      dblev=3
+
+Data entered by hand to show what output from the 'DIVA' integration
+program would look like.  Even though this output was designed for 128
+character lines, it can still be understandable with shorter lines.
+
+T=.06636  H=.02789, NS=13 NSE=0 E=0. ND=15 KQ= 6 7 7
+KSTEP=13 T=.0663568416 H=.0278940 LSC=2 EIMIN=.159 EAVE=.0271 KSC=1
+SIGMA(8) RQ=79.1000
+    I KQ LI    E      EI      EPS          F      
+    1  6  1ETA    
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+tmessy reports error: Stop level=8 Print level=8 Error index=0
+Error in inputs to messy.  The offending input text is near the end of:
+"FE9.1$FE10.2$FE13.5"
+Table Headings must end with a $H, text ends as above
+Previously there have been 1 error messages.  The most serious had a
+stop index of 2, a print index of 5, and an |error index| of 2
+$$$$ Fatal error -- Program stopped. $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$

@@ -1,0 +1,90 @@
+{
+  "paper": {
+    "short": "krogh2014-fortran-message-processor-936",
+    "title": "Algorithm 936: A Fortran Message Processor",
+    "year": 2014,
+    "doi": "10.1145/2532780.2532799"
+  },
+  "field": "numerics (Fortran message formatting)",
+  "field_class": "numerics",
+  "stack": "Fortran 90 (Netlib TOMS 936 archive)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The message processor formats the third real argument, fixed input 17.123456789_rk, as 17.123457 in the shipped tmessy.out reference.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/krogh2014-fortran-message-processor-936/evidence/reference-tmessy.out",
+      "sha256": "befec4e15f415e72e8250b221b44329282f85fbbab08468c3463dd164da9efad",
+      "archive": "https://netlib.org/toms/936.zip, SHA256 451050b09ec9c2039c58c9a33703c3457ecee3d8db4348abaa41311093001fb4"
+    },
+    "values": [
+      {
+        "name": "formatted r3",
+        "paper": 17.123457,
+        "tol_abs": 1e-06,
+        "ours": 17.123457
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' Doc/Makefile was tried first in the sandbox and failed because its tmessy.f90 prerequisite is not present in Doc. A direct compiler invocation with the authors' unchanged Fortran sources and default debug flags from the Makefile built tmessy under GNU Fortran 8.5.0. Two sandbox runs both printed the registered r3 value 17.123457. The full driver output is not byte-identical to tmessy.out: after the registered value it stops at a later table-format error, recorded in evidence/full-output-diff.txt. The reported verdict covers the single pre-registered value only.",
+  "queue_commit": "8005126bf46e3193a8023fb26e2f8a44fe494f81",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The archived Makefile did not build from its Doc directory. The source-preserving direct build ran the authors' example driver and produced the registered value, but later stopped at its table-format example; the full reference output therefore did not match.",
+    "log": "reports/krogh2014-fortran-message-processor-936/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The authors' fixed input produced 17.123457 in two independent process runs. The full driver output differs later at the table-format example; see evidence/full-output-diff.txt."
+  },
+  "recipe": "reports/krogh2014-fortran-message-processor-936/recipe.sh",
+  "evidence": [
+    "reports/krogh2014-fortran-message-processor-936/evidence/936.zip",
+    "reports/krogh2014-fortran-message-processor-936/evidence/reference-tmessy.out",
+    "reports/krogh2014-fortran-message-processor-936/evidence/original-attempt.txt",
+    "reports/krogh2014-fortran-message-processor-936/evidence/archive-sha256.txt",
+    "reports/krogh2014-fortran-message-processor-936/evidence/reference-sha256.txt",
+    "reports/krogh2014-fortran-message-processor-936/evidence/pass1-output.txt",
+    "reports/krogh2014-fortran-message-processor-936/evidence/pass2-output.txt",
+    "reports/krogh2014-fortran-message-processor-936/evidence/full-output-diff.txt",
+    "reports/krogh2014-fortran-message-processor-936/evidence/manifest.pre",
+    "reports/krogh2014-fortran-message-processor-936/evidence/manifest.mid",
+    "reports/krogh2014-fortran-message-processor-936/evidence/manifest.post",
+    "reports/krogh2014-fortran-message-processor-936/evidence/micromamba-version.txt",
+    "reports/krogh2014-fortran-message-processor-936/evidence/toolchain-version.txt",
+    "reports/krogh2014-fortran-message-processor-936/evidence/conda-list.json",
+    "reports/krogh2014-fortran-message-processor-936/evidence/recipe-run.log"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "451050b09ec9c2039c58c9a33703c3457ecee3d8db4348abaa41311093001fb4",
+    "compared": 7,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "tools/sandbox.sh \"$ID\" -- bash -lc 'set -euo pipefail; cd /work/tree/936/Fortran90/Drivers; /work/bin/micromamba run -p /work/env x86_64-conda-linux-gnu-gfortran -ggdb -fcheck=bounds -finit-real=NAN -fopenmp -Wall -Wextra -Wno-compare-reals -o tmessy ../Src/precision_m.f90 ../Src/messy_m.f90 sample_m.f90 tmessy.f90'"
+    ],
+    "manifests": {
+      "pre": "reports/krogh2014-fortran-message-processor-936/evidence/manifest.pre",
+      "mid": "reports/krogh2014-fortran-message-processor-936/evidence/manifest.mid",
+      "post": "reports/krogh2014-fortran-message-processor-936/evidence/manifest.post"
+    }
+  }
+}

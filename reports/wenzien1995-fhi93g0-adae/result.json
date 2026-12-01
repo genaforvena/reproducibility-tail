@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "short": "wenzien1995-fhi93g0-adae",
+    "title": "Green function for crystal surfaces I",
+    "year": 1995,
+    "doi": "10.1016/0010-4655(94)00127-8"
+  },
+  "field": "physics (surface electronic structure and local density of states)",
+  "stack": "Fortran 77 (CPC program fhi93g0)",
+  "field_class": "physics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 6 test-run output, File on UNIT ISO: total k-resolved local density of states for layer index 1, sublayer 1, E=8.8 eV and Gamma point",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "total k-resolved LDOS, layer 1, E=8.8 eV, Gamma",
+        "paper": 0.069920,
+        "tol_abs": 0.00001,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The original CPC source fetch failed because cpc.cs.qub.ac.uk did not resolve. No numerical run or partial implementation was made. A full layer-KKR surface Green-function implementation and independent check exceed the fixed one-wake implementation allowance; see result.md.",
+  "queue_commit": "a7994988170dc40177a55d72c0c3576c1c85d83e",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "the registered CPC source host could not be resolved during the sandboxed fetch; curl exited 6 with HTTP 000 and no archive bytes",
+    "log": "reports/wenzien1995-fhi93g0-adae/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/wenzien1995-fhi93g0-adae/recipe.sh",
+  "evidence": [
+    "reports/wenzien1995-fhi93g0-adae/result.md",
+    "reports/wenzien1995-fhi93g0-adae/evidence/original-attempt.txt",
+    "reports/wenzien1995-fhi93g0-adae/evidence/paper.pdf",
+    "reports/wenzien1995-fhi93g0-adae/evidence/recipe-run.log"
+  ],
+  "replayed": []
+}

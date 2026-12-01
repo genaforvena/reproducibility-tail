@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-165 papers attempted.
+166 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 1 |
 | X | not reproduced, cause diagnosed | 4 |
-| - | blocked or not yet run | 26 |
+| - | blocked or not yet run | 27 |
 
-By field: astronomy 1, biology 1, ecology 1, numerics 147, other 5, physics 4, statistics 6
-By stack: C/C++ 23, Fortran 124, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
-By decade: 0 1, 1960 7, 1970 21, 1980 14, 1990 53, 2000 42, 2010 27
+By field: astronomy 1, biology 1, ecology 1, numerics 147, other 5, physics 5, statistics 6
+By stack: C/C++ 23, Fortran 125, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
+By decade: 0 1, 1960 7, 1970 21, 1980 14, 1990 54, 2000 42, 2010 27
 
 Data as of 2026-12-01T22:15:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-01T22:15:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-165 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+166 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **707 candidates considered from 4 of 4 frames: 160 attempted (23%), 18 unreachable, 529 rejected.**
 
@@ -92,7 +92,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the identifier ADZC. Its publisher summary host no longer resolves, exact Wayback and Software Heritage searches found no summary or program archive, and exact-ID searches did not identify paper metadata or source code, leaving no method description to rebuild. | publisher-supplement, wayback, software-heritage, zenodo | 2026-12-01 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the identifier AEPK. The publisher summary host no longer resolves; exact Wayback and Software Heritage lookups found no summary or program archive, and exact web, Zenodo, and Crossref checks did not identify a paper or source code. The method therefore cannot be identified or rebuilt from available sources. | publisher-supplement, wayback, software-heritage, zenodo | 2026-12-01 |
 
-Authors' original artifact, among all attempted papers: failed 109 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 110 (did not run), not-possible 3 (no code exists to run), partial 12 (ran only through a workaround or for part of the claim), succeeded 41 (ran as documented).
 
 ## Results
 
@@ -399,6 +399,7 @@ Authors' original artifact, among all attempted papers: failed 109 (did not run)
 | [wang2008-bacolr-874](reports/wang2008-bacolr-874/result.md) | numerics · 2008 · Fortran | driver1 (single PDE, KCOL = 2, NINT = 42 at TOUT = 1.0) prints UOUT = 0.6602 at XOUT = 0.91, as in the shipped reference output res1; tolerance 1e-3 absolute, fixed in the queue entry. (UOUT(XOUT=0.91) at TOUT=1.0, KCOL=2, NINT=42) [shipped reference output] | 0.6602 ± 0.001 | 0.6602 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [wang2011-species-butterfly-ace](reports/wang2011-species-butterfly-ace/result.md) | ecology · 2011 · R | ChaoLee1992(butterfly, t = 10, method = "all") $Nhat[1], ACE estimate of species richness (JSS p. 8) (ACE) | 712 ± 0.5 | 712 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [watson1997-hompack90-777](reports/watson1997-hompack90-777/result.md) | numerics · 1997 · Fortran | The shipped driver3 output RES3, block 'TESTING FIXPQS WITH STORAGE MODE = 1', prints the first solution component Y(1) at lambda = 1 as 4.00864019E-01. Rebuilt from the archive and run, the same block gives Y(1) within tol_abs 1e-8. Registered in the queue entry before any run; the TOMS article was not read (paywalled), so the claim rests on the shipped RES3. (FIXPQS storage mode 1, solution component Y(1) at lambda=1) [shipped reference output] | 0.400864 ± 1e-08 | 0.400864 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [wenzien1995-fhi93g0-adae](reports/wenzien1995-fhi93g0-adae/result.md) | physics · 1995 · Fortran | Section 6 test-run output, File on UNIT ISO: total k-resolved local density of states for layer index 1, sublayer 1, E=8.8 eV and Gamma point (total k-resolved LDOS, layer 1, E=8.8 eV, Gamma) | 0.06992 ± 1e-05 | – | – | – | - | · · · · | - | blocked | never clean |
 | [west1983-qap-608](reports/west1983-qap-608/result.md) | other · 1983 · Fortran | HGW on the 4x4 instance hard-coded in the shipped test PROGRAM MAIN returns OBJ = 406 (driver comment), assignment 4,1,3,2, absolute tolerance 0.005 (fixed in the queue entry). The paper was not read (paywalled). (HGW objective on the driver instance (driver comment OBJ=406; assignment 4,1,3,2)) [shipped reference output] | 406 ± 0.005 | – | – | – |  | ✗ ? · · | - | blocked | never clean |
 | [wieder1999-hankel-794](reports/wieder1999-hankel-794/result.md) | numerics · 1999 · Fortran | HT(XI=5.0, NU=1.0) printed by the authors' HANKEL driver into its result file, the shipped reference value 0.208245531E-01 (artifact-reference), absolute tolerance 1e-9 (fixed in the queue entry before any run). (HT_XI5_NU1) [shipped reference output] | 0.0208246 ± 1e-09 | 0.0208246 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [winkler1985-groebner-basis-628](reports/winkler1985-groebner-basis-628/result.md) | numerics · 1985 · Fortran | Section 3, Example 1: coefficient of z^7 in the first polynomial of the lexicographic Groebner basis for the paper's three-polynomial system. The first displayed polynomial is z^7 - (1/2)z^6 + (1/16)z^5 + (13/4)z^4 + (75/16)z^3 - (171/8)z^2 + (133/8)z - 15/4. (Leading coefficient of first basis polynomial) | 1 ± 0.5 | 1 | 0 | 0% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-01 ok |

@@ -1,0 +1,1226 @@
+628.txt:194:21:
+
+  194 | 99998 FORMAT (20H INCORRECT CODE CARD)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:274:21:
+
+  274 | 99998 FORMAT (24H INVALID INPUT CHARACTER)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:352:21:
+
+  352 | 99997 FORMAT (25H INVALID OUTPUT CHARACTER)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:534:21:
+
+  534 | 99999 FORMAT (23H OUT OF AVAILABLE SPACE)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:1069:72:
+
+ 1069 |       IF (M) 30, 20, 30
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+628.txt:1598:91:
+
+ 1598 |      * 1HS, 1H , 1HF)                                                   MAN 1170
+      |                                                                                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:1603:111:
+
+ 1603 |      * 1HS, 1HI, 1HS, 1H , 1HG)                                         MAN 1220
+      |                                                                                                               1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:1669:0:
+
+ 1669 |      * 1HC, 1HE, 1HE, 1HD, 1HS, 1H , 1H4, 1H0)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:1747:0:
+
+ 1747 |      * 1HC, 1HE, 1HE, 1HD, 1HS, 1H , 1H4, 1HO)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2024:0:
+
+ 2024 |      * 1HC, 1HE, 1HE, 1HD, 1HS, 1H , 1H4, 1HO)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2205:72:
+
+ 2205 |       IF (LH-POINT) 60, 60, 10
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+628.txt:2247:72:
+
+ 2247 |       IF (LO-1) 40, 20, 30
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+628.txt:2359:0:
+
+ 2359 |      *   1H2, 1H5, 1H5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2398:72:
+
+ 2398 |         IF (V) 10, 20, 20
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+628.txt:2402:0:
+
+ 2402 |      *   1HE, 1HE)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2440:72:
+
+ 2440 |         IF (EI1-EI2) 20, 10, 10
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+628.txt:2599:91:
+
+ 2599 |      * 1HY, 1H , 1HO)
+      |                                                                                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2636:0:
+
+ 2636 |      *   1H2, 1H5, 1H5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2729:0:
+
+ 2729 |      * 1HI, 1HN, 1H , 1HP, 1HO, 1HL, 1HY, 1HN, 1HO, 1HM, 1HI, 1HA, 1HL)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2769:33:
+
+ 2769 | 99999 FORMAT (//1H , 1H0)
+      |                                 1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2801:0:
+
+ 2801 |      * 1HI, 1HN, 1H , 1HP, 1HO, 1HL, 1HY, 1HN, 1HO, 1HM, 1HI, 1HA, 1HL)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2807:29:
+
+ 2807 | 99997 FORMAT (1H , 1H0)
+      |                             1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+628.txt:2862:72:
+
+ 2862 |       IF (DEG1-DEG2) 20, 40, 30
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+628.txt:2874:72:
+
+ 2874 |         IF (EI1-EI2) 30, 50, 20
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+628.txt:2887:6:
+
+ 2837 |       INTEGER FUNCTION LINORD(EXP1, EXP2)                               LIN   70
+      |      2
+......
+ 2887 |       INTEGER FUNCTION LINORD(EXP1, EXP2)                               LIN   70
+      |      1
+Error: Global name 'linord' at (1) is already being used as a FUNCTION at (2)
+628.txt:2907:72:
+
+ 2907 |         IF (EI1-EI2) 30, 10, 40
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+628.txt:2920:7:
+
+ 2920 | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ+-*/(),. =$
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2920:8:
+
+ 2920 | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ+-*/(),. =$
+      |        1
+Error: Invalid character in name at (1)
+628.txt:2921:2:
+
+ 2921 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2922:2:
+
+ 2922 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2923:2:
+
+ 2923 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2924:2:
+
+ 2924 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2924:3:
+
+ 2924 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2925:2:
+
+ 2925 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2925:3:
+
+ 2925 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2926:7:
+
+ 2926 |   2  1
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2927:2:
+
+ 2927 | -1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2927:3:
+
+ 2927 | -1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2928:2:
+
+ 2928 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2928:3:
+
+ 2928 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2929:3:
+
+ 2929 |   1  0
+      |   1
+Error: Statement label without statement at (1)
+628.txt:2930:2:
+
+ 2930 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2931:2:
+
+ 2931 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2931:3:
+
+ 2931 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2932:2:
+
+ 2932 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2932:3:
+
+ 2932 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2933:6:
+
+ 2933 |   0  3
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2933:7:
+
+ 2933 |   0  3
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2934:2:
+
+ 2934 | -2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2934:3:
+
+ 2934 | -2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2935:2:
+
+ 2935 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2935:3:
+
+ 2935 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2936:7:
+
+ 2936 |   1  1
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2937:6:
+
+ 2937 |  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2937:2:
+
+ 2937 |  0
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2938:7:
+
+ 2938 | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ+-*/(),. =$
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2938:8:
+
+ 2938 | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ+-*/(),. =$
+      |        1
+Error: Invalid character in name at (1)
+628.txt:2939:2:
+
+ 2939 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2940:2:
+
+ 2940 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2941:2:
+
+ 2941 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2942:2:
+
+ 2942 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2942:3:
+
+ 2942 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2943:2:
+
+ 2943 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2943:3:
+
+ 2943 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2944:7:
+
+ 2944 |   2  1
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2945:2:
+
+ 2945 | -1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2945:3:
+
+ 2945 | -1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2946:2:
+
+ 2946 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2946:3:
+
+ 2946 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2947:3:
+
+ 2947 |   1  0
+      |   1
+Error: Statement label without statement at (1)
+628.txt:2948:2:
+
+ 2948 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2949:2:
+
+ 2949 | -2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2949:3:
+
+ 2949 | -2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2950:2:
+
+ 2950 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2950:3:
+
+ 2950 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2951:7:
+
+ 2951 |   1  1
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2952:2:
+
+ 2952 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2952:3:
+
+ 2952 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2953:2:
+
+ 2953 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2953:3:
+
+ 2953 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2954:6:
+
+ 2954 |   0  3
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2954:7:
+
+ 2954 |   0  3
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2955:6:
+
+ 2955 |  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2955:2:
+
+ 2955 |  0
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2956:7:
+
+ 2956 | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ+-*/(),. =$
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2956:8:
+
+ 2956 | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ+-*/(),. =$
+      |        1
+Error: Invalid character in name at (1)
+628.txt:2957:2:
+
+ 2957 |  3
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2958:2:
+
+ 2958 |  2
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2959:2:
+
+ 2959 |  8
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2960:2:
+
+ 2960 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2960:3:
+
+ 2960 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2961:2:
+
+ 2961 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2961:3:
+
+ 2961 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2962:10:
+
+ 2962 |   4  0  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2963:2:
+
+ 2963 | -2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2963:3:
+
+ 2963 | -2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2964:2:
+
+ 2964 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2964:3:
+
+ 2964 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2965:7:
+
+ 2965 |   2  1  0
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2965:10:
+
+ 2965 |   2  1  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2966:2:
+
+ 2966 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2966:3:
+
+ 2966 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2967:2:
+
+ 2967 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2967:3:
+
+ 2967 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2968:10:
+
+ 2968 |   2  0  2
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2969:2:
+
+ 2969 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2969:3:
+
+ 2969 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2970:2:
+
+ 2970 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2970:3:
+
+ 2970 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2971:10:
+
+ 2971 |   2  0  1
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2972:2:
+
+ 2972 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2972:3:
+
+ 2972 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2973:2:
+
+ 2973 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2973:3:
+
+ 2973 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2974:6:
+
+ 2974 |   0  2  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2974:7:
+
+ 2974 |   0  2  0
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2974:10:
+
+ 2974 |   0  2  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2975:2:
+
+ 2975 | -1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2975:3:
+
+ 2975 | -1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2976:2:
+
+ 2976 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2976:3:
+
+ 2976 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2977:6:
+
+ 2977 |   0  1  2
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2977:7:
+
+ 2977 |   0  1  2
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2977:10:
+
+ 2977 |   0  1  2
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2978:2:
+
+ 2978 | -1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2978:3:
+
+ 2978 | -1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2979:2:
+
+ 2979 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2979:3:
+
+ 2979 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2980:6:
+
+ 2980 |   0  1  1
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2980:7:
+
+ 2980 |   0  1  1
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2980:10:
+
+ 2980 |   0  1  1
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2981:2:
+
+ 2981 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2981:3:
+
+ 2981 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2982:2:
+
+ 2982 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2982:3:
+
+ 2982 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2983:6:
+
+ 2983 |   0  0  3
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2983:10:
+
+ 2983 |   0  0  3
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2984:2:
+
+ 2984 |  6
+      |  1
+Error: Statement label without statement at (1)
+628.txt:2985:2:
+
+ 2985 | -2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2985:3:
+
+ 2985 | -2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2986:2:
+
+ 2986 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2986:3:
+
+ 2986 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2987:10:
+
+ 2987 |   3  0  1
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2988:2:
+
+ 2988 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2988:3:
+
+ 2988 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2989:2:
+
+ 2989 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2989:3:
+
+ 2989 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2990:7:
+
+ 2990 |   2  1  0
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2990:10:
+
+ 2990 |   2  1  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2991:2:
+
+ 2991 | +2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2991:3:
+
+ 2991 | +2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2992:2:
+
+ 2992 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2992:3:
+
+ 2992 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2993:7:
+
+ 2993 |   1  1  1
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2993:10:
+
+ 2993 |   1  1  1
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2994:2:
+
+ 2994 | -2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2994:3:
+
+ 2994 | -2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2995:2:
+
+ 2995 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2995:3:
+
+ 2995 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2996:10:
+
+ 2996 |   1  0  2
+      |          1
+Error: Invalid character in name at (1)
+628.txt:2997:2:
+
+ 2997 | -1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2997:3:
+
+ 2997 | -1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2998:2:
+
+ 2998 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:2998:3:
+
+ 2998 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:2999:6:
+
+ 2999 |   0  2  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:2999:7:
+
+ 2999 |   0  2  0
+      |       1
+Error: Bad continuation line at (1)
+628.txt:2999:10:
+
+ 2999 |   0  2  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3000:2:
+
+ 3000 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3000:3:
+
+ 3000 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3001:2:
+
+ 3001 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3001:3:
+
+ 3001 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3002:6:
+
+ 3002 |   0  1  1
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:3002:7:
+
+ 3002 |   0  1  1
+      |       1
+Error: Bad continuation line at (1)
+628.txt:3002:10:
+
+ 3002 |   0  1  1
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3003:6:
+
+ 3003 |  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:3003:2:
+
+ 3003 |  0
+      |  1
+Error: Statement label without statement at (1)
+628.txt:3004:7:
+
+ 3004 | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ+-*/(),. =$
+      |       1
+Error: Bad continuation line at (1)
+628.txt:3004:8:
+
+ 3004 | 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ+-*/(),. =$
+      |        1
+Error: Invalid character in name at (1)
+628.txt:3005:2:
+
+ 3005 |  3
+      |  1
+Error: Statement label without statement at (1)
+628.txt:3006:2:
+
+ 3006 |  3
+      |  1
+Error: Statement label without statement at (1)
+628.txt:3007:2:
+
+ 3007 |  4
+      |  1
+Error: Statement label without statement at (1)
+628.txt:3008:2:
+
+ 3008 | +4
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3008:3:
+
+ 3008 | +4
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3009:2:
+
+ 3009 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3009:3:
+
+ 3009 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3010:10:
+
+ 3010 |   2  0  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3011:2:
+
+ 3011 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3011:3:
+
+ 3011 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3012:2:
+
+ 3012 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3012:3:
+
+ 3012 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3013:7:
+
+ 3013 |   1  2  0
+      |       1
+Error: Bad continuation line at (1)
+628.txt:3013:10:
+
+ 3013 |   1  2  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3014:2:
+
+ 3014 | -1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3014:3:
+
+ 3014 | -1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3015:2:
+
+ 3015 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3015:3:
+
+ 3015 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3016:6:
+
+ 3016 |   0  0  1
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:3016:10:
+
+ 3016 |   0  0  1
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3017:2:
+
+ 3017 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3017:3:
+
+ 3017 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3018:2:
+
+ 3018 | +4
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3018:3:
+
+ 3018 | +4
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3019:6:
+
+ 3019 |   0  0  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:3019:10:
+
+ 3019 |   0  0  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3020:2:
+
+ 3020 |  3
+      |  1
+Error: Statement label without statement at (1)
+628.txt:3021:2:
+
+ 3021 | +2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3021:3:
+
+ 3021 | +2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3022:2:
+
+ 3022 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3022:3:
+
+ 3022 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3023:10:
+
+ 3023 |   1  0  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3024:2:
+
+ 3024 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3024:3:
+
+ 3024 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3025:2:
+
+ 3025 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3025:3:
+
+ 3025 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3026:6:
+
+ 3026 |   0  2  1
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:3026:7:
+
+ 3026 |   0  2  1
+      |       1
+Error: Bad continuation line at (1)
+628.txt:3026:10:
+
+ 3026 |   0  2  1
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3027:2:
+
+ 3027 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3027:3:
+
+ 3027 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3028:2:
+
+ 3028 | +2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3028:3:
+
+ 3028 | +2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3029:6:
+
+ 3029 |   0  0  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:3029:10:
+
+ 3029 |   0  0  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3030:2:
+
+ 3030 |  3
+      |  1
+Error: Statement label without statement at (1)
+628.txt:3031:2:
+
+ 3031 | -1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3031:3:
+
+ 3031 | -1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3032:2:
+
+ 3032 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3032:3:
+
+ 3032 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3033:10:
+
+ 3033 |   2  0  1
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3034:2:
+
+ 3034 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3034:3:
+
+ 3034 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3035:2:
+
+ 3035 | +2
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3035:3:
+
+ 3035 | +2
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3036:10:
+
+ 3036 |   1  0  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3037:2:
+
+ 3037 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3037:3:
+
+ 3037 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3038:2:
+
+ 3038 | +1
+      |  1
+Error: Non-numeric character in statement label at (1)
+628.txt:3038:3:
+
+ 3038 | +1
+      |   1
+Error: Invalid character in name at (1)
+628.txt:3039:6:
+
+ 3039 |   0  2  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:3039:7:
+
+ 3039 |   0  2  0
+      |       1
+Error: Bad continuation line at (1)
+628.txt:3039:10:
+
+ 3039 |   0  2  0
+      |          1
+Error: Invalid character in name at (1)
+628.txt:3040:6:
+
+ 3040 |  0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+628.txt:3040:2:
+
+ 3040 |  0
+      |  1
+Error: Statement label without statement at (1)
+628.txt:452:16:
+
+  452 |       K = COUNT(X) - 1
+      |                1
+Error: 'mask' argument of 'count' intrinsic at (1) must be a logical array
+628.txt:388:24:
+
+  388 |       CALL SCOUNT(COUNT(BORROW)+1, BORROW)
+      |                        1
+Error: 'mask' argument of 'count' intrinsic at (1) must be a logical array
+628.txt:482:16:
+
+  482 |    10 N = COUNT(V) - 1
+      |                1
+Error: 'mask' argument of 'count' intrinsic at (1) must be a logical array
+exit=1

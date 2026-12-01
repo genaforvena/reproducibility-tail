@@ -1,0 +1,4 @@
+/work/env/bin/x86_64-conda-linux-gnu-ld:628.txt: file format not recognized; treating as linker script
+/work/env/bin/x86_64-conda-linux-gnu-ld:628.txt:1: syntax error
+collect2: error: ld returned 1 exit status
+exit=1

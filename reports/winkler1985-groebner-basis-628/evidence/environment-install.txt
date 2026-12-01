@@ -1,0 +1,5 @@
+Sandbox environment install command:
+/work/bin/micromamba create -y -q -p /work/env -c conda-forge gfortran_linux-64=16.2.0 make=4.4.1
+Observed micromamba: 2.10.0 (archive SHA256 in micromamba-archive.sha256).
+Observed compiler: GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0.
+Resolved package URLs are listed in environment-explicit.txt.

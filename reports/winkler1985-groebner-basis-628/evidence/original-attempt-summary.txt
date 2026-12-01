@@ -1,0 +1,4 @@
+Original artifact attempts (all inside tools/sandbox.sh):
+1. Before installing a compiler: gfortran was unavailable; command exited 127 (toolchain-missing.txt).
+2. With the installed compiler, gfortran -ffixed-form 628.txt -o groeb rejected the .txt file as an unrecognized linker input (original-attempt.txt).
+3. Corrected source-language selection and retried the unchanged archive: x86_64-conda-linux-gnu-gfortran -ffixed-form -x f77 628.txt -o groeb. It exited 1: the combined listing contains input/manual text parsed as source and duplicate LINORD definitions (original-retry.txt). No program execution or value was produced.

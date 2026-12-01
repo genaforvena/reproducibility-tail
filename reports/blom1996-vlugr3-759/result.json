@@ -59,6 +59,7 @@
     "reports/blom1996-vlugr3-759/evidence/run-pass2-info.txt",
     "reports/blom1996-vlugr3-759/evidence/gfortran-version.txt",
     "reports/blom1996-vlugr3-759/evidence/conda-list.json",
+    "reports/blom1996-vlugr3-759/evidence/shipped-exmpl_output.txt",
     "reports/blom1996-vlugr3-759/evidence/shipped-exmpl_28.txt",
     "reports/blom1996-vlugr3-759/evidence/reference-hash-discrepancy.txt"
   ],

@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Acceleration of RANLUX",
+    "authors": [
+      "Kenneth G. Hamilton",
+      "F. James"
+    ],
+    "year": 1997,
+    "venue": "Computer Physics Communications 101(3), 241–248 (1997)",
+    "doi": "10.1016/S0010-4655(97)00002-7",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0010465597000027"
+  },
+  "code": {
+    "url": "https://elsevier.digitalcommonsdata.com/datasets/822ftv6ms5/1",
+    "commit": "Elsevier Data Repository version 1, DOI 10.17632/822ftv6ms5.1; CPC program ACPR_v2_0 (ADFK), file acpr_v2_0.gz",
+    "archive": "acpr_v2_0.gz SHA-256 921a808c4f85880b2c7a910c8caeb20dd671fd44601f764345d18887f8361d2c",
+    "note": "Public 6.81 KB gzip contains the authors’ Fortran test driver LUXTST, RANLUX2.FOR, and the shipped LUXTST.OUT reference output. Downloaded from https://elsevier.digitalcommonsdata.com/public-files/datasets/822ftv6ms5/files/07a5ebf2-e142-4d81-ae77-d8d3199fc0ef/file_downloaded; archive was inspected but not executed."
+  },
+  "field": "computational physics (pseudorandom number generation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic (explicit RLUXGO seed 1)",
+    "location": "Shipped LUXTST.OUT reference block `RANLUX luxury p=389, 1-5`, following `CALL RLUXGO(389,1,0,0)` and `CALL RANLUX(RVEC,100)` in the shipped LUXTST driver. Claim the first returned value, RVEC(1) = 0.94589490.",
+    "reference": {
+      "file": "reports/hamilton1997-ranluxi-1550/evidence/LUXTST.OUT",
+      "sha256": "30752e94c32ad0b0ed239c70f6028939af9afa72d2a21649c23f4b28a0c3fd09",
+      "archive": "Elsevier Data Repository dataset 10.17632/822ftv6ms5.1, acpr_v2_0.gz SHA-256 921a808c4f85880b2c7a910c8caeb20dd671fd44601f764345d18887f8361d2c"
+    },
+    "metric": "First pseudorandom value returned by the author test driver at luxury p=389 using RLUXGO seed 1.",
+    "paper_value": "Not used: the paper full text is paywalled; this is the authors’ shipped reference output.",
+    "values": [
+      {
+        "name": "RANLUX RVEC(1), p=389, seed=1",
+        "paper": 0.9458949,
+        "tol_abs": 1e-08
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-08,
+      "basis": "The shipped output prints RVEC(1) to eight decimal places. One unit in the last printed place (1e-8) allows a single decimal rounding step across supported compilers while keeping the comparison at the authors’ stated output precision. Fixed before any run; not to be loosened after a result."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute; the driver generates a short deterministic sequence.",
+    "data_size": "None; all inputs are fixed in the shipped driver.",
+    "data_licence": "No external data. Original CPC program archive and licence notice; source distribution is available from the Elsevier Data Repository."
+  },
+  "why": "The shipped deterministic Fortran test computes a pseudorandom value from a fixed luxury level and seed, and its own reference output records the expected value to eight decimal places.",
+  "registered": "2026-12-01T16:54:39Z"
+}

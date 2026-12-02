@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "Construction of potential curves for diatomic molecular states by the IPA method",
+    "authors": [
+      "A. Pashov",
+      "W. Jastrzȩbski",
+      "P. Kowalczyk"
+    ],
+    "year": 2000,
+    "venue": "Computer Physics Communications 128 (2000) 622–634",
+    "doi": "10.1016/S0010-4655(00)00010-2",
+    "url": "https://doi.org/10.1016/S0010-4655(00)00010-2"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/public-files/datasets/7v33vxjxjv/files/8b64dd04-c482-4360-9e03-39807273763e/file_downloaded",
+    "commit": "Elsevier CPC Data Repository ADLV_v1_0, dataset DOI 10.17632/7v33vxjxjv.1",
+    "archive": "adlv_v1_0.zip, sha256 1d0b460fc95bad58d333b90c545a694f527eb262e1484c35b600de2ceb707fa4",
+    "note": "The archive contains Fortran source, test inputs, and the shipped calculated-energy output Energout.tst. CPC licence allows academic/non-profit use; source redistribution is prohibited."
+  },
+  "field": "physics (diatomic molecular potential curves)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Shipped calculated-energy output Energout.tst in TESTRUN.ZIP, first computed-energy record for v=0, J=10: Eout = 54.09668.",
+    "reference": {
+      "file": "Energout.tst inside TESTRUN.ZIP inside adlv_v1_0.zip (raw bytes)",
+      "sha256": "a0aece92076b7bd314f40d34f63b77e8d131da73710e4f418d373b0053ff28fd",
+      "archive": "https://data.mendeley.com/public-files/datasets/7v33vxjxjv/files/8b64dd04-c482-4360-9e03-39807273763e/file_downloaded (sha256 1d0b460fc95bad58d333b90c545a694f527eb262e1484c35b600de2ceb707fa4)"
+    },
+    "metric": "Calculated vibrational energy Eout for v=0 and rotational quantum number J=10, from the authors’ test-run potential and input energies.",
+    "paper_value": 54.09668,
+    "values": [
+      {
+        "name": "Eout for v=0, J=10, first test-run record",
+        "paper": 54.09668,
+        "tol_abs": 5e-06
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-06,
+      "basis": "The shipped output prints five decimal places; half a unit in the last printed decimal admits the rounded reference value. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 minutes; the CPC summary reports several minutes for a typical 1,000-level fit with 20 potential points, and the bundled test run computes 12 energy records on a 5,000-point grid.",
+    "data_size": "186,271 bytes compressed; no external data.",
+    "data_licence": "CPC non-profit-use licence: academic/non-profit use allowed; source redistribution is prohibited."
+  },
+  "why": "The authors’ Fortran package includes the CPC test inputs and a computed-energy output file, allowing a fixed energy result to be checked against the shipped reference.",
+  "registered": "2026-12-02T22:26:00Z"
+}

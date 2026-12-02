@@ -14,8 +14,8 @@ Environment pins: Python 2.7.18, NumPy 1.16.6, SciPy 1.2.1, matplotlib 2.2.5. Th
 
 ## Evidence and gates
 
-Two full recipe runs produced `VALUE high-temperature nucleation temperature 128.076971306`: `evidence/recipe-run-1-retry.log` and `evidence/recipe-run-2.log`. The second-pass independence replay is recorded after G5 completes. The paper parameter and method check is in `evidence/paper-check.log`; the model-default cross-check is in `evidence/model-input-check.log`.
+Two full recipe runs produced `VALUE high-temperature nucleation temperature 128.076971306`: `evidence/recipe-run-1-retry.log` and `evidence/recipe-run-2.log`. The clean G5 replay at `2026-12-02T03:58:22Z` independently returned the same value; its full log is `evidence/replay-2026-12-02T035822Z.log`. The paper parameter and method check is in `evidence/paper-check.log`; the model-default cross-check is in `evidence/model-input-check.log`.
 
-G1 passes: the authors' artifact was tried first and its failed original behavior is logged. G2 passes: the compatibility changes and model inputs were checked against Section 5.2 and Table 1 of the paper. G3 passes: two clean recipe invocations agree. G5 is pending the scheduled clean replay. G6 is not applicable because this is not a not-reproduced verdict.
+G1 passes: the authors' artifact was tried first and its failed original behavior is logged. G2 passes: the compatibility changes and model inputs were checked against Section 5.2 and Table 1 of the paper. G3 passes: two clean recipe invocations agree. G5 passes: the clean replay agrees with the recorded value. G6 is not applicable because this is not a not-reproduced verdict.
 
 Recipe: `reports/wainwright2012-cosmo-transitions-aeml/recipe.sh`.

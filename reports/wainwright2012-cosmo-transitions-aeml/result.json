@@ -52,7 +52,8 @@
     "reports/wainwright2012-cosmo-transitions-aeml/evidence/paper-check.log",
     "reports/wainwright2012-cosmo-transitions-aeml/evidence/model-input-check.log",
     "reports/wainwright2012-cosmo-transitions-aeml/evidence/recipe-run-1-retry.log",
-    "reports/wainwright2012-cosmo-transitions-aeml/evidence/recipe-run-2.log"
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/recipe-run-2.log",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/replay-2026-12-02T035822Z.log"
   ],
   "replayed": [
     {

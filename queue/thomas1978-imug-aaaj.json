@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Inner multiplicity of unitary groups",
+    "authors": [
+      "Samuel Thomas",
+      "M.T. Sunny"
+    ],
+    "year": 1978,
+    "venue": "Computer Physics Communications 14(3–4), 267–272 (1978)",
+    "doi": "10.1016/0010-4655(78)90020-6",
+    "url": "https://data.mendeley.com/datasets/8rvjnn7k45/1"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/public-files/datasets/8rvjnn7k45/files/03514178-f5cf-4e67-83b7-96b29a4b6f22/file_downloaded",
+    "commit": "Mendeley Data CPC archive AAAJ_v1_0, dataset DOI 10.17632/8rvjnn7k45.1",
+    "archive": "aaaj_v1_0.gz, sha256 5c5a7b2e5ffb468bc82df18522a72bec1fa06798ece21f30cae622644a303c5b",
+    "note": "The published archive contains the authors' BASIC-PLUS source. The CPC licence allows academic or non-profit use and prohibits redistribution; fetch the source directly and do not copy it into the report."
+  },
+  "field": "numerics (inner multiplicities of special unitary group representations)",
+  "stack": "other",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "CPC Program Summary for catalogue AAAJ, 'Running time' paragraph, first example: gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2) is 5.",
+    "metric": "Inner multiplicity gamma for weight (1,0,0,0,0,-1) in the SU(6) representation with highest weight (2,0,0,0,0,-2).",
+    "paper_value": "5",
+    "values": [
+      {
+        "name": "gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2)",
+        "paper": 5,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "Multiplicity is an integer count, so a half-unit absolute tolerance admits only the exact integer result. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute; the CPC summary reports 3.6 seconds on a PDP-11/50 for this example.",
+    "data_size": "No external data; the compressed source archive is 5,082 bytes.",
+    "data_licence": "CPC non-profit-use licence: academic/non-profit use allowed; redistribution of source is prohibited."
+  },
+  "why": "The authors' retrievable BASIC-PLUS program computes the multiplicity shown in the CPC summary, a small deterministic integer claim with no external data.",
+  "registered": "2026-12-02T20:37:00Z"
+}

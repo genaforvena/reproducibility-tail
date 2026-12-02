@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "SOFTSUSY: a program for calculating supersymmetric spectra",
+    "authors": [
+      "B.C. Allanach"
+    ],
+    "year": 2002,
+    "venue": "Computer Physics Communications 143(3), 305-331",
+    "doi": "10.1016/S0010-4655(01)00460-X",
+    "url": "https://arxiv.org/abs/hep-ph/0104145"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/x5f95fvkfc/1",
+    "commit": "CPC archive ADPM_v3_0 / SOFTSUSY3.2; Mendeley Data v1, DOI 10.17632/x5f95fvkfc.1",
+    "archive": "Official CPC Program Library import; SOFTSUSY3.2 source archive, GPLv3 (later release than the paper's SOFTSUSY1.2)."
+  },
+  "field": "physics (supersymmetric particle spectra)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: fixed LHC SUGRA point II inputs and no stochastic algorithm",
+    "location": "Section 4.1, Table 1, p. 12: SOFTSUSY reports the lightest CP-even Higgs mass mh0 = 118 GeV at SUGRA point II.",
+    "metric": "Lightest CP-even Higgs pole mass mh0 in the SOFTSUSY spectrum, GeV.",
+    "paper_value": "118 GeV",
+    "values": [
+      {
+        "name": "SUGRA point II mh0",
+        "paper": 118.0,
+        "tol_abs": 3.0
+      }
+    ],
+    "tolerance": {
+      "abs": 3.0,
+      "basis": "The paper explicitly assigns a ±3 GeV theoretical error to its MSSM Higgs-mass determination (footnote 5, p. 14)."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes for a single fixed benchmark spectrum calculation; no parameter scan is needed.",
+    "data_size": "Small SOFTSUSY source archive; no external dataset is needed. The Mendeley landing page does not state the archive byte size.",
+    "data_licence": "GPLv3 for the public CPC SOFTSUSY3.2 archive; no external data."
+  },
+  "why": "The paper gives a deterministic benchmark input and computed Higgs-mass result, with an explicit theoretical tolerance; the CPC Program Library provides a public later SOFTSUSY source archive.",
+  "registered": "2026-12-02T13:26:00Z"
+}

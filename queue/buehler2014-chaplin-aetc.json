@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "CHAPLIN - Complex Harmonic Polylogarithms in Fortran",
+    "authors": ["Stephan Buehler", "Claude Duhr"],
+    "year": 2014,
+    "venue": "Computer Physics Communications 185(10), 2703-2713",
+    "doi": "10.1016/j.cpc.2014.05.022",
+    "url": "https://arxiv.org/abs/1106.5739"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/74h9fv54w2/1",
+    "commit": "Mendeley Data v1, DOI 10.17632/74h9fv54w2.1; CPC archive AETC_v1_0; file aetc_v1_0.tar.gz SHA-256 85b5854b9e5409442e2d1d7de548a763e59559fe0155b006beb818c1cc08de24",
+    "archive": "Official CPC Program Library import; one 729,234-byte Fortran 77 source archive; CPC academic/non-profit use licence prohibits redistribution."
+  },
+  "field": "computational physics (harmonic polylogarithms for particle physics)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: fixed harmonic polylogarithm, weight vector and argument; no stochastic algorithm",
+    "location": "arXiv:1106.5739v1, Section 5.3, Table 2, PDF p. 20: Chaplin column for H(0,1,0,-1; z) at z=0.5.",
+    "metric": "Real part of the computed weight-four harmonic polylogarithm H(0,1,0,-1;0.5), using the paper's small-positive-imaginary-part convention for real arguments.",
+    "paper_value": "0.077856141848313908",
+    "values": [
+      {
+        "name": "H(0,1,0,-1) at z=0.5, real part",
+        "paper": 0.077856141848313908,
+        "tol_abs": 1e-13
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-13,
+      "basis": "The paper reports agreement with independent HPL codes to at least 14 digits; Table 2's Chaplin value differs from hplog by about 8.2e-16. The 1e-13 tolerance leaves over 100 times that observed spread for compiler rounding while remaining well below the table's printed precision."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 CPU minutes for a Fortran 77 build and one evaluation; the paper reports about 8.7 microseconds per H(0,1,0,-1) call in the region containing z=0.5.",
+    "data_size": "729,234-byte compressed source archive; no external dataset.",
+    "data_licence": "CPC academic/non-profit use licence; archive may not be redistributed."
+  },
+  "why": "The paper publishes a deterministic numerical result for a nontrivial weight-four function, and the matching original Fortran 77 CPC archive is publicly retrievable.",
+  "registered": "2026-12-02T16:12:08Z"
+}

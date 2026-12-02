@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 148, other 5, physics 12, 
 By stack: C/C++ 24, Fortran 131, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
 By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 54, 2000 47, 2010 30
 
-Data as of 2026-12-02T14:24Z (the newest replay or funnel entry).
+Data as of 2026-12-02T14:19Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,18 +28,18 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 175 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**844 candidates considered from 4 of 4 frames: 170 attempted (20%), 107 unreachable, 567 rejected.**
+**845 candidates considered from 4 of 4 frames: 170 attempted (20%), 107 unreachable, 568 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 200 | 193 | 96% | 15 | 107 | 71 |
+| cpc-library | 2767 | 200 | 194 | 97% | 15 | 107 | 72 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
 | why a candidate was not attempted | candidates |
 |---|---|
-| paywalled | 187 |
+| paywalled | 188 |
 | figure-only | 21 |
 | no-numeric-claim | 91 |
 | claim-not-located | 151 |
@@ -59,7 +59,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | stack | considered | attempted |
 |---|---|---|
 | C/C++ | 78 (9%) | 25 (15%) |
-| Fortran | 513 (61%) | 130 (76%) |
+| Fortran | 514 (61%) | 130 (76%) |
 | Java | 3 (0%) | 1 (1%) |
 | MATLAB/Octave | 55 (7%) | 9 (5%) |
 | Python | 5 (1%) | 2 (1%) |

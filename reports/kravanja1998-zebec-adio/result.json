@@ -1,0 +1,90 @@
+{
+  "paper": {
+    "short": "Kravanja et al. ZEBEC",
+    "title": "ZEBEC: A mathematical software package for computing simple zeros of Bessel functions of real order and complex argument",
+    "year": 1998,
+    "doi": "10.1016/S0010-4655(98)00064-2"
+  },
+  "field": "Numerical analysis; complex zeros of Bessel functions",
+  "field_class": "numerics",
+  "stack": "Fortran 77",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 5, Test Run Output 1, p. 233: reproduce the imaginary component of the final approximate zero for J_{-1.4}(z).",
+    "values": [
+      {
+        "name": "test run 1 imaginary zero",
+        "paper": 1.118783284992136,
+        "tol_abs": 1e-10,
+        "ours": 1.118783284992136
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "attempt": "Built the authors' fixed-form Fortran source extracted verbatim from CPC archive lines 5–6958 using gfortran 16.2.0, then ran the shipped default Test Run 1 input. The final zero's imaginary component was 1.118783284992136, exactly the paper's value at its printed precision.",
+  "queue_commit": "6ce0c7ace7f4c6d35426f86f5f76841db9eeec39",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The published archive is a concatenated CPC listing, not a directly compilable source file: it contains catalog text before the Fortran program and four printed reference outputs after the source. Direct compilation of the untouched listing failed on those non-code sections, even after the compiler was installed in the sandbox. The only patch was a byte-verified extraction of the contiguous Fortran source range.",
+    "log": "reports/kravanja1998-zebec-adio/evidence/original-attempt-compiler.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/kravanja1998-zebec-adio/recipe.sh",
+  "evidence": [
+    "reports/kravanja1998-zebec-adio/evidence/fetch.log",
+    "reports/kravanja1998-zebec-adio/evidence/original-attempt-2026-12-02.log",
+    "reports/kravanja1998-zebec-adio/evidence/original-attempt-compiler.log",
+    "reports/kravanja1998-zebec-adio/evidence/run1.out",
+    "reports/kravanja1998-zebec-adio/evidence/run1.sha256",
+    "reports/kravanja1998-zebec-adio/evidence/pass2.out",
+    "reports/kravanja1998-zebec-adio/evidence/pass2.sha256",
+    "reports/kravanja1998-zebec-adio/evidence/manifest.pre",
+    "reports/kravanja1998-zebec-adio/evidence/manifest.mid",
+    "reports/kravanja1998-zebec-adio/evidence/manifest.post",
+    "reports/kravanja1998-zebec-adio/evidence/source-range.f",
+    "reports/kravanja1998-zebec-adio/evidence/record.log"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "extraction",
+    "archive_sha256": "8f575438cafe6326b09924a687b5607e50f09d65dcfcd1813796665b79dd24dd",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "zebec.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -ffixed-form -ffixed-line-length-72 -o zebec zebec.f"
+    ],
+    "manifests": {
+      "pre": "reports/kravanja1998-zebec-adio/evidence/manifest.pre",
+      "mid": "reports/kravanja1998-zebec-adio/evidence/manifest.mid",
+      "post": "reports/kravanja1998-zebec-adio/evidence/manifest.post"
+    },
+    "extraction": {
+      "file_sha256": "89b3cfa979062c72a3585b7c567c402d24925520171bdf7aa5e0c97fc9a5b55f",
+      "file": "adio.f",
+      "start": 5,
+      "end": 6958,
+      "extracted": "zebec.f",
+      "range_sha256": "c893dbb622f21bba432314435cc5b5ee2dc5eee4f276cd59d5a6d0b013feed4f"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   STARTING VALUES :
+   -----------------
+
+   ICASE  :    1
+   ORDER  :       -1.400000000000000
+
+   XO     :       -1.000000000000000      0.500000000000000
+   H      :        3.000000000000000      3.500000000000000
+
+   ICON   :    3
+   EPSILO :        0.000000000000100
+
+   -------------------------------------------------------------------
+
+   RESULTS :
+   ---------
+
+   THE FOLLOWING BOX WAS CONSIDERED:
+
+     XO =     -1.000000163912773       0.499999806284904
+     H  =      3.000000357627869       3.500000417232513
+
+   THE TOTAL NUMBER OF ZEROS WITHIN THIS BOX IS :     1
+
+   NUMBER OF ZEROS ISOLATED   :     1
+
+   BOXES CONTAINING A SINGLE ZERO :
+   --------------------------------
+
+     1)  XO =     -1.000000163912773       0.499999806284904
+         H  =      3.000000357627869       3.500000417232513
+
+   FINAL APPROXIMATE ZEROS AND VERIFICATION :
+   ------------------------------------------
+
+     1)  Z    = (    -0.000000000000055,     1.118783284992136 )
+         F(Z) = (     0.000000000000080,    -0.000000000000015 )
+
+   EXIT PARAMETER :   INFO =  1

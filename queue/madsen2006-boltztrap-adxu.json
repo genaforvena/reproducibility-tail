@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "BoltzTraP. A code for calculating band-structure dependent quantities",
+    "authors": ["Georg K. H. Madsen", "David J. Singh"],
+    "year": 2006,
+    "venue": "Computer Physics Communications 175, 67–71 (2006)",
+    "doi": "10.1016/j.cpc.2006.03.007",
+    "url": "https://arxiv.org/abs/cond-mat/0602203"
+  },
+  "code": {
+    "url": "https://elsevier.digitalcommonsdata.com/public-files/datasets/9gx4dy6j9c/files/4152995b-aac9-4dab-8c12-884bbdd44b92/file_downloaded",
+    "commit": "CPC catalogue ADXU_v1_0; Elsevier/Mendeley Data version 1, DOI 10.17632/9gx4dy6j9c.1",
+    "archive": "adxu_v1_0.tar.gz, 25.5 MB, SHA-256 b64d260e26c468015f82a44af148ae0ca1d11e7ecd92ffc9c2fd847beb31cbdd (fetched by scout 2026-12-02 from the official Elsevier CPC repository)",
+    "note": "Fortran 90 source and CoSb3 example input files are included. The archive README documents running the example with x_trans BoltzTrap and describes the trace and tensor files as program outputs. No code was executed during scouting."
+  },
+  "field": "physics (thermoelectric transport)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "Shipped reference file CoSb3/CoSb3.trace inside ADXU_v1_0: first numeric row, at Ef=0.4048 Ry and T=50 K, S column: 0.28991166E-05 V/K.",
+    "reference": {
+      "file": "CoSb3/CoSb3.trace inside adxu_v1_0.tar.gz",
+      "sha256": "3f81719614484855f398cfaa37787f60178e9d07d5ae022810e90e58186e5d35",
+      "archive": "Elsevier/Mendeley Data DOI 10.17632/9gx4dy6j9c.1, adxu_v1_0.tar.gz, SHA-256 b64d260e26c468015f82a44af148ae0ca1d11e7ecd92ffc9c2fd847beb31cbdd"
+    },
+    "metric": "Seebeck coefficient S in the CoSb3 example trace at Ef=0.4048 Ry and T=50 K, in V/K, as computed by the BoltzTraP transport calculation.",
+    "paper_value": "Not used: this is the authors' shipped CoSb3.trace reference output; the value is compared numerically.",
+    "determinism": "deterministic (fixed CoSb3 band data, input parameters, chemical potential and temperature; no random input)",
+    "values": [
+      {
+        "name": "CoSb3 S at Ef=0.4048 Ry, T=50 K (V/K)",
+        "paper": 2.8991166e-6,
+        "tol_abs": 1e-10
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-10,
+      "basis": "Fixed before any run. The shipped reference prints 8 significant digits (rounding step about 1e-13 V/K); 1e-10 V/K allows small compiler and BLAS/LAPACK variation while remaining about 3.5e-5 relative to the reference. A larger difference is a reproducibility finding, not grounds to loosen the tolerance."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes for the CoSb3 example: the shipped output log records 24.110 s for matrix setup, 0.820 s for diagonalization, and 16.440 s for re-expansion on the approximately 24,720-point case; allow additional time for input and output.",
+    "data_size": "25.5 MB archive including code and the CoSb3 example inputs; no external dataset needed.",
+    "data_licence": "CPC Program Library archive; its program summary says licensing provisions are none and points to the CPC non-profit use license. No external data."
+  },
+  "why": "The public archive includes the original Fortran program, a small CoSb3 input case, and its shipped transport output; the fixed thermopower value requires the interpolation and transport calculation and is within the CPU budget.",
+  "registered": "2026-12-02T07:45:00Z"
+}

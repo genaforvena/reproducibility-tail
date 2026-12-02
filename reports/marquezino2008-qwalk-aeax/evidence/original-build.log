@@ -1,0 +1,278 @@
+gcc -c -o ../lib/qwmem_int.o qwmem_int.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwmem_real.o qwmem_real.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwmem_complex.o qwmem_complex.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwcoin.o qwcoin.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwstate.o qwstate.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwprob.o qwprob.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwstatistics.o qwstatistics.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwlinks.o qwlinks.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwscreen.o qwscreen.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwmeasure.o qwmeasure.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwcoin_io.o qwcoin_io.c -I../include -O2 -std=c99 -Wall -pedantic
+qwcoin_io.c: In function ‘readCoinFile1D’:
+qwcoin_io.c:44:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   44 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwcoin_io.c:63:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   63 |       fscanf(in,"%lf", &real);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~
+qwcoin_io.c:64:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   64 |       fscanf(in,"%lf", &imag);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~
+qwcoin_io.c: In function ‘readCoinFile2D’:
+qwcoin_io.c:86:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   86 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwcoin_io.c:109:11: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  109 |           fscanf(in,"%lf", &real);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~
+qwcoin_io.c:110:11: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  110 |           fscanf(in,"%lf", &imag);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~
+gcc -c -o ../lib/qwstate_io.o qwstate_io.c -I../include -O2 -std=c99 -Wall -pedantic
+qwstate_io.c: In function ‘readStateFile1D’:
+qwstate_io.c:45:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   45 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c:69:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   69 |   fscanf(in,"%s",keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c:72:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   72 |     fscanf(in,"%d", &m);
+      |     ^~~~~~~~~~~~~~~~~~~
+qwstate_io.c:73:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   73 |     fscanf(in,"%lf", &real);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c:74:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   74 |     fscanf(in,"%lf", &imag);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c:81:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   81 |       fscanf(in,"%s",keyword);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c: In function ‘readStateFile2D’:
+qwstate_io.c:110:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  110 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c:131:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  131 |   fscanf(in,"%s",keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c:134:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  134 |     fscanf(in,"%d", &k);
+      |     ^~~~~~~~~~~~~~~~~~~
+qwstate_io.c:135:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  135 |     fscanf(in,"%d", &m);
+      |     ^~~~~~~~~~~~~~~~~~~
+qwstate_io.c:136:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  136 |     fscanf(in,"%d", &n);
+      |     ^~~~~~~~~~~~~~~~~~~
+qwstate_io.c:137:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  137 |     fscanf(in,"%lf", &real);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c:138:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  138 |     fscanf(in,"%lf", &imag);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwstate_io.c:142:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  142 |       fscanf(in,"%s",keyword);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~
+gcc -c -o ../lib/qwprob_io.o qwprob_io.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwstatistics_io.o qwstatistics_io.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qwoptions_io.o qwoptions_io.c -I../include -O2 -std=c99 -Wall -pedantic
+qwoptions_io.c: In function ‘readOptionsFile2D’:
+qwoptions_io.c:79:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   79 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io.c:95:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   95 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io.c: In function ‘readOptionsFile1D’:
+qwoptions_io.c:183:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  183 |     fscanf(in, "%s", keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io.c:198:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  198 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+gcc -c -o ../lib/qwoptions_io_read.o qwoptions_io_read.c -I../include -O2 -std=c99 -Wall -pedantic
+qwoptions_io_read.c: In function ‘readOptions_coin2D’:
+qwoptions_io_read.c:40:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   40 |   fscanf(in,"%s",keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_state2D’:
+qwoptions_io_read.c:69:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   69 |   fscanf(in,"%s",keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_steps2D’:
+qwoptions_io_read.c:95:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   95 |   fscanf(in,"%d",&(options->steps));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_afterm2D’:
+qwoptions_io_read.c:118:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  118 |   fscanf(in, "%d", &(options->stepsAfterMeasure));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_check2D’:
+qwoptions_io_read.c:143:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  143 |   fscanf(in, "%s", keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_cmix2D’:
+qwoptions_io_read.c:166:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  166 |   fscanf(in,"%d",&(options->stepsMix));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_blprob2D’:
+qwoptions_io_read.c:186:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  186 |   fscanf(in,"%f",&(options->blProbA));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c:191:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  191 |   fscanf(in,"%f",&(options->blProbB));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_dtprob2D’:
+qwoptions_io_read.c:208:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  208 |   fscanf(in,"%f",&(options->dtProb));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_exp2D’:
+qwoptions_io_read.c:225:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  225 |   fscanf(in, "%d", &(options->numOfExperiments));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_lsize2D’:
+qwoptions_io_read.c:247:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  247 |   fscanf(in, "%d", &(options->max));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_lextra2D’:
+qwoptions_io_read.c:267:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  267 |   fscanf(in, "%d", &(options->lattextra));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_ltype2D’:
+qwoptions_io_read.c:288:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  288 |   fscanf(in, "%s", keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_detec2D’:
+qwoptions_io_read.c:314:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  314 |   fscanf(in, "%d", &(options->detectors));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c:327:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  327 |     fscanf(in, "%d", &(options->detector_pts[i][0]));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c:328:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  328 |     fscanf(in, "%d", &(options->detector_pts[i][1]));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_seed2D’:
+qwoptions_io_read.c:340:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  340 |   fscanf(in, "%d", &(options->seed));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_screen2D’:
+qwoptions_io_read.c:357:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  357 |   fscanf(in,"%d",&(options->screen_pta[0]));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c:358:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  358 |   fscanf(in,"%d",&(options->screen_pta[1]));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c:359:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  359 |   fscanf(in,"%d",&(options->screen_ptb[0]));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c:360:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  360 |   fscanf(in,"%d",&(options->screen_ptb[1]));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_coin1D’:
+qwoptions_io_read.c:386:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  386 |   fscanf(in,"%s",keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_state1D’:
+qwoptions_io_read.c:410:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  410 |   fscanf(in,"%s",keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_steps1D’:
+qwoptions_io_read.c:430:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  430 |   fscanf(in,"%d",&(options->steps));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_check1D’:
+qwoptions_io_read.c:460:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  460 |   fscanf(in, "%s", keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_blprob1D’:
+qwoptions_io_read.c:479:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  479 |   fscanf(in,"%f",&(options->blProb));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_dtprob1D’:
+qwoptions_io_read.c:496:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  496 |   fscanf(in,"%f",&(options->dtProb));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_exp1D’:
+qwoptions_io_read.c:513:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  513 |   fscanf(in,"%d",&(options->numOfExperiments));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_seed1D’:
+qwoptions_io_read.c:528:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  528 |   fscanf(in, "%d", &(options->seed));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_lsize1D’:
+qwoptions_io_read.c:546:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  546 |   fscanf(in, "%d", &(options->max));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_lextra1D’:
+qwoptions_io_read.c:567:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  567 |   fscanf(in, "%d", &(options->lattextra));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_ltype1D’:
+qwoptions_io_read.c:589:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  589 |   fscanf(in, "%s", keyword);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+qwoptions_io_read.c: In function ‘readOptions_cmix1D’:
+qwoptions_io_read.c:632:3: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  632 |   fscanf(in,"%d",&(options->stepsMix));
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -c -o ../lib/qwextra_io.o qwextra_io.c -I../include -O2 -std=c99 -Wall -pedantic
+qwextra_io.c: In function ‘readBrokenLinkFile2D’:
+qwextra_io.c:156:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  156 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwextra_io.c:171:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  171 |     fscanf(in,"%s",keyword);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~
+qwextra_io.c:179:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  179 |       fscanf(in,"%d",&xi);
+      |       ^~~~~~~~~~~~~~~~~~~
+qwextra_io.c:183:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  183 |       fscanf(in,"%d",&yi);
+      |       ^~~~~~~~~~~~~~~~~~~
+qwextra_io.c:239:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  239 |       fscanf(in,"%d",&xi);
+      |       ^~~~~~~~~~~~~~~~~~~
+qwextra_io.c:243:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  243 |       fscanf(in,"%d",&yi);
+      |       ^~~~~~~~~~~~~~~~~~~
+qwextra_io.c:247:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  247 |       fscanf(in,"%d",&xf);
+      |       ^~~~~~~~~~~~~~~~~~~
+qwextra_io.c:251:7: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  251 |       fscanf(in,"%d",&yf);
+      |       ^~~~~~~~~~~~~~~~~~~
+ar rc ../lib/libqwalk.a ../lib/qwmem_int.o ../lib/qwmem_real.o ../lib/qwmem_complex.o ../lib/qwcoin.o ../lib/qwstate.o ../lib/qwprob.o ../lib/qwstatistics.o ../lib/qwlinks.o ../lib/qwscreen.o ../lib/qwmeasure.o ../lib/qwcoin_io.o ../lib/qwstate_io.o ../lib/qwprob_io.o ../lib/qwstatistics_io.o ../lib/qwoptions_io.o ../lib/qwoptions_io_read.o ../lib/qwextra_io.o
+ranlib ../lib/libqwalk.a
+gcc -c -o ../lib/qw1d.o qw1d.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc -c -o ../lib/qw1d_sub.o qw1d_sub.c -I../include -O2 -std=c99 -Wall -pedantic
+gcc ../lib/qw1d.o ../lib/qw1d_sub.o -L../lib -lm -lqwalk -I../include -O2 -std=c99 -Wall -pedantic -o ../bin/qw1d
+/usr/bin/ld: ../lib/libqwalk.a(qwlinks.o): in function `initBrokenLink2D':
+qwlinks.c:(.text+0x196): undefined reference to `pow'
+/usr/bin/ld: qwlinks.c:(.text+0x1c3): undefined reference to `pow'
+/usr/bin/ld: ../lib/libqwalk.a(qwmeasure.o): in function `measureState2D':
+qwmeasure.c:(.text+0x50c): undefined reference to `sqrt'
+/usr/bin/ld: ../lib/libqwalk.a(qwmeasure.o): in function `randMeasure2D':
+qwmeasure.c:(.text+0x9b1): undefined reference to `pow'
+/usr/bin/ld: qwmeasure.c:(.text+0x9e2): undefined reference to `pow'
+/usr/bin/ld: qwmeasure.c:(.text+0xabf): undefined reference to `pow'
+/usr/bin/ld: ../lib/libqwalk.a(qwmeasure.o): in function `randMeasure1D':
+qwmeasure.c:(.text+0xe28): undefined reference to `pow'
+/usr/bin/ld: qwmeasure.c:(.text+0xe53): undefined reference to `pow'
+/usr/bin/ld: ../lib/libqwalk.a(qwmeasure.o):qwmeasure.c:(.text+0xf54): more undefined references to `pow' follow
+/usr/bin/ld: ../lib/libqwalk.a(qwstate_io.o): in function `writeState1D':
+qwstate_io.c:(.text+0x93a): undefined reference to `cabs'
+/usr/bin/ld: qwstate_io.c:(.text+0x9f8): undefined reference to `cabs'
+/usr/bin/ld: ../lib/libqwalk.a(qwstate_io.o): in function `writeState2D':
+qwstate_io.c:(.text+0xe0e): undefined reference to `cabs'
+/usr/bin/ld: ../lib/libqwalk.a(qwstatistics_io.o): in function `writeStatistics':
+qwstatistics_io.c:(.text+0x127): undefined reference to `sqrt'
+/usr/bin/ld: ../lib/libqwalk.a(qwextra_io.o): in function `readBrokenLinkFile2D':
+qwextra_io.c:(.text+0x491): undefined reference to `pow'
+/usr/bin/ld: qwextra_io.c:(.text+0x4ca): undefined reference to `pow'
+/usr/bin/ld: qwextra_io.c:(.text+0x778): undefined reference to `pow'
+/usr/bin/ld: qwextra_io.c:(.text+0x7b4): undefined reference to `pow'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:55: ../bin/qw1d] Error 1

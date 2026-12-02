@@ -1,0 +1,86 @@
+{
+  "paper": {
+    "short": "marquezino2008-qwalk-aeax",
+    "title": "The QWalk simulator of quantum walks",
+    "year": 2008,
+    "doi": "10.1016/j.cpc.2008.02.019"
+  },
+  "field": "physics (quantum walks)",
+  "field_class": "physics",
+  "stack": "C/C++ (authors' QWalk 1.2 simulator from CPC Program Library AEAX_v1_0)",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "Figure 11(a), p. 17: probability at x=28 after 20,000 steps for the paper's Hadamard walk on a 100-site cycle. The figure gives approximately 0.086; the registered absolute tolerance is 0.005.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "QWalk 100-site cycle probability at x=28, T=20000",
+        "paper": 0.086,
+        "tol_abs": 0.005,
+        "ours": 0.08671086
+      }
+    ],
+    "determinism": "deterministic: coherent Hadamard walk with no random decoherence"
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' documented make in src fails at link time because the static QWalk library follows -lm. Reordering the link libraries via make's LINK variable builds the unchanged sources. The authors' examples/evencycle.in then runs and gives probability 0.08671086 at x=28, within the registered tolerance. The documented failure and patched build are preserved in evidence.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The documented `cd src; make` build reaches the link step but fails with unresolved math symbols because -lm precedes the static QWalk library.",
+    "log": "reports/marquezino2008-qwalk-aeax/evidence/original-build.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/marquezino2008-qwalk-aeax/recipe.sh",
+  "queue_commit": "1334a0a2d7e0919d19357973d9aab14e3905dd73",
+  "evidence": [
+    "reports/marquezino2008-qwalk-aeax/evidence/mendeley-filelist.json",
+    "reports/marquezino2008-qwalk-aeax/evidence/original-build.log",
+    "reports/marquezino2008-qwalk-aeax/evidence/build.log",
+    "reports/marquezino2008-qwalk-aeax/evidence/manifest.pre",
+    "reports/marquezino2008-qwalk-aeax/evidence/manifest.mid",
+    "reports/marquezino2008-qwalk-aeax/evidence/manifest.post",
+    "reports/marquezino2008-qwalk-aeax/evidence/patch-record.log",
+    "reports/marquezino2008-qwalk-aeax/evidence/pass1-recipe.log",
+    "reports/marquezino2008-qwalk-aeax/evidence/clean-pass2.log",
+    "reports/marquezino2008-qwalk-aeax/evidence/clean-pass2.dat",
+    "reports/marquezino2008-qwalk-aeax/evidence/toolchain.txt",
+    "reports/marquezino2008-qwalk-aeax/evidence/pass2-recipe.log",
+    "reports/marquezino2008-qwalk-aeax/evidence/archive-inspection.log",
+    "reports/marquezino2008-qwalk-aeax/evidence/paper-figure11.log",
+    "reports/marquezino2008-qwalk-aeax/evidence/evencycle-output.log"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "b4ca0c21ede23169d665ce6ca14a4c884581f1314522da5fd24c7a1f6f278647",
+    "compared": 74,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "make LINK=\"-L../lib -lqwalk -lm\""
+    ],
+    "manifests": {
+      "pre": "reports/marquezino2008-qwalk-aeax/evidence/manifest.pre",
+      "mid": "reports/marquezino2008-qwalk-aeax/evidence/manifest.mid",
+      "post": "reports/marquezino2008-qwalk-aeax/evidence/manifest.post"
+    }
+  }
+}

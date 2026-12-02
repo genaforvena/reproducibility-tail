@@ -1,0 +1,1 @@
+VALUE QWalk 100-site cycle probability at x=28, T=20000 0.08671086

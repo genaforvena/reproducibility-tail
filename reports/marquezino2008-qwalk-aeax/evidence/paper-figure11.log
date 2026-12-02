@@ -1,0 +1,89 @@
+(or binary) files.
+
+In Fig. 10 we have the probability distribution for a Hadamard walk in a one-
+dimensional infinite lattice [11,17,18,19]. We compare the coherent-evolution
+case with a decoherent one, where decoherence is introduced by random broken
+links. We could have introduced decoherence by means of random measure-
+ments as well. The probability of broken links in the example is p = 0.01. In
+both the coherent and in the decoherent cases we have executed T = 1000
+steps with qw1d. In the latter case we have taken as result the average over
+a hundred independent experiments. We note in the figure that, due to the
+number of steps being much higher than 1/p, the classical behaviour of the
+quantum walker has already emerged [9].
+
+
+                                                                                                      16
+                  0.018                                                                        0.0018
+
+                  0.016                                                                        0.0016
+
+                  0.014                                                                        0.0014
+
+                  0.012                                                                        0.0012
+    Probability
+
+
+
+
+                                                                                 Probability
+                   0.01                                                                         0.001
+
+                  0.008                                                                        0.0008
+
+                  0.006                                                                        0.0006
+
+                  0.004                                                                        0.0004
+
+                  0.002                                                                        0.0002
+
+                         0                                                                         0
+                         -1000 -800 -600 -400 -200   0   200 400 600 800 1000                      -1000 -800 -600 -400 -200   0   200 400 600 800 1000
+                                                     x                                                                         x
+
+    (a) Simulation with T = 1000 steps (b) Simulation with T = 1000 steps
+    and p = 0                          and p = 0.01, taking an ensemble of
+                                       100 experiments
+
+                  Fig. 10. Quantum walk on a one-dimensional lattice with broken links.
+
+                  0.09                                                                          0.014
+                                                                                                                                        limiting
+                  0.08                                                                         0.0135                                   uniform
+
+                  0.07                                                                          0.013
+
+                  0.06                                                                         0.0125
+    Probability
+
+
+
+
+                                                                                 Probability
+
+
+
+
+                  0.05                                                                          0.012
+
+                  0.04                                                                         0.0115
+
+                  0.03                                                                          0.011
+
+                  0.02                                                                         0.0105
+
+                  0.01                                                                           0.01
+
+                    0                                                                          0.0095
+                         0          20        40         60       80                                    0      20        40        60         80
+                                                     x                                                                         x
+
+    (a) Final probability distribution after (b) Stationary distribution approxi-
+    T = 2 · 104 steps                        mated with T = 105 steps
+
+                               Fig. 11. Quantum walk on the cycle with a hundred sites.
+In Fig. 11 we have the result of a Hadamard walk on the cycle [10,11] with
+a hundred sites after T = 2 · 104 time steps. Aharonov et al [13] proved
+that the quantum walk on a cycle with an odd number of sites mix to the
+uniform distribution. The same, however, does not hold in general for cycles
+with an even number of sites. This is clear in Fig. 11(b), where the stationary
+distribution was approximated with a large number of steps. One can also

@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "The MOLDY short-range molecular dynamics package",
+    "authors": [
+      "G.J. Ackland",
+      "K. D’Mellow",
+      "S.L. Daraszewicz",
+      "D.J. Hepburn",
+      "M. Uhrin",
+      "K. Stratford"
+    ],
+    "year": 2011,
+    "venue": "Computer Physics Communications 182(12), 2587-2604",
+    "doi": "10.1016/j.cpc.2011.07.014",
+    "url": "https://arxiv.org/abs/1107.2619"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/jdxjvrkstw/1",
+    "commit": "CPC Program Library AEJU_v1_0; Mendeley Data version 1, DOI 10.17632/jdxjvrkstw.1",
+    "archive": "CPC Program Library AEJU_v1_0, imported to Mendeley Data; archive aeju_v1_0.tar.gz, 6.39 MB, GPLv2"
+  },
+  "field": "physics (molecular dynamics)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the vacancy formation energy is calculated by molecular statics; the paper’s stochastic MD migration-energy fit is not claimed",
+    "location": "Section 6.2 and Table 3, p. 23 of the arXiv paper: the row ‘this work’ reports vacancy formation energy E_f^v = 1.72 eV.",
+    "metric": "Molecular-statics vacancy formation energy for α-iron, E_f^v.",
+    "paper_value": "1.72 eV",
+    "values": [
+      {
+        "name": "α-iron vacancy formation energy E_f^v",
+        "paper": 1.72,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "The paper prints the energy to 0.01 eV; half of the last printed unit is the rounding allowance for this deterministic static calculation."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes for a 2,000-atom vacancy calculation using molecular statics; the archive includes the required code and material modules.",
+    "data_size": "6.39 MB MOLDY archive; no external dataset is required.",
+    "data_licence": "GPLv2 for the public CPC archive; no external data."
+  },
+  "why": "The open paper reports a fixed static vacancy-energy result, and the original Fortran 95/OpenMP CPC program and material modules are publicly archived under GPLv2.",
+  "registered": "2026-12-02T12:31:00Z"
+}

@@ -24,13 +24,13 @@
   "basis": "-",
   "verdict": "blocked",
   "cause": null,
-  "attempt": "Blocked before build: the public Mendeley landing page loads, but its metadata, file-list and dataset ZIP endpoints returned HTTP 502 in tools/sandbox.sh --fetch. The legacy CPC host also failed DNS resolution. No archive bytes or paper code were obtained, so no numerical value is claimed.",
+  "attempt": "The official archive was recovered; the authors' unmodified Fortran source built and its shipped 31,250-atom bcc-iron reference input ran in the sandbox. The claim-specific vacancy setup (potential, supercell and energy comparison) remains unestablished, so no claim value was measured.",
   "queue_commit": "a17316a",
   "original_attempt": {
     "tried": true,
-    "outcome": "failed",
-    "reason": "Tried the registered official Mendeley dataset metadata API, root file-list API, and the dataset page's published ZIP download route in fetch mode; all returned HTTP 502. Also tried the registered legacy CPC summary host, which failed DNS resolution. The code itself could not be run because no archive bytes were obtained.",
-    "log": "reports/ackland2011-moldy-aeju/evidence/mendeley-zip-fetch.log"
+    "outcome": "succeeded",
+    "reason": "After official Mendeley fetch recovery, the authors' source compiled using the Makefile's documented gfortran route and the shipped bcc-iron reference run exited successfully. This was not the registered vacancy calculation; its paper-derived input details are still needed.",
+    "log": "reports/ackland2011-moldy-aeju/evidence/bcc-iron-reference-run-2026-12-02T1530Z.log"
   },
   "gates": {
     "G1": "pass",
@@ -47,7 +47,18 @@
     "reports/ackland2011-moldy-aeju/evidence/mendeley-files-fetch.log",
     "reports/ackland2011-moldy-aeju/evidence/mendeley-zip-fetch.log",
     "reports/ackland2011-moldy-aeju/evidence/mendeley-page-fetch.log",
-    "reports/ackland2011-moldy-aeju/evidence/archive-discovery.log"
+    "reports/ackland2011-moldy-aeju/evidence/archive-discovery.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-direct-route-retry-2026-12-02T1519Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-api-retry-2026-12-02T1520Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-metadata-retry-2026-12-02T1520Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-files-retry-2026-12-02T1521Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-files-root-retry-2026-12-02T1521Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-archive-fetch-2026-12-02T1522Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/original-build-2026-12-02T1523Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/toolchain-install-2026-12-02T1524Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/original-gfortran-build-2026-12-02T1526Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/original-gfortran-build-2026-12-02T1527Z.log",
+    "reports/ackland2011-moldy-aeju/evidence/bcc-iron-reference-run-2026-12-02T1530Z.log"
   ],
   "replayed": []
 }

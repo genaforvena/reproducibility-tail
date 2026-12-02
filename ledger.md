@@ -186,7 +186,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled catalogue item identifies only AEZD. The summary and associated program are gone; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled catalogue item identifies only AFAU. The summary and associated program are gone; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 117 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 116 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 43 (ran as documented).
 
 ## Results
 

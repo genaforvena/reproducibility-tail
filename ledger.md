@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-171 papers attempted.
+172 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
-| - | blocked or not yet run | 28 |
+| - | blocked or not yet run | 29 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 148, other 5, physics 8, statistics 6
-By stack: C/C++ 23, Fortran 129, Java 1, MATLAB/Octave 10, Python 2, R 5, other 1
-By decade: 0 1, 1960 7, 1970 21, 1980 14, 1990 54, 2000 45, 2010 29
+By field: astronomy 1, biology 2, ecology 1, numerics 148, other 5, physics 9, statistics 6
+By stack: C/C++ 23, Fortran 129, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
+By decade: 0 1, 1960 7, 1970 21, 1980 14, 1990 54, 2000 46, 2010 29
 
 Data as of 2026-12-02T12:05Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-02T12:05Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-171 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+172 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **827 candidates considered from 4 of 4 frames: 168 attempted (20%), 94 unreachable, 565 rejected.**
 
@@ -168,7 +168,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled item identifies only the CPC catalogue code ADNC. Its summary and associated program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | wayback, zenodo, software-heritage | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled item identifies only the CPC catalogue code ADPY. Its summary and program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | wayback, zenodo, software-heritage | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 112 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 113 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
 
 ## Results
 
@@ -234,6 +234,7 @@ Authors' original artifact, among all attempted papers: failed 112 (did not run)
 | [boland1972-gauss-simpson-439](reports/boland1972-gauss-simpson-439/result.md) | numerics · 1972 · Fortran | TEST01 (integral of F(X)*G(X) from -1 to 1, F=1, G=1/(1+x**2)), table row N = 10, VINT = 2.65082, as printed by the shipped reference output Fortran/Dp/Drivers/res. Registered by scout from the artifact's own output. Tolerance 1e-5 absolute, fixed before any run. (TEST01_VINT_N10) [shipped reference output] | 2.65082 ± 1e-05 | 2.65082 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [boland1972-product-trapezoidal-436](reports/boland1972-product-trapezoidal-436/result.md) | numerics · 1972 · Fortran | TEST01 N=10 VINT printed as 2.65114 in the authors' shipped res member of Netlib 436.gz by their driver.f calling PTRAP(-4, 4, 10, fn00=1, gn00=1/(1+x*x)) with the fixed weight matrix AM(1,1)=AM(2,2)=2, AM(1,2)=AM(2,1)=1; absolute tolerance 5e-6 (TEST01 N=10 VINT (shipped res)) [shipped reference output] | 2.65114 ± 5e-06 | 2.65114 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [boland1972-simpson-437](reports/boland1972-simpson-437/result.md) | numerics · 1972 · Fortran | VINT for TEST02 at N = 10 printed by Fortran/Dp/Drivers/driver.f (product Simpson, integral of exp(-x)*cos(x) from 0 to pi), against the shipped reference output Drivers/res (0.521610), tolerance abs 1e-6 (TEST02 product Simpson, N=10) [shipped reference output] | 0.52161 ± 1e-06 | 0.52161 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [bouriquet2004-kewpie-abea](reports/bouriquet2004-kewpie-abea/result.md) | physics · 2004 · not-stated | 238U fission time at 60 MeV excitation from the lower, 30 MeV averaged Figure 3 curve for friction beta = 5e21 s^-1; the lower-panel angular-momentum combination is not specified in the paper. (238U fission time at 60 MeV, beta=5e21 s^-1 (30 MeV averaged Figure 3 curve)) | 1.5e-18 ± 3e-19 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [boyd2005-prolate-lobatto-840](reports/boyd2005-prolate-lobatto-840/result.md) | numerics · 2005 · MATLAB/Octave | N=6, c=5: xprol(2) = -0.7456 and wprol(3) = 0.5305, the first vector printed in the shipped reference output Matlab/Dp/Drivers/Res, absolute tolerance 2e-4. (xprol(2), N=6, c=5) [shipped reference output] | -0.7456 ± 0.0002 | – | – | – | patched | ✓ ? ✓ ? | - | blocked | never clean |
 | [boyd2005-prolate-lobatto-840](reports/boyd2005-prolate-lobatto-840/result.md) | numerics · 2005 · MATLAB/Octave | N=6, c=5: xprol(2) = -0.7456 and wprol(3) = 0.5305, the first vector printed in the shipped reference output Matlab/Dp/Drivers/Res, absolute tolerance 2e-4. (wprol(3), N=6, c=5) [shipped reference output] | 0.5305 ± 0.0002 | – | – | – | patched | ✓ ? ✓ ? | - | blocked | never clean |
 | [brankin1997-rksuite90-771](reports/brankin1997-rksuite90-771/result.md) | numerics · 1997 · Fortran | The example eg_simple_c0_a (complex scalar dependent variable, RKSUITE_90 step_integrate, method high, tol 5e-23 thresholds) prints 'The cost of the integration in calls to F was' with the value 117, as in the shipped eg_simple_c0_a.r. Integer count, tol_abs 2 (fixed in the queue entry before any run). (calls to F, eg_simple_c0_a) [shipped reference output] | 117 ± 2 | 117 | 0 | 0% | patched (build-only; the build tool rewrote 1 files) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
@@ -506,7 +507,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | dependency-rot | 0 |
 | missing-code | 1 |
 | missing-data | 0 |
-| unstated-parameter | 2 |
+| unstated-parameter | 3 |
 | numerical-discrepancy | 4 |
 | nondeterminism | 0 |
 | platform | 0 |

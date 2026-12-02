@@ -1,0 +1,19 @@
+URL https://cpc.cs.qub.ac.uk/summaries/ABEA_v1_0.tar.gz
+curl: (6) Could not resolve host: cpc.cs.qub.ac.uk
+HTTP 000 bytes 0 final https://cpc.cs.qub.ac.uk/summaries/ABEA_v1_0.tar.gz
+curl_exit=6
+URL http://cpc.cs.qub.ac.uk/summaries/ABEA_v1_0.tar.gz
+curl: (6) Could not resolve host: cpc.cs.qub.ac.uk
+HTTP 000 bytes 0 final http://cpc.cs.qub.ac.uk/summaries/ABEA_v1_0.tar.gz
+curl_exit=6
+URL https://cpc.cs.qub.ac.uk/summaries/ABEA.html
+curl: (6) Could not resolve host: cpc.cs.qub.ac.uk
+HTTP 000 bytes 0 final https://cpc.cs.qub.ac.uk/summaries/ABEA.html
+curl_exit=6
+URL http://cpc.cs.qub.ac.uk/summaries/ABEA.html
+curl: (6) Could not resolve host: cpc.cs.qub.ac.uk
+HTTP 000 bytes 0 final http://cpc.cs.qub.ac.uk/summaries/ABEA.html
+curl_exit=6
+URL https://arxiv.org/pdf/nucl-th/0308020v1
+HTTP 200 bytes 214376 final https://arxiv.org/pdf/nucl-th/0308020v1
+curl_exit=0

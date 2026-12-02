@@ -1,0 +1,157 @@
+64155935a77d23e4ec1f6fc3a5d4c709bfa4ce726688021d570315fc0ff46b31  /work/paper.pdf
+/usr/bin/pdftotext
+rg: failed to read the file specified in RIPGREP_CONFIG_PATH: /home/mesh-home/reproducibility-tail/.mishe-tauftauf/ripgreprc: No such file or directory (os error 2)
+143-
+144-
+145-                                                                    2
+146:These results are commonly used in statistical decay codes. The average pre-scission neutron multiplicity is simply,
+147-                                                          nX
+148-                                                           max
+149-
+--
+155-
+156-                                                          3. Fission time
+157-
+158:  The average fission time is an interesting observable to test the dynamics of the cascade because it can be measured
+159-directly in some cases. We define it as
+160-                                                   Z +∞
+161-                                                           dPtot
+--
+225-complicated.
+226-   The complexity of the problem is eventually due to the multi-channel scheme as in any cascade code, not to
+227-the dynamics that could be easily added exactly to a statistical code, assuming that the Γ’s are time independent.
+228:Nevertheless, these equations have the merit to be exact, but based on an approximate average model. Since we are
+229-not only interested in the main stream decay channel but also small decay paths, a numerical solution is necessary. In
+230-addition, this model does take into consideration γ emissions that cool down nuclei. These results will then be useful
+231-for testing numerical scheme and understand physical results.
+--
+237-multi-channel cascade. In the code each time step is larger than the previous one: δti+1 = αδti . The alpha parameter
+238-permits to have an increasing time step along the cascade, and thus permits to take into account processes that can
+239-have very different time scales. The parameter α is usually set to 1.2 which permits to cover a wide range of excitation
+240:energy. Larger values of the parameter α may induce a divergence in the fission time calculation (equation 18) due
+241-to the multiplication of a small probability by a long time. The initial value δt0 is set to 1h̄/M eV . This choice is
+242-made so that initial time scale is longer than the mean collision time (around 0.1h̄/M eV ) and shorter than the mean
+243-evaporation time (few tens of h̄/M eV ). This value is physically reasonable for a wide range of application.
+--
+254-                                                                 i
+255-                                   Pn+1 (ti + δti ) = Pn+1 (ti )Dn+1 + Pn (ti )Nni .                                (28)
+256-
+257:This is for an averaged excitation energy.
+258-   In the multichannel scheme the representation is more complicated due to the interconnection between the different
+259-ways of disintegrations. However, the problem can be treated in the same framework. We can calculate the number
+260-                                                                                             Γf          t
+--
+262-                                                                                       i
+263-                                                                                           = Γnt (1 − e−Γn δti ) for each
+264-                                                                                               n
+265:nucleus n at the time ti . The fission time can easily be deduced with a discretised version of equation (18). With
+266-this framework we can solve more sophisticated dynamics including cooling by gamma emission or a transient time
+267-during which fission probability is reduced.
+268-
+--
+398-                                                          xk =        .                                                 (38)
+399-                                                                 2ωsd
+400-  Those formulae take into account the effect of the viscosity of the nuclear matter against the fission process, where
+401:βf is the reduced friction coefficient i.e. the friction coefficient divided by the inertia mass. Its value is not well known
+402-yet and set around 1019 s−1 to 1021 s−1 .
+403-  The notation for the width given in equation (35) will be simplified as ΓJf .
+404-
+--
+696-above which the fusion hindrance appears [35,36]. The calculations of the fusion probability are the same as the
+697-corresponding part of the HIVAP code [37].
+698-   KEWPIE code is designed in such a way that there are as few free parameters as possible. The only unconstrained
+699:value is the friction coefficient β for the Kramers factor (see equation (37)). The value of β is taken as 5 1020 s−1 .
+700:Setting the β to 5 1021 (consistent with the one body wall and window formula) reduces too much the fission and
+701-this lead to an increase of the residue cross section by roughly one order of magnitude which obviously overestimates
+702-the data as shown in figure 2. No other free parameters are used. It might suggest that the fusion hindrance exists
+703-somehow in those systems.
+--
+776-1640) indicates that the fusion process described by the transmission of the barrier with the full proximity potential
+777-is still enough to give a good evaluation of the fusion cross-section. The residue cross section of the xn evaporation
+778-processes are shown on figure 2.
+779:   As in the previous calculation shown in figure 1, β is set to 5.1020 s−1 . As we can see in the figure 2 the calculation
+780-well reproduces the experimental data as a whole. If we look more in details, we can see that the peaks of the
+781-distribution are always located at the suitable positions. The main discrepancies come from the widths of the peaks.
+782-The calculated distributions are a little narrower than those of experiment. This small disagreements would come
+783:both from the experimental and the theoretical accuracies. In experiment there is a kind of averaging over a range
+784-of excitation energy of the residue cross sections due to the resolution of the detection set-up and the lose of energy
+785-of the beam in the target, those effects making the distributions broader. On the theoretical side, the problem of
+786-the width of the evaporation can come from the assumption made on the duration of one decay step. In the usual
+--
+819-
+820-                                                     -6
+821-                                                10
+822:                                                      0   5     10         15   20   25     30    35     40    45
+823-                                                                                              Exitation energy (MeV)
+824-
+825-
+--
+833-
+834-                                                                     B. Dynamical observable
+835-
+836:   In order to test the dynamical description of the code, a suitable observable would be the fission time which could
+837-be easily calculated by using equation (18). The case of 238 U is particularly interesting because its fission barrier has
+838-roughly the same value as the neutron binding energy. Therefore, competition between the two channels occurs all
+839:along the disintegration chain and gives rise to very long fission times. The fission times were measured directly by
+840-crystal blocking techniques which are nuclear model independent [39].
+841:   Figure 3 shows a comparison between theoretical calculation done with KEWPIE code and data from reference
+842-[39]. We take only into account the competition between fission and neuton evaporation. Moreover, the emission of
+843-gamma ray are taken into account in this process since its cooling effect at the end of the decay, when low exitation
+844:energies are reached, affects the fission time. Those approximations are done in order to save calculation time but
+845:are resonable with respect to the evaluation of the fission time. In this experiment the angular momentum of the
+846-fissioning 238 U is suppose to be lower than 10h̄. In the calculation three values of the angular momentum 1h̄, 5h̄ and
+847-9h̄ are taken.
+848:   The upper part of the figure 3 shows the fission time (define by equation 18) as a function of the excitation energy.
+849:By a careful study of the output of the calculation, we noticed that the average value of the fission time is affected
+850-by very slow fission events at the end of the decay chain. The calculated results show some oscillations that are
+851-damped at high energy. The origin of these oscillations is mainly a threshold effect : to emit x neutrons a certain
+852:value of the energy must be reached. When the energy reachs the suitable value, the fission time increases due to
+853-the stronger competition between fission and evaporation. Since each neutron emitted carries some kinetic energy,
+854-proportionally to the temperature of the nucleus under consideration (square root of the energy), the period of the
+855-oscillations increases with excitation energy. However peaks are separated by roughly 20 MeV, which is a too large
+--
+879-
+880-                                                                                         Expriment
+881-                                                                                                      21 -1
+882:                                                                                         Friction 5 10 s
+883-                                               -16                                                    21 -1
+884-                                                                                         Friction 1 10 s
+885-                                        10                                                            20 -1
+886:                                                                                         Friction 5 10 s
+887-                                                                                                      19 -1
+888:                                                                                         Friction 5 10 s
+889-                                               -17
+890-                                        10
+891-                                               -18
+--
+915-
+916-   FIG. 3. Fission time of 238 U as a function of the excitation energy. The upper panel represents the calculation done with a
+917-step of excitation energy of 3 MeV with angular momentum of the compound nucleus J = 1, 5 and 9h̄. The lower panel shows
+918:an averaging of the calculation on a range of 30 MeV. The curves represent the calculation done with various values of the
+919:friction factor β. The symbol represent the experimental data.
+920-
+921-   We see that the experimental data present no oscillation, but have very large error bars. The huge size of the error
+922-bars would be the main argument to explain the absence of oscillations. Actually, if we plot the same calculation as
+923:in the upper panel but averaged on a range of 30 MeV (range comparable to the mean value of the error bars) shown
+924-in the lower panel of the figure 4, we can see that the oscillations roughly disappear.
+925-   The agreement between the experimental data and the calculation are reasonably good. The experimental value and
+926-the calculation are all in agreement within a range of roughly one order of magnitude. The evolution of the calculated
+927:curves as a function of the friction parameter β is rather strong when we go from β = 1 1021 s−1 to β = 5 1021 s−1
+928:this is due to the Kramers factor (see equation (37)) as describe in the section 1. It seems that the friction value
+929:of 5 1021 s−1 is the best to reproduce experimental data. However, we have to be careful on some points to give
+930-definitive conclusion: information is missing on angular momentum distribution. The reliability of the conclusion
+931-could probably be improved by having more information on the distribution of angular momentum as a function of
+932-the excitation energy.
+933:   We should notice that in those calculations the value of the reduce friction coefficient β that gives the best agreement
+934:with the data is 5 1021 s−1 and in the section IV A the value of β is set to 5 1020 s−1 . This difference in the suitable
+935-
+936-
+937-                                                                         13
+--
+943-
+944-   The KEWPIE code has been designed as a disintegration code dedicated specifically to the study of superheavy
+945-elements. Its conception is based on the idea of minimising the number of free parameters. So the only free parameter
+946:that is adjusted in the calculation is the reduced friction coefficient β. We have shown that the results of the
+947-calculation with such a high level of constraint of only one adjustable parameter are rather successful. The quality
+948-of the agreement is as good as other evaporation codes that are including more adjustable parameters. The results
+949-of the calculation on the superheavy elements show that the shell correction energy is a key physical quantity for

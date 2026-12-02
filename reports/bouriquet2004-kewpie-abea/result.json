@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "short": "bouriquet2004-kewpie-abea",
+    "title": "KEWPIE: A dynamical cascade code for decaying exited compound nuclei",
+    "year": 2004,
+    "doi": "10.1016/j.cpc.2003.10.002"
+  },
+  "field": "physics (nuclear decay)",
+  "stack": "not stated in the registered entry; the authors' artifact was not obtained",
+  "field_class": "physics",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "238U fission time at 60 MeV excitation from the lower, 30 MeV averaged Figure 3 curve for friction beta = 5e21 s^-1; the lower-panel angular-momentum combination is not specified in the paper.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "238U fission time at 60 MeV, beta=5e21 s^-1 (30 MeV averaged Figure 3 curve)",
+        "paper": 1.5e-18,
+        "tol_abs": 3e-19,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "unstated-parameter",
+  "attempt": "Blocked before implementation: the lower Figure 3 curve does not specify its angular-momentum input or aggregation rule. The paper reports J=1,5,9 for the upper panel and says the angular-momentum distribution is missing. The registered CPC source was attempted first but its host did not resolve; no code was run.",
+  "queue_commit": "d25a9fa861e8e6b8076959411d6ca25eae9413e9",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "Tried the registered CPC ABEA summary and ABEA_v1_0.tar.gz over HTTP and HTTPS in tools/sandbox.sh --fetch; all failed with curl exit 6 because cpc.cs.qub.ac.uk did not resolve. No code bytes were obtained or run.",
+    "log": "reports/bouriquet2004-kewpie-abea/evidence/original-fetch.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/bouriquet2004-kewpie-abea/evidence/original-fetch.log",
+    "reports/bouriquet2004-kewpie-abea/evidence/paper-inspection.log",
+    "reports/bouriquet2004-kewpie-abea/evidence/figure3-text.log",
+    "reports/bouriquet2004-kewpie-abea/note-to-scout.md"
+  ],
+  "replayed": []
+}

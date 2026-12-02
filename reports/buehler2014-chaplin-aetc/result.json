@@ -1,0 +1,100 @@
+{
+  "paper": {
+    "short": "buehler2014-chaplin-aetc",
+    "title": "CHAPLIN - Complex Harmonic Polylogarithms in Fortran",
+    "year": 2014,
+    "doi": "10.1016/j.cpc.2014.05.022"
+  },
+  "field": "computational physics (harmonic polylogarithms for particle physics)",
+  "stack": "Fortran 77",
+  "field_class": "physics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Real part of H(0,1,0,-1; 0.5), Section 5.3 Table 2, arXiv:1106.5739v1, PDF p. 20.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "hpl4_real",
+        "paper": 0.07785614184831391,
+        "tol_abs": 1e-13,
+        "ours": 0.07785614184831391
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered CPC archive hash matched. The first documented ./configure command failed because the shipped configure file is not executable. After installing the missing Fortran toolchain inside the fetch sandbox, the unmodified configure script was invoked through sh with F77 and FC set to the toolchain compiler; the authors' library and CPC test then ran. The recipe records three source manifests to prove the workaround changed no author source before build.",
+  "queue_commit": "8a8d5b5a71f86702841bc5800056e8f85cb401d7",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' documented ./configure command failed with Permission denied because the archive does not mark configure executable. A no-source-change invocation workaround (sh ./configure) was then used after installing the missing Fortran compiler in the sandbox.",
+    "log": "reports/buehler2014-chaplin-aetc/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/buehler2014-chaplin-aetc/recipe.sh",
+  "evidence": [
+    "reports/buehler2014-chaplin-aetc/evidence/micromamba",
+    "reports/buehler2014-chaplin-aetc/evidence/environment.explicit.txt",
+    "reports/buehler2014-chaplin-aetc/evidence/original-attempt.log",
+    "reports/buehler2014-chaplin-aetc/evidence/original-test.log",
+    "reports/buehler2014-chaplin-aetc/evidence/recipe-run.log",
+    "reports/buehler2014-chaplin-aetc/evidence/toolchain-missing.log",
+    "reports/buehler2014-chaplin-aetc/evidence/configure.log",
+    "reports/buehler2014-chaplin-aetc/evidence/make.log",
+    "reports/buehler2014-chaplin-aetc/evidence/install.log",
+    "reports/buehler2014-chaplin-aetc/evidence/manifest.pre",
+    "reports/buehler2014-chaplin-aetc/evidence/manifest.mid",
+    "reports/buehler2014-chaplin-aetc/evidence/manifest.post",
+    "reports/buehler2014-chaplin-aetc/evidence/replay-2026-12-02T172732Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-02T17:27:32Z",
+      "kind": "clean",
+      "values": {
+        "hpl4_real": 0.07785614184831391
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/buehler2014-chaplin-aetc/evidence/replay-2026-12-02T172732Z.log",
+      "seconds": 45
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "85b5854b9e5409442e2d1d7de548a763e59559fe0155b006beb818c1cc08de24",
+    "compared": 32,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "Makefile",
+        "config.h"
+      ]
+    },
+    "build_commands": [
+      "sh ./configure --prefix=/work/install",
+      "make -j2",
+      "make install"
+    ],
+    "manifests": {
+      "pre": "reports/buehler2014-chaplin-aetc/evidence/manifest.pre",
+      "mid": "reports/buehler2014-chaplin-aetc/evidence/manifest.mid",
+      "post": "reports/buehler2014-chaplin-aetc/evidence/manifest.post"
+    }
+  }
+}

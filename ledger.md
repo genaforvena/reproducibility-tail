@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-179 papers attempted.
+180 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 40 |
-| B | authors' code with build fixes | 100 |
+| B | authors' code with build fixes | 101 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
 | - | blocked or not yet run | 32 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 149, other 5, physics 15, statistics 6
-By stack: C/C++ 26, Fortran 133, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
-By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 56, 2000 49, 2010 30
+By field: astronomy 1, biology 2, ecology 1, numerics 149, other 5, physics 16, statistics 6
+By stack: C/C++ 26, Fortran 134, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
+By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 56, 2000 49, 2010 31
 
-Data as of 2026-12-02T17:03:54Z (the newest replay or funnel entry).
+Data as of 2026-12-02T17:27:32Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-179 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+180 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **864 candidates considered from 4 of 4 frames: 174 attempted (20%), 118 unreachable, 572 rejected.**
 
@@ -192,7 +192,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled catalogue item identifies only AECY. The CPC summary and associated program are unavailable; targeted searches and three archival fallbacks found no paper identity, method description, or result from which the computation could be rebuilt. | wayback, zenodo, software-heritage | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled catalogue item identifies only AELZ. Its CPC summary and associated program are unavailable; targeted searches and three archival fallbacks found no paper identity, method description, or result from which the computation could be rebuilt. | wayback, zenodo, software-heritage | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 118 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 44 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 119 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 44 (ran as documented).
 
 ## Results
 
@@ -270,6 +270,7 @@ Authors' original artifact, among all attempted papers: failed 118 (did not run)
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (function evaluation count (FEvals)) | 59 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (iteration count (it)) | 36 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (least function value) | 2.00536e-09 ± 1e-08 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
+| [buehler2014-chaplin-aetc](reports/buehler2014-chaplin-aetc/result.md) | physics · 2014 · Fortran | Real part of H(0,1,0,-1; 0.5), Section 5.3 Table 2, arXiv:1106.5739v1, PDF p. 20. (hpl4_real) | 0.0778561 ± 1e-13 | 0.0778561 | 0 | 0% | patched (build-only; the build tool rewrote 2 files) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [busa2005-arvo-adul](reports/busa2005-arvo-adul/result.md) | biology · 2005 · Fortran | Table 3, SA ∪ SB ∪ SC union volume for the three spheres specified in Section 6.2.2. (three_sphere_union_volume) | 144.367 ± 1e-05 | 144.367 | 9.09495e-13 | 0% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-02 ok |
 | [businger1969-csvd-358](reports/businger1969-csvd-358/result.md) | numerics · 1969 · Fortran | The first (largest) singular value returned by Algorithm 358 CSVD for TEST01's fixed-seed 5x5 complex matrix. (TEST01 largest singular value) [shipped reference output] | 2.43285 ± 1e-05 | 2.43285 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [cabay1997-vecpade-766](reports/cabay1997-vecpade-766/result.md) | numerics · 1997 · Fortran | ? (System S, z**1 coefficient matrix, entry (2,3), times 37 (RES1 value -131)) | -131 ± 0.5 | -131 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |

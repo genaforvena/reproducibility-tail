@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "muller2009-motion4d-aeex",
+    "title": "Motion4D – A library for lightrays and timelike worldlines in the theory of relativity",
+    "year": 2009,
+    "doi": "10.1016/j.cpc.2009.07.014"
+  },
+  "field": "physics (general relativity)",
+  "stack": "C/C++ (C++11)",
+  "field_class": "physics",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "Geodesic precession of the transported e1 tetrad vector after one circular orbit, from the authors' documented m4dTestCircular driver with argument 6; the shipped expected-results file gives 105.444588 degrees.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/muller2009-motion4d-aeex/evidence/m4dTestCircular.txt",
+      "sha256": "0838e8425ae20dccb41466bf0525e4b5d4da04b14936a6554800aa20b42c62d7",
+      "archive": "https://codeload.github.com/tauzero7/Motion4D/tar.gz/77c9b0787ef9bfeffbba144e57e6c2a45e2c99c7 (sha256 24243aff89afbf87889d9a113c83cf4dc2fa8d226d64b5cdcbd61fe9091c2f6d)"
+    },
+    "values": [
+      {
+        "name": "precession",
+        "paper": 105.444588,
+        "tol_abs": 1e-05,
+        "ours": 105.444588
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The pinned authors' source built with its documented CMake test option and GNU C++ 13.3.0 using -std=c++11. The documented command ./m4dTestCircular 6 printed 105.444588 degrees on both passes; both complete point-output files have SHA-256 62cf5bb86ab443d078f3a0391daaccd33796d7635066990feb005214c9baa3a5 and match byte-for-byte. The driver deliberately returns status 1 after printing the result (testCircular.cpp line 172); the recipe records this source behavior and accepts status 1 only when the final value line is present.",
+  "queue_commit": "247a2fbef70533138cf6449ba8d2debd6852038c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' source built and the documented driver completed the full calculation and printed the registered value. Its source explicitly returns status 1 after printing that value; this is recorded rather than hidden. GSL 2.8, missing from the sandbox root, was installed in the fetch sandbox from the pinned explicit environment. No source was changed.",
+    "log": "reports/muller2009-motion4d-aeex/evidence/original-run.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/muller2009-motion4d-aeex/recipe.sh",
+  "evidence": [
+    "reports/muller2009-motion4d-aeex/evidence/source.tar.gz",
+    "reports/muller2009-motion4d-aeex/evidence/micromamba.tar.bz2",
+    "reports/muller2009-motion4d-aeex/evidence/environment.explicit.txt",
+    "reports/muller2009-motion4d-aeex/evidence/m4dTestCircular.txt",
+    "reports/muller2009-motion4d-aeex/evidence/fetch-inspection.log",
+    "reports/muller2009-motion4d-aeex/evidence/source-inspection.log",
+    "reports/muller2009-motion4d-aeex/evidence/dependency-fetch.log",
+    "reports/muller2009-motion4d-aeex/evidence/original-attempt.log",
+    "reports/muller2009-motion4d-aeex/evidence/original-run.log",
+    "reports/muller2009-motion4d-aeex/evidence/run-status.log",
+    "reports/muller2009-motion4d-aeex/evidence/driver-inspection.log",
+    "reports/muller2009-motion4d-aeex/evidence/recipe-run.log"
+  ],
+  "replayed": []
+}

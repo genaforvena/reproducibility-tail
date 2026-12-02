@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Algebraic tools for dealing with the atomic shell model. I. Wavefunctions and integrals for hydrogen-like ions",
+    "authors": [
+      "Andrey Surzhykov",
+      "Peter Koval",
+      "Stephan Fritzsche"
+    ],
+    "year": 2005,
+    "venue": "Computer Physics Communications 165, 139–156 (2005)",
+    "doi": "10.1016/j.cpc.2004.09.004",
+    "url": "https://citeseerx.ist.psu.edu/document?doi=0a59db4f0fa4abf1c3ce783d54b6e906b3846850&repid=rep1&type=pdf"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/public-files/datasets/8tfxjkfwh4/files/f4f29b41-644c-4b68-b877-9aa7e1bd3685/file_downloaded",
+    "commit": "Mendeley Data CPC archive ADUQ_v1_0, dataset DOI 10.17632/8tfxjkfwh4.1",
+    "archive": "aduq_v1_0.tar.gz, sha256 a7888120f7259d62c770db56ac8687ce32e9328af2ff8717170a351a0246616e",
+    "note": "The published archive contains the DIRAC Maple package and manual. The paper requires Maple 8; execution requires a valid Maple licence. The archive was inspected but not run."
+  },
+  "field": "physics (atomic wavefunctions and radial transition integrals)",
+  "stack": "other",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 4.3, pp. 154–155, output of Dirac_IJ_radial(IL0, 0.01877198124, 1, 1, -1, 2.072432345, -1, free): −0.23633058961153083452 × 10^-5 atomic units.",
+    "metric": "Analytic radial bound-free integral I^0_(L=1)(q;a,b) for hydrogen 1s ionization into an s-wave continuum state at Eγ=70 eV, with q=0.01877198124 a.u. and Ef=2.072432345 a.u.",
+    "paper_value": "-0.23633058961153083452e-5",
+    "values": [
+      {
+        "name": "I^0_(L=1)(q;a,b), analytic DIRAC integral",
+        "paper": -0.0000023633058961153083452,
+        "tol_abs": 0.00000000000001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.00000000000001,
+      "basis": "The paper prints 20 significant digits for the analytic integral and reports agreement with the independent numerical integral through 16 digits. A 1e-14 absolute tolerance retains roughly nine significant digits at this value while allowing minor Maple-version rounding. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute for the analytic Dirac_IJ_radial call; the paper reports about 145 seconds on a 1 GHz processor for the slower direct numerical integral. Requires licensed Maple 8 or compatible Maple.",
+    "data_size": "About 163 KB compressed; no external data.",
+    "data_licence": "CPC program licence is listed as none; Maple 8 is proprietary and requires a valid software licence."
+  },
+  "why": "The paper gives a fully specified hydrogenic radial-integral calculation, a numerical result, and an independent numerical cross-check; the archived Maple package contains the authors' DIRAC implementation.",
+  "registered": "2026-12-02T20:40:00Z"
+}

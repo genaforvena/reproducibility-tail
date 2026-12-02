@@ -30,7 +30,7 @@
   "verdict": "blocked",
   "cause": "platform",
   "attempt": "The author's driver compiled with Open Watcom FORTRAN 77 2.0 beta, but its generator source caused compiler error CP-09 and SIGSEGV, including with optimization disabled and syntax-only mode. No executable was linked or run, so no value was produced.",
-  "queue_commit": "01ea446",
+  "queue_commit": "7355d70",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",

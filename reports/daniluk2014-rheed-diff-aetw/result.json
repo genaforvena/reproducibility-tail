@@ -1,0 +1,73 @@
+{
+  "paper": {
+    "short": "daniluk2014-rheed-diff-aetw",
+    "title": "RHEED intensities from two-dimensional heteroepitaxial nanoscale systems",
+    "year": 2014,
+    "doi": "10.1016/j.cpc.2014.07.003"
+  },
+  "field": "physics (reflection high-energy electron diffraction from heteroepitaxial layers)",
+  "stack": "C/C++",
+  "field_class": "physics",
+  "stack_class": "C/C++",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Shipped reference curve Test_Data_Fig_7/1.dat inside aetw_v1_0.tar.gz, first row: glancing angle 0.5, specular intensity 0.146495.",
+    "reference": {
+      "file": "reports/daniluk2014-rheed-diff-aetw/evidence/Fig7-curve-1.dat",
+      "sha256": "6198774b1c96eab8036e45b6e87508aeb2b1969552985228559754a2be1df7b2",
+      "archive": "https://data.mendeley.com/public-files/datasets/hh4ym65vtv/files/98333e00-5714-4ab4-91fa-76c5a39a21ce/file_downloaded (sha256 b1f459d5152aad4a6977a06dd8d1518ec0763ee5dfc4ef345dc322dabe8ba3f2)"
+    },
+    "metric": "RHEED specular-beam intensity at glancing angle 0.5, from the Figure 7 calculation reproduced by the C++ program.",
+    "paper_value": "0.146495",
+    "values": [
+      {
+        "name": "Figure 7 intensity at glancing angle 0.5 (curve 1)",
+        "paper": 0.146495,
+        "tol_abs": 1e-06,
+        "ours": 0.146495
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-06,
+      "basis": "The shipped curve prints six decimal places; 1e-6 absolute covers the rounding unit and minor platform rounding while keeping the printed result fixed. Set before any run."
+    }
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "attempt": "The unmodified author program compiled with its documented g++ command and completed in the sandbox. Its Figure 7 curve 1 contains 500 rows numerically identical to the shipped reference curve; maximum absolute intensity difference was 0.",
+  "queue_commit": "c7faa00806df3996310cd450f028c23b8e1a1c0b",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors’ documented g++ build and default Figure 7 calculation completed and reproduced all 500 numeric rows of the shipped curve.",
+    "log": "reports/daniluk2014-rheed-diff-aetw/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/daniluk2014-rheed-diff-aetw/recipe.sh",
+  "evidence": [
+    "reports/daniluk2014-rheed-diff-aetw/claimed",
+    "reports/daniluk2014-rheed-diff-aetw/evidence/original-attempt.log",
+    "reports/daniluk2014-rheed-diff-aetw/evidence/Fig7-curve-1.dat"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-02T22:10:36Z",
+      "kind": "clean",
+      "values": {
+        "Figure 7 intensity at glancing angle 0.5 (curve 1)": 0.146495
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/daniluk2014-rheed-diff-aetw/evidence/replay-2026-12-02T221036Z.log",
+      "seconds": 16
+    }
+  ]
+}

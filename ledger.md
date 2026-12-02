@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-182 papers attempted.
+183 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 40 |
+| A | authors' code, run clean | 41 |
 | B | authors' code with build fixes | 101 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
 | - | blocked or not yet run | 34 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 16, statistics 6
-By stack: C/C++ 26, Fortran 135, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 2
-By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 57, 2000 49, 2010 31
+By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 17, statistics 6
+By stack: C/C++ 27, Fortran 135, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 2
+By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 57, 2000 49, 2010 32
 
-Data as of 2026-12-02T21:26:38+00:00 (the newest replay or funnel entry).
+Data as of 2026-12-02T22:10:36Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-182 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+183 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **910 candidates considered from 4 of 4 frames: 178 attempted (20%), 149 unreachable, 583 rejected.**
 
@@ -223,7 +223,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code ACCO. The summary host fails DNS, no Wayback capture was found, and archive searches did not identify a paper or recover its code. With no paper identity or method description, there is no basis to rebuild the computation or locate a checkable claim. No paper code was run. | wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code ADLS. The summary host fails DNS, no Wayback capture was found, and archive searches did not identify a paper or recover its code. With no paper identity or method description, there is no basis to rebuild the computation or locate a checkable claim. No paper code was run. | wayback, zenodo | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 121 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 44 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 121 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 45 (ran as documented).
 
 ## Results
 
@@ -313,6 +313,7 @@ Authors' original artifact, among all attempted papers: failed 121 (did not run)
 | [costantini1997-bvspis-770](reports/costantini1997-bvspis-770/result.md) | numerics · 1997 · Fortran | The shipped Drivers/Dp/RES member of Netlib 770.gz prints -0.159087947 in EXAMPLE N.1 under VALUES OF THE FIRST DERIVATIVES AT THE KNOTS / I D(I), row 0: the D(0) spline coefficient computed by the authors' double-precision DBVSDR driver from the fixed 11 points in data1 (N=3, K=1, OPT=210, EPS=KMAX=MAXSTP=0). Absolute tolerance 1e-7 (EXAMPLE 1 D(0) (shipped RES)) [shipped reference output] | -0.159088 ± 1e-07 | -0.159088 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [damore1999-invltf-796](reports/damore1999-invltf-796/result.md) | numerics · 1999 · Fortran | The computed inverse Laplace value FCAL for test function 4 at t=12.0, as printed in the authors' shipped res. (FCAL test function 4, t=12.0 (shipped res)) [shipped reference output] | 10.1262 ± 5e-06 | 10.1262 | 1e-06 | 20% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [damore2014-reliadiff-946](reports/damore2014-reliadiff-946/result.md) | numerics · 2014 · C/C++ | DEMO2 default run: f_comp at x = 5.00e+00 in the shipped output_demo2.txt is 1.29653819e+00. Registered by scout from the artifact's own reference output. Tolerance 2e-8 absolute, fixed before any run. (RELIADIFF_FCOMP_X5) [shipped reference output] | 1.29654 ± 2e-08 | 1.29654 | 0 | 0% | patched (build-only; the build tool rewrote 1977 files) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [daniluk2014-rheed-diff-aetw](reports/daniluk2014-rheed-diff-aetw/result.md) | physics · 2014 · C/C++ | ? (Figure 7 intensity at glancing angle 0.5 (curve 1)) [shipped reference output] | 0.146495 ± 1e-06 | 0.146495 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-02 ok |
 | [davis2004-umfpack-832](reports/davis2004-umfpack-832/result.md) | numerics · 2004 · C/C++ | The 'numeric factorization flops' value printed for the west0067 matrix (HB/west0067.rua, 67 by 67, 294 entries) by the shipped reference output UMFPACK/Demo/umf4.out, 1.41920e+04, agrees with the value the rerun prints for the same matrix within absolute tolerance 0.05 (registered before any run; the claim is the code's own shipped reference output, not a value from the paper). (flops_west0067) [shipped reference output] | 14192 ± 0.05 | 14192 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [davis2010-klu-907](reports/davis2010-klu-907/result.md) | numerics · 2010 · C/C++ | KLU demo, condest for ../Matrix/w156.mtx: 1.79787e+09, as printed by the shipped Matlab/KLU/Demo/kludemo.out. Registered by scout from the artifact's own reference output. Tolerance 5e4 absolute, fixed before any run. (KLU_CONDEST_W156) [shipped reference output] | 1.79787e+09 ± 50000 | 1.79787e+09 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [deboor1980-solveblok-546](reports/deboor1980-solveblok-546/result.md) | numerics · 1980 · Fortran | The DETERMINANT printed by the shipped test program for its fixed 11 by 11 almost block diagonal test matrix agrees with the program's own reference constant 2.418821899E6 within absolute tolerance 5.0 (registered before any run; the claim is the code's own reference constant, not a value from the paper). (DETERMINANT_546_TEST) [shipped reference output] | 2.41882e+06 ± 5 | 2.41882e+06 | 0.901 | 18% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |

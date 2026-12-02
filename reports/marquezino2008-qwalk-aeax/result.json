@@ -67,6 +67,14 @@
       "log": "reports/marquezino2008-qwalk-aeax/evidence/replay-not-run-2026-12-02T134820Z.log",
       "why": "recipe exited 22 before printing any value",
       "seconds": 12
+    },
+    {
+      "utc": "2026-12-02T14:05:18Z",
+      "kind": "not-run",
+      "exit": 22,
+      "log": "reports/marquezino2008-qwalk-aeax/evidence/replay-not-run-2026-12-02T140518Z.log",
+      "why": "recipe exited 22 before printing any value",
+      "seconds": 13
     }
   ],
   "patch": {

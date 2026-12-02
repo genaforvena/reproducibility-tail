@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-183 papers attempted.
+184 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
-| - | blocked or not yet run | 34 |
+| - | blocked or not yet run | 35 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 17, statistics 6
-By stack: C/C++ 27, Fortran 135, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 2
-By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 57, 2000 49, 2010 32
+By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 18, statistics 6
+By stack: C/C++ 27, Fortran 135, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
+By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 57, 2000 50, 2010 32
 
 Data as of 2026-12-02T22:35:20+00:00 (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-02T22:35:20+00:00 (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-183 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+184 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **938 candidates considered from 4 of 4 frames: 179 attempted (19%), 172 unreachable, 587 rejected.**
 
@@ -246,7 +246,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code AELL. Its summary and code archive could not be recovered; without the paper identity or method description, there is no basis to rebuild the computation or locate a numeric claim. No paper code was run. | wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code ABGA. Its summary and code archive could not be recovered; without the paper identity or method description, there is no basis to rebuild the computation or locate a numeric claim. No paper code was run. | wayback, zenodo | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 121 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 45 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 122 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 45 (ran as documented).
 
 ## Results
 
@@ -557,6 +557,7 @@ Authors' original artifact, among all attempted papers: failed 121 (did not run)
 | [smith2001-fm-814](reports/smith2001-fm-814/result.md) | numerics · 2001 · Fortran | SampleFM (sample 3, Zeta(3) by Gosper's series at 60 digits in the FM package) prints Zeta(3) = 1.202056903159594285...; the value rounded to double, 1.2020569031595942, must agree within absolute tolerance 1e-15 (fixed in the queue entry). (Zeta(3) sample 3) [shipped reference output] | 1.20206 ± 1e-15 | 1.20206 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [smith2010-fm-911](reports/smith2010-fm-911/result.md) | numerics · 2010 · Fortran | SampleFM (author's sample driver) sample 2 prints the real root of x**5-3x**4+x**3-4x**2+x-6 to 500 decimal places; its double rounding 3.1206562153267265 agrees with the registered value to 1e-15 absolute. (real root of x**5-3x**4+x**3-4x**2+x-6 (SampleFM.out sample 2, 500-digit value rounded to double; the first 16 significant digits are 3.120656215326726)) [shipped reference output] | 3.12066 ± 1e-15 | 3.12066 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [snyder1993-fresnel-723](reports/snyder1993-fresnel-723/result.md) | numerics · 1993 · Fortran | C(x), Fresnel cosine integral, double precision, at x = 1.0, as printed by the authors' double-precision driver DRDFRENL. Registered tolerance: abs 1e-6. (C(1.0)) [shipped reference output] | 0.779893 ± 1e-06 | 0.779893 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [surzhykov2005-dirac-radial-integral-aduq](reports/surzhykov2005-dirac-radial-integral-aduq/result.md) | physics · 2005 · other | Section 4.3, pp. 154–155: Dirac_IJ_radial(IL0, 0.01877198124, 1, 1, -1, 2.072432345, -1, free) = -0.23633058961153083452 × 10^-5 atomic units. (I^0_(L=1)(q;a,b), analytic DIRAC integral) | -2.36331e-06 ± 1e-14 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [thomas1978-imug-aaaj](reports/thomas1978-imug-aaaj/result.md) | numerics · 1978 · other | CPC Program Summary for catalogue AAAJ: gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2) is 5. (gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2)) | 5 ± 0.5 | – | – | – | - | · · · · | - | blocked | never clean |
 | [thompson2013-incgamneg-926](reports/thompson2013-incgamneg-926/result.md) | numerics · 2013 · Fortran | Summary of in_gamma_test, menu choice 2 (compare with the shipped Maple data), summary mode 1: the count of evaluations with 53 correct binary digits is 30540 (tol +/-100), out of 51051 evaluations in total (exact). Registered by scout (queue entry); the value is the shipped reference RES, not a verified paper table (ACM refuses the article from this sandbox). (OCCURRENCES_53_DIGITS) [shipped reference output] | 30540 ± 100 | 30540 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [thompson2013-incgamneg-926](reports/thompson2013-incgamneg-926/result.md) | numerics · 2013 · Fortran | Summary of in_gamma_test, menu choice 2 (compare with the shipped Maple data), summary mode 1: the count of evaluations with 53 correct binary digits is 30540 (tol +/-100), out of 51051 evaluations in total (exact). Registered by scout (queue entry); the value is the shipped reference RES, not a verified paper table (ACM refuses the article from this sandbox). (TOTAL_EVALUATIONS) [shipped reference output] | 51051 ± 0 | 51051 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |

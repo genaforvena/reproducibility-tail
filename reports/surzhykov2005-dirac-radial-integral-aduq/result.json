@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "surzhykov2005-dirac-radial-integral-aduq",
+    "title": "Algebraic tools for dealing with the atomic shell model. I. Wavefunctions and integrals for hydrogen-like ions",
+    "year": 2005,
+    "doi": "10.1016/j.cpc.2004.09.004"
+  },
+  "field": "physics (atomic wavefunctions and radial transition integrals)",
+  "field_class": "physics",
+  "stack": "Maple DIRAC package (authors' archive ADUQ_v1_0)",
+  "stack_class": "other",
+  "claim": {
+    "text": "Section 4.3, pp. 154–155: Dirac_IJ_radial(IL0, 0.01877198124, 1, 1, -1, 2.072432345, -1, free) = -0.23633058961153083452 × 10^-5 atomic units.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "I^0_(L=1)(q;a,b), analytic DIRAC integral",
+        "paper": -0.0000023633058961153083452,
+        "tol_abs": 0.00000000000001,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The published archive was fetched in the sandbox and its SHA-256 matched the registered digest. Its Read.me identifies the code as a Maple library and documents loading it with with(dirac). The original attempt in the sandbox failed before Maple could read the package because the maple executable is not installed. No claim value was produced.",
+  "queue_commit": "a21b5fa",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The sandbox has no maple executable (command not found, exit 127). The authors distribute a Maple library and the registered cost notes require a valid Maple licence; no licensed Maple runtime is available in this environment.",
+    "log": "reports/surzhykov2005-dirac-radial-integral-aduq/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "A Maple 8 or compatible Maple runtime with a valid licence available inside the sandbox. The authors' README says the code is a Maple library loaded with with(dirac); this host's sandbox reports maple: not found. Resolver: human owner for licensed software availability. Bounded action: provide an authorized Maple runtime inside the sandbox or identify an already licensed compatible installation. Disposition: continue when that runtime is available; until then the claim remains unmeasured.",
+    "trigger": "licensed Maple runtime available inside the sandbox"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/surzhykov2005-dirac-radial-integral-aduq/claimed",
+    "reports/surzhykov2005-dirac-radial-integral-aduq/evidence/fetch-inspect.log",
+    "reports/surzhykov2005-dirac-radial-integral-aduq/evidence/package-readme.log",
+    "reports/surzhykov2005-dirac-radial-integral-aduq/evidence/original-attempt.log"
+  ],
+  "replayed": []
+}

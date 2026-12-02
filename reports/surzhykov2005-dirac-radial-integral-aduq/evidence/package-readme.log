@@ -1,0 +1,61 @@
+ 
+
+           U S E R' s  G U I D E  for  I N S T A L L A T I O N
+       
+============================================================================
+============================================================================
+
+             Information for user's of the DIRAC package.
+             Last modification:        13. September 2002
+
+============================================================================
+============================================================================
+
+
+i)   Installation of Maple libaries for the DIRAC package
+---------------------------------------------------------
+
+(The DIRAC program code is distributed as a Maple library.)
+
+
+To install the dirac package, it is sufficient to make the following two
+changes:
+
+(a) Inside of dot.mapleinit in the dirac root directory, please, replace 
+    the entry
+
+    /home/surz/dirac2004/lib  ---> [user-home]/.../dirac2004/lib
+    
+    in the line: libname := convert(cat(`/home/surz/dirac2004/lib`,......
+    
+where the path name [user-home]/.../dirac2004 must describe the correct path 
+to your current installation of the DIRAC program. Then, the module 
+with(dirac) should be available in all Maple sessions, 
+independently of where the session has been started.
+
+(b) Copy the file dot.mapleinit in the dirac root directory into your
+    home directory where it is read in from MAPLE
+
+     cp dot.mapleinit ---> [user-home]/.mapleinit
+
+
+ii) Available documentation
+----------------------------
+
+For a quick reference to all procedures at user's level, please, see 
+the file dirac-commands.pdf in the subdirectory ./doc/.
+
+
+iii)  List of files and subdirectories in the dirac root directory
+-----------------------------------------------------------------
+
+Inside of the dirac root directory, the following files and directories
+are distributed:
+
+  ./lib
+  ./doc
+  Read.me
+  dot.mapleinit
+  
+
+-- maple availability --

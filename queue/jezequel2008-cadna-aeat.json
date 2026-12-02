@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "CADNA: a library for estimating round-off error propagation",
+    "authors": [
+      "Fabienne Jézéquel",
+      "Jean-Marie Chesneaux"
+    ],
+    "year": 2008,
+    "venue": "Computer Physics Communications 178(12), 933–955 (2008)",
+    "doi": "10.1016/j.cpc.2008.02.003",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0010465508000775"
+  },
+  "code": {
+    "url": "https://elsevier.digitalcommonsdata.com/datasets/gngr3v5ztr/1",
+    "commit": "Elsevier Data Repository v1, DOI 10.17632/gngr3v5ztr.1; CPC archive AEAT_v1_0",
+    "archive": "aeat_v1_0.tar.gz, 553 KB, listed on the Elsevier Data Repository record for CADNA",
+    "note": "Public CPC Fortran 90 archive for CADNA; the paper identifies the library's Fortran examples and Section 5 test runs. The archive was not executed during registration. CPC licence permits academic/non-profit use and prohibits redistribution."
+  },
+  "field": "numerics (floating-point round-off error analysis)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 5.3, Example 3: using IEEE double precision arithmetic with rounding to nearest, the paper reports `Determinant = 0.3028594438809703D-64` for Gaussian elimination without pivoting on the size-11 Hilbert matrix with a(i,j)=1/(i+j−1).",
+    "metric": "IEEE double-precision computed determinant from the paper's Gaussian elimination example, compared with the printed result.",
+    "paper_value": "0.3028594438809703D-64",
+    "values": [
+      {
+        "name": "Hilbert size-11 determinant, IEEE double, no pivoting",
+        "paper": 3.028594438809703e-65,
+        "tol_abs": 1e-67
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-67,
+      "basis": "Fixed before any run. The article reports the computed value 3.028594438809703e-65 and exact determinant 3.0190953344493e-65, a difference of about 9.50e-68; 1e-67 allows a comparable amount of compiler-level variation while requiring the same double-precision computation."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 CPU minutes for the seven small library test examples, including setup; the claimed determinant calculation is only an 11-by-11 elimination.",
+    "data_size": "No external data; the archived tarball is listed as 553 KB and contains the library and test examples.",
+    "data_licence": "CPC licence permits academic/non-profit use and does not permit redistribution; no external data."
+  },
+  "why": "The article reports a numerical determinant produced by its included Gaussian-elimination test, and the public Fortran archive supplies the CADNA library and examples; the selected computed output requires executing the numerical method.",
+  "registered": "2026-12-02T09:48:00Z"
+}

@@ -28,11 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 172 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**829 candidates considered from 4 of 4 frames: 168 attempted (20%), 96 unreachable, 565 rejected.**
+**830 candidates considered from 4 of 4 frames: 168 attempted (20%), 97 unreachable, 565 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 200 | 178 | 89% | 13 | 96 | 69 |
+| cpc-library | 2767 | 200 | 179 | 90% | 13 | 97 | 69 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
@@ -51,7 +51,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | restricted-data | 0 |
 | gpu | 1 |
 | other | 23 |
-| unreachable-code | 96 |
+| unreachable-code | 97 |
 | unreachable-data | 0 |
 
 Survivorship: each stack's count (and share) among all candidates considered, and among those attempted.
@@ -64,7 +64,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 55 (7%) | 9 (5%) |
 | Python | 5 (1%) | 2 (1%) |
 | R | 7 (1%) | 1 (1%) |
-| not-stated | 145 (17%) | 1 (1%) |
+| not-stated | 146 (18%) | 1 (1%) |
 | other | 26 (3%) | 1 (1%) |
 
 ### Unreachable
@@ -169,6 +169,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled item identifies only the CPC catalogue code ADPY. Its summary and program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | wayback, zenodo, software-heritage | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item identifies only the catalogue code ACBC. The summary and associated program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item identifies only the catalogue code AEXG. The summary and associated program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
+| None | None · not-stated | unreachable-code: The sampled CPC item identifies only the catalogue code ADPQ. The summary and associated program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 
 Authors' original artifact, among all attempted papers: failed 113 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
 

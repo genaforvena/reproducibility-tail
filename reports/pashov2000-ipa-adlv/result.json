@@ -1,0 +1,111 @@
+{
+  "paper": {
+    "short": "pashov2000-ipa-adlv",
+    "title": "Construction of potential curves for diatomic molecular states by the IPA method",
+    "year": 2000,
+    "doi": "10.1016/S0010-4655(00)00010-2"
+  },
+  "field": "physics (diatomic molecular potential curves)",
+  "field_class": "physics",
+  "stack": "Fortran 77 (authors' IPA and SCHROED programs)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The first computed-energy record for v=0, J=10 in the authors' shipped Energout.tst is 54.09668, with an absolute tolerance of 5e-6.",
+    "source": "artifact-reference",
+    "determinism": "deterministic (fixed bundled test inputs)",
+    "reference": {
+      "file": "reports/pashov2000-ipa-adlv/evidence/reference-Energout.tst",
+      "archive": "adlv_v1_0.zip, SHA-256 1d0b460fc95bad58d333b90c545a694f527eb262e1484c35b600de2ceb707fa4; TESTRUN.ZIP/Energout.tst",
+      "sha256": "a0aece92076b7bd314f40d34f63b77e8d131da73710e4f418d373b0053ff28fd"
+    },
+    "values": [
+      {
+        "name": "EOUT_V0_J10",
+        "paper": 54.09668,
+        "tol_abs": 5e-06,
+        "ours": 54.09668
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Exact command: bash reports/pashov2000-ipa-adlv/recipe.sh. The archive SHA-256 matched the registration. The first sandbox compile in the default Fortran mode failed on an argument-size diagnostic at IPA.FOR:784; the source also uses Windows-era case-insensitive and leading-space file names. The successful run compiled the two authors' programs separately with pinned GNU Fortran 9.5.0 in legacy mode and created filesystem aliases to the unchanged bundled test files. The authors' source files were identical before and after the build (two source files compared; no changes). The generated Energout.tst record for v=0, J=10 was 54.09668, exactly matching the shipped reference. The reference bytes and produced bytes are saved under evidence/.",
+  "queue_commit": "3360855c0c3162712ebd7c93c9d33443f299f14b",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' Fortran sources did not compile in default GNU Fortran mode because IPA.FOR passes arrays sized 202 elements to a routine declared for 400 elements; the unmodified test files also use Windows-era filename behavior unavailable on Linux. No source was changed. The default-mode compile failure is preserved in the original-attempt log.",
+    "log": "reports/pashov2000-ipa-adlv/evidence/original-attempt-recipe.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/pashov2000-ipa-adlv/recipe.sh",
+  "evidence": [
+    "reports/pashov2000-ipa-adlv/claimed",
+    "reports/pashov2000-ipa-adlv/evidence/fetch-inspect.log",
+    "reports/pashov2000-ipa-adlv/evidence/fetch-toolchain.log",
+    "reports/pashov2000-ipa-adlv/evidence/compiler-lock.txt",
+    "reports/pashov2000-ipa-adlv/evidence/original-attempt-recipe.log",
+    "reports/pashov2000-ipa-adlv/evidence/manifest.pre",
+    "reports/pashov2000-ipa-adlv/evidence/manifest.mid",
+    "reports/pashov2000-ipa-adlv/evidence/manifest.post",
+    "reports/pashov2000-ipa-adlv/evidence/recipe-run.log",
+    "reports/pashov2000-ipa-adlv/evidence/reference-Energout.tst",
+    "reports/pashov2000-ipa-adlv/evidence/reference-Energout.sha256",
+    "reports/pashov2000-ipa-adlv/evidence/produced-Energout.tst",
+    "reports/pashov2000-ipa-adlv/evidence/replay-2026-12-02T230517Z.log",
+    "reports/pashov2000-ipa-adlv/evidence/replay-not-run-2026-12-02T230336Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-02T23:03:36Z",
+      "kind": "not-run",
+      "exit": 127,
+      "log": "reports/pashov2000-ipa-adlv/evidence/replay-not-run-2026-12-02T230336Z.log",
+      "why": "recipe exited 127 before printing any value",
+      "seconds": 25
+    },
+    {
+      "utc": "2026-12-02T23:05:17Z",
+      "kind": "clean",
+      "values": {
+        "EOUT_V0_J10": 54.09668
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/pashov2000-ipa-adlv/evidence/replay-2026-12-02T230517Z.log",
+      "seconds": 34
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "1d0b460fc95bad58d333b90c545a694f527eb262e1484c35b600de2ceb707fa4",
+    "compared": 2,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "tools/sandbox.sh pashov2000-ipa-adlv -- sh -c 'cd /work/run && /work/fortran9/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -o schroed.exe SCHROED.FOR'",
+      "tools/sandbox.sh pashov2000-ipa-adlv -- sh -c 'cd /work/run && /work/fortran9/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -o ipa.exe IPA.FOR'"
+    ],
+    "manifests": {
+      "pre": "reports/pashov2000-ipa-adlv/evidence/manifest.pre",
+      "mid": "reports/pashov2000-ipa-adlv/evidence/manifest.mid",
+      "post": "reports/pashov2000-ipa-adlv/evidence/manifest.post"
+    }
+  }
+}

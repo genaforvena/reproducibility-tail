@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "CosmoTransitions: Computing cosmological phase transition temperatures and bubble profiles with multiple fields",
+    "authors": [
+      "Carroll L. Wainwright"
+    ],
+    "year": 2012,
+    "venue": "Computer Physics Communications 183 (2012), 2006–2013",
+    "doi": "10.1016/j.cpc.2012.04.004",
+    "url": "https://arxiv.org/abs/1109.4189"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/rrcnrp3dkx/1",
+    "archive": "CPC Program Library deposit imported to Mendeley Data, CosmoTransitions catalogue AEML_v1_0, dataset DOI 10.17632/rrcnrp3dkx.1, version 1.",
+    "commit": "Mendeley Data version 1 (CPC archive AEML_v1_0); dataset landing page resolves and identifies this as the archived CPC program. Author GitHub repository: https://github.com/clwainwright/CosmoTransitions, observed HEAD 70e1ef746b0285c97b4b24a35c81f3ce8ffc8f52; the rerun should prefer the CPC archive version.",
+    "note": "The article says the reproducible two-field example uses testModels.model1 with Table 1 parameters and calls getPhases(), calcTcTrans(), and calcFullTrans() with defaults (Section 5.2). No paper code was run during registration."
+  },
+  "field": "cosmology (finite-temperature phase transitions)",
+  "stack": "Python",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 5.2, paragraph beginning 'Figure 7 shows the phase structure': the system tunnels to the new phase via a first-order transition at T = 128.1 GeV; Figure 9 labels the same high-temperature bubble profile T=128.1 GeV. The paper specifies reproduction inputs immediately after this result and gives model parameters in Table 1.",
+    "metric": "High-temperature first-order phase transition nucleation temperature in the two-field test model, GeV.",
+    "paper_value": "128.1 GeV",
+    "values": [
+      {
+        "name": "high-temperature nucleation temperature",
+        "paper": 128.1,
+        "tol_abs": 0.05
+      }
+    ],
+    "tolerance": {
+      "abs": 0.05,
+      "basis": "Fixed before any run. The paper prints this temperature to 0.1 GeV, so half a unit in the last reported digit is the resolution-aware absolute tolerance."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "About 1 minute for the full two-dimensional model analysis on the paper's stated 2.5 GHz CPU; allow under 10 minutes for setup and run on CPU.",
+    "data_size": "No external scientific data; the model and parameters are specified in the paper. CPC source/test archive size was not exposed on the landing page checked.",
+    "data_licence": "The Mendeley record is marked CPC; the paper's program summary says 'Licensing provisions: none'. No separate licence text was visible in the inspected metadata."
+  },
+  "why": "The paper gives a runnable two-field example and its nucleation temperature, with parameters and API calls specified; the numerical transition temperature requires executing the phase-finding and tunneling methods.",
+  "registered": "2026-12-02T02:38:12Z"
+}

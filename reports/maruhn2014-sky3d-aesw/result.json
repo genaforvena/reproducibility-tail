@@ -1,0 +1,68 @@
+{
+  "paper": {
+    "short": "maruhn2014-sky3d-aesw",
+    "title": "The TDHF code Sky3D",
+    "year": 2014,
+    "doi": "10.1016/j.cpc.2014.04.008"
+  },
+  "field": "nuclear physics",
+  "stack": "Fortran",
+  "field_class": "physics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "16O binding energy with SkI3 at 0.5 fm grid spacing and Nx*dx=24 fm, Figure 2 / Section 2.10.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "16O binding energy at 0.5 fm grid spacing",
+        "paper": -118.691,
+        "tol_abs": 0.0005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "attempt": "The author v1.0 code was fetched at the registered commit, built after installing a sandbox-local compiler, and run first with the supplied 1 fm SV-bas test input. For the registered figure conditions, the input was copied and set to SkI3, 48 points per axis, and 0.5 fm. It returned -118.6918 MeV. The paper source has no accompanying numeric data table or printed -118.691 value, so the oracle/tolerance cannot be verified; see note-to-scout.md. No claim or tolerance was edited.",
+  "queue_commit": "5fbc7163703fa2fcdba11c8bcef2f01f0d87cc9b",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The first documented build failed because gfortran was absent; after installing it in the sandbox the source built. The documented redirect still failed because main3d.f90 opens a literal file named for005. The supplied 1 fm input completed after a for005 symlink workaround; the registered SkI3/grid conditions required an input configuration patch.",
+    "log": "reports/maruhn2014-sky3d-aesw/evidence/original-build-failed.log"
+  },
+  "patch": {
+    "kind": "source",
+    "archive_sha256": null,
+    "compared": 0,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": ["test input configuration for SkI3 and 0.5 fm grid"]
+    },
+    "tool": {"modified": [], "removed": [], "added": []},
+    "build_commands": ["make -C Code"]
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "na",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "recipe": "reports/maruhn2014-sky3d-aesw/recipe.sh",
+  "evidence": [
+    "reports/maruhn2014-sky3d-aesw/evidence/original-build-failed.log",
+    "reports/maruhn2014-sky3d-aesw/evidence/original-run.stderr",
+    "reports/maruhn2014-sky3d-aesw/evidence/original-1fm.stdout",
+    "reports/maruhn2014-sky3d-aesw/evidence/original-1fm.conver.res",
+    "reports/maruhn2014-sky3d-aesw/evidence/registered-grid.stdout",
+    "reports/maruhn2014-sky3d-aesw/evidence/registered-grid.conver.res",
+    "reports/maruhn2014-sky3d-aesw/evidence/registered-skI3.stdout",
+    "reports/maruhn2014-sky3d-aesw/evidence/registered-skI3.conver.res",
+    "reports/maruhn2014-sky3d-aesw/evidence/conda-explicit.txt",
+    "reports/maruhn2014-sky3d-aesw/evidence/source-archive.sha256"
+  ],
+  "replayed": []
+}

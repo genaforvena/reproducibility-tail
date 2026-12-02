@@ -20,4 +20,4 @@ Run `bash reports/muller2009-motion4d-aeex/recipe.sh`. It fetches and verifies t
 
 ## Evidence
 
-The original build and invocation are recorded in `evidence/original-run.log`; the explicit return status and produced output are in `evidence/run-status.log`. The exact two-pass clean recipe is in `evidence/recipe-run.log`. Archive, micromamba package archive, explicit environment lock, and the shipped reference bytes are retained under `evidence/`. The scratch run tree is disposable and will be removed after commit.
+The original build and invocation are recorded in `evidence/original-run.log`; the explicit return status and produced output are in `evidence/run-status.log`. The exact two-pass clean recipe is in `evidence/recipe-run.log`. A separate clean replay on 2026-12-02 agreed and set G5 to pass; see `evidence/replay-2026-12-02T170354Z.log`. Archive, micromamba package archive, explicit environment lock, and the shipped reference bytes are retained under `evidence/`. The scratch run tree is disposable and will be removed after commit.

@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "short": "ackland2011-moldy-aeju",
+    "title": "The MOLDY short-range molecular dynamics package",
+    "year": 2011,
+    "doi": "10.1016/j.cpc.2011.07.014"
+  },
+  "field": "physics (molecular dynamics)",
+  "stack": "Fortran 95/OpenMP",
+  "field_class": "physics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 6.2 and Table 3, p. 23: molecular-statics vacancy formation energy for α-iron, E_f^v = 1.72 eV.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "α-iron vacancy formation energy E_f^v",
+        "paper": 1.72,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "Blocked before build: the public Mendeley landing page loads, but its metadata, file-list and dataset ZIP endpoints returned HTTP 502 in tools/sandbox.sh --fetch. The legacy CPC host also failed DNS resolution. No archive bytes or paper code were obtained, so no numerical value is claimed.",
+  "queue_commit": "a17316a",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "Tried the registered official Mendeley dataset metadata API, root file-list API, and the dataset page's published ZIP download route in fetch mode; all returned HTTP 502. Also tried the registered legacy CPC summary host, which failed DNS resolution. The code itself could not be run because no archive bytes were obtained.",
+    "log": "reports/ackland2011-moldy-aeju/evidence/mendeley-zip-fetch.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/ackland2011-moldy-aeju/claimed",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-api-fetch.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-files-fetch.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-zip-fetch.log",
+    "reports/ackland2011-moldy-aeju/evidence/mendeley-page-fetch.log",
+    "reports/ackland2011-moldy-aeju/evidence/archive-discovery.log"
+  ],
+  "replayed": []
+}

@@ -13,7 +13,7 @@
   "code": {
     "url": "https://data.mendeley.com/datasets/b93c846dhs/1",
     "commit": "CPC Program Library AEAX_v1_0; Mendeley Data version 1, DOI 10.17632/b93c846dhs.1",
-    "archive": "aeax_v1_0.tar.gz, 168 KB, CPC catalogue AEAX_v1_0; GPLv2"
+    "archive": "aeax_v1_0.tar.gz, 168 KB, CPC catalogue AEAX_v1_0; sha256 b4ca0c21ede23169d665ce6ca14a4c884581f1314522da5fd24c7a1f6f278647; GPLv2"
   },
   "field": "physics (quantum walks)",
   "stack": "C/C++",

@@ -1,0 +1,7 @@
+paper=Buša et al. (2005), Sections 2.2-2.3 and 6.2.2
+basis=reimplemented; original archive fetch is recorded in evidence/original-attempt.txt
+python=Python 3.12.3
+sandbox=tools/sandbox.sh; CPU=200%; memory=3G; wall=3600s; no network
+Python 3.12.3
+VALUE three_sphere_union_volume 144.366968221715496
+VALUE three_sphere_union_volume 144.366968221715496

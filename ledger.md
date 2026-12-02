@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 147, other 5, physics 5, s
 By stack: C/C++ 23, Fortran 126, Java 1, MATLAB/Octave 10, Python 1, R 5, other 1
 By decade: 0 1, 1960 7, 1970 21, 1980 14, 1990 54, 2000 43, 2010 27
 
-Data as of 2026-12-02T03:00:28Z (the newest replay or funnel entry).
+Data as of 2026-12-02T03:03:49Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -206,7 +206,7 @@ Authors' original artifact, among all attempted papers: failed 111 (did not run)
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (function evaluation count (FEvals)) | 59 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (iteration count (it)) | 36 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [buckley1994-minimize-734](reports/buckley1994-minimize-734/result.md) | numerics · 1994 · Fortran | Shipped reference run Drivers/Sp/res2 of driver2.f90 (Rosenbrock, from (-1.2, 1), acc 0.001): least function value 0.20053597E-08, 59 function evaluations, 36 iterations (least function value) | 2.00536e-09 ± 1e-08 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
-| [busa2005-arvo-adul](reports/busa2005-arvo-adul/result.md) | biology · 2005 · Fortran | Table 3, SA ∪ SB ∪ SC union volume for the three spheres specified in Section 6.2.2. (three_sphere_union_volume) | 144.367 ± 1e-05 | 144.367 | 9.09495e-13 | 0% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
+| [busa2005-arvo-adul](reports/busa2005-arvo-adul/result.md) | biology · 2005 · Fortran | Table 3, SA ∪ SB ∪ SC union volume for the three spheres specified in Section 6.2.2. (three_sphere_union_volume) | 144.367 ± 1e-05 | 144.367 | 9.09495e-13 | 0% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-02 ok |
 | [businger1969-csvd-358](reports/businger1969-csvd-358/result.md) | numerics · 1969 · Fortran | The first (largest) singular value returned by Algorithm 358 CSVD for TEST01's fixed-seed 5x5 complex matrix. (TEST01 largest singular value) [shipped reference output] | 2.43285 ± 1e-05 | 2.43285 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [cabay1997-vecpade-766](reports/cabay1997-vecpade-766/result.md) | numerics · 1997 · Fortran | ? (System S, z**1 coefficient matrix, entry (2,3), times 37 (RES1 value -131)) | -131 ± 0.5 | -131 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [caliari2008-padua2d-886](reports/caliari2008-padua2d-886/result.md) | numerics · 2008 · Fortran | Normalized true error of the Padua interpolant at degree 60 for the Franke function F1 on the unit square (drvrec, FAMILY 1, NTG1 100), Table I of the pre-publication draft: 2E-11. Absolute tolerance 5e-12 (the printed value stands for [1.5E-11, 2.5E-11]). Registered 2026-11-27T03:28Z. (normalized true error, F1, degree 60, square) | 2e-11 ± 5e-12 | 2.468e-11 | 4.68e-12 | 94% ⚠ | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |

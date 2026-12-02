@@ -18,4 +18,6 @@ The Python implementation is in `impl/arvo_union.py`. It follows the stereograph
 
 Exact rerun command: `rtk proxy bash reports/busa2005-arvo-adul/recipe.sh`. The recipe copied the implementation and input into scratch and ran each pass through `tools/sandbox.sh` with no network. Python was 3.12.3; sandbox limits were memory 3 GiB, CPU quota 200%, 3,600-second wall cap, and read-only root. Both pass logs contain `VALUE three_sphere_union_volume 144.366968221715496`; each has SHA256 `9de502768cffabb3d69657a616b69377c8a069a76a7431ac6537b67c851b9b7a`. Failed implementation outputs and the diagnosed clockwise-integration bug are retained in `evidence/implementation-debug.txt`.
 
+Scheduled clean replay (G5): `rtk proxy python3 tools/replay.py --repo . --id busa2005-arvo-adul` exited 0 at `2026-12-02T03:03:49Z`. It ran the recipe from a clean scratch directory and reproduced `VALUE three_sphere_union_volume 144.3669682217155`, agreeing with the recorded value; see `evidence/replay-2026-12-02T030349Z.log`. The replay runner removed this paper's scratch directory after the run. `result.json` now records the clean replay and G5 pass.
+
 The CPC archive remained unavailable, so the result does not verify its original Fortran implementation. No second implementation was used as a cross-check.

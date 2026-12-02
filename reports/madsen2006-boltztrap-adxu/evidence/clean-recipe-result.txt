@@ -1,0 +1,5 @@
+Clean recipe run (recipe.sh): tools/sandbox.sh --fetch verified archive and reference hashes, micromamba installed conda-forge tcsh 6.24.16, then tools/sandbox.sh ran the shipped wrapper and executable with network disabled.
+tcsh: 6.24.16 (Astron) 2025-07-09 (x86_64-unknown-linux)
+Program: FORTRAN STOP TRANSPORT END; exit 0; elapsed 1:15.27
+Produced CoSb3.trace sha256: fc4a157f4c3cd41f4661e8e5f37b9aef2114b6daff2f09dca626a2ca50dcb7cd
+VALUE CoSb3_S_Ef04048_T50_VK 2.8991166e-06

@@ -1,0 +1,59 @@
+{
+  "paper": {
+    "short": "madsen2006-boltztrap-adxu",
+    "title": "BoltzTraP. A code for calculating band-structure dependent quantities",
+    "year": 2006,
+    "doi": "10.1016/j.cpc.2006.03.007"
+  },
+  "field": "physics (thermoelectric transport)",
+  "field_class": "physics",
+  "stack": "Fortran 90 (CPC archive includes source, a WIEN2k-style tcsh wrapper, and a prebuilt static executable)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Authors' shipped CoSb3.trace first numeric row: Seebeck coefficient S at Ef=0.4048 Ry and T=50 K, 0.28991166E-05 V/K. The reference file is shipped in the registered CPC archive; tolerance 1e-10 V/K was fixed before the run.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "CoSb3_S_Ef04048_T50_VK",
+        "paper": 2.8991166e-06,
+        "tol_abs": 1e-10,
+        "ours": 2.8991166e-06
+      }
+    ],
+    "reference": {
+      "file": "reports/madsen2006-boltztrap-adxu/evidence/CoSb3.trace",
+      "sha256": "3f81719614484855f398cfaa37787f60178e9d07d5ae022810e90e58186e5d35",
+      "archive": "Elsevier/Mendeley Data DOI 10.17632/9gx4dy6j9c.1, adxu_v1_0.tar.gz, SHA-256 b64d260e26c468015f82a44af148ae0ca1d11e7ecd92ffc9c2fd847beb31cbdd",
+      "note": "The kept trace is the exact archive member, hash-checked against the queue registration."
+    }
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' archive includes a prebuilt statically linked BoltzTrap executable and the documented x_trans wrapper. Initial wrapper invocation failed because the host has no /bin/csh; the archive Makefile also cannot build here because Intel ifc is absent. After installing conda-forge tcsh=6.24.16 inside the fetch sandbox, the unmodified wrapper ran the shipped executable in the no-network sandbox and exited 0 with FORTRAN STOP TRANSPORT END. The recomputed target row is 0.28991166E-05 V/K, matching the registered number exactly at printed precision. The generated full trace hash differs from the shipped file; the claimed value does not.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The first documented wrapper invocation failed because /bin/csh is missing, and make failed because the shipped Makefile calls absent Intel ifc. Following the method's toolchain/dependency recovery rule, tcsh was installed inside the sandbox and the unchanged x_trans wrapper was invoked through tcsh; the shipped static executable completed and produced the registered value.",
+    "log": "reports/madsen2006-boltztrap-adxu/evidence/original-attempt.log"
+  },
+  "queue_commit": "07feae33e931fc5032a7d702fa2fdf831aac5ee2",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/madsen2006-boltztrap-adxu/recipe.sh",
+  "evidence": [
+    "reports/madsen2006-boltztrap-adxu/evidence/CoSb3.trace",
+    "reports/madsen2006-boltztrap-adxu/evidence/produced-CoSb3.trace",
+    "reports/madsen2006-boltztrap-adxu/evidence/original-attempt-failures.log",
+    "reports/madsen2006-boltztrap-adxu/evidence/original-attempt.log",
+    "reports/madsen2006-boltztrap-adxu/evidence/clean-run.log",
+    "reports/madsen2006-boltztrap-adxu/evidence/clean-recipe-result.txt"
+  ],
+  "stack_note": "Archive-supplied prebuilt executable (ELF 32-bit, statically linked); wrapper runtime tcsh 6.24.16 from conda-forge inside sandbox."
+}

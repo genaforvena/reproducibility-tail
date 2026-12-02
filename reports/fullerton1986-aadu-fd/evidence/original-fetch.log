@@ -1,0 +1,11 @@
+Original-artifact retrieval attempt (2026-12-02; sandbox only)
+
+Registered URL: https://elsevier.digitalcommonsdata.com/datasets/g9vtcj5f8r/1
+Exact command: tools/sandbox.sh --fetch fullerton1986-aadu-fd -- bash -lc 'curl -fL --retry 2 -D /work/fetch.headers -o /work/aadu.download https://elsevier.digitalcommonsdata.com/datasets/g9vtcj5f8r/1; rc=$?; echo curl_exit=$rc; ls -l /work/aadu.download; file /work/aadu.download; sha256sum /work/aadu.download; head -c 500 /work/aadu.download; exit $rc'
+Outcome: curl exit 0, HTTP landing page fetched (113716 bytes, HTML, SHA-256 0fbadbd8db201eb0c623df8b94dc39cfb3bfc6a8e7ce625eb7cc3ac010213d43), not the source archive. Preserved at original-fetch-page.html.
+
+Follow-up retrieval probes, also run with tools/sandbox.sh --fetch:
+- https://api.mendeley.com/datasets/g9vtcj5f8r/versions/1/files returned HTTP 401 JSON: {"message":"Could not access resource because: No auth header","errorId":"oauth/NOT_AUTHORIZED"}; preserved at api-files-401.json.
+- https://data.mendeley.com/public-files/datasets/g9vtcj5f8r/files returned HTTP 404 HTML; preserved at public-files-404.html.
+
+No authors' program bytes were obtained and no paper code was run. Original execution remains unattempted; next retrieve the dataset file listing/download route without credentials, then build and run the original package in the sandbox. These retrieval failures do not establish that the registered artifact is unavailable.

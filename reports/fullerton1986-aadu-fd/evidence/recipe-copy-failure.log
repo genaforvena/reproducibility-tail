@@ -1,0 +1,9 @@
+Command: rtk bash reports/fullerton1986-aadu-fd/recipe.sh
+Date: 2026-12-02 UTC
+
+The recipe fetched and verified aadu_v1_0.gz and compiled the patched source, then exited while trying to copy /work/compat-build.log onto itself. The sandbox scratch directory is mounted at /work, so that in-sandbox copy was unnecessary; the recipe also had not yet written compat-driver.out. Observed diagnostics:
+
+cp: '/work/compat-build.log' and './compat-build.log' are the same file
+cp: cannot stat '/work/compat-driver.out': No such file or directory
+
+No numerical output was recorded by this failed recipe attempt. The copy step was moved to the host side of the sandbox boundary; the compile and paper execution remain inside tools/sandbox.sh.

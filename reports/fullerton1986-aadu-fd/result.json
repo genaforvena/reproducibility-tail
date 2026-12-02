@@ -1,0 +1,68 @@
+{
+  "paper": {
+    "short": "fullerton1986-aadu-fd",
+    "title": "Generalized Fermi-Dirac integrals — FD, FDG, FDH",
+    "year": 1986,
+    "doi": "10.1016/0010-4655(86)90129-3"
+  },
+  "field": "physics (plasma statistics)",
+  "field_class": "physics",
+  "stack": "Fortran (CPC Program Library AADU_v1_0)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Published test-run output, first output page labeled FD, p. 183: XNU=0.5 and ALPHA=100 prints 0.66674892047782E+03. Registered before the run; absolute tolerance 1e-9.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "FD(0.5, 100) test-run output",
+        "paper": 666.74892047782,
+        "tol_abs": 1e-09,
+        "ours": 666.7489204778
+      }
+    ],
+    "determinism": "deterministic: fixed function index and argument; no random input"
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The unchanged authors' source did not compile with gfortran 16.2.0: the listing preamble, obsolete PROGRAM header and Cray octal machine constants are incompatible. The compatibility patch removes the three listing records, modernizes only the PROGRAM declaration and supplies IEEE host machine constants through standard intrinsics. No FD/FDG/FDH algorithm, coefficient, driver input, or claim parameter was changed. The authors' FD driver then ran and printed 0.66674892047780E+03 for XNU=0.5, ALPHA=100, within 2e-11 of the paper value.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "After installing conda-forge gfortran 16.2.0 in the sandbox and compiling unchanged source as fixed-form Fortran, compilation failed on the three listing records, obsolete program header, and Cray octal r1mach constants; no executable was produced.",
+    "log": "reports/fullerton1986-aadu-fd/evidence/original-f77-build.log"
+  },
+  "queue_commit": "d25a9fa861e8e6b8076959411d6ca25eae9413e9",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/fullerton1986-aadu-fd/recipe.sh",
+  "evidence": [
+    "reports/fullerton1986-aadu-fd/evidence/aadu_v1_0.gz",
+    "reports/fullerton1986-aadu-fd/evidence/original-f77-build.log",
+    "reports/fullerton1986-aadu-fd/evidence/environment-explicit.txt",
+    "reports/fullerton1986-aadu-fd/evidence/compat-build.log",
+    "reports/fullerton1986-aadu-fd/evidence/compat-driver.out",
+    "reports/fullerton1986-aadu-fd/evidence/recipe-run.log",
+    "reports/fullerton1986-aadu-fd/evidence/recipe-copy-failure.log",
+    "reports/fullerton1986-aadu-fd/evidence/replay-2026-12-02T130125Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-02T13:01:25Z",
+      "kind": "clean",
+      "values": {
+        "FD(0.5, 100) test-run output": 666.7489204778
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fullerton1986-aadu-fd/evidence/replay-2026-12-02T130125Z.log",
+      "seconds": 60
+    }
+  ]
+}

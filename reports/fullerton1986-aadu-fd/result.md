@@ -1,0 +1,9 @@
+# Fullerton and Rinker (1986): FD(0.5, 100)
+
+**Verdict: reproduced. Basis: patched.** The paper prints `0.66674892047782E+03`; the authors' FD test driver, compiled with a compiler compatibility patch, printed `0.66674892047780E+03` (666.74892047780). The absolute difference is `2e-11`, inside the registered `1e-9` tolerance.
+
+The original source was tried first in the sandbox and did not compile with gfortran 16.2.0. The archive is a gzip-compressed single fixed-form Fortran file. The patch removes its three listing records, replaces its obsolete `program main(tty,output=tty,tape6)` declaration with `program main`, and replaces five Cray-specific octal `r1mach` constants with host IEEE `tiny`, `huge`, `epsilon`, `2*epsilon`, and `log10(2)`. The authors' test driver and FD algorithm, coefficients, and registered input row remain unchanged. The source transformer is `impl/compat.py`; the exact rerun recipe is `recipe.sh`.
+
+**Command and pins.** `tools/sandbox.sh fullerton1986-aadu-fd -- bash -lc 'gzip -dc aadu_v1_0.gz > aadu.source; python3 /work/compat.py; PATH=/work/gfortran-env/bin:$PATH x86_64-conda-linux-gnu-gfortran -ffixed-form -fdec -std=legacy -ffixed-line-length-72 -fdefault-real-8 /work/aadu.compat.f -o /work/aadu.compat.exe; /work/aadu.compat.exe'`. Compiler: conda-forge gfortran 16.2.0, installed by micromamba 2.5.0 inside the sandbox. Artifact SHA-256: `acca1bd2d081d062da8a9c0550e5af1d52a62d9fd1aeacf2b58196cbd38e9ab0`.
+
+The unchanged compile failure is retained in `evidence/original-f77-build.log`; successful compile diagnostics and full driver output are retained in `evidence/compat-build.log` and `evidence/compat-driver.out`. The clean recipe and replay printed the same value; the replay is recorded in `result.json`. I also retained the initial recipe failure, which occurred after compilation when an unnecessary scratch-file copy targeted the same file, and then fixed the recipe.

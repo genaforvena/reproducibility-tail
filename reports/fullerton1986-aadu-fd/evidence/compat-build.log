@@ -1,0 +1,70 @@
+/work/aadu.compat.f:1870:8:
+
+ 1870 |      1  32hfdh     xnu must be half integer, 32, 1, kxer)               AADU1870
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1872:8:
+
+ 1872 |      1  51hfdh     xnu must be -0.5, 0.5 or 1.5 for xmu gt 0.0,         AADU1872
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1875:8:
+
+ 1875 |      1  32hfdh     xmu must be 0, 1, 2 or 3, 32, 1, kxer)               AADU1875
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1877:8:
+
+ 1877 |      1  42hfdh     illegal combination of xnu and xmu, 42, 1, kxer)     AADU1877
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1881:8:
+
+ 1881 |      1  37hfdh     alpha so small fdh underflows, 37, 6, ixer)          AADU1881
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1885:8:
+
+ 1885 |      1  34hfdh     alpha so big fdh overflows, 34, 7, jxer)             AADU1885
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1233:8:
+
+ 1233 |      2  43hfdg     xnu must be integer multiple of 0.5, 43, 1, kxer)    AADU1233
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1235:8:
+
+ 1235 |      1  32hfdg     xnu is lt  0.0 or gt 2.5, 32, 1, kxer)               AADU1235
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1239:8:
+
+ 1239 |      1  37hfdg     alpha so small fdg underflows, 37, 4, ixer)          AADU1239
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:1244:8:
+
+ 1244 |      1  34hfdg     alpha so big fdg overflows, 34, 5, jxer)             AADU1244
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:907:8:
+
+  907 |      1  43hfd      xnu must be integer multiple of 0.5, 43, 1, kxer)    AADU0907
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:909:8:
+
+  909 |      1  32hfd      xnu is lt -0.5 or gt 4.0, 32, 1, kxer)               AADU0909
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:913:8:
+
+  913 |      1  36hfd      alpha so small fd underflows, 36, 2, ixer)           AADU0913
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)
+/work/aadu.compat.f:917:8:
+
+  917 |      1  33hfd      alpha so big fd overflows, 33, 3, jxer)              AADU0917
+      |        1
+Warning: Rank mismatch in argument 'mess' at (1) (rank-1 and scalar)

@@ -1,0 +1,54 @@
+{
+  "paper": {
+    "title": "ARVO: A Fortran package for computing the solvent accessible surface area and the excluded volume of overlapping spheres via analytic equations",
+    "authors": [
+      "Ján Buša",
+      "Jozef Džurina",
+      "Edik Hayryan",
+      "Shura Hayryan",
+      "Chin-Kun Hu",
+      "Ján Plavka",
+      "Imrich Pokorný",
+      "Jaroslav Skřivánek",
+      "Ming-Chya Wu"
+    ],
+    "year": 2005,
+    "venue": "Computer Physics Communications 165(1), 59–96",
+    "doi": "10.1016/j.cpc.2004.08.002",
+    "url": "https://doi.org/10.1016/j.cpc.2004.08.002"
+  },
+  "code": {
+    "url": "https://in.ncu.edu.tw/mcwu/publications/full_text/J_Busa_CPC_165_59%282005%29.pdf",
+    "archive": "CPC catalogue ADUL / ARVO release; summary says distribution is tar.gz and 322633 bytes. Direct host lookup failed on 2026-12-02; Wayback CDX had no capture and Software Heritage had no origin.",
+    "commit": "CPC ADUL archive, version unspecified; original archive not recovered",
+    "note": "This accessible paper contains the published Fortran source listings and full algorithm. The original CPC tar.gz package was not recovered. The rerun should record the original archive fetch failure, then reimplement from the paper; it must not treat a reimplementation as a run of the missing original."
+  },
+  "field": "computational biology (molecular geometry)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Table 3, row SA ∪ SB ∪ SC, Volume [Å³]: 144.3669682217146. The paper states that ARVO computes the sphere-union volumes used to obtain this row. Input geometry: radii 1, 2, 3 Å; centers A=(0,0,0), B=(2,0,0), C=(-0.75, 2.90473750965556, 0), with AB=2, BC=4, CA=3 Å (Section 6.2.2).",
+    "metric": "Volume of the union of the three specified spheres, in Å³, as computed by ARVO.",
+    "paper_value": "Table 3 reports 144.3669682217146 for SA ∪ SB ∪ SC. This is a computed union volume, not the separate formula-derived triple-intersection value.",
+    "values": [
+      {
+        "name": "three-sphere union volume (Table 3, SA ∪ SB ∪ SC)",
+        "paper": 144.3669682217146,
+        "tol_abs": 1e-05
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 1e-05,
+      "basis": "Fixed before any run. The table prints 13 decimal places; 1e-5 Å³ allows floating-point differences in a reimplementation while still checking substantially more precision than the paper's separate four-decimal triple-intersection cross-check."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes for the three-sphere case after implementation; bounded reimplementation effort is at most one wake.",
+    "data_size": "No external data; the paper gives the three radii and coordinates.",
+    "data_licence": "No external data. CPC archive licensing could not be checked because the original archive is unavailable."
+  },
+  "why": "The paper explicitly uses ARVO to compute this three-sphere union volume, which requires the method's geometric integration and is not a closed-form value supplied as the answer.",
+  "registered": "2026-12-02T02:28:37Z"
+}

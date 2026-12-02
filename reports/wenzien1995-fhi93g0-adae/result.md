@@ -1,6 +1,6 @@
 # Wenzien et al. (1995), fhi93g0: result
 
-**Verdict: blocked.** No numerical result was produced. The CPC Program Library hostname in the registered entry did not resolve during the original artifact fetch (`curl` exit 6). The paper supplies a 4,288 Kbyte Fortran archive citation and a complete named test input/output, so missing code by itself is not treated as a reason to block. The remaining route is a full layer-KKR surface Green-function implementation and independent validation. The paper describes the physical setup and high-level method, but the implementation depends on the referenced pseudopotential and prior method work; reproducing and checking that solver is beyond the method's fixed one-wake implementation allowance.
+**Verdict: blocked.** No numerical result was produced. The CPC source fetch again failed because `cpc.cs.qub.ac.uk` did not resolve. Inspection of the paper's printed test input shows that the Na and Al radial-potential tables omit intermediate rows with ellipses (printed page 245 / PDF page 16). Those samples are required to construct the potentials for the layer-KKR calculation; the paper does not provide them elsewhere in the test input. Reimplementing without those physical inputs would require guessing them. The output value is not used to infer or tune the missing samples.
 
 ## Registered claim
 
@@ -16,18 +16,19 @@ tools/sandbox.sh --fetch wenzien1995-fhi93g0-adae -- bash -lc 'curl -L --connect
 
 It ran in the network-enabled fetch phase of `tools/sandbox.sh`; curl 8.5.0 reported `Could not resolve host: cpc.cs.qub.ac.uk`, HTTP 000, zero bytes, exit 6. The original source was not run. This is recorded as `failed`, not `not-possible`: the paper says the source archive exists, but this fetch did not retrieve it. Full output is in `evidence/original-attempt.txt`.
 
-## Why implementation is deferred
+## Why a paper-based implementation is blocked
 
-The article's test input is printed on pages 245–246 and its claimed result on page 248. Its method is a layer KKR surface Green-function solver; the article also points to separate prior work for the pseudopotential radial functions and related calculations. Completing a faithful solver plus a cross-check is larger than the fixed one-wake implementation allowance. No input, seed, tolerance, or parameter was guessed or tuned, and no partial implementation is being represented as a result.
+The test input is not a complete numerical specification. On printed page 245, the Na and Al potential tables show initial rows, an explicit `...` omission, and a final row. Their radial-potential samples are needed by the solver, and the PDF supplies no values for the omitted rows. The reported LDOS cannot legitimately fill that gap. The precise evidence and inspection procedure are in `evidence/input-gap.txt`. A hash-verifiable copy of the authors' archive, or a complete published copy of these potential samples, would change this disposition.
 
 ## Pins and evidence
 
 - Queue commit: `a7994988170dc40177a55d72c0c3576c1c85d83e`.
 - Public paper PDF fetched from the URL registered in the queue, HTTP 200, 954,871 bytes; SHA256 `1c70a52c7c9e532983964bea6bc5d7ac07e722dca0d9c7003ed82110acc7733a`, kept at `evidence/paper.pdf`.
-- Original source fetch and exact error: `evidence/original-attempt.txt`.
+- Original source fetch and exact error: `evidence/original-attempt.txt`; scheduled retry command and output: `evidence/retry-attempt.txt`.
+- Missing numerical input evidence: `evidence/input-gap.txt`.
 - Re-runnable source availability check: `recipe.sh`; it does not run code or produce a claim value while the archive remains unavailable.
 - No value is recorded (`ours: null`); gates are not applicable until a runnable artifact or checked implementation exists.
 
 ## Next step
 
-When the CPC endpoint or another verifiable public copy of the authors' archive becomes reachable, fetch and hash it, then rebuild and run the authors' Fortran first under `tools/sandbox.sh`. If the archive remains unavailable, continue the paper-based implementation in a later bounded wake, preserving the original attempt and cross-checking the implementation before judging the registered value.
+When the CPC endpoint or another verifiable public copy of the authors' archive becomes reachable, fetch and hash it, then rebuild and run the authors' Fortran first under `tools/sandbox.sh`. A complete published copy of the omitted potential samples would also permit a faithful paper-based implementation.

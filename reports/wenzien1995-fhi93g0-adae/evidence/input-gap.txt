@@ -1,0 +1,14 @@
+Paper-input inspection, 2026-12-02
+
+Source: evidence/paper.pdf, printed page 245 (PDF page 16), TEST RUN INPUT.
+The Na and Al potential tables contain rows of radial coefficients, then a literal
+ellipsis line (`........................................`), then a final row. The
+published input therefore omits intermediate radial-potential samples required to
+reconstruct the tabulated potentials. The page shows the input labels `NRFC, NRMT,
+NRWS, ISHF` and `ZN, RMT, WBAS, VSHF` alongside these truncated tables.
+
+The claim itself is visible on printed page 248 (PDF page 19), UNIT ISO: layer 1,
+sublayer 1, E=8.80000, QP1=QP2=0, TOTAL=.69920D-01. The printed value is not used
+to infer or tune any omitted input.
+
+Inspection procedure: `pdftoppm -f 16 -l 19 -jpeg -scale-to 1800 reports/wenzien1995-fhi93g0-adae/evidence/paper.pdf /tmp/wenzien-pages/page`, followed by visual inspection of page-16.jpg and page-19.jpg. The PDF has no extractable text (`pdftotext -layout` returns blank pages).

@@ -1,0 +1,12 @@
+Scheduled CPC source retry
+UTC: 2026-12-02 02:32 (wake clock)
+Command: `rtk proxy bash reports/wenzien1995-fhi93g0-adae/recipe.sh`
+The recipe used `tools/sandbox.sh --fetch wenzien1995-fhi93g0-adae` and curl
+8.5.0 against `https://cpc.cs.qub.ac.uk/summaries/ADAE.html` with
+`--connect-timeout 15 --max-time 45`.
+Observed output:
+  curl: (6) Could not resolve host: cpc.cs.qub.ac.uk
+  HTTP=000 bytes=0 final=https://cpc.cs.qub.ac.uk/summaries/ADAE.html
+  curl_exit=6
+  BLOCKED: CPC source endpoint could not be fetched; no numerical value produced
+No archive bytes were retrieved and no paper code ran.

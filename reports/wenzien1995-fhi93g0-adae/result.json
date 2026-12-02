@@ -15,16 +15,16 @@
     "values": [
       {
         "name": "total k-resolved LDOS, layer 1, E=8.8 eV, Gamma",
-        "paper": 0.069920,
-        "tol_abs": 0.00001,
+        "paper": 0.06992,
+        "tol_abs": 1e-05,
         "ours": null
       }
     ]
   },
   "basis": "-",
   "verdict": "blocked",
-  "cause": null,
-  "attempt": "The original CPC source fetch failed because cpc.cs.qub.ac.uk did not resolve. No numerical run or partial implementation was made. A full layer-KKR surface Green-function implementation and independent check exceed the fixed one-wake implementation allowance; see result.md.",
+  "cause": "unstated-parameter",
+  "attempt": "The original CPC fetch and the scheduled retry both failed because cpc.cs.qub.ac.uk did not resolve. Visual inspection of the paper test input found that the Na and Al radial-potential tables omit intermediate samples with ellipses; these values are required inputs and cannot be inferred from the claimed LDOS. No numerical run was made.",
   "queue_commit": "a7994988170dc40177a55d72c0c3576c1c85d83e",
   "original_attempt": {
     "tried": true,
@@ -45,7 +45,8 @@
     "reports/wenzien1995-fhi93g0-adae/result.md",
     "reports/wenzien1995-fhi93g0-adae/evidence/original-attempt.txt",
     "reports/wenzien1995-fhi93g0-adae/evidence/paper.pdf",
-    "reports/wenzien1995-fhi93g0-adae/evidence/recipe-run.log"
+    "reports/wenzien1995-fhi93g0-adae/evidence/input-gap.txt",
+    "reports/wenzien1995-fhi93g0-adae/evidence/retry-attempt.txt"
   ],
   "replayed": []
 }

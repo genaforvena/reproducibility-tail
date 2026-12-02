@@ -464,7 +464,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | dependency-rot | 0 |
 | missing-code | 1 |
 | missing-data | 0 |
-| unstated-parameter | 1 |
+| unstated-parameter | 2 |
 | numerical-discrepancy | 4 |
 | nondeterminism | 0 |
 | platform | 0 |

@@ -1,0 +1,5 @@
+Sandbox fetch/install command (exit 0):
+
+mkdir -p /work/bin; curl -fLsS https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj -C /work/bin --strip-components=1 bin/micromamba; MAMBA_ROOT_PREFIX=/work/mamba /work/bin/micromamba create -y -q -p /work/gfortran-env -c conda-forge "gfortran_linux-64=16.2.0"
+
+Resolved versions and package builds are listed in toolchain-packages-2026-12-02.txt. The pinned micromamba 2.10.0 endpoint was separately confirmed; the successful install used the `latest` endpoint.

@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "allanach2002-softsusy-adpm",
+    "title": "SOFTSUSY: a program for calculating supersymmetric spectra",
+    "year": 2002,
+    "doi": "10.1016/S0010-4655(01)00460-X"
+  },
+  "field": "physics (supersymmetric particle spectra)",
+  "field_class": "physics",
+  "stack": "C/C++ (SOFTSUSY3.2.2; Fortran two-loop Higgs routine)",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "Section 4.1, Table 1, p. 12: SOFTSUSY reports the lightest CP-even Higgs mass mh0 = 118 GeV at LHC SUGRA point II.",
+    "source": "paper-text",
+    "determinism": "deterministic: fixed LHC SUGRA point II inputs and no stochastic algorithm",
+    "values": [
+      {
+        "name": "SUGRA point II mh0",
+        "paper": 118.0,
+        "tol_abs": 3.0,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": "unstated-parameter",
+  "attempt": "Built the authors' SOFTSUSY3.2.2 source and ran the documented softsusy.x smoke program after a scratch-only linker workaround. The registered point-II inputs do not supply mb(mb) or 1/alpha(MZ), both required by the CLI form that also sets the registered mt pole mass and alpha_s. No point-II value was run or claimed. The smoke program output differs from the archive's outputTest; see evidence/smoke-reference-compare-2026-12-02.txt.",
+  "queue_commit": "a5163ce9c87d4cf82d53f2ef4713bbe38d2a35bf",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' documented configure and make attempt failed because gfortran was missing. After a pinned compiler was installed, the first build reached linking but the sandbox linker could not find /lib64/libm.so.6 and /lib64/libmvec.so.1; the later scratch-only workaround is documented separately.",
+    "log": "reports/allanach2002-softsusy-adpm/evidence/original-build-test-2026-12-02.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "fail",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/allanach2002-softsusy-adpm/recipe.sh",
+  "evidence": [
+    "reports/allanach2002-softsusy-adpm/evidence/filelist-2026-12-02.json",
+    "reports/allanach2002-softsusy-adpm/evidence/artifact-docs.log",
+    "reports/allanach2002-softsusy-adpm/evidence/toolchain-packages-2026-12-02.txt",
+    "reports/allanach2002-softsusy-adpm/evidence/toolchain-install-2026-12-02.txt",
+    "reports/allanach2002-softsusy-adpm/evidence/original-build-test-2026-12-02.log",
+    "reports/allanach2002-softsusy-adpm/evidence/original-build-test-toolchain-2026-12-02.log",
+    "reports/allanach2002-softsusy-adpm/evidence/build-test-sysroot-2026-12-02.log",
+    "reports/allanach2002-softsusy-adpm/evidence/build-test-rpath-link-2026-12-02.log",
+    "reports/allanach2002-softsusy-adpm/evidence/build-test-conda-cxx-2026-12-02.log",
+    "reports/allanach2002-softsusy-adpm/evidence/build-test-libm-shim-2026-12-02.log",
+    "reports/allanach2002-softsusy-adpm/evidence/build-test-glibc-shim-2026-12-02.log",
+    "reports/allanach2002-softsusy-adpm/evidence/build-test-final-2026-12-02.log",
+    "reports/allanach2002-softsusy-adpm/evidence/smoke-reference-compare-2026-12-02.txt",
+    "reports/allanach2002-softsusy-adpm/evidence/softsusy-smoke-2026-12-02.txt",
+    "reports/allanach2002-softsusy-adpm/evidence/attempt-status-2026-12-02.md",
+    "reports/allanach2002-softsusy-adpm/note-to-scout.md"
+  ],
+  "replayed": []
+}

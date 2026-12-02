@@ -1,0 +1,9 @@
+# SOFTSUSY rerun progress, 2026-12-02
+
+The source archive was fetched from the registered Mendeley dataset and verified at 1,288,618 bytes, SHA-256 `bcbdecc79667589835f615f534ca9a031902a436765f72c13ff0800288c2a6ee`.
+
+The sandbox lacked `gfortran`; GNU Fortran 16.2.0 was installed in the paper scratch directory using micromamba 2.10.0 and conda-forge. The exact package/build versions are in `toolchain-packages-2026-12-02.txt`. The first corrected build compiled the Fortran source but failed when the linker could not find `/lib64/libm.so.6` and `/lib64/libmvec.so.1`. Adding `--sysroot` or `-rpath-link` did not fix the missing absolute paths. A scratch-only linker script in `/work/libm.so` and `/work/libc.so`, `CXXFLAGS="-O2 -L/work"`, and `LD_LIBRARY_PATH=/work/source/softsusy-3.2.2/.libs` allowed the authors' build and make-time examples to finish. Full outputs are retained in the adjacent `build-test-*.log` files; the final build and smoke-test command is in `build-test-final-2026-12-02.log`.
+
+The authors' `softsusy.x` smoke test completed. Its stdout is `softsusy-smoke-2026-12-02.txt`, SHA-256 `9df2205bccb6c388e20b7c765dc5979da1b1a65bc2cffbfe54bcfb8c72ae1929`. Compared with `outputTest` extracted directly from the archive, several values differ; see `smoke-reference-compare-2026-12-02.txt`. This is a smoke-test observation only and not a measurement for the registered point-II claim.
+
+The registered point-II values can be entered in `softpoint.x`, but the pre-registration evidence does not give `mb(mb)` or `1/alpha(MZ)`, which the CLI needs to supply alongside the stated top mass and strong coupling. No benchmark value was run or recorded. `note-to-scout.md` asks for exact cited values and the missing archive hash field required for an automated build-only patch record. The queue claim and tolerance remain untouched.

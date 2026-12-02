@@ -1,0 +1,129 @@
+-rwxrwxr-x 2 mesh-home mesh-home 2472184 Sep 25 02:28 /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking for g++... g++
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C++ compiler... yes
+checking whether g++ accepts -g... yes
+checking for style of include used by make... GNU
+checking dependency style of g++... gcc3
+checking whether make sets $(MAKE)... (cached) yes
+checking whether we are using the GNU Fortran 77 compiler... yes
+checking whether /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran accepts -g... yes
+checking how to get verbose linking output from /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran... -v
+checking for Fortran 77 libraries of /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran...  -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/work/gfortran-env/bin/../lib/gcc -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -lgfortran -lm -latomic_asneeded -lquadmath
+checking build system type... x86_64-unknown-linux-gnu
+checking host system type... x86_64-unknown-linux-gnu
+checking for gcc... gcc
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ISO C89... none needed
+checking dependency style of gcc... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking whether the shell understands some XSI constructs... yes
+checking whether the shell understands "+="... yes
+checking for /usr/bin/ld option to reload object files... -r
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for ar... ar
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking how to run the C preprocessor... gcc -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking whether we are using the GNU C++ compiler... (cached) yes
+checking whether g++ accepts -g... (cached) yes
+checking dependency style of g++... (cached) gcc3
+checking how to run the C++ preprocessor... g++ -E
+checking whether we are using the GNU Fortran 77 compiler... (cached) yes
+checking whether /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran accepts -g... (cached) yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for ld used by g++... /usr/bin/ld -m elf_x86_64
+checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... yes
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran option to produce PIC... -fPIC
+checking if /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran PIC flag -fPIC works... yes
+checking if /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran static flag -static works... yes
+checking if /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran supports -c -o file.o... yes
+checking if /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran supports -c -o file.o... (cached) yes
+checking whether the /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating Config/config.h
+config.status: Config/config.h is unchanged
+config.status: executing depfiles commands
+config.status: executing libtool commands
+/bin/bash ./libtool --tag=F77   --mode=compile /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran  -O2 -c -o twoloophiggs.lo twoloophiggs.f
+libtool: compile:  /work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O2 -c twoloophiggs.f  -fPIC -o .libs/twoloophiggs.o
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT tensor.lo -MD -MP -MF .deps/tensor.Tpo -c -o tensor.lo tensor.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT tensor.lo -MD -MP -MF .deps/tensor.Tpo -c tensor.cpp  -fPIC -DPIC -o .libs/tensor.o
+mv -f .deps/tensor.Tpo .deps/tensor.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT rpvsusypars.lo -MD -MP -MF .deps/rpvsusypars.Tpo -c -o rpvsusypars.lo rpvsusypars.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT rpvsusypars.lo -MD -MP -MF .deps/rpvsusypars.Tpo -c rpvsusypars.cpp  -fPIC -DPIC -o .libs/rpvsusypars.o
+mv -f .deps/rpvsusypars.Tpo .deps/rpvsusypars.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT rpvsoft.lo -MD -MP -MF .deps/rpvsoft.Tpo -c -o rpvsoft.lo rpvsoft.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT rpvsoft.lo -MD -MP -MF .deps/rpvsoft.Tpo -c rpvsoft.cpp  -fPIC -DPIC -o .libs/rpvsoft.o
+mv -f .deps/rpvsoft.Tpo .deps/rpvsoft.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT flavoursoft.lo -MD -MP -MF .deps/flavoursoft.Tpo -c -o flavoursoft.lo flavoursoft.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT flavoursoft.lo -MD -MP -MF .deps/flavoursoft.Tpo -c flavoursoft.cpp  -fPIC -DPIC -o .libs/flavoursoft.o
+mv -f .deps/flavoursoft.Tpo .deps/flavoursoft.Plo
+/bin/bash ./libtool --tag=CXX   --mode=link g++  -O2 -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/work/gfortran-env/bin/../lib/gcc -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -lgfortran -lm -latomic_asneeded -lquadmath  -o libsoft.la -rpath /usr/local/lib def.lo linalg.lo lowe.lo numerics.lo rpvneut.lo physpars.lo rge.lo softpars.lo softsusy.lo susy.lo utils.lo twoloophiggs.lo tensor.lo rpvsusypars.lo rpvsoft.lo flavoursoft.lo  
+libtool: link: g++ -shared -nostdlib /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o  .libs/def.o .libs/linalg.o .libs/lowe.o .libs/numerics.o .libs/rpvneut.o .libs/physpars.o .libs/rge.o .libs/softpars.o .libs/softsusy.o .libs/susy.o .libs/utils.o .libs/twoloophiggs.o .libs/tensor.o .libs/rpvsusypars.o .libs/rpvsoft.o .libs/flavoursoft.o   -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/work/gfortran-env/bin/../lib/gcc -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/work/gfortran-env/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/work/gfortran-env/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib -lgfortran -latomic_asneeded -lquadmath -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. -lstdc++ -lm -lc -lgcc_s /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o    -Wl,-soname -Wl,libsoft.so.0 -o .libs/libsoft.so.0.0.0
+/usr/bin/ld: cannot find /lib64/libm.so.6: No such file or directory
+/usr/bin/ld: cannot find /lib64/libmvec.so.1: No such file or directory
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:384: libsoft.la] Error 1

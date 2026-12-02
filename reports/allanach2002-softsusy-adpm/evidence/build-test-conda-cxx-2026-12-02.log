@@ -1,0 +1,17 @@
+ls: cannot access '/work/gfortran-env/bin/x86_64-conda-linux-gnu-c++': No such file or directory
+ rm -f softsusy.x softpoint.x rpvsoftsusy.x rpvneut.x
+test -z "" || rm -f 
+test -z "libsoft.la" || rm -f libsoft.la
+rm -f "./so_locations"
+rm -rf .libs _libs
+rm -f *.o
+rm -f *.lo
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether the C++ compiler works... no
+configure: error: in `/work/source/softsusy-3.2.2':
+configure: error: C++ compiler cannot create executables
+See `config.log' for more details

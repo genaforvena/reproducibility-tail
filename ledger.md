@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-173 papers attempted.
+174 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 39 |
-| B | authors' code with build fixes | 98 |
+| B | authors' code with build fixes | 99 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
 | - | blocked or not yet run | 29 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 148, other 5, physics 10, statistics 6
-By stack: C/C++ 23, Fortran 130, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
-By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 54, 2000 46, 2010 29
+By field: astronomy 1, biology 2, ecology 1, numerics 148, other 5, physics 11, statistics 6
+By stack: C/C++ 24, Fortran 130, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
+By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 54, 2000 47, 2010 29
 
 Data as of 2026-12-02T13:31Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-02T13:31Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-173 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+174 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **839 candidates considered from 4 of 4 frames: 170 attempted (20%), 102 unreachable, 567 rejected.**
 
@@ -176,7 +176,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC item identifies only catalogue code ACKC. The summary and associated program could not be recovered, and targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item identifies only catalogue code AEQE. The summary and associated program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 114 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 115 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
 
 ## Results
 
@@ -417,6 +417,7 @@ Authors' original artifact, among all attempted papers: failed 114 (did not run)
 | [macleod1998-fermi-dirac-779](reports/macleod1998-fermi-dirac-779/result.md) | numerics · 1998 · Fortran | COMP. VALUE printed by the authors' DP driver fdtestdp.f for the 8th registered argument of FDM0P5, FDP0P5, FDP1P5, FDP2P5 (x = -4 and x = 3), against the EXACT VALUE table in the driver (FDP2P5(-4)) [shipped reference output] | 0.0182861 ± 1.82861e-07 | 0.0182861 | 1.58672e-09 | 1% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [macleod1998-fermi-dirac-779](reports/macleod1998-fermi-dirac-779/result.md) | numerics · 1998 · Fortran | COMP. VALUE printed by the authors' DP driver fdtestdp.f for the 8th registered argument of FDM0P5, FDP0P5, FDP1P5, FDP2P5 (x = -4 and x = 3), against the EXACT VALUE table in the driver (FDP2P5(3)) [shipped reference output] | 11.1129 ± 0.000111129 | 11.1129 | 4.77288e-07 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [madsen2006-boltztrap-adxu](reports/madsen2006-boltztrap-adxu/result.md) | physics · 2006 · Fortran | Authors' shipped CoSb3.trace first numeric row: Seebeck coefficient S at Ef=0.4048 Ry and T=50 K, 0.28991166E-05 V/K. The reference file is shipped in the registered CPC archive; tolerance 1e-10 V/K was fixed before the run. (CoSb3_S_Ef04048_T50_VK) [shipped reference output] | 2.89912e-06 ± 1e-10 | 2.89912e-06 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-02 ok |
+| [marquezino2008-qwalk-aeax](reports/marquezino2008-qwalk-aeax/result.md) | physics · 2008 · C/C++ | Figure 11(a), p. 17: probability at x=28 after 20,000 steps for the paper's Hadamard walk on a 100-site cycle. The figure gives approximately 0.086; the registered absolute tolerance is 0.005. (QWalk 100-site cycle probability at x=28, T=20000) | 0.086 ± 0.005 | 0.0867109 | 0.00071086 | 14% | patched (build-only) | ✓ · · · | B | reproduced | never clean |
 | [martello2007-binpack3d-864](reports/martello2007-binpack3d-864/result.md) | numerics · 2007 · C/C++ | In line 3 of the shipped C/Dp/Drivers/res1 member of Netlib 864.zip, ' 1 : lb 18 z 18 node         0 iter         2 time   0.02'. driver.c line 436 prints z=ub after binpack3d is called on test v=1; maketest ran after srand(v+n)=36 from data1 (n=35, bdim=40, type=4, nodelimit=iterlimit=timelimit=packingtype=0), and the same row prints lb=18, certifying the bin count as optimal. The registered quantity is the computed z, not the machine-dependent time column. Absolute tolerance 0, fixed by the scout at 2026-11-30T14:46:48Z before any run. (TEST 1 z (shipped C/Dp/Drivers/res1)) [shipped reference output] | 18 ± 0 | 18 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [maruhn2014-sky3d-aesw](reports/maruhn2014-sky3d-aesw/result.md) | physics · 2014 · Fortran | 16O binding energy with SkI3 at 0.5 fm grid spacing and Nx*dx=24 fm, Figure 2 / Section 2.10. (16O binding energy at 0.5 fm grid spacing) | -118.691 ± 0.0005 | – | – | – | patched | ✓ ✓ · · | - | blocked | never clean |
 | [miminis1995-eigassign-747](reports/miminis1995-eigassign-747/result.md) | numerics · 1995 · Fortran | ddemo (double precision) on the shipped test01.dat (n=11, m=7) prints the computed gain matrix F; entry F(1,1) = 1.2366 and F(1,2) = -0.0621 (the first row, first two entries), as printed in the shipped dlog.ref. Absolute tolerance 5e-5 (the 4-decimal print half-unit), fixed in the queue entry before any run. (F(1,1) of test01, ddemo double precision (dlog.ref)) [shipped reference output] | 1.2366 ± 5e-05 | 1.2366 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

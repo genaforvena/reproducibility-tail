@@ -1,0 +1,154 @@
+/work/adio.f:1:2:
+
+    1 | ADIOZEBEC.  ZEBEC: A MATHEMATICAL SOFTWARE PACKAGE FOR COMPUTING SIMPLE ADIO0000
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:2:6:
+
+    2 | 1   ZEROS OF BESSEL FUNCTIONS OF REAL ORDER AND COMPLEX ARGUMENT.       ADIO0000
+      |      1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:3:6:
+
+    3 | 2   P. KRAVANJA, O. RAGOS, M.N. VRAHATIS, F.A. ZAFIROPOULOS.            ADIO0000
+      |      1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:3:7:
+
+    3 | 2   P. KRAVANJA, O. RAGOS, M.N. VRAHATIS, F.A. ZAFIROPOULOS.            ADIO0000
+      |       1
+Error: Invalid character in name at (1)
+/work/adio.f:4:2:
+
+    4 | REF. IN COMP. PHYS. COMMUN. 113 (1998) 220                              ADIO0000
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6961:2:
+
+ 6961 | ========================================================================ADIO6957
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6961:3:
+
+ 6961 | ========================================================================ADIO6957
+      |   1
+Error: Invalid character in name at (1)
+/work/adio.f:6962:2:
+
+ 6962 | TEST RUN OUTPUT 1                                                       ADIO6958
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6964:5:
+
+ 6964 |    STARTING VALUES :                                                    ADIO6960
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6965:5:
+
+ 6965 |    -----------------                                                    ADIO6961
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6967:5:
+
+ 6967 |    ICASE  :    1                                                        ADIO6963
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6967:9:
+
+ 6967 |    ICASE  :    1                                                        ADIO6963
+      |         1
+Error: Unexpected CASE statement at (1)
+/work/adio.f:6968:5:
+
+ 6968 |    ORDER  :       -1.400000000000000                                    ADIO6964
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6970:5:
+
+ 6970 |    XO     :       -1.000000000000000       .500000000000000             ADIO6966
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6971:5:
+
+ 6971 |    H      :        3.000000000000000      3.500000000000000             ADIO6967
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6971:12:
+
+ 6971 |    H      :        3.000000000000000      3.500000000000000             ADIO6967
+      |            1
+Error: Invalid character in name at (1)
+/work/adio.f:6973:5:
+
+ 6973 |    ICON   :    3                                                        ADIO6969
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6974:5:
+
+ 6974 |    EPSILO :         .000000000000100                                    ADIO6970
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6976:5:
+
+ 6976 |    -------------------------------------------------------------------  ADIO6972
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6978:5:
+
+ 6978 |    RESULTS :                                                            ADIO6974
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6979:5:
+
+ 6979 |    ---------                                                            ADIO6975
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6981:5:
+
+ 6981 |    THE FOLLOWING BOX WAS CONSIDERED:                                    ADIO6977
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6986:5:
+
+ 6986 |    THE TOTAL NUMBER OF ZEROS WITHIN THIS BOX IS :     1                 ADIO6982
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6988:5:
+
+ 6988 |    NUMBER OF ZEROS ISOLATED   :     1                                   ADIO6984
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6990:5:
+
+ 6990 |    BOXES CONTAINING A SINGLE ZERO :                                     ADIO6986
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6991:5:
+
+ 6991 |    --------------------------------                                     ADIO6987
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6994:47:
+
+ 6994 |          H  =      3.000000357627869       3.500000417232513            ADIO6990
+      |                                               1
+Error: Invalid character in name at (1)
+/work/adio.f:6996:5:
+
+ 6996 |    FINAL APPROXIMATE ZEROS AND VERIFICATION :                           ADIO6992
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:6997:5:
+
+ 6997 |    ------------------------------------------                           ADIO6993
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/adio.f:5:72:
+
+    5 |       PROGRAM ZEBEC                                                     ADIO0001
+      |                                                                        1
+......
+ 7000 |          F(Z) = (      .000000000000080,     -.000000000000015 )        ADIO6996
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+exit=1

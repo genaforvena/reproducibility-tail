@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-176 papers attempted.
+177 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 39 |
-| B | authors' code with build fixes | 99 |
+| B | authors' code with build fixes | 100 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
 | - | blocked or not yet run | 31 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 148, other 5, physics 13, statistics 6
-By stack: C/C++ 25, Fortran 131, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
-By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 54, 2000 48, 2010 30
+By field: astronomy 1, biology 2, ecology 1, numerics 149, other 5, physics 13, statistics 6
+By stack: C/C++ 25, Fortran 132, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
+By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 55, 2000 48, 2010 30
 
 Data as of 2026-12-02T15:13:16Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-02T15:13:16Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-176 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+177 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **855 candidates considered from 4 of 4 frames: 173 attempted (20%), 112 unreachable, 570 rejected.**
 
@@ -186,7 +186,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled catalogue item identifies only AEZD. The summary and associated program are gone; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled catalogue item identifies only AFAU. The summary and associated program are gone; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 116 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 43 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 117 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 43 (ran as documented).
 
 ## Results
 
@@ -396,6 +396,7 @@ Authors' original artifact, among all attempted papers: failed 116 (did not run)
 | [knop1973-dipole-441](reports/knop1973-dipole-441/result.md) | numerics · 1973 · Fortran | TEST01-style driver test 2 (A = B = 0.353553), Sample mean of 1000 DIPOLE deviates generated with seed 123456789 set in driver.f, is 0.110592 in the shipped res file. Registered by scout from the artifact's own reference output. Tolerance 5e-5 absolute, fixed before any run. (DIPOLE_MEAN_A0353553_N1000) [shipped reference output] | 0.110592 ± 5e-05 | 0.110592 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [kodama2008-cylindrical-functions-877](reports/kodama2008-cylindrical-functions-877/result.md) | numerics · 2008 · Fortran | Shipped reference output: maximum Wronskian error for equation (1) in Test 1 of the bundled double-precision test program, 2.36E-13. (TEST1_EQ1_WRONSKIAN_ERR_MAX) [shipped reference output] | 2.36e-13 ± 5e-14 | 2.05e-13 | -3.1e-14 | 62% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-01 ok |
 | [kraft1994-tomp-733](reports/kraft1994-tomp-733/result.md) | numerics · 1994 · Fortran | Final cost of the constrained brachistochrone test driver, iteration 27, 1.7952392, tol_abs 1e-5 (shipped TOMP.OUT block, 733.f lines 77-109) (value) | 1.79524 ± 1e-05 | 1.79524 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [Kravanja et al. ZEBEC](reports/kravanja1998-zebec-adio/result.md) | numerics · 1998 · Fortran | Section 5, Test Run Output 1, p. 233: reproduce the imaginary component of the final approximate zero for J_{-1.4}(z). (test run 1 imaginary zero) | 1.11878 ± 1e-10 | 1.11878 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [krogh2014-fortran-message-processor-936](reports/krogh2014-fortran-message-processor-936/result.md) | numerics · 2014 · Fortran | The message processor formats the third real argument, fixed input 17.123456789_rk, as 17.123457 in the shipped tmessy.out reference. (formatted r3) [shipped reference output] | 17.1235 ± 1e-06 | 17.1235 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [kuki1972-cgamma-421](reports/kuki1972-cgamma-421/result.md) | numerics · 1972 · Fortran | Five loggamma entries in the shipped reference output Drivers/res, each real and imaginary part, absolute tolerance 1e-6 (one print unit of the 8-digit E format). (loggamma(1,5) real) [shipped reference output] | -6.13032 ± 1e-06 | -6.13032 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [kuki1972-cgamma-421](reports/kuki1972-cgamma-421/result.md) | numerics · 1972 · Fortran | Five loggamma entries in the shipped reference output Drivers/res, each real and imaginary part, absolute tolerance 1e-6 (one print unit of the 8-digit E format). (loggamma(1,5) imag) [shipped reference output] | 3.8159 ± 1e-06 | 3.8159 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

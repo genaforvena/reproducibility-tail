@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 148, other 5, physics 10, 
 By stack: C/C++ 23, Fortran 130, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
 By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 54, 2000 46, 2010 29
 
-Data as of 2026-12-02T13:09:48Z (the newest replay or funnel entry).
+Data as of 2026-12-02T13:15Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,11 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 173 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**836 candidates considered from 4 of 4 frames: 169 attempted (20%), 100 unreachable, 567 rejected.**
+**837 candidates considered from 4 of 4 frames: 169 attempted (20%), 101 unreachable, 567 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 200 | 185 | 92% | 14 | 100 | 71 |
+| cpc-library | 2767 | 200 | 186 | 93% | 14 | 101 | 71 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
@@ -51,7 +51,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | restricted-data | 0 |
 | gpu | 1 |
 | other | 23 |
-| unreachable-code | 100 |
+| unreachable-code | 101 |
 | unreachable-data | 0 |
 
 Survivorship: each stack's count (and share) among all candidates considered, and among those attempted.
@@ -64,7 +64,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 55 (7%) | 9 (5%) |
 | Python | 5 (1%) | 2 (1%) |
 | R | 7 (1%) | 1 (1%) |
-| not-stated | 150 (18%) | 1 (1%) |
+| not-stated | 151 (18%) | 1 (1%) |
 | other | 26 (3%) | 1 (1%) |
 
 ### Unreachable
@@ -173,6 +173,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC item identifies only the catalogue code ADXI. The summary and associated program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item identifies only the catalogue code ACVM. The summary and associated program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item identifies only the catalogue code ABPH. The summary and associated program could not be recovered; targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
+| None | None · not-stated | unreachable-code: The sampled CPC item identifies only catalogue code ACKC. The summary and associated program could not be recovered, and targeted searches found no paper identity, method description or result from which to locate a claim or rebuild the computation. | software-heritage, wayback, zenodo | 2026-12-02 |
 
 Authors' original artifact, among all attempted papers: failed 114 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
 

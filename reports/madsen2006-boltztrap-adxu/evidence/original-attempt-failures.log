@@ -1,0 +1,8 @@
+$ cd /work/unpacked/CoSb3 && ../NEW_BoltzTrap/x_trans BoltzTrap
+bash: line 1: ../NEW_BoltzTrap/x_trans: cannot execute: required file not found
+exit=127
+$ cd /work/unpacked/NEW_BoltzTrap && make
+ifc  -FR -mp  -c reallocate.f
+make: ifc: No such file or directory
+make: *** [Makefile:46: reallocate.o] Error 127
+make exit=2

@@ -147,9 +147,9 @@ def classify_extraction(ours: dict, mid: dict, extracted: str, range_sha: str, c
 def archive_sha(queue_entry: dict) -> str:
     """The sha256 the queue entry registers for the archive: code.archive, else the .gz hash named in code.commit."""
     code = queue_entry.get("code") or {}
-    m = re.search(r"sha256 ([0-9a-f]{64})", str(code.get("archive", "")), re.IGNORECASE)
+    m = re.search(r"sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", str(code.get("archive", "")), re.IGNORECASE)
     if not m:
-        m = re.search(r"\.(?:gz|zip)\b[^;]*?sha256 ([0-9a-f]{64})", str(code.get("commit", "")), re.IGNORECASE)
+        m = re.search(r"\.(?:gz|zip)\b[^;]*?sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", str(code.get("commit", "")), re.IGNORECASE)
     if not m:
         # an explicit registered field, as scout writes it for entries whose archive text says "sha256 of NAME: HASH"
         m = re.fullmatch(r"([0-9a-f]{64})", str(code.get("archive_sha256", "")))

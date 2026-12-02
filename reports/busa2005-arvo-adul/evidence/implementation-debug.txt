@@ -1,0 +1,9 @@
+Implementation debugging record; each value is the recipe's VALUE output at that point.
+
+- 157.398575888644132: first attempt used a hand-derived projected-circle equation that did not match the paper's explicit Eq. (8).
+- 157.225926522904729: replaced the circle coefficients with Section 2.1 Eq. (8), but retained an incorrect clockwise-arc traversal.
+- 157.398575888644132: corrected the direction to traverse the same arc backward; output still exposed that the Simpson step size had discarded the direction sign.
+- 157.225926522904615: corrected the interval traversal but still used `abs(delta)` in the Simpson scale, so clockwise contributions remained positive.
+- 144.366968221715496: changed the Simpson scale to the signed `delta / panels / 3`; both recipe passes then agreed exactly and matched Table 3 within tolerance.
+
+Cause was in the new integration code's treatment of clockwise boundary arcs, not in the source inputs or registered claim. The earlier outputs are preserved here as failed experiments; they are not reported as verdict values.

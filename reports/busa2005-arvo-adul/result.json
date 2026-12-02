@@ -1,0 +1,75 @@
+{
+  "paper": {
+    "short": "busa2005-arvo-adul",
+    "title": "ARVO: A Fortran package for computing the solvent accessible surface area and the excluded volume of overlapping spheres via analytic equations",
+    "authors": [
+      "Ján Buša",
+      "Jozef Džurina",
+      "Edik Hayryan",
+      "Shura Hayryan",
+      "Chin-Kun Hu",
+      "Ján Plavka",
+      "Imrich Pokorný",
+      "Jaroslav Skřivánek",
+      "Ming-Chya Wu"
+    ],
+    "year": 2005,
+    "venue": "Computer Physics Communications 165(1), 59–96",
+    "doi": "10.1016/j.cpc.2004.08.002"
+  },
+  "field": "computational biology (molecular geometry)",
+  "field_class": "biology",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Table 3, SA ∪ SB ∪ SC union volume for the three spheres specified in Section 6.2.2.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "three_sphere_union_volume",
+        "paper": 144.3669682217146,
+        "tol_abs": 1e-05,
+        "ours": 144.366968221715496
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The published geometric method was reimplemented in Python from the article's Sections 2.1–2.3 after the authors' CPC package summary fetch failed DNS resolution. The value matched Table 3 on both recipe passes. The original Fortran package was unavailable and was not run.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' package URL https://cpc.cs.qub.ac.uk/summaries/ADUL.html could not resolve in the fetch sandbox (curl exit 6; HTTP unavailable; 0 response bytes). The article PDF was reachable and describes the complete registered geometry and algorithm, so the result proceeds as a reimplementation.",
+    "log": "reports/busa2005-arvo-adul/evidence/original-attempt.txt"
+  },
+  "queue_commit": "2a7b800da09f829f9f6566508f6f618c7dca4037",
+  "recipe": "reports/busa2005-arvo-adul/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The paper's registered table value matches the reimplementation within 8.96e-13 Å³; no independent second route was used."
+  },
+  "environment": {
+    "language": "Python",
+    "version": "Python 3.12.3",
+    "dependencies": "Python standard library only",
+    "sandbox": "tools/sandbox.sh",
+    "network": "disabled for both execution passes",
+    "limits": "MemoryMax=3G, CPUQuota=200%, RuntimeMaxSec=3600",
+    "input": "reports/busa2005-arvo-adul/evidence/input.dat"
+  },
+  "evidence": {
+    "original_attempt": "reports/busa2005-arvo-adul/evidence/original-attempt.txt",
+    "paper_fetch": "reports/busa2005-arvo-adul/evidence/paper-fetch.txt",
+    "method_and_input_source": "reports/busa2005-arvo-adul/evidence/source-notes.md",
+    "input": "reports/busa2005-arvo-adul/evidence/input.dat",
+    "pass_1": "reports/busa2005-arvo-adul/evidence/replay-pass1.log",
+    "pass_2": "reports/busa2005-arvo-adul/evidence/replay-pass2.log",
+    "implementation_debug": "reports/busa2005-arvo-adul/evidence/implementation-debug.txt"
+  },
+  "replayed": []
+}

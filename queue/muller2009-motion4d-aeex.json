@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "Motion4D – A library for lightrays and timelike worldlines in the theory of relativity",
+    "authors": [
+      "Thomas Müller",
+      "Frank Grave"
+    ],
+    "year": 2009,
+    "venue": "Computer Physics Communications 180(11), 2355-2360",
+    "doi": "10.1016/j.cpc.2009.07.014",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0010465509002343"
+  },
+  "code": {
+    "url": "https://github.com/tauzero7/Motion4D",
+    "commit": "77c9b0787ef9bfeffbba144e57e6c2a45e2c99c7",
+    "archive": "Author repository snapshot at the registered commit; source and tests are publicly available under GPL-3.0."
+  },
+  "field": "physics (general relativity)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "Author repository test reference `test/expected_results/m4dTestCircular.txt`: “Geodesic precession of e_1 after one orbit: 105.444588 deg.” The documented `m4dTestCircular` driver computes parallel transport along a timelike circular orbit around a Schwarzschild black hole.",
+    "reference": {
+      "file": "test/expected_results/m4dTestCircular.txt",
+      "sha256": "0838e8425ae20dccb41466bf0525e4b5d4da04b14936a6554800aa20b42c62d7",
+      "archive": "https://github.com/tauzero7/Motion4D/tree/77c9b0787ef9bfeffbba144e57e6c2a45e2c99c7"
+    },
+    "paper_value": 105.444588,
+    "metric": "Geodesic precession angle of the transported e1 tetrad vector after one circular orbit, in degrees.",
+    "determinism": "deterministic (fixed Schwarzschild circular orbit test; no stochastic inputs)",
+    "tolerance": {
+      "abs": 1e-05,
+      "basis": "Fixed before any run. The shipped reference is printed to six decimal places; 1e-5 degrees allows for rounding and floating point variation while remaining smaller than the printed last-place unit by a factor of ten."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute; the CPC program summary says the supplied test runs take a few seconds.",
+    "data_size": "None; the test uses a fixed orbit and no external dataset.",
+    "data_licence": "No external data. Author code repository states GPL-3.0."
+  },
+  "why": "The paper describes numerical geodesic integration and parallel transport, and the author repository supplies a deterministic test driver plus its expected output, making this a direct artifact-match claim.",
+  "registered": "2026-12-02T15:10:19Z"
+}

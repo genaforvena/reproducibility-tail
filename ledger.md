@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 149, other 5, physics 16, 
 By stack: C/C++ 26, Fortran 134, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
 By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 56, 2000 49, 2010 31
 
-Data as of 2026-12-02T20:46:06Z (the newest replay or funnel entry).
+Data as of 2026-12-02T20:46:42Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,11 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 180 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**884 candidates considered from 4 of 4 frames: 178 attempted (20%), 130 unreachable, 576 rejected.**
+**885 candidates considered from 4 of 4 frames: 178 attempted (20%), 131 unreachable, 576 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 240 | 233 | 97% | 23 | 130 | 80 |
+| cpc-library | 2767 | 240 | 234 | 98% | 23 | 131 | 80 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
@@ -51,7 +51,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | restricted-data | 0 |
 | gpu | 2 |
 | other | 23 |
-| unreachable-code | 130 |
+| unreachable-code | 131 |
 | unreachable-data | 0 |
 
 Survivorship: each stack's count (and share) among all candidates considered, and among those attempted.
@@ -64,7 +64,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 55 (6%) | 9 (5%) |
 | Python | 5 (1%) | 2 (1%) |
 | R | 7 (1%) | 1 (1%) |
-| not-stated | 181 (20%) | 1 (1%) |
+| not-stated | 182 (21%) | 1 (1%) |
 | other | 28 (3%) | 3 (2%) |
 
 ### Unreachable
@@ -203,6 +203,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code ADRE. The CPC summary host no longer resolves, no Wayback capture was found, and archive and publisher-supplement searches did not identify a paper or recover its code. With no paper identity or method description, there is no basis to rebuild the computation or locate a checkable claim. No paper code was run. | wayback, zenodo, publisher-supplement | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code AACD. The CPC summary host no longer resolves, no Wayback capture was found, and archive and publisher-supplement searches did not identify a paper or recover its code. With no paper identity or method description, there is no basis to rebuild the computation or locate a checkable claim. No paper code was run. | wayback, zenodo, publisher-supplement | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code ADWH. The CPC summary host no longer resolves, no Wayback capture was found, and archive and publisher-supplement searches did not identify a paper or recover its code. With no paper identity or method description, there is no basis to rebuild the computation or locate a checkable claim. No paper code was run. | wayback, zenodo, publisher-supplement | 2026-12-02 |
+| None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code ADPD. The CPC summary host no longer resolves, no Wayback capture was found, and archive and publisher-supplement searches did not identify a paper or recover its code. With no paper identity or method description, there is no basis to rebuild the computation or locate a checkable claim. No paper code was run. | wayback, zenodo, publisher-supplement | 2026-12-02 |
 
 Authors' original artifact, among all attempted papers: failed 119 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 44 (ran as documented).
 

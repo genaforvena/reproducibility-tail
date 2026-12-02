@@ -32,7 +32,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 200 | 199 | 100% | 16 | 110 | 73 |
+| cpc-library | 2767 | 240 | 199 | 83% | 16 | 110 | 73 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |

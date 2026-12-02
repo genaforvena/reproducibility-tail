@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "ZEBEC: A mathematical software package for computing simple zeros of Bessel functions of real order and complex argument",
+    "authors": ["P. Kravanja", "O. Ragos", "M.N. Vrahatis", "F.A. Zafiropoulos"],
+    "year": 1998,
+    "venue": "Computer Physics Communications 113(2-3), 220-238",
+    "doi": "10.1016/S0010-4655(98)00064-2",
+    "url": "https://doi.org/10.1016/S0010-4655(98)00064-2"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/527zgv5hxt/1",
+    "commit": "Mendeley Data v1, DOI 10.17632/527zgv5hxt.1; CPC archive ADIO_v1_0; file adio_v1_0.gz SHA-256 8f575438cafe6326b09924a687b5607e50f09d65dcfcd1813796665b79dd24dd",
+    "archive": "Official CPC Program Library import; one 86,048-byte Fortran archive; CPC academic/non-profit use licence."
+  },
+  "field": "numerics (complex zeros of Bessel functions)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: fixed Bessel function, real order, test box and requested accuracy; no stochastic algorithm",
+    "location": "Section 5, Test Run Output 1, p. 233: final approximate zero for J_{-1.4}(z).",
+    "metric": "Imaginary component of the reported zero of the Bessel function of the first kind J_{-1.4}(z).",
+    "paper_value": "1.118783284992136",
+    "values": [
+      {
+        "name": "test run 1 imaginary zero",
+        "paper": 1.118783284992136,
+        "tol_abs": 1e-10
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-10,
+      "basis": "Test Run 1 requests EPSILO=1e-13 and prints the zero to 15 decimal places. The 1e-10 absolute tolerance allows 1000 times the requested error for compiler and Bessel-routine variation while remaining far below the reported value's printed precision."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 CPU minutes for a single test-deck run and any compatibility work; the paper reports all four test runs within 103 seconds on its listed machines.",
+    "data_size": "86,048-byte compressed source archive; no external dataset.",
+    "data_licence": "CPC academic/non-profit use licence; no data files."
+  },
+  "why": "The paper publishes deterministic complex-zero results from a fixed test run at a stated requested accuracy, and the original CPC Fortran archive is publicly retrievable from its Mendeley migration.",
+  "registered": "2026-12-02T14:25:00Z"
+}

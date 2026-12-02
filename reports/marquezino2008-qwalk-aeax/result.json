@@ -86,6 +86,17 @@
       "why": "agrees with the record",
       "log": "reports/marquezino2008-qwalk-aeax/evidence/replay-2026-12-02T151136Z.log",
       "seconds": 9
+    },
+    {
+      "utc": "2026-12-02T15:13:16Z",
+      "kind": "clean",
+      "values": {
+        "QWalk 100-site cycle probability at x=28, T=20000": 0.08671086
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/marquezino2008-qwalk-aeax/evidence/replay-2026-12-02T151316Z.log",
+      "seconds": 9
     }
   ],
   "patch": {

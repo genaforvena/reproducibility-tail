@@ -1,0 +1,70 @@
+{
+  "paper": {
+    "short": "wainwright2012-cosmo-transitions-aeml",
+    "title": "CosmoTransitions: Computing cosmological phase transition temperatures and bubble profiles with multiple fields",
+    "year": 2012,
+    "doi": "10.1016/j.cpc.2012.04.004"
+  },
+  "field": "cosmology (finite-temperature phase transitions)",
+  "field_class": "physics",
+  "stack": "Python 2 (authors' CPC AEML_v1_0 package)",
+  "stack_class": "Python",
+  "claim": {
+    "text": "High-temperature first-order phase transition nucleation temperature in the two-field test model, GeV.",
+    "source": "paper-text",
+    "location": "Section 5.2 reports T = 128.1 GeV and specifies testModels.model1(), getPhases(), calcTcTrans() and calcFullTrans() with Table 1 parameters.",
+    "values": [
+      {
+        "name": "high-temperature nucleation temperature",
+        "paper": 128.1,
+        "tol_abs": 0.05,
+        "ours": 128.076971306
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched and hash-checked the registered CPC AEML_v1_0 archive, tried its README computation first in Python 2.7.18, then applied the narrow compatibility fixes in impl/compatibility.py and reran the documented model1 phase and transition calculations. Two clean full recipe runs returned 128.076971306 GeV.",
+  "queue_commit": "286702f570dcbee844693f3b087f12a204d7cd2c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' documented calculation in the unmodified CPC source failed in the pinned Python 2 environment because scipy.misc.factorial was not imported, NumPy array comparisons to None raised ambiguous-truth errors, and pathDeformation used a float slice index. The failures are retained; the bounded compatibility fixes are described in evidence/implementation-debug.md.",
+    "log": "reports/wainwright2012-cosmo-transitions-aeml/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The result differs from the paper's 128.1 GeV by 0.023028694 GeV, within the registered 0.05 GeV tolerance; the paper parameters and documented calls were checked against Section 5.2 and Table 1."
+  },
+  "recipe": "reports/wainwright2012-cosmo-transitions-aeml/recipe.sh",
+  "evidence": [
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/archive-fetch.log",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/environment-pins.txt",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/conda-explicit.txt",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/pip-freeze.txt",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/original-attempt.txt",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/implementation-debug.md",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/paper-check.log",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/model-input-check.log",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/recipe-run-1-retry.log",
+    "reports/wainwright2012-cosmo-transitions-aeml/evidence/recipe-run-2.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-02T03:58:22Z",
+      "kind": "clean",
+      "values": {
+        "high-temperature nucleation temperature": 128.076971306
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/wainwright2012-cosmo-transitions-aeml/evidence/replay-2026-12-02T035822Z.log",
+      "seconds": 91
+    }
+  ]
+}

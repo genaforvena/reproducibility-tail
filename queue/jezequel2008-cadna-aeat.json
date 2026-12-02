@@ -13,7 +13,7 @@
   "code": {
     "url": "https://elsevier.digitalcommonsdata.com/datasets/gngr3v5ztr/1",
     "commit": "Elsevier Data Repository v1, DOI 10.17632/gngr3v5ztr.1; CPC archive AEAT_v1_0",
-    "archive": "aeat_v1_0.tar.gz, 553 KB, listed on the Elsevier Data Repository record for CADNA",
+    "archive": "aeat_v1_0.tar.gz, 553 KB, listed on the Elsevier Data Repository record for CADNA, sha256 63fc418d97076f822443a35f89764fbda03e9408b24e1124e7d8101eaf66b8ed",
     "note": "Public CPC Fortran 90 archive for CADNA; the paper identifies the library's Fortran examples and Section 5 test runs. The archive was not executed during registration. CPC licence permits academic/non-profit use and prohibits redistribution."
   },
   "field": "numerics (floating-point round-off error analysis)",

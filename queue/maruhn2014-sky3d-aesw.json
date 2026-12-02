@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "The TDHF code Sky3D",
+    "authors": [
+      "J. A. Maruhn",
+      "P.-G. Reinhard",
+      "P. D. Stevenson",
+      "A. S. Umar"
+    ],
+    "year": 2014,
+    "venue": "Computer Physics Communications 185(7) (2014), 2195–2216",
+    "doi": "10.1016/j.cpc.2014.04.008",
+    "url": "https://arxiv.org/abs/1310.5946"
+  },
+  "code": {
+    "url": "https://github.com/manybody/sky3d/tree/v1.0",
+    "archive": "Author's public GitHub repository, tag v1.0; paper catalogue identifier AESW_v1_0.",
+    "commit": "c938132895491bc1e40bb480b1e25601689f01aa",
+    "note": "The v1.0 tag resolves to the same CPC catalogue version named in the paper. Its Test/Static/for005.static and Test/Testcases.tex specify a 16O static calculation and the initialization and convergence settings. No paper code was run during registration."
+  },
+  "field": "nuclear physics",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Figure 2, left panel and its accompanying data table, Section 2.10: binding energy of 16O with SkI3 at Δx=Δy=Δz=0.5 fm. The caption fixes Nx·Δx=24 fm; the v1.0 Test/Static/for005.static and Test/Testcases.tex provide the published 16O initialization and static-iteration settings.",
+    "metric": "Ground-state binding energy of 16O, MeV.",
+    "paper_value": "-118.691 MeV",
+    "values": [
+      {
+        "name": "16O binding energy at 0.5 fm grid spacing",
+        "paper": -118.691,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "Fixed before any run. Figure 2 prints the binding energy to 0.001 MeV, so half a unit in the last reported digit is the resolution-aware absolute tolerance."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "About 10 minutes on CPU; the paper's Testcases supplement says the 16O static calculation takes a few minutes on a modern PC.",
+    "data_size": "No external scientific data. The source archive is approximately 1.4 MB; the static test inputs are included.",
+    "data_licence": "The paper is CC BY 3.0. The archive's program summary specifies the standard CPC licence."
+  },
+  "why": "The paper reports a computed 16O ground-state binding energy for a defined force and grid, and the matching v1.0 Fortran archive includes the static test setup needed to check that value on CPU.",
+  "registered": "2026-12-02T03:00:28Z"
+}

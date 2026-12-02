@@ -1,0 +1,27 @@
+HTTP/2 302 
+date: Wed, 02 Dec 2026 12:41:01 GMT
+content-type: text/plain; charset=utf-8
+content-length: 134
+location: https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/aaab5d86-b442-4796-99ba-d5155678fd6d
+server: cloudflare
+set-cookie: mdata.sid1=s%3AvDTW3LAUe9xV7D6W0kMpG9Piop9IOap5.E1WrOel3kvZSIsCoI6zhYKsDd7XboTfTbvAOoneVKyQ; Path=/; HttpOnly; Secure
+set-cookie: __cf_bm=BfGqbaiyJYznjxWil.4aAJZpDTui6Pd8d44d2s6gaAE-1796215261.6733634-1.0.1.1-9lbNiPA9SM4SF2S3LiJs6Em2lbiGfemxHsKa689v8i6tCOht2kM6qMgbdFuNkkDT421F_ch9uZGUnA30KMEhlbIeW6kzgewUun9F3Wo3EQnWoLZcOkEhjEXEwaAX85pi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=mendeley.com; Expires=Wed, 02 Dec 2026 13:11:01 GMT
+vary: Accept
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+cf-ray: a63a67497c69afd6-CDG
+
+HTTP/1.1 200 OK
+x-amz-request-id: 6G63G1A2E6426BGH
+x-amz-id-2: apWyWfJOcH1cyeJNptaZR/dpcw2kh3+/qhYumxK8xsHNv+GUdmxqk2yk3augwq8vetIecl70lmdu1Lj5JOAMTIEvZ6gXl1vQ
+Content-Length: 26769
+Accept-Ranges: bytes
+Date: Wed, 02 Dec 2026 12:41:02 GMT
+Server: AmazonS3
+Last-Modified: Thu, 02 Jan 2020 15:04:28 GMT
+ETag: "3ad28c45536a6cc6e35f2a0ff95cd738"
+x-amz-version-id: SJSZN83Jz5t49DZ81LAXbDf7EBEuPdsi
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="aadu_v1_0.gz"
+x-amz-replication-status: REPLICA
+

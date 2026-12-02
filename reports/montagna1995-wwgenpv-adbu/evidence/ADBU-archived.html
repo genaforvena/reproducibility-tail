@@ -1,0 +1,128 @@
+<html>
+
+
+<head>                                                             
+  <meta http-equiv="content-type" content="text/html;charset=iso-8859-1">                                                                                                                                                         
+  <meta name="keywords" content="Science Direct, Elsevier, Computer Physics Communications, CPC Program Library, 
+                                 computational science, physics, physical chemistry, program retrieval, 
+                                 program library, computational physics, computational chemistry ">
+  <script language="javascript">  
+  <!--
+        // Detect if the operating system is Windows or Macintosh            
+                if ((navigator.appVersion.indexOf("Win")!=-1) || (navigator.appVersion.indexOf("Mac")!=-1)){
+                document.write("<link href='../cpc.css' rel='styleSheet' type='text/css'>");
+                }
+          // Platform is not PC or Mac
+                else {
+               document.write("<link href='../cpcW.css' rel='styleSheet' type='text/css'>");
+                }
+function licenceAlert(request, catid) {
+/* Open a new window to display a Licence Alert. */
+
+/* In the following the JavaScript tag needs to be after */
+/* the body tag, because of a problem with X11 Netscape. */
+var text= '<html><head><title>CPC Licence Alert</title></head>';
+    text += '<body bgcolor="#feffff" link="#000099" vlink="#0033ff" text="#000099" alink="red">';
+    text += '<font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular">';
+    text += '<center><b>CPC LICENCE ALERT</b>';
+    text += '<p><font color="red"><b>This software is provided on an "as is" basis.</b></font>';
+    text += '<p> Before proceeding<br> please read the ';
+    text += '<A href="/cpc/cgi-bin/licenceCheck.pl?catid='+catid+'" target="main">'+catid+' Licence.</A>';
+    text += '<p> Do you accept its terms and conditions ?';
+    text += '<form name="licencecheck">';
+    text += '<input type="radio" value="Yes" name="choice" checked >Yes<br>';
+    text += '<input type="radio" value="No" name="choice" >No<br>';
+    text += '<input type="button" value="Continue" onClick="go(this.form);">';
+    text += '</form>';
+    text += '</center></font></body>';
+    text += '<script language="JavaScript">';
+    text += 'function go(form)';
+    text += '{var request ="'+request+'";';
+    text += 'if (form.choice[1].checked){';
+    text += 'window.close();}';
+    text += 'else if (form.choice[0].checked){';
+    text += 'opener.location.href=request; window.close();}';
+    text += '}';
+    text += '</script>';
+    text += '</html>';
+
+cpcLicence=window.open("","cpcLicence","width=200,height=250,resizable=yes");
+if (cpcLicence!=null) {
+    if (cpcLicence.opener==null) cpcLicence.opener=window;
+    cpcLicence.document.open();
+    cpcLicence.document.write(text);
+    cpcLicence.document.close();
+    cpcLicence.focus();
+    }
+}
+// -->
+  </script>
+</head>
+
+<body bgcolor="#feffff" link="#0000a6" vlink="#003399" text="#000099" alink="red">
+
+<table width="518">
+    <tr>
+    <td align="left">
+        <A href="http://www.elsevier.com" target="cpcNewWindow">
+        <img src="../icons/E.gif" border="0" align="left" alt="Elsevier Science Home"></A></td>
+    <td text="black" align="centre"><center><b>Computer Physics Communications Program Library</b><br>
+        <A href="http://www.sciencedirect.com/science/journal/00104655" target="cpcNewWindow"> 
+            <img src="../icons/sd.jpg" border="0" align="middle" alt="Full text online from Science Direct"></A>
+        <br>Programs in Physics & Physical Chemistry<center></td>
+    <td><A href="http://www.elsevier.com/locate/issn/00104655" target="cpcNewWindow">
+        <img src="../icons/CPCjournal.gif" border="0" height="75" align="right" alt="CPC Home"></A></td>
+    </tr>
+</table>
+<table width="518"><td><br /><tr><th colspan="3">PROGRAM SUMMARY  [<a target="cpcNewWindow" href="../licence/licence.html">Licence</a>|<a href="javascript:licenceAlert('http://cpc.cs.qub.ac.uk/cpc/cgi-bin/processrequest.pl/?catid=adbu&amp;usertype=fromsummary&amp;deliverytype=www','adbu')"> Download </a>|<a href="javascript:licenceAlert('http://cpc.cs.qub.ac.uk/cpc/cgi-bin/getemailaddress.pl/?catid=adbu&amp;usertype=fromsummary','adbu')"> E-mail</a>] adbu.gz(25 Kbytes)</th></tr><tr><td colspan="3"><b>Manuscript Title: </b>WWGENPV: a Monte Carlo event generator for four-fermion production in   
+ e+e- -> W+W- ->4f.</td></tr><tr><td colspan="3"><b>Authors: </b>G. Montagna, O. Nicrosini, F. Piccinini</td></tr><tr><td colspan="3"><b>Program title: </b>WWGENPV</td></tr><tr><td colspan="3"><b>Catalogue identifier: </b>ADBU</td></tr><tr><td colspan="3"><b>Journal reference: </b>Comput. Phys. Commun. <a target="cpcNewWindow" href="http://www.sciencedirect.com/science?_ob=GatewayURL&amp;_origin=CPCPROGRAM&amp;_method=citationSearch&amp;_volkey=00104655%2390%23141&amp;_version=1&amp;md5=74c2c95d616a9b1cfa6eb35cc0992e2a
+"><b>90</b>(1995)141</a></td></tr><tr><td colspan="3"><b>Programming language: </b>Fortran.</td></tr><tr><td colspan="3"><b>Computer: </b>DEC VAX.</td></tr><tr><td colspan="3"><b>Operating system: </b>VMS, UNIX.</td></tr><tr><td colspan="3"><b>RAM: </b>500K words</td></tr><tr><td colspan="3"><b>Word size: </b>32</td></tr><tr><td colspan="3"><b>Keywords: </b>Particle physics, Elementary, Event simulation, High energy electron Positron collisions, W-pair off-shell  Production, Four-fermion final state, Lep2, Corrections qed, Electron structure  Functions, Experimental cuts, Monte carlo integration, Event generation, Importance sampling.</td></tr><tr><td colspan="3"><b>Classification: </b><a href="../subjectIndex/SUBJECT_11.html#11.2">11.2</a>.</td></tr><tr><td colspan="3"><br /><b>Nature of problem:</b><br />The precise measurement of the W-boson mass MW constitutes a primary    
+ task of the forthcoming experiments at high energy electron-positron    
+ collider LEP2 (2MW &lt;= sqrt(s) &lt;= 210 GeV).  This experimental goal will 
+ be possible through the study of the four-fermion reaction e+e- -&gt; W+W- 
+ -&gt; 4f.  A meaningful comparison between theory and experiment requires  
+ an accurate description of the fully exclusive process e+e- -&gt; W+W-     
+ -&gt; 4f, including the main effects of radiative corrections, with the    
+ final goal of providing predictions for the realistic distributions     
+ measured by the experiments [2].</td></tr><tr><td colspan="3"><br /><b>Solution method:</b><br />In order to efficiently perform the high-dimensional integration (due to
+ the four-fermion final state) in the presence of realistic cuts, the    
+ total cross section, the energy and invariant mass loss and the W       
+ invariant mass distributions are computed by means of a Monte Carlo     
+ integration for weighted events.  For simulation purposes, the program  
+ can also be used as an event generator that provides a sample of        
+ unweighted events, defined as the components of the four final state    
+ fermions momenta, plus the radiative variables of the incoming electron 
+ and positron, plus sqrt(s), stored into proper n-tuples.  The importance
+ sampling technique [3] is employed to take care of the peaking behaviour
+ of the integrand, both in the integration and in the generation mode.</td></tr><tr><td colspan="3"><br /><b>Restrictions:</b><br />Electroweak processes originating the same four-fermion final state of  
+ the double-resonanting diagrams e+e- -&gt; W+W- -&gt; 4f (background          
+ processes) are not included in the present version of the program.  The 
+ treatment of the initial state radiation is limited to the gauge        
+ invariant subset of the leading logarithmic corrections which are the   
+ most important contribution from the phenomenological point of view.    
+ Furthermore, the kinematics of the event in the presence of the initial 
+ state radiation is limited to the collinear approximation, i.e. PT/PL   
+ effects are presently neglected.</td></tr><tr><td colspan="3"><br /><b>Unusual features:</b><br />none                                                                    
+ (The random number generator RANLUX [1] (included in the code) and      
+ routines from the CERN Program Library (not included) are used.)</td></tr><tr><td colspan="3"><br /><b>Running time:</b><br />As integrator, the code needs about 5h of HP 9000/735 for generating    
+ 10**8 weighted events; the relative error on the corss section and the  
+ energy (invariant mass) loss are about 2*10**-4 and 6*10**-4,           
+ respectively.  The generation of a sample of 10**4 unweighted events    
+ requires about 3 min on the same system.</td></tr><tr><td colspan="3"><br /><b>References:</b><br /></td></tr><tr><td class="reference" valign="TOP" width="50">[1]</td> <td class="reference" colspan="2" width="450">F. James, Comput. Phys. Commun. 79(1994)111.</td></tr><tr><td class="reference" valign="TOP" width="50">[2]</td> <td class="reference" colspan="2" width="450">G. Montagna, O. Nicrosini, G. Passarino and F. Piccinini, Phys.     
+     Lett. B 348(1995)178, and references therein.</td></tr><tr><td class="reference" valign="TOP" width="50">[3]</td> <td class="reference" colspan="2" width="450">F. James, Rep. Prog. Phys. 34(1980)1145.</td></tr></td></table>
+<table width="518">
+    <tr>
+    <td class="footer" bgcolor="#000099" align="Center">
+    <font class="footer" size="2" color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular">
+              <a href="../licence/licence.html">Disclaimer</a>
+        | <a target="cpcNewWindow" href="http://www.sciencedirect.com/science/journal/00104655">ScienceDirect</a>
+        | <a href="http://www.elsevierphysics.com" target="cpcNewWindow">ElsevierPhysics</a>
+        | <a href="/cpchome.html">CPC</a>
+        | <a href="http://www.qub.ac.uk" target="cpcNewWindow">QUB</a>
+    </font>
+    </td>
+    </tr>
+</table>
+
+
+</body></html>

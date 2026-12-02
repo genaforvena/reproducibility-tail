@@ -1,0 +1,7 @@
+Original artifact: Elsevier/CPC ADBU_v1_0.zip, SHA-256 2ea265b323bde1a7cefca267301590f69d0c0b2e04639033c0e969ac950ae7cc.
+Environment: GNU Fortran (conda-forge gcc 16.2.0-7), sandbox, CPU-only. Source extracted verbatim from the source listing (physical lines 48:2159), compiled with -ffixed-form -ffixed-line-length-72 -std=legacy and the report's no-op HBOOK adapter.
+Original command: /work/env/bin/gfortran -x f77 -ffixed-form -std=legacy -o /work/wwgenpv-original /work/ADBU.listing
+Original outcome: failed, compile log is evidence/original-attempt.log. The authors' combined listing includes CPC sequence markers, job-control data, and output after the Fortran source.
+Patched sample command: printf 'G\n176.D0\n10000\n1\nY\n2\n128.07D0\nN\n' | ./wwgenpv
+Run used the registered seeds through the authors' code but exceeded the scout's under-10-CPU-minute estimate. Host observation: PID 864776 at 611 seconds elapsed, 99.9% CPU. It was stopped with SIGTERM before output; evidence/run.out is empty and no value was produced.
+The recipe caps a future attempt at 600 seconds with SANDBOX_WALL_SECONDS=600. A completed sample is required to change this blocked disposition.

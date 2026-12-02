@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "montagna1995-wwgenpv-adbu",
+    "title": "WWGENPV: A Monte Carlo event generator for four-fermion production in e+e- -> W+W- -> 4f",
+    "year": 1995,
+    "doi": "10.1016/0010-4655(95)00077-S"
+  },
+  "field": "physics (four-fermion event generation)",
+  "stack": "Fortran 77",
+  "field_class": "physics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 5, Sample 2: unweighted-event cross section at sqrt(s)=176 GeV for NHIT=10000, including initial-state QED corrections, with RANLUX seeds 2, 0, 0",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "sample 2 unweighted cross section",
+        "paper": 13.4145179962466,
+        "tol_abs": 0.133242395670936,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "runtime",
+  "attempt": "The CPC author source was fetched and tried first. Its combined listing failed to compile unchanged; after extracting the authors' Fortran and adding no-op HBOOK routines for the unclaimed ntuple output, the registered 10,000-event generation exceeded the scout's under-10-CPU-minute estimate. It was stopped at 611 seconds before printing a value.",
+  "queue_commit": "c8ff04064a63d0aa7f00e1ff3c3a297de9aca872",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "the authors' CPC source listing failed to compile unchanged because it combines the Fortran source with sequence markers, job-control data, and reference output",
+    "log": "reports/montagna1995-wwgenpv-adbu/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/montagna1995-wwgenpv-adbu/recipe.sh",
+  "evidence": [
+    "reports/montagna1995-wwgenpv-adbu/result.md",
+    "reports/montagna1995-wwgenpv-adbu/evidence/ADBU.zip",
+    "reports/montagna1995-wwgenpv-adbu/evidence/adbu_v1_0.listing",
+    "reports/montagna1995-wwgenpv-adbu/evidence/compiler.txt",
+    "reports/montagna1995-wwgenpv-adbu/evidence/original-attempt.log",
+    "reports/montagna1995-wwgenpv-adbu/evidence/build.log",
+    "reports/montagna1995-wwgenpv-adbu/evidence/run.out",
+    "reports/montagna1995-wwgenpv-adbu/evidence/stopped-at-cap.txt",
+    "reports/montagna1995-wwgenpv-adbu/evidence/hep-ph-9506208.pdf"
+  ],
+  "replayed": []
+}

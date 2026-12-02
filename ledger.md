@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-177 papers attempted.
+178 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
-| - | blocked or not yet run | 31 |
+| - | blocked or not yet run | 32 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 149, other 5, physics 13, statistics 6
-By stack: C/C++ 25, Fortran 132, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
-By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 55, 2000 48, 2010 30
+By field: astronomy 1, biology 2, ecology 1, numerics 149, other 5, physics 14, statistics 6
+By stack: C/C++ 25, Fortran 133, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 1
+By decade: 0 1, 1960 7, 1970 21, 1980 15, 1990 56, 2000 48, 2010 30
 
 Data as of 2026-12-02T16:18:27Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-02T16:18:27Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-177 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+178 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **864 candidates considered from 4 of 4 frames: 174 attempted (20%), 118 unreachable, 572 rejected.**
 
@@ -192,7 +192,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled catalogue item identifies only AECY. The CPC summary and associated program are unavailable; targeted searches and three archival fallbacks found no paper identity, method description, or result from which the computation could be rebuilt. | wayback, zenodo, software-heritage | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled catalogue item identifies only AELZ. Its CPC summary and associated program are unavailable; targeted searches and three archival fallbacks found no paper identity, method description, or result from which the computation could be rebuilt. | wayback, zenodo, software-heritage | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 117 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 43 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 118 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 43 (ran as documented).
 
 ## Results
 
@@ -443,6 +443,7 @@ Authors' original artifact, among all attempted papers: failed 117 (did not run)
 | [miminis1995-eigassign-747](reports/miminis1995-eigassign-747/result.md) | numerics · 1995 · Fortran | ddemo (double precision) on the shipped test01.dat (n=11, m=7) prints the computed gain matrix F; entry F(1,1) = 1.2366 and F(1,2) = -0.0621 (the first row, first two entries), as printed in the shipped dlog.ref. Absolute tolerance 5e-5 (the 4-decimal print half-unit), fixed in the queue entry before any run. (F(1,2) of test01 (dlog.ref)) [shipped reference output] | -0.0621 ± 5e-05 | -0.0621 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [moler1972-linear-solver-423](reports/moler1972-linear-solver-423/result.md) | numerics · 1972 · Fortran | Second component of the solution returned by SOLVE for the bundled driver system; shipped reference 2.00000, absolute tolerance 5e-6. (Driver solution component 2) [shipped reference output] | 2 ± 5e-06 | 2 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [monahan1984-hodges-lehmann-616](reports/monahan1984-hodges-lehmann-616/result.md) | statistics · 1984 · Fortran | The Hodges-Lehmann estimate printed for N=9, repetition 3, first test of HLQEST (random input, RANG seed 434977), shipped as 0.545388 in the archive's printed run output, absolute tolerance 1e-6 (H-L estimator via HLQEST, N=9 rep 3, first test (random input)) | 0.545388 ± 1e-06 | 0.545388 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |
+| [montagna1995-wwgenpv-adbu](reports/montagna1995-wwgenpv-adbu/result.md) | physics · 1995 · Fortran | Section 5, Sample 2: unweighted-event cross section at sqrt(s)=176 GeV for NHIT=10000, including initial-state QED corrections, with RANLUX seeds 2, 0, 0 (sample 2 unweighted cross section) | 13.4145 ± 0.133242 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [montefusco1989-interp-677](reports/montefusco1989-interp-677/result.md) | numerics · 1989 · Fortran | Self-check PROGRAM MAIN of TOMS 677 (first test program): the maximum and mean absolute errors ERMAX and ERMEAN that MMERR computes for the 10x10 reconstruction (IEX=1, TP=10) against the analytic Gaussian surface, compared with the built-in ANS2 = 0.6059994 and ANS1 = 0.06695094. Registered tolerance: relative 1e-5 on each value. The paper's own values were not read; the claim is the archive's built-in reference. (maximum absolute error (ERMAX)) | 0.605999 ± 6.05999e-06 | – | – | – | patched | ✓ ? ✓ · | - | blocked | never clean |
 | [montefusco1989-interp-677](reports/montefusco1989-interp-677/result.md) | numerics · 1989 · Fortran | Self-check PROGRAM MAIN of TOMS 677 (first test program): the maximum and mean absolute errors ERMAX and ERMEAN that MMERR computes for the 10x10 reconstruction (IEX=1, TP=10) against the analytic Gaussian surface, compared with the built-in ANS2 = 0.6059994 and ANS1 = 0.06695094. Registered tolerance: relative 1e-5 on each value. The paper's own values were not read; the claim is the archive's built-in reference. (mean absolute error (ERMEAN)) | 0.0669509 ± 6.69509e-07 | – | – | – | patched | ✓ ? ✓ · | - | blocked | never clean |
 | [nardin1992-conhyp-707](reports/nardin1992-conhyp-707/result.md) | numerics · 1992 · Fortran | Real part of CONHYP(A,B,Z,LNCHF=0,IP=10) for A=-15+55i, B=20+25i and Z=-100+200i, using the five literal values appended to the authors’ sample source. (Re CONHYP(A=-15+55i, B=20+25i, Z=-100+200i, LNCHF=0, IP=10)) [shipped reference output] | 2.31146e-12 ± 5e-23 | 2.31146e-12 | -1.30055e-25 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |

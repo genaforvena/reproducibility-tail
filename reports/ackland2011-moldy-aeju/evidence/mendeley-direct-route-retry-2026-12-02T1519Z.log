@@ -1,0 +1,4 @@
+UTC: 2026-12-02T15:19Z
+Purpose: one bounded retry of the registered public archive after the earlier blocked fetch.
+Command: tools/sandbox.sh --fetch ackland2011-moldy-aeju -- curl -fL --max-time 60 --retry 0 -o moldy.tar.gz 'https://data.mendeley.com/public-files/datasets/jdxjvrkstw/files/aeju_v1_0.tar.gz?dl=1'
+Outcome: curl returned HTTP 404. No archive bytes were written and no paper code was run. This guessed filename route is not evidence that the registered artifact is missing; the official file-list endpoint is the next check.

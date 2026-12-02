@@ -1,0 +1,84 @@
+make: Entering directory '/work/trunk/src'
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c constants_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c utilityfns_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c params_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c particles_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c debug_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c system_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c matrix_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c generic_atvf.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c iron_carbon.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c zirconium.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c lookup_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c parinellorahman_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c linkcell_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c neighbourlist_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c random_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c morse.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c CdAu.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c potential_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c thermostat_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c timers_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c dynamics_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c analysis_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c io_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c quench_m.F90
+quench_m.F90:489:16:
+
+  489 |    40 G(I)=GG(I)
+      |                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+quench_m.F90:494:16:
+
+  494 |    60 D(I)=-G(I)
+      |                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+quench_m.F90:516:29:
+
+  516 |   160 DGINIT=DGINIT+D(I)*G(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+quench_m.F90:534:33:
+
+  534 |   180 DTEST=DTEST+ABS(X(I)-XX(I))
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+quench_m.F90:545:25:
+
+  545 |   200 GNEW=GNEW+D(I)*G(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 200 at (1)
+quench_m.F90:553:27:
+
+  553 |   220 GSUMSQ=GSUMSQ+G(I)**2
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+quench_m.F90:569:16:
+
+  569 |   280 GG(I)=G(I)
+      |                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 280 at (1)
+quench_m.F90:576:30:
+
+  576 |   290 GGSTAR=GGSTAR+GS(I)*G(I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+quench_m.F90:628:21:
+
+  628 |   400 C=C+GG(I)*DR(I)
+      |                     1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 400 at (1)
+quench_m.F90:634:39:
+
+  634 |   410 D(I)=-GG(I)+BETA*D(I)+GAMMA*DR(I)
+      |                                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+quench_m.F90:643:27:
+
+  643 |   430 D(I)=-GG(I)+BETA*D(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 430 at (1)
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c moldin.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF  -c pairpot.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DGENERIC_ATVF   -o ../build/moldy.Fe  constants_m.o particles_m.o debug_m.o system_m.o neighbourlist_m.o dynamics_m.o io_m.o linkcell_m.o lookup_m.o matrix_m.o moldin.o params_m.o quench_m.o random_m.o analysis_m.o parinellorahman_m.o thermostat_m.o timers_m.o utilityfns_m.o iron_carbon.o zirconium.o generic_atvf.o morse.o CdAu.o pairpot.o potential_m.o
+make: Leaving directory '/work/trunk/src'

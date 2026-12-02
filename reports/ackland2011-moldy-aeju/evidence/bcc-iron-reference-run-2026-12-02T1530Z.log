@@ -1,0 +1,170 @@
+make: Entering directory '/work/trunk/src'
+rm -f  constants_m.o particles_m.o debug_m.o system_m.o neighbourlist_m.o dynamics_m.o io_m.o linkcell_m.o lookup_m.o matrix_m.o moldin.o params_m.o quench_m.o random_m.o analysis_m.o parinellorahman_m.o thermostat_m.o timers_m.o utilityfns_m.o iron_carbon.o zirconium.o generic_atvf.o morse.o CdAu.o pairpot.o potential_m.o ../build/moldy.Zr *.oo *.ipa *.ipo *.mod core
+make: Leaving directory '/work/trunk/src'
+make: Entering directory '/work/trunk/src'
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c constants_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c utilityfns_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c params_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c particles_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c debug_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c system_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c matrix_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c generic_atvf.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c iron_carbon.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c zirconium.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c lookup_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c parinellorahman_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c linkcell_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c neighbourlist_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c random_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c morse.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c CdAu.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c potential_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c thermostat_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c timers_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c dynamics_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c analysis_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c io_m.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c quench_m.F90
+quench_m.F90:489:16:
+
+  489 |    40 G(I)=GG(I)
+      |                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+quench_m.F90:494:16:
+
+  494 |    60 D(I)=-G(I)
+      |                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+quench_m.F90:516:29:
+
+  516 |   160 DGINIT=DGINIT+D(I)*G(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+quench_m.F90:534:33:
+
+  534 |   180 DTEST=DTEST+ABS(X(I)-XX(I))
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+quench_m.F90:545:25:
+
+  545 |   200 GNEW=GNEW+D(I)*G(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 200 at (1)
+quench_m.F90:553:27:
+
+  553 |   220 GSUMSQ=GSUMSQ+G(I)**2
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+quench_m.F90:569:16:
+
+  569 |   280 GG(I)=G(I)
+      |                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 280 at (1)
+quench_m.F90:576:30:
+
+  576 |   290 GGSTAR=GGSTAR+GS(I)*G(I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+quench_m.F90:628:21:
+
+  628 |   400 C=C+GG(I)*DR(I)
+      |                     1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 400 at (1)
+quench_m.F90:634:39:
+
+  634 |   410 D(I)=-GG(I)+BETA*D(I)+GAMMA*DR(I)
+      |                                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+quench_m.F90:643:27:
+
+  643 |   430 D(I)=-GG(I)+BETA*D(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 430 at (1)
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c moldin.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON  -c pairpot.F90
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -O4   -fopenmp -DIRON_CARBON   -o ../build/moldy.Fe  constants_m.o particles_m.o debug_m.o system_m.o neighbourlist_m.o dynamics_m.o io_m.o linkcell_m.o lookup_m.o matrix_m.o moldin.o params_m.o quench_m.o random_m.o analysis_m.o parinellorahman_m.o thermostat_m.o timers_m.o utilityfns_m.o iron_carbon.o zirconium.o generic_atvf.o morse.o CdAu.o pairpot.o potential_m.o
+make: Leaving directory '/work/trunk/src'
+ title1 = Input to MOLDY as modified for F90 on Martensite (4x QuadCore Xeon)     
+ title2 = fe_bcc_101010                                                           
+ file_system = 25^3.in                                                                 
+ file_textout = output66.txt                                                            
+ file_checkpointread = chkp_in.dat                                                             
+ file_checkpointwrite = chkp_out.dat                                                            
+ file_dumpx1 = dumpx1.dat                                                              
+ boxmass =    50.000000000000000     
+ deltat =    1.0000000000000000     
+ rpad =    1.0000000000000000     
+ temprq =    600.00000000000000     
+ press =   0.10000000000000001     
+ ivol =            0
+ iquen =            0
+ nose =    0.0000000000000000     
+ dsp =    0.0000000000000000     
+ straintensor =    1.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        1.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        1.0000000000000000     
+ straintensor_row1 =    1.0000000000000000        0.0000000000000000        0.0000000000000000     
+ straintensor_row2 =    0.0000000000000000        1.0000000000000000        0.0000000000000000     
+ straintensor_row3 =    0.0000000000000000        0.0000000000000000        1.0000000000000000     
+ nm =        31250
+ nspec =            1
+ nsteps =           10
+ nbrupdate =         2000
+ restart =            0
+ nprint =           10
+ nchkpt =         1000
+ nnbrs =          150
+ tjob =    2000.0000000000000     
+ tfinalise =    5.0000000000000000     
+ iverlet =            1
+ nlcx =            3
+ nlcy =            3
+ nlcz =            3
+ prevsteps =            0
+ lastprint =            0
+ lastchkpt =            0
+ dumpx1 =  F
+ uselookup =  T
+           1 : ISPEC=           1 ATOMIC_NUMBER=          26
+ MATERIAL MODULE (Iron-Carbon): Supports atomic number:           26
+ RNEAR, BOX   6.4000000000000004        11.210937500000000        11.210937500000000        11.210937500000000     
+ Link cells:           11          11          11
+       31250 atoms, of which         31250   are moveable
+ Done energy calc
+ Done write to system.out
+ Cleaning
+Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO
+STOP RUN SUCCESSFUL
+
+EXIT=0
+ TE:  -0.122924E+06     ATE:  -0.122924E+06 +/-   0.0000E+00 eV
+  T:   506.1722          AT:   506.1722     +/-   0.0000 K
+  H:  -0.122693E+06      AH:  -0.122693E+06 +/-   0.0000E+00 eV
+ TH:  -0.122693E+06     ATH:  -0.122693E+06 +/-   0.0000E+00 eV
+ VOL:   0.369373E+06   AVOL:   0.369373E+06 +/-   0.0000E+00 Ang**3
+
+STRESS I= 1  0.248174E+01  0.104875E-02  0.677151E-03 GPa
+STRESS I= 2  0.104875E-02  0.247987E+01  0.316188E-02 GPa
+STRESS I= 3  0.677151E-03  0.316188E-02  0.248072E+01 GPa
+ VOLUME:  0.3693733D+06 MD-BOX VECTORS (Ang) :
+
+I=  1 MEAN VALUE:           0.7174998972E+02  0.1766733911E-07  0.8890598539E-08
+      INSTANTANEOUS VALUE:  0.7174998972E+02  0.1766733911E-07  0.8890598539E-08
+I=  2 MEAN VALUE:           0.1766733911E-07  0.7174998972E+02 -0.4746120533E-07
+      INSTANTANEOUS VALUE:  0.1766733911E-07  0.7174998972E+02 -0.4746120533E-07
+I=  3 MEAN VALUE:           0.8890598539E-08 -0.4746120533E-07  0.7174998972E+02
+      INSTANTANEOUS VALUE:  0.8890598539E-08 -0.4746120533E-07  0.7174998972E+02
+Checkpoint at step:    10
+
+
+
+                    QUIT MOLECULAR DYNAMICS LOOP            1.70CPU SECONDS
+ VOLUME:  0.3693733D+06 MD-BOX VECTORS (Ang) :
+
+I=  1 FINAL VALUE:         0.7174998972E+02 0.1766733911E-07 0.8890598539E-08
+
+I=  2 FINAL VALUE:         0.1766733911E-07 0.7174998972E+02-0.4746120533E-07
+
+I=  3 FINAL VALUE:         0.8890598539E-08-0.4746120533E-07 0.7174998972E+02
+
+87edfdc7166fe5fb56e885973ac711d4005c53762c5fe65986780488ab1da070  output66.txt
+82d283bfb5c8712e4420e5dcd1a819c54a7a3671615ec5ab9ecceae1c037fe60  system.out

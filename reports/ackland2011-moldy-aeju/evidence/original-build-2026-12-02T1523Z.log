@@ -1,0 +1,10 @@
+command -v pgf90: command -v gfortran: make: Entering directory '/work/trunk/src'
+rm -f  constants_m.o particles_m.o debug_m.o system_m.o neighbourlist_m.o dynamics_m.o io_m.o linkcell_m.o lookup_m.o matrix_m.o moldin.o params_m.o quench_m.o random_m.o analysis_m.o parinellorahman_m.o thermostat_m.o timers_m.o utilityfns_m.o iron_carbon.o zirconium.o generic_atvf.o morse.o CdAu.o pairpot.o potential_m.o ../build/moldy.Zr *.oo *.ipa *.ipo *.mod core
+make: Leaving directory '/work/trunk/src'
+
+ORIGINAL BUILD: make -C trunk/src
+make: Entering directory '/work/trunk/src'
+pgf90 -fast -O4   -mp -DZIRCONIUM  -c constants_m.F90
+make: pgf90: No such file or directory
+make: *** [Makefile:156: constants_m.o] Error 127
+make: Leaving directory '/work/trunk/src'

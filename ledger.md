@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-181 papers attempted.
+182 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
-| - | blocked or not yet run | 33 |
+| - | blocked or not yet run | 34 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 150, other 5, physics 16, statistics 6
-By stack: C/C++ 26, Fortran 134, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 2
-By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 56, 2000 49, 2010 31
+By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 16, statistics 6
+By stack: C/C++ 26, Fortran 135, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 2
+By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 57, 2000 49, 2010 31
 
 Data as of 2026-12-02T21:26:38+00:00 (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-02T21:26:38+00:00 (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-181 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+182 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **910 candidates considered from 4 of 4 frames: 178 attempted (20%), 149 unreachable, 583 rejected.**
 
@@ -223,7 +223,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code ACCO. The summary host fails DNS, no Wayback capture was found, and archive searches did not identify a paper or recover its code. With no paper identity or method description, there is no basis to rebuild the computation or locate a checkable claim. No paper code was run. | wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code ADLS. The summary host fails DNS, no Wayback capture was found, and archive searches did not identify a paper or recover its code. With no paper identity or method description, there is no basis to rebuild the computation or locate a checkable claim. No paper code was run. | wayback, zenodo | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 120 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 44 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 121 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 44 (ran as documented).
 
 ## Results
 
@@ -364,6 +364,7 @@ Authors' original artifact, among all attempted papers: failed 120 (did not run)
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 cg iterations) [shipped reference output] | 32 ± 0 | 32 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 function evaluations) [shipped reference output] | 55 ± 0 | 55 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 gradient evaluations) [shipped reference output] | 45 ± 0 | 45 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-26 ok |
+| [hamilton1995-gfsrpc-acvx](reports/hamilton1995-gfsrpc-acvx/result.md) | numerics · 1995 · Fortran | First signed 32-bit pseudorandom integer in the VAX-XOR test from the shipped SAMP.OUT reference, using seed 19940103. (first signed integer, VAX-XOR, seed 19940103) [shipped reference output] | -1.61912e+09 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [hamilton1997-ranluxi-1550](reports/hamilton1997-ranluxi-1550/result.md) | physics · 1997 · Fortran | The first pseudorandom value from the authors' shipped LUXTST driver at luxury p=389, initialized with RLUXGO(389,1,0,0). (RANLUX RVEC(1), p=389, seed=1) [shipped reference output] | 0.945895 ± 1e-08 | – | – | – | patched | ✓ ✗ ✓ · | - | blocked | never clean |
 | [hanson2004-givens-830](reports/hanson2004-givens-830/result.md) | numerics · 2004 · Fortran | The first element of the scaled x-vector in the first test of the shipped reference output res1 (rotm_battery.f90 on data3): 14.519450 (E16.8 print), compared with tolerance 1e-5 absolute. (rotm-x1-scaled) [shipped reference output] | 14.5195 ± 1e-05 | 14.5195 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [hauenstein2012-alphacertified-921](reports/hauenstein2012-alphacertified-921/result.md) | numerics · 2012 · C/C++ | The bundled Conics/Conic2 example certifies four distinct real solutions from its four fixed approximate solutions, as reported in the shipped output file. The registered absolute tolerance is 0.5 because the value is an integer count. (Conic2_certified_real_distinct_solutions) [shipped reference output] | 4 ± 0.5 | 4 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
@@ -574,5 +575,5 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | unstated-parameter | 4 |
 | numerical-discrepancy | 4 |
 | nondeterminism | 0 |
-| platform | 0 |
+| platform | 1 |
 | other | 5 |

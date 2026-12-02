@@ -1,0 +1,55 @@
+{
+  "paper": {
+    "short": "hamilton1995-gfsrpc-acvx",
+    "title": "A universal GFSR random number generator for personal computers",
+    "year": 1995,
+    "doi": "10.1016/0010-4655(94)00114-H"
+  },
+  "field": "numerics (pseudorandom number generation)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "First signed 32-bit pseudorandom integer in the VAX-XOR test from the shipped SAMP.OUT reference, using seed 19940103.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/hamilton1995-gfsrpc-acvx/evidence/SAMP.OUT",
+      "sha256": "2a740f3284f77261070a4ecef565032fcaedc97059f9aa829ea6ea36f2d597c6",
+      "archive": "https://data.mendeley.com/public-files/datasets/y9mc875nm3/files/4de3fb84-58a3-4ea7-b5d2-4e88055ec607/file_downloaded (sha256 70c7933598778b2277e6b980f9eb49945e74131fd29f3cbf4cbbfb5773f1241d)"
+    },
+    "values": [
+      {
+        "name": "first signed integer, VAX-XOR, seed 19940103",
+        "paper": -1619119865,
+        "tol_abs": 0.5,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "platform",
+  "attempt": "The author's driver compiled with Open Watcom FORTRAN 77 2.0 beta, but its generator source caused compiler error CP-09 and SIGSEGV, including with optimization disabled and syntax-only mode. No executable was linked or run, so no value was produced.",
+  "queue_commit": "01ea446",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The unmodified author driver compiles, but the unmodified generator source crashes Open Watcom F77 2.0 beta (CP-09, SIGSEGV, exit 139) under the sandbox; low-optimization and syntax-only retries also crash.",
+    "log": "reports/hamilton1995-gfsrpc-acvx/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/hamilton1995-gfsrpc-acvx/claimed",
+    "reports/hamilton1995-gfsrpc-acvx/evidence/original-attempt.log",
+    "reports/hamilton1995-gfsrpc-acvx/evidence/SAMP.OUT"
+  ],
+  "replayed": []
+}

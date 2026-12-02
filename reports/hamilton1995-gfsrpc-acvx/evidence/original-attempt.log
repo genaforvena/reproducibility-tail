@@ -1,0 +1,23 @@
+Hamilton GFSR original-artifact attempt (sanitized transcript; no CPC source text copied)
+Queue commit: 01ea446
+Source archive: acvx_v1_0.gz
+Registered archive SHA-256: 70c7933598778b2277e6b980f9eb49945e74131fd29f3cbf4cbbfb5773f1241d
+Registered reference SAMP.OUT SHA-256: 36c0adf75fb309c16a9e85ae29e351648453fb7507fc30ed8273a190d9b935f3
+The SAMP.OUT section copied verbatim from the registered archive bytes (after its file header, before the next file header) is 106,839 bytes with SHA-256 2a740f3284f77261070a4ecef565032fcaedc97059f9aa829ea6ea36f2d597c6. Its first row contains the registered value -1619119865. This observed digest does not match the queue's reference digest; the queue remains unchanged and scout follow-up is recorded in note-to-scout.md.
+
+Environment
+Open Watcom FORTRAN 77 2.0 beta, 32-bit compiler / 64-bit Linux host, build date Nov 27 2026.
+Official snapshot: Current-build/ow-snapshot.tar.xz
+Observed snapshot SHA-256: dc49e26e536a19f6ab4ff36372917cba3e4c05966eb0474209ba8b40e414bc90
+Extracted in sandbox at /work/watcom; WATCOM=/work/watcom; PATH=/work/watcom/binl64:$PATH; INCLUDE=/work/watcom/h.
+
+Exact sandbox commands and observations
+1. `wfc386 -MF SAMP.FOR` (cwd /work): exit 0; SAMP.FOR compiled, 168 statements, 19 extensions, 0 warnings, 0 errors; output object /work/SAMP.o.
+2. `wfc386 -MF UGFSR3S.FOR` (cwd /work): compiler printed `*ERR* CP-09`, then SIGSEGV; exit 139; no generator object.
+3. `wfc386 -OD -XLINE -MF UGFSR3S.FOR` (cwd /work): SIGSEGV; exit 139.
+4. `wfc386 -SYNTAX -MF UGFSR3S.FOR` (cwd /work): SIGSEGV; exit 139.
+All commands ran through tools/sandbox.sh with its default 3 GiB memory cap, 2 CPU quota, read-only root, and no network. Compiler was Open Watcom FORTRAN 77 2.0 beta, Version 2.0 beta Nov 27 2026 09:15:13 (64-bit host).
+
+Earlier setup attempts, retained in ignored scratch: GNU Fortran 16.2.0 rejected Watcom OPTIONS(INTL) and dollar-sign identifiers; after removing only the directive, compilation failed on the source's Watcom inline-assembly blocks. The raw diagnostics include CPC source excerpts and are not redistributed here. The detailed raw logs were /work/original-attempt.log, /work/patched-attempt.log, /work/watcom-driver-compile.log, /work/watcom-generator-compile.log, /work/watcom-generator-retry.log, and /work/watcom-generator-syntax.log in the paper scratch directory.
+
+No author executable was linked or run, no value was produced, and no paper source was modified. The source-free transcript preserves the compiler versions, exact commands, exit codes, and failure observations; raw compiler diagnostics containing source text remain only in scratch.

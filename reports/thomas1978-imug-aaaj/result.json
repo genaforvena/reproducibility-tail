@@ -42,7 +42,8 @@
   },
   "recipe": "reports/thomas1978-imug-aaaj/recipe.sh",
   "evidence": [
-    "reports/thomas1978-imug-aaaj/evidence/original-attempt.log"
+    "reports/thomas1978-imug-aaaj/evidence/original-attempt.log",
+    "reports/thomas1978-imug-aaaj/evidence/recipe-run.log"
   ],
   "replayed": []
 }

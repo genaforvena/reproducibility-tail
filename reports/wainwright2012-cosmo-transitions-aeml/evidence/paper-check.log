@@ -1,0 +1,137 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 1273k  100 1273k    0     0  1682k      0 --:--:-- --:--:-- --:--:-- 1681k
+1303597 /work/paper.pdf
+2a3ae0d68dad51a32de6e59b3c840d199c54ff384dbc478376f5b315c371aba0  /work/paper.pdf
+532-of motion 3, using manual trial and error to find the correct initial conditions.
+533-These are shown in figure 6 as the red dashed lines. The deformation algo-
+534-rithm gets extremely close to—but not exactly to—the integrated solution.
+535-In the thin-walled case, the deformed path is within 0.1% of the integrated
+536-solution, while in the thick-walled case the error is 0.3%.
+537-
+538-
+539-                                                                          12
+540:                            Table 1: Model parameters
+541-
+542-      m1         m2          µ          v              Q           yA2  yB2 nX
+543-   120 GeV     50 GeV     25 GeV     246 GeV        246 GeV       0.10 0.15 30
+544-
+545-
+546-
+547-5.2. Calculating transition temperatures
+548-    To demonstrate the transition finding algorithms, I consider a theory with
+549-two scalar fields and a tree-level potential
+550-                                                    2
+551-                          1 m21 2      
+552-                                      2 2   1 m22                
+553-          V0 (s1 , s2 ) =       s − v     +             s22 − v 2 − µ2 s1 s2 .   (14)
+554-                          8 v2 1            8 v2
+555-When µ2 = 0, the theory has four identical minima located at (s1 , s2 ) =
+556-(±v, ±v) and (s1 , s2 ) = (±v, ∓v). The effect of µ2 > 0 is to lower the minima
+557-at (±v, ±v) and raise those at (±v, ∓v). The tree-level scalar mass-matrix
+558-is                                                                 
+559-               2              1 m21 (3s21 − v 2 )      −µ2
+560-             mij (s1 , s2 ) = 2                                       ,     (15)
+561-                             2v       −µ2         m22 (3s22 − v 2 )
+562-so that the masses at the tree-level minima are m1 and m2 when µ2 = 0. I
+563-also add an extra bosonic degree of freedom with the field-dependent mass
+564-                                                 
+565-                    mX (s1 , s2 ) = yA2 s21 + s22 + yB2 s1 s2 .       (16)
+566-
+567-The peculiar coupling yB is designed to lift the minima at (±v, ±v) relative
+568-to (±v, ∓v) at finite temperature so that there may be a phase transition
+569-between the two.
+570-    I examine a model with the parameters given in table 1, where Q is the
+571-renormalization scale used in equation 10 and nX is the number of degrees of
+572-freedom assigned to the extra boson with mass mX . For this particular choice
+573-of parameters all tree-level minima are (meta)stable, but loop corrections
+574-destroy the zero-temperature minima at (±v, ∓v). I chose the parameters
+575-primarily to showcase multiple transitions within a single model, not for any
+576-physically motived purpose. The tunneling condition is SE /T = 140.
+577:    Figure 7 shows the phase structure of the model, and figure 8 shows the
+578-general evolution of the potential as a function of temperature. At high
+579-temperatures, there is a single phase with s1 = s2 = 0. When the tem-
+580-perature drops to 128.2 GeV, a new phase appears at (s1 , s2 ) = (43, −33)
+581-
+582-                                       13
+583:GeV. The system tunnels to this phase at T = 128.1 GeV via a first-order
+584-phase transition (see figure 9), and the high-temperature phase disappears
+585-by T = 127.6 GeV. At T = 112.2 GeV, there is a small discontinuity due
+586-to the non-analyticity of J− (m/T ) when m = 0. At the default resolu-
+587-tion the algorithm registers this as a second-order phase transition, but for
+588-a small range of temperatures (112.14–112.22 GeV) there are actually two
+589-distinct phases separated by ∆φ ≈ 2 GeV. Immediately below this the sys-
+590-tem can be thought of as being in the phase associated with the tree-level
+591-vev at (s1 , s2 ) = (+v, −v). As the system cools, the phase associated with
+592-(s1 , s2 ) = (+v, +v) appears, and by T = 75.2 GeV the two phases are degen-
+593-erate. Below this the former phase is metastable, but it does not transition
+594-until T = 54.4 GeV, which is just above the point at which it disappears.
+595-Thus, the final tunneling is very thick-walled (see figure 9).
+596-     In order to reproduce these calculations, one needs to create an instance of
+597-the class testModels.model1 with parameters given by table 1 and call the
+598-class functions getPhases(), calcTcTrans() and calcFullTrans() with
+599-their default parameters. Much of the plotting can be handled by the func-
+600-tions plot2d() and plotPhasesPhi().
+601-     To check that the code works with three scalar fields, I simply add an ex-
+602-tra field to the potential such that its minimum is always zero: V0 (s1 , s2 , s3 ) =
+603-V0 (s1 , s2 ) + v 2 s23 . I then rotate s2 and s3 by 45◦ . This gives an easily visu-
+604-alizable potential with non-trivial minima. Running the above commands
+605-produces the same results as in the two-dimensional model within the de-
+606-fault error tolerances. I successfully tested a four dimensional model in a
+607-similar way. In four dimensions, the transition finding routine with default
+608-resolution labels the highest temperature transition as second-order instead
+609-of weakly first-order, but this can be corrected by increasing the resolution.
+610-Higher dimensional models have not been tested, but the code was written
+611-to support an arbitrary number of scalar fields.
+612-
+613-6. Conclusion
+614-    I presented the publicly available CosmoTransitions package to analyze
+615-cosmological phase transitions. This included algorithms to find the temperature-
+616-dependent phase minima, their critical temperatures, and the actual nucle-
+617-ation temperatures and tunneling profiles of the transitions. I introduced a
+618-novel method of path deformation to find the profiles, which I then demon-
+--
+665-
+666-
+667-Figure 8: The finite-temperature effective potential V (s1 , s2 , T ) at T = 0, 55, 75, and 128
+668-GeV. Thick black lines at T = 55 and 128 GeV show the tunneling paths for the phase
+669-transitions.
+670-
+671-
+672-                 60                                                                                             250
+673:                                                                                 T = 128.1 GeV                                                                        T = 54.4 GeV
+674-                 50                                                                                             200
+675-|~φ(ρ) − ~φF | (GeV)
+676-
+677-
+678-
+679-
+680-                 40
+681-                                                                                                                150
+682-                 30
+683-                                                                                                                100
+684-                 20
+685-
+686-                 10                                                                                                 50
+687-
+688-                       0                                                                                            0
+689-                        0.0        0.5         1.0    1.5                            2.0               2.5          0.00         0.05      0.10      0.15      0.20       0.25       0.30
+690-                                               ρ (GeV−1 )                                                                                         ρ (GeV−1 )
+691-
+692-Figure 9: Bubble profiles along the tunneling paths for both the high- and low-temperature
+693-phase transitions. The high-temperature profile is (relatively) thin-walled, while the low-
+694-temperature profile is very much thick-walled.
+695-
+696-
+697-
+698-                                                                                                         15
+699-algorithm has been successfully tested in 2 and 3 dimensions with both thick-
+700-and thin-walled profiles, but it should work in any number of higher dimen-
+701-sions as well.
+702-    CosmoTransitions is designed to be easily extensible, with minimal work
+703-needed on the part of the model builder. A new model can be created by
+704-subclassing the generic potential class and specifying only it’s number of
+705-dimensions, tree-level potential, and field-dependent particle spectrum. This
+706-will (hopefully) allow for the quick analysis of phase transitions in many
+707-extensions to the standard model.
+708-

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/work/driver_original.py", line 7, in <module>
+    import testModels
+  File "/work/src/CosmoTransitions_package_v1.0.1/testModels.py", line 6, in <module>
+    from cosmoTransitions.generic_potential import generic_potential
+  File "/work/src/CosmoTransitions_package_v1.0.1/cosmoTransitions/generic_potential.py", line 7, in <module>
+    from finiteT import Jb_spline as Jb
+  File "/work/src/CosmoTransitions_package_v1.0.1/cosmoTransitions/finiteT.py", line 23, in <module>
+    log, exp, sqrt, fac = numpy.log, numpy.exp, numpy.sqrt, scipy.misc.factorial
+AttributeError: 'module' object has no attribute 'misc'

@@ -1,0 +1,340 @@
+patched cosmoTransitions/generic_potential.py
+patched cosmoTransitions/pathDeformation.py
+patched cosmoTransitions/transitionFinder.py
+patched cosmoTransitions/tunneling1D.py
+patched testModels.py
+Tracing phase starting at x = [295.56323185 406.39105679] ; t = 0.0
+Tracing minimum up
+t0 = 0.0
+...............................................................................................................................
+Tracing phase starting at x = [ 205.31923574 -146.21465876] ; t = 83.29902115597649
+Tracing minimum down
+t0 = 83.29902115597649
+......................................................................................
+Tracing minimum up
+t0 = 83.29902115597649
+.........................................................................
+Tracing phase starting at x = [ 135.19365629 -101.45177419] ; t = 112.18863610561971
+Tracing minimum down
+t0 = 112.18863610561971
+.........
+Tracing minimum up
+t0 = 112.18863610561971
+................................................................................................
+Tracing phase starting at x = [ 1.63631973e-05 -1.43640984e-05] ; t = 129.67402309640966
+Tracing minimum down
+t0 = 129.67402309640966
+.......................
+Tracing minimum up
+t0 = 129.67402309640966
+..............
+/work/src/CosmoTransitions_package_v1.0.1/cosmoTransitions/pathDeformation.py:56: FutureWarning: `rcond` parameter will change to the default of machine precision times ``max(M, N)`` where M and N are the input matrix dimensions.
+To use the future default and silence this warning we advise to pass `rcond=None`, to keep using the old, explicitly pass `rcond=-1`.
+  self.beta, residues, rank, s = np.linalg.lstsq(self.X, phi-phi_lin)
+/work/src/CosmoTransitions_package_v1.0.1/cosmoTransitions/pathDeformation.py:194: FutureWarning: `rcond` parameter will change to the default of machine precision times ``max(M, N)`` where M and N are the input matrix dimensions.
+To use the future default and silence this warning we advise to pass `rcond=None`, to keep using the old, explicitly pass `rcond=-1`.
+  self.beta, residues, rank, s = np.linalg.lstsq(self.X, phi)
+
+Tunneling from phase 3 to 2 at T = 128.183934.
+phiLow = [ 40.25706888 -30.57025513]
+phiHigh = [ 1.35917578e-04 -9.91536316e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 148501.6538655821  S3/T: 1158.504415135321
+
+Tunneling from phase 3 to 2 at T = 127.597369.
+phiLow = [ 54.01022844 -40.9810259 ]
+phiHigh = [ 0.02287401 -0.0173928 ]
+1 Updating the bubble profile.
+fullTunneling failed in 1D tunneling.
+Deformation failed in fullTransations.tunnelingAtT. rcode = -11
+
+Tunneling from phase 3 to 2 at T = 127.597369.
+phiLow = [ 54.01022844 -40.9810259 ]
+phiHigh = [ 0.02287401 -0.0173928 ]
+1 Updating the bubble profile.
+fullTunneling failed in 1D tunneling.
+Deformation failed in fullTransations.tunnelingAtT. rcode = -11
+
+Tunneling from phase 3 to 2 at T = 128.183934.
+phiLow = [ 40.25706888 -30.57025513]
+phiHigh = [ 1.35917578e-04 -9.91536316e-05]
+Tunneling action: 148501.6538655821  S3/T: 1158.504415135321
+
+Tunneling from phase 3 to 2 at T = 128.183641.
+phiLow = [ 40.26607557 -30.57708597]
+phiHigh = [ 0.00013836 -0.00010606]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 1688638838.2016592  S3/T: 13173590.82999846
+
+Tunneling from phase 3 to 2 at T = 127.890505.
+phiLow = [ 48.43323678 -36.76229151]
+phiHigh = [-0.00013906  0.00010665]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+4 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+5 Updating the bubble profile.
+Deforming the path.
+Deformation doesn't appear to be converging. Stopping at the point of best convergence.
+Tunneling action: 3218.3133950480324  S3/T: 25.164599894422672
+
+Tunneling from phase 3 to 2 at T = 127.890799.
+phiLow = [ 48.42637356 -36.75709774]
+phiHigh = [-8.26229058e-05  6.03866254e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 3223.864838648207  S3/T: 25.20794987212691
+
+Tunneling from phase 3 to 2 at T = 128.037220.
+phiLow = [ 44.57811273 -33.84380728]
+phiHigh = [ 3.72347831e-05 -3.25856010e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 10456.725975476373  S3/T: 81.6694238799237
+
+Tunneling from phase 3 to 2 at T = 128.110430.
+phiLow = [ 42.46445516 -32.24284671]
+phiHigh = [ 0.00099071 -0.00074409]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 34570.061443871215  S3/T: 269.84579890486884
+
+Tunneling from phase 3 to 2 at T = 128.059913.
+phiLow = [ 43.93111949 -33.35381364]
+phiHigh = [-6.25141522e-05  4.85227952e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 13902.34023040824  S3/T: 108.56121835152281
+
+Tunneling from phase 3 to 2 at T = 128.081273.
+phiLow = [ 43.31558236 -32.8875846 ]
+phiHigh = [-4.14018356e-05  3.10749024e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 19231.8677769294  S3/T: 150.15362795513994
+
+Tunneling from phase 3 to 2 at T = 128.076058.
+phiLow = [ 43.46646443 -33.00188072]
+phiHigh = [ 4.82133903e-05 -4.21722065e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 17654.67880975156  S3/T: 137.84526959032775
+
+Tunneling from phase 3 to 2 at T = 128.076971.
+phiLow = [ 43.44013646 -32.98193675]
+phiHigh = [ 5.44772852e-05 -5.01354400e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 17916.41054428015  S3/T: 139.88783745889197
+
+Tunneling from phase 3 to 2 at T = 128.077265.
+phiLow = [ 43.43158421 -32.97545556]
+phiHigh = [2.20227542e-07 9.73251111e-06]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 18000.663449948057  S3/T: 140.54534587222173
+Found a transition from 3 to 2 at T = 128.076971306
+
+Tunneling from phase 2 to 1 at T = 112.187332.
+phiLow = [ 136.50841837 -102.46596574]
+phiHigh = [ 135.19775872 -101.45477312]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 3463.227419934463  S3/T: 30.870040004454744
+
+Tunneling from phase 1 to 0 at T = 75.193404.
+phiLow = [273.47135765 345.67790752]
+phiHigh = [ 214.57569705 -149.36116314]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 1389127491051063.0  S3/T: 18474060418448.418
+
+Tunneling from phase 1 to 0 at T = 75.193404.
+phiLow = [273.47135765 345.67790752]
+phiHigh = [ 214.57569705 -149.36116314]
+Tunneling action: 1389127491051063.0  S3/T: 18474060418448.418
+
+Tunneling from phase 1 to 0 at T = 75.181472.
+phiLow = [273.49357625 345.74374171]
+phiHigh = [ 214.58791448 -149.36343744]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 24948530010.689095  S3/T: 331844127.8200009
+
+Tunneling from phase 1 to 0 at T = 63.255323.
+phiLow = [287.3676097  384.80108188]
+phiHigh = [ 225.18056996 -147.29466649]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 43319.32505916989  S3/T: 684.8328755414796
+
+Tunneling from phase 1 to 0 at T = 57.292249.
+phiLow = [290.81741824 393.98671228]
+phiHigh = [ 229.556029   -140.52927777]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 15379.61754806474  S3/T: 268.44150417796675
+
+Tunneling from phase 1 to 0 at T = 54.310712.
+phiLow = [292.04527919 397.21432435]
+phiHigh = [ 231.66318413 -134.15555064]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 7482.9394386607  S3/T: 137.7801755366645
+
+Tunneling from phase 1 to 0 at T = 54.361366.
+phiLow = [292.02670494 397.16566319]
+phiHigh = [ 231.62685087 -134.30306076]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 7602.843829392971  S3/T: 139.85748363070684
+
+Tunneling from phase 1 to 0 at T = 54.373298.
+phiLow = [292.02232185 397.15417255]
+phiHigh = [ 231.61829907 -134.33751778]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 7631.056990806193  S3/T: 140.34567115841097
+Found a transition from 1 to 0 at T = 54.3613658134
+**** Time for finding fullTransitions: 14.5442171097 
+
+Calculating beta/H
+Finding rate just above Tnuc (T = 128.08096228086094)...
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+
+Finding rate just below Tnuc (T = 128.07298033112835)...
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Calculating beta/H
+Calculating beta/H
+Finding rate just above Tnuc (T = 54.51482530570732)...
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+
+Finding rate just below Tnuc (T = 54.20790632112863)...
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+VALUE high-temperature nucleation temperature 128.076971306

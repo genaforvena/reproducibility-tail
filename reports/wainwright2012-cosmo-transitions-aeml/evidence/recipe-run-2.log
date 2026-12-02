@@ -1,0 +1,566 @@
+== fetch and verify registered CPC archive
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0100  1694  100  1694    0     0   1349      0  0:00:01  0:00:01 --:--:--  1349
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0100  607k  100  607k    0     0   251k      0  0:00:02  0:00:02 --:--:-- 2129k
+/work/AEML_v1_0.zip: OK
+/work/aeml_v1_0.tar.gz: OK
+== install pinned Python 2 environment inside fetch sandbox
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  7 48.7M    7 3507k    0     0  2902k      0  0:00:17  0:00:01  0:00:16 2901k 24 48.7M   24 11.7M    0     0  5441k      0  0:00:09  0:00:02  0:00:07 5439k 40 48.7M   40 19.7M    0     0  6293k      0  0:00:07  0:00:03  0:00:04 6292k 57 48.7M   57 27.8M    0     0  6772k      0  0:00:07  0:00:04  0:00:03 6771k 73 48.7M   73 35.9M    0     0  7062k      0  0:00:07  0:00:05  0:00:02 8038k 91 48.7M   91 44.4M    0     0  7324k      0  0:00:06  0:00:06 --:--:-- 8393k100 48.7M  100 48.7M    0     0  7446k      0  0:00:06  0:00:06 --:--:-- 8432k
+/work/miniconda2.sh: OK
+PREFIX=/work/miniconda2
+Unpacking payload ...
+  0%|          | 0/37 [00:00<?, ?it/s]Extracting : pysocks-1.7.1-py27_0.conda:   0%|          | 0/37 [00:00<?, ?it/s]Extracting : pysocks-1.7.1-py27_0.conda:   3%|▎         | 1/37 [00:00<00:13,  2.65it/s]Extracting : idna-2.8-py27_0.conda:   3%|▎         | 1/37 [00:00<00:13,  2.65it/s]     Extracting : libedit-3.1.20181209-hc058e9b_0.conda:   5%|▌         | 2/37 [00:00<00:13,  2.65it/s]Extracting : yaml-0.1.7-had09818_2.conda:   8%|▊         | 3/37 [00:00<00:12,  2.65it/s]          Extracting : asn1crypto-1.3.0-py27_0.conda:  11%|█         | 4/37 [00:00<00:12,  2.65it/s]Extracting : tk-8.6.8-hbc83047_0.conda:  14%|█▎        | 5/37 [00:00<00:12,  2.65it/s]    Extracting : tk-8.6.8-hbc83047_0.conda:  16%|█▌        | 6/37 [00:00<00:08,  3.66it/s]Extracting : certifi-2019.11.28-py27_0.conda:  16%|█▌        | 6/37 [00:00<00:08,  3.66it/s]Extracting : tqdm-4.46.0-py_0.conda:  19%|█▉        | 7/37 [00:00<00:08,  3.66it/s]         Extracting : setuptools-44.0.0-py27_0.conda:  22%|██▏       | 8/37 [00:00<00:07,  3.66it/s]Extracting : futures-3.3.0-py27_0.conda:  24%|██▍       | 9/37 [00:00<00:07,  3.66it/s]    Extracting : libstdcxx-ng-9.1.0-hdf63c60_0.conda:  27%|██▋       | 10/37 [00:00<00:07,  3.66it/s]Extracting : cffi-1.14.0-py27he30daa8_1.conda:  30%|██▉       | 11/37 [00:00<00:07,  3.66it/s]   Extracting : six-1.13.0-py27_0.conda:  32%|███▏      | 12/37 [00:00<00:06,  3.66it/s]         Extracting : ca-certificates-2020.1.1-0.conda:  35%|███▌      | 13/37 [00:00<00:06,  3.66it/s]Extracting : enum34-1.1.6-py27_1.conda:  38%|███▊      | 14/37 [00:00<00:06,  3.66it/s]       Extracting : ncurses-6.2-he6710b0_1.conda:  41%|████      | 15/37 [00:00<00:06,  3.66it/s]Extracting : ncurses-6.2-he6710b0_1.conda:  43%|████▎     | 16/37 [00:00<00:04,  5.00it/s]Extracting : readline-8.0-h7b6447c_0.conda:  43%|████▎     | 16/37 [00:00<00:04,  5.00it/s]Extracting : zlib-1.2.11-h7b6447c_3.conda:  46%|████▌     | 17/37 [00:00<00:04,  5.00it/s] Extracting : libffi-3.3-he6710b0_1.conda:  49%|████▊     | 18/37 [00:00<00:03,  5.00it/s] Extracting : sqlite-3.31.1-h62c20be_1.conda:  51%|█████▏    | 19/37 [00:00<00:03,  5.00it/s]Extracting : cryptography-2.8-py27h1ba5d50_0.conda:  54%|█████▍    | 20/37 [00:00<00:03,  5.00it/s]Extracting : libgcc-ng-9.1.0-hdf63c60_0.conda:  57%|█████▋    | 21/37 [00:00<00:03,  5.00it/s]     Extracting : pycosat-0.6.3-py27h7b6447c_0.conda:  59%|█████▉    | 22/37 [00:00<00:03,  5.00it/s]Extracting : ruamel_yaml-0.15.87-py27h7b6447c_0.conda:  62%|██████▏   | 23/37 [00:00<00:02,  5.00it/s]Extracting : pycparser-2.20-py_0.conda:  65%|██████▍   | 24/37 [00:00<00:02,  5.00it/s]               Extracting : conda-package-handling-1.6.0-py27h7b6447c_0.conda:  68%|██████▊   | 25/37 [00:00<00:02,  5.00it/s]Extracting : requests-2.22.0-py27_1.conda:  70%|███████   | 26/37 [00:00<00:02,  5.00it/s]                     Extracting : pyopenssl-19.1.0-py27_0.conda:  73%|███████▎  | 27/37 [00:00<00:02,  5.00it/s]Extracting : chardet-3.0.4-py27_1003.conda:  76%|███████▌  | 28/37 [00:00<00:01,  5.00it/s]Extracting : pip-19.3.1-py27_0.conda:  78%|███████▊  | 29/37 [00:00<00:01,  5.00it/s]      Extracting : urllib3-1.25.7-py27_0.conda:  81%|████████  | 30/37 [00:00<00:01,  5.00it/s]Extracting : ipaddress-1.0.23-py_0.conda:  84%|████████▍ | 31/37 [00:00<00:01,  5.00it/s]Extracting : openssl-1.1.1g-h7b6447c_0.conda:  86%|████████▋ | 32/37 [00:00<00:01,  5.00it/s]Extracting : _libgcc_mutex-0.1-main.conda:  89%|████████▉ | 33/37 [00:00<00:00,  5.00it/s]   Extracting : wheel-0.33.6-py27_0.conda:  92%|█████████▏| 34/37 [00:00<00:00,  5.00it/s]   Extracting : python-2.7.18-h15b4118_1.conda:  95%|█████████▍| 35/37 [00:01<00:00,  5.00it/s]Extracting : python-2.7.18-h15b4118_1.conda:  97%|█████████▋| 36/37 [00:01<00:00,  6.97it/s]Extracting : conda-4.8.3-py27_0.tar.bz2:  97%|█████████▋| 36/37 [00:01<00:00,  6.97it/s]                                                                                            Collecting package metadata (current_repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: /work/miniconda2
+
+  added / updated specs:
+    - _libgcc_mutex==0.1=main
+    - asn1crypto==1.3.0=py27_0
+    - ca-certificates==2020.1.1=0
+    - certifi==2019.11.28=py27_0
+    - cffi==1.14.0=py27he30daa8_1
+    - chardet==3.0.4=py27_1003
+    - conda-package-handling==1.6.0=py27h7b6447c_0
+    - conda==4.8.3=py27_0
+    - cryptography==2.8=py27h1ba5d50_0
+    - enum34==1.1.6=py27_1
+    - futures==3.3.0=py27_0
+    - idna==2.8=py27_0
+    - ipaddress==1.0.23=py_0
+    - libedit==3.1.20181209=hc058e9b_0
+    - libffi==3.3=he6710b0_1
+    - libgcc-ng==9.1.0=hdf63c60_0
+    - libstdcxx-ng==9.1.0=hdf63c60_0
+    - ncurses==6.2=he6710b0_1
+    - openssl==1.1.1g=h7b6447c_0
+    - pip==19.3.1=py27_0
+    - pycosat==0.6.3=py27h7b6447c_0
+    - pycparser==2.20=py_0
+    - pyopenssl==19.1.0=py27_0
+    - pysocks==1.7.1=py27_0
+    - python==2.7.18=h15b4118_1
+    - readline==8.0=h7b6447c_0
+    - requests==2.22.0=py27_1
+    - ruamel_yaml==0.15.87=py27h7b6447c_0
+    - setuptools==44.0.0=py27_0
+    - six==1.13.0=py27_0
+    - sqlite==3.31.1=h62c20be_1
+    - tk==8.6.8=hbc83047_0
+    - tqdm==4.46.0=py_0
+    - urllib3==1.25.7=py27_0
+    - wheel==0.33.6=py27_0
+    - yaml==0.1.7=had09818_2
+    - zlib==1.2.11=h7b6447c_3
+
+
+The following NEW packages will be INSTALLED:
+
+  _libgcc_mutex      pkgs/main/linux-64::_libgcc_mutex-0.1-main
+  asn1crypto         pkgs/main/linux-64::asn1crypto-1.3.0-py27_0
+  ca-certificates    pkgs/main/linux-64::ca-certificates-2020.1.1-0
+  certifi            pkgs/main/linux-64::certifi-2019.11.28-py27_0
+  cffi               pkgs/main/linux-64::cffi-1.14.0-py27he30daa8_1
+  chardet            pkgs/main/linux-64::chardet-3.0.4-py27_1003
+  conda              pkgs/main/linux-64::conda-4.8.3-py27_0
+  conda-package-han~ pkgs/main/linux-64::conda-package-handling-1.6.0-py27h7b6447c_0
+  cryptography       pkgs/main/linux-64::cryptography-2.8-py27h1ba5d50_0
+  enum34             pkgs/main/linux-64::enum34-1.1.6-py27_1
+  futures            pkgs/main/linux-64::futures-3.3.0-py27_0
+  idna               pkgs/main/linux-64::idna-2.8-py27_0
+  ipaddress          pkgs/main/noarch::ipaddress-1.0.23-py_0
+  libedit            pkgs/main/linux-64::libedit-3.1.20181209-hc058e9b_0
+  libffi             pkgs/main/linux-64::libffi-3.3-he6710b0_1
+  libgcc-ng          pkgs/main/linux-64::libgcc-ng-9.1.0-hdf63c60_0
+  libstdcxx-ng       pkgs/main/linux-64::libstdcxx-ng-9.1.0-hdf63c60_0
+  ncurses            pkgs/main/linux-64::ncurses-6.2-he6710b0_1
+  openssl            pkgs/main/linux-64::openssl-1.1.1g-h7b6447c_0
+  pip                pkgs/main/linux-64::pip-19.3.1-py27_0
+  pycosat            pkgs/main/linux-64::pycosat-0.6.3-py27h7b6447c_0
+  pycparser          pkgs/main/noarch::pycparser-2.20-py_0
+  pyopenssl          pkgs/main/linux-64::pyopenssl-19.1.0-py27_0
+  pysocks            pkgs/main/linux-64::pysocks-1.7.1-py27_0
+  python             pkgs/main/linux-64::python-2.7.18-h15b4118_1
+  readline           pkgs/main/linux-64::readline-8.0-h7b6447c_0
+  requests           pkgs/main/linux-64::requests-2.22.0-py27_1
+  ruamel_yaml        pkgs/main/linux-64::ruamel_yaml-0.15.87-py27h7b6447c_0
+  setuptools         pkgs/main/linux-64::setuptools-44.0.0-py27_0
+  six                pkgs/main/linux-64::six-1.13.0-py27_0
+  sqlite             pkgs/main/linux-64::sqlite-3.31.1-h62c20be_1
+  tk                 pkgs/main/linux-64::tk-8.6.8-hbc83047_0
+  tqdm               pkgs/main/noarch::tqdm-4.46.0-py_0
+  urllib3            pkgs/main/linux-64::urllib3-1.25.7-py27_0
+  wheel              pkgs/main/linux-64::wheel-0.33.6-py27_0
+  yaml               pkgs/main/linux-64::yaml-0.1.7-had09818_2
+  zlib               pkgs/main/linux-64::zlib-1.2.11-h7b6447c_3
+
+
+Preparing transaction: ...working... done
+Executing transaction: ...working... done
+installation finished.
+
+Downloading and Extracting Packages
+_openmp_mutex-5.1    |            |   0% _openmp_mutex-5.1    | ########## | 100% 
+blas-1.0             |            |   0% blas-1.0             | ########## | 100% 
+ca-certificates-2026 |            |   0% ca-certificates-2026 | ##8        |  28% ca-certificates-2026 | ########## | 100% 
+intel-openmp-2025.0. |            |   0% intel-openmp-2025.0. |            |   0% intel-openmp-2025.0. | 4          |   4% intel-openmp-2025.0. | 8          |   9% intel-openmp-2025.0. | #3         |  13% intel-openmp-2025.0. | #7         |  18% intel-openmp-2025.0. | ##2        |  22% intel-openmp-2025.0. | ##6        |  27% intel-openmp-2025.0. | ###1       |  31% intel-openmp-2025.0. | ###5       |  36% intel-openmp-2025.0. | ####       |  40% intel-openmp-2025.0. | ####4      |  45% intel-openmp-2025.0. | ####8      |  49% intel-openmp-2025.0. | #####2     |  53% intel-openmp-2025.0. | #####6     |  57% intel-openmp-2025.0. | ######     |  61% intel-openmp-2025.0. | ######4    |  64% intel-openmp-2025.0. | ######7    |  68% intel-openmp-2025.0. | #######2   |  72% intel-openmp-2025.0. | #######6   |  77% intel-openmp-2025.0. | ########1  |  81% intel-openmp-2025.0. | ########5  |  86% intel-openmp-2025.0. | ########9  |  90% intel-openmp-2025.0. | #########4 |  95% intel-openmp-2025.0. | #########9 |  99% intel-openmp-2025.0. | ########## | 100% 
+libgfortran4-7.5.0   |            |   0% libgfortran4-7.5.0   | 3          |   3% libgfortran4-7.5.0   | ########1  |  82% libgfortran4-7.5.0   | ########## | 100% 
+libgcc-15.2.0        |            |   0% libgcc-15.2.0        | 7          |   8% libgcc-15.2.0        | ########## | 100% 
+libgfortran-ng-7.5.0 |            |   0% libgfortran-ng-7.5.0 | #######2   |  73% libgfortran-ng-7.5.0 | ########## | 100% 
+mkl-2020.2           |            |   0% mkl-2020.2           |            |   0% mkl-2020.2           |            |   1% mkl-2020.2           | 1          |   1% mkl-2020.2           | 1          |   2% mkl-2020.2           | 2          |   2% mkl-2020.2           | 2          |   3% mkl-2020.2           | 3          |   4% mkl-2020.2           | 4          |   4% mkl-2020.2           | 4          |   5% mkl-2020.2           | 5          |   5% mkl-2020.2           | 6          |   6% mkl-2020.2           | 6          |   7% mkl-2020.2           | 7          |   7% mkl-2020.2           | 7          |   8% mkl-2020.2           | 8          |   9% mkl-2020.2           | 9          |   9% mkl-2020.2           | 9          |  10% mkl-2020.2           | #          |  10% mkl-2020.2           | #          |  11% mkl-2020.2           | #1         |  12% mkl-2020.2           | #2         |  12% mkl-2020.2           | #2         |  13% mkl-2020.2           | #3         |  13% mkl-2020.2           | #4         |  14% mkl-2020.2           | #4         |  15% mkl-2020.2           | #5         |  15% mkl-2020.2           | #5         |  16% mkl-2020.2           | #6         |  16% mkl-2020.2           | #7         |  17% mkl-2020.2           | #7         |  18% mkl-2020.2           | #8         |  18% mkl-2020.2           | #8         |  19% mkl-2020.2           | #9         |  20% mkl-2020.2           | ##         |  20% mkl-2020.2           | ##         |  21% mkl-2020.2           | ##1        |  21% mkl-2020.2           | ##1        |  22% mkl-2020.2           | ##2        |  23% mkl-2020.2           | ##3        |  23% mkl-2020.2           | ##3        |  24% mkl-2020.2           | ##4        |  24% mkl-2020.2           | ##5        |  25% mkl-2020.2           | ##5        |  26% mkl-2020.2           | ##6        |  26% mkl-2020.2           | ##6        |  27% mkl-2020.2           | ##7        |  28% mkl-2020.2           | ##8        |  28% mkl-2020.2           | ##8        |  29% mkl-2020.2           | ##9        |  29% mkl-2020.2           | ###        |  30% mkl-2020.2           | ###        |  31% mkl-2020.2           | ###1       |  31% mkl-2020.2           | ###2       |  32% mkl-2020.2           | ###2       |  33% mkl-2020.2           | ###3       |  33% mkl-2020.2           | ###3       |  34% mkl-2020.2           | ###4       |  35% mkl-2020.2           | ###5       |  35% mkl-2020.2           | ###5       |  36% mkl-2020.2           | ###6       |  36% mkl-2020.2           | ###7       |  37% mkl-2020.2           | ###7       |  38% mkl-2020.2           | ###8       |  38% mkl-2020.2           | ###9       |  39% mkl-2020.2           | ###9       |  40% mkl-2020.2           | ####       |  40% mkl-2020.2           | ####       |  41% mkl-2020.2           | ####1      |  42% mkl-2020.2           | ####2      |  42% mkl-2020.2           | ####2      |  43% mkl-2020.2           | ####3      |  43% mkl-2020.2           | ####4      |  44% mkl-2020.2           | ####4      |  45% mkl-2020.2           | ####5      |  45% mkl-2020.2           | ####6      |  46% mkl-2020.2           | ####6      |  47% mkl-2020.2           | ####7      |  47% mkl-2020.2           | ####7      |  48% mkl-2020.2           | ####8      |  48% mkl-2020.2           | ####9      |  49% mkl-2020.2           | ####9      |  50% mkl-2020.2           | #####      |  50% mkl-2020.2           | #####      |  51% mkl-2020.2           | #####1     |  52% mkl-2020.2           | #####2     |  52% mkl-2020.2           | #####2     |  53% mkl-2020.2           | #####3     |  53% mkl-2020.2           | #####4     |  54% mkl-2020.2           | #####4     |  55% mkl-2020.2           | #####5     |  55% mkl-2020.2           | #####6     |  56% mkl-2020.2           | #####6     |  57% mkl-2020.2           | #####7     |  57% mkl-2020.2           | #####7     |  58% mkl-2020.2           | #####8     |  58% mkl-2020.2           | #####9     |  59% mkl-2020.2           | #####9     |  60% mkl-2020.2           | ######     |  60% mkl-2020.2           | ######1    |  61% mkl-2020.2           | ######1    |  62% mkl-2020.2           | ######2    |  62% mkl-2020.2           | ######2    |  63% mkl-2020.2           | ######3    |  64% mkl-2020.2           | ######4    |  64% mkl-2020.2           | ######4    |  65% mkl-2020.2           | ######5    |  66% mkl-2020.2           | ######6    |  66% mkl-2020.2           | ######6    |  67% mkl-2020.2           | ######7    |  67% mkl-2020.2           | ######8    |  68% mkl-2020.2           | ######8    |  69% mkl-2020.2           | ######9    |  69% mkl-2020.2           | ######9    |  70% mkl-2020.2           | #######    |  71% mkl-2020.2           | #######1   |  71% mkl-2020.2           | #######1   |  72% mkl-2020.2           | #######2   |  72% mkl-2020.2           | #######2   |  73% mkl-2020.2           | #######3   |  74% mkl-2020.2           | #######4   |  74% mkl-2020.2           | #######4   |  75% mkl-2020.2           | #######5   |  75% mkl-2020.2           | #######6   |  76% mkl-2020.2           | #######6   |  77% mkl-2020.2           | #######7   |  77% mkl-2020.2           | #######7   |  78% mkl-2020.2           | #######8   |  79% mkl-2020.2           | #######9   |  79% mkl-2020.2           | #######9   |  80% mkl-2020.2           | ########   |  80% mkl-2020.2           | ########   |  81% mkl-2020.2           | ########1  |  82% mkl-2020.2           | ########2  |  82% mkl-2020.2           | ########2  |  83% mkl-2020.2           | ########3  |  83% mkl-2020.2           | ########3  |  84% mkl-2020.2           | ########4  |  84% mkl-2020.2           | ########4  |  85% mkl-2020.2           | ########5  |  86% mkl-2020.2           | ########6  |  86% mkl-2020.2           | ########6  |  87% mkl-2020.2           | ########7  |  87% mkl-2020.2           | ########7  |  88% mkl-2020.2           | ########8  |  88% mkl-2020.2           | ########8  |  89% mkl-2020.2           | ########9  |  90% mkl-2020.2           | #########  |  90% mkl-2020.2           | #########  |  91% mkl-2020.2           | #########1 |  91% mkl-2020.2           | #########2 |  92% mkl-2020.2           | #########2 |  93% mkl-2020.2           | #########3 |  93% mkl-2020.2           | #########3 |  94% mkl-2020.2           | #########4 |  94% mkl-2020.2           | #########5 |  95% mkl-2020.2           | #########5 |  96% mkl-2020.2           | #########6 |  96% mkl-2020.2           | #########6 |  97% mkl-2020.2           | #########7 |  98% mkl-2020.2           | #########8 |  98% mkl-2020.2           | #########8 |  99% mkl-2020.2           | #########9 |  99% mkl-2020.2           | ########## | 100% 
+libgcc-ng-15.2.0     |            |   0% libgcc-ng-15.2.0     | #####7     |  58% libgcc-ng-15.2.0     | ########## | 100% 
+libstdcxx-15.2.0     |            |   0% libstdcxx-15.2.0     |            |   1% libstdcxx-15.2.0     | #7         |  17% libstdcxx-15.2.0     | ###1       |  31% libstdcxx-15.2.0     | #####2     |  52% libstdcxx-15.2.0     | #######5   |  75% libstdcxx-15.2.0     | #########9 |  99% libstdcxx-15.2.0     | ########## | 100% 
+libzlib-1.3.2        |            |   0% libzlib-1.3.2        | ########## | 100% 
+pthread-stubs-0.3    |            |   0% pthread-stubs-0.3    | ########## | 100% 
+xorg-xorgproto-2025. |            |   0% xorg-xorgproto-2025. | #7         |  17% xorg-xorgproto-2025. | ########## | 100% 
+libffi-3.4.8         |            |   0% libffi-3.4.8         | ####6      |  47% libffi-3.4.8         | ########## | 100% 
+libstdcxx-ng-15.2.0  |            |   0% libstdcxx-ng-15.2.0  | ########## | 100% 
+ncurses-6.6          |            |   0% ncurses-6.6          | 8          |   9% ncurses-6.6          | ########4  |  84% ncurses-6.6          | ########## | 100% 
+xorg-libxau-1.0.12   |            |   0% xorg-libxau-1.0.12   | ########## | 100% 
+xorg-libxdmcp-1.1.5  |            |   0% xorg-libxdmcp-1.1.5  | ########## | 100% 
+zlib-1.3.2           |            |   0% zlib-1.3.2           | ########## | 100% 
+libxcb-1.17.0        |            |   0% libxcb-1.17.0        | #4         |  15% libxcb-1.17.0        | ########## | 100% 
+readline-8.3         |            |   0% readline-8.3         | ###        |  31% readline-8.3         | ########## | 100% 
+sqlite-3.54.1        |            |   0% sqlite-3.54.1        | 6          |   6% sqlite-3.54.1        | ######6    |  67% sqlite-3.54.1        | ########## | 100% 
+xorg-libx11-1.8.14   |            |   0% xorg-libx11-1.8.14   | #1         |  12% xorg-libx11-1.8.14   | ########## | 100% 
+tk-8.6.15            |            |   0% tk-8.6.15            | 3          |   3% tk-8.6.15            | ##2        |  23% tk-8.6.15            | ####6      |  46% tk-8.6.15            | #######4   |  74% tk-8.6.15            | ########## | 100% 
+python-2.7.18        |            |   0% python-2.7.18        |            |   1% python-2.7.18        | 4          |   5% python-2.7.18        | #1         |  12% python-2.7.18        | #8         |  19% python-2.7.18        | ##5        |  26% python-2.7.18        | ###3       |  34% python-2.7.18        | ####1      |  41% python-2.7.18        | ####9      |  49% python-2.7.18        | #####6     |  57% python-2.7.18        | ######3    |  64% python-2.7.18        | #######1   |  71% python-2.7.18        | #######8   |  79% python-2.7.18        | ########6  |  86% python-2.7.18        | #########5 |  95% python-2.7.18        | ########## | 100% 
+certifi-2020.6.20    |            |   0% certifi-2020.6.20    | ##         |  21% certifi-2020.6.20    | ########## | 100% 
+six-1.16.0           |            |   0% six-1.16.0           | ########## | 100% 
+wheel-0.37.1         |            |   0% wheel-0.37.1         | ########## | 100% 
+mkl-service-2.3.0    |            |   0% mkl-service-2.3.0    | ##9        |  30% mkl-service-2.3.0    | ########## | 100% 
+numpy-base-1.16.6    |            |   0% numpy-base-1.16.6    | 3          |   3% numpy-base-1.16.6    | ##5        |  26% numpy-base-1.16.6    | ####8      |  48% numpy-base-1.16.6    | #######    |  71% numpy-base-1.16.6    | #########5 |  96% numpy-base-1.16.6    | ########## | 100% 
+mkl_fft-1.0.15       |            |   0% mkl_fft-1.0.15       | ####3      |  44% mkl_fft-1.0.15       | ########## | 100% 
+mkl_random-1.1.0     |            |   0% mkl_random-1.1.0     | ###2       |  32% mkl_random-1.1.0     | ########## | 100% 
+numpy-1.16.6         |            |   0% numpy-1.16.6         | ########## | 100% 
+scipy-1.2.1          |            |   0% scipy-1.2.1          |            |   1% scipy-1.2.1          | 5          |   6% scipy-1.2.1          | #          |  11% scipy-1.2.1          | #6         |  17% scipy-1.2.1          | ##2        |  23% scipy-1.2.1          | ##9        |  29% scipy-1.2.1          | ###5       |  35% scipy-1.2.1          | ####1      |  41% scipy-1.2.1          | ####6      |  47% scipy-1.2.1          | #####2     |  52% scipy-1.2.1          | #####7     |  58% scipy-1.2.1          | ######4    |  64% scipy-1.2.1          | #######    |  70% scipy-1.2.1          | #######6   |  76% scipy-1.2.1          | ########2  |  82% scipy-1.2.1          | ########8  |  88% scipy-1.2.1          | #########3 |  94% scipy-1.2.1          | #########9 |  99% scipy-1.2.1          | ########## | 100% 
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... done
+DEPRECATION: Python 2.7 will reach the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 won't be maintained after that date. A future version of pip will drop support for Python 2.7. More details about Python 2 support in pip, can be found at https://pip.pypa.io/en/latest/development/release-process/#python-2-support
+Collecting backports.functools-lru-cache==1.6.6
+  Downloading https://files.pythonhosted.org/packages/08/e3/1387bd1c9aa95e354064ee29b8a1dfd3e795b066cc869af8f8d6b70ae4aa/backports.functools_lru_cache-1.6.6-py2.py3-none-any.whl
+Collecting cycler==0.10.0
+  Downloading https://files.pythonhosted.org/packages/f7/d2/e07d3ebb2bd7af696440ce7e754c59dd546ffe1bbe732c8ab68b9c834e61/cycler-0.10.0-py2.py3-none-any.whl
+Collecting kiwisolver==1.1.0
+  Downloading https://files.pythonhosted.org/packages/3d/78/cb9248b2289ec31e301137cedbe4ca503a74ca87f88cdbfd2f8be52323bf/kiwisolver-1.1.0-cp27-cp27mu-manylinux1_x86_64.whl (93kB)
+Collecting matplotlib==2.2.5
+  Downloading https://files.pythonhosted.org/packages/9d/40/5ba7d4a3f80d39d409f21899972596bf62c8606f1406a825029649eaa439/matplotlib-2.2.5-cp27-cp27mu-manylinux1_x86_64.whl (12.8MB)
+Collecting pyparsing==2.4.7
+  Downloading https://files.pythonhosted.org/packages/8a/bb/488841f56197b13700afd5658fc279a2025a39e22449b7cf29864669b15d/pyparsing-2.4.7-py2.py3-none-any.whl (67kB)
+Collecting python-dateutil==3.0.0
+  Downloading https://files.pythonhosted.org/packages/5a/17/cebee01d1c0c1441174cf0456ddc91b280d79acb65340c05e41d77866ee8/python_dateutil-3.0.0-py2.py3-none-any.whl (94kB)
+Collecting pytz==2026.6
+  Downloading https://files.pythonhosted.org/packages/b6/25/564f3fc5b70c1398d706c51f2b1470d0ea0b1b2f96fee67877b6f5bdf3b6/pytz-2026.6-py2.py3-none-any.whl (506kB)
+Requirement already satisfied: six==1.16.0 in ./py2/lib/python2.7/site-packages (from -r /work/requirements-py27.txt (line 8)) (1.16.0)
+Collecting subprocess32==3.5.4
+  Downloading https://files.pythonhosted.org/packages/93/dc/3a0ae313f1cf0f59b582e8e14891196e51fca5db193558b7661bd32b8801/subprocess32-3.5.4-cp27-cp27mu-manylinux2014_x86_64.whl (69kB)
+Collecting tzdata==2026.6
+  Downloading https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl (348kB)
+Installing collected packages: backports.functools-lru-cache, cycler, kiwisolver, matplotlib, pyparsing, python-dateutil, pytz, subprocess32, tzdata
+Successfully installed backports.functools-lru-cache-1.6.6 cycler-0.10.0 kiwisolver-1.1.0 matplotlib-2.2.5 pyparsing-2.4.7 python-dateutil-3.0.0 pytz-2026.6 subprocess32-3.5.4 tzdata-2026.6
+# This file may be used to create an environment using:
+# $ conda create --name <env> --file <this file>
+# platform: linux-64
+@EXPLICIT
+https://repo.anaconda.com/pkgs/main/linux-64/_libgcc_mutex-0.1-main.conda
+https://repo.anaconda.com/pkgs/main/linux-64/_openmp_mutex-5.1-52_gnu.conda
+https://repo.anaconda.com/pkgs/main/linux-64/blas-1.0-mkl.conda
+https://repo.anaconda.com/pkgs/main/linux-64/ca-certificates-2026.10.20-h06a4308_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/intel-openmp-2025.0.0-h06a4308_1172.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libgfortran4-7.5.0-ha8ba4b0_17.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libgcc-15.2.0-h69a1729_8.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libgfortran-ng-7.5.0-ha8ba4b0_17.conda
+https://repo.anaconda.com/pkgs/main/linux-64/mkl-2020.2-256.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libgcc-ng-15.2.0-h166f726_8.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libstdcxx-15.2.0-h39759b7_8.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libzlib-1.3.2-h47b2149_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/pthread-stubs-0.3-h47b2149_2.conda
+https://repo.anaconda.com/pkgs/main/linux-64/xorg-xorgproto-2025.1-h47b2149_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libffi-3.4.8-h06d3fd0_3.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libstdcxx-ng-15.2.0-hc03a8fd_8.conda
+https://repo.anaconda.com/pkgs/main/linux-64/ncurses-6.6-hfaaeb4e_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxau-1.0.12-h9b100fa_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxdmcp-1.1.5-h9b100fa_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/zlib-1.3.2-h47b2149_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/libxcb-1.17.0-h9b100fa_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/readline-8.3-hc2a1206_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/sqlite-3.54.1-h795bf6d_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/xorg-libx11-1.8.14-h65de747_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/tk-8.6.15-h54e0aa7_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/python-2.7.18-h42bf7aa_3.conda
+https://repo.anaconda.com/pkgs/main/noarch/certifi-2020.6.20-pyhd3eb1b0_3.conda
+https://repo.anaconda.com/pkgs/main/noarch/six-1.16.0-pyhd3eb1b0_1.conda
+https://repo.anaconda.com/pkgs/main/noarch/wheel-0.37.1-pyhd3eb1b0_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/mkl-service-2.3.0-py27he904b0f_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/setuptools-44.0.0-py27_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/numpy-base-1.16.6-py27hde5b4d6_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/pip-19.3.1-py27_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/mkl_fft-1.0.15-py27ha843d7b_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/mkl_random-1.1.0-py27hd6b4f25_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/numpy-1.16.6-py27hbc911f0_0.conda
+https://repo.anaconda.com/pkgs/main/linux-64/scipy-1.2.1-py27h7c811a0_0.conda
+DEPRECATION: Python 2.7 will reach the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 won't be maintained after that date. A future version of pip will drop support for Python 2.7. More details about Python 2 support in pip, can be found at https://pip.pypa.io/en/latest/development/release-process/#python-2-support
+backports.functools-lru-cache==1.6.6
+certifi==2020.6.20
+cycler==0.10.0
+kiwisolver==1.1.0
+matplotlib==2.2.5
+mkl-fft==1.0.15
+mkl-random==1.1.0
+mkl-service==2.3.0
+numpy==1.16.6
+pyparsing==2.4.7
+python-dateutil==3.0.0
+pytz==2026.6
+scipy==1.2.1
+six==1.16.0
+subprocess32==3.5.4
+tzdata==2026.6
+== extract, compatibility patch, and authors\x27 README computation (network disabled)
+patched cosmoTransitions/generic_potential.py
+patched cosmoTransitions/pathDeformation.py
+patched cosmoTransitions/transitionFinder.py
+patched cosmoTransitions/tunneling1D.py
+patched testModels.py
+Fontconfig error: Cannot load default config file: No such file: (null)
+Tracing phase starting at x = [295.56323185 406.39105679] ; t = 0.0
+Tracing minimum up
+t0 = 0.0
+...............................................................................................................................
+Tracing phase starting at x = [ 205.31923574 -146.21465876] ; t = 83.29902115597649
+Tracing minimum down
+t0 = 83.29902115597649
+......................................................................................
+Tracing minimum up
+t0 = 83.29902115597649
+.........................................................................
+Tracing phase starting at x = [ 135.19365629 -101.45177419] ; t = 112.18863610561971
+Tracing minimum down
+t0 = 112.18863610561971
+.........
+Tracing minimum up
+t0 = 112.18863610561971
+................................................................................................
+Tracing phase starting at x = [ 1.63631973e-05 -1.43640984e-05] ; t = 129.67402309640966
+Tracing minimum down
+t0 = 129.67402309640966
+.......................
+Tracing minimum up
+t0 = 129.67402309640966
+..............
+/work/src/CosmoTransitions_package_v1.0.1/cosmoTransitions/pathDeformation.py:56: FutureWarning: `rcond` parameter will change to the default of machine precision times ``max(M, N)`` where M and N are the input matrix dimensions.
+To use the future default and silence this warning we advise to pass `rcond=None`, to keep using the old, explicitly pass `rcond=-1`.
+  self.beta, residues, rank, s = np.linalg.lstsq(self.X, phi-phi_lin)
+/work/src/CosmoTransitions_package_v1.0.1/cosmoTransitions/pathDeformation.py:194: FutureWarning: `rcond` parameter will change to the default of machine precision times ``max(M, N)`` where M and N are the input matrix dimensions.
+To use the future default and silence this warning we advise to pass `rcond=None`, to keep using the old, explicitly pass `rcond=-1`.
+  self.beta, residues, rank, s = np.linalg.lstsq(self.X, phi)
+
+Tunneling from phase 3 to 2 at T = 128.183934.
+phiLow = [ 40.25706888 -30.57025513]
+phiHigh = [ 1.35917578e-04 -9.91536316e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 148501.6538655821  S3/T: 1158.504415135321
+
+Tunneling from phase 3 to 2 at T = 127.597369.
+phiLow = [ 54.01022844 -40.9810259 ]
+phiHigh = [ 0.02287401 -0.0173928 ]
+1 Updating the bubble profile.
+fullTunneling failed in 1D tunneling.
+Deformation failed in fullTransations.tunnelingAtT. rcode = -11
+
+Tunneling from phase 3 to 2 at T = 127.597369.
+phiLow = [ 54.01022844 -40.9810259 ]
+phiHigh = [ 0.02287401 -0.0173928 ]
+1 Updating the bubble profile.
+fullTunneling failed in 1D tunneling.
+Deformation failed in fullTransations.tunnelingAtT. rcode = -11
+
+Tunneling from phase 3 to 2 at T = 128.183934.
+phiLow = [ 40.25706888 -30.57025513]
+phiHigh = [ 1.35917578e-04 -9.91536316e-05]
+Tunneling action: 148501.6538655821  S3/T: 1158.504415135321
+
+Tunneling from phase 3 to 2 at T = 128.183641.
+phiLow = [ 40.26607557 -30.57708597]
+phiHigh = [ 0.00013836 -0.00010606]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 1688638838.2016592  S3/T: 13173590.82999846
+
+Tunneling from phase 3 to 2 at T = 127.890505.
+phiLow = [ 48.43323678 -36.76229151]
+phiHigh = [-0.00013906  0.00010665]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+4 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+5 Updating the bubble profile.
+Deforming the path.
+Deformation doesn't appear to be converging. Stopping at the point of best convergence.
+Tunneling action: 3218.3133950480324  S3/T: 25.164599894422672
+
+Tunneling from phase 3 to 2 at T = 127.890799.
+phiLow = [ 48.42637356 -36.75709774]
+phiHigh = [-8.26229058e-05  6.03866254e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 3223.864838648207  S3/T: 25.20794987212691
+
+Tunneling from phase 3 to 2 at T = 128.037220.
+phiLow = [ 44.57811273 -33.84380728]
+phiHigh = [ 3.72347831e-05 -3.25856010e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 10456.725975476373  S3/T: 81.6694238799237
+
+Tunneling from phase 3 to 2 at T = 128.110430.
+phiLow = [ 42.46445516 -32.24284671]
+phiHigh = [ 0.00099071 -0.00074409]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 34570.061443871215  S3/T: 269.84579890486884
+
+Tunneling from phase 3 to 2 at T = 128.059913.
+phiLow = [ 43.93111949 -33.35381364]
+phiHigh = [-6.25141522e-05  4.85227952e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 13902.34023040824  S3/T: 108.56121835152281
+
+Tunneling from phase 3 to 2 at T = 128.081273.
+phiLow = [ 43.31558236 -32.8875846 ]
+phiHigh = [-4.14018356e-05  3.10749024e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 19231.8677769294  S3/T: 150.15362795513994
+
+Tunneling from phase 3 to 2 at T = 128.076058.
+phiLow = [ 43.46646443 -33.00188072]
+phiHigh = [ 4.82133903e-05 -4.21722065e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 17654.67880975156  S3/T: 137.84526959032775
+
+Tunneling from phase 3 to 2 at T = 128.076971.
+phiLow = [ 43.44013646 -32.98193675]
+phiHigh = [ 5.44772852e-05 -5.01354400e-05]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 17916.41054428015  S3/T: 139.88783745889197
+
+Tunneling from phase 3 to 2 at T = 128.077265.
+phiLow = [ 43.43158421 -32.97545556]
+phiHigh = [2.20227542e-07 9.73251111e-06]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 18000.663449948057  S3/T: 140.54534587222173
+Found a transition from 3 to 2 at T = 128.076971306
+
+Tunneling from phase 2 to 1 at T = 112.187332.
+phiLow = [ 136.50841837 -102.46596574]
+phiHigh = [ 135.19775872 -101.45477312]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 3463.227419934463  S3/T: 30.870040004454744
+
+Tunneling from phase 1 to 0 at T = 75.193404.
+phiLow = [273.47135765 345.67790752]
+phiHigh = [ 214.57569705 -149.36116314]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 1389127491051063.0  S3/T: 18474060418448.418
+
+Tunneling from phase 1 to 0 at T = 75.193404.
+phiLow = [273.47135765 345.67790752]
+phiHigh = [ 214.57569705 -149.36116314]
+Tunneling action: 1389127491051063.0  S3/T: 18474060418448.418
+
+Tunneling from phase 1 to 0 at T = 75.181472.
+phiLow = [273.49357625 345.74374171]
+phiHigh = [ 214.58791448 -149.36343744]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 24948530010.689095  S3/T: 331844127.8200009
+
+Tunneling from phase 1 to 0 at T = 63.255323.
+phiLow = [287.3676097  384.80108188]
+phiHigh = [ 225.18056996 -147.29466649]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 43319.32505916989  S3/T: 684.8328755414796
+
+Tunneling from phase 1 to 0 at T = 57.292249.
+phiLow = [290.81741824 393.98671228]
+phiHigh = [ 229.556029   -140.52927777]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 15379.61754806474  S3/T: 268.44150417796675
+
+Tunneling from phase 1 to 0 at T = 54.310712.
+phiLow = [292.04527919 397.21432435]
+phiHigh = [ 231.66318413 -134.15555064]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 7482.9394386607  S3/T: 137.7801755366645
+
+Tunneling from phase 1 to 0 at T = 54.361366.
+phiLow = [292.02670494 397.16566319]
+phiHigh = [ 231.62685087 -134.30306076]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 7602.843829392971  S3/T: 139.85748363070684
+
+Tunneling from phase 1 to 0 at T = 54.373298.
+phiLow = [292.02232185 397.15417255]
+phiHigh = [ 231.61829907 -134.33751778]
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Tunneling action: 7631.056990806193  S3/T: 140.34567115841097
+Found a transition from 1 to 0 at T = 54.3613658134
+**** Time for finding fullTransitions: 15.1848931313 
+
+Calculating beta/H
+Finding rate just above Tnuc (T = 128.08096228086094)...
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+3 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+
+Finding rate just below Tnuc (T = 128.07298033112835)...
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+Calculating beta/H
+Calculating beta/H
+Finding rate just above Tnuc (T = 54.51482530570732)...
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+
+Finding rate just below Tnuc (T = 54.20790632112863)...
+1 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+2 Updating the bubble profile.
+Deforming the path.
+Path deformation converged.
+VALUE high-temperature nucleation temperature 128.076971306

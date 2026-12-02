@@ -1,0 +1,64 @@
+   112			particle along the path. A stepsize of 1 corresponds to moving the path
+   113			an amount L*N/(dV_max), where L is the length of the (original) path,
+   114			N is the normal force, and dV_max is the maximum force exerted by
+   115			the potential along the path.
+   116			Inputs:
+   117				maxstep - The largest stepsize that we'll allow.
+   118				stepIncrease - The relative increase in stepsize each iteration.
+   119				reverseCheck - The number of points in which the normal force need
+   120					be reversed before the stepsize is decreased. If reverseCheck
+   121					is one then all stepsizes will be constant.
+   122				verbose - Set to at least 2 to get output at every step.
+   123			Output:
+   124				Returns (fRatio1, fRatio2). These numbers describe the ratio of the
+   125				maximum normal force to the maximum force dV parallel to the spline.
+   126				When these numbers are small, the routine converges. Note that
+   127				fRatio2 is fitted to the spline, while fRatio1 is not. If the spline
+   128				is a poor fit to the true path (i.e., there aren't enough basis
+   129				functions), then only fRatio2 will converge.
+   130			"""
+   131			self.i += 1
+   132	
+   133			phi, lastStep = self.phi, self.lastStep
+   134			
+   135			if self.fixEnd == False:
+   136				# Before we do anything else,
+   137				# find the force acting on the first little section of the path.
+   138				# It's important that this isn't just at the last point, since the force
+   139				# there should always be zero (if v2 = 0 and it's aligned with the gradient)
+   140				npoints, nb = self.X.shape
+   141				i = (npoints/nb) * .5
+   142				if i < 2: i = 2
+   143				sl = slice(i)
+   144				F0, dV = self._deltaDeform(sl)
+   145				F0 = np.average(F0, axis=0)
+   146				# Now move the path by moving the linear component
+   147				phi0, phi1 = phi[:1], phi[-1:] # These are shape (1,N)
+   148				Lold = np.sum((phi0-phi1)**2)**.5
+   149				phi0 = phi0 + F0*lastStep
+   150				Lnew = np.sum((phi0-phi1)**2)**.5
+   151				phi_lin = phi1 + (phi0-phi1)*(1-self.t)*Lold/Lnew
+   152				
+   330		L = s1[-1]
+   331		npoints = phi1.shape[0]
+   332		
+   333		phi_hat0 = (phi[1]-phi[0])/np.sum((phi[1]-phi[0])**2)**.5
+   334		if V is None:
+   335			s0min = 0.0
+   336		else:
+   337			V0 = lambda x: V( phi[0] + phi_hat0*x)
+   338			s0min = optimize.fmin(V0, 0.0, disp=0)[0]
+   339		if s0min > 0: s0min = 0.0
+   340		s0 = np.linspace(s0min - L*tails, 0.0, npoints*tails)[:-1]
+   341		phi0 = phi[0] + phi_hat0*s0[:,np.newaxis]
+   342	
+   343		phi_hat2 = (phi[-1]-phi[-2])/np.sum((phi[-1]-phi[-2])**2)**.5
+   344		if V is None:
+   345			s2min = 0.0
+   346		else:
+   347			V2 = lambda x: V( phi[-1] + phi_hat2*(x-L))
+   348			s2min = optimize.fmin(V2, L, disp=0)[0]
+   349		if s2min < L: s2min = L
+   350		s2 = np.linspace(L, s2min + L*tails, npoints*tails)[1:]
+   351		phi2 = phi[-1] + phi_hat2*(s2[:,np.newaxis]-L)
+   352		

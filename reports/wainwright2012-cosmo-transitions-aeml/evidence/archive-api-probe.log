@@ -1,0 +1,16 @@
+653799 /work/bundle.js
+.withTranslation)()((e=>{const{route:t}=e;return u(t.routes)})),M={apiBaseUrl:"/api/datasets-v2",publicApiBaseUrl:"/public-api",baseUrl:"/datasets",baseAssetsUrl:"/datasets",adobeAnalytics:{newPage:{page:{businessUn
+lication/vnd.amazon.ebook"],["b16","image/vnd.pco.b16"],["bat","application/x-msdownload"],["bcpio","application/x-bcpio"],["bdf","application/x-font-bdf"],["bdm","application/vnd.syncml.dm+wbxml"],["bdoc","a
+pplication/vnd.rim.cod"],["coffee","text/coffeescript"],["com","application/x-msdownload"],["conf","text/plain"],["cpio","application/x-cpio"],["cpp","text/x-c"],["cpt","application/mac-compactpro"],["crd","a
+msg","application/vnd.ms-outlook"],["msh","model/mesh"],["msi","application/x-msdownload"],["msl","application/vnd.mobius.msl"],["msm","application/octet-stream"],["msp","application/octet-stream"],["msty","a
+ntent_details.size,description:e.description,parent:e.folder_id,status:e.status,download_url:this.replaceHostname(e.content_details.download_url),view_url:this.replaceHostname(e.content_details.view_url),cont
+ols:[{component:({innerRef:e,item:i,tabIndex:r})=>n().createElement("a",{href:i.download_url,className:"COMPLETED"===i.status?"file-enabled":"file-disabled","aria-label":"Download file",onClick:async()=>{if(x
+rn n().createElement("a",{href:o,className:"mdui-button secondary"},r("calendar.download"))};uu.propTypes={type:$().string.isRequired,datasetId:$().string.isRequired,datasetVersion:$().number.isRequired};cons
+turn n().createElement(Uu,null,n().createElement(Mt,{buttonType:"secondary",id:"download-all",onClick:()=>null,disabled:!0},r("downloadAll")));const d=`${i.name.substring(0,250)}.zip`;return n().createElement
+":"zip-details",className:"mdui-button secondary",href:`/public-api/zip/${i.id}/download/${i.version}`,id:"download-all",onClick:async()=>{if(xp(i.doi),window.pageDataTracker){const e=function(e){return{conte
+M:${fp(e)}`}]}}(i);window.pageDataTracker.trackEvent("contentDownload",e)}}},r("downloadAll"),Ld(o)),n().createElement(Mt,{"aria-label":r("zipDetails"),buttonType:"action",className:"info",onClick:()=>l(!s)},
+`,oh=$().shape({content_type:$().string,created_date:$().string.isRequired,download_url:$().string.isRequired,download_expiry_time:$().string,id:$().string.isRequired,sha256_hash:$().string,sha1_hash:$()
+iewIsNotSupported")),n().createElement("div",null,n().createElement("a",{href:r,download:i,onClick:async()=>{if(window.pageDataTracker){const e=vp(s,l.id,l.contentType);window.pageDataTracker.trackEvent("cont
+entDownload",e)}}},o("download")," ",i))):n().createElement(F.A,null)}hh.propTypes={url:$().string.isRequired,filename:$().string.isRequired};const fh
+c.client,s.id,s.version),r&&n().createElement(F.A,null);let h=i.content_details.download_url;const f=new URL(h);h=h.replace(f.hostname,window.location.hostname);const g=a?a.name:"Mendeley Data";return n().cre
+.id,i.contentType);window.pageDataTracker.trackEvent("contentDownload",e)}}},m("downloadFile"))))):null)}Ch.propTypes={dataset:$().shape({id:$().string,licence:$().shape({id:$().string.isRequired,short_name:$

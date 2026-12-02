@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "RHEED intensities from two-dimensional heteroepitaxial nanoscale systems",
+    "authors": [
+      "Andrzej Daniluk"
+    ],
+    "year": 2014,
+    "venue": "Computer Physics Communications 185(11), 3001–3009 (2014)",
+    "doi": "10.1016/j.cpc.2014.07.003",
+    "url": "https://data.mendeley.com/datasets/hh4ym65vtv/1"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/public-files/datasets/hh4ym65vtv/files/98333e00-5714-4ab4-91fa-76c5a39a21ce/file_downloaded",
+    "commit": "Mendeley Data CPC archive AETW_v1_0, dataset DOI 10.17632/hh4ym65vtv.1",
+    "archive": "aetw_v1_0.tar.gz, sha256 b1f459d5152aad4a6977a06dd8d1518ec0763ee5dfc4ef345dc322dabe8ba3f2",
+    "note": "CPC archive includes C++ source, example inputs and the Figure 7 reference curves. CPC licence allows academic or non-profit use; the rerun must fetch the archive directly and must not redistribute source code."
+  },
+  "field": "physics (reflection high-energy electron diffraction from heteroepitaxial layers)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Shipped reference curve Test_Data_Fig_7/1.dat inside aetw_v1_0.tar.gz, first row: glancing angle 0.5, specular intensity 0.146495.",
+    "reference": {
+      "file": "Test_Data_Fig_7/1.dat inside aetw_v1_0.tar.gz",
+      "sha256": "6198774b1c96eab8036e45b6e87508aeb2b1969552985228559754a2be1df7b2",
+      "archive": "https://data.mendeley.com/public-files/datasets/hh4ym65vtv/files/98333e00-5714-4ab4-91fa-76c5a39a21ce/file_downloaded (sha256 b1f459d5152aad4a6977a06dd8d1518ec0763ee5dfc4ef345dc322dabe8ba3f2)"
+    },
+    "metric": "RHEED specular-beam intensity at glancing angle 0.5, from the Figure 7 calculation reproduced by the C++ program.",
+    "paper_value": "0.146495",
+    "values": [
+      {
+        "name": "Figure 7 intensity at glancing angle 0.5 (curve 1)",
+        "paper": 0.146495,
+        "tol_abs": 0.000001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.000001,
+      "basis": "The shipped curve prints six decimal places; 1e-6 absolute covers the rounding unit and minor platform rounding while keeping the printed result fixed. Set before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 minutes for the Figure 7 example; the archive contains ten short test curves and a 17 KB C++ source file.",
+    "data_size": "About 481 KB compressed; no external data.",
+    "data_licence": "CPC non-profit-use licence: academic/non-profit use allowed; source redistribution is prohibited."
+  },
+  "why": "The CPC archive includes the authors' C++ program and Figure 7 reference curves, and its README says the computed results should match those curves.",
+  "registered": "2026-12-02T20:37:01Z"
+}

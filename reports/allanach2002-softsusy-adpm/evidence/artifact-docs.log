@@ -1,0 +1,319 @@
+-------------------------------------------------
+		   SOFTSUSY
+-------------------------------------------------
+
+
+QUICK INSTALLATION AND RUN TEST
+-------------------------------
+
+Download the gzipped tarball, from the SOFTSUSY homepage 
+http://projects.hepforge.org/softsusy/ for instance softsusy-3.2.tar.gz. Then,
+type (on a linux box)
+
+> tar -xvzf softsusy-3.2.tar.gz
+> cd softsusy-3.2
+> ./configure F77=gfortran
+> make
+
+which should compile the code. The following command runs a test program which
+should produce the same output as is contained in the file outputTest:
+
+There are four C++ test programs, three of which can be run by the commands
+> ./softsusy.x
+> ./rpvsoftsusy.x 
+> ./rpvneut.x
+The output from these commands can be checked against outputTest,
+rpvOutputTest and the RPV neutrino SOFTSUSY manual, respectively.
+
+You can run the SUSY Les Houches Accord input provided by running the commands
+> ./softpoint.x leshouches < lesHouchesInput
+> ./softpoint.x leshouches < slha2Input
+> ./softpoint.x leshouches < rpvHouchesInput
+You may check the output of these commands against the output files
+lesHouchesOutput, slha2Output and rpvHouchesOutput, respectively, that are
+provided with the SOFTSUSY distribution
+
+Alternatively, run with command line inputs, for example
+> ./softpoint.x sugra 100 250 -100 10 unified 1 lambdaP 3 2 2 0.01
+The output of this command is supplied in neutOutputTest
+
+INTRODUCTION
+------------
+
+The most recent version of SOFTSUSY and full documentation can be obtained
+from: http://projects.hepforge.org/softsusy/
+
+This code provides a SUSY spectrum in the MSSM with or without R-parity
+consistent with input low energy data, and a user supplied high energy
+constraint (eg minmal SUGRA). It is written in C++ with an emphasis on easy
+generalisability. Full three-family couplings and renormalisation group
+equations are employed, as well as one-loop finite corrections a la Bagger,
+Matchev, Pierce and Zhang. It can be used in conjunction with other programs
+for many different particle physics calculations. 
+
+If you use SOFTSUSY to write a paper, please cite B.C. Allanach,
+Comp. Phys. Comm. 143 (2002) 305, hep-ph/0104145, which is the SOFTSUSY
+manual. If you use the R-parity violating aspects, please cite
+B.C. Allanach and M.A. Bernhardt, Comp. Phys. Comm. 181 (2010) 232,
+arXiv:0903.1805 [hep-ph]. 
+If you use neutrino masses or mixings, please cite
+B.C. Allanach, M. Hanussek and C.H. Kom, arXiv:????.????.
+The manuals on the electronic hep-ph/ archive will be updated with the most
+recent version.  
+
+There are detailed comparisons between SOFTSUSY and other publicly available
+codes in 
+        * Precise Determination of the Neutral Higgs Boson Masses in the MSSM,
+	B.C. Allanach, A. Djouadi, J.L. Kneur, W. Porod, P. Slavich, JHEP 0409
+	(2004) 044, hep-ph/0406166, 
+        * Theoretical uncertainties in sparticle mass predictions from
+	computational tools, B.C. Allanach, S. Kraml, W. Porod, JHEP 03 (2003)
+	045, hep-ph/0302102  
+
+
+
+EXECTUABLE FILES: AFTER INSTALLATION
+------------------------------------
+    * softpoint.x: command-line interface. GMSB, AMSB, mSUGRA and general
+    boundary conditions possible. Main program: softpoint.cpp
+    * softsusy.x: example C++ test program - calculates spectrum of SPS1a
+    mSUGRA point with varying tan beta. Main program: main.cpp
+    * rpvsoftsusy.x: example C++ test program - calculates spectrum of SPS1a
+    mSUGRA point with varying lambda'_{331}(M_GUT). Main program: rpvmain.cpp
+    * rpvneut.x: example neutrino mass calculating R-parity violating 
+    test program. 
+
+FILES INCLUDED IN THIS DISTRIBUTION
+-----------------------------------
+aclocal.m4        lowe.cpp         rpvHouchesOutput  softpoint.h
+CHANGES           lowe.h           rpvmain.cpp       softsusy.cpp
+Config            main.cpp         rpvmain.h         softsusy.h
+configure         main.h           rpvneut.cpp       susy.cpp
+configure.ac      Makefile.am      rpvneut.h         susy.h
+COPYING           Makefile.in      rpvneutmain.cpp   tensor.cpp
+def.cpp           mycomplex.h      rpvOutputTest     tensor.h
+def.h             numerics.cpp     rpvsoft.cpp       twoloophiggs.f
+flavoursoft.cpp   numerics.h       rpvsoft.h         twoloophiggs.h
+flavoursoft.h     outputTest       rpvsusypars.cpp   utils.cpp
+GUIDELINES        physpars.cpp     rpvsusypars.h     utils.h
+INSTALL           physpars.h       slha2Input        xpr-base.h
+lesHouchesInput   README           slha2Output       xpr-matrix.h
+lesHouchesOutput  rge.cpp          softpars.cpp      xpr-vector.h
+linalg.cpp        rge.h            softpars.h
+linalg.h          rpvHouchesInput  softpoint.cpp
+
+INPUT AND INFO FILES
+--------------------
+    * [README] contains installation instructions and a list of included files
+    * [outputTest] is the output from the test program
+    * [slha2Input] is an alternative input file in the SUSY Les Houches Accord
+    2 format for SPS1a' 
+    * [slha2Output] is the result of running with the above input file and
+    includes flavour violation, for inclusion into codes like SusyBsg1.3 which
+    include flavour corrections     
+    * [lesHouchesInput] is an alternative input file in the SUSY  
+    Les Houches Accord format
+    * [rpvHouchesInput] is an alternative input file in the SUSY 
+    Les Houches Accord format for R-parity violation
+    * [rpvHouchesOutput] is the output from the R-parity violating test program
+
+
+LICENSE
+-------
+
+    SOFTSUSY Copyright (C) 2007 B.C. Allanach
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    See http://www.gnu.org/licenses/.  
+
+Installation Instructions
+*************************
+
+Copyright (C) 1994, 1995, 1996, 1999, 2000, 2001, 2002, 2004 Free
+Software Foundation, Inc.
+
+This file is free documentation; the Free Software Foundation gives
+unlimited permission to copy, distribute and modify it.
+
+Basic Installation
+==================
+
+These are generic installation instructions.
+
+   The `configure' shell script attempts to guess correct values for
+various system-dependent variables used during compilation.  It uses
+those values to create a `Makefile' in each directory of the package.
+It may also create one or more `.h' files containing system-dependent
+definitions.  Finally, it creates a shell script `config.status' that
+you can run in the future to recreate the current configuration, and a
+file `config.log' containing compiler output (useful mainly for
+debugging `configure').
+
+   It can also use an optional file (typically called `config.cache'
+and enabled with `--cache-file=config.cache' or simply `-C') that saves
+the results of its tests to speed up reconfiguring.  (Caching is
+disabled by default to prevent problems with accidental use of stale
+cache files.)
+
+   If you need to do unusual things to compile the package, please try
+to figure out how `configure' could check whether to do them, and mail
+diffs or instructions to the address given in the `README' so they can
+be considered for the next release.  If you are using the cache, and at
+some point `config.cache' contains results you don't want to keep, you
+may remove or edit it.
+
+   The file `configure.ac' (or `configure.in') is used to create
+`configure' by a program called `autoconf'.  You only need
+`configure.ac' if you want to change it or regenerate `configure' using
+a newer version of `autoconf'.
+
+The simplest way to compile this package is:
+
+  1. `cd' to the directory containing the package's source code and type
+     `./configure' to configure the package for your system.  If you're
+     using `csh' on an old version of System V, you might need to type
+     `sh ./configure' instead to prevent `csh' from trying to execute
+     `configure' itself.
+
+     Running `configure' takes awhile.  While running, it prints some
+     messages telling which features it is checking for.
+
+  2. Type `make' to compile the package.
+
+  3. Optionally, type `make check' to run any self-tests that come with
+     the package.
+
+  4. Type `make install' to install the programs and any data files and
+     documentation.
+
+  5. You can remove the program binaries and object files from the
+     source code directory by typing `make clean'.  To also remove the
+     files that `configure' created (so you can compile the package for
+     a different kind of computer), type `make distclean'.  There is
+     also a `make maintainer-clean' target, but that is intended mainly
+     for the package's developers.  If you use it, you may have to get
+     all sorts of other programs in order to regenerate files that came
+     with the distribution.
+
+Compilers and Options
+=====================
+
+Some systems require unusual options for compilation or linking that the
+`configure' script does not know about.  Run `./configure --help' for
+details on some of the pertinent environment variables.
+
+   You can give `configure' initial values for configuration parameters
+by setting variables in the command line or in the environment.  Here
+is an example:
+
+     ./configure F77=g77 --enable-shared
+
+   *Note Defining Variables::, for more details.
+
+Compiling For Multiple Architectures
+====================================
+
+You can compile the package for more than one kind of computer at the
+same time, by placing the object files for each architecture in their
+own directory.  To do this, you must use a version of `make' that
+supports the `VPATH' variable, such as GNU `make'.  `cd' to the
+directory where you want the object files and executables to go and run
+the `configure' script.  `configure' automatically checks for the
+source code in the directory that `configure' is in and in `..'.
+
+   If you have to use a `make' that does not support the `VPATH'
+variable, you have to compile the package for one architecture at a
+time in the source code directory.  After you have installed the
+package for one architecture, use `make distclean' before reconfiguring
+for another architecture.
+
+Installation Names
+==================
+
+By default, `make install' will install the package's files in
+`/usr/local/bin', `/usr/local/man', etc.  You can specify an
+installation prefix other than `/usr/local' by giving `configure' the
+option `--prefix=PREFIX'.
+
+   You can specify separate installation prefixes for
+architecture-specific files and architecture-independent files.  If you
+give `configure' the option `--exec-prefix=PREFIX', the package will
+use PREFIX as the prefix for installing programs and libraries.
+Documentation and other data files will still use the regular prefix.
+
+   In addition, if you use an unusual directory layout you can give
+options like `--bindir=DIR' to specify different values for particular
+kinds of files.  Run `configure --help' for a list of the directories
+you can set and what kinds of files go in them.
+
+   If the package supports it, you can cause programs to be installed
+with an extra prefix or suffix on their names by giving `configure' the
+option `--program-prefix=PREFIX' or `--program-suffix=SUFFIX'.
+
+Optional Features
+=================
+
+Some packages pay attention to `--enable-FEATURE' options to
+`configure', where FEATURE indicates an optional part of the package.
+They may also pay attention to `--with-PACKAGE' options, where PACKAGE
+is something like `gnu-as' or `x' (for the X Window System).  The
+`README' should mention any `--enable-' and `--with-' options that the
+package recognizes.
+
+   For packages that use the X Window System, `configure' can usually
+find the X include and library files automatically, but if it doesn't,
+you can use the `configure' options `--x-includes=DIR' and
+`--x-libraries=DIR' to specify their locations.
+
+Specifying the System Type
+==========================
+
+There may be some features `configure' cannot figure out automatically,
+but needs to determine by the type of machine the package will run on.
+Usually, assuming the package is built to be run on the _same_
+architectures, `configure' can figure that out, but if it prints a
+message saying it cannot guess the machine type, give it the
+`--build=TYPE' option.  TYPE can either be a short name for the system
+type, such as `sun4', or a canonical name which has the form:
+
+     CPU-COMPANY-SYSTEM
+
+where SYSTEM can have one of these forms:
+
+     OS KERNEL-OS
+
+   See the file `config.sub' for the possible values of each field.  If
+`config.sub' isn't included in this package, then this package doesn't
+need to know the machine type.
+
+# Example input in Les Houches format, and suitable for input to
+# SOFTSUSY (v1.8 or higher): SPS1a input
+Block MODSEL		     # Select model
+    1    1		     # sugra
+Block SMINPUTS		     # Standard Model inputs
+    1	1.279340000e+02	     # alpha^(-1) SM MSbar(MZ)
+    2   1.166370000e-05	     # G_Fermi
+    3   1.172000000e-01	     # alpha_s(MZ) SM MSbar
+    4   9.118760000e+01	     # MZ(pole)
+    5	4.250000000e+00	     # mb(mb) SM MSbar
+    6   1.743000000e+02	     # mtop(pole)
+    7	1.777000000e+00	     # mtau(pole)
+Block MINPAR		     # Input parameters
+    1   1.000000000e+02	     # m0
+    2   2.500000000e+02	     # m12
+    3   1.000000000e+01	     # tanb
+    4   1.000000000e+00	     # sign(mu)
+    5  -1.000000000e+02	     # A0
+Block SOFTSUSY               # Optional SOFTSUSY-specific parameters
+    1   1.000000000e-03      # Numerical precision: suggested range 10^(-3...-6)
+    2   0.000000000e+00	     # Quark mixing parameter: see manual
+    5   1.000000000e+00      # Include 2-loop scalar mass squared/trilinear RGEs

@@ -1,0 +1,150 @@
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking for g++... g++
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C++ compiler... yes
+checking whether g++ accepts -g... yes
+checking for style of include used by make... GNU
+checking dependency style of g++... gcc3
+checking whether make sets $(MAKE)... (cached) yes
+checking whether we are using the GNU Fortran 77 compiler... no
+checking whether gfortran accepts -g... no
+checking how to get verbose linking output from gfortran... configure: WARNING: compilation failed
+
+checking for Fortran 77 libraries of gfortran... 
+checking build system type... x86_64-unknown-linux-gnu
+checking host system type... x86_64-unknown-linux-gnu
+checking for gcc... gcc
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ISO C89... none needed
+checking dependency style of gcc... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking whether the shell understands some XSI constructs... yes
+checking whether the shell understands "+="... yes
+checking for /usr/bin/ld option to reload object files... -r
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for ar... ar
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking how to run the C preprocessor... gcc -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking whether we are using the GNU C++ compiler... (cached) yes
+checking whether g++ accepts -g... (cached) yes
+checking dependency style of g++... (cached) gcc3
+checking how to run the C++ preprocessor... g++ -E
+checking whether we are using the GNU Fortran 77 compiler... (cached) no
+checking whether gfortran accepts -g... (cached) no
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for ld used by g++... /usr/bin/ld -m elf_x86_64
+checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... yes
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for gfortran option to produce PIC... 
+checking if gfortran static flag  works... no
+checking if gfortran supports -c -o file.o... no
+checking if gfortran supports -c -o file.o... (cached) no
+checking whether the gfortran linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating Config/config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT def.lo -MD -MP -MF .deps/def.Tpo -c -o def.lo def.cpp
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT linalg.lo -MD -MP -MF .deps/linalg.Tpo -c -o linalg.lo linalg.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT def.lo -MD -MP -MF .deps/def.Tpo -c def.cpp  -fPIC -DPIC -o .libs/def.o
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT linalg.lo -MD -MP -MF .deps/linalg.Tpo -c linalg.cpp  -fPIC -DPIC -o .libs/linalg.o
+mv -f .deps/def.Tpo .deps/def.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT lowe.lo -MD -MP -MF .deps/lowe.Tpo -c -o lowe.lo lowe.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT lowe.lo -MD -MP -MF .deps/lowe.Tpo -c lowe.cpp  -fPIC -DPIC -o .libs/lowe.o
+mv -f .deps/lowe.Tpo .deps/lowe.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT numerics.lo -MD -MP -MF .deps/numerics.Tpo -c -o numerics.lo numerics.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT numerics.lo -MD -MP -MF .deps/numerics.Tpo -c numerics.cpp  -fPIC -DPIC -o .libs/numerics.o
+mv -f .deps/linalg.Tpo .deps/linalg.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT rpvneut.lo -MD -MP -MF .deps/rpvneut.Tpo -c -o rpvneut.lo rpvneut.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT rpvneut.lo -MD -MP -MF .deps/rpvneut.Tpo -c rpvneut.cpp  -fPIC -DPIC -o .libs/rpvneut.o
+mv -f .deps/numerics.Tpo .deps/numerics.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT physpars.lo -MD -MP -MF .deps/physpars.Tpo -c -o physpars.lo physpars.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT physpars.lo -MD -MP -MF .deps/physpars.Tpo -c physpars.cpp  -fPIC -DPIC -o .libs/physpars.o
+rpvneut.cpp: In function ‘std::ostream& operator<<(std::ostream&, const RpvNeutrino&)’:
+rpvneut.cpp:2791:1: warning: no return statement in function returning non-void [-Wreturn-type]
+ 2791 | }
+      | ^
+mv -f .deps/physpars.Tpo .deps/physpars.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT rge.lo -MD -MP -MF .deps/rge.Tpo -c -o rge.lo rge.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT rge.lo -MD -MP -MF .deps/rge.Tpo -c rge.cpp  -fPIC -DPIC -o .libs/rge.o
+mv -f .deps/rge.Tpo .deps/rge.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT softpars.lo -MD -MP -MF .deps/softpars.Tpo -c -o softpars.lo softpars.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT softpars.lo -MD -MP -MF .deps/softpars.Tpo -c softpars.cpp  -fPIC -DPIC -o .libs/softpars.o
+mv -f .deps/softpars.Tpo .deps/softpars.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT softsusy.lo -MD -MP -MF .deps/softsusy.Tpo -c -o softsusy.lo softsusy.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT softsusy.lo -MD -MP -MF .deps/softsusy.Tpo -c softsusy.cpp  -fPIC -DPIC -o .libs/softsusy.o
+mv -f .deps/rpvneut.Tpo .deps/rpvneut.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT susy.lo -MD -MP -MF .deps/susy.Tpo -c -o susy.lo susy.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT susy.lo -MD -MP -MF .deps/susy.Tpo -c susy.cpp  -fPIC -DPIC -o .libs/susy.o
+mv -f .deps/susy.Tpo .deps/susy.Plo
+/bin/bash ./libtool --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I./Config     -O2 -MT utils.lo -MD -MP -MF .deps/utils.Tpo -c -o utils.lo utils.cpp
+libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I./Config -O2 -MT utils.lo -MD -MP -MF .deps/utils.Tpo -c utils.cpp  -fPIC -DPIC -o .libs/utils.o
+mv -f .deps/utils.Tpo .deps/utils.Plo
+/bin/bash ./libtool --tag=F77   --mode=compile gfortran  -O2 -c -o twoloophiggs.lo twoloophiggs.f
+libtool: compile:  gfortran -O2 -c twoloophiggs.f 
+./libtool: line 984: gfortran: command not found
+make: *** [Makefile:495: twoloophiggs.lo] Error 1
+make: *** Waiting for unfinished jobs....
+mv -f .deps/softsusy.Tpo .deps/softsusy.Plo
+original_exit=2
+tail: cannot open '/work/softsusy-original-test.log' for reading: No such file or directory

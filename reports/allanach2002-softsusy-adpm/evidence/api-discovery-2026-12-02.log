@@ -1,0 +1,50 @@
+keys ['articles', 'available', 'categories', 'channel', 'confidential', 'contributors', 'created_on', 'customer_id', 'data_licence', 'description', 'doi', 'funders', 'id', 'institutions', 'links', 'modified_on', 'name', 'owner', 'owner_id', 'publish_date', 'related_links', 'repository', 'size', 'version', 'versions']
+id "x5f95fvkfc"
+doi {"id": "10.17632/x5f95fvkfc.1", "status": "allocated", "prefix": "10.17632"}
+version 1
+versions [{"version": 1, "available": true, "publish_date": "2012-03-01T12:00:00Z"}]
+PATH:/api/docs
+<!doctype html><html lang="en-gb"><head><title>API Docs - Mendeley Data</title><meta name="viewport" content="width=device-width,initial-scale=1"><base href="/api/docs/"/><link rel="shortcut icon" href="https://static.data.mendeley.com/favicon.ico"><script src="https://cdn.cookielaw.org/consent/a2567f1b-8a60-4464-b725-6c59f84a5801/OtAutoBlock.js"></script><script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" charset="UTF-8" data-domain-script="a2567f1b-8a60-4464-b725-6c59f84a5801"></script><script>function OptanonWrapper() { }</script> <script type='text/javascript'>window.NREUM||(NREUM={});NREUM.info = {"agent":"","beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licurl: (23) Failure writing output to destination
+
+PATH:/public-api/docs
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /public-api/docs</pre>
+</body>
+</html>
+
+HTTP:404 SIZE:154
+
+PATH:/public-api/openapi.json
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /public-api/openapi.json</pre>
+</body>
+</html>
+
+HTTP:404 SIZE:162
+
+PATH:/public-api/swagger.json
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /public-api/swagger.json</pre>
+</body>
+</html>
+
+HTTP:404 SIZE:162
+

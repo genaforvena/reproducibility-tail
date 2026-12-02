@@ -1,0 +1,14 @@
+Original-artifact attempt, inside tools/sandbox.sh
+Fetch command: curl -fL --retry 2 -o aaaj_v1_0.gz https://data.mendeley.com/public-files/datasets/8rvjnn7k45/files/03514178-f5cf-4e67-83b7-96b29a4b6f22/file_downloaded && sha256sum aaaj_v1_0.gz && gzip -dc aaaj_v1_0.gz | tar -tzvf -
+Fetch exit: 2 at archive inspection. SHA-256: 5c5a7b2e5ffb468bc82df18522a72bec1fa06798ece21f30cae622644a303c5b (matches queue).
+gzip: stdin: not in gzip format [this diagnostic was from streaming decompression into tar; subsequent file inspection confirmed the fetched bytes are gzip].
+tar: Error is not recoverable: exiting now
+
+Follow-up sandbox command: file aaaj_v1_0.gz; od -An -tx1 -N32 aaaj_v1_0.gz; tar -tvf aaaj_v1_0.gz
+Observed: gzip compressed data, original name aaaj; tar rejected it as not a tar archive.
+
+Follow-up sandbox command: gzip -dc aaaj_v1_0.gz > aaaj && file aaaj && sed -n '1,180p' aaaj && for x in basic basicplus basic-plus cbas fc bbcim; do command -v "$x" || true; done
+Observed: decompressed artifact is ASCII text, DEC BASIC-PLUS source card images. Its opening lines identify the Basic-Plus Language Manual and say the program finds inner multiplicity. No matching interpreter was found; `fc` was the only command name found and is not a BASIC runtime.
+
+Runtime availability probe, inside sandbox: for x in decbasic basicplus basic-plus basic bwbasic fbc yabasic simh pdp11; do command -v "$x" || :; done
+Observed: no output. No author program execution or claim value was produced. Source was not copied into the report because the queue's CPC licence prohibits redistribution.

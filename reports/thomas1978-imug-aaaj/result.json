@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "short": "thomas1978-imug-aaaj",
+    "title": "Inner multiplicity of unitary groups",
+    "year": 1978,
+    "doi": "10.1016/0010-4655(78)90020-6"
+  },
+  "field": "numerics (inner multiplicities of special unitary group representations)",
+  "stack": "DEC BASIC-PLUS",
+  "field_class": "numerics",
+  "stack_class": "other",
+  "claim": {
+    "text": "CPC Program Summary for catalogue AAAJ: gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2) is 5.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2)",
+        "paper": 5,
+        "tol_abs": 0.5,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "dependency-rot",
+  "attempt": "The published archive was fetched inside tools/sandbox.sh and its SHA-256 matched the registered value. It decompresses to DEC BASIC-PLUS line-image source. The sandbox contains no BASIC-PLUS runtime or PDP-11 emulator, so the authors' program could not be executed and no claim value is available. The first inspection treated the gzip payload as tar and failed; the preserved follow-up identified the actual format. The source is not redistributed, per the registered CPC licence.",
+  "queue_commit": "7621e4ba6b3e9cedf53c3939e5583f932355d54e",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The published source is DEC BASIC-PLUS line images, but no BASIC-PLUS interpreter or PDP-11 emulator is present in the sandbox. The artifact could not be executed; no value was produced.",
+    "log": "reports/thomas1978-imug-aaaj/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/thomas1978-imug-aaaj/recipe.sh",
+  "evidence": [
+    "reports/thomas1978-imug-aaaj/evidence/original-attempt.log"
+  ],
+  "replayed": []
+}

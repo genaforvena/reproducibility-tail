@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-170 papers attempted.
+171 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 39 |
-| B | authors' code with build fixes | 96 |
+| B | authors' code with build fixes | 97 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 4 |
 | - | blocked or not yet run | 28 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 147, other 5, physics 8, statistics 6
-By stack: C/C++ 23, Fortran 128, Java 1, MATLAB/Octave 10, Python 2, R 5, other 1
-By decade: 0 1, 1960 7, 1970 21, 1980 14, 1990 54, 2000 44, 2010 29
+By field: astronomy 1, biology 2, ecology 1, numerics 148, other 5, physics 8, statistics 6
+By stack: C/C++ 23, Fortran 129, Java 1, MATLAB/Octave 10, Python 2, R 5, other 1
+By decade: 0 1, 1960 7, 1970 21, 1980 14, 1990 54, 2000 45, 2010 29
 
-Data as of 2026-12-02T09:48Z (the newest replay or funnel entry).
+Data as of 2026-12-02T10:00:58Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-170 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+171 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **812 candidates considered from 4 of 4 frames: 165 attempted (20%), 88 unreachable, 559 rejected.**
 
@@ -162,7 +162,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC summary and associated program code could not be recovered. The frame item provides only the identifier AEDQ; no paper identity or method description was found from which to locate a claim or rebuild the computation. | wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The AEHG CPC summary and associated program code could not be recovered. The sampled frame provides only the identifier; with no paper identity or method description, there is no basis to locate a claim or rebuild the computation. | wayback, zenodo | 2026-12-02 |
 
-Authors' original artifact, among all attempted papers: failed 112 (did not run), not-possible 3 (no code exists to run), partial 13 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 112 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 42 (ran as documented).
 
 ## Results
 
@@ -336,6 +336,7 @@ Authors' original artifact, among all attempted papers: failed 112 (did not run)
 | [hutchinson1986-cubgcv-642](reports/hutchinson1986-cubgcv-642/result.md) | numerics · 1986 · Fortran | CUBGCV TEST DRIVER printed output (seed DSEED=1.2345D4): VAR, GCV, MSR and Y, SE at I = 1, 21, 41, from the shipped printed output, absolute tolerance 1e-4 (the print rounding unit). (TEST driver CUBGCV SE(21)) [shipped reference output] | 0.0525 ± 0.0001 | 0.0525 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [hutchinson1986-cubgcv-642](reports/hutchinson1986-cubgcv-642/result.md) | numerics · 1986 · Fortran | CUBGCV TEST DRIVER printed output (seed DSEED=1.2345D4): VAR, GCV, MSR and Y, SE at I = 1, 21, 41, from the shipped printed output, absolute tolerance 1e-4 (the print rounding unit). (TEST driver CUBGCV Y(41)) [shipped reference output] | -0.6242 ± 0.0001 | -0.6242 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [hutchinson1986-cubgcv-642](reports/hutchinson1986-cubgcv-642/result.md) | numerics · 1986 · Fortran | CUBGCV TEST DRIVER printed output (seed DSEED=1.2345D4): VAR, GCV, MSR and Y, SE at I = 1, 21, 41, from the shipped printed output, absolute tolerance 1e-4 (the print rounding unit). (TEST driver CUBGCV SE(41)) [shipped reference output] | 0.0541 ± 0.0001 | 0.0541 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
+| [jezequel2008-cadna-aeat](reports/jezequel2008-cadna-aeat/result.md) | numerics · 2008 · Fortran | Section 5.3, Example 3: using IEEE double precision arithmetic with rounding to nearest, the paper reports `Determinant = 0.3028594438809703D-64` for Gaussian elimination without pivoting on the size-11 Hilbert matrix with a(i,j)=1/(i+j−1). (Hilbert size-11 determinant, IEEE double, no pivoting) | 3.02859e-65 ± 1e-67 | 3.02644e-65 | -2.15506e-68 | 22% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [ji2012-mixed-fem-helmholtz-922](reports/ji2012-mixed-fem-helmholtz-922/result.md) | numerics · 2012 · MATLAB/Octave | Table I, unit square row at constant index n=16, first transmission eigenvalue 1.8873; registered absolute tolerance 0.001. (first transmission eigenvalue, unit square, n=16) | 1.8873 ± 0.001 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc tinyAR log-likelihood) [shipped reference output] | -12.6213 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc tinyMA log-likelihood) [shipped reference output] | -13.5318 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |

@@ -1,0 +1,90 @@
+{
+  "paper": {
+    "short": "jezequel2008-cadna-aeat",
+    "title": "CADNA: a library for estimating round-off error propagation",
+    "year": 2008,
+    "doi": "10.1016/j.cpc.2008.02.003"
+  },
+  "field": "numerics (floating-point round-off error analysis)",
+  "field_class": "numerics",
+  "stack": "Fortran 90, authors’ CADNA CPC archive AEAT_v1_0",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 5.3, Example 3: using IEEE double precision arithmetic with rounding to nearest, the paper reports `Determinant = 0.3028594438809703D-64` for Gaussian elimination without pivoting on the size-11 Hilbert matrix with a(i,j)=1/(i+j−1).",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Hilbert size-11 determinant, IEEE double, no pivoting",
+        "paper": 3.028594438809703e-65,
+        "tol_abs": 1e-67,
+        "ours": 3.026439382718219e-65
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The README’s documented configure/build route could not configure this x86_64 host with GNU Fortran. The authors’ unchanged examples/Makefile.in ex3 target compiled the shipped examples/ex3.f90; no archive source was changed.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The documented full configure first failed because the sandbox had no Fortran compiler. After installing pinned gfortran 13.2.0, configure detected x86_64-unknown-linux-gnu but stopped because configure.ac selects no assembly file for gfortran on x86_64 (it accepts ifort or f95 there). The shipped ex3 target is independent of the CADNA assembly library and ran through the authors’ Makefile.in as a build-only workaround.",
+    "log": "reports/jezequel2008-cadna-aeat/evidence/original-attempt.log"
+  },
+  "queue_commit": "d257705cdde512a29c2cb866a45d6dbf5acd402c",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/jezequel2008-cadna-aeat/recipe.sh",
+  "evidence": [
+    "reports/jezequel2008-cadna-aeat/evidence/fetch.log",
+    "reports/jezequel2008-cadna-aeat/evidence/environment-pins.txt",
+    "reports/jezequel2008-cadna-aeat/evidence/original-attempt.log",
+    "reports/jezequel2008-cadna-aeat/evidence/manifest.pre",
+    "reports/jezequel2008-cadna-aeat/evidence/manifest.mid",
+    "reports/jezequel2008-cadna-aeat/evidence/manifest.post",
+    "reports/jezequel2008-cadna-aeat/evidence/authors-ex3-run.log",
+    "reports/jezequel2008-cadna-aeat/evidence/recipe-pass1.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-02T10:00:58Z",
+      "kind": "clean",
+      "values": {
+        "Hilbert size-11 determinant, IEEE double, no pivoting": 3.026439382718219e-65
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/jezequel2008-cadna-aeat/evidence/replay-2026-12-02T100058Z.log",
+      "seconds": 57
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "63fc418d97076f822443a35f89764fbda03e9408b24e1124e7d8101eaf66b8ed",
+    "compared": 40,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "make -f Makefile.in FC=/work/fortran/bin/x86_64-conda-linux-gnu-gfortran ex3"
+    ],
+    "manifests": {
+      "pre": "reports/jezequel2008-cadna-aeat/evidence/manifest.pre",
+      "mid": "reports/jezequel2008-cadna-aeat/evidence/manifest.mid",
+      "post": "reports/jezequel2008-cadna-aeat/evidence/manifest.post"
+    }
+  }
+}

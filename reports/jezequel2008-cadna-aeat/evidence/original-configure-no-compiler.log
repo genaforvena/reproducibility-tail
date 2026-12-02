@@ -1,0 +1,6 @@
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking for Fortran compiler default output file name... configure: error: Fortran compiler cannot create executables
+See `config.log' for more details.

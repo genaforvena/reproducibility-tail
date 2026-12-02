@@ -1,0 +1,56 @@
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking for Fortran compiler default output file name... configure: error: Fortran compiler cannot create executables
+See `config.log' for more details.
+
+--- retry after gfortran 13.2.0 install ---
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking for Fortran compiler default output file name... a.out
+checking whether the Fortran compiler works... yes
+checking whether we are cross compiling... no
+checking for suffix of executables... 
+checking for suffix of object files... o
+checking whether we are using the GNU Fortran compiler... yes
+checking whether /work/fortran/bin/x86_64-conda-linux-gnu-gfortran accepts -g... yes
+checking for style of include used by make... GNU
+checking for gcc... gcc
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ANSI C... none needed
+checking dependency style of gcc... none
+checking for Fortran flag to compile .f90 files... none
+checking for ranlib... ranlib
+checking whether make sets $(MAKE)... (cached) yes
+checking build system type... x86_64-unknown-linux-gnu
+checking host system type... x86_64-unknown-linux-gnu
+x86_64-unknown-linux-gnu
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran
+--------------------------------------------------------
+The assembler file  does not correspond to the compiler.
+Please send an email to cadna-team@lip6.fr  with
+the OS name : x86_64-unknown-linux-gnu
+the Fortran compiler : /work/fortran/bin/x86_64-conda-linux-gnu-gfortran
+The cadna Team will contact you back.
+--------------------------------------------------------
+
+--- original ex3 target workaround ---
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -c -o ex3.o ex3.f90 -g -O0  -I@prefix@/include
+f951: Warning: Nonexistent include directory '@prefix@/include' [-Wmissing-include-dirs]
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran ex3.o -o ex3 -lm  
+Pivot number  1  =  0.1000000000000000D+01
+Pivot number  2  =  0.8333333333333331D-01
+Pivot number  3  =  0.5555555555555522D-02
+Pivot number  4  =  0.3571428571428736D-03
+Pivot number  5  =  0.2267573696146732D-04
+Pivot number  6  =  0.1431549050481817D-05
+Pivot number  7  =  0.9009749236431395D-07
+Pivot number  8  =  0.5659970607161749D-08
+Pivot number  9  =  0.3551362553328898D-09
+Pivot number 10  =  0.2226656943069665D-10
+Pivot number 11  =  0.1398301799864147D-11
+Determinant      =  0.3026439382718219D-64

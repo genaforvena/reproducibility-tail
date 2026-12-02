@@ -1,0 +1,4 @@
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -c -o ex3.o ex3.f90 -g -O0  -I@prefix@/include
+f951: Warning: Nonexistent include directory '@prefix@/include' [-Wmissing-include-dirs]
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran ex3.o -o ex3 -lm  
+VALUE Hilbert size-11 determinant, IEEE double, no pivoting 3.0264393827182188e-65

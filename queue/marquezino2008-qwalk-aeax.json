@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "The QWalk simulator of quantum walks",
+    "authors": [
+      "F.L. Marquezino",
+      "R. Portugal"
+    ],
+    "year": 2008,
+    "venue": "Computer Physics Communications 179(5), 359-369",
+    "doi": "10.1016/j.cpc.2008.02.019",
+    "url": "https://arxiv.org/abs/0803.3459"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/b93c846dhs/1",
+    "commit": "CPC Program Library AEAX_v1_0; Mendeley Data version 1, DOI 10.17632/b93c846dhs.1",
+    "archive": "aeax_v1_0.tar.gz, 168 KB, CPC catalogue AEAX_v1_0; GPLv2"
+  },
+  "field": "physics (quantum walks)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the Figure 11 example is a coherent Hadamard walk on a 100-site cycle with no random decoherence",
+    "location": "Figure 11(a), p. 17: probability distribution after 2×10^4 steps for a Hadamard walk on a cycle with 100 sites; the plotted peak at x≈28 is about 0.086.",
+    "metric": "Probability at position x=28 after 20,000 steps in the paper’s Hadamard quantum walk on a 100-site cycle.",
+    "paper_value": "Approximately 0.086 from Figure 11(a).",
+    "values": [
+      {
+        "name": "QWalk 100-site cycle probability at x=28, T=20000",
+        "paper": 0.086,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "Figure 11 gives a plotted rather than tabulated probability; 0.005 allows visual read-off error while remaining small compared with the reported peak."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for a 100-site one-dimensional walk over 20,000 steps; the paper reports under 2 seconds for a much larger 2D 201×201, 100-step simulation.",
+    "data_size": "No external data; the versioned source and examples archive is 168 KB.",
+    "data_licence": "GNU GPLv2, as listed on the CPC Mendeley Data record."
+  },
+  "why": "The C simulator implements deterministic discrete quantum walks and the paper plots a fixed computed probability for a reproducible 100-site cycle example.",
+  "registered": "2026-12-02T11:57:00Z"
+}

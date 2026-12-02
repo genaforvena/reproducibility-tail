@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Generalized Fermi-Dirac integrals — FD, FDG, FDH",
+    "authors": [
+      "L.W. Fullerton",
+      "G.A. Rinker"
+    ],
+    "year": 1986,
+    "venue": "Computer Physics Communications 39, 181-185",
+    "doi": "10.1016/0010-4655(86)90129-3",
+    "url": "https://elsevier.digitalcommonsdata.com/datasets/g9vtcj5f8r/1"
+  },
+  "code": {
+    "url": "https://elsevier.digitalcommonsdata.com/datasets/g9vtcj5f8r/1",
+    "commit": "CPC Program Library AADU_v1_0; Mendeley Data version 1, DOI 10.17632/g9vtcj5f8r.1",
+    "archive": "CPC Program Library AADU_v1_0, imported to Elsevier Data Repository; DOI 10.17632/g9vtcj5f8r.1"
+  },
+  "field": "physics (plasma statistics)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: fixed function index and argument; Chebyshev polynomial evaluation has no random input",
+    "location": "Published test-run output, first output page labeled FD, p. 183: the row for XNU=0.5 and ALPHA=100 prints 0.66674892047782E+03.",
+    "metric": "FD(0.5,100), the generalized Fermi-Dirac integral subroutine output for index 0.5 and argument 100.",
+    "paper_value": "0.66674892047782E+03",
+    "values": [
+      {
+        "name": "FD(0.5, 100) test-run output",
+        "paper": 666.74892047782,
+        "tol_abs": 1e-09
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-09,
+      "basis": "The paper prints the reference to 14 significant digits; 1e-9 absolute allows modest compiler roundoff while staying far below a visibly different test result."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for a single FD evaluation; the CPC summary reports about 20 seconds per evaluation on a Cray-1.",
+    "data_size": "No external data; the program and test deck are described as 2,119 Fortran lines and should be well below 1 MB.",
+    "data_licence": "CPC licence, as listed on the Elsevier Data Repository record."
+  },
+  "why": "The published Fortran 77 package evaluates generalized Fermi-Dirac integrals using Chebyshev fits and its paper prints a fixed driver result that the subroutine must compute.",
+  "registered": "2026-12-02T11:54:00Z"
+}

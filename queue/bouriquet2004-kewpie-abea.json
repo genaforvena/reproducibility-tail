@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "KEWPIE: A dynamical cascade code for decaying exited compound nuclei",
+    "authors": [
+      "Bertrand Bouriquet",
+      "Yasuhisa Abe",
+      "David Boilley"
+    ],
+    "year": 2004,
+    "venue": "Computer Physics Communications 159(1), 1-18",
+    "doi": "10.1016/j.cpc.2003.10.002",
+    "url": "https://arxiv.org/abs/nucl-th/0308020v1"
+  },
+  "code": {
+    "url": "https://cpc.cs.qub.ac.uk/summaries/ABEA.html",
+    "commit": "CPC Program Library catalogue ABEA, historical tar.gz; summary fetch failed DNS 2026-12-02 and no archive revision/hash was recoverable",
+    "archive": "CPC Program Library ABEA (KEWPIE); historic tar.gz distribution referenced by the frame summary"
+  },
+  "field": "physics (nuclear decay)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the paper explicitly avoids Monte Carlo and solves the cascade numerically for fixed inputs",
+    "location": "Figure 3, lower panel (30 MeV averaged calculation), curve for friction beta = 5e21 s^-1, at excitation energy 60 MeV; graphical value approximately 1.5e-18 s.",
+    "metric": "Fission time of 238U at 60 MeV excitation energy, read from the lower 30 MeV averaged Figure 3 curve at beta = 5e21 s^-1.",
+    "paper_value": "Approximately 1.5e-18 s, read from Figure 3.",
+    "values": [
+      {
+        "name": "238U fission time at 60 MeV, beta=5e21 s^-1 (30 MeV averaged Figure 3 curve)",
+        "paper": 1.5e-18,
+        "tol_abs": 3e-19
+      }
+    ],
+    "tolerance": {
+      "abs": 3e-19,
+      "basis": "Figure 3 is a logarithmic plot rather than a table; 20% absolute-relative allowance covers visual read-off and interpolation while remaining narrow enough to detect a material numerical change."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes for a single fixed-parameter 238U cascade; the original benchmark runtime is not reported.",
+    "data_size": "Estimated under 5 MB for a single-nucleus input and referenced public nuclear mass data; original input archive was not recovered.",
+    "data_licence": "Published experimental fission-time data in Figure 3 and cited nuclear mass tables; no redistribution licence is stated."
+  },
+  "why": "The paper gives a deterministic cascade method, its physical ingredients and a plotted numerical fission-time result for 238U that can be checked against a fixed figure value.",
+  "registered": "2026-12-02T11:51:00Z"
+}

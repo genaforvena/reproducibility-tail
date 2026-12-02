@@ -34,7 +34,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -53,7 +53,19 @@
     "reports/kravanja1998-zebec-adio/evidence/source-range.f",
     "reports/kravanja1998-zebec-adio/evidence/record.log"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-02T16:18:27Z",
+      "kind": "clean",
+      "values": {
+        "test run 1 imaginary zero": 1.118783284992136
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/kravanja1998-zebec-adio/evidence/replay-2026-12-02T161827Z.log",
+      "seconds": 62
+    }
+  ],
   "patch": {
     "kind": "extraction",
     "archive_sha256": "8f575438cafe6326b09924a687b5607e50f09d65dcfcd1813796665b79dd24dd",

@@ -99,6 +99,17 @@
       "why": "agrees with the record",
       "log": "reports/wise2000-polsys-plp-801/evidence/replay-2026-11-26T220644Z.log",
       "seconds": 89
+    },
+    {
+      "utc": "2026-12-03T23:38:08Z",
+      "kind": "clean",
+      "values": {
+        "TWO QUADRICS real finite solution, Re X(2)": -0.788344824094139
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/wise2000-polsys-plp-801/evidence/replay-2026-12-03T233808Z.log",
+      "seconds": 84
     }
   ]
 }

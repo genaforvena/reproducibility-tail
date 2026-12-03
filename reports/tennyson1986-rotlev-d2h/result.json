@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "tennyson1986-rotlev-d2h",
+    "title": "TRIATOM, SELECT AND ROTLEV – for the calculation of the ro-vibrational levels of triatomic molecules",
+    "year": 1986,
+    "doi": "10.1016/0010-4655(86)90042-1"
+  },
+  "field": "physics (molecular spectroscopy)",
+  "field_class": "physics",
+  "stack": "Fortran 77 (CPC AALQ_v1_0: TRIATOM, SELECT and ROTLEV)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Test run output, pp. 269–270, section ROTATIONAL PART OF ROT-VIB CALCULATION: D2H+ E-parity, lowest of six ROTLEV eigenvalues, in cm^-1.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "D2H+ E-parity lowest ROTLEV eigenvalue (cm^-1)",
+        "paper": -71427.7079814,
+        "tol_abs": 1e-06,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "No claim value was produced. The registered CPC AALQ_v1_0 public Mendeley record currently provides no downloadable file: Download All is disabled, the Files panel has no entries, and the public files API returns HTTP 401 without OAuth. The paper identifies the BVDH potential but does not publish its potential routine or the complete TRIATOM input deck needed to generate the ROTLEV input. See reports/tennyson1986-rotlev-d2h/evidence/source-recovery.log.",
+  "queue_commit": "37ab968d15a413ddc57bbfce56d641bf334662a6",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The authors identify their Fortran 77 source as CPC AALQ_v1_0, imported to the registered Mendeley dataset, but its current public record has no downloadable files and the files API requires OAuth. No source was available to run. The paper also omits the BVDH potential routine and complete first-stage test input needed for a source-based implementation.",
+    "log": "reports/tennyson1986-rotlev-d2h/evidence/source-recovery.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "A public CPC AALQ_v1_0 source archive and test deck, or an exact published specification of the BVDH potential routine and all TRIATOM first-stage inputs. Without these, the input to ROTLEV cannot be reconstructed without inventing method parameters. Resolver: public artifact availability. Bounded action: recheck the official Mendeley record and public CPC archive when their file listing changes; if source and deck appear, run them unchanged in tools/sandbox.sh. Disposition: remain blocked until that evidence is available.",
+    "trigger": "public CPC AALQ source and D2H+ test inputs become downloadable or fully specified"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/tennyson1986-rotlev-d2h/claimed",
+    "reports/tennyson1986-rotlev-d2h/evidence/source-recovery.log",
+    "reports/tennyson1986-rotlev-d2h/evidence/mendeley-page.html",
+    "reports/tennyson1986-rotlev-d2h/evidence/mendeley-files-api.json"
+  ],
+  "replayed": []
+}

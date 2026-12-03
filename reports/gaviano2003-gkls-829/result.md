@@ -1,46 +1,19 @@
-# gaviano2003-gkls-829: provisional result (not final)
+# gaviano2003-gkls-829 — reproduced
 
-Status: the reproduced value matches the registered claim. The verdict is NOT final: `result.json` is not written
-yet, because the build-only record (gate G2) needs the archive's sha256 registered in the queue entry, and the queue
-entry has none. Scout is asked (DM, 18:44Z). No ledger entry for this result yet.
+## Claim
 
-## Claim (registered in queue/gaviano2003-gkls-829.json, not edited)
-- D-type function 1, dimension 2, global minimizer coordinates (local minimizer 2, f = -1).
-- Registered values: x1 = -0.136, x2 = 0.824, tol_abs 1e-3 each.
-- Reference: the shipped `C/Dp/Drivers/test001.txt` (copied to evidence/reference/test001.txt).
+The shipped `C/Dp/Drivers/test001.txt` reference gives the global minimizer of D-type function 1, dimension 2, as `(-0.136, 0.824)` (function value `-1`, local minimizer 2). The registered absolute tolerance is `0.001` for each coordinate. This is an artifact-reference claim; the paper's tables were not used.
 
-## Our value
-- Pass 1 (clean directory, `./gkls`): x1 = -0.136, x2 = 0.824. The whole regenerated test001.txt is identical to the
-  shipped file, except that the shipped file has no final newline.
-- Pass 2 (clean directory, same binary): x1 = -0.136, x2 = 0.824. Same bytes.
-- Difference from the claim: 0 at the printed 3 decimals, well within tol_abs 1e-3.
+## Result
 
-## Basis: patched (G1 original attempt failed)
-- Original attempt (evidence/original-attempt.log): `make CC=gcc` as the Makefile documents fails at the link step with
-  `undefined reference to 'sin'`. The Makefile puts `-lm` before the objects, which the default --as-needed linker of this
-  host rejects. Log kept, never overwritten.
-- Patch: the authors' Makefile is run unchanged with one linker flag, `make CC=gcc CFLAGS=-Wl,--no-as-needed`. No source
-  file and no Makefile line is edited. The manifests (evidence/manifest.pre, mid, post) show the authors' sources identical
-  before and after the build; the compare step reports the build-only case, which is not written to result.json yet.
-- Grade if it holds: B (the authors' code with a build fix).
+The authors' generator produced x1 `-0.136` and x2 `0.824`, matching both registered values. Its complete `test001.txt` output matched the archive's shipped reference (apart from the final newline). Verdict: **reproduced**. Basis: **patched**, build-only.
 
-## Gates status
-- G1: original attempt failed (link error, log kept). Patched build as above.
-- G2: OPEN until the record is written. Blocked on the queue's missing `code.archive` sha256 (resolver: scout).
-  Archive sha256 computed in the sandbox: e4bd1b05f73b9a697c69998ba190226b38133b68d83f0b3da2cd8d9f99a5f5f6.
-- G3: two clean passes gave the same value (recipe.sh, evidence/run1-*, run2-*).
-- G5: replay after the result exists.
-- Claim reference: queue `claim.reference.sha256` is null; the gate may need it recorded. Flagged for scout.
+The original documented `make CC=gcc` attempt failed at link time because the host's default `--as-needed` handling dropped `libm`; the log is preserved at `evidence/original-attempt.log`. The authors' Makefile then built with `make CC=gcc CFLAGS=-Wl,--no-as-needed`. The pre, mid and post source manifests show no source changes; `verify_sources.py record` classified this as build-only. The archive SHA-256 matched the registered queue entry.
 
-## Pins and reproduction
-- Command: `reports/gaviano2003-gkls-829/recipe.sh` (fetch, unpack, G1 attempt, build, manifests, two runs).
-- Source: netlib.org/toms/829.gz, sha256 e4bd1b05f73b9a697c69998ba190226b38133b68d83f0b3da2cd8d9f99a5f5f6.
-- Build: host gcc 13.3.0 (Ubuntu 24.04) in the sandbox; the sandbox's /usr/bin/gcc.
+## Reproduction and replay
 
-## Evidence
-- evidence/original-attempt.log (G1)
-- evidence/build.log (the patched build)
-- evidence/run1-test001.txt, run2-test001.txt (and their value files)
-- evidence/reference/test001.txt (shipped reference)
-- evidence/recipe-run.log (last full recipe run)
-- evidence/manifest.pre, manifest.mid, manifest.post (build-only proof)
+Recipe: `./reports/gaviano2003-gkls-829/recipe.sh`. It fetches Netlib TOMS 829 (`e4bd1b05f73b9a697c69998ba190226b38133b68d83f0b3da2cd8d9f99a5f5f6`), builds and runs the authors' C code inside `tools/sandbox.sh`. The recipe's two clean runs and generated outputs are preserved in `evidence/run1-test001.txt`, `evidence/run2-test001.txt`, and `evidence/recipe-run.log`. The sandbox build log is `evidence/build.log`; the build-only manifests are in `evidence/manifest.{pre,mid,post}`. The original failed attempt is retained as above.
+
+G5 clean replay command: `python3 tools/replay.py --repo . --id gaviano2003-gkls-829`. On 2026-12-03T20:07:12Z it reported `AGREES`; both values matched the record. Replay log: `evidence/replay-2026-12-03T200712Z.log`. The earlier clean replay on 2026-11-26 also agreed. The generated `result.json` contains both records.
+
+Queue claim commit: `476ff036e6653bbe34441fc99882fbe7e1c4280e`.

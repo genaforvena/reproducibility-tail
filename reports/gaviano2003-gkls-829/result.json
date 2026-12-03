@@ -66,6 +66,18 @@
       "why": "agrees with the record",
       "log": "reports/gaviano2003-gkls-829/evidence/replay-2026-11-26T200551Z.log",
       "seconds": 3
+    },
+    {
+      "utc": "2026-12-03T20:07:12Z",
+      "kind": "clean",
+      "values": {
+        "D-type function 1, dim 2, global minimizer x1": -0.136,
+        "D-type function 1, dim 2, global minimizer x2": 0.824
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gaviano2003-gkls-829/evidence/replay-2026-12-03T200712Z.log",
+      "seconds": 3
     }
   ],
   "stack_class": "C/C++",

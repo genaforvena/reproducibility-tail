@@ -28,4 +28,4 @@ Both compilation and execution go through `tools/sandbox.sh`. Each clean run fee
 
 ## Gates
 
-G1 original first: pass (failed original compile retained). G2: pass (verified one-range extraction). G3: pass (two equal clean runs). G5: pending clean replay. G6: not applicable.
+G1 original first: pass (failed original compile retained). G2: pass (verified one-range extraction). G3: pass (two equal clean runs). G5: pass (clean replay at 2026-12-03T03:39:54Z agrees with the recorded value). G6: not applicable.

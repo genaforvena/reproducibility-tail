@@ -1,0 +1,14 @@
+== fetch and verify the CPC archive; install the pinned GNU Fortran environment inside the sandbox
+/work/aatk_v1_0.gz: OK
+/work/mm.tar.bz2: OK
+GNU Fortran (conda-forge gcc 9.5.0-19) 9.5.0
+== pre manifest: decompressed authors\x27 listing before any patch
+== original attempt (G1): compile the authors\x27 listing as shipped
+== build extracted source (authors\x27 statements unchanged)
+== two clean runs of the paper test session
+PASS1 -74.80939845
+PASS2 -74.80939845
+VALUE O 3P non-relativistic total energy (hartree) -74.80939845
+== record the extraction proof
+froese-fischer1987-hf86-o3p: patch kind extraction: compared 1; ours modified 0, removed 0, added 1; build tool modified 0, added 0, removed 0
+== complete; scratch kept at /mnt/mishe-scratch/reproducibility-tail/froese-fischer1987-hf86-o3p until the report is committed

@@ -37,7 +37,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -71,9 +71,34 @@
     "reports/froese-fischer1987-hf86-o3p/evidence/record.log",
     "reports/froese-fischer1987-hf86-o3p/evidence/initial-misinput-stdout.log",
     "reports/froese-fischer1987-hf86-o3p/evidence/one-space-menu-failure-input.txt",
-    "reports/froese-fischer1987-hf86-o3p/evidence/one-space-menu-failure-stdout.txt"
+    "reports/froese-fischer1987-hf86-o3p/evidence/one-space-menu-failure-stdout.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/replay-2026-12-03T033352Z.log",
+    "reports/froese-fischer1987-hf86-o3p/evidence/replay-2026-12-03T033954Z.log"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-03T03:33:52Z",
+      "kind": "clean",
+      "values": {
+        "O 3P non-relativistic total energy (hartree)": -74.80939845
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/froese-fischer1987-hf86-o3p/evidence/replay-2026-12-03T033352Z.log",
+      "seconds": 27
+    },
+    {
+      "utc": "2026-12-03T03:39:54Z",
+      "kind": "clean",
+      "values": {
+        "O 3P non-relativistic total energy (hartree)": -74.80939845
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/froese-fischer1987-hf86-o3p/evidence/replay-2026-12-03T033954Z.log",
+      "seconds": 37
+    }
+  ],
   "patch": {
     "kind": "extraction",
     "archive_sha256": "21e6c9144e1213a10ff7cc7e23f662cc9f80b08ed2ab444db29eb99281ab901a",

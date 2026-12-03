@@ -68,8 +68,6 @@ cp "$SCR/source/hf86.f" "$E/extracted-source.f"
 cp "$SCR/manifest.pre" "$E/manifest.pre"
 cp "$SCR/manifest.mid" "$E/manifest.mid"
 cp "$SCR/manifest.post" "$E/manifest.post"
-cp "$SCR/compiler-lock.txt" "$E/compiler-lock-used.txt"
-cp "$SCR/mm.tar.bz2" "$E/micromamba-2.10.0.tar.bz2"
 printf '%s\n' "$BUILD" > "$E/build-command.txt"
 sha256sum "$SCR/aatk_v1_0.gz" "$SCR/source/aatk.f" "$SCR/source/hf86.f" "$SCR/input.txt" "$SCR/run1/hf.log" "$SCR/run2/hf.log" "$E/compiler-lock.txt" "$SCR/mm.tar.bz2" > "$E/sha256sums.txt"
 

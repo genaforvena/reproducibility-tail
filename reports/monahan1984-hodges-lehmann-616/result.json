@@ -67,6 +67,17 @@
       "why": "agrees with the record",
       "log": "reports/monahan1984-hodges-lehmann-616/evidence/replay-2026-11-26T210424Z.log",
       "seconds": 70
+    },
+    {
+      "utc": "2026-12-03T21:14:08Z",
+      "kind": "clean",
+      "values": {
+        "H-L estimator via HLQEST, N=9 rep 3, first test (random input)": 0.545388
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/monahan1984-hodges-lehmann-616/evidence/replay-2026-12-03T211408Z.log",
+      "seconds": 61
     }
   ],
   "stack_class": "Fortran",

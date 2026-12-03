@@ -86,6 +86,20 @@
       "why": "agrees with the record",
       "log": "reports/gil2002-airy-aizbiz-819/evidence/replay-2026-11-26T202149Z.log",
       "seconds": 67
+    },
+    {
+      "utc": "2026-12-03T20:49:45Z",
+      "kind": "clean",
+      "values": {
+        "res1 CHECK1 maximum (shipped)": 9.547918011776346e-15,
+        "res2 CHECK2 maximum (shipped)": 5.2218853419634024e-15,
+        "res3 CHECK3 maximum (shipped)": 5.149762648337517e-15,
+        "res4 CHECK4 maximum (shipped)": 9.4061512267874e-15
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gil2002-airy-aizbiz-819/evidence/replay-2026-12-03T204945Z.log",
+      "seconds": 71
     }
   ],
   "stack_class": "Fortran",

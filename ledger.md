@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 26, 
 By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
 By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 53, 2010 32
 
-Data as of 2026-12-03T10:59:40Z (the newest replay or funnel entry).
+Data as of 2026-12-03T11:11:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,11 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 192 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1011 candidates considered from 4 of 4 frames: 186 attempted (18%), 203 unreachable, 622 rejected.**
+**1012 candidates considered from 4 of 4 frames: 186 attempted (18%), 204 unreachable, 622 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 400 | 360 | 90% | 31 | 203 | 126 |
+| cpc-library | 2767 | 400 | 361 | 90% | 31 | 204 | 126 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
@@ -51,20 +51,20 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | restricted-data | 0 |
 | gpu | 2 |
 | other | 23 |
-| unreachable-code | 203 |
+| unreachable-code | 204 |
 | unreachable-data | 0 |
 
 Survivorship: each stack's count (and share) among all candidates considered, and among those attempted.
 
 | stack | considered | attempted |
 |---|---|---|
-| C/C++ | 86 (9%) | 27 (15%) |
+| C/C++ | 86 (8%) | 27 (15%) |
 | Fortran | 565 (56%) | 142 (76%) |
 | Java | 3 (0%) | 1 (1%) |
 | MATLAB/Octave | 56 (6%) | 9 (5%) |
 | Python | 5 (0%) | 2 (1%) |
 | R | 7 (1%) | 1 (1%) |
-| not-stated | 256 (25%) | 1 (1%) |
+| not-stated | 257 (25%) | 1 (1%) |
 | other | 33 (3%) | 3 (2%) |
 
 ### Unreachable
@@ -276,6 +276,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled frame item identifies only CPC program AEDW. The live summary and apparent code archive are unavailable, and Wayback and Software Heritage contain no recoverable copies or registered origins. Searches did not recover a paper identity or method description, so there is no basis to rebuild it. No paper code was run. | wayback, software-heritage | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The sampled catalogue item is identified only by the label AAQU. The CPC summary host does not resolve or respond, and the paper identity and code could not be recovered from the archival repositories or migrated Mendeley Data catalogue. No method description sufficient to rebuild the computation was located. | software-heritage, wayback, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The sampled CPC catalogue item is identified only by the label AENL. The live summary host does not resolve, and archival repositories contain no summary capture or origin record. Searches did not recover the paper identity, code, or a method description sufficient to rebuild the computation. No paper code was run. | software-heritage, wayback, zenodo | 2026-12-03 |
+| None | None · not-stated | unreachable-code: The sampled CPC catalogue item is identified only by the label AABG. The CPC summary host does not resolve, and archival repositories contain no summary capture or origin record. Searches did not recover the paper identity, code, or a method description sufficient to rebuild the computation. No paper code was run. | software-heritage, wayback, zenodo | 2026-12-03 |
 
 Authors' original artifact, among all attempted papers: failed 126 (did not run), not-possible 5 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
 

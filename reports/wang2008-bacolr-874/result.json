@@ -65,6 +65,17 @@
       "why": "agrees with the record",
       "log": "reports/wang2008-bacolr-874/evidence/replay-2026-11-26T230354Z.log",
       "seconds": 74
+    },
+    {
+      "utc": "2026-12-03T23:30:30Z",
+      "kind": "clean",
+      "values": {
+        "UOUT(XOUT=0.91) at TOUT=1.0, KCOL=2, NINT=42": 0.6602
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/wang2008-bacolr-874/evidence/replay-2026-12-03T233030Z.log",
+      "seconds": 67
     }
   ]
 }

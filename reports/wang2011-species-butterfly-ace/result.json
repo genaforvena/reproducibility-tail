@@ -64,6 +64,17 @@
       "why": "agrees with the record",
       "log": "reports/wang2011-species-butterfly-ace/evidence/replay-2026-11-26T141134Z.log",
       "seconds": 77
+    },
+    {
+      "utc": "2026-12-03T14:58:59Z",
+      "kind": "clean",
+      "values": {
+        "ACE": 712.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/wang2011-species-butterfly-ace/evidence/replay-2026-12-03T145859Z.log",
+      "seconds": 91
     }
   ],
   "stack_class": "R",

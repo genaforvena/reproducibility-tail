@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "General Hartree-Fock program",
+    "authors": ["Charlotte Froese Fischer"],
+    "year": 1987,
+    "venue": "Computer Physics Communications 43 (1987), 355–365",
+    "doi": "10.1016/0010-4655(87)90053-1",
+    "url": "https://nlte.nist.gov/MCHF/all/p111.pdf"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/cgp65hn6hn/1",
+    "commit": "CPC Program Library AATK_v1_0; Mendeley Data version 1, DOI 10.17632/cgp65hn6hn.1",
+    "archive": "aatk_v1_0.gz, 54,774 bytes, SHA-256 21e6c9144e1213a10ff7cc7e23f662cc9f80b08ed2ab444db29eb99281ab901a.",
+    "note": "The article includes an interactive HF86 test session for neutral oxygen 3P with its input and output. The archive was downloaded and inspected as source text; it was not run."
+  },
+  "field": "physics (atomic structure)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "location": "Test run output, printed p. 365, neutral oxygen (Z=8), term 3P, configuration 1s(2) 2s(2) 2p(4); the ‘TOTAL ENERGY (au.) / Non-Relativistic’ line reports -74.80939845.",
+    "metric": "Non-relativistic Hartree-Fock total energy of neutral oxygen in the 3P term, in atomic units.",
+    "paper_value": -74.80939845,
+    "values": [
+      {
+        "name": "O 3P non-relativistic total energy (hartree)",
+        "paper": -74.80939845,
+        "tol_abs": 1e-7
+      }
+    ],
+    "determinism": "deterministic: the atom, term, configuration and numerical input shown in the paper are fixed; the calculation uses no random input.",
+    "tolerance": {
+      "abs": 1e-7,
+      "basis": "The test output prints energy to 1e-8 hartree. A 1e-7 absolute tolerance allows up to ten final printed units for floating-point/compiler variation while remaining far below a physically meaningful energy difference. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for the paper's oxygen 3P test case; the article lists 5.95 seconds on a VAX 11/780 for a separate He case.",
+    "data_size": "54.8 KB compressed Fortran archive; the oxygen input is included in the paper's test-session transcript; no external dataset.",
+    "data_licence": "CPC licence shown on the Mendeley record; no external data."
+  },
+  "why": "The public HF86 Fortran program computes a fixed Hartree-Fock energy that the paper reports in its oxygen test-session output, with enough input detail to reproduce the case.",
+  "registered": "2026-12-03T02:28:00Z"
+}

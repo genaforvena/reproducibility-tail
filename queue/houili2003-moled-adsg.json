@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "MOLED: Simulation of multilayer organic light emitting diodes",
+    "authors": ["H. Houili", "E. Tutiš", "H. Lütjens", "M. N. Bussac", "L. Zuppiroli"],
+    "year": 2003,
+    "venue": "Computer Physics Communications 156(1) (2003), 108–122",
+    "doi": "10.1016/S0010-4655(03)00435-1",
+    "url": "https://doi.org/10.1016/S0010-4655(03)00435-1"
+  },
+  "code": {
+    "url": "https://elsevier.digitalcommonsdata.com/datasets/cdv7kc536r/1",
+    "commit": "CPC catalogue ADSG; MOLED; official CPC program migration record, Mendeley Data version 1",
+    "archive": "Mendeley Data DOI 10.17632/cdv7kc536r.1; CPC summary reports a 26,942-byte Fortran 90 program distribution."
+  },
+  "field": "computational materials physics (organic light-emitting diodes)",
+  "stack": "Fortran 90",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 6, Test run, pp. 119–121: in the default case, after the 20 V subrun converges at step 60000, the standard-output log prints `j = 0.457749E+001`.",
+    "metric": "Converged total current j reported by the default MOLED test case at 20 V, in the program's printed units.",
+    "paper_value": "0.457749E+001",
+    "values": [
+      {
+        "name": "MOLED default test current j at 20 V",
+        "paper": 4.57749,
+        "tol_abs": 0.000005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.000005,
+      "basis": "Fixed before any run. The paper prints this value to six decimal places in mantissa form, so half a unit in the last printed place is 0.000005 in the reported value. Not to be loosened after a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes for the paper's small three-layer default case and its three voltage steps.",
+    "data_size": "Small; the CPC program distribution is listed as 26,942 bytes and the paper's default input is empty because defaults are set in the code.",
+    "data_licence": "The CPC program archive is published through Mendeley Data under the CPC program licence."
+  },
+  "why": "The authors' small CPU program has a deterministic default device case and prints a converged, method-computed current in the paper's test run, with fixed precision for a pre-registered numerical comparison.",
+  "registered": "2026-12-03T00:05:00Z"
+}

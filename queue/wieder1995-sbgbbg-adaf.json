@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "SBGBBG, a program to evaluate the macroscopic strain/stress tensor of a polycrystalline sample from X-ray reflection positions",
+    "authors": ["Thomas Wieder"],
+    "year": 1995,
+    "venue": "Computer Physics Communications 85 (1995), 398–414",
+    "doi": "10.1016/0010-4655(94)00128-O",
+    "url": "https://doi.org/10.1016/0010-4655(94)00128-O"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/7cwvnn3mw7/1",
+    "commit": "Mendeley Data version 1, dataset 7cwvnn3mw7, CPC catalogue ADAF_v1_0 (SBGBBG), imported from the CPC Program Library",
+    "archive": "Public dataset record DOI 10.17632/7cwvnn3mw7.1; the CPC summary identifies the shipped program as 104 Kbytes and Fortran 77."
+  },
+  "field": "materials physics (X-ray diffraction and residual stress tensor calculation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 5, Test run, pp. 412–413: the inline phipsi.out output for an ion-plated Cu film gives the stress tensor in principal axes. Use diagonal component S(1,1) = .78519E+08 Pa.",
+    "metric": "First principal-axis stress component for the paper's Cu-film test run, in Pa.",
+    "values": [
+      {
+        "name": "principal stress S(1,1)",
+        "paper": 78519000,
+        "tol_abs": 2475100
+      }
+    ],
+    "tolerance": {
+      "abs": 2475100,
+      "basis": "Fixed before any run. The paper reports an absolute error estimate of .24751E+07 Pa for this same principal stress component, propagated from peak-position uncertainty. A mismatch beyond that published bound fails the claim; the tolerance will not be changed after a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute.",
+    "data_size": "Small; the test inputs are printed in the paper and the CPC summary lists a 104 Kbyte program archive.",
+    "data_licence": "The CPC program archive is published through Mendeley Data; the original CPC paper states that program requesters sign its non-profit-use licence."
+  },
+  "why": "The paper provides a Fortran program and a deterministic worked test run with a computed principal stress value, method description, and reported input-error bound that can anchor a CPU reproduction.",
+  "registered": "2026-12-02T23:56:00Z"
+}

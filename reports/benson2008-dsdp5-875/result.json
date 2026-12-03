@@ -72,6 +72,17 @@
       "why": "agrees with the record",
       "log": "reports/benson2008-dsdp5-875/evidence/replay-2026-11-26T222600Z.log",
       "seconds": 38
+    },
+    {
+      "utc": "2026-12-03T22:38:02Z",
+      "kind": "clean",
+      "values": {
+        "theta graph1 final DD objective (magnitude)": 3.00000012
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benson2008-dsdp5-875/evidence/replay-2026-12-03T223802Z.log",
+      "seconds": 26
     }
   ],
   "patch": {

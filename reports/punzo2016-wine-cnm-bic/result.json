@@ -63,6 +63,18 @@
       "why": "agrees with the record",
       "log": "reports/punzo2016-wine-cnm-bic/evidence/replay-2026-11-26T143339Z.log",
       "seconds": 259
+    },
+    {
+      "utc": "2026-12-03T15:58:39Z",
+      "kind": "clean",
+      "values": {
+        "selected_G": 3.0,
+        "selected_structure_index": 7.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/punzo2016-wine-cnm-bic/evidence/replay-2026-12-03T155839Z.log",
+      "seconds": 248
     }
   ],
   "stack_class": "R",

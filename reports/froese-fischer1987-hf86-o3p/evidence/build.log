@@ -1,0 +1,10 @@
+hf86.f:836:23:
+
+  836 |             CALL REORD(EL,EL1,NWF,IERR)                                 AATK0836
+      |                       1
+Warning: Actual argument contains too few elements for dummy argument 'of' (60/90) at (1) [-Wargument-mismatch]
+hf86.f:2327:13:
+
+ 2327 |         SI = V(I1,I2,I2,I1) - V(I2,I1,I1,I2,K)                          AATK2327
+      |             1
+Warning: Missing actual argument for argument 'k' at (1)

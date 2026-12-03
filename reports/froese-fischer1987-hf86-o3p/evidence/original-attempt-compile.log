@@ -1,0 +1,326 @@
+aatk.f:1:1:
+
+    1 | AATKHF86.  GENERAL HARTREE-FOCK PROGRAM.  C.F. FISCHER.                 AATK0000
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:2:1:
+
+    2 | REF. IN COMP. PHYS. COMMUN. 43 (1987) 355                               AATK0000
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4149:1:
+
+ 4149 | $ FORTRAN/STANDARD/LIST=HF.LIS hf.for                                   AATK4147
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4150:1:
+
+ 4150 | $ LINK hf                                                               AATK4148
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4154:1:
+
+ 4154 | $ run hf                                                                AATK4152
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4155:1:
+
+ 4155 | O,3P,8.                                                                 AATK4153
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4155:2:
+
+ 4155 | O,3P,8.                                                                 AATK4153
+      |  1
+Error: Invalid character in name at (1)
+aatk.f:4156:4:
+
+ 4156 |   1s  2s                                                                AATK4154
+      |    1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4156:7:
+
+ 4156 |   1s  2s                                                                AATK4154
+      |       1
+Error: Invalid character in name at (1)
+aatk.f:4157:2:
+
+ 4157 | 2p(4)                                                                   AATK4155
+      |  1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4158:1:
+
+ 4158 | all                                                                     AATK4156
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4159:1:
+
+ 4159 | y                                                                       AATK4157
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4160:1:
+
+ 4160 | y                                                                       AATK4158
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4161:1:
+
+ 4161 | y                                                                       AATK4159
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4162:1:
+
+ 4162 | 4                                                                       AATK4160
+      | 1
+Error: Statement label without statement at (1)
+aatk.f:4163:4:
+
+ 4163 |   2p                                                                    AATK4161
+      |    1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4164:1:
+
+ 4164 | 6                                                                       AATK4162
+      | 1
+Error: Statement label without statement at (1)
+aatk.f:4165:1:
+
+ 4165 | n                                                                       AATK4163
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4170:1:
+
+ 4170 | $ RUN hf                                                                AATK4168
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4171:1:
+
+ 4171 | He,1S,2.                                                                AATK4169
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4173:2:
+
+ 4173 | 1s(1)2s(1)                                                              AATK4171
+      |  1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4174:1:
+
+ 4174 | =2                                                                      AATK4172
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4174:2:
+
+ 4174 | =2                                                                      AATK4172
+      |  1
+Error: Invalid character in name at (1)
+aatk.f:4175:1:
+
+ 4175 | n                                                                       AATK4173
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4176:2:
+
+ 4176 | 0.,,,,                                                                  AATK4174
+      |  1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4176:3:
+
+ 4176 | 0.,,,,                                                                  AATK4174
+      |   1
+Error: Invalid character in name at (1)
+aatk.f:4177:2:
+
+ 4177 | 0.,,,,                                                                  AATK4175
+      |  1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4177:3:
+
+ 4177 | 0.,,,,                                                                  AATK4175
+      |   1
+Error: Invalid character in name at (1)
+aatk.f:4178:1:
+
+ 4178 | n                                                                       AATK4176
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4179:1:
+
+ 4179 | n                                                                       AATK4177
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4180:4:
+
+ 4180 | 200,t                                                                   AATK4178
+      |    1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4181:1:
+
+ 4181 | y                                                                       AATK4179
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4182:1:
+
+ 4182 | y                                                                       AATK4180
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4183:1:
+
+ 4183 | y                                                                       AATK4181
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4184:1:
+
+ 4184 | n                                                                       AATK4182
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4185:1:
+
+ 4185 | y                                                                       AATK4183
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4186:1:
+
+ 4186 | Li+   3.0                                                               AATK4184
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4187:1:
+
+ 4187 | y                                                                       AATK4185
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4188:1:
+
+ 4188 | n                                                                       AATK4186
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4189:1:
+
+ 4189 | n                                                                       AATK4187
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4193:1:
+
+ 4193 | $ RUN hf                                                                AATK4191
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4194:1:
+
+ 4194 | S,3P,16.                                                                AATK4192
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4194:2:
+
+ 4194 | S,3P,16.                                                                AATK4192
+      |  1
+Error: Invalid character in name at (1)
+aatk.f:4195:4:
+
+ 4195 |   1s  2s  2p  3s                                                        AATK4193
+      |    1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4195:7:
+
+ 4195 |   1s  2s  2p  3s                                                        AATK4193
+      |       1
+Error: Invalid character in name at (1)
+aatk.f:4196:2:
+
+ 4196 | 3p(3)3d(1)                                                              AATK4194
+      |  1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4197:2:
+
+ 4197 | 3p,3d                                                                   AATK4195
+      |  1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4197:3:
+
+ 4197 | 3p,3d                                                                   AATK4195
+      |   1
+Error: Invalid character in name at (1)
+aatk.f:4198:1:
+
+ 4198 | y                                                                       AATK4196
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4199:2:
+
+ 4199 | 2D                                                                      AATK4197
+      |  1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4200:1:
+
+ 4200 | y                                                                       AATK4198
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4201:1:
+
+ 4201 | y                                                                       AATK4199
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4202:1:
+
+ 4202 | 2                                                                       AATK4200
+      | 1
+Error: Statement label without statement at (1)
+aatk.f:4203:1:
+
+ 4203 | R 1( 3s, 3p; 3p, 3d)                                                    AATK4201
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4203:3:
+
+ 4203 | R 1( 3s, 3p; 3p, 3d)                                                    AATK4201
+      |   1
+Error: Invalid character in name at (1)
+aatk.f:4203:14:
+
+ 4203 | R 1( 3s, 3p; 3p, 3d)                                                    AATK4201
+      |              1
+Error: Invalid character in name at (1)
+aatk.f:4204:1:
+
+ 4204 | 6                                                                       AATK4202
+      | 1
+Error: Statement label without statement at (1)
+aatk.f:4205:1:
+
+ 4205 | n                                                                       AATK4203
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4206:1:
+
+ 4206 | $ print hf.log;*                                                        AATK4204
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4206:10:
+
+ 4206 | $ print hf.log;*                                                        AATK4204
+      |          1
+Error: Expected comma in I/O list at (1)
+aatk.f:4206:16:
+
+ 4206 | $ print hf.log;*                                                        AATK4204
+      |                1
+Error: Invalid character in name at (1)
+aatk.f:4207:1:
+
+ 4207 | $ print hf.lis                                                          AATK4205
+      | 1
+Error: Non-numeric character in statement label at (1)
+aatk.f:4207:10:
+
+ 4207 | $ print hf.lis                                                          AATK4205
+      |          1
+Error: Expected comma in I/O list at (1)
+aatk.f:838:23:
+
+  838 |             CALL REORD(EL,EL1,NWF,IERR)                                 AATK0836
+      |                       1
+Warning: Actual argument contains too few elements for dummy argument 'of' (60/90) at (1) [-Wargument-mismatch]
+aatk.f:2329:13:
+
+ 2329 |         SI = V(I1,I2,I2,I1) - V(I2,I1,I1,I2,K)                          AATK2327
+      |             1
+Warning: Missing actual argument for argument 'k' at (1)
+compile_exit=1

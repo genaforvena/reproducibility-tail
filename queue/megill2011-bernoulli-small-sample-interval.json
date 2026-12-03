@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "title": "Estimating Bernoulli trial probability from a small sample",
+    "authors": [
+      "Norman D. Megill",
+      "Mladen Pavičić"
+    ],
+    "year": 2011,
+    "venue": "arXiv preprint",
+    "doi": "10.48550/arXiv.1105.1486",
+    "url": "https://arxiv.org/abs/1105.1486v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1105.1486v1",
+    "commit": "No author software repository or commit is linked; the paper gives the exact method and source archive.",
+    "archive": "Official arXiv v1 source archive returned HTTP 200, content-length 5,534 bytes. No runnable author code is linked; rerun must implement the stated inverse-regularized-incomplete-beta calculation. No paper code was run."
+  },
+  "field": "statistics (Bernoulli probability estimation and confidence intervals)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: for fixed n=5 trials, m=0 successes and central confidence level c=0.8 under the stated uniform prior, the interval endpoints are inverse regularized incomplete beta quantiles; no random inputs are used.",
+    "location": "Section 2, Example 1, official arXiv v1 HTML: for the five-marble sample with no red marbles and c=0.8, the exact method reports lower and upper confidence limits approximately 0.017 and 0.319.",
+    "metric": "Lower and upper endpoints of the paper's 80% central credible/confidence interval for Bernoulli success probability with n=5 and m=0 under a uniform prior.",
+    "paper_value": [
+      0.017,
+      0.319
+    ],
+    "values": [
+      {
+        "name": "Lower endpoint x1",
+        "paper": 0.017,
+        "tol_abs": 0.0005
+      },
+      {
+        "name": "Upper endpoint x2",
+        "paper": 0.319,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "Each endpoint is printed to three decimal places; half a unit in the last printed decimal allows only reporting-rounding variation. The beta quantile inversion is the computation being reproduced."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for two inverse incomplete-beta quantiles.",
+    "data_size": "No external data; the fixed inputs n=5, m=0, c=0.8 are stated in Example 1.",
+    "data_licence": "No external dataset; all inputs are specified in the published arXiv article."
+  },
+  "why": "The paper gives a fixed small-sample interval whose endpoints require numerical inversion of the regularized incomplete beta function, providing a deterministic computational claim rather than a closed-form endpoint.",
+  "registered": "2026-12-03T22:18:22Z"
+}

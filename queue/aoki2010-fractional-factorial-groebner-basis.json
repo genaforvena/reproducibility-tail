@@ -1,0 +1,35 @@
+{
+  "paper": {
+    "title": "Design and Analysis of Fractional Factorial Experiments from the Viewpoint of Computational Algebraic Statistics",
+    "authors": [
+      "Satoshi Aoki",
+      "Akimichi Takemura"
+    ],
+    "year": 2010,
+    "venue": "arXiv preprint",
+    "doi": "10.48550/arXiv.1004.1876",
+    "url": "https://arxiv.org/abs/1004.1876v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/e-print/1004.1876",
+    "commit": "arXiv source archive 1004.1876v1; the paper supplies the complete Gröbner-basis method and example input, but no software repository or implementation link.",
+    "archive": "Official arXiv source for the published paper; no paper code was run."
+  },
+  "field": "statistics (computational algebraic statistics / experimental design)",
+  "stack": "not-stated",
+  "claim": {
+    "location": "Example 2.1, equation (4), lexicographic reduced Gröbner basis for the L8(2^7) resolution-III design",
+    "value": 7,
+    "metric": "number of polynomials in the computed reduced Gröbner basis",
+    "tolerance": 0,
+    "type": "deterministic",
+    "why_tolerance": "Exact rational/integer polynomial computation; the number of basis elements is an integer."
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes on one CPU; the example has seven factors and eight design runs.",
+    "data_size": "Eight-row, seven-factor design printed in Example 2.1; no external data.",
+    "data_licence": "No external dataset; the complete design is specified in the published article."
+  },
+  "why": "The paper gives a small fixed design and a nontrivial Gröbner-basis computation with an exact published result, making it a CPU-sized reproducibility target without requiring private data.",
+  "registered": "2026-12-03T22:26:25Z"
+}

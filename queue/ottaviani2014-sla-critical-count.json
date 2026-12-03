@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Exact Solutions in Structured Low-Rank Approximation",
+    "authors": [
+      "Giorgio Ottaviani",
+      "Pierre-Jean Spaenlehauer",
+      "Bernd Sturmfels"
+    ],
+    "year": 2013,
+    "venue": "arXiv preprint; published in SIAM Journal on Matrix Analysis and Applications 35(4), 2014, pp. 1521–1542",
+    "doi": "10.48550/arXiv.1311.2376",
+    "url": "https://arxiv.org/abs/1311.2376v3"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1311.2376v3",
+    "commit": "No author software commit supplied; the official v3 source archive contains the paper source, and the algorithm and input matrices are specified in the paper.",
+    "archive": "arXiv e-print 1311.2376v3, 40,563-byte source archive; the arXiv record does not link a runnable author repository. Example 2 reports use of Gröbner bases and real-root isolation; rerun must reimplement this computation. No paper code was run."
+  },
+  "field": "numerics (structured low-rank approximation)",
+  "stack": "other",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the input matrix U, weight matrix Lambda, and polynomial critical-point system are fixed in Example 2; exact Gröbner-basis computation and real-root isolation determine an integer count, with no sampling.",
+    "location": "Section 1, Example 2, official arXiv v3 HTML: for the displayed 3×3 matrix U and weight matrix Lambda in the rank-one weighted approximation problem, the authors report 39 critical points, of which 19 are real.",
+    "metric": "Number of real critical points of the weighted rank-one approximation objective for the fixed 3×3 U and Lambda matrices in Example 2.",
+    "paper_value": 19,
+    "values": [
+      {
+        "name": "Real critical points in Example 2",
+        "paper": 19,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "abs": 0,
+      "basis": "The target is an exact integer count from polynomial solving and real-root isolation; no numerical rounding allowance is needed."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes on one CPU for the fixed 3×3 polynomial system and real-root count; the paper reports larger related Gröbner-basis problems as tractable.",
+    "data_size": "A few kilobytes: the two 3×3 matrices are printed in the paper; no external dataset.",
+    "data_licence": "No external data; the problem instance is specified in the CC BY arXiv paper."
+  },
+  "why": "The paper gives a fixed polynomial optimization instance and an exact computed count of its real critical points, which requires solving the system and isolating real roots rather than evaluating a closed-form expression.",
+  "registered": "2026-12-03T22:12:00Z"
+}

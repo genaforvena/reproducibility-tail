@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "title": "Exact confidence intervals for the average causal effect on a binary outcome",
+    "authors": [
+      "Xinran Li",
+      "Peng Ding"
+    ],
+    "year": 2016,
+    "venue": "Statistics in Medicine 35(6), 957–960",
+    "doi": "10.1002/sim.6764",
+    "url": "https://arxiv.org/abs/1509.07138v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1509.07138v1",
+    "commit": "No repository commit is linked. The paper states that R code is provided in the journal Supporting Information; the official arXiv source archive contains only TeX/BibTeX, so rerun should use the supplement if obtained or reimplement the fully specified finite enumeration.",
+    "archive": "Official arXiv source archive 1509.07138v1 returned HTTP 200, content-length 11,662 bytes; archive listing contains only twobytwo_sep2_lxr.tex and .bbl. The paper's abstract states R code is in the Statistics in Medicine Supporting Information (DOI 10.1002/sim.6764). No paper code was run."
+  },
+  "field": "statistics (causal inference and randomization inference)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the observed 2×2 table (1,1,1,13), 95% confidence level, and the paper's Section 3 potential-table/randomization-test enumeration define a fixed finite computation; no simulation draws are used.",
+    "location": "Section 4, Table 1, official arXiv v1 HTML: for observed table n=(1,1,1,13), method 3 reports the 95% confidence interval for nτ as [-1,14]. The column header defines method 3 as the proposed Section 3 procedure.",
+    "metric": "Integer lower and upper endpoints of the proposed exact 95% confidence interval for n times the average causal effect under the fixed observed table.",
+    "paper_value": [
+      -1,
+      14
+    ],
+    "values": [
+      {
+        "name": "Lower endpoint for nτ",
+        "paper": -1,
+        "tol_abs": 0
+      },
+      {
+        "name": "Upper endpoint for nτ",
+        "paper": 14,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "abs": 0,
+      "basis": "Both endpoints are exact integers from a finite potential-table enumeration and are printed as integer bounds; zero numerical tolerance is appropriate."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for the n=16 worked table; the proposed algorithm requires at most O(n²) randomization tests.",
+    "data_size": "No external data; the four observed counts (1,1,1,13) are printed in Table 1.",
+    "data_licence": "No external dataset; all inputs are specified in the published article."
+  },
+  "why": "The paper proposes a computationally efficient exact interval method and reports fixed integer endpoints for a fully specified observed table, making this a reproducible finite enumeration rather than a Monte Carlo claim.",
+  "registered": "2026-12-03T22:20:34Z"
+}

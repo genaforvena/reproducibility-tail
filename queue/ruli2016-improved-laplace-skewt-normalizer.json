@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Improved Laplace Approximation for Marginal Likelihoods",
+    "authors": [
+      "Erlis Ruli",
+      "Nicola Sartori",
+      "Laura Ventura"
+    ],
+    "year": 2016,
+    "venue": "Electronic Journal of Statistics 10(2), 3986–4009",
+    "doi": "10.1214/16-EJS1218",
+    "url": "https://arxiv.org/abs/1502.06440v2"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/iLaplace/iLaplace_1.1.0.tar.gz",
+    "commit": "CRAN source archive iLaplace 1.1.0 (2016-08-19); no repository commit specified by the authors.",
+    "archive": "Official CRAN archive package iLaplace_1.1.0.tar.gz, 10,492 bytes, HTTP 200. Paper identifies iLaplace as its R implementation. No paper code was run."
+  },
+  "field": "statistics (numerical integration and Bayesian computation)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the target is the paper's improved-Laplace approximation of the normalizing constant for one fully parameterized 10-dimensional skew-t density (a=4, c=1, nu=3); no random input is used.",
+    "location": "Section 3.2, official arXiv v2 HTML: for the 10-variate t/skew-t density with a=4, c=1 and nu=3, the paper reports improved Laplace normalizing constant 0.9981 (contrasted with standard Laplace 0.013 and modified Laplace 0.02).",
+    "metric": "Improved Laplace numerical approximation to the normalizing constant of the specified 10-dimensional skew-t density.",
+    "paper_value": 0.9981,
+    "values": [
+      {
+        "name": "Improved Laplace normalizing constant, d=10, a=4, c=1, nu=3",
+        "paper": 0.9981,
+        "tol_abs": 5e-05
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-05,
+      "basis": "The article prints four decimal places; half a unit in the last printed decimal allows only reporting-rounding variation. The exact density normalizes to one, but the registered target is the method's reported numerical approximation, not the known integral itself."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes on one CPU for a single 10-dimensional example.",
+    "data_size": "No external data; the density formula and parameters are given in Section 3.2.",
+    "data_licence": "No external dataset; the mathematical example is specified in the published article."
+  },
+  "why": "The paper specifies a fixed nontrivial multidimensional integration example and a numerical output from the proposed algorithm, while the registered target is the algorithm's approximation rather than the analytically known normalization constant.",
+  "registered": "2026-12-03T22:15:53Z"
+}

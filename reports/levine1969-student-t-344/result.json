@@ -95,6 +95,17 @@
       "why": "agrees with the record",
       "log": "reports/levine1969-student-t-344/evidence/replay-2026-11-26T211752Z.log",
       "seconds": 82
+    },
+    {
+      "utc": "2026-12-03T21:37:29Z",
+      "kind": "clean",
+      "values": {
+        "TTEST, DF=1, X=0.3250, two-tailed CDF transform (computed column)": 0.7999537587165833
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/levine1969-student-t-344/evidence/replay-2026-12-03T213729Z.log",
+      "seconds": 59
     }
   ]
 }

@@ -34,7 +34,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
-| stat-co-2010-2015 | 1872 | 80 | 80 | 100% | 2 | 0 | 78 |
+| stat-co-2010-2015 | 1872 | 120 | 80 | 67% | 2 | 0 | 78 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
 | why a candidate was not attempted | candidates |

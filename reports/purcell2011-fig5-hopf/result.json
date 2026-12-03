@@ -68,6 +68,17 @@
       "why": "agrees with the record",
       "log": "reports/purcell2011-fig5-hopf/evidence/replay-2026-11-26T141326Z.log",
       "seconds": 77
+    },
+    {
+      "utc": "2026-12-03T15:19:27Z",
+      "kind": "clean",
+      "values": {
+        "Hopf input I (nM)": 7.1875
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/purcell2011-fig5-hopf/evidence/replay-2026-12-03T151927Z.log",
+      "seconds": 55
     }
   ],
   "stack_class": "MATLAB/Octave",

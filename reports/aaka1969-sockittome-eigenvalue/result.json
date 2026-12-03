@@ -1,0 +1,54 @@
+{
+  "paper": {
+    "short": "aaka1969-sockittome-eigenvalue",
+    "title": "Relativistic and non-relativistic configuration interaction calculations for atoms having a closed core and two valence spin-orbitals",
+    "year": 1969,
+    "doi": null
+  },
+  "field": "physics (atomic structure)",
+  "field_class": "physics",
+  "stack": "Fortran (authors' CPC program SOCKITTOME; not recovered)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Printed p. 134, TEST RUN OUTPUT: first listed eigenvalue of the paper's 7x7 matrix is -0.4543725066494; absolute tolerance 5e-10 fixed in the queue before the rerun.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "largest_eigenvalue",
+        "paper": -0.4543725066494,
+        "tol_abs": 5e-10,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The CPC archive fetch failed before any rewrite. I transcribed the printed symmetric matrix from p. 134 and ran a pure-Python Jacobi eigensolver in the sandbox. The attempt printed VALUE largest_eigenvalue -0.333864044703362, which differs from the registered paper value by about 0.1205. This is not a valid numerical comparison: the scan and OCR do not resolve all transcription digits consistently, so the implemented matrix is not established as the paper's matrix. No matrix entry was selected or changed to fit the published eigenvalue.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The registered CPC archive endpoint could not be resolved (`curl: (6) Could not resolve host: cpc.cs.qub.ac.uk`).",
+    "log": "reports/aaka1969-sockittome-eigenvalue/evidence/original-fetch.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "fail",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/aaka1969-sockittome-eigenvalue/recipe.sh",
+  "queue_commit": "7a5377e7129d301988ef03e1026afa3d3cef39fc",
+  "evidence": [
+    "reports/aaka1969-sockittome-eigenvalue/evidence/original-fetch.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/paper.pdf",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/page134.png",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/matrix-zoom.png",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass1.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/recipe-run.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/python-version.log"
+  ],
+  "replayed": []
+}

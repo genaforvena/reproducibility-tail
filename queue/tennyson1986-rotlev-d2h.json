@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "TRIATOM, SELECT AND ROTLEV – for the calculation of the ro-vibrational levels of triatomic molecules",
+    "authors": ["Jonathan Tennyson"],
+    "year": 1986,
+    "venue": "Computer Physics Communications 42 (1986), 257–270",
+    "doi": "10.1016/0010-4655(86)90042-1",
+    "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/sites/mathematical_physical_sciences/files/48.pdf"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/33ym7xhy9v/1",
+    "commit": "CPC Program Library AALQ_v1_0; Mendeley Data version 1, DOI 10.17632/33ym7xhy9v.1",
+    "archive": "CPC archive record identifies the 3,424-line Fortran 77 ROTLEV program; the current Mendeley record lists no files and its Download All button is disabled.",
+    "note": "The article's test run invokes SELECT, TRIATOM and ROTLEV. The claimed lowest ROTLEV eigenvalue uses the preceding TRIATOM calculation as input. The original source archive was not available from the current Mendeley record when registered; rerun should attempt source recovery first and may reimplement from the full article if needed."
+  },
+  "field": "physics (molecular spectroscopy)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "location": "Test run output, pp. 269–270, section ‘ROTATIONAL PART OF ROT-VIB CALCULATION’; title ‘D2H+ : E PARITY’, lowest of six eigenvalues, printed as -0.714277079814E+05 wavenumbers.",
+    "metric": "Lowest rotational eigenvalue for the D2H+ E-parity test calculation, in cm^-1.",
+    "paper_value": -71427.7079814,
+    "values": [
+      {
+        "name": "D2H+ E-parity lowest ROTLEV eigenvalue (cm^-1)",
+        "paper": -71427.7079814,
+        "tol_abs": 1e-6
+      }
+    ],
+    "determinism": "deterministic: the potential, molecule, parity, basis selection and test inputs are fixed in the paper; no random component is used.",
+    "tolerance": {
+      "abs": 1e-6,
+      "basis": "The paper prints the eigenvalue to 1e-7 cm^-1. A 1e-6 cm^-1 absolute tolerance allows up to ten units of the final printed digit for floating-point/eigensolver variation while remaining far below a spectroscopic-scale difference. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 minutes for the paper's small D2H+ test case (113-dimensional vibrational and 80-dimensional rotational secular problems); source recovery or a bounded reimplementation may be needed.",
+    "data_size": "No separate dataset is needed; test case and output are in the 14-page paper. The current Mendeley CPC record lists no source files.",
+    "data_licence": "CPC licence shown on the Mendeley record; the article is publisher-hosted. No external data."
+  },
+  "why": "The full paper reports a fixed eigenvalue that ROTLEV must compute by diagonalizing the test problem, and documents the method and test setup well enough to attempt a rerun or reimplementation.",
+  "registered": "2026-12-03T02:20:20Z"
+}

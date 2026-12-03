@@ -1,0 +1,110 @@
+{
+  "paper": {
+    "short": "froese-fischer1987-hf86-o3p",
+    "title": "General Hartree-Fock program",
+    "year": 1987,
+    "doi": "10.1016/0010-4655(87)90053-1",
+    "venue": "Computer Physics Communications 43 (1987), 355-365"
+  },
+  "field": "physics (atomic structure)",
+  "stack": "Fortran 77 (C. Froese Fischer HF86 / AATK_v1_0)",
+  "field_class": "physics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The non-relativistic Hartree-Fock total energy for neutral oxygen 3P, Z=8, configuration 1s(2) 2s(2) 2p(4), matches the paper's test run.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "O 3P non-relativistic total energy (hartree)",
+        "paper": -74.80939845,
+        "tol_abs": 1e-07,
+        "ours": -74.80939845
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The CPC archive's compressed source listing fails compilation as shipped: it begins with two un-commented title lines and continues after the Fortran END into VAX commands and embedded test transcripts (evidence/original-attempt-compile.log). The source is recovered by copying the contiguous Fortran range, listing lines 3-4148, unchanged; tools/verify_sources.py records the extraction proof. The first extracted interactions computed the claimed energy but exposed a transcription error at an optional menu prompt; the exact Table 2 input spacing was corrected and both clean runs completed. Both HF.LOG files report -74.80939845 hartree.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' archive is a source listing rather than directly compilable source: the two title lines at its start and VAX commands/test transcript after the Fortran END are parsed as Fortran by gfortran. The compile log is preserved.",
+    "log": "reports/froese-fischer1987-hf86-o3p/evidence/original-attempt-compile.log"
+  },
+  "queue_commit": "296afaef4482c1da7c86d96e31f5f3efb53ea191",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/froese-fischer1987-hf86-o3p/recipe.sh",
+  "evidence": [
+    "reports/froese-fischer1987-hf86-o3p/evidence/original-attempt-compile.log",
+    "reports/froese-fischer1987-hf86-o3p/evidence/fetch-and-toolchain.log",
+    "reports/froese-fischer1987-hf86-o3p/evidence/compiler-lock.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/paper-session-input.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/input-source.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/decompressed-source-listing.f",
+    "reports/froese-fischer1987-hf86-o3p/evidence/extracted-source.f",
+    "reports/froese-fischer1987-hf86-o3p/evidence/source-range.f",
+    "reports/froese-fischer1987-hf86-o3p/evidence/pass1-HF.LOG",
+    "reports/froese-fischer1987-hf86-o3p/evidence/pass2-HF.LOG",
+    "reports/froese-fischer1987-hf86-o3p/evidence/pass1-stdout.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/pass2-stdout.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/pass1-stderr.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/pass2-stderr.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/build.log",
+    "reports/froese-fischer1987-hf86-o3p/evidence/sha256sums.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/manifest.pre",
+    "reports/froese-fischer1987-hf86-o3p/evidence/manifest.mid",
+    "reports/froese-fischer1987-hf86-o3p/evidence/manifest.post",
+    "reports/froese-fischer1987-hf86-o3p/evidence/initial-misinput-HF.LOG",
+    "reports/froese-fischer1987-hf86-o3p/evidence/initial-misinput-stderr.log",
+    "reports/froese-fischer1987-hf86-o3p/evidence/one-space-menu-failure-HF.LOG",
+    "reports/froese-fischer1987-hf86-o3p/evidence/one-space-menu-failure-stderr.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/values.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/build-command.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/record.log",
+    "reports/froese-fischer1987-hf86-o3p/evidence/initial-misinput-stdout.log",
+    "reports/froese-fischer1987-hf86-o3p/evidence/one-space-menu-failure-input.txt",
+    "reports/froese-fischer1987-hf86-o3p/evidence/one-space-menu-failure-stdout.txt"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "extraction",
+    "archive_sha256": "21e6c9144e1213a10ff7cc7e23f662cc9f80b08ed2ab444db29eb99281ab901a",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "hf86.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "MAMBA_ROOT_PREFIX=/work/mamba /work/bin/micromamba run -p /work/fortran x86_64-conda-linux-gnu-gfortran -std=legacy -ffixed-line-length-72 -o hf86 hf86.f"
+    ],
+    "manifests": {
+      "pre": "reports/froese-fischer1987-hf86-o3p/evidence/manifest.pre",
+      "mid": "reports/froese-fischer1987-hf86-o3p/evidence/manifest.mid",
+      "post": "reports/froese-fischer1987-hf86-o3p/evidence/manifest.post"
+    },
+    "extraction": {
+      "file_sha256": "f275e228f47b8da29f567c5b72a9d213dbb9b017787471303885a8da3e3924a9",
+      "file": "aatk.f",
+      "start": 3,
+      "end": 4148,
+      "extracted": "hf86.f",
+      "range_sha256": "54ce0320358d9a5e880f81411176ce4ad4962f646ee6c9379bde2fea0f197647"
+    }
+  }
+}

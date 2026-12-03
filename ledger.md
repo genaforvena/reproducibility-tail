@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-189 papers attempted.
+190 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 42 |
-| B | authors' code with build fixes | 102 |
+| B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 6 |
 | - | blocked or not yet run | 36 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 23, statistics 6
-By stack: C/C++ 27, Fortran 140, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
-By decade: 0 1, 1960 7, 1970 22, 1980 16, 1990 58, 2000 53, 2010 32
+By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 24, statistics 6
+By stack: C/C++ 27, Fortran 141, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
+By decade: 0 1, 1960 7, 1970 22, 1980 17, 1990 58, 2000 53, 2010 32
 
 Data as of 2026-12-03T03:15:05Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-03T03:15:05Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-189 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+190 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **973 candidates considered from 4 of 4 frames: 184 attempted (19%), 185 unreachable, 604 rejected.**
 
@@ -259,7 +259,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the catalogue identifier AARR. No paper identity, method description or code archive was recovered from the summary index and targeted archive searches; without a method description, there is no basis to rebuild the computation or locate a claim. No paper code was run. | wayback, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the catalogue identifier ADYU. No paper identity, method description or code archive was recovered from the summary index and targeted archive searches; without a method description, there is no basis to rebuild the computation or locate a claim. No paper code was run. | wayback, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 124 (did not run), not-possible 4 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 125 (did not run), not-possible 4 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
 
 ## Results
 
@@ -375,6 +375,7 @@ Authors' original artifact, among all attempted papers: failed 124 (did not run)
 | [festa2001-grasp-feedback-set-815](reports/festa2001-grasp-feedback-set-815/result.md) | other · 2001 · Fortran | The authors' shipped Fortran/Sp/Drivers/res1.1, produced by driver1.f on data1 with dflset defaults (seedd=270001, alpha=-1, maxitr=10, prttyp=1, look4=0), prints 'size of feedback arc cutset: 3'. The registered claim is that integer cardinality, with abs tol 0 fixed by the scout at 2026-11-30T14:59:30Z. Deterministic: the Schrage integer generator is seeded and has no clock input. (GFAS best cutset size (shipped res1.1, driver1.f on data1)) [shipped reference output] | 3 ± 0 | 3 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [fraysse2008-fgmres-881](reports/fraysse2008-fgmres-881/result.md) | numerics · 2008 · Fortran | The number of outer FGMRES iterations reported by the bundled deterministic double-precision test driver. (Double-precision driver outer iterations) [shipped reference output] | 11 ± 0.5 | 11 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-01 ok |
 | [fritsch1973-lambertw-443](reports/fritsch1973-lambertw-443/result.md) | numerics · 1973 · Fortran | TEST01 of the shipped driver: WEW_A(x = 1.0), the Computed column, is 0.56714326 (printed to 8 decimals in the shipped res). Registered by scout from the artifact's own reference output, not a paper table. Tolerance 1e-7 absolute, fixed before any run. (W_WEW_A_AT_1) [shipped reference output] | 0.567143 ± 1e-07 | 0.567143 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [froese-fischer1987-hf86-o3p](reports/froese-fischer1987-hf86-o3p/result.md) | physics · 1987 · Fortran | The non-relativistic Hartree-Fock total energy for neutral oxygen 3P, Z=8, configuration 1s(2) 2s(2) 2p(4), matches the paper's test run. (O 3P non-relativistic total energy (hartree)) | -74.8094 ± 1e-07 | -74.8094 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [fullerton1972-gamma-435](reports/fullerton1972-gamma-435/result.md) | numerics · 1972 · Fortran | Shipped driver table, row A = 11.0000, X = 16.0000, column 'Computed / Gamma(A)' = 0.92250806, absolute tolerance 1e-6, registered by scout from the artifact's own reference output (Fortran/Sp/Drivers/res). The claim is the code's computed value, not the exact value 0.92260396. (computed_A11_X16) [shipped reference output] | 0.922508 ± 1e-06 | 0.922508 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fullerton1986-aadu-fd](reports/fullerton1986-aadu-fd/result.md) | physics · 1986 · Fortran | Published test-run output, first output page labeled FD, p. 183: XNU=0.5 and ALPHA=100 prints 0.66674892047782E+03. Registered before the run; absolute tolerance 1e-9. (FD(0.5, 100) test-run output) | 666.749 ± 1e-09 | 666.749 | -2.00089e-11 | 2% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [gao2005-mixedvol-846](reports/gao2005-mixedvol-846/result.md) | numerics · 2005 · C/C++ | The manual's worked three-polynomial system (Doc/userman.tex, 'Call Sequence and Output'), typed into a file MyPolynomials outside the archive and run as 'mixedvol -p MyPolynomials', prints a mixed volume of 119. Integer, tolerance 0, fixed in the queue entry before any run; the paper was not read, so the claim rests on the shipped manual's stated number. (mixed volume of the manual's 3-polynomial system (manual: 119)) [shipped reference output] | 119 ± 0 | 119 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

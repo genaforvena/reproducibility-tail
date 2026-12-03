@@ -1,0 +1,219 @@
+
+
+
+
+
+
+
+                      =============================
+                       H A R T R E E - F O C K . 86
+                      =============================
+
+
+               THE DIMENSIONS FOR THE CURRENT VERSION ARE:
+                          NWF= 20        NO=220
+
+
+
+ START OF CASE
+ =============
+
+
+ Enter ATOM,TERM,Z
+ Examples: O,3P,8. or Oxygen,AV,8.
+
+  List the CLOSED shells in the fields indicated (blank line if none)
+  ... ... ... ... ... ... ... ... etc.
+
+ Enter electrons outside CLOSED shells (blank line if none)
+ Example: 2s(1)2p(3)
+
+ There are   3 orbitals as follows:
+   1s  2s  2p
+
+ Orbitals to be varied: ALL/NONE/=i (last i)/comma delimited list/H
+
+ Default electron parameters ? (Y/N/H) 
+
+ Default values for remaining parameters? (Y/N/H) 
+
+
+
+          WEAK ORTHOGONALIZATION DURING THE SCF CYCLE=   T
+          SCF CONVERGENCE TOLERANCE (FUNCTIONS)      = 1.00D-08
+          NUMBER OF POINTS IN THE MAXIMUM RANGE      = 220
+
+
+          ITERATION NUMBER  1
+          ----------------
+
+          SCF CONVERGENCE CRITERIA (SCFTOL*SQRT(Z*NWF)) =   4.9D-08
+
+
+                     EL         ED             AZ           NORM       DPM
+                     1s     46.0435196     43.5733556   0.9379554    1.63D-01
+                     2s      4.0525312     11.3236894   1.0590813    3.57D-01
+                     2p      2.2781257     17.0286774   0.7908316    5.83D-01
+                     2p      0.5379463     11.3024487   9.6349310    3.81D-01
+                     2p      1.5000736     13.5459804   1.6216043    1.76D-01
+
+
+      < 1s| 2s>= 1.4D-02
+
+      LEAST SELF-CONSISTENT FUNCTION IS  2s :WEIGHTED MAXIMUM CHANGE =  5.05D-01
+
+
+          ITERATION NUMBER  2
+          ----------------
+
+          SCF CONVERGENCE CRITERIA (SCFTOL*SQRT(Z*NWF)) =   9.8D-08
+
+
+                     EL         ED             AZ           NORM       DPM
+                     1s     41.2725155     43.1398593   1.0201570    1.62D-02
+                     2s      2.5318731      9.9077768   1.1201016    1.07D-01
+                     2p      1.3928113     14.5691471   1.0128710    6.42D-02
+                     2s      2.4849893      9.7685569   1.0043315    6.38D-03
+                     2p      1.2649134     14.6117438   1.0013086    8.72D-03
+
+
+      < 1s| 2s>=-2.4D-04
+
+      LEAST SELF-CONSISTENT FUNCTION IS  1s :WEIGHTED MAXIMUM CHANGE =  2.29D-02
+
+
+          ITERATION NUMBER  3
+          ----------------
+
+          SCF CONVERGENCE CRITERIA (SCFTOL*SQRT(Z*NWF)) =   2.0D-07
+
+
+                     EL         ED             AZ           NORM       DPM
+                     1s     41.3415035     43.1558699   0.9998800    4.91D-04
+                     2s      2.4906623      9.7931425   0.9995464    7.03D-04
+                     2p      1.2649904     14.6353888   0.9997630    2.26D-03
+                     2p      1.2637762     14.6379892   1.0000058    3.51D-04
+                     2s      2.4886866      9.7899989   1.0000882    1.58D-04
+
+
+      < 1s| 2s>=-9.9D-06
+
+      LEAST SELF-CONSISTENT FUNCTION IS  2p :WEIGHTED MAXIMUM CHANGE =  7.01D-04
+
+
+          ITERATION NUMBER  4
+          ----------------
+
+          SCF CONVERGENCE CRITERIA (SCFTOL*SQRT(Z*NWF)) =   3.9D-07
+
+
+                     EL         ED             AZ           NORM       DPM
+                     1s     41.3373611     43.1551573   0.9999982    2.37D-05
+                     2s      2.4887265      9.7905851   0.9999954    1.52D-05
+                     2p      1.2638884     14.6399062   0.9999793    1.47D-04
+                     2p      1.2638181     14.6402784   0.9999979    3.90D-05
+                     2p      1.2638144     14.6405072   0.9999987    1.82D-05
+
+
+      < 1s| 2s>= 1.3D-06
+
+      LEAST SELF-CONSISTENT FUNCTION IS  2p :WEIGHTED MAXIMUM CHANGE =  3.65D-05
+
+
+          ITERATION NUMBER  5
+          ----------------
+
+          SCF CONVERGENCE CRITERIA (SCFTOL*SQRT(Z*NWF)) =   7.8D-07
+
+
+                     EL         ED             AZ           NORM       DPM
+                     1s     41.3373116     43.1551785   1.0000000    6.99D-07
+                     2s      2.4886315      9.7904928   1.0000014    4.35D-06
+                     2p      1.2638161     14.6406220   0.9999989    6.71D-06
+                     2p      1.2638124     14.6406411   1.0000000    1.57D-06
+                     2s      2.4886294      9.7904942   1.0000000    1.91D-07
+
+
+      < 1s| 2s>= 3.4D-08
+
+      LEAST SELF-CONSISTENT FUNCTION IS  2p :WEIGHTED MAXIMUM CHANGE =  3.13D-06
+
+
+          ITERATION NUMBER  6
+          ----------------
+
+          SCF CONVERGENCE CRITERIA (SCFTOL*SQRT(Z*NWF)) =   1.6D-06
+
+
+                     EL         ED             AZ           NORM       DPM
+                     1s     41.3373143     43.1551771   1.0000000    4.89D-08
+                     2s      2.4886295      9.7904939   1.0000000    5.32D-08
+                     2p      1.2638126     14.6406530   0.9999999    7.21D-07
+
+
+      < 1s| 2s>= 8.3D-09
+
+      LEAST SELF-CONSISTENT FUNCTION IS  2p :WEIGHTED MAXIMUM CHANGE =  1.44D-06
+
+
+          ITERATION NUMBER  7
+          ----------------
+
+          SCF CONVERGENCE CRITERIA (SCFTOL*SQRT(Z*NWF)) =   3.1D-06
+
+
+                     EL         ED             AZ           NORM       DPM
+                     1s     41.3373140     43.1551771   1.0000000    6.56D-10
+                     2s      2.4886293      9.7904937   1.0000000    1.20D-08
+                     2p      1.2638124     14.6406577   1.0000000    2.37D-07
+
+
+      < 1s| 2s>= 4.8D-09
+
+
+     TOTAL ENERGY (a.u.)
+     ----- ------
+           Non-Relativistic      -74.80939845    Potential     74.80939821
+           Relativistic Shift      0.00339591    Kinetic     -149.61879666
+           Relativistic          -74.80600254    Ratio        -2.000000003
+
+ Additional parameters ? (Y/N/H) 
+
+
+      These various functions are available:
+
+          1 - EXPECTATION VALUES OF R**K
+          2 - SLATER OR MAGNETIC INTEGRALS
+          3 - ELECTRON DENSITY AT THE NUCLEUS
+          4 - SPIN-ORBIT PARAMETER
+          5 - TRANSITION INTEGRALS
+          6 - EXIT TO MAIN PROGRAM
+
+     Input number corresponding to your selection:
+
+     INPUT IDENTIFYING LABEL FOR ELECTRON: Example
+   2p                FORMAT(1X,A3) 
+
+               SPIN-ORBIT PARAMETER FOR  2p =  6.7673298D-04 a.u.
+                                                     148.525 cm-1
+
+
+
+      These various functions are available:
+
+          1 - EXPECTATION VALUES OF R**K
+          2 - SLATER OR MAGNETIC INTEGRALS
+          3 - ELECTRON DENSITY AT THE NUCLEUS
+          4 - SPIN-ORBIT PARAMETER
+          5 - TRANSITION INTEGRALS
+          6 - EXIT TO MAIN PROGRAM
+
+     Input number corresponding to your selection:
+
+ Do you wish to continue along the sequence ? 
+
+
+ END OF CASE
+ ===========
+
+

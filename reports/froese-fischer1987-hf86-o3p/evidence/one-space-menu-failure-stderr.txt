@@ -1,0 +1,17 @@
+At line 2286 of file hf86.f (unit = 5, file = 'stdin')
+Fortran runtime error: Bad value during integer read
+
+Error termination. Backtrace:
+#0  0x7cc8c1af0c79 in formatted_transfer_scalar_read
+	at ../../../libgfortran/io/transfer.c:1857
+#1  0x7cc8c1af1e54 in formatted_transfer
+	at ../../../libgfortran/io/transfer.c:2616
+#2  0x640d1ea23e14 in ???
+#3  0x640d1ea3b7b9 in ???
+#4  0x640d1ea3bc1b in ???
+#5  0x7cc8c142a1c9 in __libc_start_call_main
+	at ../sysdeps/nptl/libc_start_call_main.h:58
+#6  0x7cc8c142a28a in __libc_start_main_impl
+	at ../csu/libc-start.c:360
+#7  0x640d1ea22234 in ???
+#8  0xffffffffffffffff in ???

@@ -1,0 +1,1 @@
+Paper input source: Table 2, case 1 (pp. 358-359); label record uses two leading spaces as FORMAT(1X,A3) requires.

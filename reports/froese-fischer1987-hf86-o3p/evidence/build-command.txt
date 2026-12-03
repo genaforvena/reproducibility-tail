@@ -1,0 +1,1 @@
+MAMBA_ROOT_PREFIX=/work/mamba /work/bin/micromamba run -p /work/fortran x86_64-conda-linux-gnu-gfortran -std=legacy -ffixed-line-length-72 -o hf86 hf86.f

@@ -1,0 +1,3 @@
+PASS1 -74.80939845
+PASS2 -74.80939845
+VALUE O 3P non-relativistic total energy (hartree) -74.80939845

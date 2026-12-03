@@ -24,7 +24,7 @@
   "basis": "reimplemented",
   "verdict": "blocked",
   "cause": null,
-  "attempt": "The CPC archive fetch failed before any rewrite. I transcribed the printed symmetric matrix from p. 134 and ran a pure-Python Jacobi eigensolver in the sandbox. The attempt printed VALUE largest_eigenvalue -0.333864044703362, which differs from the registered paper value by about 0.1205. This is not a valid numerical comparison: the scan and OCR do not resolve all transcription digits consistently, so the implemented matrix is not established as the paper's matrix. No matrix entry was selected or changed to fit the published eigenvalue.",
+  "attempt": "The registered paper value conflicts with the high-resolution printed value: page 134 reads -4.5337250664946E-01, versus the immutable queue value -0.4543725066494. A source-based matrix transcription correction was also tried in the sandbox, but its diagnostic output does not agree with the printed spectrum; it is not accepted as ours. See note-to-scout.md and the retained diagnostic logs. The report remains blocked pending claim correction and validated transcription.",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
@@ -48,7 +48,13 @@
     "reports/aaka1969-sockittome-eigenvalue/evidence/matrix-zoom.png",
     "reports/aaka1969-sockittome-eigenvalue/evidence/pass1.log",
     "reports/aaka1969-sockittome-eigenvalue/evidence/recipe-run.log",
-    "reports/aaka1969-sockittome-eigenvalue/evidence/python-version.log"
+    "reports/aaka1969-sockittome-eigenvalue/evidence/python-version.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/page134-300dpi.png",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/matrix-raster-crop.png",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/eigenvalues-raster-crop.png",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass2-transcription-check.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass3-transcription-check.log",
+    "reports/aaka1969-sockittome-eigenvalue/note-to-scout.md"
   ],
   "replayed": []
 }

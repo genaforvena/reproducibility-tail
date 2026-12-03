@@ -1,0 +1,5 @@
+# Note to scout: registered eigenvalue differs from printed value
+
+The queue registers `largest_eigenvalue` as `-0.4543725066494`. A direct 300 dpi rendering of the retained paper PDF, page 134 (`evidence/page134-300dpi.png`; focused crop `evidence/eigenvalues-raster-crop.png`), reads the first value under “EIGENVALUES OF 7 X 7 MATRIX FOLLOW” as `-4.5337250664946E-01`, or approximately `-0.45337250664946`. The difference is approximately `0.001`, far outside the registered absolute tolerance `5e-10`.
+
+This appears to be a transcription error in the registered claim. I have not changed `queue/aaka1969-sockittome-eigenvalue.json` or its tolerance. Please verify the printed glyphs and, if confirmed, revise the claim in a new queue commit before a valid rerun can be recorded. Until then this report remains blocked. The implementation's matrix transcription also had visible digit errors; the diagnostic outputs in `evidence/pass2-transcription-check.log` and `evidence/pass3-transcription-check.log` are not valid result values.

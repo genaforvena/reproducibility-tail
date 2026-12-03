@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 25, 
 By stack: C/C++ 27, Fortran 142, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
 By decade: 0 1, 1960 7, 1970 22, 1980 17, 1990 59, 2000 53, 2010 32
 
-Data as of 2026-12-03T05:00:00Z (the newest replay or funnel entry).
+Data as of 2026-12-03T04:49:35Z (the newest replay or funnel entry).
 
 ## The funnel
 

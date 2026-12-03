@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "short": "teodorescu2013-eu-co2-regression-969",
+    "title": "Contributors of carbon dioxide in the atmosphere in Europe",
+    "year": 2013,
+    "doi": "10.48550/arXiv.1312.7867"
+  },
+  "field": "statistics (environmental CO2 regression)",
+  "stack": "No author program identified in the arXiv v1 source archive",
+  "field_class": "statistics",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 2, Table 1: R-squared for the paper's fitted quadratic model of transformed annual atmospheric CO2 against selected EU fuel predictors and second-order terms. The paper reports 0.9979; the registered rounding tolerance is 0.00005.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Quadratic model R-squared",
+        "paper": 0.9979,
+        "tol_abs": 5e-05,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "Blocked before implementation: the paper does not identify the historical CDIAC release or source files, fully define the initial predictor set, or give the SAS stepwise settings. A newer dataset or guessed specification would change the registered experiment.",
+  "queue_commit": "45e1e3cc9428f22409a0b4904b654c9ae6e6a393",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "Fetched the authors' arXiv v1 source archive in the sandbox. Its four members are the TeX paper and three figures; no executable program or data file is included.",
+    "log": "reports/teodorescu2013-eu-co2-regression-969/evidence/source-observations.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/teodorescu2013-eu-co2-regression-969/recipe.sh",
+  "evidence": [
+    "reports/teodorescu2013-eu-co2-regression-969/evidence/source-observations.txt",
+    "reports/teodorescu2013-eu-co2-regression-969/evidence/recipe-run.log"
+  ],
+  "replayed": []
+}

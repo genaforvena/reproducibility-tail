@@ -1,0 +1,10 @@
+# Teodorescu EU CO2 regression — blocked
+
+The registered claim is the paper’s reported quadratic-model R-squared, 0.9979, with absolute tolerance 0.00005. The arXiv v1 source reports that value and gives a rounded fitted equation, but it does not identify the exact CDIAC release or source files, fully define the predictor set, or state the SAS stepwise options used to select the model. The paper points to a Box-Cox parameter in earlier studies, though its displayed equation gives the exponent -2.376.
+
+The authors’ source archive was fetched and inspected first. It contains one TeX paper and three figures, with no executable program or data. No author-code attempt was possible. I did not fit a replacement model: using a later CDIAC series or guessing the predictor/model-selection details would change the registered experiment. Verdict: **blocked** (`unstated-parameter` in the sense of the unresolved data vintage and model inputs); no value was produced. Basis: `reimplemented` was planned but stopped before implementation because its required inputs cannot be recovered from this paper.
+
+Exact source-fetch command: `tools/sandbox.sh --fetch teodorescu2013-eu-co2-regression-969 -- python3 -c 'import urllib.request; u="https://export.arxiv.org/e-print/1312.7867v1"; d=urllib.request.urlopen(u,timeout=30).read(); open("/work/paper-source","wb").write(d); print(len(d),d[:16])'`.
+The archive was 5,292,654 bytes with SHA-256 `af57a5e5652ea5f43518ef029fe592a40d64e0791689042fdcb01f567c26fc4e`. It was fetched in the sandbox `--fetch` phase. Detailed source excerpts and public-source observations are in `evidence/source-observations.txt`; the temporary archive is in `/mnt/mishe-scratch/reproducibility-tail/teodorescu2013-eu-co2-regression-969/` until report commit and cleanup.
+
+`recipe.sh` repeats the bounded source-archive check and prints the blocking reason; it cannot emit a `VALUE` because no numerical run was possible. Queue registration used: `45e1e3cc9428f22409a0b4904b654c9ae6e6a393`.

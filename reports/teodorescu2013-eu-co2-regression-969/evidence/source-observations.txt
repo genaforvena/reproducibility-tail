@@ -1,0 +1,15 @@
+Paper source: arXiv e-print 1312.7867v1 fetched 2026-12-03 via the sandbox command recorded in recipe.sh.
+Archive SHA-256: af57a5e5652ea5f43518ef029fe592a40d64e0791689042fdcb01f567c26fc4e
+Archive members: BioComponents_Carbon.jpg; DiagnosticsPanel.png; Euco2_part1.tex; co2map.jpg. No author program or data file is present.
+
+Relevant source excerpts from Euco2_part1.tex (line numbers in archive source):
+- L59: yearly Mauna Loa observations 1959–2008, with 1964 ignored; EU country emissions from CDIAC for the same period. No CDIAC release, file, hash or retrieval date is specified.
+- L135: Box-Cox parameter “is the same as the one used in the two previous studies”; the parameter is not stated here. The equation later uses exponent -2.376.
+- L152: seven attributable variables, a model with six relevant variables and 21 second-order interactions, then SAS stepwise forward selection; the text does not state the full SAS options or unambiguously define the seven initial predictors.
+- L157-L161 and L181: gives a rounded final equation and reports R-squared = 0.9979.
+
+Public source checks (read 2026-12-03):
+- https://rieee.appstate.edu/projects-programs/cdiac/ says CDIAC annual inventories ran 1984–2017, describes the restored CDIAC-FF data as living, and says UN energy data are updated annually. It links historic ORNL releases, but this paper does not identify which release it used.
+- https://www.gml.noaa.gov/ccgg/trends/data.html provides current Mauna Loa annual means and says revisions may occur after quality-control checks. The paper does not identify its source file or data vintage.
+
+Disposition: no numerical reimplementation was attempted. Choosing a current CDIAC release would introduce an unregistered data vintage; the paper does not specify enough to recover its predictor matrix and full stepwise procedure. The missing data vintage and model inputs are not guessed.

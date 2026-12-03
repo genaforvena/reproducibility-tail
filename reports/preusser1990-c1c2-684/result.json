@@ -65,6 +65,17 @@
       "why": "agrees with the record",
       "log": "reports/preusser1990-c1c2-684/evidence/replay-2026-11-26T233511Z.log",
       "seconds": 53
+    },
+    {
+      "utc": "2026-12-03T23:42:51Z",
+      "kind": "clean",
+      "values": {
+        "Z(44,3) of DFC1C2 (default REAL build)": 3.035507202148
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/preusser1990-c1c2-684/evidence/replay-2026-12-03T234251Z.log",
+      "seconds": 62
     }
   ]
 }

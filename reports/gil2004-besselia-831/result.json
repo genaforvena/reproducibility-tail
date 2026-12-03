@@ -67,6 +67,17 @@
       "why": "agrees with the record",
       "log": "reports/gil2004-besselia-831/evidence/replay-2026-11-26T201229Z.log",
       "seconds": 57
+    },
+    {
+      "utc": "2026-12-03T20:17:21Z",
+      "kind": "clean",
+      "values": {
+        "WKTEST Wronskian maximum, IFAC=2 (shipped Res)": 6.815659148173836e-13
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gil2004-besselia-831/evidence/replay-2026-12-03T201721Z.log",
+      "seconds": 77
     }
   ],
   "stack_class": "Fortran",

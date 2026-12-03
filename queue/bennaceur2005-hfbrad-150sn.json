@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "Coordinate-space solution of the Skyrme–Hartree–Fock–Bogolyubov equations within spherical symmetry. The program HFBRAD (v1.00)",
+    "authors": ["K. Bennaceur", "J. Dobaczewski"],
+    "year": 2005,
+    "venue": "Computer Physics Communications 168 (2005), 96–122",
+    "doi": "10.1016/j.cpc.2005.02.002",
+    "url": "https://arxiv.org/abs/nucl-th/0501002"
+  },
+  "code": {
+    "url": "https://data.mendeley.com/datasets/4vzsg8tbr6/1",
+    "commit": "CPC Program Library ADVM_v1_0; Mendeley Data version 1, DOI 10.17632/4vzsg8tbr6.1",
+    "archive": "advm_v1_0.tar.gz, 40,308 bytes, SHA-256 df8f616aabe94a50b8bb87c4b6c3e05c796862ac713fd5f7252252f91b993626; contains hfbrad.f90, hfb.input and hfb.output.",
+    "note": "The bundled input is the 150Sn case (N=100, Z=50; SLy4, mixed pairing, 30 fm box, 0.2 fm mesh, Dirichlet boundary condition). The bundled output ends at Etot = -1131.863146 MeV, matching Table 5 after rounding. The archive was inspected but not run."
+  },
+  "field": "physics (nuclear structure)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 8.1, Table 5 (printed p. 114): 150Sn, force SLy4ρ+δρ, Dirichlet boundary condition; total binding energy E = -1131.863 MeV.",
+    "metric": "Total binding energy E of 150Sn (N=100, Z=50) in MeV, with SLy4ρ+δρ pairing and Dirichlet boundary condition in a 30 fm box at 0.2 fm mesh spacing.",
+    "paper_value": -1131.863,
+    "values": [
+      {
+        "name": "150Sn Dirichlet total binding energy (MeV)",
+        "paper": -1131.863,
+        "tol_abs": 0.0005
+      }
+    ],
+    "determinism": "deterministic: the nucleus, force, pairing prescription, mesh, box and boundary condition are fixed; the solver uses no random input.",
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "Table 5 prints energy to 0.001 MeV; half of the final printed unit is the rounding allowance. The bundled original output is -1131.863146 MeV for the same case, confirming compatibility with the registered paper value. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 CPU minutes for the included 150Sn case; the paper reports about 0.4 seconds per HFB iteration for a medium-mass nucleus and the sample converges in 90 iterations.",
+    "data_size": "40.3 KB archive; no external dataset is required. The sample input and expected output are included.",
+    "data_licence": "CPC licence shown on the Mendeley record; no external data."
+  },
+  "why": "HFBRAD is public Fortran code with a complete bundled 150Sn example, and the paper reports the same deterministic total binding energy in Table 5.",
+  "registered": "2026-12-03T02:25:29Z"
+}

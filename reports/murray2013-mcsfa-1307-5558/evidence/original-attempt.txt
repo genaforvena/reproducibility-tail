@@ -1,0 +1,18 @@
+Original-artifact availability check
+
+Command: `tools/sandbox.sh --fetch murray2013-mcsfa-1307-5558 -- bash -lc 'curl -fL https://arxiv.org/src/1307.5558v3 -o /work/arxiv-source.tar && tar -tf /work/arxiv-source.tar'`
+
+Observed archive listing (complete):
+- ArmstrongPlot.pdf
+- ArmstrongU1.pdf
+- ChowdaryPlot.pdf
+- MCStFA10.tex
+- NewMctfaSim.pdf
+- SimSkewtPlot.pdf
+- paras.pdf
+
+The downloaded arXiv v3 source is a paper source bundle, not runnable author software. SHA-256: `dd476f1e048d4457523549b473dc63e222c6e3f8905fbb25c77a1b8feea333d4`. The queue entry independently states “No software commit supplied; arXiv v3 source contains the paper, not code.” Therefore the authors’ artifact is `not-possible`; no author code was run.
+
+Fetched official paper PDF URL: `https://arxiv.org/pdf/1307.5558v3` (SHA-256 `a9a8aaf4af7082638091f807270d2142b2dc36d0299161c1b68648623cf069ad`). Read with `pdftotext -layout` inside the sandbox. Relevant passages: Section 3.1 (paper pages 7–8) describes AECM updates and states convergence uses Aitken acceleration, but supplies no stopping threshold; Section 4.1 (page 9) sets initial degrees of freedom to 50, skewness entries to 1, and refers all other parameter initialization to Baek et al. (2010); Section 4.3 (page 10) says q=3, G=2 has BIC −35930.61.
+
+Public data availability check: the cited legacy Rutgers URL in the registered entry returned HTTP 404 (HTTP) and a certificate-chain error (HTTPS). Its current replacement page `https://schlieplab.org/Static/Supplements/CompCancer/datasets.htm` links `./Affymetrix/chowdary-2006/`; that directory links `chowdary-2006_database.txt`. The fetched tab-delimited file has 90,024 bytes and SHA-256 `b7649c2b6b18326feaa1d8e25dff36ae61ee24e5d3ff4e8c62e7c68062a18949`. Its first two rows are GSM sample IDs and B/C labels; remaining rows are expression probes. This confirms data is available, so data loss is not the block. The queue notes no explicit data licence; the file is therefore not copied into the report.

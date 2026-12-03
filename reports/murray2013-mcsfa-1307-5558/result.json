@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "short": "murray2013-mcsfa-1307-5558",
+    "title": "Mixtures of Common Skew-t Factor Analyzers",
+    "year": 2013,
+    "doi": "10.48550/arXiv.1307.5558"
+  },
+  "field": "statistics (model-based clustering)",
+  "stack": "R (paper initialization uses hclust)",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 4.3: q=3 MCStFA model, G=2, Chowdary breast and colon cancer matrix (104 samples, 182 genes).",
+    "values": [
+      {
+        "name": "Breast and colon BIC",
+        "paper": -35930.61,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "unstated-parameter",
+  "attempt": "No fit run. The available paper gives AECM updates and partial initial values but not the remaining initial parameter construction or a numeric Aitken convergence threshold; selecting these would invent fit settings. The recorded recipe was executed in the sandbox; both fetched source/data hashes matched and it exited after printing the blocked disposition.",
+  "queue_commit": "0f729b0082a7a8606641d06b8a37a18106f0c24f",
+  "original_attempt": {
+    "tried": false,
+    "outcome": "not-possible",
+    "reason": "the authors’ arXiv v3 source archive contains only paper TeX and figures, with no executable author program; this matches the queue entry’s artifact description.",
+    "log": "reports/murray2013-mcsfa-1307-5558/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/murray2013-mcsfa-1307-5558/recipe.sh",
+  "evidence": [
+    "reports/murray2013-mcsfa-1307-5558/result.md",
+    "reports/murray2013-mcsfa-1307-5558/evidence/original-attempt.txt",
+    "reports/murray2013-mcsfa-1307-5558/evidence/recipe-run.log"
+  ],
+  "replayed": []
+}

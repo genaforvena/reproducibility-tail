@@ -1,0 +1,39 @@
+{
+  "paper": {
+    "title": "Photofragment image analysis using the Onion-Peeling Algorithm",
+    "authors": [
+      "Sergei Manzhos",
+      "Hans-Peter Loock"
+    ],
+    "year": 2003,
+    "venue": "Computer Physics Communications 154 (2003), 76–87",
+    "doi": "10.1016/S0010-4655(03)00277-7",
+    "url": "https://citeseerx.ist.psu.edu/document?doi=915183d210b22f85e750806c9e204734504fc93b&repid=rep1&type=pdf"
+  },
+  "code": {
+    "url": "http://cpc.cs.qub.ac.uk/cpc/cgi-bin/processrequest.pl/?catid=adry&usertype=fromsummary&deliverytype=www",
+    "commit": "CPC Program Library catalogue ADRY, Glass Onion (Delphi 4.0); no commit id",
+    "archive": "Publisher program archive is listed as a 9,911,434-byte ZIP including test data; archive bytes were not retrievable at registration, so no archive hash is available.",
+    "note": "The CPC host failed DNS on 2026-12-03. Wayback availability returned no captured summary; Internet Archive CDX was temporarily offline when the program request was checked. The public paper describes onion peeling, image integration, and the geometry-fit objective; if the publisher archive remains unavailable, rerun may reimplement from the paper and use the published experimental image in Fig. 2 as input."
+  },
+  "field": "physics (photofragment imaging / chemical physics)",
+  "stack": "other",
+  "claim": {
+    "source": "paper-text",
+    "location": "Printed p. 84, Fig. 3 and the accompanying text: for the experimental photoelectron image in Fig. 2, the vertical axis was reduced by about 5%, with ellipticity parameter ep = 1.05.",
+    "paper_value": 1.05,
+    "metric": "Ellipticity parameter ep = X-diameter / Z-diameter selected by the image-centering and geometry-correction fit; ep = 1.05 corresponds to the reported approximately 5% vertical-axis reduction.",
+    "determinism": "deterministic (fixed published image; no random component in the fit)",
+    "tolerance": {
+      "abs": 0.01,
+      "basis": "Fixed before any rerun. The paper states the axis reduction as about 5% and reports ep to two decimal places; an absolute tolerance of 0.01 allows that stated rounding while requiring the fitted correction to remain near the published result."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 30 minutes on a modern CPU for the published image and geometry correction; the paper reports inversion under 6 minutes at R=400 on a 400 MHz IBM PC.",
+    "data_size": "The accessible paper PDF is about 184 KB; its Fig. 2 experimental photoelectron image is the described input. Publisher archive is listed as 9,911,434 bytes including test data.",
+    "data_licence": "Publicly accessible publisher article copy; copyright remains with Elsevier and the figure should not be redistributed. CPC lists no licence provisions for the original program, but its archive was unavailable at registration."
+  },
+  "why": "The paper reports a computed ellipticity parameter from its image-geometry correction method and provides the experimental input image as Fig. 2; the method and fitting objective are described well enough to attempt a faithful reimplementation if the original Delphi archive is still unavailable.",
+  "registered": "2026-12-03T11:50:53Z"
+}

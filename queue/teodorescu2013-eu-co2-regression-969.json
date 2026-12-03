@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Contributors of carbon dioxide in the atmosphere in Europe",
+    "authors": [
+      "Iuliana Teodorescu",
+      "Chris Tsokos"
+    ],
+    "year": 2013,
+    "venue": "arXiv preprint, stat.CO",
+    "doi": "10.48550/arXiv.1312.7867",
+    "url": "https://arxiv.org/abs/1312.7867v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1312.7867v1",
+    "commit": "No software commit supplied; arXiv v1 source contains the paper, not code.",
+    "archive": "arXiv e-print 1312.7867v1; no author program or data files identified. The rerun must reimplement the described regression."
+  },
+  "field": "statistics (environmental CO2 regression)",
+  "stack": "other",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the claimed value is the R-squared of the fixed fitted quadratic regression on annual observations; no simulation or random sampling is specified.",
+    "location": "Section 2, Table 1, official arXiv HTML: the quadratic model reports R-squared = 0.9979.",
+    "metric": "Coefficient of determination (R-squared) for the fitted quadratic model of transformed annual atmospheric CO2 against the selected EU fuel predictors and second-order terms.",
+    "paper_value": "0.9979",
+    "values": [
+      {
+        "name": "Quadratic model R-squared",
+        "paper": 0.9979,
+        "tol_abs": 0.00005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.00005,
+      "basis": "The paper prints R-squared to four decimal places; half a unit in the last printed place is 0.00005. This rounding allowance is fixed before any rerun."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 CPU minutes for a 49-observation regression and cross-validation; data parsing and model fitting are small.",
+    "data_size": "Under 10 MB for annual national emissions and Mauna Loa observations for 1959-2008.",
+    "data_licence": "Public CDIAC national fossil-fuel emissions data and NOAA Mauna Loa observations. The historical data vintage used by the paper and its original licence statements are not specified; current CDIAC data are freely available."
+  },
+  "why": "The paper reports a fixed numeric fit statistic, gives the final quadratic model and describes the data sources and fitting procedure; public historical emissions and atmospheric CO2 data make a CPU reimplementation plausible, while the absent author code and exact data vintage remain explicit limitations.",
+  "registered": "2026-12-03T18:16:56Z"
+}

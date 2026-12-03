@@ -52,7 +52,7 @@
   "basis": "patched",
   "verdict": "reproduced",
   "cause": null,
-  "attempt": "Reproduced with a build-only patch. The archive ships no build command. The as-shipped driver1.f compiled alone fails to link (the external routines testdt and tstfn1 are in src_792.f, not in driver1.f; original attempt logged). The authors' driver1.f, src_792.f and src.f are compiled together, out of tree, with gfortran -O0 (no source edited; three manifests prove it: verify_sources record build-only, nothing modified, removed or added between pre and mid). The driver is fed the first six lines of data1 (node set 1: KS=1, functions 1 to 10, NC=17, NW=30, NR=6). Two clean passes both print Max Error 0.0451 for function 1, identical to the shipped res1_2 at the printed precision. The driver's full table is kept as evidence. Toolchain: gfortran from conda-forge in the sandbox scratch. Replay (G5) not yet run.",
+  "attempt": "Reproduced with a build-only patch. The archive ships no build command. The as-shipped driver1.f compiled alone fails to link (the external routines testdt and tstfn1 are in src_792.f, not in driver1.f; original attempt logged). The authors' driver1.f, src_792.f and src.f are compiled together, out of tree, with gfortran -O0 (no source edited; three manifests prove it: verify_sources record build-only, nothing modified, removed or added between pre and mid). The driver is fed the first six lines of data1 (node set 1: KS=1, functions 1 to 10, NC=17, NW=30, NR=6). Two clean passes both print Max Error 0.0451 for function 1, identical to the shipped res1_2 at the printed precision. The driver's full table is kept as evidence. Toolchain: gfortran from conda-forge in the sandbox scratch. The clean G5 replay on 2026-12-03 agreed with the recorded value; see reports/renka1999-cshep2d-790/evidence/replay-2026-12-03T222809Z.log.",
   "queue_commit": "9e13a2cfa2978f8b857d37ba2874690fc42d51be",
   "original_attempt": {
     "tried": true,
@@ -93,6 +93,17 @@
       "why": "agrees with the record",
       "log": "reports/renka1999-cshep2d-790/evidence/replay-2026-11-26T213305Z.log",
       "seconds": 157
+    },
+    {
+      "utc": "2026-12-03T22:28:09Z",
+      "kind": "clean",
+      "values": {
+        "CS2TST node set 1, function 1, Max Error (4 decimal print)": 0.0451
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/renka1999-cshep2d-790/evidence/replay-2026-12-03T222809Z.log",
+      "seconds": 67
     }
   ]
 }

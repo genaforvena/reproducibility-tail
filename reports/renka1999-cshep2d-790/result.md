@@ -44,5 +44,5 @@ copied unedited and hash-checked in `result.json`.
 
     bash reports/renka1999-cshep2d-790/recipe.sh
 
-G5 replay has not been run yet (no `replayed` entries). The claim compares one value at four decimals, so this
+G5 replay on 2026-12-03 agreed with the recorded value; see `evidence/replay-2026-12-03T222809Z.log`. The claim compares one value at four decimals, so this
 confirms the printed bin, not the last digits.

@@ -97,6 +97,17 @@
       "why": "agrees with the record",
       "log": "reports/alhargan2006-mathieu-855/evidence/replay-2026-11-26T215116Z.log",
       "seconds": 10
+    },
+    {
+      "utc": "2026-12-03T22:34:15Z",
+      "kind": "clean",
+      "values": {
+        "Table 2, nu=10.5, t=1.50, c": 130.971685
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/alhargan2006-mathieu-855/evidence/replay-2026-12-03T223415Z.log",
+      "seconds": 9
     }
   ]
 }

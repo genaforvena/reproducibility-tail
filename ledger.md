@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-186 papers attempted.
+187 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 102 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
-| X | not reproduced, cause diagnosed | 5 |
+| X | not reproduced, cause diagnosed | 6 |
 | - | blocked or not yet run | 35 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 20, statistics 6
-By stack: C/C++ 27, Fortran 137, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
-By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 58, 2000 51, 2010 32
+By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 21, statistics 6
+By stack: C/C++ 27, Fortran 138, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
+By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 58, 2000 52, 2010 32
 
 Data as of 2026-12-03T00:31:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-03T00:31:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-186 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+187 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **950 candidates considered from 4 of 4 frames: 181 attempted (19%), 175 unreachable, 594 rejected.**
 
@@ -249,7 +249,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code AEMW. Its summary and code archive could not be recovered; without the paper identity or method description, there is no basis to rebuild the computation or locate a numeric claim. No paper code was run. | wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The CPC item is identified only by catalogue code AAB0, and neither its summary nor any paper identity or method description was recovered. With the code archive unavailable, there is no basis to locate a claim or rebuild the computation. No paper code was run. | wayback, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 124 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 45 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 124 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 46 (ran as documented).
 
 ## Results
 
@@ -397,6 +397,7 @@ Authors' original artifact, among all attempted papers: failed 124 (did not run)
 | [hauenstein2012-alphacertified-921](reports/hauenstein2012-alphacertified-921/result.md) | numerics · 2012 · C/C++ | The bundled Conics/Conic2 example certifies four distinct real solutions from its four fixed approximate solutions, as reported in the shipped output file. The registered absolute tolerance is 0.5 because the value is an integer count. (Conic2_certified_real_distinct_solutions) [shipped reference output] | 4 ± 0.5 | 4 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [he2009-vtdirect95-897](reports/he2009-vtdirect95-897/result.md) | numerics · 2009 · Fortran | The QU section of the shipped Fortran/Serial/serial/results.txt prints 'the number of iterations is     103' for the 3-dimensional quartic with directQU.nml (N=3, LB=-2, UB=3, eval_lim=1150, c_switch=1). The registered claim is the integer count 103, tolerance 1 iteration absolute; it exists only after DIRECT subdivides boxes and cannot be read off the objective or the namelist. Shipped reference output, not a number printed in the paper. (qu_direct_iterations) [shipped reference output] | 103 ± 1 | 98 | -5 | 500% ⚠ | original | ✓ · ✓ · | X | not-reproduced | never clean |
 | [hong2003-snied-823](reports/hong2003-snied-823/result.md) | numerics · 2003 · Fortran | EI = SUM/I at I = 4096 printed by TSNIED (Snied, IFLAG=1, DIMEN=2), the last EI line of the shipped reference Drivers/res1. Paper value 0.9999468969847435 (artifact-reference), absolute tolerance 1e-9 (fixed in the queue entry before any run). (EI at I=4096, Snied IFLAG=1, DIMEN=2) [shipped reference output] | 0.999947 ± 1e-09 | – | – | – | original | ✓ · ✓ · | - | blocked | never clean |
+| [houili2003-moled-adsg](reports/houili2003-moled-adsg/result.md) | physics · 2003 · Fortran | Section 6, Test run, pp. 119–121: converged total current j for the default MOLED test case at 20 V, in the program's printed units. (MOLED default test current j at 20 V) | 4.57749 ± 5e-06 | 4.57721 | -0.00028 | 5600% ⚠ | original | ✓ · · · | X | not-reproduced | never clean |
 | [houstis1972-product-438](reports/houstis1972-product-438/result.md) | numerics · 1972 · Fortran | TEST01 of the shipped driver: VINT returned by P2PGS for N = 10 on the integral of F(X)*G(X) with F = 1, G = 1/(1+x**2), is 2.65082 in the shipped res file. Registered by scout from the artifact's own reference output. Tolerance 2e-5 absolute, fixed before any run. (VINT_TEST01_N10) [shipped reference output] | 2.65082 ± 2e-05 | 2.65082 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [hu1998-schwarzchristoffel-785](reports/hu1998-schwarzchristoffel-785/result.md) | numerics · 1998 · Fortran | Registered as example 1 (problem 1, square-symmetric region, NPTQ=7, M=4, N=4, TOL=0.1E-09) of the shipped RES transcript (scout 73030b9): U = 0.4559381277686, C = (1.8134230823216, -1.8134230823303), absolute tolerance 1e-7. (ex1 U) [shipped reference output] | 0.455938 ± 1e-07 | 0.455938 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [hu1998-schwarzchristoffel-785](reports/hu1998-schwarzchristoffel-785/result.md) | numerics · 1998 · Fortran | Registered as example 1 (problem 1, square-symmetric region, NPTQ=7, M=4, N=4, TOL=0.1E-09) of the shipped RES transcript (scout 73030b9): U = 0.4559381277686, C = (1.8134230823216, -1.8134230823303), absolute tolerance 1e-7. (ex1 Re C) [shipped reference output] | 1.81342 ± 1e-07 | 1.81342 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
@@ -604,6 +605,6 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-data | 0 |
 | unstated-parameter | 4 |
 | numerical-discrepancy | 5 |
-| nondeterminism | 0 |
+| nondeterminism | 1 |
 | platform | 1 |
 | other | 5 |

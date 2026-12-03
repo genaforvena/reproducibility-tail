@@ -67,6 +67,17 @@
       "why": "agrees with the record",
       "log": "reports/fay2010-interval-npmle-example1/evidence/replay-2026-11-26T141457Z.log",
       "seconds": 85
+    },
+    {
+      "utc": "2026-12-03T14:22:17Z",
+      "kind": "clean",
+      "values": {
+        "P((2,3])": 0.285714285714
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fay2010-interval-npmle-example1/evidence/replay-2026-12-03T142217Z.log",
+      "seconds": 109
     }
   ],
   "stack_class": "R",

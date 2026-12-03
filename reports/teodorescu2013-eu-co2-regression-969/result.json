@@ -43,7 +43,7 @@
   "recipe": "reports/teodorescu2013-eu-co2-regression-969/recipe.sh",
   "evidence": [
     "reports/teodorescu2013-eu-co2-regression-969/evidence/source-observations.txt",
-    "reports/teodorescu2013-eu-co2-regression-969/evidence/recipe-run.log"
+    "reports/teodorescu2013-eu-co2-regression-969/evidence/recipe-run.txt"
   ],
   "replayed": []
 }

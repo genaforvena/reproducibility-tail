@@ -1,0 +1,10 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   219  100   219    0     0    233      0 --:--:-- --:--:-- --:--:--   233
+ 82 5168k   82 4252k    0     0  2624k      0  0:00:01  0:00:01 --:--:-- 2624k100 5168k  100 5168k    0     0  3005k      0  0:00:01  0:00:01 --:--:-- 9251k
+/work/paper-source: OK
+BioComponents_Carbon.jpg
+DiagnosticsPanel.png
+Euco2_part1.tex
+co2map.jpg
+BLOCKED: the source archive contains the paper and figures but no author program or data; the historical CDIAC release and complete model inputs are unspecified.

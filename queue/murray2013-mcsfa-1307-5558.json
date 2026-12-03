@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Mixtures of Common Skew-t Factor Analyzers",
+    "authors": [
+      "Paula M. Murray",
+      "Paul D. McNicholas",
+      "Ryan P. Browne"
+    ],
+    "year": 2013,
+    "venue": "arXiv preprint, stat.ME/stat.CO",
+    "doi": "10.48550/arXiv.1307.5558",
+    "url": "https://arxiv.org/abs/1307.5558v3"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1307.5558v3",
+    "commit": "No software commit supplied; arXiv v3 source contains the paper, not code.",
+    "archive": "arXiv e-print 1307.5558v3; no author program is linked from the arXiv record. The rerun must reimplement the described AECM algorithm in R."
+  },
+  "field": "statistics (model-based clustering)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the target is the fitted BIC on the fixed public Chowdary breast and colon expression matrix using the stated agglomerative hierarchical-clustering initialization; no random seed or sampling is specified for this real-data analysis.",
+    "location": "Section 4.3, Breast and Colon Cancer Data, official arXiv v3 PDF, page 10: the q=3 model reports the highest BIC as −35930.61.",
+    "metric": "Bayesian information criterion for the mixture of common skew-t factor analyzers fit with G=2 components and q=3 latent factors to the 104-sample, 182-gene Chowdary breast and colon matrix.",
+    "paper_value": "−35930.61",
+    "values": [
+      {
+        "name": "Breast and colon BIC",
+        "paper": -35930.61,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "The paper prints BIC to two decimal places; half a unit in the last printed place is 0.005. This rounding allowance is fixed before any rerun."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes for 104 samples, 182 variables, and nine factor counts; the AECM fit is CPU-only, though the paper gives no runtime.",
+    "data_size": "About 90 KB for the public 182-gene expression matrix and its sample labels.",
+    "data_licence": "The de Souto supplementary site publicly serves the Chowdary matrix; no explicit data licence is stated on the dataset page."
+  },
+  "why": "The paper gives a fixed BIC for a documented real-data fit, its AECM estimation method, and a deterministic R hierarchical-clustering initialization; the matching public matrix is available from the cited de Souto supplement, and the missing author code can be reimplemented.",
+  "registered": "2026-12-03T21:46:18Z"
+}

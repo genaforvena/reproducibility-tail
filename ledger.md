@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 27, 
 By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 2, other 4
 By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 33
 
-Data as of 2026-12-03T21:45:00Z (the newest replay or funnel entry).
+Data as of 2026-12-03T21:46:56Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 194 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1061 candidates considered from 4 of 4 frames: 188 attempted (18%), 210 unreachable, 663 rejected.**
+**1062 candidates considered from 4 of 4 frames: 189 attempted (18%), 210 unreachable, 663 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
-| stat-co-2010-2015 | 1872 | 120 | 85 | 71% | 2 | 0 | 83 |
+| stat-co-2010-2015 | 1872 | 120 | 86 | 72% | 3 | 0 | 83 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
 | why a candidate was not attempted | candidates |
@@ -59,11 +59,11 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | stack | considered | attempted |
 |---|---|---|
 | C/C++ | 89 (8%) | 27 (14%) |
-| Fortran | 572 (54%) | 142 (76%) |
+| Fortran | 572 (54%) | 142 (75%) |
 | Java | 3 (0%) | 1 (1%) |
 | MATLAB/Octave | 58 (5%) | 9 (5%) |
 | Python | 5 (0%) | 2 (1%) |
-| R | 19 (2%) | 1 (1%) |
+| R | 20 (2%) | 2 (1%) |
 | not-stated | 279 (26%) | 1 (1%) |
 | other | 36 (3%) | 5 (3%) |
 

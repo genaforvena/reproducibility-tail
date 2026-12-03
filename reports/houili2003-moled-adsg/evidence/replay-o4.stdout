@@ -1,0 +1,128 @@
+ ***************************************************************** 
+ **							        ** 
+ **			      MOLED			        ** 
+ **							        ** 
+ ***************************************************************** 
+  
+ Building the device ... 
+ Device thickness (in A) =         1113
+ Calling the n1-solver ... 
+ n1-solver - done.
+ ***************************************************
+  
+               THE SIMULATION STARTS              
+  
+ *********  Master SUB-RUN launched for ***********  
+ iV, nVoltageSteps, V :         0       3      20.000000
+ time step =   0.9864108E-04, max. duration =   0.1307981E+05
+ (in time units of tunit =  0.1000000E-05 seconds )
+ short_report initiated !
+ Levels calculated !
+ Contacts charged !
+ Loops prepared !
+ .......... Status at step       20000 : ................. 
+ CONVERGENCE TESTING ...
+  -> NOT (yet) converged
+ (t-t0)/tunit, step   :   0.197282E+001           20000
+ j,      d         :   0.435644E+001   0.283674E-001
+ j_n_cs, dj_n_cs   :   0.437133E+001   0.325412E-001
+ j_p_cs, dj_p_cs   :   0.433994E+001   0.346641E-001
+ Arrays stored to arr_moled_2.dat
+ .......... Status at step       40000 : ................. 
+ CONVERGENCE TESTING ...
+  -> NOT (yet) converged
+ (t-t0)/tunit, step   :   0.394564E+001           40000
+ j,      d         :   0.452988E+001   0.633769E-002
+ j_n_cs, dj_n_cs   :   0.452930E+001   0.293747E-002
+ j_p_cs, dj_p_cs   :   0.452971E+001   0.706355E-002
+ Arrays stored to arr_moled_3.dat
+ .......... Status at step       60000 : ................. 
+ CONVERGENCE TESTING ...
+ -> Convergence criteria found FULFILLED: 
+ (t-t0)/tunit, step   :   0.591847E+001           60000
+ j,      d         :   0.457749E+001   0.168637E-002
+ j_n_cs, dj_n_cs   :   0.457721E+001   0.811938E-003
+ j_p_cs, dj_p_cs   :   0.457728E+001   0.205817E-002
+ Again (for the record)  
+ CONVERGENCE TESTING ...
+ -> Convergence criteria found FULFILLED: 
+  
+ Subrun           0  finished and
+ CONVERGED ! 
+ Arrays stored to .. Carr_moled_0.dat
+ *************************************************** 
+  
+ *********  Master SUB-RUN launched for ***********  
+ iV, nVoltageSteps, V :         1       3      15.874011
+ time step =   0.3971690E-03, max. duration =   0.5266461E+05
+ (in time units of tunit =  0.1000000E-05 seconds )
+ short_report initiated !
+ Levels calculated !
+ Contacts charged !
+ Loops prepared !
+ Arrays stored to arr_moled_4.dat
+ .......... Status at step       20000 : ................. 
+ CONVERGENCE TESTING ...
+ -> Convergence criteria found FULFILLED: 
+ (t-t0)/tunit, step   :   0.794338E+001           20000
+ j,      d         :   0.122171E+001   0.344506E-003
+ j_n_cs, dj_n_cs   :   0.122160E+001   0.486904E-003
+ j_p_cs, dj_p_cs   :   0.122133E+001   0.571036E-003
+ Again (for the record)  
+ CONVERGENCE TESTING ...
+ -> Convergence criteria found FULFILLED: 
+  
+ Subrun           1  finished and
+ CONVERGED ! 
+ Arrays stored to .. Carr_moled_1.dat
+ *************************************************** 
+  
+ *********  Master SUB-RUN launched for ***********  
+ iV, nVoltageSteps, V :         2       3      12.599210
+ time step =   0.1375342E-02, max. duration =   0.1823703E+06
+ (in time units of tunit =  0.1000000E-05 seconds )
+ short_report initiated !
+ Levels calculated !
+ Contacts charged !
+ Loops prepared !
+ Arrays stored to arr_moled_5.dat
+ .......... Status at step       20000 : ................. 
+ CONVERGENCE TESTING ...
+ -> Convergence criteria found FULFILLED: 
+ (t-t0)/tunit, step   :   0.275068E+002           20000
+ j,      d         :   0.325343E+000   0.496754E-004
+ j_n_cs, dj_n_cs   :   0.324988E+000   0.112232E-003
+ j_p_cs, dj_p_cs   :   0.325189E+000   0.122305E-003
+ Again (for the record)  
+ CONVERGENCE TESTING ...
+ -> Convergence criteria found FULFILLED: 
+  
+ Subrun           2  finished and
+ CONVERGED ! 
+ Arrays stored to .. Carr_moled_2.dat
+ *************************************************** 
+  
+ *********  Master SUB-RUN launched for ***********  
+ iV, nVoltageSteps, V :         3       3      10.000000
+ time step =   0.4202844E-02, max. duration =   0.5572971E+06
+ (in time units of tunit =  0.1000000E-05 seconds )
+ short_report initiated !
+ Levels calculated !
+ Contacts charged !
+ Loops prepared !
+ Arrays stored to arr_moled_6.dat
+ .......... Status at step       20000 : ................. 
+ CONVERGENCE TESTING ...
+ -> Convergence criteria found FULFILLED: 
+ (t-t0)/tunit, step   :   0.840569E+002           20000
+ j,      d         :   0.850656E-001   0.109725E-004
+ j_n_cs, dj_n_cs   :   0.846758E-001   0.245043E-004
+ j_p_cs, dj_p_cs   :   0.850355E-001   0.310650E-004
+ Again (for the record)  
+ CONVERGENCE TESTING ...
+ -> Convergence criteria found FULFILLED: 
+  
+ Subrun           3  finished and
+ CONVERGED ! 
+ Arrays stored to .. Carr_moled_3.dat
+ *************************************************** 

@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "houili2003-moled-adsg",
+    "title": "MOLED: Simulation of multilayer organic light emitting diodes",
+    "year": 2003,
+    "doi": "10.1016/S0010-4655(03)00435-1"
+  },
+  "field": "computational materials physics (organic light-emitting diodes)",
+  "field_class": "physics",
+  "stack": "Fortran 90 (CPC program distribution)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 6, Test run, pp. 119–121: converged total current j for the default MOLED test case at 20 V, in the program's printed units.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "MOLED default test current j at 20 V",
+        "paper": 4.57749,
+        "tol_abs": 0.000005,
+        "ours": 4.57721
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "not-reproduced",
+  "cause": "nondeterminism",
+  "attempt": "The first run of the authors' unchanged source from the unpack directory converged at 20 V, step 60000, and printed 0.457749E+001, matching the paper. A fresh extraction and three fresh -O4 builds/runs printed 0.457721E+001 each; a fresh -O0 build/run also printed 0.457721E+001. Thus the reported number was observed once, but could not be reproduced under the repeated clean conditions. The later value differs by 0.00028, 56 times the registered tolerance. The difference between the first and later runs is observed with the same archive, source, input, and GNU Fortran version; its source-level trigger is unknown. The initial matching value is retained as counter-evidence.",
+  "queue_commit": "4d6d140c51ebf75c16ff5c7054cfb6cb3b82f816",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The archive README documents an f95 build and default_nlist run. gfortran was initially missing in the sandbox, so GNU Fortran 16.2.0 was installed there as required by G1. The authors' two source files were compiled without edits with gfortran -O4 and the documented default namelist completed; the first output matched the paper, but subsequent clean runs differed.",
+    "log": "reports/houili2003-moled-adsg/evidence/pass1.stdout"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "recipe": "reports/houili2003-moled-adsg/recipe.sh",
+  "evidence": [
+    "reports/houili2003-moled-adsg/evidence/archive-sha256.txt",
+    "reports/houili2003-moled-adsg/evidence/gfortran-version.txt",
+    "reports/houili2003-moled-adsg/evidence/micromamba-version.txt",
+    "reports/houili2003-moled-adsg/evidence/original-build.log",
+    "reports/houili2003-moled-adsg/evidence/pass1.stdout",
+    "reports/houili2003-moled-adsg/evidence/pass1.stderr",
+    "reports/houili2003-moled-adsg/evidence/clean-o4-build.log",
+    "reports/houili2003-moled-adsg/evidence/clean-o4.stdout",
+    "reports/houili2003-moled-adsg/evidence/clean-o4.stderr",
+    "reports/houili2003-moled-adsg/evidence/repeat-o4-1.stdout",
+    "reports/houili2003-moled-adsg/evidence/repeat-o4-2.stdout",
+    "reports/houili2003-moled-adsg/evidence/repeat-o4-3.stdout",
+    "reports/houili2003-moled-adsg/evidence/o0.stdout",
+    "reports/houili2003-moled-adsg/evidence/o0.stderr",
+    "reports/houili2003-moled-adsg/evidence/replay-o4.stdout",
+    "reports/houili2003-moled-adsg/evidence/replay-o4.stderr",
+    "reports/houili2003-moled-adsg/evidence/recipe-run.log"
+  ],
+  "replayed": []
+}

@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 25, 
 By stack: C/C++ 27, Fortran 142, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
 By decade: 0 1, 1960 7, 1970 22, 1980 17, 1990 59, 2000 53, 2010 32
 
-Data as of 2026-12-03T07:54:03Z (the newest replay or funnel entry).
+Data as of 2026-12-03T08:15:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,11 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 191 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1002 candidates considered from 4 of 4 frames: 185 attempted (18%), 200 unreachable, 617 rejected.**
+**1003 candidates considered from 4 of 4 frames: 185 attempted (18%), 201 unreachable, 617 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 360 | 351 | 98% | 30 | 200 | 121 |
+| cpc-library | 2767 | 360 | 352 | 98% | 30 | 201 | 121 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
 | stat-co-2010-2015 | 1872 | 80 | 50 | 62% | 1 | 0 | 49 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
@@ -51,7 +51,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | restricted-data | 0 |
 | gpu | 2 |
 | other | 23 |
-| unreachable-code | 200 |
+| unreachable-code | 201 |
 | unreachable-data | 0 |
 
 Survivorship: each stack's count (and share) among all candidates considered, and among those attempted.
@@ -64,7 +64,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 56 (6%) | 9 (5%) |
 | Python | 5 (0%) | 2 (1%) |
 | R | 7 (1%) | 1 (1%) |
-| not-stated | 253 (25%) | 1 (1%) |
+| not-stated | 254 (25%) | 1 (1%) |
 | other | 33 (3%) | 3 (2%) |
 
 ### Unreachable
@@ -273,6 +273,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled frame item identifies only CPC program AERG. Its summary and apparent code archive could not be recovered, and archival fallbacks found no captured files or registered origin; without the paper identity or method description there is no basis to rebuild it. No paper code was run. | wayback, software-heritage | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The sampled item identifies only CPC program ADYM. Its live summary and apparent code archive are unavailable, and Wayback and Software Heritage contain no recoverable copies or registered origin. Searches produced no paper identity or method description, so there is no basis to rebuild it. No paper code was run. | wayback, software-heritage | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The sampled item identifies only CPC program AEUL. Its live summary and apparent code archives are unavailable, and Wayback and Software Heritage contain no recoverable copies or registered origin. Searches produced no paper identity or method description, so there is no basis to rebuild it. No paper code was run. | wayback, software-heritage | 2026-12-03 |
+| None | None · not-stated | unreachable-code: The sampled frame item identifies only CPC program AEDW. The live summary and apparent code archive are unavailable, and Wayback and Software Heritage contain no recoverable copies or registered origins. Searches did not recover a paper identity or method description, so there is no basis to rebuild it. No paper code was run. | wayback, software-heritage | 2026-12-03 |
 
 Authors' original artifact, among all attempted papers: failed 125 (did not run), not-possible 5 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
 

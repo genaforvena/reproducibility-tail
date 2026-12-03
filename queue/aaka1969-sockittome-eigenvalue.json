@@ -21,12 +21,12 @@
   "claim": {
     "source": "paper-text",
     "location": "Printed p. 134, TEST RUN OUTPUT, after 'EIGENVALUES OF 7 X 7 MATRIX FOLLOW': first eigenvalue; its test-run inputs and configurations are printed on p. 133.",
-    "paper_value": -0.4543725066494,
+    "paper_value": -0.45337250664946,
     "metric": "First listed eigenvalue (largest algebraic eigenvalue) reported for the paper's 7x7 test Hamiltonian, in the printed test run.",
     "determinism": "deterministic (fixed printed test inputs and no random component)",
     "tolerance": {
       "abs": 5e-10,
-      "basis": "Fixed before any rerun. The paper prints 13 significant digits for this eigenvalue; 5e-10 absolute permits small differences from finite-precision diagonalization while requiring about 1e-9 relative agreement, far tighter than a visually matching rounded result."
+      "basis": "Fixed before any rerun. The paper prints 14 significant digits for this eigenvalue; 5e-10 absolute permits small differences from finite-precision diagonalization while requiring about 1.1e-9 relative agreement, far tighter than a visually matching rounded result."
     }
   },
   "cost": {

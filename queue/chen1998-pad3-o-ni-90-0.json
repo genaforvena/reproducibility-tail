@@ -1,0 +1,34 @@
+{
+  "paper": {
+    "title": "Computation of photoelectron and Auger-electron diffraction III. Evaluation of angle-resolved intensities PAD3",
+    "authors": ["X. Chen", "G.R. Harp", "Y. Ueda", "D.K. Saldin"],
+    "year": 1998,
+    "venue": "Computer Physics Communications 112 (1998), 91–101",
+    "doi": "10.1016/S0010-4655(98)00032-0",
+    "url": "https://bpb-us-w2.wpmucdn.com/sites.uwm.edu/dist/2/334/files/2016/10/pad3-xbni9q.pdf"
+  },
+  "code": {
+    "url": "https://bpb-us-w2.wpmucdn.com/sites.uwm.edu/dist/2/334/files/2016/10/pad3-xbni9q.pdf",
+    "commit": "CPC Program Library catalogue ADIB (PAD3)",
+    "archive": "The article program summary identifies a 33,917-byte uuencoded compressed tar archive including test data. Current CPC archive bytes were not retrieved; rerun should attempt source recovery first.",
+    "note": "The linked paper resolves and reproduces the CPC archive record and detailed method. PAD3 consumes cluster transmission and emission-amplitude data from the preceding PAD programs; those inputs may need recovery or reconstruction. No paper code was run by scout."
+  },
+  "field": "physics (photoelectron diffraction)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "location": "Test run output, p. 99, pattern.dat, first row: Theta 90, Phi 0, Intensity 0.110E+00; Fig. 2 describes simulated O-1s diffraction from O/Ni(001)-p(2×2).",
+    "metric": "PAD3 angle-resolved photoelectron intensity for theta=90 degrees and phi=0 degrees, O-1s on O/Ni(001)-p(2×2).",
+    "paper_value": 0.11,
+    "values": [{"name":"PAD3 O-1s intensity (theta=90, phi=0)","paper":0.11,"tol_abs":0.0005}],
+    "determinism": "deterministic: the paper's fixed PAD3 test input produces a tabulated output, with no random component.",
+    "tolerance": {"abs":0.0005,"basis":"The test output prints 0.110E+00 to a final place of 0.001; half of that unit is 0.0005. Fixed before any run."}
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 minutes for the paper's small test case; it reports 23 seconds on an SGI Indigo²/R10000. Source recovery or bounded reimplementation may be needed.",
+    "data_size": "The CPC summary states the 33,917-byte archive includes test data; no external dataset is needed.",
+    "data_licence": "CPC summary lists no licensing provisions; rerun should retain the paper's published test data and check archive terms."
+  },
+  "why": "The paper publishes a deterministic PAD3 intensity in its test-run output, documents the method, and identifies the original Fortran 77 CPC archive.",
+  "registered": "2026-12-03T03:51:23Z"
+}

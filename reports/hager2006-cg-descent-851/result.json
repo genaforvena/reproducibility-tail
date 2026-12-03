@@ -79,6 +79,19 @@
       "why": "agrees with the record",
       "log": "reports/hager2006-cg-descent-851/evidence/replay-2026-11-26T220531Z.log",
       "seconds": 66
+    },
+    {
+      "utc": "2026-12-03T22:55:19Z",
+      "kind": "clean",
+      "values": {
+        "driver1 cg iterations": 32.0,
+        "driver1 function evaluations": 55.0,
+        "driver1 gradient evaluations": 45.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/hager2006-cg-descent-851/evidence/replay-2026-12-03T225519Z.log",
+      "seconds": 61
     }
   ]
 }

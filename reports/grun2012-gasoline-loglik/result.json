@@ -77,6 +77,17 @@
       "why": "agrees with the record",
       "log": "reports/grun2012-gasoline-loglik/evidence/replay-2026-11-26T142821Z.log",
       "seconds": 86
+    },
+    {
+      "utc": "2026-12-03T14:40:34Z",
+      "kind": "clean",
+      "values": {
+        "logLik ML": 84.79755796
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/grun2012-gasoline-loglik/evidence/replay-2026-12-03T144034Z.log",
+      "seconds": 95
     }
   ],
   "stack_class": "R",

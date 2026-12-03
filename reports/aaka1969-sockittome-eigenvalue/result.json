@@ -10,37 +10,43 @@
   "stack": "Fortran (authors' CPC program SOCKITTOME; not recovered)",
   "stack_class": "Fortran",
   "claim": {
-    "text": "Printed p. 134, TEST RUN OUTPUT: first listed eigenvalue of the paper's 7x7 matrix is -0.4543725066494; absolute tolerance 5e-10 fixed in the queue before the rerun.",
+    "text": "Printed p. 134, TEST RUN OUTPUT: first listed eigenvalue of the paper's 7x7 matrix is -0.45337250664946; absolute tolerance 5e-10 fixed in the queue before the rerun.",
     "source": "paper-text",
     "values": [
       {
         "name": "largest_eigenvalue",
-        "paper": -0.4543725066494,
+        "paper": -0.45337250664946,
         "tol_abs": 5e-10,
-        "ours": null
+        "ours": -0.333353294195886
       }
     ]
   },
   "basis": "reimplemented",
-  "verdict": "blocked",
-  "cause": null,
-  "attempt": "The registered paper value conflicts with the high-resolution printed value: page 134 reads -4.5337250664946E-01, versus the immutable queue value -0.4543725066494. A source-based matrix transcription correction was also tried in the sandbox, but its diagnostic output does not agree with the printed spectrum; it is not accepted as ours. See note-to-scout.md and the retained diagnostic logs. The report remains blocked pending claim correction and validated transcription.",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The authors' archive fetch failed (DNS; log retained), so the printed p. 134 matrix was reimplemented. After a line-by-line transcription check, Jacobi diagonalization and an independent shifted-power iteration both returned -0.333353294195886, not the registered -0.45337250664946. The paper's printed first eigenvector has a max residual of 0.1088 against the transcribed matrix and printed eigenvalue, indicating an internal inconsistency in the printed test output. A 60-digit Decimal power iteration in a second sandbox pass returned -0.333353294195885900314754785786681728206288841531952561229527. The difference is 0.120019212298574, far outside 5e-10. See result.md and retained evidence.",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
     "reason": "The registered CPC archive endpoint could not be resolved (`curl: (6) Could not resolve host: cpc.cs.qub.ac.uk`).",
     "log": "reports/aaka1969-sockittome-eigenvalue/evidence/original-fetch.log"
   },
+  "second_pass": {
+    "description": "Different numerical environment: 60-digit Python Decimal shifted-power iteration over the printed matrix entries, independently implemented from the double-precision Jacobi and shifted-power pass.",
+    "command": "python_code=$(cat reports/aaka1969-sockittome-eigenvalue/impl/eigenvalue.py); tools/sandbox.sh aaka1969-sockittome-eigenvalue -- python3 -c \"$python_code\" --decimal",
+    "value": -0.3333532941958859,
+    "log": "reports/aaka1969-sockittome-eigenvalue/evidence/pass5-decimal.log"
+  },
   "gates": {
     "G1": "pass",
-    "G2": "fail",
-    "G3": "na",
+    "G2": "pass",
+    "G3": "pass",
     "G5": "na",
-    "G6": "na",
-    "cross_check": "na"
+    "G6": "pass",
+    "cross_check": "Jacobi diagonalization and shifted-power iteration agree in double precision; a 60-digit Decimal shifted-power pass independently confirms the eigenvalue. The paper's printed eigenvector has max residual 0.1088 against the transcribed matrix and printed eigenvalue."
   },
   "recipe": "reports/aaka1969-sockittome-eigenvalue/recipe.sh",
-  "queue_commit": "7a5377e7129d301988ef03e1026afa3d3cef39fc",
+  "queue_commit": "2d8fa86e3852d851ade650b65af630d80b1ea284",
   "evidence": [
     "reports/aaka1969-sockittome-eigenvalue/evidence/original-fetch.log",
     "reports/aaka1969-sockittome-eigenvalue/evidence/paper.pdf",
@@ -54,6 +60,9 @@
     "reports/aaka1969-sockittome-eigenvalue/evidence/eigenvalues-raster-crop.png",
     "reports/aaka1969-sockittome-eigenvalue/evidence/pass2-transcription-check.log",
     "reports/aaka1969-sockittome-eigenvalue/evidence/pass3-transcription-check.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass4-corrected-claim.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass5-decimal.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass7-final-recipe.log",
     "reports/aaka1969-sockittome-eigenvalue/note-to-scout.md"
   ],
   "replayed": []

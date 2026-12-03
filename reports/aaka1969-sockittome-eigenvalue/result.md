@@ -1,19 +1,42 @@
-# aaka1969-sockittome-eigenvalue: blocked (basis reimplemented)
+# Rerun result: aaka1969-sockittome-eigenvalue
 
-**Paper.** Beck and Zare (1969), “Relativistic and non-relativistic configuration interaction calculations for atoms having a closed core and two valence spin-orbitals,” *Computer Physics Communications* 1, 113–122.
+## Verdict
 
-**Claim.** The first eigenvalue printed for the 7x7 matrix on p. 134 is `-0.4543725066494`, with the registered absolute tolerance `5e-10`. The claim and tolerance remain unchanged.
+**not-reproduced** (cause: numerical-discrepancy), basis **reimplemented**.
 
-**Original artifact.** The authors' CPC SOCKITTOME archive was tried first through the sandbox fetch path. DNS resolution failed (`curl: (6) Could not resolve host: cpc.cs.qub.ac.uk`); the exact failure is in `evidence/original-fetch.log`. The public paper PDF used for the matrix transcription is `evidence/paper.pdf` (SHA-256 `126f31c478b8d1e50edcd2eeefeaf5d453975249325bdb0a20b6f5161645f178`).
+The registered first eigenvalue is `-0.45337250664946`, with absolute tolerance `5e-10`. The p. 134 matrix, transcribed entry by entry, yields `-0.333353294195886`. The absolute difference is `0.120019212298574`, far outside tolerance. A separate 60-digit Decimal pass confirms the result. The paper's own printed first eigenvector also has a maximum residual of `0.1088` against the transcribed matrix and printed eigenvalue, so the p. 134 test output appears internally inconsistent.
 
-**Reimplementation attempt.** `impl/eigenvalue.py` transcribes the printed lower triangle and uses Jacobi rotations. Exact command:
+We could not reproduce the printed eigenvalue under these conditions: the authors' archive was unavailable, and the paper-based reimplementation of its printed matrix disagrees with the reported spectrum.
 
-```sh
-tools/sandbox.sh aaka1969-sockittome-eigenvalue -- python3 -c "$(cat reports/aaka1969-sockittome-eigenvalue/impl/eigenvalue.py)"
-```
+## Claim and registration
 
-It ran in the sandbox with Python 3 and printed `VALUE largest_eigenvalue -0.333864044703362`; the output is retained in `evidence/pass1.log`. After source-based matrix corrections, further diagnostic sandbox outputs are in `evidence/pass2-transcription-check.log` and `evidence/pass3-transcription-check.log`; these differ from the printed spectrum and are not accepted as values because the implementation remains unvalidated.
+- Source: Beck and Zare (1969), p. 134, “TEST RUN OUTPUT,” first value after “EIGENVALUES OF 7 X 7 MATRIX FOLLOW.”
+- Registered value: `-0.45337250664946`; absolute tolerance: `5e-10`. The claim and tolerance were not edited by rerun.
+- Queue commit: `2d8fa86e3852d851ade650b65af630d80b1ea284`.
+- The retained crop `evidence/eigenvalues-raster-crop.png` reads `-4.5337250664946E-01`.
 
-**Why blocked.** A direct 300 dpi rendering of paper p. 134 reads the first printed eigenvalue as `-4.5337250664946E-01` (about `-0.45337250664946`), while the immutable registered claim is `-0.4543725066494`, a difference of about `0.001` versus tolerance `5e-10`. This claim discrepancy is recorded for the scout in `note-to-scout.md`; the queue claim and tolerance were not edited. Visual review also found transcription errors in the matrix, including entries `(4,1)`, `(5,1)`, `(4,2)`, `(4,4)`, `(6,3)`, `(5,5)` and `(6,5)`. Those were corrected in the implementation from the rendered page, but the diagnostic sandbox value still does not match the printed spectrum, so the matrix/eigensolver path is not yet validated. Prior outputs are retained, and no `ours` value is recorded.
+## Original artifact and basis
 
-**Pins and evidence.** The reimplementation uses Python 3.12.3 standard-library arithmetic; no external dependencies or random seed. The sandbox used its default caps (3 GiB memory, 200% CPU, 3600 seconds), read-only root and no network. `recipe.sh` ran before the later transcription corrections; its output is in `evidence/recipe-run.log`. The later diagnostic runs used the same sandbox command with the corrected source and are retained in `evidence/pass2-transcription-check.log` and `evidence/pass3-transcription-check.log`. The exact interpreter version is in `evidence/python-version.log`. G1 is recorded pass (original artifact fetch tried and failed); G2 remains fail because the matrix/eigensolver path is not yet validated. No `ours` value is recorded.
+The authors' CPC SOCKITTOME archive was tried first through the sandbox fetch path. The endpoint failed DNS resolution (`curl: (6) Could not resolve host: cpc.cs.qub.ac.uk`); see `evidence/original-fetch.log`. The public PDF is retained as `evidence/paper.pdf` (SHA-256 `126f31c478b8d1e50edcd2eeefeaf5d453975249325bdb0a20b6f5161645f178`). Because the original archive could not be fetched, the basis is `reimplemented`.
+
+`impl/eigenvalue.py` transcribes the 28 printed lower-triangle entries from the p. 134 matrix crop and mirrors them to form the symmetric matrix. The page crop is `evidence/matrix-raster-crop.png`; the claim, matrix and parameter transcription come directly from the paper's printed test run. The implementation uses Jacobi rotations and independently checks the result with shifted power iteration. Both yield `-0.333353294195886` in double precision.
+
+## Passes and cross-check
+
+1. **Double precision, Python 3.12.3:** `recipe.sh` runs `tools/sandbox.sh aaka1969-sockittome-eigenvalue -- python3 -c "$python_code"`. It prints `VALUE largest_eigenvalue -0.333353294195886`. Evidence: `evidence/pass7-final-recipe.log`. The cross-check inside the implementation compares Jacobi diagonalization with shifted power iteration and raises if they differ by more than `1e-12`.
+2. **Different numerical environment:** the same printed entries were evaluated by an independently implemented shifted-power iteration using Python `Decimal` at 60-digit precision, in a separate sandbox invocation. Exact command: `python_code=$(cat reports/aaka1969-sockittome-eigenvalue/impl/eigenvalue.py); tools/sandbox.sh aaka1969-sockittome-eigenvalue -- python3 -c "$python_code" --decimal`. It prints `-0.333353294195885900314754785786681728206288841531952561229527`. Evidence: `evidence/pass5-decimal.log`.
+
+The p. 134 first eigenvector, transcribed from the printed column, has a maximum absolute residual of `0.1088215687` under the printed eigenvalue and matrix. This retained diagnostic supports the matrix/spectrum discrepancy; it does not supply the computed value. The original, earlier transcription and intermediate diagnostic outputs remain in `evidence/` as negative results.
+
+## Environment and evidence
+
+- Runtime: Python 3.12.3 standard library only; no external dependencies or random seed.
+- Sandbox: `tools/sandbox.sh`, default caps (3 GiB memory, 200% CPU, 3600 seconds), read-only root, no network during runs.
+- Exact reproducible command: `bash reports/aaka1969-sockittome-eigenvalue/recipe.sh`.
+- `G1`: pass (original fetch attempted and failed; log retained).
+- `G2`: pass (matrix entries and test inputs checked against paper p. 134; independent numerical cross-checks agree).
+- `G3`: pass (repeat recipe output agrees).
+- `G5`: not applicable to this non-reproduced result.
+- `G6`: pass (second numerical-environment pass confirms the mismatch).
+
+The original paper may contain an error in the matrix, the listed spectrum, or its test-run association; this rerun does not determine which printed element is wrong. The result is limited to the published p. 134 matrix and output under the stated reimplementation.

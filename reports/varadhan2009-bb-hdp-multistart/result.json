@@ -76,6 +76,17 @@
       "why": "agrees with the record",
       "log": "reports/varadhan2009-bb-hdp-multistart/evidence/replay-2026-11-26T142952Z.log",
       "seconds": 76
+    },
+    {
+      "utc": "2026-12-03T15:40:13Z",
+      "kind": "clean",
+      "values": {
+        "converged runs": 287.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/varadhan2009-bb-hdp-multistart/evidence/replay-2026-12-03T154013Z.log",
+      "seconds": 79
     }
   ],
   "stack_class": "R",

@@ -1,0 +1,39 @@
+{
+  "paper": {
+    "title": "Relativistic and non-relativistic configuration interaction calculations for atoms having a closed core and two valence spin-orbitals",
+    "authors": [
+      "D.R. Beck",
+      "R.N. Zare"
+    ],
+    "year": 1969,
+    "venue": "Computer Physics Communications 1 (1969), 113\u2013122",
+    "doi": null,
+    "url": "https://web.stanford.edu/group/Zarelab/publinks/40.pdf"
+  },
+  "code": {
+    "url": "http://cpc.cs.qub.ac.uk/cpc/cgi-bin/processrequest.pl/?catid=aaka&usertype=fromsummary&deliverytype=www",
+    "commit": "CPC Program Library catalogue AAKA, program SOCKITTOME 1 (Fortran), summary lists aaka.gz (41 Kbytes); no commit id",
+    "archive": "Expected publisher archive aaka.gz; bytes unavailable at registration, so no archive hash",
+    "note": "The CPC download endpoint failed DNS on 2026-12-03 and exact and wildcard Wayback CDX queries returned no capture. The paper itself prints its test inputs (p. 133) and a TEST RUN OUTPUT including the 7x7 diagonalization (p. 134); if the original archive remains unavailable, reimplement from the paper and record basis=reimplemented."
+  },
+  "field": "physics (atomic structure)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "location": "Printed p. 134, TEST RUN OUTPUT, after 'EIGENVALUES OF 7 X 7 MATRIX FOLLOW': first eigenvalue; its test-run inputs and configurations are printed on p. 133.",
+    "paper_value": -0.4543725066494,
+    "metric": "First listed eigenvalue (largest algebraic eigenvalue) reported for the paper's 7x7 test Hamiltonian, in the printed test run.",
+    "determinism": "deterministic (fixed printed test inputs and no random component)",
+    "tolerance": {
+      "abs": 5e-10,
+      "basis": "Fixed before any rerun. The paper prints 13 significant digits for this eigenvalue; 5e-10 absolute permits small differences from finite-precision diagonalization while requiring about 1e-9 relative agreement, far tighter than a visually matching rounded result."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute for the printed 7x7 test case.",
+    "data_size": "None; all test inputs needed for the selected run are printed in the paper.",
+    "data_licence": "No external dataset; paper is publicly hosted. Original archive licence is unknown because archive bytes were not recoverable."
+  },
+  "why": "The paper supplies a fixed test case and reports a computed eigenvalue from the configuration-interaction matrix diagonalization, so the value requires executing the numerical method and can be checked even if the original program must be reimplemented.",
+  "registered": "2026-12-03T10:29:09Z"
+}

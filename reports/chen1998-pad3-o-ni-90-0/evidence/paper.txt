@@ -1,0 +1,551 @@
+                                  Computer Physics Communications 112 (1998) 911101
+
+
+
+
+    Computation of photoelectron and Auger-electron diffraction
+        III. Evaluation of angle-resolved intensities PAD3
+                                   X. Chen, G.R. Harp 1 , Y. Ueda, D.K. Saldin 2
+Department of Physics and Laboratory for Surface Studies, University of Wisconsin-Milwaukee, P.O. Box 413, Milwaukee, WI 53201, USA
+                                         Received 10 December 1996; revised 1 December 1997
+
+
+
+Abstract
+   In this paper, we describe the third part of a suite of computer programs for the computation of Auger- and photoelectron
+diffraction intensities, using the so-called concentric shell algorithm (CSA). The function of the present program is to
+calculate the diffraction intensities capable of being measured in a variety of different experimental configurations. The
+present program takes as its input the cluster transmission matrix calculated in the second part of this sequence of programs,
+as well as the spherical wave amplitudes of the atomic photoemission process, and other input specifying the type of
+experiment. The output of this program is a file containing the diffraction intensities in a form for direct comparison with
+experimental results. c 1998 Elsevier Science B.V.
+PACS: 61.14.Qp; 61.14.Dc; 68.35.Bs
+Keywords: Angle resolved; Core-level; Photoelectron; Auger; Electron diffraction; Surface structure; Multiple scattering; Electron
+spectroscopy
+
+
+
+
+   PROGRAM SUMMARY                                                       it is operable: DEC-alpha and Silicon Graphics workstations, and
+                                                                         CRAY and NEC supercomputers
+Title of program: PAD3
+                                                                         Operating systems under which the program has been tested:
+Catalogue identifier: ADIB                                               UNIX
+
+Program Summary URL:                                                     Program language used: FORTRAN-77
+http://www.cpc.cs.qub.ac.uk/cpc/summaries/ADIB
+                                                                         Memory required to execute with typical data: 1.7 mega-words
+Program obtainable from: CPC Program Library, Queen’s Univer-
+sity of Belfast, N. Ireland                                              No. of bits in a word: 64
+
+Licensing provisions: none                                               No. of processors used: 1
+
+Computer for which the program is designed and others on which           Has the code been vectorised or parallelized? No
+
+ 1 Permanent address: Department of Physics and Astronomy, Ohio University, Athens, OH 45701.
+ 2 Corresponding author; e-mail: dksaldin@csd.uwm.edu.
+
+
+
+0010-4655/98/$19.00 c 1998 Elsevier Science B.V. All rights reserved.
+PII S 0 0 1 0 - 4 6 5 5 ( 9 8 ) 0 0 0 3 2 - 0
+
+
+
+
+                                                           COMPHY 1349
+92                                  X. Chen et al. / Computer Physics Communications 112 (1998) 911101
+
+
+No. of bytes in distributed program, including test data, etc.:           Restrictions on the complexity of the problem
+33917                                                                     For photoelectron diffraction, only s, p, d, and f core-level emis-
+                                                                          sion are allowed in the present code.
+Distribution format: uuencoded compressed tar file
+                                                                          Typical running time
+Keywords: Angle resolved, core-level, photoelectron, Auger, elec-         For the test run, the PAD3 program took 23 seconds to execute
+tron diffraction, surface structure, multiple scattering, electron        on a Silicon Graphics Indigo2 computer equipped with an R10000
+spectroscopy                                                              processor.
+
+Nature of physical problem                                                Unusual features of the program
+Multiple scattering cluster calculation of angle-resolved core-           None.
+level photoelectron diffraction and Auger-electron diffraction via
+a concentric-shell algorithm (CSA).
+
+
+     LONG WRITE-UP
+
+
+1. Introduction
+
+   X-ray photoelectron diffraction (PD) and Auger-electron diffraction (AD) are useful tools for the investi-
+gation of surface crystallography. Recent work has shown that the angular-momentum character of an emitted
+atomic core electron is an important determinant of the form of Auger- and photoelectron diffraction pat-
+terns [1], especially for low energies of the emitted electron. The diffraction pattern will also be sensitive
+to the details of the experimental geometry. In contrast, for higher electron kinetic energies, atomic scattering
+factors are very forward peaked, and the resulting diffraction pattern will be much less sensitive to the character
+of the initially photoemitted wave.
+   In this, paper III of our set of papers, we will describe, in some detail, some common experimental configu-
+rations, and will show how the present program may be used to simulate the diffraction intensities expected in
+each case. Both PD and AD will be considered.
+
+
+2. Photoemission: transforming from the laboratory frame to the frame of reference of the sample
+                                                                                                                                 0
+                                                                                                          (0)
+   In paper I [4] of this set, we described the calculation by the PAD1 program of the amplitude, BnL       c ,L
+                                                                                                                 , of the
+spherical wave representing the electron emitted from an atomic core state of quantum numbers nLc into an
+outgoing state of angular momentum L. This primed amplitude refers to the laboratory frame of reference, a0 ,
+the z -axis of which is parallel to the magnetic vector potential A. These amplitudes are read in by the present
+program, PAD3. In order to calculate the wavefunction after the electron’s scattering by the surrounding cluster
+                                                                           (0)
+of atoms, it is necessary first to transform these amplitudes into those, BnL c ,L
+                                                                                   , defined instead with respect to a
+frame of reference a = (x, y, z ) fixed relative to the sample. This may be done with the aid the rotation matrix
+elements [3],
+                                0
+      Dm(l)0 ,m (a, a0 ) = eim γ+imα dm(l)0 ,m (β) ,                                                                                    (1)
+
+where α, β and γ are the Euler angles relating the two frames of reference. The functions dm(l)0 ,m (β) are
+determined by the expression
+                                                  1/2
+                            (l + m0 )!(l − m0 )!                     m0 +m              m0 −m       0     0
+                                                                                                    (m −m,m +m)
+      dm(l)0 ,m (β) =                                     cos(β/2)            sin(β/2)            Pl−m 0        (cos β) ,               (2)
+                             (l + m)!(l − m)!
+                                         X. Chen et al. / Computer Physics Communications 112 (1998) 911101        93
+
+where the functions Plm,n (x) are the Jacobi polynomials. The quantities dm(l)0 ,m (β) obey the symmetry relations
+
+      dm(l)0 ,m (β) = d−m,−m
+                       (l)
+                            0 (β)                                                                                (3)
+and
+                                     0
+      dm(l)0 ,m (β) = (−)m+m dm,m
+                              (l)
+                                  0 (β)                                                                          (4)
+and can be calculated for m0 ≥ 0 and | m |≤ m0 by using the following recurrence relations:
+                                                               0
+                         0 ,m (β) = (2l + 1)[(l + 1) cos β − mm /l]dm0 ,m (β) · · ·
+      bl+1,m bl+1,m0 dm(l+1)                                        (l)
+
+
+                                              −((l + 1)/l)bl,mbl,m0 dm(l−1)
+                                                                        0 ,m (β) ,                               (5)
+                √
+where bl,m =        l2 − m2 , and the initial values are
+                                                   1/2
+             0            0          (2m0 )!                      m0 +m          m0 −m
+      dm(m0 ,m) (β) = 2−m        0          0
+                                                         cos(β/2)        sin(β/2)                                (6)
+                              (m + m)!(m − m)!
+and
+                                                                  1/2
+             0                       (2m0 + 1)                                                       0
+      dm(m0 ,m+1) (β) =                                                   ((m0 + 1) cos β − m)dm(m0 ,m) (β) .    (7)
+                              (m0 + m + 1)(m0 − m + 1)
+Combining above equations, one may write
+                                                    1/2               0
+     (l)                 −imφ   (l + m0 )!(l − m0 )!      (cos(θε /2))m +m (m0 −m,m0 +m)
+   Dm0 m (θε , φ ε ) = e                                                  P 0            (cos θε ) ,             (8)
+                                 (l + m)!(l − m)!         (sin(θε /2))m0−m l−m
+where the Euler angles α, β and γ are set equal to θε , φ ε and zero, respectively. The angles θε and φ ε are the
+polar and azimuthal angles of the magnetic vector potential A (which is also parallel to the electric-field vector
+ of the electromagnetic wave) relative to the sample’s frame of reference.
+                                                                                   (0)
+  These matrix elements allow the calculation of the spherical wave amplitudes BnL   c ,L
+                                                                                          in the sample’s reference
+                               0
+                   (0)
+frame from those BnL    c ,L
+                             in the laboratory frame by means of the linear relation
+      (0)
+                X                      (0)0
+    BnL c ,lm
+              =   Dm(l)0 m (θε , φ ε )BnL c ,lm
+                                               0 .                                                               (9)
+                   m0
+
+This relation enables the computation of angle-resolved photoemission intensities for arbitrary directions of the
+X-ray polarization vector relative to a sample.
+
+
+3. Angle-resolved photoelectron diffraction intensities
+                                      (0)
+   The spherical wave amplitudes BnL    c ,L
+                                             , calculated as described above, are then used to evaluate the measurable
+far-field intensity distribution after the scattering of the emitted electron by the cluster of atoms surrounding
+the emitter. The angle-resolved photoelectron intensity distribution may be evaluated from [2]
+                                                                      2
+                   X X                        X
+                                    (0)                     l0
+      IPD (k̂) =                   BnL c ,L
+                                                    SLL0 (−i) YL0 (k̂) exp{−z/λ cos(θ)} ,                       (10)
+                    Lc    L                    L0
+
+where λ is the inelastic scattering length of the electron, z the depth of the emitter below the surface of the
+sample, and θ the angle between the detected wavevector k and the surface normal. The above expression
+implies that the emitted angular momentum components L arising from the same core state, characterized by
+Lc , are mutually coherent, while those from different core states are assumed to be mutually incoherent.
+94                                X. Chen et al. / Computer Physics Communications 112 (1998) 911101
+
+
+
+
+Fig. 1. (a) Schematic diagram of the experimental geometry PD1. The sample and X-ray beam are fixed, with the sample normal in the
+plane, defined as the X-ray plane, containing incident the X-ray beam and the X-ray polarization vector. Angle-resolved PD intensities are
+measured by moving the detector to scan both the θ and φ angles.
+(b) Schematic diagram of the experimental geometry PD2. The X-ray beam and detector are fixed, with the incident X-ray beam, electron
+exit direction, and sample normal in the same plane, and with an angle of 75◦ between electron exit direction and that of the incident X-ray
+beam. Angle-resolved PD intensities are measured by rotating the sample to scan both the φ and θ detection angles.
+(c) Schematic diagram of the experimental geometry of PD3. The X-ray beam is fixed, with the sample normal and the electron exit
+direction in the X-ray plane (as defined in (a)). Angle-resolved PD intensities are measured by moving the detector to scan θ and by
+rotating the sample to scan φ.
+(d) Schematic diagram of the experimental geometry PD4. The X-ray beam and detector are fixed, with the electron exit direction being
+in the X-ray plane, which is tilted by an angle θ off the sample normal. Angle-resolved PD intensities are measured by rotating the sample
+to vary θ and φ.
+
+
+4. Angle-resolved Auger electron diffraction intensities
+  In the case of Auger emission, we assume that the emitted electron’s angular momentum channels L are
+mutually incoherent. This implies that the angular distribution of an Auger electron diffraction pattern may be
+evaluated from [2],
+
+                                                            2
+                   X             X
+                         (0)                     l0
+      IAD (k̂) =        BAug,L         SLL0 (−i) YL0 (k̂) exp{−z/λ cos(θ)}                                                           (11)
+                    L             L0
+
+                       (0)
+where the amplitudes BAug,L are related to the matrix elements for Auger transitions, and read in from the data
+file cluster.out created by the PAD1 program. Isotropic Auger emission may be ensured by requiring that
+the amplitudes of the emitted waves of different magnetic quantum numbers m, corresponding to a particular
+azimuthal quantum number l, are taken to be equal, i.e. that
+
+       (0)
+      BAug,lm ≡ BAug,l
+                 (0)
+                       .                                                                                                             (12)
+                          X. Chen et al. / Computer Physics Communications 112 (1998) 911101                95
+
+
+
+
+                                                 Fig. 1 2 continued.
+
+
+5. Overview of PAD programs
+
+   Angle-revolved Auger- and photoelectron diffraction intensities may be simulated with our suite of PAD
+programs, by running PAD1, PAD2, and PAD3 in sequence as shown in the flow chart of Fig. 1 of paper I
+of this set. The sequence is important, for PAD2 and PAD3 may be correctly compiled only after PAD1 is
+executed. This is due to the fact that an include file generated by PAD1 determines the sizes of arrays in the
+PAD2 and PAD3 programs, depending on the details of the calculation to be attempted.
+   In summary, PAD1 sets up a concentric-shell cluster and control parameters, PAD2 calculates the cluster
+transmission matrix, and PAD3 calculates the angle-resolved Auger- and photoelectron diffraction patterns for
+a choice of type of experiment.
+
+
+
+6. Program structure of PAD3
+
+   In the current program package, four types of PD experiments may be modelled by the code. The switch
+between those experiment types is controlled by the parameter, NGEO:
+ (1) NGEO=0, AD0 mode for Auger electron diffraction (geometry independent);
+ (2) NGEO=1, PD1 mode, as shown in Fig. 1a;
+ (3) NGEO=2, PD2 mode, a typical ESCA lab geometry, as shown in Fig. 1b;
+ (4) NGEO=3, PD3 mode, as shown in Fig. 1c;
+ (5) NGEO=4, PD4 mode, as shown in Fig. 1d.
+   The main program of PAD3 calls the subroutine READZ to get the distance of cluster below the surface
+from FORTRAN unit 4, and then calls READTOT to read in the elements of the cluster transmission matrix
+from unit 6. The main program then calls routines EXPTAD, EXPTPD1, EXPTPD2, EXPTPD3, or EXPTPD4
+depending on the value of the parameter, NGEO.
+96                             X. Chen et al. / Computer Physics Communications 112 (1998) 911101
+
+                                     (0)
+   EXPTAD reads from unit 6 BAug,L        , the spherical wave amplitudes of Auger emitted electrons. Then AD
+intensities are calculated from Eq. (11), within a DO loop over the detection angles, θ and φ.
+                                                                           (0)0
+   EXPTPD1 reads from unit 6, the spherical-wave amplitudes BnL                c ,L
+                                                                                    , in the laboratory frame of reference, of
+the waves immediately after emission by the excited atom, and the direction of the X-ray polarization vector,
+as specified by the polar angles (θε , φ ε ), relative to the sample’s reference frame. EXPTPD1 then calls routine
+                                               (0)0                             (0)
+ROTMTRX to re-express the amplitudes BnL         c ,L
+                                                      in terms of those, BnL       c ,L
+                                                                                        in the sample’s reference frame. Then,
+PD intensities are calculated using Eq. (10) from within a DO loop over the detection angles, θ and φ.
+                                                                        (0)0
+   EXPTPD2 reads from unit 6 the spherical-wave amplitudes BnL            c ,L
+                                                                               , in the laboratory frame of reference, of the
+waves immediately after emission by the excited atom. Then, from within a DO loop over the detection angles,
+θ and φ, the directions θε and φ ε of the X-ray polarization vector relative to the sample’s reference frame, are
+                                                                                                                                 0
+found by routine EULERTRFM. EXPTPD2 then calls the routine ROTMTRX to re-express the amplitudes BL(0)
+                     (0)
+in terms of those BnL  c ,L
+                            in the crystal reference frame. PD intensities are calculated using Eq. (10) and then
+averaged over several directions of the X-ray polarization vector (NAVG) for this plane-polarized radiation.
+                                                                        (0)0
+   EXPTPD3 reads from unit 6 the spherical-wave amplitudes BnL            c ,L
+                                                                               , in the laboratory frame of reference, of the
+waves immediately after emission by the excited atom, and θε the polar angle of the X-ray polarization vector
+in the sample’s reference frame. Then, from within a loop over the detection angles, θ and φ, the azimuthal
+angle φ ε of the X-ray polarization is equated to the azimuthal angle, φ, of detection. EXPTPD3 then calls the
+                                                          (0)0                             (0)
+routine ROTMTRX to re-express the amplitudes BnL            c ,L
+                                                                 in terms of those BnL       c ,L
+                                                                                                  in the crystal reference frame.
+PD intensities are calculated using Eq. (10).
+                                                                          (0)0
+   EXPTPD4 reads from unit 6 the spherical-wave amplitudes BnL                c ,L
+                                                                                   , in the laboratory frame of reference, of
+the waves immediately after emission by the excited atom, Then, from within a loop over the detection angles,
+θ and φ, the directions θε and φ ε of the X-ray polarization vector are calculated by the routine EULERTRFM.
+                                                                                                   (0)
+EXPTPD4 calls ROTMTRX to re-express these amplitudes in terms of those BnL                           c ,L
+                                                                                                          in the crystal reference
+frame. PD intensities are calculated using Eq. (10).
+
+
+7. Input and output
+
+  The input and include files of PAD3 are generated automatically by PAD1 and PAD2. PAD3 outputs the
+simulated PD pattern on FORTRAN unit 9.
+
+
+8. Test run
+
+  The test run from the supplied input data file calculates core-level O-1s PD, for an electron kinetic energy
+of 60 eV, for experiment type of PD3, illustrated in Fig. 1c of paper III of this set of papers. The O atom is
+assumed to occupy the 4-fold hollow site on a Ni(001) surface. In this run the full multiple-scattering option
+(IFWD=0) is assumed.
+
+
+9. Other sample output
+
+  In addition to the output from the above test run, angle-resolved O-1s PD patterns from the same system,
+and the same electron kinetic energy, from the four experimental configurations, PD1, PD2, PD3, and PD4, are
+plotted as stereographic projections in Figs. 2a1d, respectively. The patterns are displayed in such a way that
+their centers mark the projection of the surface normal, and the edges of the patterns correspond to the polar
+                                X. Chen et al. / Computer Physics Communications 112 (1998) 911101                                  97
+
+
+
+
+Fig. 2. (a) Simulated O-1s photoelectron diffraction pattern from an O/Ni(001)1p(2x2) surface, and the experimental geometry PD1
+(θε = 45◦ , φε = 0◦ ), illustrated in Fig. 1a.
+(b) Same as (a), except from the experimental geometry PD2, illustrated in Fig. 1b.
+(c) Same as (a), except from the experimental geometry PD3 (θε = 45◦ ), shown in Fig. 1c.
+(d) Same as (a), except from the experimental geometry PD4, as illustrated in Fig. 1d. Note that, in this geometry, the symmetry of the
+diffraction pattern differs from that of the sample.
+
+angle of detection, θ = 85o . It is apparent that the diffraction patterns expected from these different experimental
+geometries vary significantly for this low electron kinetic energy (60 eV).
+   For comparison, we show in Fig. 3 a simulated O KL23 L23 Auger diffraction pattern (for an electron kinetic
+energy of 504 eV) for the same hollow site adsorption on a Ni(001) surface of the O atom. In this case, the
+outward-scattering (OS) approximation was assumed (IFWD=1), and the scattering cluster included all atoms
+at distances up to 15 A from the emitter.
+
+
+Acknowledgements
+
+  D.K.S. acknowledges support for this work from the National Science Foundation (Grant No. DMR-9320275)
+and from the Donors of the Petroleum Research Fund, administered by the American Chemical Society. The
+authors are grateful to Drs. S. Kono and T. Abukawa of the Research Institute for Scientific Measurements,
+98                              X. Chen et al. / Computer Physics Communications 112 (1998) 911101
+
+
+
+
+          Fig. 3. Simulated O KL23 L23 angle-resolved Auger electron diffraction pattern from a O/Ni(001)1p(2x2) surface.
+
+Tohoku University, Japan, for stimulating discussions and for suggestions for writing and modifying this suite
+of programs.
+
+
+References
+
+[1] See, e.g., X. Chen, G.R. Harp, D.K. Saldin, J. Vac. Sci. Technol. A 12 (1994) 428.
+[2] D.K. Saldin, G.R. Harp, X. Chen, Phys. Rev. B 48 (1993) 8234.
+[3] V. Fritzsche, J. Phys. Condens. Matter 2 (1990) 1413; 2 (1990) 9735.
+[4] X. Chen, D.K. Saldin, Comput. Phys. Commun. 112 (1998) 67, paper I.
+                         X. Chen et al. / Computer Physics Communications 112 (1998) 911101   99
+
+  TEST RUN OUTPUT
+
+pattern.dat: Output file from pad3.f (stream 9)
+             (Only first 3 pages of this file are appended here)
+Theta,Phi,Intensity
+ 90   0 0.110E+00
+ 90   1 0.109E+00
+ 90   2 0.108E+00
+ 90   3 0.105E+00
+ 90   4 0.102E+00
+ 90   5 0.985E-01
+ 90   6 0.946E-01
+ 90   7 0.905E-01
+ 90   8 0.866E-01
+ 90   9 0.830E-01
+ 90 10 0.799E-01
+ 90 11 0.774E-01
+ 90 12 0.757E-01
+ 90 13 0.748E-01
+ 90 14 0.747E-01
+ 90 15 0.754E-01
+ 90 16 0.768E-01
+ 90 17 0.789E-01
+ 90 18 0.816E-01
+ 90 19 0.848E-01
+ 90 20 0.885E-01
+ 90 21 0.925E-01
+ 90 22 0.969E-01
+ 90 23 0.101E+00
+ 90 24 0.106E+00
+ 90 25 0.111E+00
+ 90 26 0.116E+00
+ 90 27 0.120E+00
+ 90 28 0.124E+00
+ 90 29 0.127E+00
+ 90 30 0.130E+00
+ 90 31 0.131E+00
+ 90 32 0.132E+00
+ 90 33 0.131E+00
+ 90 34 0.130E+00
+ 90 35 0.127E+00
+ 90 36 0.123E+00
+ 90 37 0.119E+00
+ 90 38 0.115E+00
+ 90 39 0.110E+00
+ 90 40 0.106E+00
+ 90 41 0.102E+00
+ 90 42 0.990E-01
+ 90 43 0.965E-01
+ 90 44 0.950E-01
+ 90 45 0.945E-01
+ 90 46 0.950E-01
+ 90 47 0.965E-01
+ 90 48 0.990E-01
+ 90 49 0.102E+00
+ 90 50 0.106E+00
+100                  X. Chen et al. / Computer Physics Communications 112 (1998) 911101
+
+  90 51 0.110E+00
+  90 52 0.115E+00
+  90 53 0.119E+00
+  90 54 0.123E+00
+  90 55 0.127E+00
+  90 56 0.130E+00
+  90 57 0.131E+00
+  90 58 0.132E+00
+  90 59 0.131E+00
+  90 60 0.130E+00
+  90 61 0.127E+00
+  90 62 0.124E+00
+  90 63 0.120E+00
+  90 64 0.116E+00
+  90 65 0.111E+00
+  90 66 0.106E+00
+  90 67 0.101E+00
+  90 68 0.969E-01
+  90 69 0.925E-01
+  90 70 0.885E-01
+  90 71 0.848E-01
+  90 72 0.816E-01
+  90 73 0.789E-01
+  90 74 0.768E-01
+  90 75 0.754E-01
+  90 76 0.747E-01
+  90 77 0.748E-01
+  90 78 0.757E-01
+  90 79 0.774E-01
+  90 80 0.799E-01
+  90 81 0.830E-01
+  90 82 0.866E-01
+  90 83 0.905E-01
+  90 84 0.946E-01
+  90 85 0.985E-01
+  90 86 0.102E+00
+  90 87 0.105E+00
+  90 88 0.108E+00
+  90 89 0.109E+00
+  90 90 0.110E+00
+  90 91 0.109E+00
+  90 92 0.108E+00
+  90 93 0.105E+00
+  90 94 0.102E+00
+  90 95 0.985E-01
+  90 96 0.946E-01
+  90 97 0.905E-01
+  90 98 0.866E-01
+  90 99 0.830E-01
+  90 100 0.799E-01
+  90 101 0.774E-01
+  90 102 0.757E-01
+  90 103 0.748E-01
+  90 104 0.747E-01
+  90 105 0.754E-01
+  90 106 0.768E-01
+  90 107 0.789E-01
+                   X. Chen et al. / Computer Physics Communications 112 (1998) 911101   101
+
+90 108 0.816E-01
+90 109 0.848E-01
+90 110 0.885E-01
+90 111 0.925E-01
+90 112 0.969E-01
+90 113 0.101E+00
+90 114 0.106E+00
+90 115 0.111E+00
+90 116 0.116E+00
+90 117 0.120E+00
+90 118 0.124E+00
+90 119 0.127E+00
+90 120 0.130E+00
+90 121 0.131E+00
+90 122 0.132E+00
+90 123 0.131E+00
+90 124 0.130E+00
+90 125 0.127E+00
+90 126 0.123E+00
+90 127 0.119E+00
+90 128 0.115E+00
+90 129 0.110E+00
+90 130 0.106E+00
+90 131 0.102E+00
+90 132 0.990E-01
+90 133 0.965E-01
+90 134 0.950E-01
+90 135 0.945E-01
+90 136 0.950E-01
+90 137 0.965E-01
+90 138 0.990E-01
+90 139 0.102E+00
+90 140 0.106E+00
+90 141 0.110E+00
+90 142 0.115E+00
+90 143 0.119E+00
+90 144 0.123E+00
+90 145 0.127E+00
+90 146 0.130E+00
+90 147 0.131E+00
+90 148 0.132E+00
+90 149 0.131E+00
+90 150 0.130E+00
+90 151 0.127E+00
+90 152 0.124E+00
+90 153 0.120E+00
+90 154 0.116E+00
+90 155 0.111E+00
+90 156 0.106E+00
+90 157 0.101E+00
+90 158 0.969E-01
+90 159 0.925E-01
+90 160 0.885E-01
+90 161 0.848E-01
+90 162 0.816E-01
+90 163 0.789E-01
+90 164 0.768E-01
+

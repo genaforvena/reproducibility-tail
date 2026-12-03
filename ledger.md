@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-190 papers attempted.
+191 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 6 |
-| - | blocked or not yet run | 36 |
+| - | blocked or not yet run | 37 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 24, statistics 6
-By stack: C/C++ 27, Fortran 141, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
-By decade: 0 1, 1960 7, 1970 22, 1980 17, 1990 58, 2000 53, 2010 32
+By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 25, statistics 6
+By stack: C/C++ 27, Fortran 142, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
+By decade: 0 1, 1960 7, 1970 22, 1980 17, 1990 59, 2000 53, 2010 32
 
 Data as of 2026-12-03T03:52:30Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-03T03:52:30Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-190 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+191 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **977 candidates considered from 4 of 4 frames: 185 attempted (19%), 185 unreachable, 607 rejected.**
 
@@ -259,7 +259,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the catalogue identifier AARR. No paper identity, method description or code archive was recovered from the summary index and targeted archive searches; without a method description, there is no basis to rebuild the computation or locate a claim. No paper code was run. | wayback, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the catalogue identifier ADYU. No paper identity, method description or code archive was recovered from the summary index and targeted archive searches; without a method description, there is no basis to rebuild the computation or locate a claim. No paper code was run. | wayback, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 125 (did not run), not-possible 4 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 125 (did not run), not-possible 5 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
 
 ## Results
 
@@ -346,6 +346,7 @@ Authors' original artifact, among all attempted papers: failed 125 (did not run)
 | [carlson1981-elliptic-577](reports/carlson1981-elliptic-577/result.md) | numerics · 1981 · Fortran | RJ(2,3,4,5) from the Algorithm 577 subroutine RJ, called with ERRTOL = 1.D-3 by the RJ test driver (check value in the driver comment: 0.14297 57966 71567 53833 23308). Registered tol_abs 1.4297579667156755e-4 (ERRTOL 1e-3 times the value). (rj_2345) [shipped reference output] | 0.142976 ± 0.000142976 | 0.142976 | -2.77556e-17 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [celledoni2010-frb-903](reports/celledoni2010-frb-903/result.md) | numerics · 2010 · Fortran | Line 14 of the shipped reference output Fortran77/Drivers/out_example0.dat (inside 903.zip): the first component of the output angular momentum PIOUT(1) after one exact step (Np = 0) of length h = 0.1 for the free rigid body, from init_example0.dat. Registered value -0.7088447919224319, absolute tolerance 1e-10, fixed before any run. The claim is the code's own printed output, not a table value from the paper. (PIOUT1_h0p1) [shipped reference output] | -0.708845 ± 1e-10 | -0.708845 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [chase1969-filon-quadrature-353-corrected](reports/chase1969-filon-quadrature-353-corrected/result.md) | numerics · 1969 · Fortran | The FSER1 approximate value for the driver’s first integral case, F(X)=1 and M=1, taken from the shipped output reference. (FSER1 approximate integral, F(X)=1, M=1) [shipped reference output] | -4.28771e-08 ± 5e-14 | -4.28771e-08 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [chen1998-pad3-o-ni-90-0](reports/chen1998-pad3-o-ni-90-0/result.md) | physics · 1998 · Fortran | Test run output, p. 99, pattern.dat first row: O-1s intensity at theta=90 degrees and phi=0 degrees for 60 eV photoemission from O/Ni(001)-p(2x2). (PAD3 O-1s intensity (theta=90, phi=0)) | 0.11 ± 0.0005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [clemm1969-mathieu-352](reports/clemm1969-mathieu-352/result.md) | numerics · 1969 · Fortran | a_5(5), the even Mathieu characteristic value at R = 5, Q = 5, as printed in the Computed column of TEST05 in the shipped reference output res. Registered tolerance: abs 1e-5. (a_5(5) (even)) [shipped reference output] | 25.55 ± 1e-05 | 25.55 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [costantini1997-bvspis-770](reports/costantini1997-bvspis-770/result.md) | numerics · 1997 · Fortran | The shipped Drivers/Dp/RES member of Netlib 770.gz prints -0.159087947 in EXAMPLE N.1 under VALUES OF THE FIRST DERIVATIVES AT THE KNOTS / I D(I), row 0: the D(0) spline coefficient computed by the authors' double-precision DBVSDR driver from the fixed 11 points in data1 (N=3, K=1, OPT=210, EPS=KMAX=MAXSTP=0). Absolute tolerance 1e-7 (EXAMPLE 1 D(0) (shipped RES)) [shipped reference output] | -0.159088 ± 1e-07 | -0.159088 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [damore1999-invltf-796](reports/damore1999-invltf-796/result.md) | numerics · 1999 · Fortran | The computed inverse Laplace value FCAL for test function 4 at t=12.0, as printed in the authors' shipped res. (FCAL test function 4, t=12.0 (shipped res)) [shipped reference output] | 10.1262 ± 5e-06 | 10.1262 | 1e-06 | 20% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |

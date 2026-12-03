@@ -1,0 +1,47 @@
+run_exit=2
+total 40
+drwx------  2 mesh-home mesh-home 4096 Dec  3 00:14 .
+drwx------ 14 mesh-home mesh-home 4096 Dec  3 00:14 ..
+-rw-------  1 mesh-home mesh-home 5139 Dec  3 00:14 cgpt1-4.gen
+-rw-------  1 mesh-home mesh-home 1455 Dec  3 00:14 copper.sta
+-rw-------  1 mesh-home mesh-home   39 Dec  3 00:14 input.txt
+-rw-------  1 mesh-home mesh-home    0 Dec  3 00:14 phipsi.out
+-rw-------  1 mesh-home mesh-home    0 Dec  3 00:14 phipsi.spg
+-rw-------  1 mesh-home mesh-home  559 Dec  3 00:14 stderr.txt
+-rw-------  1 mesh-home mesh-home 2805 Dec  3 00:14 stdout.txt
+-rw-------  1 mesh-home mesh-home 4309 Dec  3 00:14 strain.out
+4: MESSAGE SBGBBG: SBGBBG COMPILED FOR OPERATING SYSTEM  = UNIX                          
+12: MESSAGE SBGBBG: MAIN MENU
+25: MESSAGE DATA: START OF SUBROUTINE DATA!
+26: MESSAGE DATA: INPUT FROM TERMINAL = 1
+27: MESSAGE DATA: INPUT FROM FILE     = 2
+28: MESSAGE DATA: RETURN TO MAIN MENU = 0
+36: MESSAGE DATA: READING DIFFRACTION DATA FROM SAMPLE FILE!
+37: MESSAGE DATA: DIFFRACTION DATA HAVE BEEN READ!
+41: MESSAGE DATA: READING DIFFRACTION DATA FROM STANDARD FILE!
+43: MESSAGE DATA: STANDARD DATA HAVE BEEN READ!
+44: MESSAGE DATA: END OF SUBROUTINE DATA!
+67: MESSAGE TENSOR: START OF CALCULATION
+68: MESSAGE TENSOR:
+77: MESSAGE STRAIN: START OF SUBROUTINE STRAIN!
+78: MESSAGE STRAIN: CALCULATION WITH STRAIN FREE ANGLES   = 1
+83: MESSAGE STRAIN: END OF SUBROUTINE STRAIN
+84: MESSAGE PHIPSI: START OF SUBROUTINE PHIPSI!
+85: MESSAGE PHIPSI:  
+91: MESSAGE PHIPSI:  
+At line 2110 of file /work/recovered/sbgbbg.for (unit = 5, file = 'stdin')
+Fortran runtime error: End of file
+
+Error termination. Backtrace:
+#0  0x7dedfdee6e2e in list_formatted_read_scalar
+	at ../../../libgfortran/io/list_read.c:2554
+#1  0x55d8bad3aa23 in ???
+#2  0x55d8bad3f781 in ???
+#3  0x55d8bad4b633 in ???
+#4  0x55d8bad2121e in ???
+#5  0x7dedfd82a1c9 in __libc_start_call_main
+	at ../sysdeps/nptl/libc_start_call_main.h:58
+#6  0x7dedfd82a28a in __libc_start_main_impl
+	at ../csu/libc-start.c:360
+#7  0x55d8bad21244 in ???
+#8  0xffffffffffffffff in ???

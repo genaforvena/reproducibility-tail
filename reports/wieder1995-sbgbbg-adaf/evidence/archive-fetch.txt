@@ -1,0 +1,11 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  1718  100  1718    0     0   1260      0  0:00:01  0:00:01 --:--:--  1261
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0100  103k  100  103k    0     0  46741      0  0:00:02  0:00:02 --:--:--  432k
+4d729ebf43e643d7b3d28618534fff0e02e6bd20b7fb9556377797526650df3f  /work/adaf_v1_0.zip
+Archive:  /work/adaf_v1_0.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+   106771  2023-05-29 11:25   SBGBBG, a program to evaluate the macroscopic strainstress tensor of a polycrystalline sample from X-ray reflection positions/adaf_v1_0.gz
+---------                     -------
+   106771                     1 file

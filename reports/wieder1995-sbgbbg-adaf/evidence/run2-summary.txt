@@ -1,0 +1,42 @@
+run_exit=2
+total 36
+drwx------  2 mesh-home mesh-home 4096 Dec  3 00:13 .
+drwx------ 13 mesh-home mesh-home 4096 Dec  3 00:13 ..
+-rw-------  1 mesh-home mesh-home 5139 Dec  3 00:13 cgpt1-4.gen
+-rw-------  1 mesh-home mesh-home 1455 Dec  3 00:13 copper.sta
+-rw-------  1 mesh-home mesh-home   37 Dec  3 00:13 input.txt
+-rw-------  1 mesh-home mesh-home  559 Dec  3 00:13 stderr.txt
+-rw-------  1 mesh-home mesh-home 2703 Dec  3 00:13 stdout.txt
+-rw-------  1 mesh-home mesh-home  324 Dec  3 00:13 strain.out
+4: MESSAGE SBGBBG: SBGBBG COMPILED FOR OPERATING SYSTEM  = UNIX                          
+12: MESSAGE SBGBBG: MAIN MENU
+25: MESSAGE DATA: START OF SUBROUTINE DATA!
+26: MESSAGE DATA: INPUT FROM TERMINAL = 1
+27: MESSAGE DATA: INPUT FROM FILE     = 2
+28: MESSAGE DATA: RETURN TO MAIN MENU = 0
+36: MESSAGE DATA: READING DIFFRACTION DATA FROM SAMPLE FILE!
+37: MESSAGE DATA: DIFFRACTION DATA HAVE BEEN READ!
+41: MESSAGE DATA: READING DIFFRACTION DATA FROM STANDARD FILE!
+43: MESSAGE DATA: STANDARD DATA HAVE BEEN READ!
+44: MESSAGE DATA: END OF SUBROUTINE DATA!
+67: MESSAGE TENSOR: START OF CALCULATION
+68: MESSAGE TENSOR:
+77: MESSAGE STRAIN: START OF SUBROUTINE STRAIN!
+78: MESSAGE STRAIN: CALCULATION WITH STRAIN FREE ANGLES   = 1
+83: MESSAGE STRAIN: CALCULATION WITH STRAIN FREE ANGLES   = 1
+At line 1674 of file /work/recovered/sbgbbg.for (unit = 5, file = 'stdin')
+Fortran runtime error: End of file
+
+Error termination. Backtrace:
+#0  0x7293c9ee6e2e in list_formatted_read_scalar
+	at ../../../libgfortran/io/list_read.c:2554
+#1  0x62c0c875738b in ???
+#2  0x62c0c876c77c in ???
+#3  0x62c0c8778633 in ???
+#4  0x62c0c874e21e in ???
+#5  0x7293c982a1c9 in __libc_start_call_main
+	at ../sysdeps/nptl/libc_start_call_main.h:58
+#6  0x7293c982a28a in __libc_start_main_impl
+	at ../csu/libc-start.c:360
+#7  0x62c0c874e244 in ???
+#8  0xffffffffffffffff in ???

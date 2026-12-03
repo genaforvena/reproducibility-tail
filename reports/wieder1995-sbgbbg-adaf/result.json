@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "short": "wieder1995-sbgbbg-adaf",
+    "title": "SBGBBG, a program to evaluate the macroscopic strain/stress tensor of a polycrystalline sample from X-ray reflection positions",
+    "year": 1995,
+    "doi": "10.1016/0010-4655(94)00128-O"
+  },
+  "field": "materials physics (X-ray diffraction and residual stress tensor calculation)",
+  "field_class": "physics",
+  "stack": "Fortran 77 (CPC ADAF archive)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 5 test run: first principal-axis stress component S(1,1) for the ion-plated Cu film, in Pa.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "principal stress S(1,1)",
+        "paper": 78519000,
+        "tol_abs": 2475100,
+        "ours": 536260000
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The published archive combines documentation, Fortran source and sample data in one text record. After installing GNU Fortran 16.2.0 in the sandbox, the as-delivered record did not compile. The contiguous source was extracted by stripping only CPC line labels; with the included cgpt1-4.gen and copper.sta inputs, the default tensor path ran successfully. O2 and O0 passes both produced 0.53626E+09 Pa, outside the registered tolerance. The archive's separate the rerun does not match the registered paper value. The cause of the difference between that archived sample and these runs is unknown.",
+  "queue_commit": "4d6d140c51ebf75c16ff5c7054cfb6cb3b82f816",
+  "original_attempt": {
+    "tried": "After installing GNU Fortran 16.2.0 in the sandbox, attempted to compile the downloaded CPC record as delivered with gfortran -ffixed-form -O2 -x f77 /work/adaf_v1_0.tar -o /work/sbgbbg.",
+    "outcome": "failed",
+    "reason": "The combined record begins with README and metadata text before the Fortran source and includes example data; gfortran exits 1 on non-numeric statement-label characters at the first line. The source must first be extracted from its CPC record wrapper.",
+    "log": "reports/wieder1995-sbgbbg-adaf/evidence/original-attempt-compiled.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "recipe": "reports/wieder1995-sbgbbg-adaf/recipe.sh",
+  "evidence": "reports/wieder1995-sbgbbg-adaf/evidence",
+  "replayed": []
+}

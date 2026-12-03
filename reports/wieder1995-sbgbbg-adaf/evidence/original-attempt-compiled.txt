@@ -1,0 +1,4 @@
+Exact original attempt after installing the compiler:
+  gfortran -ffixed-form -O2 -x f77 /work/adaf_v1_0.tar -o /work/sbgbbg
+Environment: GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0, inside tools/sandbox.sh.
+Outcome: exit 1. The first diagnostics report a non-numeric character in the statement label at source line 1. The downloaded archive is a combined CPC record containing README text, code and data, not a standalone Fortran source file. The raw diagnostic log was not retained because it reproduces restricted source text.

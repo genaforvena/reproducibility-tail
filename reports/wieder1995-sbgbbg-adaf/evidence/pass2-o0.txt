@@ -1,0 +1,2 @@
+Pass 2 used GNU Fortran 16.2.0 with -O0 and the same source hash as pass 1: 22b5ea5194d3bc730d9071efd81e7d1cf64e90cf2d541f895d1fd2d7d3927a7e.
+The program exited 0 and wrote S(1,1) +- DELTA S(1,1) = 0.53626E+09 +- 0.16385E+08 Pa to phipsi.out. See pass2-o0-phipsi.out for the produced output.

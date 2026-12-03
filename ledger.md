@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-185 papers attempted.
+186 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 102 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
-| X | not reproduced, cause diagnosed | 4 |
+| X | not reproduced, cause diagnosed | 5 |
 | - | blocked or not yet run | 35 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 19, statistics 6
-By stack: C/C++ 27, Fortran 136, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
-By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 57, 2000 51, 2010 32
+By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 20, statistics 6
+By stack: C/C++ 27, Fortran 137, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
+By decade: 0 1, 1960 7, 1970 22, 1980 15, 1990 58, 2000 51, 2010 32
 
 Data as of 2026-12-03T00:14:30Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-03T00:14:30Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-185 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+186 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **949 candidates considered from 4 of 4 frames: 181 attempted (19%), 175 unreachable, 593 rejected.**
 
@@ -249,7 +249,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The sampled CPC item is identified only by catalogue code AEMW. Its summary and code archive could not be recovered; without the paper identity or method description, there is no basis to rebuild the computation or locate a numeric claim. No paper code was run. | wayback, zenodo | 2026-12-02 |
 | None | None · not-stated | unreachable-code: The CPC item is identified only by catalogue code AAB0, and neither its summary nor any paper identity or method description was recovered. With the code archive unavailable, there is no basis to locate a claim or rebuild the computation. No paper code was run. | wayback, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 123 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 45 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 124 (did not run), not-possible 3 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 45 (ran as documented).
 
 ## Results
 
@@ -577,6 +577,7 @@ Authors' original artifact, among all attempted papers: failed 123 (did not run)
 | [watson1997-hompack90-777](reports/watson1997-hompack90-777/result.md) | numerics · 1997 · Fortran | The shipped driver3 output RES3, block 'TESTING FIXPQS WITH STORAGE MODE = 1', prints the first solution component Y(1) at lambda = 1 as 4.00864019E-01. Rebuilt from the archive and run, the same block gives Y(1) within tol_abs 1e-8. Registered in the queue entry before any run; the TOMS article was not read (paywalled), so the claim rests on the shipped RES3. (FIXPQS storage mode 1, solution component Y(1) at lambda=1) [shipped reference output] | 0.400864 ± 1e-08 | 0.400864 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [wenzien1995-fhi93g0-adae](reports/wenzien1995-fhi93g0-adae/result.md) | physics · 1995 · Fortran | Section 6 test-run output, File on UNIT ISO: total k-resolved local density of states for layer index 1, sublayer 1, E=8.8 eV and Gamma point (total k-resolved LDOS, layer 1, E=8.8 eV, Gamma) | 0.06992 ± 1e-05 | – | – | – | - | · · · · | - | blocked | never clean |
 | [west1983-qap-608](reports/west1983-qap-608/result.md) | other · 1983 · Fortran | HGW on the 4x4 instance hard-coded in the shipped test PROGRAM MAIN returns OBJ = 406 (driver comment), assignment 4,1,3,2, absolute tolerance 0.005 (fixed in the queue entry). The paper was not read (paywalled). (HGW objective on the driver instance (driver comment OBJ=406; assignment 4,1,3,2)) [shipped reference output] | 406 ± 0.005 | – | – | – |  | ✗ ? · · | - | blocked | never clean |
+| [wieder1995-sbgbbg-adaf](reports/wieder1995-sbgbbg-adaf/result.md) | physics · 1995 · Fortran | Section 5 test run: first principal-axis stress component S(1,1) for the ion-plated Cu film, in Pa. (principal stress S(1,1)) | 7.8519e+07 ± 2.4751e+06 | 5.3626e+08 | 4.57741e+08 | 18494% ⚠ | patched | ✓ · ✓ · | X | not-reproduced | never clean |
 | [wieder1999-hankel-794](reports/wieder1999-hankel-794/result.md) | numerics · 1999 · Fortran | HT(XI=5.0, NU=1.0) printed by the authors' HANKEL driver into its result file, the shipped reference value 0.208245531E-01 (artifact-reference), absolute tolerance 1e-9 (fixed in the queue entry before any run). (HT_XI5_NU1) [shipped reference output] | 0.0208246 ± 1e-09 | 0.0208246 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [winkler1985-groebner-basis-628](reports/winkler1985-groebner-basis-628/result.md) | numerics · 1985 · Fortran | Section 3, Example 1: coefficient of z^7 in the first polynomial of the lexicographic Groebner basis for the paper's three-polynomial system. The first displayed polynomial is z^7 - (1/2)z^6 + (1/16)z^5 + (13/4)z^4 + (75/16)z^3 - (171/8)z^2 + (133/8)z - 15/4. (Leading coefficient of first basis polynomial) | 1 ± 0.5 | 1 | 0 | 0% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-01 ok |
 | [wise2000-polsys-plp-801](reports/wise2000-polsys-plp-801/result.md) | numerics · 2000 · Fortran | TWO QUADRICS real finite solution (first INPUT.DAT problem, TRACKTOL 1e-4, FINALTOL 1e-14, seed 32749): Re X(2) = -0.788344824094120 as printed in the shipped OUTPUT.DAT, absolute tolerance 1e-6. (TWO QUADRICS real finite solution, Re X(2)) [shipped reference output] | -0.788345 ± 1e-06 | -0.788345 | -1.89848e-14 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-26 ok |
@@ -602,7 +603,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-code | 1 |
 | missing-data | 0 |
 | unstated-parameter | 4 |
-| numerical-discrepancy | 4 |
+| numerical-discrepancy | 5 |
 | nondeterminism | 0 |
 | platform | 1 |
 | other | 5 |

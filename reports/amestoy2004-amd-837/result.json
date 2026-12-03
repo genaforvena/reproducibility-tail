@@ -59,6 +59,17 @@
       "why": "agrees with the record",
       "log": "reports/amestoy2004-amd-837/evidence/replay-2026-11-26T193642Z.log",
       "seconds": 4
+    },
+    {
+      "utc": "2026-12-03T19:44:55Z",
+      "kind": "clean",
+      "values": {
+        "LDL' flop count for real A, can_24 demo (amd_demo.out)": 647.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/amestoy2004-amd-837/evidence/replay-2026-12-03T194455Z.log",
+      "seconds": 5
     }
   ],
   "stack_class": "C/C++",

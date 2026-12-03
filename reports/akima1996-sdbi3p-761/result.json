@@ -105,6 +105,22 @@
       "why": "agrees with the record",
       "log": "reports/akima1996-sdbi3p-761/evidence/replay-2026-11-26T174954Z.log",
       "seconds": 79
+    },
+    {
+      "utc": "2026-12-03T17:53:10Z",
+      "kind": "clean",
+      "values": {
+        "ZI1(XI=5, YI=5)": 39.37,
+        "ZI1(XI=10, YI=10)": 16.36,
+        "ZI1(XI=15, YI=10)": 12.98,
+        "ZI1(XI=20, YI=15)": 6.95,
+        "ZI1(XI=10, YI=15)": 22.34,
+        "ZI1(XI=15, YI=5)": 20.17
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/akima1996-sdbi3p-761/evidence/replay-2026-12-03T175310Z.log",
+      "seconds": 60
     }
   ]
 }

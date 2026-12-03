@@ -66,7 +66,7 @@
   "basis": "patched",
   "verdict": "reproduced",
   "cause": null,
-  "attempt": "Reproduced with a build-only patch. The header's documented compile line names files (nurb_iv1.c, pcp2nurb.c) that the shar does not ship (driver1.c, src.c), so the documented commands fail as written (original attempt logged). The same sources are compiled under their shipped names, out of tree, with the plain cc flags from the header. No source file is edited; three manifests prove it (verify_sources record: build-only, no modified/removed/added). Driver run with 0.5 in two clean directories gives the first point 0.493056 1.868056 0.972222 both times, identical to RES1 at the printed precision. The claim was recorded as three scalar values (x, y, z) with the queue's paper value and tolerance unchanged; the queue entry itself is not edited. Replay (G5) not yet run.",
+  "attempt": "Reproduced with a build-only patch. The header's documented compile line names files (nurb_iv1.c, pcp2nurb.c) that the shar does not ship (driver1.c, src.c), so the documented commands fail as written (original attempt logged). The same sources are compiled under their shipped names, out of tree, with the plain cc flags from the header. No source file is edited; three manifests prove it (verify_sources record: build-only, no modified/removed/added). Driver run with 0.5 in two clean directories gives the first point 0.493056 1.868056 0.972222 both times, identical to RES1 at the printed precision. The claim was recorded as three scalar values (x, y, z) with the queue's paper value and tolerance unchanged; the queue entry itself is not edited. Clean replay (G5) on 2026-12-03T21:19:18Z agrees with the record; see evidence/replay-2026-12-03T211918Z.log.",
   "queue_commit": "4c493d550014c561bf7412b34a8b038073210391",
   "original_attempt": {
     "tried": true,
@@ -108,6 +108,19 @@
       "ok": true,
       "why": "agrees with the record",
       "log": "reports/peters1998-pcp2nurb-783/evidence/replay-2026-11-26T210538Z.log",
+      "seconds": 4
+    },
+    {
+      "utc": "2026-12-03T21:19:18Z",
+      "kind": "clean",
+      "values": {
+        "driver1 0.5, first patch control point 1 x": 0.493056,
+        "driver1 0.5, first patch control point 1 y": 1.868056,
+        "driver1 0.5, first patch control point 1 z": 0.972222
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/peters1998-pcp2nurb-783/evidence/replay-2026-12-03T211918Z.log",
       "seconds": 4
     }
   ]

@@ -51,8 +51,8 @@ Two passes, each in its own clean directory in the sandbox (`nurb_iv1 0.5`). Bot
 
     bash reports/peters1998-pcp2nurb-783/recipe.sh
 
-The recipe fetches and hash-checks the archive, builds it, runs it twice, and prints `VALUE` lines. G5 replay has
-not been run yet (no `replayed` entries).
+The recipe fetches and hash-checks the archive, builds it, runs it twice, and prints `VALUE` lines. A clean G5 replay
+on 2026-12-03T21:19:18Z agrees with all three recorded values; see `evidence/replay-2026-12-03T211918Z.log`.
 
 ## Limits
 

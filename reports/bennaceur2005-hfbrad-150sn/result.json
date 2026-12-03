@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "na",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The two original-code runs differ by 1e-7 MeV and both are within tolerance of the registered paper value. The included hfb.output gives -1131.863146 MeV, also within tolerance. G5 clean replay remains due after this result is recorded."
   },
@@ -54,5 +54,17 @@
     "reports/bennaceur2005-hfbrad-150sn/evidence/recipe-run.log",
     "reports/bennaceur2005-hfbrad-150sn/evidence/values.txt"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-03T03:10:06Z",
+      "kind": "clean",
+      "values": {
+        "150Sn Dirichlet total binding energy (MeV)": -1131.8630723
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/bennaceur2005-hfbrad-150sn/evidence/replay-2026-12-03T031006Z.log",
+      "seconds": 45
+    }
+  ]
 }

@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 27, 
 By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 2, other 4
 By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 33
 
-Data as of 2026-12-03T20:29:42Z (the newest replay or funnel entry).
+Data as of 2026-12-03T20:31:42Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 194 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1039 candidates considered from 4 of 4 frames: 188 attempted (18%), 210 unreachable, 641 rejected.**
+**1040 candidates considered from 4 of 4 frames: 188 attempted (18%), 210 unreachable, 642 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
-| stat-co-2010-2015 | 1872 | 80 | 63 | 79% | 2 | 0 | 61 |
+| stat-co-2010-2015 | 1872 | 80 | 64 | 80% | 2 | 0 | 62 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
 | why a candidate was not attempted | candidates |
@@ -50,7 +50,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | machine-dependent | 64 |
 | restricted-data | 0 |
 | gpu | 2 |
-| other | 23 |
+| other | 24 |
 | unreachable-code | 210 |
 | unreachable-data | 0 |
 
@@ -63,7 +63,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | Java | 3 (0%) | 1 (1%) |
 | MATLAB/Octave | 57 (5%) | 9 (5%) |
 | Python | 5 (0%) | 2 (1%) |
-| R | 10 (1%) | 1 (1%) |
+| R | 11 (1%) | 1 (1%) |
 | not-stated | 270 (26%) | 1 (1%) |
 | other | 35 (3%) | 5 (3%) |
 

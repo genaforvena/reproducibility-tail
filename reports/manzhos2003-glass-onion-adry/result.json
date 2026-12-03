@@ -1,0 +1,54 @@
+{
+  "paper": {
+    "short": "manzhos2003-glass-onion-adry",
+    "title": "Photofragment image analysis using the Onion-Peeling Algorithm",
+    "year": 2003,
+    "doi": "10.1016/S0010-4655(03)00277-7"
+  },
+  "field": "physics (photofragment imaging / chemical physics)",
+  "field_class": "physics",
+  "stack": "Delphi 4.0 (CPC Glass Onion); source unavailable",
+  "stack_class": "other",
+  "claim": {
+    "text": "Printed p. 84, Fig. 3 and accompanying text: ellipticity parameter ep for the experimental photoelectron image in Fig. 2.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "ellipticity parameter ep",
+        "paper": 1.05,
+        "tol_abs": 0.01,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "No value was produced. The original CPC ADRY fetch failed because its host did not resolve. The paper confirms ep = 1.05 but does not publish the original pixel array or enough implementation detail to reproduce the fit from the printed multi-panel Fig. 2 without substituting an approximate input or guessed settings.",
+  "queue_commit": "ad1f853ecc33b1e71f39701460bdf045fbbf0a19",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The published CPC ADRY archive was requested through the listed publisher route inside the sandbox; curl exited 6 because cpc.cs.qub.ac.uk did not resolve. The archive and its test data were not obtained, so the authors' Delphi program could not be run.",
+    "log": "reports/manzhos2003-glass-onion-adry/evidence/source-recovery.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "The exact experimental photoelectron image bytes used for Fig. 3 and either the original ADRY archive or sufficient implementation detail to reproduce its velocity-profile/Fourier geometry fit from those bytes. The printed Fig. 2 is a multi-panel illustration, not the original pixel array. Resolver: public CPC artifact/input availability or a complete public specification. Bounded action: retry the exact CPC ADRY fetch and check for the specified image bytes when the source becomes publicly available. Disposition: remain blocked until the code and input/specification are available; do not infer a value from the target ep.",
+    "trigger": "The CPC ADRY archive and exact experimental input bytes or a complete executable specification become publicly available"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/manzhos2003-glass-onion-adry/claimed",
+    "reports/manzhos2003-glass-onion-adry/evidence/source-recovery.log"
+  ],
+  "replayed": []
+}

@@ -1,0 +1,14 @@
+UTC date: 2026-12-03
+Paper: Manzhos and Loock, doi:10.1016/S0010-4655(03)00277-7
+Paper source: https://citeseerx.ist.psu.edu/document?doi=915183d210b22f85e750806c9e204734504fc93b&repid=rep1&type=pdf
+Paper fetch command (inside tools/sandbox.sh --fetch manzhos2003-glass-onion-adry):
+curl --fail --location --max-time 60 --output /work/paper.pdf 'https://citeseerx.ist.psu.edu/document?doi=915183d210b22f85e750806c9e204734504fc93b&repid=rep1&type=pdf'
+Outcome: exit 0; 187893 bytes; sha256 5dd6024ba5ecd1e8f1c4b81ac63971cd97dbd01788288e04197508802b7b8a37.
+Text extraction: pdftotext -layout /work/paper.pdf /work/paper.txt; grep -n -A3 -B2 'vertical axis had to be reduced' /work/paper.txt
+Observed p. 84 text: “In order to obtain a circular image the vertical axis had to be reduced by about 5% (ep = 1.05).” The preceding sentences identify this as the experimental photoelectron image shown in Fig. 2.
+
+Original CPC artifact attempt (inside tools/sandbox.sh --fetch manzhos2003-glass-onion-adry):
+curl --fail --location --max-time 60 --output /work/cpc.zip 'http://cpc.cs.qub.ac.uk/cpc/cgi-bin/processrequest.pl/?catid=adry&usertype=fromsummary&deliverytype=www'
+Outcome: curl exit 6, “Could not resolve host: cpc.cs.qub.ac.uk”; no archive bytes were produced. This is a fetch failure, not a code execution attempt. No paper code was run.
+
+Figure inspection: pdftoppm -f 6 -l 6 -png -r 150 -singlefile /work/paper.pdf /work/page6; the embedded figure is a comparison of three inversion options and the raw image. It is a printed multi-panel figure, not the original experimental pixel data. The PDF is not redistributed here; the fetched bytes remain in the run scratch directory and are removed before commit.

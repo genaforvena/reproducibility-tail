@@ -1,0 +1,58 @@
+{
+  "paper": {
+    "short": "bennaceur2005-hfbrad-150sn",
+    "title": "Coordinate-space solution of the Skyrme–Hartree–Fock–Bogolyubov equations within spherical symmetry. The program HFBRAD (v1.00)",
+    "year": 2005,
+    "doi": "10.1016/j.cpc.2005.02.002"
+  },
+  "field": "physics (nuclear structure)",
+  "stack": "Fortran",
+  "field_class": "physics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 8.1, Table 5: 150Sn, force SLy4ρ+δρ, Dirichlet boundary condition; total binding energy E = -1131.863 MeV. The registered case is N=100, Z=50 in a 30 fm box at 0.2 fm mesh spacing, with SLy4ρ+δρ pairing.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "150Sn Dirichlet total binding energy (MeV)",
+        "paper": -1131.863,
+        "tol_abs": 0.0005,
+        "ours": -1131.8630723
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The public Mendeley wrapper was fetched inside tools/sandbox.sh --fetch and checked (40,739 bytes, SHA-256 f456b2aed515d38d42a61de0aaeea642d4a34e2c4eba69cc594d88760f47bb83). Its inner advm_v1_0.tar.gz matched the registered 40,308-byte archive SHA-256 df8f616aabe94a50b8bb87c4b6c3e05c796862ac713fd5f7252252f91b993626. The sandbox image lacked gfortran, so micromamba 2.10.0 (SHA-256 9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b) installed the explicit GNU Fortran 9.5.0 environment during --fetch. The authors' unchanged hfbrad.f90 compiled and ran with bundled hfb.input in the sandbox. The -O2 run produced -1131.8630723 MeV; an independent fresh -O0 build/run produced -1131.8630724 MeV. The included hfb.output reference reports -1131.863146 MeV. Both runs are within the registered 0.0005 MeV tolerance of the paper value; no code or input was patched. The recipe's first toolchain replay exposed a non-EXPLICIT header in the saved package listing; the lock was normalized to 19 explicit package URLs (SHA-256 a3ca8d8c82ac96d3be496b2d3c16f659d4b6b84128ca44ae7dae8924af08d2ab) before rerunning the recipe.",
+  "queue_commit": "29bbeac60115b34f65ce5caa5f101c1ad8c930af",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "After installing the missing compiler inside the network-enabled sandbox fetch step, the authors' unchanged source compiled with GNU Fortran 9.5.0 and completed twice with the bundled input. The -O2 result was -1131.8630723 MeV and the fresh -O0 result was -1131.8630724 MeV; both meet the registered Table 5 value and tolerance.",
+    "log": "reports/bennaceur2005-hfbrad-150sn/evidence/original-attempt.md"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The two original-code runs differ by 1e-7 MeV and both are within tolerance of the registered paper value. The included hfb.output gives -1131.863146 MeV, also within tolerance. G5 clean replay remains due after this result is recorded."
+  },
+  "recipe": "reports/bennaceur2005-hfbrad-150sn/recipe.sh",
+  "evidence": [
+    "reports/bennaceur2005-hfbrad-150sn/evidence/fetch-and-toolchain.md",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/compiler-lock.txt",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/source-hashes.txt",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/original-attempt.md",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/pass1-stdout.txt",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/pass2-stdout.txt",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/pass1-summary.txt",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/pass2-summary.txt",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/recipe-first-attempt.md",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/recipe-run.log",
+    "reports/bennaceur2005-hfbrad-150sn/evidence/values.txt"
+  ],
+  "replayed": []
+}

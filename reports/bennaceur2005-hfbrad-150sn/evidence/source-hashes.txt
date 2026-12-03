@@ -1,0 +1,3 @@
+e8080d2b9eaf596cee10a05dcc8add3f9ec1764261db689545452a60fec36aef  /work/source/hfbrad.f90
+95f8ed9f3df93eb22c6cc4102ec7d937a5e8410fe057458a1d9bb348b21c0cdc  /work/source/hfb.input
+745f0e5d5c2ebf6babffac710a3152927f0647656a2b9711f5f28506177dca8d  /work/source/hfb.output

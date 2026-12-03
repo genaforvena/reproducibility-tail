@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-188 papers attempted.
+189 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 41 |
+| A | authors' code, run clean | 42 |
 | B | authors' code with build fixes | 102 |
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 6 |
 | - | blocked or not yet run | 36 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 22, statistics 6
-By stack: C/C++ 27, Fortran 139, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
-By decade: 0 1, 1960 7, 1970 22, 1980 16, 1990 58, 2000 52, 2010 32
+By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 23, statistics 6
+By stack: C/C++ 27, Fortran 140, Java 1, MATLAB/Octave 10, Python 2, R 5, not-stated 1, other 3
+By decade: 0 1, 1960 7, 1970 22, 1980 16, 1990 58, 2000 53, 2010 32
 
 Data as of 2026-12-03T02:50:19+00:00 (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-03T02:50:19+00:00 (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-188 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+189 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **972 candidates considered from 4 of 4 frames: 184 attempted (19%), 185 unreachable, 603 rejected.**
 
@@ -259,7 +259,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the catalogue identifier AARR. No paper identity, method description or code archive was recovered from the summary index and targeted archive searches; without a method description, there is no basis to rebuild the computation or locate a claim. No paper code was run. | wayback, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The CPC frame item exposes only the catalogue identifier ADYU. No paper identity, method description or code archive was recovered from the summary index and targeted archive searches; without a method description, there is no basis to rebuild the computation or locate a claim. No paper code was run. | wayback, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 124 (did not run), not-possible 4 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 46 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 124 (did not run), not-possible 4 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
 
 ## Results
 
@@ -294,6 +294,7 @@ Authors' original artifact, among all attempted papers: failed 124 (did not run)
 | [bach1969-crf-365](reports/bach1969-crf-365/result.md) | numerics · 1969 · Fortran | The real component of TEST01's final estimate ZE for F(z)=z+1, starting at (2.0,0.5) with hs=0.25, hm=1e-4 and dm=1e-5, as printed in the shipped res. The exact root is not the claim. (TEST01 real component of final estimate ZE) [shipped reference output] | -0.999964 ± 1e-06 | -0.999964 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [bai1997-srrit-776](reports/bai1997-srrit-776/result.md) | numerics · 1997 · Fortran | WR, first converged real eigenvalue, of the BWM problem (test matrix size 200, after 2000 SRRIT iterations) printed by the authors' double-precision driver, registered as -1235.506919564 (tol_abs 1e-6). Revised by scout in 9e8879b from the earlier RWK 496 location, which prints 1.0 first; the value is in the BWM block. (WR, first converged eigenvalue, BWM 200x200 (double precision)) [shipped reference output] | -1235.51 ± 1e-06 | -1235.51 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [belson2014-modred-945](reports/belson2014-modred-945/result.md) | numerics · 2014 · Python | The second SISO Markov parameter computed by the authors' OKID implementation from the fixed archived SISO input and output series. (SISO second OKID Markov parameter) [shipped reference output] | 0.660148 ± 0.001 | 0.660148 | 2.67564e-14 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [bennaceur2005-hfbrad-150sn](reports/bennaceur2005-hfbrad-150sn/result.md) | physics · 2005 · Fortran | Section 8.1, Table 5: 150Sn, force SLy4ρ+δρ, Dirichlet boundary condition; total binding energy E = -1131.863 MeV. The registered case is N=100, Z=50 in a 30 fm box at 0.2 fm mesh spacing, with SLy4ρ+δρ pairing. (150Sn Dirichlet total binding energy (MeV)) | -1131.86 ± 0.0005 | -1131.86 | -7.23e-05 | 14% | original | ✓ · ✓ · | A | reproduced | never clean |
 | [benner2000-hamiltonian-square-reduced-800](reports/benner2000-hamiltonian-square-reduced-800/result.md) | numerics · 2000 · Fortran | First eigenvalue real part printed as 11.5734 in the authors' shipped Fortran77/Dp/Drivers/res1 by driver1.f on the fixed 3x3 Hamiltonian in data1 after DHABL, DHASRD and DHAEVS; absolute tolerance 5e-5 (first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)) [shipped reference output] | 11.5734 ± 5e-05 | 11.5734 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [benner2006-hapack-854](reports/benner2006-hapack-854/result.md) | numerics · 2006 · Fortran | WR(1), the real part of the first stable eigenvalue of the DHAESU example (tdhaesu.f reading dhaesu.dat, N=5), as the shipped reference output dhaesu.res prints it in 'The stable eigenvalues', row i=1: -3.1941 (4 decimals). (WR(1), DHAESU example first stable eigenvalue) [shipped reference output] | -3.1941 ± 0.0001 | -3.1941 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [benner2016-shheig-961](reports/benner2016-shheig-961/result.md) | numerics · 2016 · Fortran | The ALPHAR, ALPHAI and BETA vectors printed by the shipped DGHFDF example driver (TDGHFDF.f, input examples/DGHFDF.dat: real 8 by 8 skew-Hamiltonian/Hamiltonian pencil) agree elementwise with the shipped reference output examples/DGHFDF.res within absolute tolerance 1e-3 (registered before any run; the claim is the code's own reference output, not a value from the paper). Z, Q and U are not part of the claim. (ALPHAR_1) [shipped reference output] | 0.7353 ± 0.001 | 0.7353 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |

@@ -32,5 +32,5 @@ the only change is one linker flag. The authors' sources are unedited (see below
 
 ## Open items
 
-- G5 replay not yet run (`replayed` is empty).
+- G5 replay: clean replay on 2026-12-03 agreed with the recorded value (15.064998393988725). Exact command: `python3 tools/replay.py --repo . --id linhart2008-lnnorm-885`; log: `evidence/replay-2026-12-03T195519Z.log`.
 - The paper (ACM DL) was not read; the claim rests on the shipped table alone.

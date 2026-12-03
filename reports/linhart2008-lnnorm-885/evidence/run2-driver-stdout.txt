@@ -161,6 +161,6 @@ Mean absolute error:     4.528e-15
 Mean relative error:    1.3096e-16 
 
 1000000 iterations 
-Time for lnnorm  =         0.1054010000
-Time for lnanorm =         0.0552210000
-Time for lnenorm =         0.0508220000
+Time for lnnorm  =         0.1067240000
+Time for lnanorm =         0.0547710000
+Time for lnenorm =         0.0492890000

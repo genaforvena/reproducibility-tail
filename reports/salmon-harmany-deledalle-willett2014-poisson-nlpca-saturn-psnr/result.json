@@ -1,0 +1,58 @@
+{
+  "paper": {
+    "short": "salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr",
+    "title": "Poisson noise reduction with non-local PCA",
+    "year": 2014,
+    "doi": null
+  },
+  "field": "statistics (image processing, photon-limited image denoising)",
+  "field_class": "statistics",
+  "stack": "MATLAB",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Section 7.4, Table 2, Saturn column, Peak=0.1 block, NLPCA row; registered seed 1.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Saturn Poisson NLPCA PSNR, peak 0.1",
+        "paper": 20.4,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The public author archive hash matched the queue entry. Its Saturn demo contains peak=0.1 and rng(1), but the unmodified DEMO_NLPCA.m process was terminated by signal 15 inside the sandbox before printing output or a value. Octave 10.3.0 was provisioned with micromamba; invoking it through micromamba run fixes its runtime path, but the demo still terminates. The cause of signal 15 is unknown. No source was edited and no value is assigned.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The author's unmodified MATLAB demo was attempted in the sandbox with Octave 10.3.0. After correcting the conda runtime path, the sandbox command terminated by signal 15 before producing output. The cause is unknown; preserve this as a failed original attempt, not a numeric observation.",
+    "log": "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/evidence/original-attempt-activated.log"
+  },
+  "queue_commit": "85dfbc10fd3fb32c7ce46a514b42bb8a2ab8a524",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "fail",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "No value was produced. The signal 15 cause is unknown; this does not establish a numerical mismatch."
+  },
+  "environment": {
+    "interpreter": "GNU Octave 10.3.0, installed with micromamba from conda-forge",
+    "sandbox": "tools/sandbox.sh; read-only root, no network during run",
+    "toolchain_provisioning": "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/evidence/provisioning.log"
+  },
+  "recipe": "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/recipe.sh",
+  "evidence": [
+    "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/evidence/archive-provenance.txt",
+    "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/evidence/provisioning.log",
+    "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/evidence/original-attempt.log",
+    "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/evidence/original-attempt-pathfixed.log",
+    "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/evidence/original-attempt-corrected-prefix.log",
+    "reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/evidence/original-attempt-activated.log"
+  ],
+  "replayed": []
+}

@@ -1,0 +1,5 @@
+URL: https://josephsalmon.eu/code/demos/NLPCA_code.zip
+SHA-256: 71b76e110edeba56da0e3344f7b7bdb74dbe07e1dc8ccf82213168d725c781f5
+Fetched in tools/sandbox.sh --fetch; sha256sum -c returned OK.
+Archive files include DEMO_NLPCA.m and data/saturn.tif. README.txt refers to DEMO_NLMPCA_online.m, which is not present.
+DEMO_NLPCA.m contains peak=0.1 and rng(sd) with sd=1.

@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "Power-Conditional-Expected Priors: Using g-priors with Random Imaginary Data for Variable Selection",
+    "authors": [
+      "Dimitris Fouskakis",
+      "Ioannis Ntzoufras"
+    ],
+    "year": 2013,
+    "doi": "10.1080/10618600.2015.1036996",
+    "url": "https://arxiv.org/abs/1307.2449v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1307.2449v1",
+    "commit": "arXiv e-print 1307.2449v1 (paper source; no executable implementation linked)",
+    "note": "The article supplies the equations, hyperparameters, data source, and exhaustive model search needed for a reimplementation; the executable PCEP implementation is not publicly linked."
+  },
+  "field": "statistics (Bayesian variable selection)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the crime example uses the fixed MASS::UScrime dataset, and Section 7.2 states that all 2^15 models are exhaustively enumerated; no random search is used for this result.",
+    "location": "Section 7.2, Table 2, row X1 (percentage of males aged 14-24), PCEP column.",
+    "metric": "Posterior marginal inclusion probability of X1 under the PCEP prior for the transformed and centered UScrime data.",
+    "values": [
+      {
+        "name": "PCEP posterior inclusion probability for X1",
+        "paper": 0.828,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "Table 2 prints the probability to three decimal places; half of one unit in its last printed place is 0.0005, fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 30 CPU minutes to evaluate 2^15 regression models with 47 observations using the paper's analytic marginal likelihood.",
+    "data_size": "Under 0.1 MB; 47 rows and 16 columns from MASS::UScrime, with no external data download.",
+    "data_licence": "Bundled with the public R package MASS, licensed GPL-2 or GPL-3."
+  },
+  "why": "The paper reports a numeric posterior inclusion probability for a fixed, public crime dataset, and its equations and full-enumeration procedure provide enough detail to reimplement the method on CPU.",
+  "registered": "2026-12-04T10:55:40Z"
+}

@@ -26,7 +26,7 @@ Data as of 2026-12-04T22:31:37Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-224 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+224 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1204 candidates considered from 4 of 4 frames: 221 attempted (18%), 210 unreachable, 773 rejected.**
 

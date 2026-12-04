@@ -1,0 +1,10 @@
+Original-artifact inspection, 2026-12-04 UTC
+
+Registration: queue/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity.json identifies the arXiv paper URL and states: "No executable source archive was identified." It describes the paper's Section 3.3 as the implementation specification and identifies no repository or executable artifact.
+
+Exact command used to fetch and inspect the published arXiv source archive:
+tools/sandbox.sh --fetch cintra-de-oliveira-tavora-campello2015-ffht-8-complexity -- sh -c 'set -e; curl -fL --retry 2 -o /work/arxiv-source.tar https://arxiv.org/e-print/1502.00277v1; sha256sum /work/arxiv-source.tar; file /work/arxiv-source.tar; (tar -tzf /work/arxiv-source.tar 2>/dev/null || true) | head -40; (gzip -dc /work/arxiv-source.tar 2>/dev/null | head -c 1000 || true)'
+
+Observed: fetch completed, archive SHA-256 cee1b225e79322858385d5fee077dd84058683face034546c660533273485f31. `file` reports gzip data with embedded filename `fffhtbohd-cleaned.tex`, uncompressed size 36618 bytes. It is the TeX manuscript, not executable source; `tar -tzf` listed no entries. The paper describes the algorithm but publishes no author program to execute.
+
+Disposition: original_attempt outcome `not-possible`; basis `reimplemented`. No paper code was run. The independent computation uses the Section 3.3 decomposition and is recorded in the recipe logs.

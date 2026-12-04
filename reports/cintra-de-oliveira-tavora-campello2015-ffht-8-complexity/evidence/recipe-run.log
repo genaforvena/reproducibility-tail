@@ -1,0 +1,23 @@
+Runtime: Python 3.12.3
+Implementation basis: paper §3.3, equations and matrix for the 8-point FFHT; no external dependencies.
+== pass 1: instrumented fast decomposition and direct matrix cross-check in sandbox
+Python 3.12.3
+INPUT [0, 1, 2, 3, 4, 5, 6, 0]
+OUTPUT [0, 4, 6, 5, 3, 1, 0, 2]
+COUNTS additions=22 multiplications=2 total=24
+VALUE Total arithmetic operations for proposed 8-point FFHT 24
+CROSSCHECK pass: decomposition and paper matrix agree on all eight basis vectors over GF(7)
+CROSSCHECK registered input: [0, 4, 6, 5, 3, 1, 0, 2] equals direct paper matrix [0, 4, 6, 5, 3, 1, 0, 2]
+CROSSCHECK counts: 14 pre-additions + 8 post-additions + 2 shared multiplications
+== pass 2: fresh process, same pinned implementation in sandbox
+INPUT [0, 1, 2, 3, 4, 5, 6, 0]
+OUTPUT [0, 4, 6, 5, 3, 1, 0, 2]
+COUNTS additions=22 multiplications=2 total=24
+VALUE Total arithmetic operations for proposed 8-point FFHT 24
+CROSSCHECK pass: decomposition and paper matrix agree on all eight basis vectors over GF(7)
+CROSSCHECK registered input: [0, 4, 6, 5, 3, 1, 0, 2] equals direct paper matrix [0, 4, 6, 5, 3, 1, 0, 2]
+CROSSCHECK counts: 14 pre-additions + 8 post-additions + 2 shared multiplications
+VALUE Total arithmetic operations for proposed 8-point FFHT 24
+VALUE Total arithmetic operations for proposed 8-point FFHT 24
+CROSSCHECK pass: decomposition and paper matrix agree on all eight basis vectors over GF(7)
+CROSSCHECK pass: decomposition and paper matrix agree on all eight basis vectors over GF(7)

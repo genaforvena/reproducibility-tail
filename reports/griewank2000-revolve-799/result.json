@@ -115,6 +115,20 @@
       "why": "agrees with the record",
       "log": "reports/griewank2000-revolve-799/evidence/replay-2026-11-27T055042Z.log",
       "seconds": 4
+    },
+    {
+      "utc": "2026-12-04T07:47:31Z",
+      "kind": "clean",
+      "values": {
+        "revolve steps=14 snaps=3 advances": 27.0,
+        "revolve steps=14 snaps=3 takeshots": 6.0,
+        "revolve steps=14 snaps=3 commands": 47.0,
+        "revolve steps=14 snaps=3 slowdown factor": 1.9286
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/griewank2000-revolve-799/evidence/replay-2026-12-04T074731Z.log",
+      "seconds": 2
     }
   ]
 }

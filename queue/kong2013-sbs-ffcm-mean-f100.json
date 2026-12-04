@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "Length distribution of sequencing by synthesis: fixed flow cycle model",
+    "authors": ["Yong Kong"],
+    "year": 2013,
+    "venue": "Journal of Mathematical Biology 67(2):389-410",
+    "doi": "10.1007/s00285-012-0556-3",
+    "url": "https://arxiv.org/abs/1411.2548v1"
+  },
+  "code": {
+    "url": "http://graphics.med.yale.edu/sbs/sbs_ffcm_simul.c",
+    "commit": "Author-hosted sbs_ffcm_simul.c; SHA256 0c680e2161d8f2181a2187154aa695b1f34c558c40a5e954983116de8ce3596a"
+  },
+  "field": "computational biology (sequencing by synthesis)",
+  "stack": "C",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Figure 2, complete nucleotide incorporation, fixed flow cycle f=100; reported distribution mean, also stated as the mean of N(296.6452, 221.4998).",
+    "metric": "Expected sequence length after 100 flow cycles, evaluated from the fixed-flow-cycle model under complete incorporation and the Figure 1 base-composition probabilities.",
+    "paper_value": 296.6452,
+    "values": [
+      {
+        "name": "mean_read_length_f100",
+        "paper": 296.6452,
+        "tol_abs": 0.00005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.00005,
+      "basis": "The paper prints the numerical mean to four decimal places; half a unit in the last printed decimal allows only the displayed rounding. The exact model value is obtained by coefficient extraction from the generating function, so this tests the numerical implementation of the method."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 5,
+    "basis": "A single fixed-flow-cycle calculation at f=100 from the paper's generating-function equations; small C computation on CPU.",
+    "data_size": "No external data; four base-composition probabilities are stated in the paper.",
+    "data_licence": "Not applicable; no external data. The public author source does not state a code licence."
+  },
+  "why": "The paper publishes a precise model-derived numerical mean for its fixed-flow-cycle distribution, and the author-hosted C implementation simulates the same model while the article gives enough equations to compute the deterministic expectation exactly.",
+  "registered": "2026-12-04T06:43:00Z"
+}

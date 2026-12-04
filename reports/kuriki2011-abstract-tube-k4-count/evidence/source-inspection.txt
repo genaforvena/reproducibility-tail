@@ -1,0 +1,9 @@
+Published source inspection
+
+Archive URL: https://arxiv.org/src/1110.2824v1
+SHA-256: 80a68f3f166ee081fb45c4a980f72d059a6f57d6349bdcd028a2b9682b4e33ca
+Members: SR.eps, TK5.eps, pivot-arxiv-13oct2011.bbl, pivot-arxiv-13oct2011.tex, ws-procs9x6.bst, wstmp.cls. No executable R code is present.
+
+The paper's Section 2 (source lines 291 onward) defines the lexicographic perturbation b_i(epsilon)=b_i+epsilon^i. Section 3 (lines 611–713) gives the feasibility tableau, pivot rules, and lexicographic sign rule. The candidate subsets can be restricted to 0 < |J| <= rank(A), with infeasible subsets pruning their supersets. Section 4, Tukey's studentized range (lines 775–814), defines all pairwise inequalities from |X_i-X_j|/sqrt(sigma_i^2+sigma_j^2) and reports m=12, |F(0+)|=62 for k=4 with equal variances. It notes the inequality-order sensitivity; this rerun follows the registered pair-lexicographic, positive-then-negative ordering.
+
+Inspection commands (inside tools/sandbox.sh): tar -tzf /work/source.tar.gz; grep -n -E "Algorithm|Table 4|equal variances|k = 4|k=4|perturbed abstract|F\(0" pivot-arxiv-13oct2011.tex; sed -n "560,735p" and sed -n "775,850p".

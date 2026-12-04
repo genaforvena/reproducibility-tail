@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "short": "kuriki2011-abstract-tube-k4-count",
+    "title": "Abstract tubes associated with perturbed polyhedra with applications to multidimensional normal probability computations",
+    "year": 2011,
+    "doi": "10.48550/arXiv.1110.2824"
+  },
+  "field": "statistics (multidimensional normal probability and computational geometry)",
+  "field_class": "statistics",
+  "stack": "R prototype named in the paper but absent from the source archive; rerun implementation is Python 3.12.3",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 4, Tukey’s studentized range, Table 4: equal variances, k=4; number of terms |F(0+)| in the abstract tube.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "abstract_tube_terms_k4",
+        "paper": 62,
+        "tol_abs": 0,
+        "ours": 62
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The arXiv source archive contains the manuscript and figures but no executable R prototype or driver. Reimplemented the feasibility definition from Sections 2–3 using exact rational Fourier–Motzkin elimination on the registered lexicographic perturbation b_i(epsilon)=b_i+epsilon^i; the twelve half-spaces follow the fixed pair-lexicographic, positive-then-negative ordering for Tukey k=4. Enumerated candidate subsets through rank(A)=3, pruning supersets of infeasible subsets as specified in Section 3. The exact count is 62, matching Section 4, Table 4. An abandoned literal tableau transcription and its nontermination on a singleton are retained in development evidence; no value from it was used. Two clean sandbox executions of the final recipe agreed.",
+  "queue_commit": "27e61b3071454a813a572514d27223fd6b9e15e7",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The fetched arXiv source archive has TeX, bibliography/style files and figures, but no executable implementation or driver; the paper names an R prototype without linking its code.",
+    "log": "reports/kuriki2011-abstract-tube-k4-count/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The result is an exact integer count and matches the paper’s Section 4, Table 4 value. The final implementation uses rational arithmetic and exact lexicographic polynomial signs; no floating-point epsilon or fitted parameter is used."
+  },
+  "recipe": "reports/kuriki2011-abstract-tube-k4-count/recipe.sh",
+  "evidence": [
+    "reports/kuriki2011-abstract-tube-k4-count/evidence/original-attempt.log",
+    "reports/kuriki2011-abstract-tube-k4-count/evidence/source-inspection.txt",
+    "reports/kuriki2011-abstract-tube-k4-count/evidence/dev-attempt-01.log",
+    "reports/kuriki2011-abstract-tube-k4-count/evidence/pass1.log",
+    "reports/kuriki2011-abstract-tube-k4-count/evidence/pass2.log",
+    "reports/kuriki2011-abstract-tube-k4-count/impl/abstract_tube.py"
+  ],
+  "replayed": []
+}

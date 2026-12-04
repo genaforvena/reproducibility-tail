@@ -1,0 +1,68 @@
+{
+  "paper": {
+    "short": "ruli2016-improved-laplace-skewt-normalizer",
+    "title": "Improved Laplace Approximation for Marginal Likelihoods",
+    "year": 2016,
+    "doi": "10.1214/16-EJS1218"
+  },
+  "field": "statistics (numerical integration and Bayesian computation)",
+  "stack": "R (authors’ iLaplace package and iLaplaceExamples companion package)",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 3.2 reports improved Laplace normalizing constant 0.9981 for the 10-dimensional t/skew-t density with a=4, c=1 and nu=3.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Improved Laplace normalizing constant, d=10, a=4, c=1, nu=3",
+        "paper": 0.9981,
+        "tol_abs": 5e-05,
+        "ours": 0.998073506939596
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Installed the authors’ iLaplace 1.1.0 CRAN source archive and their documented iLaplaceExamples source at commit b39fb7da8666d71b3ef57f7320cf0919234e4757, without source changes. In a sandbox with R 4.5.1 and the pinned conda-forge environment, ran `library(iLaplaceExamples); x <- iLap_mvskt(a=4, c=1, m=10, df=3); exp(x[1])`. The function returned log improved and standard normalizing constants -0.001928351 and -4.341642767; exponentiating the improved result gives 0.998073506939596. Absolute difference from 0.9981 is 0.000026493060404, within the registered 0.00005 tolerance.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "Both author packages installed from their source archives without source edits, and the author-documented skew-t function completed for the registered parameters.",
+    "log": "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/ruli2016-improved-laplace-skewt-normalizer/recipe.sh",
+  "queue_commit": "3f5f30a9e66986c17da284c4c8ed0f13fb9d4cb9",
+  "evidence": [
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/iLaplace_1.1.0.tar.gz",
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/iLaplaceExamples-b39fb7da.zip",
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/environment-linux-64.explicit",
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/environment-pins.txt",
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/original-attempt.log",
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/original-run.log",
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/original-install-R-4.2.log",
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/original-iLaplace-install.log",
+    "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/original-examples-install.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-04T00:36:58Z",
+      "kind": "clean",
+      "values": {
+        "Improved Laplace normalizing constant, d=10, a=4, c=1, nu=3": 0.998073506939596
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/ruli2016-improved-laplace-skewt-normalizer/evidence/replay-2026-12-04T003658Z.log",
+      "seconds": 89
+    }
+  ]
+}

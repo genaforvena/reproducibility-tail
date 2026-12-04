@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-201 papers attempted.
+202 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 3 |
 | X | not reproduced, cause diagnosed | 7 |
-| - | blocked or not yet run | 41 |
+| - | blocked or not yet run | 42 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 13
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 11, Python 2, R 8, not-stated 5, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 40
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 14
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 11, Python 2, R 8, not-stated 6, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 41
 
 Data as of 2026-12-04T02:20:49Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T02:20:49Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-201 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+202 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1108 candidates considered from 4 of 4 frames: 200 attempted (18%), 210 unreachable, 698 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 12 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 13 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -633,6 +633,7 @@ Authors' original artifact, among all attempted papers: failed 127 (did not run)
 | [wieder1999-hankel-794](reports/wieder1999-hankel-794/result.md) | numerics · 1999 · Fortran | HT(XI=5.0, NU=1.0) printed by the authors' HANKEL driver into its result file, the shipped reference value 0.208245531E-01 (artifact-reference), absolute tolerance 1e-9 (fixed in the queue entry before any run). (HT_XI5_NU1) [shipped reference output] | 0.0208246 ± 1e-09 | 0.0208246 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [winkler1985-groebner-basis-628](reports/winkler1985-groebner-basis-628/result.md) | numerics · 1985 · Fortran | Section 3, Example 1: coefficient of z^7 in the first polynomial of the lexicographic Groebner basis for the paper's three-polynomial system. The first displayed polynomial is z^7 - (1/2)z^6 + (1/16)z^5 + (13/4)z^4 + (75/16)z^3 - (171/8)z^2 + (133/8)z - 15/4. (Leading coefficient of first basis polynomial) | 1 ± 0.5 | 1 | 0 | 0% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-01 ok |
 | [wise2000-polsys-plp-801](reports/wise2000-polsys-plp-801/result.md) | numerics · 2000 · Fortran | TWO QUADRICS real finite solution (first INPUT.DAT problem, TRACKTOL 1e-4, FINALTOL 1e-14, seed 32749): Re X(2) = -0.788344824094120 as printed in the shipped OUTPUT.DAT, absolute tolerance 1e-6. (TWO QUADRICS real finite solution, Re X(2)) [shipped reference output] | -0.788345 ± 1e-06 | -0.788345 | -1.89848e-14 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
+| [xin2010-stochastic-stepwise-table2](reports/xin2010-stochastic-stepwise-table2/result.md) | statistics · 2010 · not-stated | Section 2.4, Table 2, n=500, Weak Signal column (j=1): number selected among 100 simulations, under the model of Section 1.3 with alpha=0.15. (ST2E weak-signal selections at n=500) | 99 ± 3 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (mult_root_4) [shipped reference output] | 5 ± 0 | 5 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (mult_root_3) [shipped reference output] | 10 ± 0 | 10 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (mult_root_2) [shipped reference output] | 20 ± 0 | 20 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |

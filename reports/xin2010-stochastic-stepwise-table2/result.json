@@ -1,0 +1,59 @@
+{
+  "paper": {
+    "short": "xin2010-stochastic-stepwise-table2",
+    "title": "Stochastic Stepwise Ensembles for Variable Selection",
+    "year": 2010,
+    "doi": "10.48550/arXiv.1003.5930"
+  },
+  "field": "statistics (variable selection)",
+  "field_class": "statistics",
+  "stack": "not stated; source archive contains TeX and figures, no executable implementation",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 2.4, Table 2, n=500, Weak Signal column (j=1): number selected among 100 simulations, under the model of Section 1.3 with alpha=0.15.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "ST2E weak-signal selections at n=500",
+        "paper": 99,
+        "tol_abs": 3,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The published paper defines ST2 and reports the Table 2 value, but it does not state the kappa used for the alpha=0.15 Table 2 experiment. Kappa controls the number of candidate groups assessed, and the paper says it is selected from strength/diversity plots. The public source archive contains no executable ST2E implementation. No implementation was run and no claim value was produced; choosing kappa by comparison with Table 2 would tune against the registered claim.",
+  "queue_commit": "e3b191cb6df6131d96d72951c5ecd03c4c894d4d",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The official arXiv v2 source archive contains TeX, bibliography, and PostScript figure assets but no executable ST2E implementation to run. The archive hash and full member listing are recorded in evidence/original-attempt.log.",
+    "log": "reports/xin2010-stochastic-stepwise-table2/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "The kappa value used for the Table 2 alpha=0.15 experiment, or a companion artifact that fixes it. Kappa determines how many candidate groups ST2 assesses, so a seed alone does not determine the procedure. Resolver: scout can check for a newly published companion specification; rerun can resume once it exists. Bounded action taken: fetched and inspected the official paper and source archive; neither specifies this value. Disposition: remain blocked until that evidence appears.",
+    "trigger": "a published Table 2 kappa value or companion artifact that fixes kappa"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/xin2010-stochastic-stepwise-table2/claimed",
+    "reports/xin2010-stochastic-stepwise-table2/note-to-scout.md",
+    "reports/xin2010-stochastic-stepwise-table2/evidence/paper.pdf",
+    "reports/xin2010-stochastic-stepwise-table2/evidence/paper.txt",
+    "reports/xin2010-stochastic-stepwise-table2/evidence/source.tar.gz",
+    "reports/xin2010-stochastic-stepwise-table2/evidence/main.tex",
+    "reports/xin2010-stochastic-stepwise-table2/evidence/original-attempt.log"
+  ],
+  "replayed": []
+}

@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-199 papers attempted.
+200 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 43 |
 | B | authors' code with build fixes | 103 |
-| C | reimplemented, with an independent cross-check | 3 |
+| C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 41 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 11
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 8, not-stated 4, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 38
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 12
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 8, not-stated 5, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 39
 
-Data as of 2026-12-04T01:20:24Z (the newest replay or funnel entry).
+Data as of 2026-12-04T01:26:43Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-199 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+200 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1101 candidates considered from 4 of 4 frames: 196 attempted (18%), 210 unreachable, 695 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 10 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 11 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -315,6 +315,7 @@ Authors' original artifact, among all attempted papers: failed 127 (did not run)
 | [alvarez2016-vbf-s7-959](reports/alvarez2016-vbf-s7-959/result.md) | other · 2016 · C/C++ | ./ex.exe S7 7 measures and the cycle count in S7.cy for the 7-bit S-box shipped in CPP/Drivers/Res/S7 (Differential potential) | 0.015625 ± 1e-09 | 0.015625 | 0 | 0% | patched (build-only; the build tool rewrote 8 files) | ✓ ? ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [alvarez2016-vbf-s7-959](reports/alvarez2016-vbf-s7-959/result.md) | other · 2016 · C/C++ | ./ex.exe S7 7 measures and the cycle count in S7.cy for the 7-bit S-box shipped in CPP/Drivers/Res/S7 (Number of cycles in S7.cy) | 4 ± 0 | 4 | 0 | exact | patched (build-only; the build tool rewrote 8 files) | ✓ ? ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [amestoy2004-amd-837](reports/amestoy2004-amd-837/result.md) | numerics · 2004 · C/C++ | The shipped demo output Demo/amd_demo.out, can_24 section, prints LDL' flop count for real A: 647 (exact integer equality) (LDL' flop count for real A, can_24 demo (amd_demo.out)) | 647 ± 0 | 647 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
+| [aoki2010-fractional-factorial-groebner-basis](reports/aoki2010-fractional-factorial-groebner-basis/result.md) | statistics · 2010 · not-stated | Example 2.1, equation (4): the lexicographic reduced Groebner basis for the L8(2^7) resolution-III design has seven polynomials. (basis_polynomials) | 7 ± 0 | 7 | 0 | exact | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-04 ok |
 | [armstrong1984-lav-615](reports/armstrong1984-lav-615/result.md) | numerics · 1984 · Fortran | SUM OF ABSOLUTE VALUES for the LAV subset of size 3 (DL1BL3, BLISS vol II p.294) as printed by the authors' SUBL1 run on its shipped TAPE5 data, registered 3.877 (tol 1e-3). Registered by scout in the queue entry (claim commit eda92af). (SUM_ABS_SIZE3) [shipped reference output] | 3.877 ± 0.001 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [atkinson1998-laplace-788](reports/atkinson1998-laplace-788/result.md) | numerics · ? · Fortran | U(0.1112, 1.3695) from NEUMAN on data1 (boundary function 3, curve 1, EPS 1e-7, NTHETA 5, NR 10), as printed in the shipped RES1 (D format, 11 decimals). Registered tolerance abs 5e-12 (half unit of the printed 11th decimal). (neuman_u_0p1112_1p3695) [shipped reference output] | -0.776557 ± 5e-12 | -0.776557 | 5.861e-08 | 1172200% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [bach1969-crf-365](reports/bach1969-crf-365/result.md) | numerics · 1969 · Fortran | The real component of TEST01's final estimate ZE for F(z)=z+1, starting at (2.0,0.5) with hs=0.25, hm=1e-4 and dm=1e-5, as printed in the shipped res. The exact root is not the claim. (TEST01 real component of final estimate ZE) [shipped reference output] | -0.999964 ± 1e-06 | -0.999964 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |

@@ -1,0 +1,66 @@
+{
+  "paper": {
+    "short": "aoki2010-fractional-factorial-groebner-basis",
+    "title": "Design and Analysis of Fractional Factorial Experiments from the Viewpoint of Computational Algebraic Statistics",
+    "year": 2010,
+    "doi": "10.48550/arXiv.1004.1876"
+  },
+  "field": "statistics (computational algebraic statistics / experimental design)",
+  "field_class": "statistics",
+  "stack": "The article describes the method mathematically and supplies no software implementation; rerun uses Python exact rational arithmetic.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Example 2.1, equation (4): the lexicographic reduced Groebner basis for the L8(2^7) resolution-III design has seven polynomials.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "basis_polynomials",
+        "paper": 7,
+        "tol_abs": 0,
+        "ours": 7
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The arXiv v1 source archive (SHA-256 16d0df2445ebccfd6f817c37bef24138ba9c0afb2f925c3aa5182daa2e45de1f) is a gzip-compressed TeX manuscript only; it contains the method, design and equations but no runnable author code. The exact design ideal generators from Example 2.1 were entered into a standard-library Python Buchberger implementation over rational coefficients with lex order x1 > ... > x7. It returned the seven polynomials printed in equation (4). A separate check verifies that the printed basis vanishes on all eight design rows and has quotient dimension eight, equal to the number of distinct design rows.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered public arXiv source archive contains only the TeX paper and bibliography and the queue entry identifies no software repository or implementation link; no authors' program exists in the published artifact to run.",
+    "log": "reports/aoki2010-fractional-factorial-groebner-basis/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "pass"
+  },
+  "recipe": "reports/aoki2010-fractional-factorial-groebner-basis/recipe.sh",
+  "queue_commit": "3f5f30a9e66986c17da284c4c8ed0f13fb9d4cb9",
+  "evidence": [
+    "reports/aoki2010-fractional-factorial-groebner-basis/claimed",
+    "reports/aoki2010-fractional-factorial-groebner-basis/impl/groebner.py",
+    "reports/aoki2010-fractional-factorial-groebner-basis/impl/crosscheck.py",
+    "reports/aoki2010-fractional-factorial-groebner-basis/evidence/original-attempt.log",
+    "reports/aoki2010-fractional-factorial-groebner-basis/evidence/environment-pins.txt",
+    "reports/aoki2010-fractional-factorial-groebner-basis/evidence/recipe-run.log",
+    "reports/aoki2010-fractional-factorial-groebner-basis/evidence/replay-2026-12-04T012643Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-04T01:26:43Z",
+      "kind": "clean",
+      "values": {
+        "basis_polynomials": 7.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/aoki2010-fractional-factorial-groebner-basis/evidence/replay-2026-12-04T012643Z.log",
+      "seconds": 2
+    }
+  ]
+}

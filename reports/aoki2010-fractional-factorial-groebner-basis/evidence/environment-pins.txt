@@ -1,0 +1,4 @@
+Execution path: tools/sandbox.sh; root filesystem read-only, network disabled for computation, writable scratch /mnt/mishe-scratch/reproducibility-tail/aoki2010-fractional-factorial-groebner-basis.
+Runtime: Python 3.12.3 (GCC 13.3.0 as reported by sandbox runtime); standard library only (fractions.Fraction, itertools, math).
+Arithmetic: exact rational coefficients; seven variables; lexicographic monomial order x1 > x2 > ... > x7.
+Source archive: https://arxiv.org/e-print/1004.1876v1, SHA-256 16d0df2445ebccfd6f817c37bef24138ba9c0afb2f925c3aa5182daa2e45de1f.

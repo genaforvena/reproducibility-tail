@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Monte Carlo for estimating exponential convolution",
+    "authors": "Ilya Gertsbakh, Eyal Neuman and Radislav Vaisman",
+    "year": 2013,
+    "doi": null,
+    "url": "https://arxiv.org/abs/1306.5417v2"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1306.5417v2",
+    "commit": "arXiv source archive 1306.5417v2. It contains MATLAB code for the exact convolution methods in Appendix B and the full Algorithm 2.1 specification for the importance-sampling method; no executable IS implementation is included, so rerun may need to reimplement."
+  },
+  "field": "statistics (rare-event probability estimation)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper reports no random seed. Scout fixes seed 1 before any run and repeats the paper’s 10 independent IS runs; this is a pre-registered random stream, not a seed claimed by the authors.",
+    "location": "Section 3, Table 1, Model 1, IS row: estimated P(sum from i=1 to 10 of Xi <= 1), with independent Xi ~ Exponential(rate 0.03), N=100*n=1,000 draws per estimate, averaged over 10 independent runs.",
+    "metric": "Mean of 10 importance-sampling estimates of the rare-event probability.",
+    "paper_value": 1.61e-22,
+    "values": [
+      {
+        "name": "Model 1 IS estimated probability",
+        "paper": 1.61e-22,
+        "tol_abs": 1.93e-23
+      }
+    ],
+    "tolerance": {
+      "rel": 0.1199,
+      "abs": 1.93e-23,
+      "basis": "Fixed before any run. The paper reports relative run-to-run standard deviation 5.98e-2 for this 10-run estimate; tolerance is twice that reported relative variation (11.96%), allowing a seeded replay to differ by about two reported between-run standard deviations."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 1,
+    "basis": "Table 1 reports 0.094 seconds CPU for the IS method; the claim repeats 10 runs, allowing margin for setup and interpreter overhead.",
+    "data_size": "Synthetic inputs only; no external data.",
+    "data_licence": "Not applicable; input is generated from the stated exponential distribution."
+  },
+  "why": "The paper gives a complete importance-sampling algorithm for a fully specified rare-event model, and its Table 1 scalar estimate depends on executing that algorithm over random draws.",
+  "registered": "2026-12-04T00:18:19Z"
+}

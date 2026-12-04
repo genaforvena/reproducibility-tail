@@ -75,6 +75,17 @@
       "why": "agrees with the record",
       "log": "reports/bai1997-srrit-776/evidence/replay-2026-11-27T090940Z.log",
       "seconds": 63
+    },
+    {
+      "utc": "2026-12-04T09:35:12Z",
+      "kind": "clean",
+      "values": {
+        "WR, first converged eigenvalue, BWM 200x200 (double precision)": -1235.506919564
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/bai1997-srrit-776/evidence/replay-2026-12-04T093512Z.log",
+      "seconds": 64
     }
   ],
   "patch": {

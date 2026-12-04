@@ -74,6 +74,18 @@
       "why": "agrees with the record",
       "log": "reports/fairweather1969-romint-351/evidence/replay-2026-11-27T061746Z.log",
       "seconds": 55
+    },
+    {
+      "utc": "2026-12-04T07:04:13Z",
+      "kind": "clean",
+      "values": {
+        "VAL": 0.886227,
+        "N": 65.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fairweather1969-romint-351/evidence/replay-2026-12-04T070413Z.log",
+      "seconds": 90
     }
   ],
   "patch": {

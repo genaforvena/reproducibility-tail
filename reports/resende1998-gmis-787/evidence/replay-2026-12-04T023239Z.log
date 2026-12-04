@@ -1,0 +1,38 @@
+== fetch: 787.gz (sha256 checked), gunzipped; toolchain (gfortran, make) into /work/env if missing
+/work/787.gz: OK
+== original attempt (G1): the shar as shipped, unpacked and built with its own Doc/Makefile
+make: [Makefile:7: gmis] Error 127 (ignored)
+make_exit=0
+gmis_binary=no
+== unpack: the authors' files from the shar, unedited, into /work/tree (manifest pre: before any build)
+./Doc/Makefile
+./Doc/read.me
+./Fortran77/Drivers/Sp/RES
+./Fortran77/Drivers/Sp/data
+./Fortran77/Drivers/Sp/driver.f
+./Fortran77/Src/Sp/src.f
+3
+== pass 1: copy the unpacked tree to the build directory (no edit), then manifest (mid)
+copied
+3
+== pass 1 build: the shipped Makefile rule as three gfortran commands (FFLAGS=-O)
+build_exit=0
+== manifest (post): after the build
+3
+== pass 1 run: sample.dat (data) through gmis, seed 270001 from the input
+run_exit=0
+== pass 2: clean copy of the unpacked tree, rebuilt with the same commands, run on the data file
+rc=0
+== reference: the shipped RES output block (member of 787.gz)
+ output--------------------------------------------------------
+ Size of indep set :          7
+ Found on tuple    :          1
+ Iteration         :          1
+== values: size of the independent set, both passes
+pass1 size 7
+pass2 size 7
+agree True
+== manifests into the report and build-only record (exit 0 means build-only)
+record_exit=0
+resende1998-gmis-787: patch kind build-only: compared 3; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+VALUE size of indep set, sample instance, seed 270001 7

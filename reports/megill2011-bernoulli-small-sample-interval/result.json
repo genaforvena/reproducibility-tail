@@ -1,0 +1,74 @@
+{
+  "paper": {
+    "short": "megill2011-bernoulli-small-sample-interval",
+    "title": "Estimating Bernoulli trial probability from a small sample",
+    "year": 2011,
+    "doi": "10.48550/arXiv.1105.1486"
+  },
+  "field": "statistics (Bernoulli probability estimation and confidence intervals)",
+  "field_class": "statistics",
+  "stack": "No runnable author software is supplied; this rerun implements the stated method in Python.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 2, Example 1: the exact method's central 80% interval for n=5 trials and m=0 successes under a uniform prior has endpoints approximately 0.017 and 0.319.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Lower endpoint x1",
+        "paper": 0.017,
+        "tol_abs": 0.0005,
+        "ours": 0.0174068061473101
+      },
+      {
+        "name": "Upper endpoint x2",
+        "paper": 0.319,
+        "tol_abs": 0.0005,
+        "ours": 0.318707930942039
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The official arXiv v1 source archive is a TeX manuscript and contains no runnable author program, so the registered method was implemented from Section 2, Eqs. (conf1) and (conf2), with the Example 1 parameters c=0.8, m=0, n=5. The posterior density is Beta(m+1,n-m+1)=Beta(1,6); its 0.1 and 0.9 quantiles are 0.0174068061473101 and 0.318707930942039. These differ from the printed values 0.017 and 0.319 by 0.0004068061473101 and 0.000292069057961, within the registered 0.0005 tolerance. A separate closed-form inversion for I_x(1,6)=1-(1-x)^6 agrees within 1e-14.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered official arXiv v1 source archive is a single TeX paper manuscript; no runnable author code or software repository is supplied. No paper code was run.",
+    "log": "reports/megill2011-bernoulli-small-sample-interval/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "pass"
+  },
+  "recipe": "reports/megill2011-bernoulli-small-sample-interval/recipe.sh",
+  "queue_commit": "3f5f30a9e66986c17da284c4c8ed0f13fb9d4cb9",
+  "evidence": [
+    "reports/megill2011-bernoulli-small-sample-interval/claimed",
+    "reports/megill2011-bernoulli-small-sample-interval/impl/interval.py",
+    "reports/megill2011-bernoulli-small-sample-interval/evidence/original-attempt.log",
+    "reports/megill2011-bernoulli-small-sample-interval/evidence/environment-pins.txt",
+    "reports/megill2011-bernoulli-small-sample-interval/evidence/recipe-run.log",
+    "reports/megill2011-bernoulli-small-sample-interval/evidence/replay-run-1.log",
+    "reports/megill2011-bernoulli-small-sample-interval/evidence/replay-run-2.log",
+    "reports/megill2011-bernoulli-small-sample-interval/evidence/replay-2026-12-04T005736Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-04T00:57:36Z",
+      "kind": "clean",
+      "values": {
+        "Lower endpoint x1": 0.0174068061473101,
+        "Upper endpoint x2": 0.318707930942039
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/megill2011-bernoulli-small-sample-interval/evidence/replay-2026-12-04T005736Z.log",
+      "seconds": 1
+    }
+  ]
+}

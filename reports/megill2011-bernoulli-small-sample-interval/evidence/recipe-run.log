@@ -1,0 +1,15 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  5534  100  5534    0     0   7256      0 --:--:-- --:--:-- --:--:--  7262
+/work/paper-source.tex.gz: OK
+/work/paper-source.tex: LaTeX 2e document, ASCII text
+44:confidence interval, coin-tossing problems, regularized incomplete beta
+100:\section{The exact method}
+246:The integrals can be expressed with regularized incomplete beta functions
+273:{\em Example 1.} For the marble problem described in
+c69916c417c118ef3409638914b1841049cbfa2ebb6268635fa5d8d79b59c549  /work/paper-source.tex.gz
+Python 3.12.3
+VALUE Lower endpoint x1 0.0174068061473101
+VALUE Upper endpoint x2 0.318707930942039
+CROSSCHECK lower 0.0174068061473102
+CROSSCHECK upper 0.318707930942039

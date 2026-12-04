@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-197 papers attempted.
+198 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 43 |
 | B | authors' code with build fixes | 103 |
-| C | reimplemented, with an independent cross-check | 1 |
+| C | reimplemented, with an independent cross-check | 2 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 41 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 9
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 7, not-stated 3, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 36
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 10
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 7, not-stated 4, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 37
 
-Data as of 2026-12-04T00:48:53Z (the newest replay or funnel entry).
+Data as of 2026-12-04T00:57:36Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-197 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+198 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1100 candidates considered from 4 of 4 frames: 196 attempted (18%), 210 unreachable, 694 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 126 (did not run), not-possible 9 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 126 (did not run), not-possible 10 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -540,6 +540,8 @@ Authors' original artifact, among all attempted papers: failed 126 (did not run)
 | [marquezino2008-qwalk-aeax](reports/marquezino2008-qwalk-aeax/result.md) | physics · 2008 · C/C++ | Figure 11(a), p. 17: probability at x=28 after 20,000 steps for the paper's Hadamard walk on a 100-site cycle. The figure gives approximately 0.086; the registered absolute tolerance is 0.005. (QWalk 100-site cycle probability at x=28, T=20000) | 0.086 ± 0.005 | 0.0867109 | 0.00071086 | 14% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [martello2007-binpack3d-864](reports/martello2007-binpack3d-864/result.md) | numerics · 2007 · C/C++ | In line 3 of the shipped C/Dp/Drivers/res1 member of Netlib 864.zip, ' 1 : lb 18 z 18 node         0 iter         2 time   0.02'. driver.c line 436 prints z=ub after binpack3d is called on test v=1; maketest ran after srand(v+n)=36 from data1 (n=35, bdim=40, type=4, nodelimit=iterlimit=timelimit=packingtype=0), and the same row prints lb=18, certifying the bin count as optimal. The registered quantity is the computed z, not the machine-dependent time column. Absolute tolerance 0, fixed by the scout at 2026-11-30T14:46:48Z before any run. (TEST 1 z (shipped C/Dp/Drivers/res1)) [shipped reference output] | 18 ± 0 | 18 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [maruhn2014-sky3d-aesw](reports/maruhn2014-sky3d-aesw/result.md) | physics · 2014 · Fortran | 16O binding energy with SkI3 at 0.5 fm grid spacing and Nx*dx=24 fm, Figure 2 / Section 2.10. (16O binding energy at 0.5 fm grid spacing) | -118.691 ± 0.0005 | – | – | – | patched | ✓ ✓ · · | - | blocked | never clean |
+| [megill2011-bernoulli-small-sample-interval](reports/megill2011-bernoulli-small-sample-interval/result.md) | statistics · 2011 · not-stated | Section 2, Example 1: the exact method's central 80% interval for n=5 trials and m=0 successes under a uniform prior has endpoints approximately 0.017 and 0.319. (Lower endpoint x1) | 0.017 ± 0.0005 | 0.0174068 | 0.000406806 | 81% ⚠ | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-04 ok |
+| [megill2011-bernoulli-small-sample-interval](reports/megill2011-bernoulli-small-sample-interval/result.md) | statistics · 2011 · not-stated | Section 2, Example 1: the exact method's central 80% interval for n=5 trials and m=0 successes under a uniform prior has endpoints approximately 0.017 and 0.319. (Upper endpoint x2) | 0.319 ± 0.0005 | 0.318708 | -0.000292069 | 58% | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-04 ok |
 | [miminis1995-eigassign-747](reports/miminis1995-eigassign-747/result.md) | numerics · 1995 · Fortran | ddemo (double precision) on the shipped test01.dat (n=11, m=7) prints the computed gain matrix F; entry F(1,1) = 1.2366 and F(1,2) = -0.0621 (the first row, first two entries), as printed in the shipped dlog.ref. Absolute tolerance 5e-5 (the 4-decimal print half-unit), fixed in the queue entry before any run. (F(1,1) of test01, ddemo double precision (dlog.ref)) [shipped reference output] | 1.2366 ± 5e-05 | 1.2366 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [miminis1995-eigassign-747](reports/miminis1995-eigassign-747/result.md) | numerics · 1995 · Fortran | ddemo (double precision) on the shipped test01.dat (n=11, m=7) prints the computed gain matrix F; entry F(1,1) = 1.2366 and F(1,2) = -0.0621 (the first row, first two entries), as printed in the shipped dlog.ref. Absolute tolerance 5e-5 (the 4-decimal print half-unit), fixed in the queue entry before any run. (F(1,2) of test01 (dlog.ref)) [shipped reference output] | -0.0621 ± 5e-05 | -0.0621 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [moler1972-linear-solver-423](reports/moler1972-linear-solver-423/result.md) | numerics · 1972 · Fortran | Second component of the solution returned by SOLVE for the bundled driver system; shipped reference 2.00000, absolute tolerance 5e-6. (Driver solution component 2) [shipped reference output] | 2 ± 5e-06 | 2 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |

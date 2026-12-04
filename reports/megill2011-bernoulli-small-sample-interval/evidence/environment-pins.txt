@@ -1,0 +1,7 @@
+Execution: tools/sandbox.sh with read-only root; computation step has no network.
+Python: 3.12.3 (reported inside sandbox).
+Dependencies: Python standard library only (math.comb); no package installation.
+Paper source: official arXiv v1 source URL https://arxiv.org/src/1105.1486v1
+Paper source SHA-256: c69916c417c118ef3409638914b1841049cbfa2ebb6268635fa5d8d79b59c549
+Registered inputs: n=5, m=0, c=0.8, uniform prior; beta shapes (1,6), central quantiles 0.1 and 0.9.
+Computation command: tools/sandbox.sh megill2011-bernoulli-small-sample-interval -- bash -lc 'set -euo pipefail; python3 --version; python3 /work/interval.py'

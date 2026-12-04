@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "fouskakis2013-pcep-uscrime-x1",
+    "title": "Power-Conditional-Expected Priors: Using g-priors with Random Imaginary Data for Variable Selection",
+    "year": 2013,
+    "doi": "10.1080/10618600.2015.1036996"
+  },
+  "field": "statistics (Bayesian variable selection)",
+  "stack": "The paper does not state a code language; reimplementation uses Python 3.12.3 and NumPy 2.2.6.",
+  "claim": {
+    "text": "Section 7.2, Table 2, row X1 (percentage of males aged 14-24), PCEP posterior marginal inclusion probability for transformed and centered UScrime data.",
+    "values": [
+      {
+        "name": "PCEP posterior inclusion probability for X1",
+        "paper": 0.828,
+        "tol_abs": 0.0005,
+        "ours": 0.827561563665
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Implemented the paper's analytic PCEP multivariate-t marginal likelihood and exhaustively summed posterior weights over all 2^15 models; two clean recipe runs agree.",
+  "queue_commit": "903aeb1f4c0940c12552dfd235c00051700f0daa",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered arXiv source archive contains the manuscript, bibliography, and figures but no executable implementation or driver to run.",
+    "log": "reports/fouskakis2013-pcep-uscrime-x1/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/fouskakis2013-pcep-uscrime-x1/recipe.sh",
+  "evidence": [
+    "reports/fouskakis2013-pcep-uscrime-x1/evidence/original-attempt.log",
+    "reports/fouskakis2013-pcep-uscrime-x1/evidence/source-inspection.txt",
+    "reports/fouskakis2013-pcep-uscrime-x1/evidence/recipe-run.log",
+    "reports/fouskakis2013-pcep-uscrime-x1/evidence/recipe-attempt-01.txt",
+    "reports/fouskakis2013-pcep-uscrime-x1/impl/reproduce.py",
+    "reports/fouskakis2013-pcep-uscrime-x1/note-to-scout.md",
+    "reports/fouskakis2013-pcep-uscrime-x1/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-04T11:06:53Z",
+      "value": 0.827561563665,
+      "ok": true
+    },
+    {
+      "utc": "2026-12-04T11:06:53Z",
+      "value": 0.827561563665,
+      "ok": true
+    }
+  ],
+  "stack_class": "not-stated",
+  "field_class": "statistics"
+}

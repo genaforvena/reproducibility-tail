@@ -1,0 +1,15 @@
+Public paper source inspection
+
+Fetched in the sandbox from https://arxiv.org/src/1307.2449v1 on 2026-12-04.
+Archive bytes: 435467
+SHA-256: 91dd487c3e21b7fca57279e49159c11d51913186aaf678fd492811bcfe82e70
+Archive members: contour_n30.ps, contour_n50.ps, ex1_incprobs_full.ps, ex2_incprobs_new.ps, pcep_gprior.bbl, pcep_gprior.tex, post_prob_diff.ps, sd_diff_post_prob_true.ps, x13inc.ps.
+No executable implementation or driver was present.
+
+Paper details used for the reimplementation:
+- Crime dataset subsection: use MASS::UScrime (47 observations, 15 explanatory variables); log-transform all variables except X2, then center all variables including the response; enumerate the full 2^15 model space.
+- The PCEP marginal likelihood is the n-dimensional Student distribution in Equation labelled marginal_likelihood_power_cond_intrinsic. Its model-dependent log form is -0.5 log|I + X V* X'| - (n/2+a) log(2b + y'(I + X V* X')^-1 y); common constants cancel across models.
+- The PCEP coefficient covariance is Sigma = delta {X*' [w^-1 I - (delta Lambda0* + w H_l*)^-1] X*}^-1, shown in the paper's PCEP prior comparison section.
+- Prior parameter specification section 4.4 sets delta=n*, n*=n, X*=X, g0=delta*n*=n^2, a=b=0.01, and reference model m0 to the constant model. These are the paper's proposed defaults, not fitted values.
+
+Version label note: the registered location says Section 7.2, Table 2. In the retrieved arXiv v1 TeX, the matching subsection is labelled Crime dataset and the X1 PCEP value 0.828 appears in the table labelled crimetab1 (Table 1 in that source). The value and row match exactly; the table number differs between the registration and retrieved preprint. The registered claim and tolerance were left unchanged.

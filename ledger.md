@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-213 papers attempted.
+214 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 47 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 4 |
-| D | reimplemented only | 5 |
+| D | reimplemented only | 6 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 47 |
 
-By field: astronomy 1, biology 3, ecology 1, numerics 153, other 5, physics 27, statistics 23
-By stack: C/C++ 28, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 14, not-stated 9, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 51, 2020 1
+By field: astronomy 1, biology 3, ecology 1, numerics 153, other 5, physics 27, statistics 24
+By stack: C/C++ 28, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 14, not-stated 10, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 52, 2020 1
 
-Data as of 2026-12-04T10:55:40Z (the newest replay or funnel entry).
+Data as of 2026-12-04T11:06:53Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-213 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+214 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1142 candidates considered from 4 of 4 frames: 208 attempted (18%), 210 unreachable, 724 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 18 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 52 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 19 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 52 (ran as documented).
 
 ## Results
 
@@ -402,6 +402,7 @@ Authors' original artifact, among all attempted papers: failed 128 (did not run)
 | [fay2010-interval-npmle-example1](reports/fay2010-interval-npmle-example1/result.md) | statistics · 2010 · R | summary(icfit(L, R), digits = 12): NPMLE probability of (2,3] for example1, JSS p. 29 (P((2,3])) | 0.285714 ± 1e-06 | 0.285714 | -2.85716e-13 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [fence1973-routing-problem-456](reports/fence1973-routing-problem-456/result.md) | numerics · 1973 · Fortran | The integer length of the optimal connection for the first fixed driver case: 15 nodes, start node 1, end node 1, and five trials, as printed in the shipped res. (Route length, start=1 end=1) [shipped reference output] | 291 ± 0.5 | 291 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [festa2001-grasp-feedback-set-815](reports/festa2001-grasp-feedback-set-815/result.md) | other · 2001 · Fortran | The authors' shipped Fortran/Sp/Drivers/res1.1, produced by driver1.f on data1 with dflset defaults (seedd=270001, alpha=-1, maxitr=10, prttyp=1, look4=0), prints 'size of feedback arc cutset: 3'. The registered claim is that integer cardinality, with abs tol 0 fixed by the scout at 2026-11-30T14:59:30Z. Deterministic: the Schrage integer generator is seeded and has no clock input. (GFAS best cutset size (shipped res1.1, driver1.f on data1)) [shipped reference output] | 3 ± 0 | 3 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
+| [fouskakis2013-pcep-uscrime-x1](reports/fouskakis2013-pcep-uscrime-x1/result.md) | statistics · 2013 · not-stated | Section 7.2, Table 2, row X1 (percentage of males aged 14-24), PCEP posterior marginal inclusion probability for transformed and centered UScrime data. (PCEP posterior inclusion probability for X1) | 0.828 ± 0.0005 | 0.827562 | -0.000438436 | 88% ⚠ | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [fraysse2008-fgmres-881](reports/fraysse2008-fgmres-881/result.md) | numerics · 2008 · Fortran | The number of outer FGMRES iterations reported by the bundled deterministic double-precision test driver. (Double-precision driver outer iterations) [shipped reference output] | 11 ± 0.5 | 11 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-01 ok |
 | [fritsch1973-lambertw-443](reports/fritsch1973-lambertw-443/result.md) | numerics · 1973 · Fortran | TEST01 of the shipped driver: WEW_A(x = 1.0), the Computed column, is 0.56714326 (printed to 8 decimals in the shipped res). Registered by scout from the artifact's own reference output, not a paper table. Tolerance 1e-7 absolute, fixed before any run. (W_WEW_A_AT_1) [shipped reference output] | 0.567143 ± 1e-07 | 0.567143 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [froese-fischer1987-hf86-o3p](reports/froese-fischer1987-hf86-o3p/result.md) | physics · 1987 · Fortran | The non-relativistic Hartree-Fock total energy for neutral oxygen 3P, Z=8, configuration 1s(2) 2s(2) 2p(4), matches the paper's test run. (O 3P non-relativistic total energy (hartree)) | -74.8094 ± 1e-07 | -74.8094 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |

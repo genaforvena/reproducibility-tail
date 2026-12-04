@@ -36,13 +36,25 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "pass"
   },
   "recipe": "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/recipe.sh",
   "queue_commit": "85dfbc10fd3fb32c7ce46a514b42bb8a2ab8a524",
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-04T14:30:54Z",
+      "kind": "clean",
+      "values": {
+        "Total arithmetic operations for proposed 8-point FFHT": 24.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/evidence/replay-2026-12-04T143054Z.log",
+      "seconds": 1
+    }
+  ],
   "evidence": [
     "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/claimed",
     "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/impl/ffht.py",

@@ -35,7 +35,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -50,5 +50,17 @@
     "reports/gertsbakh2013-exp-convolution-is/evidence/replay-run-1.log",
     "reports/gertsbakh2013-exp-convolution-is/evidence/replay-run-2.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-04T02:20:49Z",
+      "kind": "clean",
+      "values": {
+        "Model 1 IS estimated probability": 1.5609510335639606e-22
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gertsbakh2013-exp-convolution-is/evidence/replay-2026-12-04T022049Z.log",
+      "seconds": 2
+    }
+  ]
 }

@@ -1,0 +1,61 @@
+{
+  "paper": {
+    "short": "persing2013-rstiefel-svd-mse",
+    "title": "Bayesian analysis of matrix data with rstiefel",
+    "year": 2013,
+    "arxiv": "1304.3673v1"
+  },
+  "field": "statistics (Bayesian matrix-variate inference)",
+  "field_class": "statistics",
+  "stack": "R 4.6.2, rstiefel 1.0.1",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 2.2, mean squared error for posterior expectation estimate M.b1 after the 2,500-iteration Gibbs sampler, generated with R seed 1.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "posterior_mean_matrix_mse",
+        "paper": 0.1315899,
+        "tol_abs": 0.001,
+        "ours": 0.13105291378470998
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Ran the published Section 2.2 R data generation and Gibbs sampler with seed 1 using the authors' rstiefel 1.0.1 package; two runs both yielded 0.13105291378470998.",
+  "queue_commit": "a444303c6664204bffc89fe151faec70c25d179c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The article's Section 2.2 R statements ran with the authors' rstiefel 1.0.1 package and computed the registered posterior MSE.",
+    "log": "reports/persing2013-rstiefel-svd-mse/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/persing2013-rstiefel-svd-mse/recipe.sh",
+  "evidence": [
+    "reports/persing2013-rstiefel-svd-mse/claimed",
+    "reports/persing2013-rstiefel-svd-mse/evidence/arxiv-1304.3673v1.tar.gz",
+    "reports/persing2013-rstiefel-svd-mse/evidence/rstiefel_1.0.1.tar.gz",
+    "reports/persing2013-rstiefel-svd-mse/evidence/original-attempt.log",
+    "reports/persing2013-rstiefel-svd-mse/evidence/attempt1.log",
+    "reports/persing2013-rstiefel-svd-mse/evidence/attempt2.log",
+    "reports/persing2013-rstiefel-svd-mse/evidence/package-install.log",
+    "reports/persing2013-rstiefel-svd-mse/evidence/environment-pins.txt",
+    "reports/persing2013-rstiefel-svd-mse/evidence/environment-linux-64.explicit",
+    "reports/persing2013-rstiefel-svd-mse/evidence/micromamba-version.txt",
+    "reports/persing2013-rstiefel-svd-mse/evidence/r-version.txt",
+    "reports/persing2013-rstiefel-svd-mse/evidence/setup-notes.txt",
+    "reports/persing2013-rstiefel-svd-mse/impl/published_example.R",
+    "reports/persing2013-rstiefel-svd-mse/result.md"
+  ],
+  "replayed": []
+}

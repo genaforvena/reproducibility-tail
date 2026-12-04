@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-210 papers attempted.
+211 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 44 |
+| A | authors' code, run clean | 45 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 5 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 47 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 153, other 5, physics 27, statistics 21
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 12, not-stated 9, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 48, 2020 1
+By field: astronomy 1, biology 2, ecology 1, numerics 153, other 5, physics 27, statistics 22
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 13, not-stated 9, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 49, 2020 1
 
 Data as of 2026-12-04T08:28:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T08:28:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-210 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+211 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1134 candidates considered from 4 of 4 frames: 206 attempted (18%), 210 unreachable, 718 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 18 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 49 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 18 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 50 (ran as documented).
 
 ## Results
 
@@ -572,6 +572,7 @@ Authors' original artifact, among all attempted papers: failed 128 (did not run)
 | [patterson1973-quad-468](reports/patterson1973-quad-468/result.md) | numerics · 1973 · Fortran | QUAD results printed by TEST01 for f07, f08, f12, f13 (EPSIL 0.001), against the registered values (QUAD integral of f12 on [0, 1]) [shipped reference output] | -0.634665 ± 0.000634665 | -0.63467 | -4.8175e-06 | 1% | patched | ✓ · ✓ · | X | partial | never clean |
 | [patterson1973-quad-468](reports/patterson1973-quad-468/result.md) | numerics · 1973 · Fortran | QUAD results printed by TEST01 for f07, f08, f12, f13 (EPSIL 0.001), against the registered values (QUAD integral of f13 on [0, 1]) [shipped reference output] | 0.0134925 ± 1.34925e-05 | 0.0135495 | 5.70144e-05 | 423% ⚠ | patched | ✓ · ✓ · | X | partial | never clean |
 | [perez2017-jmarkov-972](reports/perez2017-jmarkov-972/result.md) | other · 2017 · Java | The first entry of the average measures of performance of the Kanban model (examples.jmarkov.Kanban, default parameters), getMOPsAvg()[0], equals 0.7003166576899312 as in the shipped KanbanTest.testGetMOPsAvg; absolute tolerance 1e-4, fixed in the queue entry before any run. Deterministic steady-state solve. (Kanban MOPs avg [0]) [shipped reference output] | 0.700317 ± 0.0001 | 0.700317 | -1.10171e-09 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |
+| [persing2013-rstiefel-svd-mse](reports/persing2013-rstiefel-svd-mse/result.md) | statistics · 2013 · R | Section 2.2, mean squared error for posterior expectation estimate M.b1 after the 2,500-iteration Gibbs sampler, generated with R seed 1. (posterior_mean_matrix_mse) | 0.13159 ± 0.001 | 0.131053 | -0.000536986 | 54% | original | ✓ · ✓ · | A | reproduced | never clean |
 | [peters1998-pcp2nurb-783](reports/peters1998-pcp2nurb-783/result.md) | numerics · 1998 · C/C++ | The first control point of the first NurbsSurface printed by driver1 with blend ratio 0.5 is (0.493056, 1.868056, 0.972222), as in the shipped reference output RES1 (first Coordinate3 block, point 1). Absolute tolerance 1e-5 per component. (driver1 0.5, first patch control point 1 x) [shipped reference output] | 0.493056 ± 1e-05 | 0.493056 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [peters1998-pcp2nurb-783](reports/peters1998-pcp2nurb-783/result.md) | numerics · 1998 · C/C++ | The first control point of the first NurbsSurface printed by driver1 with blend ratio 0.5 is (0.493056, 1.868056, 0.972222), as in the shipped reference output RES1 (first Coordinate3 block, point 1). Absolute tolerance 1e-5 per component. (driver1 0.5, first patch control point 1 y) [shipped reference output] | 1.86806 ± 1e-05 | 1.86806 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [peters1998-pcp2nurb-783](reports/peters1998-pcp2nurb-783/result.md) | numerics · 1998 · C/C++ | The first control point of the first NurbsSurface printed by driver1 with blend ratio 0.5 is (0.493056, 1.868056, 0.972222), as in the shipped reference output RES1 (first Coordinate3 block, point 1). Absolute tolerance 1e-5 per component. (driver1 0.5, first patch control point 1 z) [shipped reference output] | 0.972222 ± 1e-05 | 0.972222 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |

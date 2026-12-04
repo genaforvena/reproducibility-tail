@@ -81,6 +81,18 @@
       "why": "agrees with the record",
       "log": "reports/miminis1995-eigassign-747/evidence/replay-2026-11-27T005957Z.log",
       "seconds": 57
+    },
+    {
+      "utc": "2026-12-04T01:02:36Z",
+      "kind": "clean",
+      "values": {
+        "F(1,1) of test01, ddemo double precision (dlog.ref)": 1.2366,
+        "F(1,2) of test01 (dlog.ref)": -0.0621
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/miminis1995-eigassign-747/evidence/replay-2026-12-04T010236Z.log",
+      "seconds": 55
     }
   ],
   "patch": {

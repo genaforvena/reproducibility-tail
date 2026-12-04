@@ -1,0 +1,5 @@
+Source checked: Liu & Luo, arXiv:1203.3896v2, Section 5.2, pp. 13–14 (https://arxiv.org/pdf/1203.3896v2).
+
+The paper says each replicate generates 100 training and 100 validation observations from a mean-zero multivariate Gaussian model. It says 50 tuning parameters are computed from training data and selects the estimator with the smallest validation Bregman loss L(Sigma, Omega) = <Omega, Sigma> - log det(Omega). It reports 100 replicates. The decay model is described by omega_ij = 0.6^|i-j| in the first block; the second block has magnitude four times the first.
+
+The paper does not state the 50 lambda values, their endpoints, spacing, or a deterministic rule to generate them. The archived scio 0.6.1 package also supplies no simulation driver or default lambda path: scio(S, lambda, ...) requires lambda explicitly. The selected penalty can change the validation winner and the resulting mean spectral-norm loss. Choosing a grid after observing the result would tune an unstated parameter to the registered value, so no simulation value is reported.

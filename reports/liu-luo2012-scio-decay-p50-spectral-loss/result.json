@@ -1,0 +1,61 @@
+{
+  "paper": {
+    "short": "liu-luo2012-scio-decay-p50-spectral-loss",
+    "title": "Fast and Adaptive Sparse Precision Matrix Estimation in High Dimensions",
+    "year": 2012,
+    "doi": "10.1016/j.jmva.2014.11.005"
+  },
+  "field": "statistics (numerical optimization, precision matrix estimation)",
+  "field_class": "statistics",
+  "stack": "R (authors' scio 0.6.1 package)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 5.2, Table 1, Spectral Norm panel, Decay model, p=50, SCIO column: mean spectral norm loss across 100 simulations; the scout fixed seed 1 in the pre-registration.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "SCIO mean spectral norm loss, decay p=50",
+        "paper": 10.0,
+        "tol_abs": 0.3,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The registered claim and tolerance were left unchanged. The authors' archived CRAN package was fetched and installed in the sandbox, but it contains no simulation driver. The paper describes selecting the best of 50 penalties by validation Bregman loss but does not state the penalty grid or a rule for generating it; the package requires lambda explicitly and supplies no default path. No simulation value was produced because choosing an unstated grid would change a required method parameter.",
+  "queue_commit": "85dfbc10fd3fb32c7ce46a514b42bb8a2ab8a524",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The archived author package installed successfully, but the archive contains no simulation driver and cannot compute the Table 1 claim by itself. The paper omits the 50-value lambda grid or its generation rule, so the registered simulation cannot be executed without guessing a method parameter.",
+    "log": "reports/liu-luo2012-scio-decay-p50-spectral-loss/evidence/original-package-install.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "The authors' deterministic 50-value lambda grid for the Section 5.2 simulations, or a published rule/source that establishes it. The paper only says it uses 50 tuning parameters and chooses the smallest validation Bregman loss; the archived scio() call requires lambda and defines no path. Resolver: scout, to check whether the supplement or an author-distributed driver specifies the grid. Bounded action: inspect the published supplement and any driver in the registered public archive; if neither provides it, keep the claim blocked. Disposition: on that evidence; until then the metric remains unknown.",
+    "trigger": "published source establishes the Section 5.2 lambda grid"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/claimed",
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/evidence/archive-fetch.log",
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/evidence/original-attempt-missing-r.log",
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/evidence/original-attempt-missing-fortran-path.log",
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/evidence/original-package-install.log",
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/evidence/environment-pins.log",
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/evidence/paper-method-gap.txt",
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/evidence/arxiv-source-fetch.log",
+    "reports/liu-luo2012-scio-decay-p50-spectral-loss/note-to-scout.md"
+  ],
+  "replayed": []
+}

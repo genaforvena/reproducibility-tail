@@ -95,6 +95,17 @@
       "why": "agrees with the record",
       "log": "reports/goano1995-fermi-745/evidence/replay-2026-11-27T011231Z.log",
       "seconds": 59
+    },
+    {
+      "utc": "2026-12-04T01:19:32Z",
+      "kind": "clean",
+      "values": {
+        "FERMID(0.5, 5.0)": 8.844208895243
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/goano1995-fermi-745/evidence/replay-2026-12-04T011932Z.log",
+      "seconds": 50
     }
   ]
 }

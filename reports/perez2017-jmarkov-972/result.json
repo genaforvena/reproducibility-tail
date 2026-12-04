@@ -67,6 +67,17 @@
       "why": "agrees with the record",
       "log": "reports/perez2017-jmarkov-972/evidence/replay-2026-11-27T010829Z.log",
       "seconds": 13
+    },
+    {
+      "utc": "2026-12-04T01:20:24Z",
+      "kind": "clean",
+      "values": {
+        "Kanban MOPs avg [0]": 0.7003166565882202
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/perez2017-jmarkov-972/evidence/replay-2026-12-04T012024Z.log",
+      "seconds": 6
     }
   ],
   "patch": {}

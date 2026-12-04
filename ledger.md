@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-198 papers attempted.
+199 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 43 |
 | B | authors' code with build fixes | 103 |
-| C | reimplemented, with an independent cross-check | 2 |
+| C | reimplemented, with an independent cross-check | 3 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 41 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 10
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 7, not-stated 4, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 37
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 11
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 8, not-stated 4, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 38
 
-Data as of 2026-12-04T01:02:36Z (the newest replay or funnel entry).
+Data as of 2026-12-04T01:12:12Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-198 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+199 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1100 candidates considered from 4 of 4 frames: 196 attempted (18%), 210 unreachable, 694 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 126 (did not run), not-possible 10 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 10 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -523,6 +523,8 @@ Authors' original artifact, among all attempted papers: failed 126 (did not run)
 | [lewis1982-gps-582](reports/lewis1982-gps-582/result.md) | numerics · 1982 · Fortran | GPSKCA on the BCSPWR01 power-network matrix (order 39): BANDWIDTH 6, PROFILE 100, GPSKCA ERROR CODE 0, from the shipped sample output (artifact-reference). Integers, exact tolerance. (PROFILE) [shipped reference output] | 100 ± 0 | 100 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [lewis1982-gps-582](reports/lewis1982-gps-582/result.md) | numerics · 1982 · Fortran | GPSKCA on the BCSPWR01 power-network matrix (order 39): BANDWIDTH 6, PROFILE 100, GPSKCA ERROR CODE 0, from the shipped sample output (artifact-reference). Integers, exact tolerance. (GPSKCA ERROR CODE) [shipped reference output] | 0 ± 0 | 0 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [li2010-elrint3d-906](reports/li2010-elrint3d-906/result.md) | numerics · 2010 · C/C++ | Cubature value printed by C++/Drivers/test01.cc (Gaussian over [0,1]^3, requested relative error 1e-12), against the shipped reference output C++/Drivers/res1 (value 0.88505988548101766), tolerance abs 1e-9 (Gaussian cubature over unit cube (test01)) [shipped reference output] | 0.88506 ± 1e-09 | 0.88506 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
+| [li2016-ace-exact-ci-table1](reports/li2016-ace-exact-ci-table1/result.md) | statistics · 2016 · R | Section 4, Table 1: for observed table n=(1,1,1,13), method 3 reports the 95% confidence interval for nτ as [-1,14]. (Lower endpoint for nτ) | -1 ± 0 | -1 | 0 | exact | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-04 ok |
+| [li2016-ace-exact-ci-table1](reports/li2016-ace-exact-ci-table1/result.md) | statistics · 2016 · R | Section 4, Table 1: for observed table n=(1,1,1,13), method 3 reports the 95% confidence interval for nτ as [-1,14]. (Upper endpoint for nτ) | 14 ± 0 | 14 | 0 | exact | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-04 ok |
 | [linhart2008-lnnorm-885](reports/linhart2008-lnnorm-885/result.md) | numerics · 2008 · C/C++ | -lnnorm(-5.0) computed by the authors' C/lnnorm.c, against the Sheppard (1939) Table IV row x = 5.0 in the shipped C/sheppard.txt: 15.0649983939887257, absolute tolerance 1.5e-8 (-lnnorm(-5.0) against Sheppard Table IV row 5.0) | 15.065 ± 1.5e-08 | 15.065 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [linz1972-fourier-cosine-integral-427](reports/linz1972-fourier-cosine-integral-427/result.md) | numerics · 1972 · Fortran | In the authors' shipped Fortran/Sp/Drivers/res member of Netlib 427.gz, TEST01 (f(x)=1/(X*X+1), effect of the upper limit T) first data row prints W=1, T=5, VALUE=0.571638 under FORMAT 4(2x,g14.6). The VALUE column is computed by the authors' FRCOS adaptive quadrature from literal constants in driver.f (ET=1e-4, HL=1); the neighbouring EXACT column 0.577864 is a closed-form integral and is not the claim. Absolute tolerance 5e-5, fixed by the scout before any run. (TEST01 W=1 T=5 VALUE (shipped res)) [shipped reference output] | 0.571638 ± 5e-05 | 0.571638 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [lozanoduran2016-genus-964](reports/lozanoduran2016-genus-964/result.md) | numerics · 2016 · Fortran | Genus of the Random2 case (128 x 128 x 128 voxel array, shipped as Fortran90/data/random.128.dat), paper Table III value 87325, absolute tolerance 0 (integer count). (genus, Random2) | 87325 ± 0 | 87325 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |

@@ -42,7 +42,7 @@
   },
   "blocked_on": {
     "gate": "run",
-    "missing": "The authors' deterministic 50-value lambda grid for the Section 5.2 simulations, or a published rule/source that establishes it. The paper only says it uses 50 tuning parameters and chooses the smallest validation Bregman loss; the archived scio() call requires lambda and defines no path. Resolver: scout, to check whether the supplement or an author-distributed driver specifies the grid. Bounded action: inspect the published supplement and any driver in the registered public archive; if neither provides it, keep the claim blocked. Disposition: on that evidence; until then the metric remains unknown.",
+    "missing": "The authors' deterministic 50-value lambda grid for the Section 5.2 SCIO validation simulations, or a published rule/source that establishes it. Section 5.2 and the published supplement do not state the grid; the archived scio() call requires lambda and defines no path. Section 4's [0,4] grid applies to SCIOcv and does not establish the SCIO validation path. Resolver: scout. Bounded action completed: checked the main paper, published supplement, and registered CRAN archive. Disposition: remain blocked; reopen only if a public source establishes the SCIO grid. The metric remains unknown.",
     "trigger": "published source establishes the Section 5.2 lambda grid"
   },
   "recipe": null,

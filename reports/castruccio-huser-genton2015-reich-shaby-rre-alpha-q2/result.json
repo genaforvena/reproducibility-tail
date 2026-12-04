@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "short": "castruccio-huser-genton2015-reich-shaby-rre-alpha-q2",
+    "title": "High-order Composite Likelihood Inference for Max-Stable Distributions and Processes",
+    "year": 2015,
+    "doi": "10.48550/arXiv.1411.0086"
+  },
+  "field": "statistics (extreme-value processes and composite likelihood)",
+  "field_class": "statistics",
+  "stack": "MATLAB",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Section 4.2, Table 1, Reich–Shaby model, tau=0.1, alpha=0.3, q=2; registered seed 1.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Root relative efficiency, alpha-hat, tau=0.1, alpha=0.3, q=2",
+        "paper": 76,
+        "tol_abs": 5,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "not-applicable",
+  "verdict": "blocked",
+  "cause": "unstated-parameter",
+  "attempt": "No computation was performed because the registered seed is scout-selected while the registration says the paper does not publish the seed used for its stochastic experiment. No author executable archive is identified in the queue entry. The claim and tolerance were not edited.",
+  "queue_commit": "85dfbc10fd3fb32c7ce46a514b42bb8a2ab8a524",
+  "original_attempt": {
+    "tried": false,
+    "outcome": "not-possible",
+    "reason": "The queue entry identifies no executable author source archive; its code field says no executable source archive was identified."
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/castruccio-huser-genton2015-reich-shaby-rre-alpha-q2/recipe.sh",
+  "evidence": [
+    "queue/castruccio-huser-genton2015-reich-shaby-rre-alpha-q2.json",
+    "reports/castruccio-huser-genton2015-reich-shaby-rre-alpha-q2/note-to-scout.md"
+  ],
+  "replayed": []
+}

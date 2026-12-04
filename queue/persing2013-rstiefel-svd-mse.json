@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "Bayesian analysis of matrix data with rstiefel",
+    "authors": ["Peter D. Hoff"],
+    "year": 2013,
+    "url": "https://arxiv.org/abs/1304.3673v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1304.3673v1",
+    "commit": "Official arXiv source archive 1304.3673v1, SHA256 d8303682e80ff50965ab1b695e0c756a938292b020aca74958cde05970eb43d4; includes the R vignette and rZ_fc definition. The example uses rstiefel, available as CRAN package rstiefel 1.0.1 at https://cran.r-project.org/src/contrib/rstiefel_1.0.1.tar.gz."
+  },
+  "field": "statistics (Bayesian matrix-variate inference)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The article sets R's RNG seed to 1 before generating the synthetic data; this claim uses that published seed-1 stream.",
+    "location": "Section 2.2, output immediately after the 2,500-iteration Gibbs sampler: mean squared error for posterior expectation estimate M.b1 of the simulated low-rank mean matrix.",
+    "metric": "Entrywise mean squared error between the true generated matrix M0 and posterior mean estimate M.b1, averaged over the 60×40 matrix.",
+    "paper_value": 0.1315899,
+    "values": [
+      {
+        "name": "posterior_mean_matrix_mse",
+        "paper": 0.1315899,
+        "tol_abs": 0.001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.001,
+      "basis": "Fixed before any run. The paper prints this seeded Monte Carlo output to seven decimal places; 0.001 allows small R/package numerical differences and is under 0.8% of the reported MSE."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 2,
+    "basis": "One 2,500-iteration Gibbs sampler on a generated 60×40 matrix; this is a small CPU workload.",
+    "data_size": "Generated 60×40 synthetic matrix; no external data.",
+    "data_licence": "Not applicable; input is generated from the article's stated model."
+  },
+  "why": "The paper publishes the seeded R example and reports a non-closed-form posterior estimation error that requires running the Gibbs sampler.",
+  "registered": "2026-12-04T04:50:00Z"
+}

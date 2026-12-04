@@ -1,0 +1,59 @@
+{
+  "paper": {
+    "short": "ross2013-bernoulli-cpm-tau300-delay",
+    "title": "Sequential Monitoring of a Bernoulli Sequence when the Pre-change Parameter is Unknown",
+    "year": 2013,
+    "doi": null
+  },
+  "field": "statistics (sequential change detection)",
+  "stack": "R (authors' cpm 2.3 package; R 4.5.1 sandbox driver)",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 5.2, Table 2: FET CPM with lambda=0.1, ARL0=500, theta0=0.1 to theta1=0.2 at tau=300; mean post-change detection delay conditional on surviving past tau across 20,000 Bernoulli sequences.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "FET CPM λ=0.1 delay θ0=0.1 to θ1=0.2 at τ=300",
+        "paper": 55.6,
+        "tol_abs": 4.0,
+        "ours": 54.0990219060706
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' cpm 2.3 package was built unmodified and its documented detectChangePoint API was run. Since the archive does not contain the Table 2 Monte Carlo driver, impl/monte_carlo.R follows Section 5.2 using the authors' detector. The clean recipe reproduced the same 20,000-sequence value.",
+  "queue_commit": "3a13e21a713713c0cc6ec1e256c930f9b6b2ac76",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' source archive installs and its detector API runs, but it contains no Table 2 simulation routine, so the authors' artifact could not produce the registered Monte Carlo claim on its own. The missing table computation is implemented from Section 5.2 under impl/.",
+    "log": "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/original-smoke.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/ross2013-bernoulli-cpm-tau300-delay/recipe.sh",
+  "evidence": [
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/cpm_2.3.tar.gz",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/environment-linux-64.explicit",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/environment-pins.txt",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/micromamba",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/ross-2013-arxiv-1212.6020v1.pdf",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/original-install-attempt.log",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/original-run.log",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/original-smoke.log",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/attempt-notes.txt",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/recipe-run.log",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/delays.tsv",
+    "reports/ross2013-bernoulli-cpm-tau300-delay/impl/monte_carlo.R"
+  ],
+  "replayed": []
+}

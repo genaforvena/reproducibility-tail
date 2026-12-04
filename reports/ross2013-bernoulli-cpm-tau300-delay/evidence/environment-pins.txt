@@ -1,0 +1,7 @@
+Artifact: CRAN cpm 2.3 source archive, SHA256 5d2674a3b5f39c022fa3890bdab27d58cbeec601d9f8f5273567f3290bdbeb1f
+Artifact fetch URL: https://cran.r-project.org/src/contrib/cpm_2.3.tar.gz
+R: 4.5.1 (conda-forge explicit lockfile: environment-linux-64.explicit; SHA256 c3646ae17d9eb9a67db6a73295742a0097e5195ab86ee9d6efd90de8a6df31dd)
+C/C++ toolchain: conda-forge compilers 2.0.0, GCC/G++ 15.3.0
+Environment manager: micromamba 2.10.0, SHA256 701f39c06f8e6a670a0e186c8479b9e5c0502a2f0cda6cef65d83bdd2875e8bd
+Run: tools/sandbox.sh ross2013-bernoulli-cpm-tau300-delay -- bash -lc 'R_LIBS=/work/Rlib /work/micromamba run -p /work/r-env Rscript /work/monte_carlo.R 20000 1'
+Simulation: seed 1; 20,000 sequences; theta=0.1 for t<300, theta=0.2 for t>=300; FET CPM ARL0=500, startup=20, lambda=0.1; max t=10,000; retain alarms with detectionTime>300 and average detectionTime-300.

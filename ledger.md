@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-223 papers attempted.
+224 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 47 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 5 |
-| D | reimplemented only | 7 |
+| D | reimplemented only | 8 |
 | X | not reproduced, cause diagnosed | 8 |
 | - | blocked or not yet run | 53 |
 
-By field: astronomy 1, biology 3, ecology 1, numerics 155, other 5, physics 28, statistics 30
-By stack: C/C++ 28, Fortran 144, Java 1, MATLAB/Octave 16, Python 2, R 17, not-stated 11, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 61, 2020 1
+By field: astronomy 1, biology 3, ecology 1, numerics 155, other 5, physics 28, statistics 31
+By stack: C/C++ 28, Fortran 144, Java 1, MATLAB/Octave 16, Python 2, R 18, not-stated 11, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 62, 2020 1
 
 Data as of 2026-12-04T22:31:37Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T22:31:37Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-223 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+224 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1204 candidates considered from 4 of 4 frames: 221 attempted (18%), 210 unreachable, 773 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 132 (did not run), not-possible 22 (no code exists to run), partial 16 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 133 (did not run), not-possible 22 (no code exists to run), partial 16 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
 
 ## Results
 
@@ -621,6 +621,7 @@ Authors' original artifact, among all attempted papers: failed 132 (did not run)
 | [rios2013-dwsolver-928](reports/rios2013-dwsolver-928/result.md) | numerics · 2013 · C/C++ | Final master objective of the book_test example, printed as '#### Master objective value = -3.666667e+01' in the shipped Doc/exampleOutput.pdf (registered -36.666667, tol_abs 1e-5). Blocked: the shipped reference does not come from the shipped book_test input (3-row master in the log, 5-row master from the input). See note-to-scout.md. (final master objective, book_test) [shipped reference output] | -36.6667 ± 1e-05 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
 | [robinson2002-r2d2lri-816](reports/robinson2002-r2d2lri-816/result.md) | numerics · 2002 · C/C++ | The computed value of I30 printed by the authors' r2d2lri_sample.cpp for 'Requested accuracy = 6 significant figures' in the block 'COMPUTATION OF I30 TO 2, 4, 6 AND 10 FIGURES' of the shipped C++/Dp/Drivers/res: 3.14159259152384e+00. The integrand and requested accuracy are the authors'; the I1 block and the 2-, 4- and 10-figure blocks are outside the claim. (i30_6fig) [shipped reference output] | 3.14159 ± 1e-08 | 3.14159 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [robinson2014-broom-tidy-lm](reports/robinson2014-broom-tidy-lm/result.md) | statistics · 2014 · R | Section 2, output of tidy(fit), row term=wt, column estimate; the same coefficient is repeated with confidence intervals in Section 3.1. (wt coefficient estimate) | -5.04798 ± 5e-07 | -5.04798 | 1.71567e-08 | 3% | original | ✓ · ✓ · | A | reproduced | never clean |
+| [ross2013-bernoulli-cpm-tau300-delay](reports/ross2013-bernoulli-cpm-tau300-delay/result.md) | statistics · 2013 · R | Section 5.2, Table 2: FET CPM with lambda=0.1, ARL0=500, theta0=0.1 to theta1=0.2 at tau=300; mean post-change detection delay conditional on surviving past tau across 20,000 Bernoulli sequences. (FET CPM λ=0.1 delay θ0=0.1 to θ1=0.2 at τ=300) | 55.6 ± 4 | 54.099 | -1.50098 | 38% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [ruli2016-improved-laplace-skewt-normalizer](reports/ruli2016-improved-laplace-skewt-normalizer/result.md) | statistics · 2016 · R | Section 3.2 reports improved Laplace normalizing constant 0.9981 for the 10-dimensional t/skew-t density with a=4, c=1 and nu=3. (Improved Laplace normalizing constant, d=10, a=4, c=1, nu=3) | 0.9981 ± 5e-05 | 0.998074 | -2.64931e-05 | 53% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |
 | [sabato2012-gbp-rll-capacity-300](reports/sabato2012-gbp-rll-capacity-300/result.md) | numerics · 2012 · not-stated | Section IV-A, 2-D (1,∞)-RLL: parent-to-child GBP estimate C(300,300)=log2 Z(300,300)/300², reported about 0.5884. (rll_2d_1inf_capacity_m300) | 0.5884 ± 5e-05 | – | – | – | reimplemented | ✓ · · · | - | blocked | never clean |
 | [salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr](reports/salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr/result.md) | statistics · 2014 · MATLAB/Octave | Section 7.4, Table 2, Saturn column, Peak=0.1 block, NLPCA row; registered seed 1. (Saturn Poisson NLPCA PSNR, peak 0.1) | 20.4 ± 0.005 | – | – | – | patched | ✓ · ✗ · | - | blocked | never clean |

@@ -1,0 +1,4 @@
+Failed setup attempts retained as observations:
+1. `tools/sandbox.sh --fetch ross2013-bernoulli-cpm-tau300-delay -- bash -lc 'curl ... https://cran.r-project.org/src/contrib/Archive/cpm/cpm_2.3.tar.gz ...'` returned HTTP 404. The registered `https://cran.r-project.org/src/contrib/cpm_2.3.tar.gz` then downloaded with the registered SHA256.
+2. The package install succeeded, but its immediate `library(cpm)` check failed because R_LIBS=/work/Rlib was not set for that check. The next invocation supplied R_LIBS and loaded and ran the package successfully. Full first output: original-install-attempt.log.
+3. An initial one-sequence API smoke call failed with `Error: object 'FET' not found` because of shell quoting in the inline R command. It was replaced with the checked-in R driver, which passes `cpmType = "FET"` explicitly and succeeded; the 10-sequence smoke output is original-smoke.log.

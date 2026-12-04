@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "High Dimensional Forecasting via Interpretable Vector Autoregression",
+    "authors": [
+      "William B. Nicholson",
+      "Ines Wilms",
+      "Jacob Bien",
+      "David S. Matteson"
+    ],
+    "year": 2020,
+    "venue": "Journal of Machine Learning Research 21(166):1-52",
+    "doi": "10.48550/arXiv.1412.5250",
+    "url": "https://arxiv.org/abs/1412.5250v4"
+  },
+  "code": {
+    "url": "https://github.com/wbnicholson/HLAG",
+    "commit": "2136b24480050d98aec7d46d464173508fcd9344"
+  },
+  "field": "statistics (high-dimensional time-series forecasting)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 6.1.2, paragraph before Figure 14: fitted elementwise HLag^E_40 model for the Medium-Large VAR; the paper states that two FYFF lagged components are included in the GDP251 forecasting equation.",
+    "metric": "Number of nonzero lagged Federal Funds Rate (FYFF) components in the GDP251 equation of the fitted elementwise HLag^E_40 model.",
+    "paper_value": 2,
+    "values": [
+      {
+        "name": "gdp251_fyff_lag_count",
+        "paper": 2,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "abs": 0,
+      "basis": "The paper states an exact count of two included lagged components; the claim is a discrete count with no rounding allowance."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes to fit the 40-series, four-lag Medium-Large model from the supplied replication script and data; estimated from the single application model, not the full paper study.",
+    "data_size": "320,711-byte macroeconomic input file (data_FRED_QD_current_all.RData) is bundled in the author repository; the full series span 195 quarterly observations across 168 indicators.",
+    "data_licence": "The paper describes the JAE archive dataset as publicly available and the authors bundle it in the replication repository; an explicit reuse licence is not stated."
+  },
+  "why": "The paper reports a run-dependent integer lag-selection result, and its author-linked replication repository supplies the R/Rcpp implementation and fixed macroeconomic input data needed to recompute it.",
+  "registered": "2026-12-04T02:46:22Z"
+}

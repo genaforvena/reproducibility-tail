@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-208 papers attempted.
+209 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 43 |
+| A | authors' code, run clean | 44 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 5 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 46 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 20
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 11, not-stated 8, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 46, 2020 1
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 21
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 12, not-stated 8, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 47, 2020 1
 
-Data as of 2026-12-04T07:47:31Z (the newest replay or funnel entry).
+Data as of 2026-12-04T08:20:17Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-208 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+209 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1132 candidates considered from 4 of 4 frames: 206 attempted (18%), 210 unreachable, 716 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 17 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 17 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 49 (ran as documented).
 
 ## Results
 
@@ -422,6 +422,7 @@ Authors' original artifact, among all attempted papers: failed 128 (did not run)
 | [gil2004-besselia-831](reports/gil2004-besselia-831/result.md) | numerics · 2004 · Fortran | WKTEST Wronskian check, IFAC=2 (scaled functions), maximum over the driver's grid, as printed in the shipped Drivers/Res: 6.814548925149211E-13, absolute tolerance 1e-13 (WKTEST Wronskian maximum, IFAC=2 (shipped Res)) | 6.81455e-13 ± 1e-13 | 6.81566e-13 | 1.11022e-16 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [gil2014-marcumq-939](reports/gil2014-marcumq-939/result.md) | numerics · 2014 · Fortran | Reference DATA array q, element 5, in Fortran90/Drivers/testmarq.f90 (inside 939.zip): Q_8(13, 15) = 0.8516869957363, the Marcum-Q value at mu = 8, x = 13, y = 15. Registered by scout from the artifact's own reference data. Tolerance 1e-10 absolute, fixed before any run. (Q_mu8_x13_y15) [shipped reference output] | 0.851687 ± 1e-10 | 0.851687 | 1.33227e-15 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [gil2017-incgamneg-969](reports/gil2017-incgamneg-969/result.md) | numerics · 2017 · Fortran | Shipped driver value gamma*(a,z) at a=-0.03, z=-0.03 (testgamstar.f90 DATA igams(11) = 0.98117651308252274; OutGammStar row '-.3000D-01 -.3000D-01 0.9811765130825D+00'), tol_abs 1e-9, fixed in the queue entry. Artifact-reference claim: the shipped expected value, not a value printed in the paper (the paper states relative accuracy about 1e-13 in this region). (gamma*(-0.03,-0.03)) | 0.981177 ± 1e-09 | 0.981177 | -2.27596e-14 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
+| [gillespie2014-powerlaw-moby-xmin](reports/gillespie2014-powerlaw-moby-xmin/result.md) | statistics · 2014 · R | Section 3.1, ‘Fitting a discrete power law’: the Moby Dick example calls estimate_xmin(pl_m), reports xmin=7 and KS=0.008253, and states that the minimum is achieved at xmin=7. (Moby Dick discrete power-law minimum KS distance) | 0.008253 ± 5e-07 | 0.00825263 | -3.66046e-07 | 73% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |
 | [goano1995-fermi-745](reports/goano1995-fermi-745/result.md) | numerics · 1995 · Fortran | The authors' FERTST driver computes FERMID(ORD=0.5, X=5.0) for the row registered in FERTST.IN (FERMID block, row 17); the value must equal the shipped reference 8.8442088952430 to relative tolerance 1e-10 (fixed in the queue entry; recorded here as the absolute tolerance 8.8442088952430e-10 at that value). (FERMID(0.5, 5.0)) [shipped reference output] | 8.84421 ± 8.84421e-10 | 8.84421 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [goldstein1973-chisqd-451](reports/goldstein1973-chisqd-451/result.md) | numerics · 1973 · Fortran | CHISQD(P, N) at P = 0.5, N = 10 (Chi-square quantile, single precision), as printed by the authors' driver. Registered tolerance: abs 1e-5. (CHISQD(0.5, 10)) [shipped reference output] | 9.34179 ± 1e-05 | 9.34179 | -1e-06 | 10% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [greenberg1997-sleuth-775](reports/greenberg1997-sleuth-775/result.md) | numerics · 1997 · Fortran | ELAM value from the queue entry, tol 1e-3 absolute; provisional local reimplementation gives 4871.3813065256945 in both passes (not yet a verdict) (ELAM) | 4871.38 ± 0.001 | – | – | – | - | · · · · | - | blocked | never clean |

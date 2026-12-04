@@ -1,0 +1,63 @@
+{
+  "paper": {
+    "short": "gillespie2014-powerlaw-moby-xmin",
+    "title": "Fitting heavy tailed distributions: the poweRlaw package",
+    "year": 2014,
+    "doi": "10.48550/arXiv.1407.3492"
+  },
+  "field": "statistics (heavy-tailed distribution fitting)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 3.1, \u2018Fitting a discrete power law\u2019: the Moby Dick example calls estimate_xmin(pl_m), reports xmin=7 and KS=0.008253, and states that the minimum is achieved at xmin=7.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Moby Dick discrete power-law minimum KS distance",
+        "paper": 0.008253,
+        "tol_abs": 5e-07,
+        "ours": 0.00825263395384368
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered CRAN poweRlaw 0.20.5 archive was fetched inside tools/sandbox.sh --fetch and matched its registered SHA-256. After installing missing R 4.5.3 and VGAM in the sandbox, the unmodified package installed and the documented Moby Dick estimate_xmin call completed. It returned xmin=7 and KS=0.0082526339538436799, within the registered absolute tolerance of 0.0000005. The first 60-second toolchain setup scope was terminated during package download before any paper code ran; setup succeeded on a bounded retry. The fit itself was capped at 30 seconds wall time (maximum 60 CPU seconds).",
+  "queue_commit": "0fcfa7eb2da33d7059de6b3089e7fd32dbf3159b",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' unchanged poweRlaw package installed in a sandboxed R 4.5.3 environment and its documented default estimate_xmin call returned xmin=7 and KS=0.0082526339538436799.",
+    "log": "reports/gillespie2014-powerlaw-moby-xmin/evidence/original-attempt.md"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The original-code recipe and clean replay returned the same KS value 0.0082526339538436799 at xmin=7. Both are within the registered 0.0000005 absolute tolerance of 0.008253. G1 passed because the unchanged authors package was tried first; the clean replay is recorded at evidence/replay-2026-12-04T082017Z.log."
+  },
+  "recipe": "reports/gillespie2014-powerlaw-moby-xmin/recipe.sh",
+  "evidence": [
+    "reports/gillespie2014-powerlaw-moby-xmin/evidence/original-attempt.md",
+    "reports/gillespie2014-powerlaw-moby-xmin/evidence/recipe-run.log",
+    "reports/gillespie2014-powerlaw-moby-xmin/evidence/conda-lock.txt",
+    "reports/gillespie2014-powerlaw-moby-xmin/evidence/replay-2026-12-04T082017Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-04T08:20:17Z",
+      "kind": "clean",
+      "values": {
+        "Moby Dick discrete power-law minimum KS distance": 0.00825263395384368
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gillespie2014-powerlaw-moby-xmin/evidence/replay-2026-12-04T082017Z.log",
+      "seconds": 66
+    }
+  ]
+}

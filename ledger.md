@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-200 papers attempted.
+201 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 43 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 4 |
-| D | reimplemented only | 2 |
+| D | reimplemented only | 3 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 41 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 12
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 8, not-stated 5, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 39
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 13
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 11, Python 2, R 8, not-stated 5, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 40
 
 Data as of 2026-12-04T01:53:11Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T01:53:11Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-200 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+201 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1103 candidates considered from 4 of 4 frames: 197 attempted (18%), 210 unreachable, 696 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 11 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 12 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -411,6 +411,7 @@ Authors' original artifact, among all attempted papers: failed 127 (did not run)
 | [gautschi1999-gqrat-793](reports/gautschi1999-gqrat-793/result.md) | numerics · 1999 · Fortran | The integral column of row n=1, m=2 in the shipped Fortran77/Drivers/Dp/res1: 0.33489746814958D+01 = 3.3489746814958. DPTEST1 hard-codes OM=1.1, N=1..10, M=2*N, forms modified Chebyshev moments with DABMOD, computes the rational Gauss rule with DGQRAT and prints SUM = sum WG(K)*F(ZG(K),OM); the value is computed, not an echo of the hard-coded EXACT = 4.467773646387766D0. (rational_gauss_integral_n1_m2) [shipped reference output] | 3.34897 ± 1e-12 | 3.34897 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [gaviano2003-gkls-829](reports/gaviano2003-gkls-829/result.md) | numerics · 2003 · C/C++ | Shipped reference test001.txt: global minimizer of D-type function number 1, dimension 2, f = -1, at (-0.136, 0.824), tol 1e-3 absolute (D-type function 1, dim 2, global minimizer x1) | -0.136 ± 0.001 | -0.136 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [gaviano2003-gkls-829](reports/gaviano2003-gkls-829/result.md) | numerics · 2003 · C/C++ | Shipped reference test001.txt: global minimizer of D-type function number 1, dimension 2, f = -1, at (-0.136, 0.824), tol 1e-3 absolute (D-type function 1, dim 2, global minimizer x2) | 0.824 ± 0.001 | 0.824 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
+| [gertsbakh2013-exp-convolution-is](reports/gertsbakh2013-exp-convolution-is/result.md) | statistics · 2013 · MATLAB/Octave | Section 3, Table 1, Model 1, IS row: mean of 10 importance-sampling estimates of P(sum of 10 independent Exponential(rate 0.03) variables <= 1), with N=100*n=1,000 draws per estimate and registered seed 1. (Model 1 IS estimated probability) | 1.61e-22 ± 1.93e-23 | 1.56095e-22 | -4.9049e-24 | 25% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [geurts1997-colred-767](reports/geurts1997-colred-767/result.md) | numerics · 1997 · Fortran | R(0)(1,1), the (1,1) coefficient of the column reduced polynomial matrix R(s) = P(s) U(s) for COLRED example 2 (DP=3, MP=NP=2, tolerance 1.0D-10), as the shipped reference output (archive member Drivers/Dp/RES) prints it in the 'column reduced polynomial matrix R(s)' section: 151.9532407. (R(0)(1,1), COLRED example 2) [shipped reference output] | 151.953 ± 5e-08 | 151.953 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [gil2002-airy-aizbiz-819](reports/gil2002-airy-aizbiz-819/result.md) | numerics · 2002 · Fortran | Wronskian checks for scaled Airy functions (IFAC=2), the four maxima WRTEST prints in the shipped Drivers/res1..res4, each within 1e-13 absolute of the shipped value; the paper states relative accuracy better than 1e-13 (Section 4.1) (res1 CHECK1 maximum (shipped)) | 9.4369e-15 ± 1e-13 | 9.54792e-15 | 1.11022e-16 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [gil2002-airy-aizbiz-819](reports/gil2002-airy-aizbiz-819/result.md) | numerics · 2002 · Fortran | Wronskian checks for scaled Airy functions (IFAC=2), the four maxima WRTEST prints in the shipped Drivers/res1..res4, each within 1e-13 absolute of the shipped value; the paper states relative accuracy better than 1e-13 (Section 4.1) (res2 CHECK2 maximum (shipped)) | 5.2365e-15 ± 1e-13 | 5.22189e-15 | -1.46187e-17 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |

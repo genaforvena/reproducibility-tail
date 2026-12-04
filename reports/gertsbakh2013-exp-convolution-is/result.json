@@ -1,0 +1,54 @@
+{
+  "paper": {
+    "short": "gertsbakh2013-exp-convolution-is",
+    "title": "Monte Carlo for estimating exponential convolution",
+    "year": 2013,
+    "doi": null
+  },
+  "field": "statistics (rare-event probability estimation)",
+  "field_class": "statistics",
+  "stack": "The published archive contains MATLAB exact-convolution code, but no executable IS implementation; this rerun implements the printed IS algorithm in Python.",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Section 3, Table 1, Model 1, IS row: mean of 10 importance-sampling estimates of P(sum of 10 independent Exponential(rate 0.03) variables <= 1), with N=100*n=1,000 draws per estimate and registered seed 1.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Model 1 IS estimated probability",
+        "paper": 1.61e-22,
+        "tol_abs": 1.93e-23,
+        "ours": 1.5609510335639606e-22
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The official arXiv v2 source archive (SHA-256 f799f813af282f7539b0010ee0b02796fea91ab1845ae2100af09ff71a75564c) contains a TeX manuscript and MATLAB exact-convolution code, but no runnable implementation of the registered importance-sampling claim. I reimplemented Section 2's printed IS algorithm: sample each y_i from Exponential(rate n), retain the likelihood ratio when sum(y_i) <= 1, and average N draws. Section 3 specifies n=10, rate 0.03, N=100n, and 10 runs. The paper does not specify a PRNG; I used Python random.Random/MT19937 with the queue's fixed seed 1, without tuning. The ten-run mean is 1.5609510335639606e-22, a difference of 4.904896643604e-24 from the printed 1.61e-22, within the registered 1.93e-23 absolute tolerance. Two further clean recipe runs produced the same value.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered arXiv source archive has no executable importance-sampling implementation. Its MATLAB appendix implements exact-convolution methods only; the IS algorithm is pseudocode in the TeX manuscript. Octave and MATLAB are absent in the sandbox, but there is no author IS program for that toolchain to execute.",
+    "log": "reports/gertsbakh2013-exp-convolution-is/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/gertsbakh2013-exp-convolution-is/recipe.sh",
+  "queue_commit": "3ef3d31364d036a2b91936a646700343cac7aa54",
+  "evidence": [
+    "reports/gertsbakh2013-exp-convolution-is/claimed",
+    "reports/gertsbakh2013-exp-convolution-is/impl/run.py",
+    "reports/gertsbakh2013-exp-convolution-is/evidence/original-attempt.log",
+    "reports/gertsbakh2013-exp-convolution-is/evidence/environment-pins.txt",
+    "reports/gertsbakh2013-exp-convolution-is/evidence/initial-run.log",
+    "reports/gertsbakh2013-exp-convolution-is/evidence/replay-run-1.log",
+    "reports/gertsbakh2013-exp-convolution-is/evidence/replay-run-2.log"
+  ],
+  "replayed": []
+}

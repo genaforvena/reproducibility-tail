@@ -1,0 +1,6 @@
+Execution boundary: tools/sandbox.sh gertsbakh2013-exp-convolution-is -- ...
+Sandbox: bwrap; root read-only; no network during execution; writes confined to /work, backed by /mnt/mishe-scratch/reproducibility-tail/gertsbakh2013-exp-convolution-is.
+Caps from tools/sandbox.sh: MemoryMax=3G, MemorySwapMax=0, TasksMax=256, CPUQuota=200%, RuntimeMaxSec=3600.
+Runtime: Python version recorded by recipe-run.log from inside the sandbox; standard library only.
+PRNG: Python random.Random, MT19937, seed 1 (the queue's registered seed). The paper specifies no PRNG.
+Source archive: https://arxiv.org/src/1306.5417v2, SHA-256 f799f813af282f7539b0010ee0b02796fea91ab1845ae2100af09ff71a75564c.

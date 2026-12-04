@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "Sequential Monitoring of a Bernoulli Sequence when the Pre-change Parameter is Unknown",
+    "authors": [
+      "Gordon J. Ross",
+      "Dimitris K. Tasoulis",
+      "Niall M. Adams"
+    ],
+    "year": 2013,
+    "doi": null,
+    "url": "https://arxiv.org/abs/1212.6020v1"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/cpm_2.3.tar.gz",
+    "commit": "CRAN source archive cpm 2.3 (2020-10-08); SHA256 5d2674a3b5f39c022fa3890bdab27d58cbeec601d9f8f5273567f3290bdbeb1f",
+    "archive": "cpm_2.3.tar.gz",
+    "archive_sha256": "5d2674a3b5f39c022fa3890bdab27d58cbeec601d9f8f5273567f3290bdbeb1f"
+  },
+  "field": "statistics (sequential change detection)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper reports no RNG seed. Scout fixes seed 1 before any run; this is a pre-registered random stream, not a seed claimed by the authors.",
+    "location": "Section 5.2, Table 2, FET CPM with λ=0.1, θ0=0.1, θ1=0.2, change at τ=300: expected delay 55.6.",
+    "metric": "Mean delay E[T | T > τ] across 20,000 Bernoulli sequences, using the FET change-point method with λ=0.1.",
+    "paper_value": 55.6,
+    "values": [
+      {
+        "name": "FET CPM λ=0.1 delay θ0=0.1 to θ1=0.2 at τ=300",
+        "paper": 55.6,
+        "tol_abs": 4.0
+      }
+    ],
+    "tolerance": {
+      "abs": 4.0,
+      "basis": "Fixed before any run. The appendix reports a standard deviation of 186.0 for this Table 2 cell and Section 5 uses 20,000 sequences; 4.0 is three Monte Carlo standard errors (3×186/√20000 = 3.94), rounded up."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 30,
+    "basis": "The claim runs the paper's 20,000-sequence Monte Carlo experiment for one parameter cell. Its R package implementation includes C++ test-statistic code; the estimate leaves margin under the one-hour cap.",
+    "data_size": "Synthetic Bernoulli sequences only; no external dataset.",
+    "data_licence": "Not applicable to generated data; the public cpm source archive is GPL-3."
+  },
+  "why": "The paper specifies the Bernoulli simulation, reports a scalar expected delay that requires running the detector, and links a public R implementation; the stochastic claim and tolerance are fixed before any run.",
+  "registered": "2026-12-04T22:21:15Z"
+}

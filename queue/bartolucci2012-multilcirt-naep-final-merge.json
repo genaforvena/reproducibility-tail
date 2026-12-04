@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "MultiLCIRT: An R package for multidimensional latent class item response models",
+    "authors": "Francesco Bartolucci, Silvia Bacci and Michela Gnaldi",
+    "year": 2012,
+    "doi": "10.48550/arXiv.1210.5267",
+    "url": "https://arxiv.org/abs/1210.5267v1"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/MultiLCIRT/MultiLCIRT_2.0.tar.gz",
+    "commit": "CRAN archive MultiLCIRT_2.0.tar.gz; SHA-256 6840bab855e58478d79ca890b6b2312ee7649661183088264f721f5bb629d177"
+  },
+  "field": "statistics (item response theory)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 5.1, Table 3, step h=11 (final NAEP item-clustering aggregation): LR statistic, the third column of class_item's output height.",
+    "metric": "Final likelihood-ratio statistic (merge height) for clustering the 12 NAEP mathematics items using the specified 2PL model with k=4 latent classes.",
+    "paper_value": 45.408,
+    "values": [
+      {
+        "name": "NAEP final clustering LR statistic",
+        "paper": 45.408,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "Fixed before any run at half a unit in the last printed decimal: Table 3 reports the LR statistic to three decimal places."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "basis": "The target uses 1510 respondents, 12 binary items and k=4; the paper reports the clustering call directly. Ten minutes allows for the iterative likelihood fits at all merge candidates and setup, with substantial margin under the one-hour CPU cap.",
+    "data_size": "NAEP data shipped as naep.RData inside the 19 KB package archive; no external dataset download needed.",
+    "data_licence": "MultiLCIRT_2.0 package is GPL (>=2); NAEP data are included in the public CRAN archive."
+  },
+  "why": "The paper specifies the complete deterministic class_item call on bundled NAEP data and prints its final computed merge statistic, providing a compact CPU-bounded numerical target.",
+  "registered": "2026-12-04T03:00:40Z"
+}

@@ -1,0 +1,22 @@
+== fetch: 352.gz (sha256 checked, gunzip); gfortran 16 into /work/env16 if missing
+raw/352.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack: verbatim here-document bodies into the archive's directory tree (no shell archive is executed)
+/work/tree/Fortran/Dp/Drivers/Makefile
+/work/tree/Fortran/Dp/Drivers/driver.f
+/work/tree/Fortran/Dp/Drivers/res
+/work/tree/Fortran/Dp/Src/src.f
+== G1 original attempt: the authors' Makefile as shipped (no compiler variables), before any substitution
+make_exit=2
+== manifest pre (right after unpack, before any patch)
+== patch step: none in the tree (compiler name only, on the command line)
+== manifest mid (immediately before the build commands)
+== build pass: gfortran -O2 on the authors' driver and src (3 commands)
+build_exit=0
+== manifest post (after the build)
+clemm1969-mathieu-352: patch kind build-only: compared 3; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+== run pass 1: timeout 120, stdout is the driver's tables
+== run pass 2: fresh run directory, same built binary
+OBSERVED pass1 a_5(5) 25.549972
+OBSERVED pass2 a_5(5) 25.549972
+VALUE a_5(5) (even) 25.549972

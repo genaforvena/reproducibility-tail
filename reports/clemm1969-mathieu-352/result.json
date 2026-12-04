@@ -60,6 +60,17 @@
       "why": "agrees with the record",
       "log": "reports/clemm1969-mathieu-352/evidence/replay-2026-11-27T102311Z.log",
       "seconds": 55
+    },
+    {
+      "utc": "2026-12-04T13:40:38Z",
+      "kind": "clean",
+      "values": {
+        "a_5(5) (even)": 25.549972
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/clemm1969-mathieu-352/evidence/replay-2026-12-04T134038Z.log",
+      "seconds": 57
     }
   ],
   "evidence": [

@@ -31,7 +31,7 @@ tools/sandbox.sh --fetch "$ID" -- sh -c "cd /work; \
   gunzip -kf /work/577.gz; \
   test -x /work/bin/micromamba || { mkdir -p /work/bin; curl -fsSL -o /work/mm.tar.bz2 https://micro.mamba.pm/api/micromamba/linux-64/latest; tar -xjf /work/mm.tar.bz2 -C /work bin/micromamba; }; \
   test -x /work/env16/bin/gfortran || /work/bin/micromamba create -y -q -p /work/env16 -r /work/mamba -c conda-forge gfortran; \
-  /work/env16/bin/gfortran --version | head -1 > /work/gfortran-version.txt"
+  /work/env16/bin/gfortran --version | head -1 > /work/gfortran-version.txt" || { echo "FETCH-FAILED: stopping before report evidence is copied"; exit 1; }
 cp "$SCR/sha.txt" "$E/archive-sha256-check.txt" && cat "$E/archive-sha256-check.txt"
 cp "$SCR/gfortran-version.txt" "$E/" && cat "$E/gfortran-version.txt"
 

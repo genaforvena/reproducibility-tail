@@ -92,6 +92,17 @@
       "why": "agrees with the record",
       "log": "reports/benner2006-hapack-854/evidence/replay-2026-11-27T135741Z.log",
       "seconds": 82
+    },
+    {
+      "utc": "2026-12-04T14:55:57Z",
+      "kind": "clean",
+      "values": {
+        "WR(1), DHAESU example first stable eigenvalue": -3.1941
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benner2006-hapack-854/evidence/replay-2026-12-04T145557Z.log",
+      "seconds": 76
     }
   ],
   "patch": {

@@ -78,6 +78,18 @@
       "why": "agrees with the record",
       "log": "reports/akima1991-uvip3p-697/evidence/replay-2026-11-27T065639Z.log",
       "seconds": 180
+    },
+    {
+      "utc": "2026-12-04T07:22:29Z",
+      "kind": "clean",
+      "values": {
+        "YI2 vs YIE, NP=3, all 31 points": 0.0,
+        "YI2 vs YIE, NP=6, all 31 points": 0.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/akima1991-uvip3p-697/evidence/replay-2026-12-04T072229Z.log",
+      "seconds": 63
     }
   ],
   "patch": {

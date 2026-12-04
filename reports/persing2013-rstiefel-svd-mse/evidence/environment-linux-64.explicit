@@ -1,4 +1,4 @@
-List of packages in environment: "/work/r"
+@EXPLICIT
 
 https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
 https://conda.anaconda.org/conda-forge/noarch/_r-mutex-1.0.1-anacondar_1.tar.bz2

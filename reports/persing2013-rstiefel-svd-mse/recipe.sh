@@ -22,6 +22,7 @@ tools/sandbox.sh --fetch "$ID" -- sh -c "set -e; cd /work; curl -fsSL --retry 2 
 tools/sandbox.sh "$ID" -- sh -c "set -e; echo '$PAPER_SHA  /work/paper.tar.gz' | sha256sum -c -; echo '$PKG_SHA  /work/rstiefel_1.0.1.tar.gz' | sha256sum -c -; echo '$MM_SHA  /work/mm.tar.bz2' | sha256sum -c -; tar -tzf /work/paper.tar.gz | grep -Fx rstiefel.tex; tar -xzf /work/rstiefel_1.0.1.tar.gz -C /work; mkdir -p /work/Rlib"
 tools/sandbox.sh --fetch "$ID" -- sh -c "/work/mm/bin/micromamba create -y -q -p /work/r -f /work/environment-linux-64.explicit"
 tools/sandbox.sh "$ID" -- sh -c "set -e; export PATH=/work/r/bin:\$PATH R_LIBS=/work/Rlib; R CMD INSTALL -l /work/Rlib /work/rstiefel"
-# Both executions use the published Section 2.2 statements; the second emits G5's VALUE contract.
-tools/sandbox.sh "$ID" -- sh -c "set -e; export PATH=/work/r/bin:\$PATH R_LIBS=/work/Rlib; Rscript --vanilla /work/published_example.R > /work/attempt1.log 2>&1; Rscript --vanilla /work/published_example.R > /work/attempt2.log 2>&1; echo '== attempt 1 =='; cat /work/attempt1.log; echo '== attempt 2 =='; cat /work/attempt2.log"
-echo "VALUE posterior_mean_matrix_mse $(awk '/^VALUE posterior_mean_matrix_mse / {print \$3}' "$LOG" | tail -1)"
+# Run the published Section 2.2 code twice and require identical output.
+tools/sandbox.sh "$ID" -- sh -c "set -e; export PATH=/work/r/bin:\$PATH R_LIBS=/work/Rlib; Rscript --vanilla /work/published_example.R > /work/attempt1.log 2>&1; Rscript --vanilla /work/published_example.R > /work/attempt2.log 2>&1; cmp /work/attempt1.log /work/attempt2.log"
+VALUE="$(awk '$1 == "VALUE" && $2 == "posterior_mean_matrix_mse" { value=$3 } END { print value }' "$W/attempt2.log")"
+echo "VALUE posterior_mean_matrix_mse $VALUE"

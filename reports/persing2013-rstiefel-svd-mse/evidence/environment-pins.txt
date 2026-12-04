@@ -1,6 +1,7 @@
 Sandbox: tools/sandbox.sh (read-only root, /work scratch, network only with --fetch)
 Limits from tools/sandbox.sh: MemoryMax=3G; MemorySwapMax=0; TasksMax=256; CPUQuota=200%; RuntimeMaxSec=3600; per-file ulimit 2 GiB.
 R: 4.6.2, conda-forge, pinned by evidence/environment-linux-64.explicit.
+Explicit package URL pin SHA-256: d0348a2894c15464f0234929e24eaf867b5f8ff889fb6c5c5ae7a0976ceb3e97.
 rstiefel: 1.0.1, CRAN source SHA-256 ef3981285254e389097b06b18894a35b4c6d42a3a69ad942e3857d2ca6917618.
 Micromamba: 2.10.0, archive SHA-256 9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b.
 Paper source: arXiv 1304.3673v1, SHA-256 d8303682e80ff50965ab1b695e0c756a938292b020aca74958cde05970eb43d4.

@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "na",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -55,7 +55,42 @@
     "reports/persing2013-rstiefel-svd-mse/evidence/r-version.txt",
     "reports/persing2013-rstiefel-svd-mse/evidence/setup-notes.txt",
     "reports/persing2013-rstiefel-svd-mse/impl/published_example.R",
-    "reports/persing2013-rstiefel-svd-mse/result.md"
+    "reports/persing2013-rstiefel-svd-mse/result.md",
+    "reports/persing2013-rstiefel-svd-mse/evidence/recipe-run.log",
+    "reports/persing2013-rstiefel-svd-mse/evidence/replay-not-run-2026-12-04T085110Z.log",
+    "reports/persing2013-rstiefel-svd-mse/evidence/replay-2026-12-04T085244Z.log",
+    "reports/persing2013-rstiefel-svd-mse/evidence/replay-2026-12-04T085513Z.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-04T08:51:10Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/persing2013-rstiefel-svd-mse/evidence/replay-not-run-2026-12-04T085110Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 28
+    },
+    {
+      "utc": "2026-12-04T08:52:44Z",
+      "kind": "clean",
+      "values": {
+        "posterior_mean_matrix_mse": 0.13105291378470998
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/persing2013-rstiefel-svd-mse/evidence/replay-2026-12-04T085244Z.log",
+      "seconds": 76
+    },
+    {
+      "utc": "2026-12-04T08:55:13Z",
+      "kind": "clean",
+      "values": {
+        "posterior_mean_matrix_mse": 0.13105291378470998
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/persing2013-rstiefel-svd-mse/evidence/replay-2026-12-04T085513Z.log",
+      "seconds": 88
+    }
+  ]
 }

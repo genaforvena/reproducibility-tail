@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Efficient Implementations of the Generalized Lasso Dual Path Algorithm",
+    "authors": [
+      "Taylor B. Arnold",
+      "Ryan J. Tibshirani"
+    ],
+    "year": 2014,
+    "doi": "10.1080/10618600.2015.1008638",
+    "url": "https://arxiv.org/abs/1405.3222v2"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/genlasso_1.6.1.tar.gz",
+    "commit": "CRAN source archive genlasso 1.6.1 (2022-08-19), SHA256 dd2d6b7b17ceef4ef058ef559d658bddb52c2949d9c8401370d56e86c9d7172e",
+    "archive": "genlasso_1.6.1.tar.gz",
+    "archive_sha256": "dd2d6b7b17ceef4ef058ef559d658bddb52c2949d9c8401370d56e86c9d7172e"
+  },
+  "field": "statistics (generalized lasso)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: fixed crime records, census block groups and graph yield a fixed fused-lasso path; no random input is described",
+    "location": "Section 6, Chicago crime data example: maximum degrees of freedom among the first 2,500 fused-lasso path steps is reported as 34.",
+    "metric": "Largest degrees of freedom among the first 2,500 steps of the specialized graph fused-lasso solution path for Chicago burglary proportions.",
+    "paper_value": 34,
+    "values": [
+      {
+        "name": "max_df_first_2500_steps",
+        "paper": 34,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "abs": 0,
+      "basis": "Degrees of freedom is an integer count; the registered claim requires an exact match to the reported maximum of 34. No run has been made."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 30,
+    "basis": "The article reports 2,500 steps taking a little over one minute on its laptop; 30 minutes allows for data reconstruction and a slower modern CPU while staying under the one-hour cap.",
+    "data_size": "Public Chicago crime records filtered to burglaries from 2005\u20132009, plus 2010 census block-group household counts and adjacency geometry; expected under 1 GB filtered, but not measured.",
+    "data_licence": "The City of Chicago portal exposes the cited crime dataset publicly and its API record says 'See Terms of Use'; redistribution/licensing terms were not established from the inspected metadata. Census data are public; exact source and terms remain for rerun to document."
+  },
+  "why": "The paper specifies a deterministic graph fused-lasso application, cites its public crime-data source, reports an integer result that requires computing the path, and identifies the R genlasso implementation; the claim is fixed before any run.",
+  "registered": "2026-12-04T15:26:54Z"
+}

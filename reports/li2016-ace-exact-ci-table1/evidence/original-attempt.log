@@ -1,0 +1,8 @@
+Original-artifact search and attempt
+UTC date: 2026-12-04
+
+The article abstract states: “We provide technical details and R code in the Supplementary Material.” The registered code URL is the official arXiv source archive, which was fetched from inside tools/sandbox.sh --fetch. The archive was 11,662 bytes (SHA-256 24236d36a68fe74e93a7ebd8ac1da728907aeb3517f566575ecd204d98c22b89) and contained only twobytwo_sep2_lxr.tex and twobytwo_sep2_lxr.bbl; it has no runnable R source. The TeX manuscript itself repeats that R code is in the Supplementary Material.
+
+The Wiley public supplementary-information landing path https://onlinelibrary.wiley.com/doi/suppl/10.1002/sim.6764 was requested from the network-enabled sandbox and returned HTTP 403. No author code could be obtained or run. This is recorded as a failed original attempt due to inaccessible supplementary artifact, not as evidence that the paper has no code. Therefore the basis is reimplemented. No paper code was run outside the sandbox.
+
+The exact commands and response are preserved in recipe-run.log. The recipe retries this published-source and supplement check on each replay.

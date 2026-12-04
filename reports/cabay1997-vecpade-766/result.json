@@ -54,6 +54,17 @@
       "why": "agrees with the record",
       "log": "reports/cabay1997-vecpade-766/evidence/replay-2026-11-27T023126Z.log",
       "seconds": 58
+    },
+    {
+      "utc": "2026-12-04T04:00:07Z",
+      "kind": "clean",
+      "values": {
+        "System S, z**1 coefficient matrix, entry (2,3), times 37 (RES1 value -131)": -131.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/cabay1997-vecpade-766/evidence/replay-2026-12-04T040007Z.log",
+      "seconds": 76
     }
   ],
   "evidence": [

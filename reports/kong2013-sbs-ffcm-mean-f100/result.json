@@ -1,0 +1,58 @@
+{
+  "paper": {
+    "short": "kong2013-sbs-ffcm-mean-f100",
+    "title": "Length distribution of sequencing by synthesis: fixed flow cycle model",
+    "year": 2013,
+    "doi": "10.1007/s00285-012-0556-3"
+  },
+  "field": "computational biology (sequencing by synthesis)",
+  "field_class": "biology",
+  "stack": "C, compiled with GCC 13.3.0",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "Figure 2, complete nucleotide incorporation, fixed flow cycle f=100: the mean sequence length, using Figure 1 base-composition probabilities.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "mean_read_length_f100",
+        "paper": 296.6452,
+        "tol_abs": 0.00005,
+        "ours": 296.645207
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Built and ran the unmodified author-hosted C source with the paper's Figure 1 base probabilities and complete-incorporation inputs. The built-in seed 12345 produced the same theoretical mean and simulation output on two runs. The theoretical mean is the claimed statistic; the separate 1,000-read simulated mean is recorded as supporting context.",
+  "queue_commit": "23609b5489c4de038f155293147883e1172c19c5",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The author's C program compiled and ran with inputs taken from the paper; it printed its theoretical mean and completed its seeded simulation.",
+    "log": "reports/kong2013-sbs-ffcm-mean-f100/evidence/attempt1.output"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/kong2013-sbs-ffcm-mean-f100/recipe.sh",
+  "evidence": [
+    "reports/kong2013-sbs-ffcm-mean-f100/claimed",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/sbs_ffcm_simul.c",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/arxiv-1411.2548v1.tar.gz",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/source-hashes.txt",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/gcc-version.txt",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/attempt1.stdout",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/attempt2.stdout",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/attempt1.output",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/attempt2.output",
+    "reports/kong2013-sbs-ffcm-mean-f100/evidence/recipe-run.log",
+    "reports/kong2013-sbs-ffcm-mean-f100/result.md"
+  ],
+  "replayed": []
+}

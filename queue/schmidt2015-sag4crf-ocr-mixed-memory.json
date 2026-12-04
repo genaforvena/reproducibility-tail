@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Non-Uniform Stochastic Average Gradient Method for Training Conditional Random Fields",
+    "authors": [
+      "Mark Schmidt",
+      "Reza Babanezhad",
+      "Mohamed Osama Ahmed",
+      "Aaron Defazio",
+      "Ann Clifton",
+      "Anoop Sarkar"
+    ],
+    "year": 2015,
+    "doi": "10.48550/arXiv.1504.04406",
+    "url": "https://proceedings.mlr.press/v38/schmidt15.html"
+  },
+  "code": {
+    "url": "https://www.cs.ubc.ca/~schmidtm/Software/SAG4CRF.zip",
+    "commit": "archive SHA-256 ee7de3df47f3423cdd207485588e9bba1ce1d24f8f2ad641e57b9840a00a4303",
+    "note": "The author-distributed archive contains the MATLAB/C implementation and misc/ocr.mat used by example_SAG4CRF.m. The archive was inspected but not run."
+  },
+  "field": "statistics (conditional random fields and optimization)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the claim is a fixed-data memory ratio for the OCR example and depends on the specified storage layout, not the optimizer's random sample sequence.",
+    "location": "Section 6, Table 1, OCR row, Mixed column.",
+    "metric": "Memory required by the Mixed strategy divided by memory required by naive SAG for the OCR dataset; Mixed stores node marginals and gradients for pairwise features.",
+    "values": [
+      {
+        "name": "OCR Mixed-to-naive-SAG memory ratio",
+        "paper": 0.21,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "Table 1 prints 2.1 × 10^-1 to the nearest hundredth; half a unit in the last printed decimal is 0.005."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 30 CPU minutes to prepare the fixed OCR data, execute the authors' small example, and measure the specified storage footprint.",
+    "data_size": "The archive includes misc/ocr.mat (947,321 bytes); no additional dataset download is needed.",
+    "data_licence": "Publicly distributed within the authors' software archive; the archive does not state a separate OCR dataset licence."
+  },
+  "why": "The paper reports a fixed numeric memory ratio for a small OCR example, and the reachable author archive includes the dataset and MATLAB/C implementation whose storage layout defines the metric.",
+  "registered": "2026-12-04T11:18:00Z"
+}

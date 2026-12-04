@@ -1,0 +1,91 @@
+c0e75b6ee13dd8b7c8f65760a42ad070855d551a246e90c2be274eacce3d41cc  sabato-src.tar.gz
+Cap1.pdf
+Cap2.pdf
+Cap3-2.pdf
+Cap4.pdf
+Cap5.pdf
+IR1inf.pdf
+IR2inf.pdf
+journalSM2011Arxiv.tex
+rllfactorgraph.pdf
+GBP algorithm. For each RLL constraint, the size of the basic region is chosen
+based on the constraint parameters. For a 2-D 
+$(d_1,k_1,d_2,k_2)$-RLL constraint with finite $k_1$ and $k_2$, the
+width and the height of the basic region is chosen as
+\begin{eqnarray*}
+\label{basicregionsize}
+W_R & = & k_{1} + 1\\
+H_R & = & k_{2}+ 1,
+\end{eqnarray*}
+and for the infinite case, the size is chosen as 
+\begin{eqnarray*}
+\label{basicregionsize2}
+W_R & = & d_{1} + 1\\
+H_R & = & d_{2}+ 1.
+\end{eqnarray*}
+
+Such a choice for the basic regions seems plausible since the validity of a given
+array can be determined by verifying the constraints in each region
+and sliding the basic regions along the rows and along the columns of the array.
+For a 2-D $(1,\infty)$-RLL constraint, Fig.~\ref{fig:rllfactorgraph} shows
+the basic regions and Fig.~\ref{fig:regiongraph} shows the region graph
+and the counting numbers associated with each region.
+
+%see~\cite{MSthesis} for more details.
+
+After forming the region graph using the cluster variation method,
+we perform GBP on this graph by sending messages 
+between the regions while performing exact computations inside each 
+region.
+
+We will need the region-based free energy to estimate 
+the number of arrays that satisfy a given constraint.
+Therefore, we operate GBP on the corresponding
+region graph until convergence 
+and use the obtained region beliefs 
+$\{b_{R}({\bf x}_{R})\}$
+\put(0,48){\framebox(20,12){$\begin{array}{c}f_A f_C f_D f_F \\ x_1 x_2 x_4 x_5 \end{array}$}}
+ \put(18,63){\cent{$+1$}}
+\put(26,48){\framebox(20,12){$\begin{array}{c}f_B f_D f_E f_G \\ x_2 x_3 x_5 x_6 \end{array}$}}
+ \put(44,63){\cent{$+1$}}
+\put(52,48){\framebox(20,12){$\begin{array}{c}f_F f_H f_I f_L \\ x_4 x_5 x_7 x_8 \end{array}$}}
+ \put(70,63){\cent{$+1$}}
+\put(78,48){\framebox(20,12){$\begin{array}{c}f_G f_I f_K f_M \\ x_5 x_6 x_8 x_9 \end{array}$}}
+ \put(96,63){\cent{$+1$}}
+%
+\put(10,48){\vector(0,-1){12}}
+\put(10,48){\vector(2,-1){24}}
+\put(36,48){\vector(-2,-1){24}}
+\put(36,48){\vector(2,-1){24}}
+\put(62,48){\vector(-2,-1){24}}
+\put(62,48){\vector(2,-1){24}}
+\put(88,48){\vector(-2,-1){24}}
+\put(88,48){\vector(0,-1){12}}
+%
+\put(0,24){\framebox(20,12){$\begin{array}{c}f_D \\ x_2 x_5 \end{array}$}}
+ \put(2.5,21){\cent{$-1$}}
+\put(26,24){\framebox(20,12){$\begin{array}{c}f_F \\ x_4 x_5 \end{array}$}}
+ \put(28.5,21){\cent{$-1$}}
+\put(52,24){\framebox(20,12){$\begin{array}{c}f_G \\ x_5 x_6 \end{array}$}}
+ \put(70,21){\cent{$-1$}}
+\put(78,24){\framebox(20,12){$\begin{array}{c}f_I \\ x_5 x_8 \end{array}$}}
+ \put(96,21){\cent{$-1$}}
+%
+\put(10,24){\vector(2,-1){29}}
+\put(36,24){\vector(2,-3){8}}
+\put(62,24){\vector(-2,-3){8}}
+\put(88,24){\vector(-2,-1){29}}
+%
+\put(39,0){\framebox(20,12){$x_5$}}
+ \put(60,2){\pos{l}{$+1$}}
+\end{picture}
+\caption{\label{fig:regiongraph} The region graph for Forney factor 
+graph in~\Fig{fig:rllfactorgraph}.}
+separated by all-zero guard rows and all-zero guard columns,
+we obtain $(\frac{m}{m+1})^2C(m,m) \leq C_{2D}^{(1,\infty)}$.
+
+From Fig. \ref{fig:capacity11}, the estimated capacity at $m=300$ is about
+$C(300,300)=0.5884$, we thus obtain the following lower and upper bounds 
+for the Shannon capacity
+\[
+0.5844 \leq C_{2D}^{(1,\infty)} \leq 0.5884.

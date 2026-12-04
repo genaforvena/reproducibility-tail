@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "sabato2012-gbp-rll-capacity-300",
+    "title": "Generalized Belief Propagation for the Noiseless Capacity and Information Rates of Run-Length Limited Constraints",
+    "year": 2012,
+    "doi": "10.1109/TCOMM.2012.122211.110026"
+  },
+  "field": "numerics (information theory and constrained-channel capacity)",
+  "field_class": "numerics",
+  "stack": "The article does not state an implementation language; its linked artifact is a TeX manuscript and figures.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section IV-A, 2-D (1,∞)-RLL: parent-to-child GBP estimate C(300,300)=log2 Z(300,300)/300², reported about 0.5884.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "rll_2d_1inf_capacity_m300",
+        "paper": 0.5884,
+        "tol_abs": 5e-05,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The registered official arXiv source archive was fetched and inspected. It contains the manuscript and figures but no executable author code. The article gives the region graph and free-energy expression but omits the parent-to-child GBP message equations, initialization, schedule, and convergence tolerance needed to define this width-300 numeric result. No value was computed and no parameters were guessed.",
+  "queue_commit": "9eb6823d3b84460f1ab01b633fca690ae82ce698",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered link is the official arXiv source archive. Its complete member list contains a TeX manuscript and figure PDFs only; no executable author code is present.",
+    "log": "reports/sabato2012-gbp-rll-capacity-300/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/sabato2012-gbp-rll-capacity-300/recipe.sh",
+  "evidence": [
+    "reports/sabato2012-gbp-rll-capacity-300/claimed",
+    "reports/sabato2012-gbp-rll-capacity-300/evidence/arxiv-1101.3214v2-source.tar.gz",
+    "reports/sabato2012-gbp-rll-capacity-300/evidence/original-attempt.log",
+    "reports/sabato2012-gbp-rll-capacity-300/evidence/source-inspection.txt",
+    "reports/sabato2012-gbp-rll-capacity-300/evidence/recipe-run.log"
+  ],
+  "replayed": []
+}

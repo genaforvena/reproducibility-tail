@@ -1,0 +1,14 @@
+G1 original artifact attempt
+
+CRAN source: iLaplace 1.1.0, https://cran.r-project.org/src/contrib/Archive/iLaplace/iLaplace_1.1.0.tar.gz, sha256 afbff7fd8f4db88e40d8245472cb6289203ee115460ce1260b126f3bb817e5fc. The archive is the authors’ R implementation identified in the queue entry.
+Companion author source: iLaplaceExamples at commit b39fb7da8666d71b3ef57f7320cf0919234e4757, https://github.com/erlisR/iLaplaceExamples/archive/b39fb7da8666d71b3ef57f7320cf0919234e4757.zip, sha256 41a05f3e22786a8cd6da44e9e90e3fea5064c7645c00d4acb43726baddbb6a19. Its documented `iLap_mvskt(a, c, m, df)` function is the authors’ example for the paper’s skew-t computation.
+
+The first environment install used R 4.2.3 and compiled iLaplace 1.1.0 successfully. Adding the companion package’s declared `coda` dependency caused micromamba to resolve R 4.5.1; both source packages were then reinstalled successfully without edits. Logs: original-install-R-4.2.log, original-iLaplace-install.log, original-examples-install.log.
+
+Exact paper-example invocation inside the sandbox: `R_LIBS=/work/Rlib /work/bin/micromamba run -p /work/r-env Rscript -e 'library(iLaplaceExamples); x <- iLap_mvskt(a=4, c=1, m=10, df=3); print(x); cat(sprintf("VALUE Improved Laplace normalizing constant, d=10, a=4, c=1, nu=3 %.15g\n", exp(x[1])))'`
+
+Outcome: exit 0. Output:
+[1] -0.001928351 -4.341642767
+VALUE improved_laplace_normalizing_constant 0.998073506939596
+
+Environment pins: environment-pins.txt; exact environment package URLs: environment-linux-64.explicit.

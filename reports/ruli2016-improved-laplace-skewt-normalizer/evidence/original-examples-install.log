@@ -1,0 +1,24 @@
+* installing *source* package ‘iLaplaceExamples’ ...
+** this is package ‘iLaplaceExamples’ version ‘0.0.0.9000’
+** using staged installation
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c Gompertz.cpp -o Gompertz.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c mvariate_Student_t.cpp -o mvariate_Student_t.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c nlinear_regression.cpp -o nlinear_regression.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c random_effects_binary.cpp -o random_effects_binary.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -shared -L/work/r-env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r-env/lib -Wl,-rpath-link,/work/r-env/lib -L/work/r-env/lib -o iLaplaceExamples.so Gompertz.o RcppExports.o mvariate_Student_t.o nlinear_regression.o random_effects_binary.o -llapack -lblas -lgfortran -lm -lquadmath -L/work/r-env/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-iLaplaceExamples-master/00new/iLaplaceExamples/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (iLaplaceExamples)

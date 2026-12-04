@@ -1,0 +1,22 @@
+* installing *source* package ‘iLaplace’ ...
+** this is package ‘iLaplace’ version ‘1.1.0’
+** package ‘iLaplace’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+make: Nothing to be done for 'all'.
+installing to /work/Rlib/00LOCK-iLaplace/00new/iLaplace/libs
+** R
+** byte-compile and prepare package for lazy loading
+Warning message:
+package ‘Rcpp’ was built under R version 4.5.3 
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: package ‘Rcpp’ was built under R version 4.5.3
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+Warning: package ‘Rcpp’ was built under R version 4.5.3
+** testing if installed package keeps a record of temporary installation path
+* DONE (iLaplace)

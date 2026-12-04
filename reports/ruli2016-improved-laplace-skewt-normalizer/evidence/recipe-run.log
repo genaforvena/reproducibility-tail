@@ -1,0 +1,65 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 10492  100 10492    0     0  16910      0 --:--:-- --:--:-- --:--:-- 16922
+/work/iLaplace_1.1.0.tar.gz: OK
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0100 52251    0 52251    0     0  23592      0 --:--:--  0:00:02 --:--:-- 55943
+/work/iLaplaceExamples-b39fb7da.zip: OK
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  8 18.1M    8 1646k    0     0   801k      0  0:00:23  0:00:02  0:00:21 4990k 33 18.1M   33 6222k    0     0  2036k      0  0:00:09  0:00:03  0:00:06 4678k 59 18.1M   59 10.8M    0     0  2738k      0  0:00:06  0:00:04  0:00:02 4761k 79 18.1M   79 14.3M    0     0  2906k      0  0:00:06  0:00:05  0:00:01 4407k100 18.1M  100 18.1M    0     0  3202k      0  0:00:05  0:00:05 --:--:-- 4557k
+/work/micromamba: OK
+2.10.0
+/work/environment-linux-64.explicit: OK
+* installing *source* package ‘iLaplace’ ...
+** this is package ‘iLaplace’ version ‘1.1.0’
+** package ‘iLaplace’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c funs.cpp -o funs.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -shared -L/work/r-env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r-env/lib -Wl,-rpath-link,/work/r-env/lib -L/work/r-env/lib -o iLaplace.so RcppExports.o funs.o -lblas -lgfortran -lm -lquadmath -llapack -L/work/r-env/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-iLaplace/00new/iLaplace/libs
+** R
+** byte-compile and prepare package for lazy loading
+Warning message:
+package ‘Rcpp’ was built under R version 4.5.3 
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: package ‘Rcpp’ was built under R version 4.5.3
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+Warning: package ‘Rcpp’ was built under R version 4.5.3
+** testing if installed package keeps a record of temporary installation path
+* DONE (iLaplace)
+* installing *source* package ‘iLaplaceExamples’ ...
+** this is package ‘iLaplaceExamples’ version ‘0.0.0.9000’
+** using staged installation
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c Gompertz.cpp -o Gompertz.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c mvariate_Student_t.cpp -o mvariate_Student_t.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c nlinear_regression.cpp -o nlinear_regression.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1756328686793/work=/usr/local/src/conda/r-base-4.5.1 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix   -c random_effects_binary.cpp -o random_effects_binary.o
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -shared -L/work/r-env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r-env/lib -Wl,-rpath-link,/work/r-env/lib -L/work/r-env/lib -o iLaplaceExamples.so Gompertz.o RcppExports.o mvariate_Student_t.o nlinear_regression.o random_effects_binary.o -llapack -lblas -lgfortran -lm -lquadmath -L/work/r-env/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-iLaplaceExamples-b39fb7da8666d71b3ef57f7320cf0919234e4757/00new/iLaplaceExamples/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (iLaplaceExamples)
+VALUE Improved Laplace normalizing constant, d=10, a=4, c=1, nu=3 0.998073506939596

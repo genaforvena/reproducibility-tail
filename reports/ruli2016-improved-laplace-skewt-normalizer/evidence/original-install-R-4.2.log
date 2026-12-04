@@ -1,0 +1,18 @@
+* installing *source* package ‘iLaplace’ ...
+** package ‘iLaplace’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+x86_64-conda-linux-gnu-c++ -std=gnu++14 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib   -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1746101582396/work=/usr/local/src/conda/r-base-4.2.3 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix  -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++14 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -I'/work/r-env/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib   -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1746101582396/work=/usr/local/src/conda/r-base-4.2.3 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix  -c funs.cpp -o funs.o
+x86_64-conda-linux-gnu-c++ -std=gnu++14 -shared -L/work/r-env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r-env/lib -Wl,-rpath-link,/work/r-env/lib -L/work/r-env/lib -o iLaplace.so RcppExports.o funs.o -lblas -lgfortran -lm -lquadmath -llapack -L/work/r-env/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-iLaplace/00new/iLaplace/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (iLaplace)

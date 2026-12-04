@@ -1,0 +1,14 @@
+== fetch: 822.gz (sha256 checked); gfortran 16 into /work/env16 if missing
+/work/822.gz: OK
+== unpack: impl/unshar.py parses the shell archive (not executed) into /work/tree
+== manifest pre (right after unpack, before any patch)
+== patch step: none (no source file is edited; the build uses the authors' sources as unpacked)
+== manifest mid (immediately before the build commands)
+== G1 original attempt, pass 1: gfortran 16 -O2
+== G3 pass 2: clean rebuild, gfortran 16 -O2 again
+== pass 3: gfortran 16 -O0
+== manifest post (after the build)
+diff_exit=1
+PASS2 max modulus 9.1704421834037930E-014
+PASS3 (-O0) max modulus 9.1704421834037930E-014
+VALUE max_modulus_unscaled_GI 9.1704421834037930E-014

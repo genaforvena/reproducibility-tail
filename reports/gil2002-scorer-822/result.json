@@ -69,6 +69,17 @@
       "why": "agrees with the record",
       "log": "reports/gil2002-scorer-822/evidence/replay-2026-11-27T074805Z.log",
       "seconds": 54
+    },
+    {
+      "utc": "2026-12-04T09:16:29Z",
+      "kind": "clean",
+      "values": {
+        "max_modulus_unscaled_GI": 9.170442183403793e-14
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gil2002-scorer-822/evidence/replay-2026-12-04T091629Z.log",
+      "seconds": 67
     }
   ],
   "patch": {

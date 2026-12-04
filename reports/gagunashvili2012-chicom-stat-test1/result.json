@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "gagunashvili2012-chicom-stat-test1",
+    "title": "CHICOM: A code of tests for comparing unweighted and weighted histograms and two weighted histograms",
+    "year": 2012,
+    "doi": "10.1016/j.cpc.2011.08.014"
+  },
+  "field": "physics (weighted histogram comparison)",
+  "field_class": "physics",
+  "stack": "Fortran-77 (authors’ CPC CHICOM archive; archive endpoint unavailable during this rerun)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 3, Test 1 reports STAT = 4.7391 for the fixed five-bin MODE 1 inputs. The absolute tolerance 0.00005 is fixed in the queue entry.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Test 1 STAT",
+        "paper": 4.7391,
+        "tol_abs": 5e-05,
+        "ours": 4.739007196858094
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The authors’ CPC catalogue and archive could not be fetched because cpc.cs.qub.ac.uk failed DNS resolution in both the fetch-enabled sandbox and a host retrieval attempt. The paper’s fixed Test 1 inputs and Eq. 6 were reimplemented. The value 4.739007196858094 differs from 4.7391 by 0.000092803141906, outside the registered 0.00005 tolerance. A separate 60-digit Decimal evaluation of the constrained minimum agrees with the double-precision result. The cause is localized to a discrepancy between the paper-defined calculation and its printed value; the unavailable original program was not run, so whether its output differs is unknown.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The registered authors’ CPC catalogue endpoint and archive host could not resolve (`No address associated with hostname` in the sandbox; `curl: (6) Could not resolve host` on the host). The original code was therefore unavailable to execute.",
+    "log": "reports/gagunashvili2012-chicom-stat-test1/evidence/cpc-catalogue-fetch.log"
+  },
+  "second_pass": {
+    "description": "Independent 60-digit Decimal evaluation of the closed-form constrained minimum derived from Section 2 Eq. 6; different numerical precision/environment from the Python 3.12.3 double-precision recipe.",
+    "command": "python_code=$(cat reports/gagunashvili2012-chicom-stat-test1/impl/chicom_decimal.py); tools/sandbox.sh gagunashvili2012-chicom-stat-test1 -- python3 -c \"$python_code\"",
+    "value": 4.739007196858094,
+    "log": "reports/gagunashvili2012-chicom-stat-test1/evidence/pass2-decimal.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "An independent numerical minimization of the original Eq. 6 objective solves its KKT multiplier by 200-step bisection rather than evaluating the closed form; it agrees with the primary recipe and 60-digit Decimal evaluation."
+  },
+  "recipe": "reports/gagunashvili2012-chicom-stat-test1/recipe.sh",
+  "queue_commit": "a7e5971378cf0bafc51575a4fb61239bb5feda0d",
+  "evidence": [
+    "reports/gagunashvili2012-chicom-stat-test1/claimed",
+    "reports/gagunashvili2012-chicom-stat-test1/impl/chicom_test1.py",
+    "reports/gagunashvili2012-chicom-stat-test1/impl/chicom_decimal.py",
+    "reports/gagunashvili2012-chicom-stat-test1/evidence/cpc-catalogue-fetch.log",
+    "reports/gagunashvili2012-chicom-stat-test1/evidence/cpc-catalogue-host-fetch.log",
+    "reports/gagunashvili2012-chicom-stat-test1/evidence/paper-excerpt.md",
+    "reports/gagunashvili2012-chicom-stat-test1/evidence/pass1.log",
+    "reports/gagunashvili2012-chicom-stat-test1/evidence/pass2-decimal.log",
+    "reports/gagunashvili2012-chicom-stat-test1/evidence/pass3.log",
+    "reports/gagunashvili2012-chicom-stat-test1/impl/chicom_minimize.py",
+    "reports/gagunashvili2012-chicom-stat-test1/evidence/pass4-minimizer.log"
+  ],
+  "replayed": []
+}

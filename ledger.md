@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-221 papers attempted.
+222 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 5 |
 | D | reimplemented only | 7 |
-| X | not reproduced, cause diagnosed | 7 |
+| X | not reproduced, cause diagnosed | 8 |
 | - | blocked or not yet run | 52 |
 
-By field: astronomy 1, biology 3, ecology 1, numerics 154, other 5, physics 27, statistics 30
-By stack: C/C++ 28, Fortran 143, Java 1, MATLAB/Octave 15, Python 2, R 17, not-stated 11, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 59, 2020 1
+By field: astronomy 1, biology 3, ecology 1, numerics 154, other 5, physics 28, statistics 30
+By stack: C/C++ 28, Fortran 144, Java 1, MATLAB/Octave 15, Python 2, R 17, not-stated 11, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 60, 2020 1
 
 Data as of 2026-12-04T15:26:54Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T15:26:54Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-221 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+222 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1201 candidates considered from 4 of 4 frames: 220 attempted (18%), 210 unreachable, 771 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 131 (did not run), not-possible 21 (no code exists to run), partial 16 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 132 (did not run), not-possible 21 (no code exists to run), partial 16 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
 
 ## Results
 
@@ -410,6 +410,7 @@ Authors' original artifact, among all attempted papers: failed 131 (did not run)
 | [froese-fischer1987-hf86-o3p](reports/froese-fischer1987-hf86-o3p/result.md) | physics · 1987 · Fortran | The non-relativistic Hartree-Fock total energy for neutral oxygen 3P, Z=8, configuration 1s(2) 2s(2) 2p(4), matches the paper's test run. (O 3P non-relativistic total energy (hartree)) | -74.8094 ± 1e-07 | -74.8094 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [fullerton1972-gamma-435](reports/fullerton1972-gamma-435/result.md) | numerics · 1972 · Fortran | Shipped driver table, row A = 11.0000, X = 16.0000, column 'Computed / Gamma(A)' = 0.92250806, absolute tolerance 1e-6, registered by scout from the artifact's own reference output (Fortran/Sp/Drivers/res). The claim is the code's computed value, not the exact value 0.92260396. (computed_A11_X16) [shipped reference output] | 0.922508 ± 1e-06 | 0.922508 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fullerton1986-aadu-fd](reports/fullerton1986-aadu-fd/result.md) | physics · 1986 · Fortran | Published test-run output, first output page labeled FD, p. 183: XNU=0.5 and ALPHA=100 prints 0.66674892047782E+03. Registered before the run; absolute tolerance 1e-9. (FD(0.5, 100) test-run output) | 666.749 ± 1e-09 | 666.749 | -2.00089e-11 | 2% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
+| [gagunashvili2012-chicom-stat-test1](reports/gagunashvili2012-chicom-stat-test1/result.md) | physics · 2012 · Fortran | Section 3, Test 1 reports STAT = 4.7391 for the fixed five-bin MODE 1 inputs. The absolute tolerance 0.00005 is fixed in the queue entry. (Test 1 STAT) | 4.7391 ± 5e-05 | 4.73901 | -9.28031e-05 | 186% ⚠ | reimplemented | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [gao2005-mixedvol-846](reports/gao2005-mixedvol-846/result.md) | numerics · 2005 · C/C++ | The manual's worked three-polynomial system (Doc/userman.tex, 'Call Sequence and Output'), typed into a file MyPolynomials outside the archive and run as 'mixedvol -p MyPolynomials', prints a mixed volume of 119. Integer, tolerance 0, fixed in the queue entry before any run; the paper was not read, so the claim rests on the shipped manual's stated number. (mixed volume of the manual's 3-polynomial system (manual: 119)) [shipped reference output] | 119 ± 0 | 119 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [gautschi1994-orthpol-726](reports/gautschi1994-orthpol-726/result.md) | numerics · 1994 · Fortran | test1 driver, first block (modmom=.true., om2 = 0.100): DBETA(1), the K=1 row, = 0.5065840806382684475158495727 as printed in the shipped reference test1.out (Fortran D format). Registered by scout from the artifact's own output. Tolerance 1e-12 absolute, fixed before any run. (DBETA1_OM2_0p1) [shipped reference output] | 0.506584 ± 1e-12 | 0.506584 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [gautschi1999-gqrat-793](reports/gautschi1999-gqrat-793/result.md) | numerics · 1999 · Fortran | The integral column of row n=1, m=2 in the shipped Fortran77/Drivers/Dp/res1: 0.33489746814958D+01 = 3.3489746814958. DPTEST1 hard-codes OM=1.1, N=1..10, M=2*N, forms modified Chebyshev moments with DABMOD, computes the rational Gauss rule with DGQRAT and prints SUM = sum WG(K)*F(ZG(K),OM); the value is computed, not an echo of the hard-coded EXACT = 4.467773646387766D0. (rational_gauss_integral_n1_m2) [shipped reference output] | 3.34897 ± 1e-12 | 3.34897 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
@@ -675,7 +676,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-code | 1 |
 | missing-data | 0 |
 | unstated-parameter | 7 |
-| numerical-discrepancy | 6 |
+| numerical-discrepancy | 7 |
 | nondeterminism | 1 |
 | platform | 1 |
 | other | 5 |

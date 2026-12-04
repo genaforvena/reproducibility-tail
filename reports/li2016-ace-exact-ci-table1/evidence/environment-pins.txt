@@ -1,0 +1,6 @@
+Host execution: tools/sandbox.sh li2016-ace-exact-ci-table1 -- ...
+Sandbox: read-only /usr and system paths; network disabled for computation; writable /work bound to /mnt/mishe-scratch/reproducibility-tail/li2016-ace-exact-ci-table1; MemoryMax=3G; MemorySwapMax=0; TasksMax=256; CPUQuota=200%; RuntimeMaxSec=3600; per-file ulimit 2 GiB.
+Language/runtime: Python 3 (system Python in the sandbox), standard library only; no package dependencies.
+Fetch phase: tools/sandbox.sh --fetch li2016-ace-exact-ci-table1 -- ...; used only to fetch the public arXiv manuscript and check the public Wiley supplementary endpoint.
+Paper artifact SHA-256: 24236d36a68fe74e93a7ebd8ac1da728907aeb3517f566575ecd204d98c22b89 (11,662-byte arXiv v1 source archive).
+Queue entry commit: 3f5f30a9e66986c17da284c4c8ed0f13fb9d4cb9.

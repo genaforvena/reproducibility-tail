@@ -1,0 +1,86 @@
+{
+  "paper": {
+    "short": "li2016-ace-exact-ci-table1",
+    "title": "Exact confidence intervals for the average causal effect on a binary outcome",
+    "year": 2016,
+    "doi": "10.1002/sim.6764"
+  },
+  "field": "statistics (causal inference and randomization inference)",
+  "field_class": "statistics",
+  "stack": "The article states that its supplementary R code is provided, but the public supplementary endpoint returned HTTP 403; the registered Section 3 method was implemented in Python.",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 4, Table 1: for observed table n=(1,1,1,13), method 3 reports the 95% confidence interval for nτ as [-1,14].",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Lower endpoint for nτ",
+        "paper": -1,
+        "tol_abs": 0,
+        "ours": -1
+      },
+      {
+        "name": "Upper endpoint for nτ",
+        "paper": 14,
+        "tol_abs": 0,
+        "ours": 14
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The official arXiv v1 source archive (SHA-256 24236d36a68fe74e93a7ebd8ac1da728907aeb3517f566575ecd204d98c22b89) contains only the TeX manuscript and bibliography. The Wiley supplementary-information endpoint returned HTTP 403, so the authors' stated R supplement could not be obtained or run. A Python implementation of Section 3 enumerates exact randomization p-values with integer assignment counts, applies the paper's compatible-potential-table condition and threshold search, and obtains [-1,14]. A separate exhaustive enumeration over labeled treatment assignments independently obtains [-1,14]. Two runs from a removed scratch directory agree exactly.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The arXiv source archive contains no runnable code, and the article's stated R supplement was inaccessible: the public Wiley supplementary endpoint returned HTTP 403. The original implementation therefore could not be run.",
+    "log": "reports/li2016-ace-exact-ci-table1/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "pass"
+  },
+  "recipe": "reports/li2016-ace-exact-ci-table1/recipe.sh",
+  "queue_commit": "3f5f30a9e66986c17da284c4c8ed0f13fb9d4cb9",
+  "evidence": [
+    "reports/li2016-ace-exact-ci-table1/claimed",
+    "reports/li2016-ace-exact-ci-table1/impl/interval.py",
+    "reports/li2016-ace-exact-ci-table1/impl/crosscheck.py",
+    "reports/li2016-ace-exact-ci-table1/evidence/original-attempt.log",
+    "reports/li2016-ace-exact-ci-table1/evidence/environment-pins.txt",
+    "reports/li2016-ace-exact-ci-table1/evidence/recipe-run.log",
+    "reports/li2016-ace-exact-ci-table1/evidence/replay-2026-12-04T011100Z.log",
+    "reports/li2016-ace-exact-ci-table1/evidence/replay-2026-12-04T011212Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-04T01:11:29Z",
+      "kind": "clean",
+      "values": {
+        "Lower endpoint for nτ": -1,
+        "Upper endpoint for nτ": 14
+      },
+      "ok": true,
+      "why": "agrees with the record; direct labeled-assignment enumeration also agrees",
+      "log": "reports/li2016-ace-exact-ci-table1/evidence/replay-2026-12-04T011100Z.log",
+      "seconds": 2
+    },
+    {
+      "utc": "2026-12-04T01:12:12Z",
+      "kind": "clean",
+      "values": {
+        "Lower endpoint for nτ": -1.0,
+        "Upper endpoint for nτ": 14.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/li2016-ace-exact-ci-table1/evidence/replay-2026-12-04T011212Z.log",
+      "seconds": 2
+    }
+  ]
+}

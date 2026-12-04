@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "Stochastic Stepwise Ensembles for Variable Selection",
+    "authors": ["Lu Xin", "Mu Zhu"],
+    "year": 2010,
+    "doi": "10.48550/arXiv.1003.5930",
+    "url": "https://arxiv.org/abs/1003.5930v2"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1003.5930v2",
+    "commit": "Official arXiv source archive 1003.5930v2. It contains the paper source but no executable implementation; the ST2 algorithm is described in Table 1 and must be reimplemented."
+  },
+  "field": "statistics (variable selection)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper reports no RNG seed. Scout fixes seed 1 before any run; this is a pre-registered random stream, not a seed claimed by the authors.",
+    "location": "Section 2.4, Table 2, n=500, Weak Signal column (j=1): number selected among 100 simulations, under the same model as Section 1.3 with alpha=0.15.",
+    "metric": "Number of the 100 independently simulated datasets on which ST2E selects weak signal x1.",
+    "paper_value": 99,
+    "values": [
+      {
+        "name": "ST2E weak-signal selections at n=500",
+        "paper": 99,
+        "tol_abs": 3
+      }
+    ],
+    "tolerance": {
+      "abs": 3,
+      "basis": "Fixed before any run. Table 2 aggregates 100 Bernoulli selection outcomes; at the reported rate 99/100, the binomial standard deviation of the count is about 1. The tolerance of three counts allows about three such standard deviations for a seeded replay."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 30,
+    "basis": "Table 2 uses 100 simulations and an ensemble size B=300; Section 2 specifies at most 20 predictors in this experiment. Estimated under the one-hour CPU cap with implementation overhead.",
+    "data_size": "Synthetic data only; no external dataset.",
+    "data_licence": "Not applicable; inputs are generated from the distributions specified in Sections 1.3 and 2.4."
+  },
+  "why": "The paper specifies the ST2 procedure and a synthetic experiment with an exact Table 2 count; the result requires executing the stochastic variable-selection method and can be reimplemented from the published description.",
+  "registered": "2026-12-04T00:46:32Z"
+}

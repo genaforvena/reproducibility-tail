@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "broom: An R Package for Converting Statistical Analysis Objects Into Tidy Data Frames",
+    "authors": [
+      "David Robinson"
+    ],
+    "year": 2014,
+    "doi": "10.48550/arXiv.1412.3565",
+    "url": "https://arxiv.org/abs/1412.3565v2"
+  },
+  "code": {
+    "url": "https://github.com/tidymodels/broom/tree/9b521e1cd60f4ad11853c1d19244e23efe75b0f2",
+    "commit": "9b521e1cd60f4ad11853c1d19244e23efe75b0f2 (tag v0.3.4; source link verified 2026-12-04)",
+    "note": "The paper reproducibility source is https://github.com/dgrtwo/broom_paper/tree/39ddd9ad70e9a10b9a3904950d6358a367d9f327; its sessionInfo.txt records R 3.1.1 and broom 0.3.4."
+  },
+  "field": "statistics (statistical software)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: lm uses the fixed built-in mtcars dataset and formula mpg ~ wt + qsec; this example contains no random input.",
+    "location": "Section 2, output of tidy(fit), row term=wt, column estimate; the same coefficient is repeated with confidence intervals in Section 3.1.",
+    "metric": "The wt regression coefficient returned in the broom tidy data frame for lm(mpg ~ wt + qsec, data=mtcars).",
+    "values": [
+      {
+        "name": "wt coefficient estimate",
+        "paper": -5.047982,
+        "tol_abs": 5e-07
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-07,
+      "basis": "The article prints the coefficient to six digits after the decimal point; half of one unit in the last printed place is 5e-7, fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for one built-in mtcars linear model and tidy extraction.",
+    "data_size": "No external data; mtcars is bundled with R datasets.",
+    "data_licence": "No separately fetched dataset; R distribution and package sources are public under their stated licenses."
+  },
+  "why": "The paper demonstrates broom by running tidy() on a fitted linear model; reproducing the printed wt estimate requires fitting that model and retrieving the result through broom.",
+  "registered": "2026-12-04T10:36:00Z"
+}

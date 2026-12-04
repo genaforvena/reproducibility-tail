@@ -1,0 +1,44 @@
+== fetch: 911.zip (sha256 checked), unzipped to /work/pre; gfortran (conda-forge) if missing
+/work/911.zip: OK
+== original attempt (G1): the archive as shipped, the authors' Doc/Makefile in place
+make: *** No rule to make target 'fmsave.f95', needed by 'fmsave.o'.  Stop.
+build_exit=2
+== unpack: the authors' tree, unedited (manifest pre: before any build step)
+/work/pre/911/Doc:
+FM_User_Manual.txt
+Makefile
+
+/work/pre/911/Fortran95/Drivers:
+SampleFM.f95
+SampleFM.out
+TestFM.f95
+
+/work/pre/911/Fortran95/Src:
+FM.f95
+FMZM90.f95
+fmsave.f95
+6
+== pass 1: copy the unpacked tree to /work/build/911 (no edit), then manifest (mid) of that copy
+copied
+== pass 1 build: the Makefile's rules, flags on the command line (-O3)
+build_exit=0
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -c -O3 /work/build/911/Fortran95/Src/fmsave.f95 -o fmsave.o
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -c -O3 /work/build/911/Fortran95/Src/FM.f95 -o FM.o
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -c -O3 /work/build/911/Fortran95/Src/FMZM90.f95 -o FMZM90.o
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -c -O3 /work/build/911/Fortran95/Drivers/SampleFM.f95 -o SampleFM.o
+/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -O3 -o SampleFM fmsave.o FM.o FMZM90.o SampleFM.o
+== manifest (post): after the build
+6
+== pass 1 run: ./SampleFM (writes SampleFM.out in the build directory)
+run_exit=0
+== pass 2 (clean directory, gfortran with no optimisation flags)
+rc=0
+== copy the outputs out of the sandbox
+== values: the sample 2 root (500 digits) from each pass, as a double, and the shipped value
+pass1 digits=502 first80=3.12065621532672650047095601352379748465462393559906601498882843581902649995179546
+pass1 as double 3.1206562153267265
+pass2 digits=502 first80=3.12065621532672650047095601352379748465462393559906601498882843581902649995179546
+pass2 as double 3.1206562153267265
+reference digits=502 first80=3.12065621532672650047095601352379748465462393559906601498882843581902649995179546
+reference as double 3.1206562153267265
+VALUE real root of x**5-3x**4+x**3-4x**2+x-6 (SampleFM.out sample 2, 500-digit value rounded to double; the first 16 significant digits are 3.120656215326726) 3.1206562153267265

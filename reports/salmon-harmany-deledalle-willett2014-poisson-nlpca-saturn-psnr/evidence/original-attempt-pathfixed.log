@@ -1,0 +1,42 @@
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/octave/share/octave/10.3.0/m/optimization/PKG_ADD at line 2 column 2
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/octave/share/octave/10.3.0/m/optimization/PKG_ADD at line 4 column 2
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/octave/share/octave/10.3.0/m/optimization/PKG_ADD at line 6 column 2
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/octave/share/octave/10.3.0/m/optimization/PKG_ADD at line 8 column 2
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/octave/share/octave/10.3.0/m/optimization/PKG_ADD at line 10 column 2
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/octave/share/octave/10.3.0/m/optimization/PKG_ADD at line 12 column 2
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/octave/share/octave/10.3.0/m/optimization/PKG_ADD at line 14 column 2
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/octave/share/octave/10.3.0/m/optimization/PKG_ADD at line 16 column 2
+
+warning: your version of GraphicsMagick limits images to 8 bits per pixel
+[rtk] tools/sandbox.sh salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr -- bash -lc set +e; timeout 300 /work/octave/bin/octave --no-gui --quiet --eval "addpath(genpath(\"/work/octave/share/octave/10.3.0/m\")); cd(\"/work/unpacked\"); run(\"DEMO_NLPCA.m\");"; echo OCTAVE_EXIT=$?: process terminated by signal 15

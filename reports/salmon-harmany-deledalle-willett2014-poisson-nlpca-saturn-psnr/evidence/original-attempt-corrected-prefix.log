@@ -1,0 +1,2 @@
+warning: your version of GraphicsMagick limits images to 8 bits per pixel
+[rtk] tools/sandbox.sh salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr -- bash -lc set +e; export OCTAVE_HOME=/work/octave OCTAVE_EXEC_PREFIX=/work/octave; timeout 300 /work/octave/bin/octave --no-gui --quiet --eval "cd(\"/work/unpacked\"); run(\"DEMO_NLPCA.m\");"; echo OCTAVE_EXIT=$?: process terminated by signal 15

@@ -1,0 +1,5 @@
+Fetch command: tools/sandbox.sh --fetch salmon-harmany-deledalle-willett2014-poisson-nlpca-saturn-psnr -- bash -lc 'curl -fL ... NLPCA_code.zip; sha256sum -c; curl -fL ... micromamba; micromamba create -y -q -p /work/octave -c conda-forge octave'
+Archive verification: OK, SHA-256 71b76e110edeba56da0e3344f7b7bdb74dbe07e1dc8ccf82213168d725c781f5
+Interpreter: GNU Octave, version 10.3.0
+Package manager: micromamba 2.10.0
+Activation via '/work/bin/micromamba run -p /work/octave octave' exposed the normal Octave function path. The original demo still terminated by signal 15.

@@ -1,0 +1,41 @@
+== fetch: 833.gz (sha256 checked), shell archive cut from the #! /bin/sh line; gfortran (conda-forge) if missing
+/work/833.gz: OK
+== original attempt (G1): the archive as shipped, its own Makefile in Fortran77/Drivers
+Makefile:1: makefile.inc: No such file or directory
+make: *** No rule to make target 'makefile.inc'.  Stop.
+build_exit=2
+== unpack: the authors' shell archive, unedited, into /work/tree (manifest pre: before any build step)
+Fortran77/Drivers:
+Makefile
+csrftest.eps
+csrftest.prt
+data
+driver.f
+gplot.eps
+res
+rplot.eps
+tgplot.eps
+tplot.eps
+
+Fortran77/Src:
+src.f
+3
+== pass 1: copy the unpacked tree to the build directory (no edit), then manifest (mid)
+copied
+== pass 1 build: the Makefile's rules and link line, flags on the command line (-O)
+build_exit=0
+== manifest (post): after the build
+3
+== pass 1 run: the Makefile's Res target, ./driver1 < data > Res
+run_exit=0
+== pass 2 (clean copy, gfortran -O2)
+rc=0
+== values: the grid node (X,Y) = (-0.948717948717949, -1.0) from each pass, and the whole grid against the shipped res
+pass1 node 1.89783809135176
+pass2 node 1.89783809135176
+pass1 cells 4642 pass2 cells 4642
+pass1 max |pass1-pass2| 0.0
+shipped cells 4642 matched cells 4642
+max |ours - shipped res| 0.0
+VALUE F(X=-0.948717948717949, Y=-1.0) from CSRFTEST with the shipped data file 1.89783809135176
+PASS2 VALUE F(X=-0.948717948717949, Y=-1.0) from CSRFTEST with the shipped data file 1.89783809135176

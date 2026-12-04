@@ -73,6 +73,17 @@
       "why": "agrees with the record",
       "log": "reports/renka2004-csrfpack-833/evidence/replay-2026-11-27T002520Z.log",
       "seconds": 55
+    },
+    {
+      "utc": "2026-12-04T00:48:53Z",
+      "kind": "clean",
+      "values": {
+        "F(X=-0.948717948717949, Y=-1.0) from CSRFTEST with the shipped data file": 1.89783809135176
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/renka2004-csrfpack-833/evidence/replay-2026-12-04T004853Z.log",
+      "seconds": 55
     }
   ],
   "patch": {

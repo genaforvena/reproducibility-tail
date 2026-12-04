@@ -30,6 +30,7 @@ The ReadMe's build uses `f90`, which is absent on the host and in the sandbox. T
 
 - Two clean rebuild-and-run passes both print `Zeta(3) = 1.2020569031595942` and the program's last line `All results were ok.` (`evidence/SAMPLE.LOG`, `evidence/values.txt`, `evidence/runs.log`).
 - G5 clean replay, 2026-11-27T01:21:42Z: agrees with the record (`evidence/replay-2026-11-27T012142Z.log`).
+- G5 clean replay, 2026-12-04T01:34:20Z: agrees with the record (`evidence/replay-2026-12-04T013420Z.log`).
 
 ## Evidence
 

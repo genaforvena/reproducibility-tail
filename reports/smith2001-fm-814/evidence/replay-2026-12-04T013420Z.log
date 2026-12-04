@@ -1,0 +1,40 @@
+== fetch: 814.gz (sha256 checked), shar extracted; gfortran into /work/env if missing
+/work/814.gz: OK
+== unpack: the shar from 814.txt, run with sh into /work/tree (manifest pre)
+./Doc/ReadMe
+./Fortran90/Sp/Drivers/SAMPLE.CHK
+./Fortran90/Sp/Drivers/SampleFM.f90
+./Fortran90/Sp/Drivers/TestFM.f90
+./Fortran90/Sp/Src/FM.f90
+./Fortran90/Sp/Src/FMSAVE.f90
+./Fortran90/Sp/Src/FMZM90.f90
+9ed0a2b350846d4d8257d19eb31c2f2a22b23fd84657c123776966aa36e09f5a  Fortran90/Sp/Src/FM.f90
+fe3cc0979939152df411962fcbc5908147717d6680ab04aa50f264be34c58236  Fortran90/Sp/Src/FMSAVE.f90
+35f5910761e513e34f1f23a45238c31443a3713738e3732b297726802fa52bbe  Fortran90/Sp/Src/FMZM90.f90
+51afedfdc5e474e83f3ff73bf80d305a0a6bd2e943720c1d07669aa640edadf0  Fortran90/Sp/Drivers/SampleFM.f90
+1a6c80747160f4891814f10658af37f1769f9f727a2a7c983abd6ec3f1cf4eeb  Fortran90/Sp/Drivers/SAMPLE.CHK
+4
+== original attempt (G1): the ReadMe's f90 commands as shipped (no wrapper on PATH)
+sh: 1: f90: not found
+build_exit=127
+== wrapper: f90 -> gfortran (outside the tree; no source touched)
+/work/alias/f90
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== build: the Src and driver files copied flat into one build directory (no edit; the ReadMe builds them in one place), manifest mid before the build commands
+copied
+4
+build_exit=0
+4
+== run: SampleFM on the sandbox (writes SAMPLE.LOG)
+run_exit=0
+
+ All results were ok.
+
+== values: Zeta(3) from the program's log (host parse of text)
+Zeta(3) digits printed: 1.20205690315959428539973816151144999076...
+VALUE Zeta(3) sample 3 1.2020569031595942
+last line:  All results were ok.
+== manifests into the report and build-only record (exit 0 means build-only)
+record_exit=0
+smith2001-fm-814: patch kind build-only: compared 4; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0

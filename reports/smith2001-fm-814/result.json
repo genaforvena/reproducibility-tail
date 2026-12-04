@@ -97,6 +97,17 @@
       "why": "agrees with the record",
       "log": "reports/smith2001-fm-814/evidence/replay-2026-11-27T012142Z.log",
       "seconds": 78
+    },
+    {
+      "utc": "2026-12-04T01:34:20Z",
+      "kind": "clean",
+      "values": {
+        "Zeta(3) sample 3": 1.2020569031595942
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/smith2001-fm-814/evidence/replay-2026-12-04T013420Z.log",
+      "seconds": 66
     }
   ]
 }

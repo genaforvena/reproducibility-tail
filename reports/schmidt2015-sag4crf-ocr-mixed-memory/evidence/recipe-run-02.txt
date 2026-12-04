@@ -1,0 +1,4 @@
+Command: bash reports/schmidt2015-sag4crf-ocr-mixed-memory/recipe.sh
+Archive SHA-256 verified: ee7de3df47f3423cdd207485588e9bba1ce1d24f8f2ad641e57b9840a00a4303
+GNU Octave, version 10.3.0
+VALUE OCR Mixed-to-naive-SAG memory ratio 0.214040657953

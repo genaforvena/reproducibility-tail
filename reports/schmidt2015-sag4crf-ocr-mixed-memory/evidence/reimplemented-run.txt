@@ -1,0 +1,7 @@
+Command: tools/sandbox.sh schmidt2015-sag4crf-ocr-mixed-memory -- bash -c 'cd /work/source/SAG4CRF/misc; /work/env/bin/octave --no-gui --quiet /work/memory_ratio.m'
+Environment: GNU Octave 10.3.0 from micromamba; authors' archive SHA-256 ee7de3df47f3423cdd207485588e9bba1ce1d24f8f2ad641e57b9840a00a4303.
+Output: VALUE OCR Mixed-to-naive-SAG memory ratio 0.214040657953
+Data counts: n_train=6251, n_train_tokens=47535, n_states=26, X columns=128; addBias=1; model weights=4082.
+Naive scalar entries: 6251 * 4082 = 25516582.
+Mixed scalar entries: 47535 * 26 + 6251 * 26^2 = 5461586.
+Ratio: 5461586 / 25516582 = 0.2140406579533262. Registered paper value=0.21, tolerance=0.005, absolute difference=0.0040406579533262.

@@ -1,0 +1,7 @@
+Paper: Schmidt, Babanezhad, Ahmed, Defazio, Clifton and Sarkar, “Non-Uniform Stochastic Average Gradient Method for Training Conditional Random Fields,” AISTATS 2015, Section 6, Table 1, OCR row.
+
+The paper states: “Mixed refers to storing node marginals and the gradient with respect to pairwise features.” It lists OCR Mixed as 2.1 × 10^-1. Source: https://proceedings.mlr.press/v38/schmidt15.pdf, printed page 7 / proceedings page 825, Table 1 and accompanying paragraph. The memory ratio calculation uses those two storage categories against naive SAG's per-example full gradient storage.
+
+The authors' bundled example_SAG4CRF.m loads misc/ocr.mat, sets addBias = 1, and selects training sentences by fold(data.sentences(:,1)) ~= 0. crfChain_prepareData.m adds the bias column and constructs the CRF parameter vector from per-feature/state weights, start/end state weights, and pairwise state-transition weights. Archive SHA-256: ee7de3df47f3423cdd207485588e9bba1ce1d24f8f2ad641e57b9840a00a4303.
+
+Sandbox inspection of the bundled data: size(X) = 59029 × 128; max(y) = 26; the split and sentence-boundary calculation used by impl/memory_ratio.m yields 6251 training sentences and 47535 training tokens. Exact command and output are recorded in evidence/reimplemented-run.txt.

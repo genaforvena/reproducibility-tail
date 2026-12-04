@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "schmidt2015-sag4crf-ocr-mixed-memory",
+    "title": "Non-Uniform Stochastic Average Gradient Method for Training Conditional Random Fields",
+    "year": 2015,
+    "doi": "10.48550/arXiv.1504.04406"
+  },
+  "field": "statistics (conditional random fields and optimization)",
+  "stack": "MATLAB/Octave",
+  "field_class": "statistics",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Section 6, Table 1, OCR row, Mixed column: Mixed-to-naive-SAG memory ratio",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "OCR Mixed-to-naive-SAG memory ratio",
+        "paper": 0.21,
+        "tol_abs": 0.005,
+        "ours": 0.214040657953
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The author's original example was attempted in the sandbox with Octave 10.3.0. The archive's precompiled MEX functions did not load, and its mexAll.m build stopped because mkoctfile reported an incomplete installation. The reported storage ratio was reimplemented from the paper's stated Mixed and naive storage categories using dimensions from the bundled OCR dataset.",
+  "queue_commit": "02f3879",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' optimizer did not run under the available sandbox toolchain: precompiled MEX functions were not callable in Octave and the documented mexAll.m build could not find a usable mkoctfile. The memory metric itself was then reimplemented from the paper's storage definition.",
+    "log": "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/schmidt2015-sag4crf-ocr-mixed-memory/recipe.sh",
+  "evidence": [
+    "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/original-attempt.log",
+    "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/source-inspection.txt",
+    "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/reimplemented-run.txt",
+    "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/recipe-run-01.txt",
+    "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/recipe-run-02.txt"
+  ],
+  "replayed": []
+}

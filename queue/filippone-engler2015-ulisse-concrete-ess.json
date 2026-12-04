@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Enabling scalable stochastic gradient-based inference for Gaussian processes by employing the Unbiased LInear System SolvEr (ULISSE)",
+    "authors": ["Maurizio Filippone", "Raphael Engler"],
+    "year": 2015,
+    "doi": null,
+    "url": "https://arxiv.org/abs/1501.05427v4"
+  },
+  "code": {
+    "url": "https://www.dcs.gla.ac.uk/~maurizio/Code/code_ulisse15.tar.gz",
+    "archive": "code_ulisse15.tar.gz, SHA-256 f18264488912024ebb5bbdf4ece6370569b6f914981d43541535fe3b79d4c12a; 498240 bytes",
+    "commit": "Author-hosted code archive inspected; test_sgr/real_data_small.r selects CPU mode, sets SEED=1 and MAXIT=40000. The script sets R seed 21323 for the subset and 184506 for SGLD initialization; sgr.c derives its solver RNG state from SEED=1."
+  },
+  "field": "statistics (Gaussian process regression and stochastic inference)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "Use the author's CPU script defaults before any run: SEED=1; it fixes the subset with set.seed(21323), SGLD initialization with set.seed(184429 + 77*SEED), and the C solver RNG from SEED. These are source-published defaults, not a seed selected after seeing a result.",
+    "location": "Section 5.1, Concrete data comparison with MCMC: the paper states that SGLD yields an effective sample size of about 0.1% for the 40,000-iteration chain.",
+    "metric": "Effective sample size as a fraction of the 40,000 SGLD iterations for the Concrete-data covariance-parameter chain.",
+    "paper_value": "about 0.1%",
+    "values": [
+      {
+        "name": "Concrete-data SGLD effective sample size fraction",
+        "paper": 0.001,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "The paper reports 0.1% to one decimal percentage point precision and says ‘about’; half of 0.1 percentage point is 0.0005 as a fraction. The tolerance is fixed before a run and allows the seeded Monte Carlo chain to vary within half the printed percentage unit."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 45,
+    "basis": "The author's small-data script runs 40,000 SGLD iterations on the 1,030-row Concrete set in CPU mode; this estimate leaves margin under the one-hour cap for setup and ESS calculation.",
+    "data_size": "About 122 KB downloaded; UCI Concrete Compressive Strength dataset, 1,030 rows and eight inputs.",
+    "data_licence": "Creative Commons Attribution 4.0 International (CC BY 4.0), UCI dataset DOI 10.24432/C5PK67."
+  },
+  "why": "The paper gives a numerical ESS result for its ULISSE-enabled SGLD method on a small public dataset, and the linked author archive includes the CPU implementation and fixed random-stream settings needed to reproduce the chain.",
+  "registered": "2026-12-04T14:34:00Z"
+}

@@ -104,6 +104,17 @@
       "why": "agrees with the record",
       "log": "reports/abernathy1993-finv-724/evidence/replay-2026-11-27T145004Z.log",
       "seconds": 87
+    },
+    {
+      "utc": "2026-12-04T15:15:49Z",
+      "kind": "clean",
+      "values": {
+        "FINV_M10_N10_P090": 2.3226039
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/abernathy1993-finv-724/evidence/replay-2026-12-04T151549Z.log",
+      "seconds": 70
     }
   ]
 }

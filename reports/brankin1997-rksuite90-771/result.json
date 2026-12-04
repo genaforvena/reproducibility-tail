@@ -97,6 +97,17 @@
       "why": "agrees with the record",
       "log": "reports/brankin1997-rksuite90-771/evidence/replay-2026-11-27T023513Z.log",
       "seconds": 66
+    },
+    {
+      "utc": "2026-12-04T03:42:01Z",
+      "kind": "clean",
+      "values": {
+        "calls to F, eg_simple_c0_a": 117.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/brankin1997-rksuite90-771/evidence/replay-2026-12-04T034201Z.log",
+      "seconds": 59
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "CHICOM: A code of tests for comparing unweighted and weighted histograms and two weighted histograms",
+    "authors": [
+      "N. D. Gagunashvili"
+    ],
+    "year": 2012,
+    "venue": "Computer Physics Communications 183(1), 193-196 (2012), DOI 10.1016/j.cpc.2011.08.014",
+    "doi": "10.1016/j.cpc.2011.08.014",
+    "url": "https://arxiv.org/abs/1105.1288v3"
+  },
+  "code": {
+    "url": "https://cpc.cs.qub.ac.uk/summaries/AEKE_v1_0.html",
+    "commit": "CPC Program Library catalogue AEKE_v1_0 (Fortran-77 tar.gz, 4,496 bytes per publisher summary). Summary and archive host did not resolve from this environment at registration; method and test inputs are fully described in the paper, so rerun may need to reimplement if the archive remains unavailable.",
+    "archive": "AEKE_v1_0"
+  },
+  "field": "physics (weighted histogram comparison)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 3 Test run, Test 1 output: `STAT 4.7391` (p-value 0.3151), with the preceding fixed five-bin AEX/ERAEX/AMC/ERAMC inputs and MODE 1.",
+    "metric": "CHICOM test statistic STAT for the paper’s fixed Test 1 histogram arrays (500 and 1,000 entries, five bins, MODE 1).",
+    "paper_value": "4.7391",
+    "values": [
+      {
+        "name": "Test 1 STAT",
+        "paper": 4.7391,
+        "tol_abs": 5e-05
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-05,
+      "basis": "The paper prints STAT to four decimal places; half a unit in the last printed decimal is 0.00005. The input arrays are fixed verbatim from the paper. Tolerance is fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute for a five-bin statistic; the paper reports 0.001 seconds.",
+    "data_size": "No external data; five-bin inputs are printed in the paper.",
+    "data_licence": "No external data. The CPC archive lists a standard CPC licence; confirm its terms if using the downloaded original."
+  },
+  "why": "The paper gives a fixed five-bin test input and a numerical statistic that must be computed by the described CHICOM method; the formula and Fortran interface are detailed enough to reimplement if the old archive is unavailable.",
+  "registered": "2026-12-04T13:52:33Z"
+}

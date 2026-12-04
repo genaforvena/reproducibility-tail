@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "An Extended Frank-Wolfe Method with “In-Face” Directions, and its Application to Low-Rank Matrix Completion",
+    "authors": [
+      "Robert M. Freund",
+      "Paul Grigas",
+      "Rahul Mazumder"
+    ],
+    "year": 2015,
+    "venue": "arXiv:1511.02204v1 (6 Nov 2015)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1511.02204v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/html/1511.02204v1",
+    "commit": "No executable author source repository is linked in the paper. Rerun must use the fully specified Algorithm 3 / IF-(0,infinity) method in Sections 3 and 4; implementation is a reimplementation from the paper. Dataset: GroupLens MovieLens 10M, ml-10m.zip, 63 MB, https://grouplens.org/datasets/movielens/10m/."
+  },
+  "field": "numerics (low-rank matrix completion)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Table 3, MovieLens10M dataset, IF-(0,infinity) method, relative optimality gap 10^-2: final solution rank 79. The table’s second result group links to Section 4’s IF-(0,infinity) definition.",
+    "metric": "Integer numerical rank of the IF-(0,infinity) matrix-completion iterate when the relative optimality gap reaches 10^-2; rank counts singular values larger than 10^-6 (Section 4).",
+    "paper_value": "79",
+    "values": [
+      {
+        "name": "MovieLens10M IF-(0,infinity) final rank at gap 10^-2",
+        "paper": 79,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "The claimed metric is an integer rank, defined in Section 4 as the count of singular values above 10^-6. Half an integer distinguishes the exact reported rank 79 from any different rank; tolerance is fixed before a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "About 15 minutes for the selected 10^-2 gap based on the paper’s 14.73-minute result; allow up to 45 minutes for a CPU reimplementation on current hardware.",
+    "data_size": "MovieLens 10M archive is 63 MB; 10,000,054 ratings.",
+    "data_licence": "GroupLens permits research use with attribution; redistribution and commercial/revenue-bearing use require separate permission. Do not commit the data."
+  },
+  "why": "The paper gives a fixed public MovieLens matrix-completion problem and a scalar final-rank result that requires running its fully described IF-(0,infinity) algorithm; the reported run takes about 15 minutes at this target gap.",
+  "registered": "2026-12-04T13:57:13Z"
+}

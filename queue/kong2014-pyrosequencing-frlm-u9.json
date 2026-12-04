@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "Distributions of positive signals in pyrosequencing",
+    "authors": ["Yong Kong"],
+    "year": 2014,
+    "venue": "arXiv:1411.2549v1, 6 Nov 2014",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1411.2549v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/html/1411.2549v1",
+    "commit": "No executable source repository is linked. Sections 2.1–2.3 specify the fixed r-seq model recurrence and generating function; rerun can implement coefficient extraction from Eq. (9)."
+  },
+  "field": "computational biology (pyrosequencing probability model)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 2.3, the displayed expansion of G(1,y) for pa=1/3, pb=1/11, pc=100/231, pd=1/7: coefficient u(9)=1.486617232.",
+    "metric": "The coefficient of y^9 in the normalized generating function G(1,y), equivalently u(9), for the paper's stated nucleotide probabilities.",
+    "paper_value": "1.486617232",
+    "values": [
+      {
+        "name": "FRLM normalization coefficient u(9)",
+        "paper": 1.486617232,
+        "tol_abs": 5e-10
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-10,
+      "basis": "The coefficient is printed to nine decimal places; half a unit in the last printed decimal is 0.0000000005. The generating function and probabilities are fixed in the paper. Tolerance is fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute; coefficient extraction through degree 9 from the rational generating function is small.",
+    "data_size": "No external data; nucleotide probabilities are specified in the paper.",
+    "data_licence": "No external data."
+  },
+  "why": "The paper specifies a deterministic generating function for pyrosequencing and prints its ninth normalization coefficient for fixed nucleotide probabilities; reproducing the coefficient requires implementing the stated coefficient-extraction method.",
+  "registered": "2026-12-04T14:03:00Z"
+}

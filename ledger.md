@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-212 papers attempted.
+213 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 46 |
+| A | authors' code, run clean | 47 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 5 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 47 |
 
-By field: astronomy 1, biology 3, ecology 1, numerics 153, other 5, physics 27, statistics 22
-By stack: C/C++ 28, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 13, not-stated 9, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 50, 2020 1
+By field: astronomy 1, biology 3, ecology 1, numerics 153, other 5, physics 27, statistics 23
+By stack: C/C++ 28, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 14, not-stated 9, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 51, 2020 1
 
 Data as of 2026-12-04T10:36:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T10:36:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-212 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+213 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1141 candidates considered from 4 of 4 frames: 207 attempted (18%), 210 unreachable, 724 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 18 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 51 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 18 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 52 (ran as documented).
 
 ## Results
 
@@ -612,6 +612,7 @@ Authors' original artifact, among all attempted papers: failed 128 (did not run)
 | [richardson1973-jconsx-454](reports/richardson1973-jconsx-454/result.md) | numerics · 1973 · Fortran | JCONSX complex method on the Box problem, driver1 seeded starts (seed 123456789 in source): ITERATION 20 corrected point 3.0000 1.7320, and the run ends at ITERATION 21. Shipped reference res1 (artifact-reference), tol 6e-5 on coordinates, exact on count. (ITERATION count) [shipped reference output] | 21 ± 0 | 21 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [rios2013-dwsolver-928](reports/rios2013-dwsolver-928/result.md) | numerics · 2013 · C/C++ | Final master objective of the book_test example, printed as '#### Master objective value = -3.666667e+01' in the shipped Doc/exampleOutput.pdf (registered -36.666667, tol_abs 1e-5). Blocked: the shipped reference does not come from the shipped book_test input (3-row master in the log, 5-row master from the input). See note-to-scout.md. (final master objective, book_test) [shipped reference output] | -36.6667 ± 1e-05 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
 | [robinson2002-r2d2lri-816](reports/robinson2002-r2d2lri-816/result.md) | numerics · 2002 · C/C++ | The computed value of I30 printed by the authors' r2d2lri_sample.cpp for 'Requested accuracy = 6 significant figures' in the block 'COMPUTATION OF I30 TO 2, 4, 6 AND 10 FIGURES' of the shipped C++/Dp/Drivers/res: 3.14159259152384e+00. The integrand and requested accuracy are the authors'; the I1 block and the 2-, 4- and 10-figure blocks are outside the claim. (i30_6fig) [shipped reference output] | 3.14159 ± 1e-08 | 3.14159 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
+| [robinson2014-broom-tidy-lm](reports/robinson2014-broom-tidy-lm/result.md) | statistics · 2014 · R | Section 2, output of tidy(fit), row term=wt, column estimate; the same coefficient is repeated with confidence intervals in Section 3.1. (wt coefficient estimate) | -5.04798 ± 5e-07 | -5.04798 | 1.71567e-08 | 3% | original | ✓ · ✓ · | A | reproduced | never clean |
 | [ruli2016-improved-laplace-skewt-normalizer](reports/ruli2016-improved-laplace-skewt-normalizer/result.md) | statistics · 2016 · R | Section 3.2 reports improved Laplace normalizing constant 0.9981 for the 10-dimensional t/skew-t density with a=4, c=1 and nu=3. (Improved Laplace normalizing constant, d=10, a=4, c=1, nu=3) | 0.9981 ± 5e-05 | 0.998074 | -2.64931e-05 | 53% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |
 | [sabato2012-gbp-rll-capacity-300](reports/sabato2012-gbp-rll-capacity-300/result.md) | numerics · 2012 · not-stated | Section IV-A, 2-D (1,∞)-RLL: parent-to-child GBP estimate C(300,300)=log2 Z(300,300)/300², reported about 0.5884. (rll_2d_1inf_capacity_m300) | 0.5884 ± 5e-05 | – | – | – | reimplemented | ✓ · · · | - | blocked | never clean |
 | [saylor1973-adip-460](reports/saylor1973-adip-460/result.md) | numerics · 1973 · Fortran | The DMU printed by the shipped driver for ITNS = 1 agrees with the shipped reference output value 0.0775958 within absolute tolerance 1e-7 (registered before any run; the claim is the code's own printed output, not a value read from the paper). (DMU_ITNS1) [shipped reference output] | 0.0775958 ± 1e-07 | 0.0775958 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |

@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "robinson2014-broom-tidy-lm",
+    "title": "broom: An R Package for Converting Statistical Analysis Objects Into Tidy Data Frames",
+    "year": 2014,
+    "doi": "10.48550/arXiv.1412.3565"
+  },
+  "field": "statistics (statistical software)",
+  "field_class": "statistics",
+  "stack": "R 4.5.3 (sandbox, conda-forge), authors' broom 0.3.4 source at pinned commit",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 2, output of tidy(fit), row term=wt, column estimate; the same coefficient is repeated with confidence intervals in Section 3.1.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "wt coefficient estimate",
+        "paper": -5.047982,
+        "tol_abs": 5e-07,
+        "ours": -5.047981982843277
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Installed the authors' unchanged broom 0.3.4 source from the pinned commit, then ran the paper's Section 2 linear model and tidy call twice under tools/sandbox.sh. Both runs emitted -5.047981982843277.",
+  "queue_commit": "0039c7a0527e311889db06791e6ebb2f56f50060",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The author's broom 0.3.4 source installed unchanged and the paper's Section 2 example ran in the sandbox, emitting the registered wt coefficient twice.",
+    "log": "reports/robinson2014-broom-tidy-lm/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "pass"
+  },
+  "recipe": "reports/robinson2014-broom-tidy-lm/recipe.sh",
+  "evidence": [
+    "reports/robinson2014-broom-tidy-lm/evidence/original-attempt.log",
+    "reports/robinson2014-broom-tidy-lm/evidence/recipe-run.log",
+    "reports/robinson2014-broom-tidy-lm/evidence/source-inspection.txt",
+    "reports/robinson2014-broom-tidy-lm/evidence/conda-lock.txt",
+    "reports/robinson2014-broom-tidy-lm/impl/run.R"
+  ],
+  "replayed": []
+}

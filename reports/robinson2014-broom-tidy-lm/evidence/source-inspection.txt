@@ -1,0 +1,139 @@
+R version 3.1.1 (2014-07-10)
+Platform: x86_64-apple-darwin13.1.0 (64-bit)
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+attached base packages:
+[1] splines   methods   stats     graphics  grDevices utils     datasets 
+[8] base     
+
+other attached packages:
+[1] survival_2.37-7  Lahman_3.0-1     ggplot2_1.0.0    dplyr_0.3.0.9000
+[5] broom_0.3.4      knitr_1.8       
+
+loaded via a namespace (and not attached):
+ [1] assertthat_0.1   codetools_0.2-9  colorspace_1.2-4 DBI_0.3.1       
+ [5] digest_0.6.4     evaluate_0.5.5   formatR_1.0      grid_3.1.1      
+ [9] gtable_0.1.2     labeling_0.3     lazyeval_0.1.9   magrittr_1.0.1  
+[13] MASS_7.3-35      munsell_0.4.2    packrat_0.4.1-1  parallel_3.1.1  
+[17] plyr_1.8.1       proto_0.3-10     psych_1.4.8.11   R6_2.0          
+[21] Rcpp_0.11.3      reshape2_1.4     scales_0.2.4     stringr_0.6.2   
+[25] tidyr_0.1.0.9000 tools_3.1.1     
+57-\section{Three methods of tidying objects}
+58-
+59-As a simple demonstration of tidying a statistical object, consider a linear regression on the built-in \code{mtcars} dataset, predicting the fuel efficiency of cars (\code{mpg}, measured in miles-per-gallon) based on the weight of the cars (\code{wt}, measured in thousands of pounds) and the speed/acceleration (\code{qsec}, the time in seconds to drive a quarter of a mile).
+60-
+61-<<mtcars_fit>>=
+62:fit <- lm(mpg ~ wt + qsec, data = mtcars)
+63-summary(fit)
+64-@
+65-
+66-The summary of this regression shows that it contains coefficient-level information, including the estimate, standard error, and p-value, about each of the intercept, \code{wt}, and \code{qsec} terms. The \code{fit} object \emph{also} contains observation-level information, such as the residuals (accessed by \code{residuals(fit)}) and fitted values (accessed by \code{fitted(fit)}). Finally, it contains model-level information in the form of $R^2$, adjusted $R^2$, an F statistic, and a p-value for the whole dataset. As previously observed by \citet{Wickham:2007}, values computed at each of these three levels have different dimensionalities and observations: there is no natural way to combine a calculation of $R^2$ with the estimates of coefficient values, or with a vector of residuals, in a single data frame. In the tidy data terminology, each level forms a separate "observational unit" and therefore deserves its own table. To generate these three separate tidy data frames, \pkg{broom} provides three S3 methods that do three distinct kinds of tidying: \code{tidy}, \code{augment} and \code{glance}.
+67-
+68-\code{tidy} constructs a data frame that summarizes the model's statistical components, which we refer to as the \dfn{component level}. In a regression such as the above it may refer to coefficient estimates, p-values, and standard errors for each term in a regression. The \code{tidy} generic is flexible- in other models it could represent per-cluster information in clustering applications, or per-test information for multiple comparison functions.
+69-
+70-<<dependson = "mtcars_fit">>=
+71-library(broom)
+72:tidy(fit)
+73-@
+74-
+75-\code{augment} add columns to the original data that was modeled, thus working at the \dfn{observation level}. This includes predictions, residuals and prediction standard errors in a regression, and can represent cluster assignments or classifications in other applications. By convention, each new column starts with \samp{.} to ensure it does not conflict with existing columns. To ensure that the output is tidy and can be recombined, rownames in the original data, if present, are added as a column called \code{.rownames}.
+76-
+77-<<dependson = "mtcars_fit">>=
+78-head(augment(fit))
+79-@
+80-
+81-Finally, \code{glance} constructs a concise one-row summary of the \dfn{model level} values. In a regression this typically contains values such as $R^2$, adjusted $R^2$, residual standard error, Akaike Information Criterion (AIC), or deviance. In other applications it can include calculations such as cross validation accuracy or prediction error that are computed once for the entire model.
+82-
+83-<<dependson = "mtcars_fit">>=
+84-glance(fit)
+--
+216-The "split-apply-combine" pattern, where a dataset is broken down into subgroups for some analysis to be performed before being recombined, is a common task in data analysis \citep{Wickham:2011}. \pkg{broom} eases the application of this pattern to a wide range of problems, since it converts many analysis outputs to a consistently-structured data frame that can be recombined. Here we demonstrate examples of using \pkg{broom} to perform the split-apply-combine pattern, first in a simple regression on the \code{mtcars} dataset, then in a more complex analysis of baseball statistics.
+217-
+218-We earlier showed an example of tidying a regression on the \code{mtcars} dataset.
+219-
+220-<<>>=
+221:regression <- lm(mpg ~ wt + qsec, data = mtcars)
+222-tidy(regression, conf.int = TRUE)
+223-@
+224-
+225-Suppose we wished to perform this analysis separately for each subset of the data: specifically, once for cars with automatic transmissions and once for cars with manual transmissions. \pkg{dplyr}'s \code{group\_by} and \code{do} functions provide a straightforward way to perform an analysis on each subgroup, but only if the output of each individual analysis takes the form of a data frame. \pkg{broom} accomplishes this goal by converting each model object into a tidy format.
+226-
+227-<<mtcars_by_cyl>>=
+228-library(dplyr)
+229-regressions <- mtcars %>% group_by(am) %>%
+230:    do(tidy(lm(mpg ~ wt + qsec, data = .), conf.int = TRUE))
+231-regressions
+232-@
+233-
+234-This shows the estimated coefficients of regressions within automatic and manual cars, recombined. This makes it easy to perform downstream visualizations and analyses on these regression results. For example, we could use \pkg{ggplot2} to create a coefficient plot that distinguished between the two types of transmission:
+235-
+236-<<coefplot, dependson = "mtcars_by_cyl">>=
+237-library(ggplot2)
+238-regressions %>% filter(term != "(Intercept)") %>%
+239-    ggplot(aes(x = estimate, y = term, color = factor(am), group = am)) +
+240-    geom_point() + geom_errorbarh(aes(xmin = conf.low, xmax = conf.high)) +
+241-    geom_vline()
+242-@
+243-
+244-The \textbf{do} function also allows one to construct regressions once and save them as a column in a rowwise table, so that we can perform multiple operations on them.
+245-
+246-<<mtcars_by_cyl_regressions>>=
+247-regressions <- mtcars %>% group_by(am) %>%
+248:    do(mod = lm(mpg ~ wt + qsec, .))
+249-regressions
+250-@
+251-
+252-This is useful if we want to tidy, augment and glance each regression separately. Indeed, \pkg{broom} includes a shortcut for this purpose, where \code{\%>\% tidy(`column`)} on a rowwise table will perform a tidying operation on each object in that column:
+253-
+254-<<dependson = "mtcars_by_cyl_regressions">>=
+255-regressions %>% tidy(mod, conf.int = TRUE)
+256-regressions %>% glance(mod)
+257-@
+258-
+259-This split-apply-combine pattern appears in a variety of contexts. One might perform analyses for each gene in an organism, within each county or region in a country, or for each stock in a financial dataset. Here I consider another example, where we investigate how baseball players' batting averages are reflected in their salaries, using data from the \CRANpkg{Lahman} package \citep{package:Lahman}.
+260-
+Package: broom
+Type: Package
+Title: Convert Statistical Analysis Objects Into Tidy Data Frames
+Version: 0.3.4
+Date: 2014-09-11
+Authors@R: as.person(c(
+    "David Robinson <admiral.david@gmail.com> [aut, cre]",
+    "Matthieu Gomez <mattg@princeton.edu> [ctb]",
+    "Boris Demeshev <boris.demeshev@gmail.com> [ctb]",
+    "Hadley Wickham <hadley@rstudio.com> [ctb]"
+    ))
+Maintainer: David Robinson <admiral.david@gmail.com>
+Description: Convert statistical analysis objects from R into tidy data frames,
+    so that they can more easily be combined, reshaped and otherwise processed
+    with tools like dplyr, tidyr and ggplot2. The package provides three S3
+    generics: tidy, which summarizes a model's statistical findings such as
+    coefficients of a regression; augment, which adds columns to the original
+    data such as predictions, residuals and cluster assignments; and glance,
+    which provides a one-row summary of model-level statistics.
+Imports:
+    plyr,
+    dplyr,
+    tidyr,
+    psych
+Suggests:
+    knitr,
+    survival,
+    glmnet,
+    lfe,
+    Lahman,
+    MASS,
+    sp,
+    maps,
+    maptools,
+    multcomp,
+    testthat,
+    lme4,
+    zoo,
+    ggplot2
+URL: http://github.com/dgrtwo/broom
+BugReports: http://github.com/dgrtwo/broom/issues
+VignetteBuilder: knitr
+License: MIT + file LICENSE

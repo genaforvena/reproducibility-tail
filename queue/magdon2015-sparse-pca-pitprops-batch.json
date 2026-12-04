@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Optimal Sparse Linear Auto-Encoders and Sparse PCA",
+    "authors": [
+      "Malik Magdon-Ismail",
+      "Christos Boutsidis"
+    ],
+    "year": 2015,
+    "venue": "arXiv preprint",
+    "doi": "10.48550/arXiv.1502.06626",
+    "url": "https://arxiv.org/abs/1502.06626v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1502.06626v1",
+    "commit": "Official arXiv v1 source archive (contains paper/figure sources, no runnable implementation). The paper says its Batch and Iterative algorithms are implemented in Matlab but links no code for this paper; rerun must reimplement Sections 2–3. No paper code was run.",
+    "archive": "Public PitProps benchmark data is identified in Section 3.2 as available from the Yuan–Zhang TPower publication: https://sites.google.com/site/xtyuan1980/publications. No redistribution licence is stated there."
+  },
+  "field": "statistics (sparse PCA and dimensionality reduction)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 3.3, example sparse encoders for PitProps with k=2 and r=5, Batch method (leftmost matrix): row 2, first encoder component is -0.8.",
+    "metric": "Second variable's coefficient in the first Batch sparse encoder component on the 13-variable PitProps benchmark. Fix the sign convention so the first nonzero coefficient is negative, matching the paper's displayed vector.",
+    "paper_value": -0.8,
+    "values": [
+      {
+        "name": "batch_h_row2_component1",
+        "paper": -0.8,
+        "tol_abs": 0.05
+      }
+    ],
+    "tolerance": {
+      "abs": 0.05,
+      "basis": "The displayed encoder coefficient is rounded to one decimal place; half a unit in the last printed decimal allows only reporting-rounding variation."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes; the paper identifies the PitProps input as a 13 by 13 correlation matrix and uses k=2, r=5.",
+    "data_size": "13 by 13 PitProps correlation matrix derived from 180 observations with 13 variables; the benchmark source is linked in Section 3.2.",
+    "data_licence": "Public benchmark source; redistribution licence not stated on the cited publication page."
+  },
+  "why": "The paper prints a specific coefficient from its deterministic Batch sparse encoder on the small public PitProps benchmark, and describes the algorithm sufficiently for reimplementation without private data.",
+  "registered": "2026-12-04T02:16:57Z"
+}

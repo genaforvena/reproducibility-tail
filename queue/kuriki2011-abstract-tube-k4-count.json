@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Abstract tubes associated with perturbed polyhedra with applications to multidimensional normal probability computations",
+    "authors": [
+      "Satoshi Kuriki",
+      "Tetsuhisa Miwa",
+      "Anthony J. Hayter"
+    ],
+    "year": 2011,
+    "venue": "arXiv preprint",
+    "doi": "10.48550/arXiv.1110.2824",
+    "url": "https://arxiv.org/abs/1110.2824v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1110.2824v1",
+    "commit": "Official arXiv source archive 1110.2824v1; the paper states that an author prototype exists in R but links no executable implementation or repository. The rerun must reimplement the published Sections 2–4 algorithm; no paper code was run.",
+    "archive": "HTTP 200, content-type application/gzip, content-length 220028. This is the paper source archive, not runnable code."
+  },
+  "field": "statistics (multidimensional normal probability and computational geometry)",
+  "stack": "R (prototype named in paper; reimplementation language not fixed)",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 4, Table 4, equal variances, k=4: number of terms in the perturbed abstract tube |F(0+)| is 62.",
+    "metric": "Integer count of feasible index subsets in the constructed abstract tube for Tukey’s studentized range with k=4, equal variances, using lexicographic (i,j), positive/negative half-space order from the definition of T(X).",
+    "paper_value": 62,
+    "values": [
+      {
+        "name": "abstract_tube_terms_k4",
+        "paper": 62,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "abs": 0,
+      "basis": "The target is an exact count of integer-index subsets, not a floating-point estimate."
+    },
+    "order_note": "The paper notes Algorithm 3 can depend on inequality order, while its numerical experiments suggest these table counts are order-invariant. The rerun will use the explicitly frozen lexicographic order above."
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes; k=4 yields 12 inequalities and candidate subsets up to rank 3 as specified in Section 3.",
+    "data_size": "No external data; the statistic, equal variances, and k=4 input are specified in Section 4.",
+    "data_licence": "No external dataset; all inputs are specified in the published article."
+  },
+  "why": "The paper specifies a deterministic linear-programming algorithm and reports its nontrivial exact output count for a fixed four-group Tukey range example; missing prototype code can be reimplemented from the detailed published method.",
+  "registered": "2026-12-04T02:16:57Z"
+}

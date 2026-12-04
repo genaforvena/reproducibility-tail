@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "New tight approximations for Fisher's exact test",
+    "authors": [
+      "Wilhelmiina Hämäläinen"
+    ],
+    "year": 2014,
+    "venue": "arXiv preprint",
+    "doi": "10.48550/arXiv.1405.1250",
+    "url": "https://arxiv.org/abs/1405.1250v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1405.1250v1",
+    "commit": "Official arXiv source archive 1405.1250v1; no executable implementation or software repository is linked. The paper gives the Fisher p-value and ub1 formulas; no paper code was run."
+  },
+  "field": "statistics (Fisher exact test and contingency-table inference)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 8, Table 2, setting 1 (n=1000, m(X)=500, m(A)=500), row m(XA)=269: ub1=0.0107.",
+    "metric": "The first upper bound ub1 for the one-sided Fisher exact p-value under the fixed 2x2 table margins and overlap count in Table 2.",
+    "paper_value": 0.0107,
+    "values": [
+      {
+        "name": "ub1_n1000_mxa269",
+        "paper": 0.0107,
+        "tol_abs": 5e-05
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-05,
+      "basis": "The table prints the value to four decimal places; half a unit in the last printed decimal allows only reporting-rounding variation."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute; evaluate the closed finite formula for ub1 and one Fisher term from fixed integer counts.",
+    "data_size": "No external data; n=1000, m(X)=500, m(A)=500 and m(XA)=269 are stated in Table 2.",
+    "data_licence": "No external dataset; all inputs are specified in the published article."
+  },
+  "why": "The paper reports a fixed deterministic approximation value for a specified contingency table, with the exact formula given in Section 2; no private data or stochastic inputs are needed.",
+  "registered": "2026-12-04T02:16:57Z"
+}

@@ -1,0 +1,28 @@
+== fetch: 577.gz (sha256 checked, gunzip); gfortran 16 into /work/env16 if missing
+curl: (22) The requested URL returned error: 500
+tar (child): /work/mm.tar.bz2: Cannot open: No such file or directory
+tar (child): Error is not recoverable: exiting now
+tar: Child returned status 2
+tar: Error is not recoverable: exiting now
+sh: 1: /work/bin/micromamba: not found
+sh: 1: /work/env16/bin/gfortran: not found
+/work/577.gz: OK
+== unpack: the single source file into the tree (verbatim copy; no archive is executed)
+1048 /work/tree/577.f
+== manifest pre (right after unpack, before any patch)
+== G1 original attempt: the file as shipped, one gfortran compile and link, no change
+== gfortran -O2 -std=legacy -o as_shipped /work/tree/577.f
+sh: 2: gfortran: not found
+gfortran exit=127
+== patch step: none to the tree (verbatim line ranges are copied into the build directory below)
+tree identical to archive member
+== manifest mid (immediately before the build commands)
+== build pass (verbatim extraction of RC, RJ and the RJ driver; gfortran -O2 -std=legacy)
+sh: 1: gfortran: not found
+failed: gfortran -x f77 -O2 -std=legacy -c /work/build/rc_rj_lib.txt -o /work/build/rc_rj_lib.o
+== manifest post (after the build)
+carlson1981-elliptic-577: patch kind build-only: compared 1; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+record_exit=0 (2 = source patch before build: full G2 check applies)
+== run pass 1: rj_driver fed the 42 input sets on stdin; timeout 300
+1:run_exit=127
+VALUE rj_2345 

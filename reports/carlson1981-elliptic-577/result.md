@@ -28,9 +28,15 @@ The archive is one Fortran file (`577.gz`, sha256 61ac0a82...). It holds four su
 - GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0, flags `-O2 -std=legacy`.
 - Sandbox: `tools/sandbox.sh` (read-only root, scratch on the spare drive, no network after fetch).
 
+## Replay on 2026-12-04
+
+The scheduled clean replay did not produce a value, so it does not challenge the recorded numeric match. The fetch log at `evidence/replay-2026-12-04T125123Z.log` records HTTP 500 from `https://micro.mamba.pm/api/micromamba/linux-64/latest`; the sandbox then had no `/work/bin/micromamba` or `/work/env16/bin/gfortran`, so compilation and execution failed and the recipe printed no `VALUE` line. The replay record is retained as `kind: clean`, `ok: false`, with an empty value map; G5 is fail and this result is shown as CHANGED in the ledger. Do not retry this replay as part of this disposition.
+
+The recipe continued after the fetch failure because it does not stop on errors. Its failed run replaced the tracked `gfortran-version.txt` and `run-pass1.txt`; those two files have been restored from the previously committed successful run. The failed replay remains preserved in its separate log. This replay only establishes a fetch/toolchain failure on this date; it does not establish a change in the algorithm's output.
+
 ## Gates and grade
 
-G1 pass (original attempt logged). G2 pass (build-only; no paper check needed for the patch). G5 not yet replayed. Grade by the ledger rules: basis `patched`, verdict `reproduced`.
+G1 pass (original attempt logged). G2 pass (build-only; no paper check needed for the patch). G5 fail after the 2026-12-04 replay failed before producing a value. Grade by the ledger rules: basis `patched`, verdict `reproduced`.
 
 ## Not established
 

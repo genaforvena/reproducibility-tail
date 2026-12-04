@@ -1,0 +1,5 @@
+library(MultiLCIRT)
+data(naep, package = "MultiLCIRT")
+out <- aggr_data(as.matrix(naep))
+fit <- class_item(out$data_dis, out$freq, k = 4, link = 1)
+cat(sprintf("NAEP final clustering LR statistic = %.10f\n", fit$height[11]))

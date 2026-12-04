@@ -1,0 +1,7 @@
+Attempt disposition (2026-12-04 UTC)
+
+Exact top-level command: rtk reports/bartolucci2012-multilcirt-naep-final-merge/recipe.sh
+
+The executed recipe version is preserved at evidence/attempt-recipe.sh. It fetched the registered archive and micromamba inside tools/sandbox.sh, verified SHA-256 6840bab855e58478d79ca890b6b2312ee7649661183088264f721f5bb629d177, created the conda-forge R 4.5.3 environment, installed the unmodified package, copied impl/run.R into the paper scratch directory, then ran Rscript --vanilla /work/run.R twice in a tools/sandbox.sh scope.
+
+At 2026-12-04 08:00:35 UTC, systemctl --user show run-u8167786.scope reported CPUUsageNSec=594327564000 and ActiveState=active. To stay within the registered 600 CPU second estimate, the transient scope was stopped at 08:00:41 UTC using `rtk systemctl --user stop run-u8167786.scope`. The recipe shell ended with exit 143 and `Terminated`. No complete `class_item` output or VALUE line was produced; the second pass did not finish. The scope was inactive after the stop. This records a bounded partial observation, not a numerical failure.

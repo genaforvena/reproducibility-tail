@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-207 papers attempted.
+208 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 5 |
 | X | not reproduced, cause diagnosed | 7 |
-| - | blocked or not yet run | 45 |
+| - | blocked or not yet run | 46 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 19
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 10, not-stated 8, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 45, 2020 1
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 20
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 11, not-stated 8, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 46, 2020 1
 
 Data as of 2026-12-04T07:47:31Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T07:47:31Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-207 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+208 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1132 candidates considered from 4 of 4 frames: 206 attempted (18%), 210 unreachable, 716 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 17 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 17 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -320,6 +320,7 @@ Authors' original artifact, among all attempted papers: failed 128 (did not run)
 | [atkinson1998-laplace-788](reports/atkinson1998-laplace-788/result.md) | numerics · ? · Fortran | U(0.1112, 1.3695) from NEUMAN on data1 (boundary function 3, curve 1, EPS 1e-7, NTHETA 5, NR 10), as printed in the shipped RES1 (D format, 11 decimals). Registered tolerance abs 5e-12 (half unit of the printed 11th decimal). (neuman_u_0p1112_1p3695) [shipped reference output] | -0.776557 ± 5e-12 | -0.776557 | 5.861e-08 | 1172200% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [bach1969-crf-365](reports/bach1969-crf-365/result.md) | numerics · 1969 · Fortran | The real component of TEST01's final estimate ZE for F(z)=z+1, starting at (2.0,0.5) with hs=0.25, hm=1e-4 and dm=1e-5, as printed in the shipped res. The exact root is not the claim. (TEST01 real component of final estimate ZE) [shipped reference output] | -0.999964 ± 1e-06 | -0.999964 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [bai1997-srrit-776](reports/bai1997-srrit-776/result.md) | numerics · 1997 · Fortran | WR, first converged real eigenvalue, of the BWM problem (test matrix size 200, after 2000 SRRIT iterations) printed by the authors' double-precision driver, registered as -1235.506919564 (tol_abs 1e-6). Revised by scout in 9e8879b from the earlier RWK 496 location, which prints 1.0 first; the value is in the BWM block. (WR, first converged eigenvalue, BWM 200x200 (double precision)) [shipped reference output] | -1235.51 ± 1e-06 | -1235.51 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [bartolucci2012-multilcirt-naep-final-merge](reports/bartolucci2012-multilcirt-naep-final-merge/result.md) | statistics · 2012 · R | Section 5.1, Table 3, step h=11 (final NAEP item-clustering aggregation): LR statistic, the third column of class_item's output height. (NAEP final clustering LR statistic) | 45.408 ± 0.0005 | – | – | – | - | · · · · | - | blocked | never clean |
 | [belson2014-modred-945](reports/belson2014-modred-945/result.md) | numerics · 2014 · Python | The second SISO Markov parameter computed by the authors' OKID implementation from the fixed archived SISO input and output series. (SISO second OKID Markov parameter) [shipped reference output] | 0.660148 ± 0.001 | 0.660148 | 2.67564e-14 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [bennaceur2005-hfbrad-150sn](reports/bennaceur2005-hfbrad-150sn/result.md) | physics · 2005 · Fortran | Section 8.1, Table 5: 150Sn, force SLy4ρ+δρ, Dirichlet boundary condition; total binding energy E = -1131.863 MeV. The registered case is N=100, Z=50 in a 30 fm box at 0.2 fm mesh spacing, with SLy4ρ+δρ pairing. (150Sn Dirichlet total binding energy (MeV)) | -1131.86 ± 0.0005 | -1131.86 | -7.23e-05 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [benner2000-hamiltonian-square-reduced-800](reports/benner2000-hamiltonian-square-reduced-800/result.md) | numerics · 2000 · Fortran | First eigenvalue real part printed as 11.5734 in the authors' shipped Fortran77/Dp/Drivers/res1 by driver1.f on the fixed 3x3 Hamiltonian in data1 after DHABL, DHASRD and DHAEVS; absolute tolerance 5e-5 (first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)) [shipped reference output] | 11.5734 ± 5e-05 | 11.5734 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |

@@ -1,0 +1,55 @@
+{
+  "paper": {
+    "short": "bartolucci2012-multilcirt-naep-final-merge",
+    "title": "MultiLCIRT: An R package for multidimensional latent class item response models",
+    "year": 2012,
+    "doi": "10.48550/arXiv.1210.5267"
+  },
+  "field": "statistics (item response theory)",
+  "stack": "R 4.5.3 (conda-forge), MultiLCIRT 2.0",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 5.1, Table 3, step h=11 (final NAEP item-clustering aggregation): LR statistic, the third column of class_item's output height.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "NAEP final clustering LR statistic",
+        "paper": 45.408,
+        "tol_abs": 0.0005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The registered original package installed unmodified and the documented NAEP class_item call began in the sandbox. At 594.3 CPU seconds, no complete value had been produced; the sandbox was stopped before the 600-second cost estimate was exceeded. No numerical comparison is available.",
+  "queue_commit": "10df57e3fe6f1afc1eb0428f7e79c3a4c5e8c204",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The authors' unchanged package installed, but the registered class_item calculation did not finish within the cost estimate; no claim value was emitted.",
+    "log": "reports/bartolucci2012-multilcirt-naep-final-merge/evidence/recipe-run.log"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/bartolucci2012-multilcirt-naep-final-merge/recipe.sh",
+  "evidence": [
+    "reports/bartolucci2012-multilcirt-naep-final-merge/claimed",
+    "reports/bartolucci2012-multilcirt-naep-final-merge/impl/run.R",
+    "reports/bartolucci2012-multilcirt-naep-final-merge/recipe.sh",
+    "reports/bartolucci2012-multilcirt-naep-final-merge/evidence/recipe-run.log",
+    "reports/bartolucci2012-multilcirt-naep-final-merge/result.md",
+    "reports/bartolucci2012-multilcirt-naep-final-merge/evidence/attempt-recipe.sh",
+    "reports/bartolucci2012-multilcirt-naep-final-merge/evidence/attempt-disposition.txt",
+    "reports/bartolucci2012-multilcirt-naep-final-merge/evidence/environment-pins.txt"
+  ],
+  "replayed": []
+}

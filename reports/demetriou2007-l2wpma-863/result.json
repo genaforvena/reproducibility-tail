@@ -99,6 +99,22 @@
       "why": "agrees with the record",
       "log": "reports/demetriou2007-l2wpma-863/evidence/replay-2026-11-27T042417Z.log",
       "seconds": 74
+    },
+    {
+      "utc": "2026-12-04T04:35:51Z",
+      "kind": "clean",
+      "values": {
+        "extremum index 0": 1.0,
+        "extremum index 1": 8.0,
+        "extremum index 2": 27.0,
+        "extremum index 3": 46.0,
+        "extremum index 4": 69.0,
+        "extremum index 5": 75.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/demetriou2007-l2wpma-863/evidence/replay-2026-12-04T043551Z.log",
+      "seconds": 67
     }
   ],
   "patch": {

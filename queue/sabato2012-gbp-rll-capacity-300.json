@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Generalized Belief Propagation for the Noiseless Capacity and Information Rates of Run-Length Limited Constraints",
+    "authors": [
+      "Giovanni Sabato",
+      "Mehdi Molkaraie"
+    ],
+    "year": 2012,
+    "venue": "IEEE Transactions on Communications 60(3):669–675",
+    "doi": "10.1109/TCOMM.2012.122211.110026",
+    "url": "https://arxiv.org/abs/1101.3214v2"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1101.3214v2",
+    "commit": "Official arXiv source archive 1101.3214v2; archive resolves and contains article TeX/PDFs but no executable code, so the rerun must reimplement the described GBP method."
+  },
+  "field": "numerics (information theory and constrained-channel capacity)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section IV-A, paragraph beginning ‘Tight lower and upper bounds’: the paper reports that for channel width 300, the estimated noiseless capacity of the 2-D (1,∞)-RLL constraint is about 0.5884.",
+    "metric": "Parent-to-child generalized-belief-propagation estimate of C(300,300)=log2 Z(300,300)/300², in bits per symbol, for the 2-D (1,∞)-RLL constraint.",
+    "paper_value": 0.5884,
+    "values": [
+      {
+        "name": "rll_2d_1inf_capacity_m300",
+        "paper": 0.5884,
+        "tol_abs": 5e-05
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-05,
+      "basis": "Fixed before any run. The paper prints this estimate to four decimal places, so half a unit in the last printed decimal is the rounding allowance."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 60 CPU minutes for the single 300×300 noiseless capacity estimate; this is one of the finite-width computations reported in the paper, not the paper's full study.",
+    "data_size": "No external data; the binary 300×300 grid, (1,∞)-RLL constraint, and 2×2 sliding-window basic regions are specified in the article.",
+    "data_licence": "No external dataset; all inputs are defined in the published article."
+  },
+  "why": "The article reports a non-closed-form numerical output from a deterministic GBP computation for a fixed 2-D run-length constraint, and describes the region graph and capacity calculation sufficiently for a bounded CPU reimplementation.",
+  "registered": "2026-12-04T03:51:24Z"
+}

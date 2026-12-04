@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "Fitting heavy tailed distributions: the poweRlaw package",
+    "authors": ["Colin S. Gillespie"],
+    "year": 2014,
+    "venue": "arXiv:1407.3492v1",
+    "doi": "10.48550/arXiv.1407.3492",
+    "url": "https://arxiv.org/abs/1407.3492v1"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/poweRlaw/poweRlaw_0.20.5.tar.gz",
+    "commit": "CRAN archive version 0.20.5, dated 2014-05-29; no VCS commit is recorded in the archive",
+    "archive": "poweRlaw_0.20.5.tar.gz, 1.7 MB, SHA-256 4e9018b69b0cc012d29fe952959e39e08c2c99c7f4dde245e762131c809d440f; includes data/moby.RData and R/estimate_xmin.R"
+  },
+  "field": "statistics (heavy-tailed distribution fitting)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the registered estimate_xmin call fits the discrete power law and minimizes the KS statistic over observed cutoffs; this claim does not use either bootstrap procedure in the paper",
+    "location": "Section 3.1, ‘Fitting a discrete power law’: the Moby Dick example calls estimate_xmin(pl_m), reports xmin=7 and KS=0.008253, and states that the minimum is achieved at xmin=7.",
+    "metric": "Minimum Kolmogorov-Smirnov distance between the empirical Moby Dick word-frequency CDF and the fitted discrete power-law CDF, computed by the package over its default observed-value xmin search; the reported minimizing cutoff is xmin=7.",
+    "paper_value": "0.008253 at xmin=7",
+    "values": [
+      {
+        "name": "Moby Dick discrete power-law minimum KS distance",
+        "paper": 0.008253,
+        "tol_abs": 0.0000005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0000005,
+      "basis": "Fixed before any run. The paper prints the KS value to six decimal places, so half a unit in the last printed decimal is the rounding allowance. The minimizing cutoff is separately fixed by the paper as xmin=7."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for one fit over the package's observed-value cutoff candidates; no bootstrap is required.",
+    "data_size": "The archived package is 1.7 MB and includes the 18,855-word-frequency Moby Dick dataset as data/moby.RData.",
+    "data_licence": "The package declares GPL-2 or GPL-3; the source novel Moby Dick is public domain."
+  },
+  "why": "The paper gives a fixed Moby Dick example and reports the KS minimum and cutoff produced by its public R package, whose pinned CRAN archive includes both the fitting function and dataset.",
+  "registered": "2026-12-04T03:29:00Z"
+}

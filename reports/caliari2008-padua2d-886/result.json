@@ -62,6 +62,17 @@
       "why": "agrees with the record",
       "log": "reports/caliari2008-padua2d-886/evidence/replay-2026-11-27T033640Z.log",
       "seconds": 57
+    },
+    {
+      "utc": "2026-12-04T04:18:00Z",
+      "kind": "clean",
+      "values": {
+        "normalized true error, F1, degree 60, square": 2.468e-11
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/caliari2008-padua2d-886/evidence/replay-2026-12-04T041800Z.log",
+      "seconds": 68
     }
   ]
 }

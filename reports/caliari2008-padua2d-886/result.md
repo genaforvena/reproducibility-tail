@@ -30,7 +30,7 @@ Two passes: a clean rebuild in its own directory, then a run in its own working 
 - The driver's source contains a constant `Expected error 0.2468D-10`. It is not the oracle. The registered claim is
   the paper's Table I value, and the shipped Results/ files are not used (their coordinates do not match the target grid).
 - The registered tolerance was fixed before the run and not changed.
-- Replay (G5) has not run yet; the recipe prints the `VALUE` line for it.
+- Clean replay (G5) on 2026-12-04 returned `2.468e-11`, agreeing with the recorded value. Log: `evidence/replay-2026-12-04T041800Z.log`; exact replay command: `python3 tools/replay.py --repo . --id caliari2008-padua2d-886`.
 - Toolchain: gfortran 16.2.0 (conda-forge) in the sandbox scratch. The sandbox fetch step verified the archive sha256.
 
 ## Recipe

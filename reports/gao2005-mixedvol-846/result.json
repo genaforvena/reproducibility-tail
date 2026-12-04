@@ -99,6 +99,17 @@
       "why": "agrees with the record",
       "log": "reports/gao2005-mixedvol-846/evidence/replay-2026-11-27T024803Z.log",
       "seconds": 12
+    },
+    {
+      "utc": "2026-12-04T05:40:54Z",
+      "kind": "clean",
+      "values": {
+        "mixed volume of the manual's 3-polynomial system (manual: 119)": 119.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gao2005-mixedvol-846/evidence/replay-2026-12-04T054054Z.log",
+      "seconds": 13
     }
   ]
 }

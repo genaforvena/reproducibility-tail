@@ -88,6 +88,17 @@
       "why": "agrees with the record",
       "log": "reports/gil2017-incgamneg-969/evidence/replay-2026-11-27T032325Z.log",
       "seconds": 59
+    },
+    {
+      "utc": "2026-12-04T07:40:15Z",
+      "kind": "clean",
+      "values": {
+        "gamma*(-0.03,-0.03)": 0.9811765130825
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gil2017-incgamneg-969/evidence/replay-2026-12-04T074015Z.log",
+      "seconds": 72
     }
   ]
 }

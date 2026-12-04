@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "magdon2015-sparse-pca-pitprops-batch",
+    "title": "Optimal Sparse Linear Auto-Encoders and Sparse PCA",
+    "year": 2015,
+    "doi": "10.48550/arXiv.1502.06626"
+  },
+  "field": "statistics (sparse PCA and dimensionality reduction)",
+  "field_class": "statistics",
+  "stack": "MATLAB/Octave (authors' implementation named in the paper but absent from the source archive)",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Section 3.3, example sparse encoders for PitProps with k=2 and r=5, Batch method: row 2, first encoder component is -0.8.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "batch_h_row2_component1",
+        "paper": -0.8,
+        "tol_abs": 0.05,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "No claim value was produced. The arXiv v1 source archive contains the manuscript and figures but no executable Matlab implementation. Section 3 identifies Batch's deterministic column-selection theorem but does not provide its selection procedure, and the paper delegates its details to a cited work. The registered TPower publications page currently exposes no PitProps data link. Both the exact selection procedure and the 13 by 13 benchmark matrix are needed to reproduce the registered coefficient.",
+  "queue_commit": "27e61b3071454a813a572514d27223fd6b9e15e7",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The published arXiv source archive contains manuscript TeX, figures and bibliography only; it has no runnable Matlab implementation or driver. The authors state that they implemented the algorithms in Matlab but provide no code link in the paper or source archive.",
+    "log": "reports/magdon2015-sparse-pca-pitprops-batch/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "The deterministic column-selection procedure actually used for the Batch implementation and the exact PitProps 13 by 13 correlation matrix. The paper states the matrix dimensions and refers to a TPower publications page, but the fetched page has no data/code link; the arXiv source gives only the deterministic theorem guarantee and delegates its procedure to a cited work. Bounded action: resume from the registered paper/data sources if the authors' implementation or the benchmark matrix is made available. Disposition: remain blocked with ours=null until those inputs can be verified; do not substitute another selection rule or matrix.",
+    "trigger": "authors' Batch implementation or exact PitProps correlation matrix becomes available from the registered public sources"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/magdon2015-sparse-pca-pitprops-batch/claimed",
+    "reports/magdon2015-sparse-pca-pitprops-batch/evidence/original-attempt.log",
+    "reports/magdon2015-sparse-pca-pitprops-batch/evidence/method-inspection.txt",
+    "reports/magdon2015-sparse-pca-pitprops-batch/evidence/data-source-inspection.txt"
+  ],
+  "replayed": []
+}

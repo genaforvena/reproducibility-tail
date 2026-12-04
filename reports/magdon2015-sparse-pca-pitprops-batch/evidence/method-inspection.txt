@@ -1,0 +1,9 @@
+Source: arXiv v1 source archive https://export.arxiv.org/src/1502.06626v1, SHA-256 ffe43b047b8164f9cb2b973017cfd467ba39201f82e45077269b01ca5bc30e4e.
+
+expts-ICML.tex, Section 3 (Algorithms), lines 108-109: the experiment describes Batch as using the deterministic technique in part (i) of Theorem Cmain to find r columns of X.
+expts-ICML.tex, Section 3 (Environment, implementations, datasets), lines 127-134: the authors say their algorithms were implemented in Matlab; PitProps is a 13 by 13 correlation matrix from 180 observations/13 variables, with all datasets available in the cited TPower publication.
+expts-ICML.tex, Section 3.3, lines 157-181: k=2, r=5 Batch encoder table prints the second row, first component as -0.8.
+result.tex, Theorem Cmain, lines 227-243: part (i) states that a deterministic algorithm constructs a sampling matrix and gives its approximation bound and runtime, but not its selection procedure. It references Theorem 2 in Malik et al. The following discussion says the details are in the cited work.
+result.tex, blackbox encoder algorithm, lines 108-139: once the selected columns C are known, the paper specifies QR, a truncated SVD and H=Omega U_R. This does not resolve which columns the Batch implementation selects.
+
+Interpretation: reproducing the registered coefficient requires the original deterministic column-selection rule and the actual PitProps correlation matrix. Neither is included in the paper's arXiv source archive.

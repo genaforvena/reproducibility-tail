@@ -1,0 +1,63 @@
+Source page: https://sites.google.com/site/xtyuan1980/publications
+Fetched 2026-12-04 with curl -L --fail --silent --show-error.
+Anchor inventory from fetched page:
+- Home: /site/xtyuan1980/home
+- Biography: /site/xtyuan1980/home
+- Publications: /site/xtyuan1980/publications
+- Research: /site/xtyuan1980/research
+- Home: /site/xtyuan1980/home
+- arxiv: https://arxiv.org/abs/2610.19652
+- arxiv: https://arxiv.org/abs/2611.06438
+- PDF: https://openreview.net/pdf?id=CwFstPZgCZ
+- PDF: https://openreview.net/forum?id=Snfqe4lU3G&referrer=%5BAuthor%20Console%5D%28%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions%29
+- PDF: https://ieeexplore.ieee.org/abstract/document/11744422
+- PDF: https://www.sciencedirect.com/science/article/pii/S0952197625034335
+- PDF: https://openreview.net/pdf?id=B0hE61qHMp
+- PDF: https://ieeexplore.ieee.org/document/10587006
+- PDF: https://openreview.net/pdf?id=GEQZ52oqxa
+- PDF: https://openreview.net/pdf?id=1_jtWjhSSkr
+- PDF: https://www.jmlr.org/papers/volume24/21-1219/21-1219.pdf
+- arxiv: https://arxiv.org/pdf/2206.05187.pdf
+- PDF: https://openreview.net/pdf?id=_33ynl9VgCX
+- arxiv: https://arxiv.org/pdf/2210.05279.pdf
+- PDF: https://openreview.net/pdf?id=2ZNPedOfwB
+- arxiv: https://arxiv.org/pdf/2206.03834.pdf
+- arxiv: https://arxiv.org/pdf/2203.09413.pdf
+- PDF: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9764881
+- PDF: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9448388
+- PDF: https://www.sciencedirect.com/science/article/pii/S0031320322000413
+- Geoscience and Remote Sensing (TGRS), 60: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9610076
+- PDF: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9610076
+- arxiv: https://arxiv.org/pdf/2106.14749.pdf
+- PDF: https://openreview.net/pdf?id=P84bifNCpFQ
+- PDF: https://openreview.net/pdf?id=43mzkbz_QKG
+- PDF: https://proceedings.mlr.press/v161/zhou21a/zhou21a.pdf
+- PDF: https://openaccess.thecvf.com/content/CVPR2021/papers/Zhang_DeepACG_Co-Saliency_Detection_via_Semantic-Aware_Contrast_Gromov-Wasserstein_Distance_CVPR_2021_paper.pdf
+- PDF: http://proceedings.mlr.press/v130/yuan21a/yuan21a.pdf
+- arxiv: https://arxiv.org/pdf/1811.08109.pdf
+- PDF: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8792163
+- PDF: https://pdf.sciencedirectassets.com/271881/1-s2.0-S0169809520X00159/1-s2.0-S0169809520312746/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEDMaCXVzLWVhc3QtMSJGMEQCIHZqL1pySpDOfkRUNTeJUQBJXHnLnb8TDYXAkAAl3kTKAiARcXAZHp6eVFlDYG7gF2F%2BPNiLCv0YlZDtAzvcXRGVMyrMBAhrEAUaDDA1OTAwMzU0Njg2NSIMQ8HfEqmMa7yYPSdeKqkEbNGXsW%2BCXCQZyhXYWhjTbNWEQAX9h%2BIMLtqzsfsA%2Fe9dsvDE2xLkFBvIeCHeAEa%2Brb8mOGoaQEHjW1DPrPh3mALymm%2B8F6sZkPtJiTJnlX%2BszhkPNyS8ZNxfTzkeezHnRAkboHJUerD9B508wHzV%2BRjP%2FUPi1ljGTmMK%2F%2BdnkoxTkIzN2hdMne7qc40k%2BpH2%2BNxBgC%2B%2BFr39I9ZcSRuddQay83KRbHgEzu%2BHAZZmWFKRjkfvJVmrQ6Dp8ZYIOMFkC5KfmdevfFEWGsfv64vjJR0ImkhdyDerC9KkWXNh%2B2cT9jl3z%2B0YCtt7JLR6pdnXyaACGlTjY%2Fxx3C7rC%2BHgPBmKgxmr6K%2FBXxYP%2FA3cbbc1ymApL40NwKu1qlfx3%2FlKOuMJ1uvRYqP6nKMuTJmQ7ATlabSLqETqFwpbKMtrsKhlLtb4peqaXHFOocFCH9eh16klR019GU62iJcv0EFTIEbLtR2H1A74efa4QW%2F%2BptMoxxjoAzK3IM5B%2FKTBY56GQ3Mn9OcUeHUqd7%2FILfgRGknZwH4Sg%2Fhomn85F7kM1iie%2BQshjr%2BtX1AmxwO8PV1z5pR1cVaqjaPvakLHd3t05xG5BtLyGmLJbPIKVmRN5GgfzVg2M2a5cZoC5CXnh53X7O%2F1NRUhNscOrekRVoK1GVz2bJDfDRTpY%2FJ8mSv7bWPpugPd0ldW40KNw8JcwW%2FdPV00umJKokbgstqWhlXRdqnnD79Gffv5fjCwtoSdBjqqAU6qn3a%2FGPw41TUo722aL8Fj3dxvjEdp%2BQARg00Rmp4UdifzCw0EY32yEgaKK10mOGxxtNfm4uu%2BQQYelBwL9J0YjKEkhKrGhS4F6zcSufcqG3%2BGMcXoNeYVyQo4ohG5LADRabx4yZX79COvvvPFuQ4UcM6nttMxJab%2FUSIlpX1QAIT3osScRM%2BZNPm182NdD%2B7zAnV7xIuonB2E1fmKys1sZtTNDopbXUND&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20221220T024348Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY2HCFXCDI%2F20221220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=f20c0eba12e3653029b4944688bb1480d8cc14dce85093f8f5c98c54ba170293&hash=c7012b800f4d7c499e1b79055cc072c783b91dae04d33947bd2f0cb3ad11361c&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0169809520312746&tid=spdf-f740f92b-ab51-45cf-a4aa-98fefa353342&sid=d4ed1e6d71e2c34fad099c33a40085c8ecbcgxrqa&type=client&ua=4d530454535c57575006&rr=77c508554cf42536
+- PDF: https://www.jmlr.org/papers/volume21/19-764/19-764.pdf
+- PDF: https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123640664.pdf
+- PDF: https://www.jmlr.org/papers/volume21/18-487/18-487.pdf
+- PDF: https://proceedings.icml.cc/static/paper_files/icml/2020/150-Paper.pdf
+- PDF: http://proceedings.mlr.press/v125/yuan20a/yuan20a.pdf
+- arXiv: https://arxiv.org/abs/2001.07212
+- Guodong Guo: https://dblp.org/pid/92/4520.html
+- PDF: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8999514
+- arXiv: https://arxiv.org/abs/1703.07910
+- PDF: http://proceedings.mlr.press/v70/liu17e/liu17e.pdf
+- arXiv: https://arxiv.org/abs/1703.00119
+- arXiv: https://arxiv.org/abs/1607.05423
+- arXiv: http://arxiv.org/abs/1311.5750
+- arXiv: http://arxiv.org/abs/1209.6419
+- arXiv: http://arxiv.org/abs/1311.5479
+- PDF: http://www.plosone.org/article/fetchObject.action?uri=info%3Adoi%2F10.1371%2Fjournal.pone.0069842&representation=PDF
+- arXiv: http://arxiv.org/abs/1112.2679
+- Hui Yan: http://dblp.uni-trier.de/db/indices/a-tree/y/Yan:Hui.html
+- Shuicheng Yan: http://dblp.uni-trier.de/db/indices/a-tree/y/Yan:Shuicheng.html
+- Jingyu Yang: http://dblp.uni-trier.de/db/indices/a-tree/y/Yang:Jing=Yu.html
+- Pattern Recognition, 44: http://dblp.uni-trier.de/db/journals/pr/pr44.html#YanYYY11
+- arXiv]: http://arxiv.org/abs/1009.3802
+
+None of the page links identifies TPower, the 2013 truncated power method publication, a PitProps matrix, or a dataset download. This establishes that the preregistered link does not currently expose the claimed benchmark asset; it does not establish that the data is unavailable from every possible source.

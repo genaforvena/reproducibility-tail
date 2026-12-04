@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-205 papers attempted.
+206 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 5 |
 | X | not reproduced, cause diagnosed | 7 |
-| - | blocked or not yet run | 43 |
+| - | blocked or not yet run | 44 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 17
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 11, Python 2, R 9, not-stated 8, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 44
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 18
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 9, not-stated 8, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 45
 
 Data as of 2026-12-04T04:35:51Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T04:35:51Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-205 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+206 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1128 candidates considered from 4 of 4 frames: 204 attempted (18%), 210 unreachable, 714 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 16 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 17 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -542,6 +542,7 @@ Authors' original artifact, among all attempted papers: failed 127 (did not run)
 | [macleod1998-fermi-dirac-779](reports/macleod1998-fermi-dirac-779/result.md) | numerics · 1998 · Fortran | COMP. VALUE printed by the authors' DP driver fdtestdp.f for the 8th registered argument of FDM0P5, FDP0P5, FDP1P5, FDP2P5 (x = -4 and x = 3), against the EXACT VALUE table in the driver (FDP2P5(-4)) [shipped reference output] | 0.0182861 ± 1.82861e-07 | 0.0182861 | 1.58672e-09 | 1% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [macleod1998-fermi-dirac-779](reports/macleod1998-fermi-dirac-779/result.md) | numerics · 1998 · Fortran | COMP. VALUE printed by the authors' DP driver fdtestdp.f for the 8th registered argument of FDM0P5, FDP0P5, FDP1P5, FDP2P5 (x = -4 and x = 3), against the EXACT VALUE table in the driver (FDP2P5(3)) [shipped reference output] | 11.1129 ± 0.000111129 | 11.1129 | 4.77288e-07 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [madsen2006-boltztrap-adxu](reports/madsen2006-boltztrap-adxu/result.md) | physics · 2006 · Fortran | Authors' shipped CoSb3.trace first numeric row: Seebeck coefficient S at Ef=0.4048 Ry and T=50 K, 0.28991166E-05 V/K. The reference file is shipped in the registered CPC archive; tolerance 1e-10 V/K was fixed before the run. (CoSb3_S_Ef04048_T50_VK) [shipped reference output] | 2.89912e-06 ± 1e-10 | 2.89912e-06 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-02 ok |
+| [magdon2015-sparse-pca-pitprops-batch](reports/magdon2015-sparse-pca-pitprops-batch/result.md) | statistics · 2015 · MATLAB/Octave | Section 3.3, example sparse encoders for PitProps with k=2 and r=5, Batch method: row 2, first encoder component is -0.8. (batch_h_row2_component1) | -0.8 ± 0.05 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [manzhos2003-glass-onion-adry](reports/manzhos2003-glass-onion-adry/result.md) | physics · 2003 · other | Printed p. 84, Fig. 3 and accompanying text: ellipticity parameter ep for the experimental photoelectron image in Fig. 2. (ellipticity parameter ep) | 1.05 ± 0.01 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [marquezino2008-qwalk-aeax](reports/marquezino2008-qwalk-aeax/result.md) | physics · 2008 · C/C++ | Figure 11(a), p. 17: probability at x=28 after 20,000 steps for the paper's Hadamard walk on a 100-site cycle. The figure gives approximately 0.086; the registered absolute tolerance is 0.005. (QWalk 100-site cycle probability at x=28, T=20000) | 0.086 ± 0.005 | 0.0867109 | 0.00071086 | 14% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [martello2007-binpack3d-864](reports/martello2007-binpack3d-864/result.md) | numerics · 2007 · C/C++ | In line 3 of the shipped C/Dp/Drivers/res1 member of Netlib 864.zip, ' 1 : lb 18 z 18 node         0 iter         2 time   0.02'. driver.c line 436 prints z=ub after binpack3d is called on test v=1; maketest ran after srand(v+n)=36 from data1 (n=35, bdim=40, type=4, nodelimit=iterlimit=timelimit=packingtype=0), and the same row prints lb=18, certifying the bin count as optimal. The registered quantity is the computed z, not the machine-dependent time column. Absolute tolerance 0, fixed by the scout at 2026-11-30T14:46:48Z before any run. (TEST 1 z (shipped C/Dp/Drivers/res1)) [shipped reference output] | 18 ± 0 | 18 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |

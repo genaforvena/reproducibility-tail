@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Sparse Quadratic Discriminant Analysis and Community Bayes",
+    "authors": [
+      "Ya Le",
+      "Trevor Hastie"
+    ],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1407.4543v2"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/JGL/JGL_2.3.2.tar.gz",
+    "archive": "JGL 2.3.2 CRAN archive; SHA-256 c2b7f32f19f4c2bdf4e3782ed2b727fc5ddc45681fd35605531376b581c85b7f; archive URL returned HTTP 200 on 2026-12-04. JGL supplies the group graphical-lasso optimizer used by the paper; the SQDA classifier and five-fold selection/evaluation wrapper must be reimplemented from the paper.",
+    "data": "USPS digit data (`zip.train`, `zip.test`) from ElemStatLearn 2015.6.26.2, CRAN archive https://cran.r-project.org/src/contrib/Archive/ElemStatLearn/ElemStatLearn_2015.6.26.2.tar.gz; SHA-256 a0f94a72f6188a0a5c855e3362b6b849bf7fd14efc2d824a8d2581f8bb1bd7fa. The archive returned HTTP 200; package license GPL (>= 2)."
+  },
+  "field": "statistics (machine learning, classification)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper uses five-fold cross-validation but reports no fold seed. Scout fixes R seed 1 before any run; this is a pre-registered random stream, not a seed claimed by the authors.",
+    "location": "Section 2, Table 1, row “Test error”, column “SQDA”; USPS handwritten 3-versus-8 classification after replacing each non-overlapping 2×2 pixel block with its average, using the paper’s fixed 1,200 training and 332 test examples.",
+    "metric": "Fraction of the 332 held-out USPS 3 and 8 images misclassified by SQDA, with its tuning parameter selected by five-fold cross-validation on the training set.",
+    "paper_value": 0.042,
+    "values": [
+      {
+        "name": "SQDA USPS test error",
+        "paper": 0.042,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "The paper prints the error to three decimal places; half a unit in the last printed place is 0.0005. With 332 held-out cases, this accepts only an error count that rounds to the printed value. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 15,
+    "basis": "Five-fold tuning of a sparse two-class precision estimator on 1,200 observations with 64 averaged pixel features, then one evaluation on 332 held-out observations; comfortably below one CPU hour.",
+    "data_size": "12.2 MB compressed ElemStatLearn package archive; the USPS train/test arrays are a small subset.",
+    "data_licence": "ElemStatLearn package GPL (>= 2); JGL package MIT."
+  },
+  "why": "Table 1 reports a numerical held-out classification error for the paper’s SQDA method; the USPS split is public, and the paper defines the classifier and cross-validation procedure needed to compute it.",
+  "registered": "2026-12-04T12:08:47Z"
+}

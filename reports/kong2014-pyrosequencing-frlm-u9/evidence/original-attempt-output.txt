@@ -1,0 +1,30 @@
+######## Input parameters ###########################################
+#	seed: use time
+#	tflowcycle: 10
+#	repeat: 2000000
+
+#	nucleotide composition probabilities	cumulative
+#	0	0.333333	0.333333
+#	b	0.090909	0.424242
+#	c	0.432900	0.857143
+#	d	0.142857	1.000000
+
+#	nucleotide incorporation probabilities	cumulative
+#	a	0	1.000000	1.000000
+
+#	b	0	1.000000	1.000000
+
+#	c	0	1.000000	1.000000
+
+#	d	0	1.000000	1.000000
+
+#####################################################################
+######## Theoretical results of sequence length distribution ########
+	Avg	29.111922	Var	22.295857
+######## Simulation results of sequence length distribution #########
+	Avg	29.117227	Var	22.289460
+#####################################################################
+
+
+#####################################################################
+############### Theoretical results of r distribution ###############

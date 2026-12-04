@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "kong2014-pyrosequencing-frlm-u9",
+    "title": "Distributions of positive signals in pyrosequencing",
+    "year": 2014,
+    "doi": null
+  },
+  "field": "computational biology (pyrosequencing probability model)",
+  "stack": "C authors' simulator; Python 3.12.3 exact-rational reimplementation",
+  "claim": {
+    "text": "Section 2.3 displayed expansion of G(1,y): FRLM normalization coefficient u(9) for pa=1/3, pb=1/11, pc=100/231, pd=1/7",
+    "values": [
+      {
+        "name": "FRLM normalization coefficient u(9)",
+        "paper": 1.486617232,
+        "tol_abs": 5e-10,
+        "ours": 1.48661723153
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched and ran the authors' published C FFCM simulator as documented in the sandbox; it does not calculate the registered FRLM GF coefficient. Reimplemented the coefficient from paper Eqs. (5), (8), and (9) with exact rational arithmetic.",
+  "queue_commit": "92eadef6d1bca5c2685010625193dbdfa81b7963",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The published C artifact successfully simulates FFCM fixed-flow-cycle distributions, but has no implementation of the FRLM generating-function normalization coefficient u(9) registered here.",
+    "log": "reports/kong2014-pyrosequencing-frlm-u9/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "pass"
+  },
+  "recipe": "reports/kong2014-pyrosequencing-frlm-u9/recipe.sh",
+  "evidence": [
+    "reports/kong2014-pyrosequencing-frlm-u9/evidence/original-attempt.log",
+    "reports/kong2014-pyrosequencing-frlm-u9/evidence/original-attempt-output.txt",
+    "reports/kong2014-pyrosequencing-frlm-u9/evidence/recipe-run.log",
+    "reports/kong2014-pyrosequencing-frlm-u9/impl/coefficient.py",
+    "reports/kong2014-pyrosequencing-frlm-u9/note-to-scout.md",
+    "reports/kong2014-pyrosequencing-frlm-u9/result.md"
+  ],
+  "replayed": [],
+  "stack_class": "C/C++",
+  "field_class": "biology"
+}

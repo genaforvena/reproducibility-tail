@@ -1,0 +1,13 @@
+Kong et al., “Distributions of positive signals in pyrosequencing,” arXiv:1411.2549v1, §4 says simulation code is at http://graphics.med.yale.edu/sbs/.
+
+Fetch command (network enabled only inside sandbox):
+tools/sandbox.sh --fetch kong2014-pyrosequencing-frlm-u9 -- bash -c 'set -e; for f in readme_positive_signals.txt sbs_ffcm_r.c sbs_ffcm_simul.c; do curl -fL --max-time 25 -o "/work/$f" "http://graphics.med.yale.edu/sbs/$f"; done; sha256sum /work/readme_positive_signals.txt /work/sbs_ffcm_r.c /work/sbs_ffcm_simul.c'
+Fetch result: HTTP 200; Apache directory index exposes both C programs and the README. SHA256: readme_positive_signals.txt bd7c3ea36f0d62d4ff94074613bff18905571ab0c9fcb3b28720e109c960bbce; sbs_ffcm_r.c 712158689c6dfc1270f2793146a2b790c6d5ffd761155c0bb0b1d37cd23601d1; sbs_ffcm_simul.c 0c680e2161d8f2181a2187154aa695b1f34c558c40a5e954983116de8ce3596a.
+
+README build/run commands:
+gcc -o sbs_ffcm_r -W -Wall -O3 sbs_ffcm_r.c -lm
+./sbs_ffcm_r -f 10 -r 2000000 -a 0.333333333 -b 0.090909091 -c 0.432900433 -d 0.142857143 -A 1 -B 1 -C 1 -D 1
+
+Executed through tools/sandbox.sh with GCC 11.4.0, using the fetched source and documented arguments. Exit status 0. Compiler emitted warnings (including possible out-of-bounds and overlapping sprintf buffer). Program wrote its FFCM simulation output to the malformed filename `_1.00`; its header recorded seed “use time” and reported FFCM simulated r mean 19.574725, variance 2.845420 for f=10, 2,000,000 repetitions. This successful artifact run is not capable of producing the registered FRLM quantity u(9): it simulates fixed-flow-cycle model distributions. Thus original_attempt is `not-possible` for this claim, not a failed build or a claim result.
+
+Paper path for the claimed quantity: §2.1 Eq. (5) defines mu_i; §2.2 Eqs. (8)–(9) define G(x,y); §2.3 sets x=1 and defines u(r)=[y^r]G(1,y). The paper’s own displayed expansion at §2.3 gives u(9)=1.486617232.

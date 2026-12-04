@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-224 papers attempted.
+225 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 47 |
 | B | authors' code with build fixes | 103 |
-| C | reimplemented, with an independent cross-check | 5 |
+| C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 8 |
 | X | not reproduced, cause diagnosed | 8 |
 | - | blocked or not yet run | 53 |
 
-By field: astronomy 1, biology 3, ecology 1, numerics 155, other 5, physics 28, statistics 31
-By stack: C/C++ 28, Fortran 144, Java 1, MATLAB/Octave 16, Python 2, R 18, not-stated 11, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 62, 2020 1
+By field: astronomy 1, biology 4, ecology 1, numerics 155, other 5, physics 28, statistics 31
+By stack: C/C++ 29, Fortran 144, Java 1, MATLAB/Octave 16, Python 2, R 18, not-stated 11, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 63, 2020 1
 
 Data as of 2026-12-04T22:31:37Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T22:31:37Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-224 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+225 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1204 candidates considered from 4 of 4 frames: 221 attempted (18%), 210 unreachable, 773 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 133 (did not run), not-possible 22 (no code exists to run), partial 16 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 133 (did not run), not-possible 23 (no code exists to run), partial 16 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
 
 ## Results
 
@@ -512,6 +512,7 @@ Authors' original artifact, among all attempted papers: failed 133 (did not run)
 | [knop1973-dipole-441](reports/knop1973-dipole-441/result.md) | numerics · 1973 · Fortran | TEST01-style driver test 2 (A = B = 0.353553), Sample mean of 1000 DIPOLE deviates generated with seed 123456789 set in driver.f, is 0.110592 in the shipped res file. Registered by scout from the artifact's own reference output. Tolerance 5e-5 absolute, fixed before any run. (DIPOLE_MEAN_A0353553_N1000) [shipped reference output] | 0.110592 ± 5e-05 | 0.110592 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [kodama2008-cylindrical-functions-877](reports/kodama2008-cylindrical-functions-877/result.md) | numerics · 2008 · Fortran | Shipped reference output: maximum Wronskian error for equation (1) in Test 1 of the bundled double-precision test program, 2.36E-13. (TEST1_EQ1_WRONSKIAN_ERR_MAX) [shipped reference output] | 2.36e-13 ± 5e-14 | 2.05e-13 | -3.1e-14 | 62% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-01 ok |
 | [kong2013-sbs-ffcm-mean-f100](reports/kong2013-sbs-ffcm-mean-f100/result.md) | biology · 2013 · C/C++ | Figure 2, complete nucleotide incorporation, fixed flow cycle f=100: the mean sequence length, using Figure 1 base-composition probabilities. (mean_read_length_f100) | 296.645 ± 5e-05 | 296.645 | 7e-06 | 14% | original | ✓ · ✓ · | A | reproduced | never clean |
+| [kong2014-pyrosequencing-frlm-u9](reports/kong2014-pyrosequencing-frlm-u9/result.md) | biology · 2014 · C/C++ | Section 2.3 displayed expansion of G(1,y): FRLM normalization coefficient u(9) for pa=1/3, pb=1/11, pc=100/231, pd=1/7 (FRLM normalization coefficient u(9)) | 1.48662 ± 5e-10 | 1.48662 | -4.7e-10 | 94% ⚠ | reimplemented | ✓ ✓ ✓ · | C | reproduced | never clean |
 | [kraft1994-tomp-733](reports/kraft1994-tomp-733/result.md) | numerics · 1994 · Fortran | Final cost of the constrained brachistochrone test driver, iteration 27, 1.7952392, tol_abs 1e-5 (shipped TOMP.OUT block, 733.f lines 77-109) (value) | 1.79524 ± 1e-05 | 1.79524 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [Kravanja et al. ZEBEC](reports/kravanja1998-zebec-adio/result.md) | numerics · 1998 · Fortran | Section 5, Test Run Output 1, p. 233: reproduce the imaginary component of the final approximate zero for J_{-1.4}(z). (test run 1 imaginary zero) | 1.11878 ± 1e-10 | 1.11878 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [krogh2014-fortran-message-processor-936](reports/krogh2014-fortran-message-processor-936/result.md) | numerics · 2014 · Fortran | The message processor formats the third real argument, fixed input 17.123456789_rk, as 17.123457 in the shipped tmessy.out reference. (formatted r3) [shipped reference output] | 17.1235 ± 1e-06 | 17.1235 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |

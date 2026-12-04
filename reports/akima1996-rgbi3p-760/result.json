@@ -71,6 +71,17 @@
       "why": "agrees with the record",
       "log": "reports/akima1996-rgbi3p-760/evidence/replay-2026-11-27T101656Z.log",
       "seconds": 71
+    },
+    {
+      "utc": "2026-12-04T10:27:05Z",
+      "kind": "clean",
+      "values": {
+        "ZI(3.5, 5.0) (RGBI3P)": 1.7
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/akima1996-rgbi3p-760/evidence/replay-2026-12-04T102705Z.log",
+      "seconds": 63
     }
   ],
   "evidence": [

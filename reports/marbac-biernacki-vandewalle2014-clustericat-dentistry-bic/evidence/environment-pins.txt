@@ -1,0 +1,9 @@
+micromamba=2.10.0
+micromamba archive sha256=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+r-base=4.3.3=h05019bb_23
+r-rcpp=1.0.10=r43ha503ecb_1
+cxx-compiler=2.0.0=hdab9b82_1
+gcc=15.3.0=hc6a0c74_7
+gxx=15.3.0=hc6a0c74_7
+gcc_impl_linux-64=15.3.0=h6ad849d_7
+gxx_impl_linux-64=15.3.0=h90d9265_7

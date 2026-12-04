@@ -1,0 +1,75 @@
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (3.1 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.5 sec)
+
+Transaction
+
+  Prefix: /work/r-env
+
+  Updating specs:
+
+   - cxx-compiler
+
+
+  Package                     Version  Build         Channel           Size
+─────────────────────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────────────────────
+
+  + conda-gcc-specs            15.3.0  h8846f6e_7    conda-forge       33kB
+  + cxx-compiler                2.0.0  hdab9b82_1    conda-forge        7kB
+  + gcc                        15.3.0  hc6a0c74_7    conda-forge       30kB
+  + gxx                        15.3.0  hc6a0c74_7    conda-forge       29kB
+
+  Downgrade:
+─────────────────────────────────────────────────────────────────────────────
+
+  - gcc_impl_linux-64          16.2.0  h9891192_7    conda-forge     Cached
+  + gcc_impl_linux-64          15.3.0  h6ad849d_7    conda-forge       84MB
+  - gfortran_impl_linux-64     16.2.0  hf930d89_7    conda-forge     Cached
+  + gfortran_impl_linux-64     15.3.0  h27ced10_7    conda-forge       21MB
+  - gxx_impl_linux-64          16.2.0  h0d273dc_7    conda-forge     Cached
+  + gxx_impl_linux-64          15.3.0  h90d9265_7    conda-forge       17MB
+  - libgcc-devel_linux-64      16.2.0  he3ce08f_107  conda-forge     Cached
+  + libgcc-devel_linux-64      15.3.0  h2b852eb_107  conda-forge        3MB
+  - libsanitizer               16.2.0  h3048135_7    conda-forge     Cached
+  + libsanitizer               15.3.0  h54950a5_7    conda-forge        8MB
+  - libstdcxx-devel_linux-64   16.2.0  h86e191b_107  conda-forge     Cached
+  + libstdcxx-devel_linux-64   15.3.0  hb2c5482_107  conda-forge       21MB
+
+  Summary:
+
+  Install: 4 packages
+  Downgrade: 6 packages
+
+  Total download: 153MB
+
+─────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Unlinking libgcc-devel_linux-64-16.2.0-he3ce08f_107
+Unlinking libstdcxx-devel_linux-64-16.2.0-h86e191b_107
+Unlinking libsanitizer-16.2.0-h3048135_7
+Unlinking gcc_impl_linux-64-16.2.0-h9891192_7
+Unlinking gfortran_impl_linux-64-16.2.0-hf930d89_7
+Unlinking gxx_impl_linux-64-16.2.0-h0d273dc_7
+Linking libgcc-devel_linux-64-15.3.0-h2b852eb_107
+Linking libstdcxx-devel_linux-64-15.3.0-hb2c5482_107
+Linking libsanitizer-15.3.0-h54950a5_7
+Linking gcc_impl_linux-64-15.3.0-h6ad849d_7
+Linking conda-gcc-specs-15.3.0-h8846f6e_7
+Linking gfortran_impl_linux-64-15.3.0-h27ced10_7
+Linking gxx_impl_linux-64-15.3.0-h90d9265_7
+Linking gcc-15.3.0-hc6a0c74_7
+Linking gxx-15.3.0-hc6a0c74_7
+Linking cxx-compiler-2.0.0-hdab9b82_1
+
+Transaction finished
+

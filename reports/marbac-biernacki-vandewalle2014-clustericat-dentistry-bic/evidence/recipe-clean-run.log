@@ -1,0 +1,4 @@
+Exact command: SANDBOX_WALL_SECONDS=900 bash reports/marbac-biernacki-vandewalle2014-clustericat-dentistry-bic/recipe.sh
+The recipe ran from a deleted per-paper scratch directory. It verified the archive and micromamba checksums, created the R environment, built the unmodified Clustericat archive, and ran the Table 3 settings in the network-disabled sandbox.
+Observed output: VALUE ccm_dentistry_bic_at_g2 -7478.136
+This is the fourth recorded run. It differs from the first two outputs (-7472.845) and is outside the registered tolerance.

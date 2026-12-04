@@ -1,0 +1,23 @@
+Loading required package: Rcpp
+R_VERSION 4.3.3
+RCPP_VERSION 1.0.10
+The "ward" method has been renamed to "ward.D"; note new "ward.D2"
+**************************************************************************************
+Number of classes: 2       BIC value: -7479.403       log-Likelihood value: -7425.708  
+*************************************
+Proportions: 0.7670059 0.2329941 
+
+*************************************
+Blocks repartition of the variables for the class 1:
+                       Variables Rho
+Block 1  de1, de2, de3, de4, de5   0
+
+Blocks repartition of the variables for the class 2:
+                  Variables       Rho
+Block 1  de1, de2, de3, de5 0.1455244
+Block 2                 de4 0.0000000
+
+
+**************************************************************************************
+NULL
+VALUE ccm_dentistry_bic_at_g2 -7479.403

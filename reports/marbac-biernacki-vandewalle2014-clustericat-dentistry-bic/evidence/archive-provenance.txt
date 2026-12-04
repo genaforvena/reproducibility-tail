@@ -1,0 +1,4 @@
+Publisher package URL: https://download.r-forge.r-project.org/src/contrib/Clustericat_0.5.tar.gz
+Fetch command: tools/sandbox.sh --fetch marbac-biernacki-vandewalle2014-clustericat-dentistry-bic -- bash -lc 'curl -fL --connect-timeout 20 --max-time 120 https://download.r-forge.r-project.org/src/contrib/Clustericat_0.5.tar.gz -o Clustericat_0.5.tar.gz; sha256sum Clustericat_0.5.tar.gz'
+Archive SHA-256: 3a402c468cea735554aa87aa5e8196176fea1f7a0490b4c92daa080831e564a9 (matches the queue registration)
+Publisher archive metadata identifies Clustericat 0.5, R-Forge revision 9, packaged 2014-08-13.

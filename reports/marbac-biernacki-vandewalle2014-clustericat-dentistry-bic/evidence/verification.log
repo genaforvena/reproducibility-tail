@@ -1,0 +1,15 @@
+3a402c468cea735554aa87aa5e8196176fea1f7a0490b4c92daa080831e564a9  /work/Clustericat_0.5.tar.gz
+
+RNG source:
+    23	
+    24	using namespace Rcpp ;
+    25	using namespace Eigen ;
+    26	
+    27	RcppExport SEXP BMEclustering(SEXP mat, SEXP moda, SEXP nb_cluster, SEXP partition_initiale, SEXP nb_init,SEXP stop_criterion){
+    28		srand(time(0));
+    29	
+    30		MatrixXi data=convertMatrix<MatrixXi,NumericMatrix>(mat);
+    31		VectorXi modalite=convertvector<VectorXi,NumericVector>(moda);
+    32		datafile dataF(data,modalite);
+
+Key environment pins:

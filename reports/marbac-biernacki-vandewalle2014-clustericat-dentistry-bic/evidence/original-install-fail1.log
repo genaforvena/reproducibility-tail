@@ -1,0 +1,9 @@
+* installing *source* package ‘Clustericat’ ...
+** using staged installation
+** libs
+sh: 1: x86_64-conda-linux-gnu-c++: not found
+x86_64-conda-linux-gnu-c++ -std=gnu++17 -I"/work/r-env/lib/R/include" -DNDEBUG  -I'/work/r-env/lib/R/library/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1773736293962/work=/usr/local/src/conda/r-base-4.3.3 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix  -c BMEclustering.cpp -o BMEclustering.o
+/bin/sh: 1: x86_64-conda-linux-gnu-c++: not found
+make: *** [/work/r-env/lib/R/etc/Makeconf:200: BMEclustering.o] Error 127
+ERROR: compilation failed for package ‘Clustericat’
+* removing ‘/work/rlib/Clustericat’

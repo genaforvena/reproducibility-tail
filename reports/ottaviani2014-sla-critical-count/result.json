@@ -1,0 +1,55 @@
+{
+  "paper": {
+    "short": "ottaviani2014-sla-critical-count",
+    "title": "Exact Solutions in Structured Low-Rank Approximation",
+    "year": 2014,
+    "doi": "10.48550/arXiv.1311.2376"
+  },
+  "field": "numerics (structured low-rank approximation)",
+  "field_class": "numerics",
+  "stack": "No runnable author software is supplied; the paper reports algebraic computation.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 1, Example 2: count of real critical points of the weighted rank-one approximation objective for the displayed 3x3 U and Lambda matrices.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Real critical points in Example 2",
+        "paper": 19,
+        "tol_abs": 0,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The registered arXiv source archive contains the paper source and names no runnable author repository or software commit, so no original program exists to run. A reimplementation attempt constructed the rank-one objective from the displayed matrices. The five-variable exact Groebner route reached a zero-dimensional basis but exceeded the sandbox memory boundary during lex conversion. A reduced two-variable exact route ran without producing a root list before this wake's bounded solver window ended. No claim value was produced; the registered value 19 remains unknown as a rerun result.",
+  "queue_commit": "3f5f30a9e66986c17da284c4c8ed0f13fb9d4cb9",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered official arXiv v3 source archive is paper source, not a runnable author program; the queue entry states that no author software commit or runnable repository is supplied. No paper code was run.",
+    "log": null
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "A complete real-root isolation of the paper's rank-one critical system, including points outside the current nonzero-pivot chart, under the sandbox's 3 GiB memory cap. The current five-variable SymPy lex conversion reached about 3.1 GiB RSS without a root list; the reduced two-variable route did not finish within about 4m30s. Resolver: rerun on a later wake. Bounded action: use a solver suited to exact or certified real-root enumeration, run inside tools/sandbox.sh, and verify both 39 total complex critical points and 19 real points. Disposition: next rerun wake, or earlier if a suitable solver becomes available.",
+    "trigger": "a sandbox-compatible solver can enumerate and isolate all real roots within the registered cost estimate"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/ottaviani2014-sla-critical-count/claimed",
+    "reports/ottaviani2014-sla-critical-count/impl/count.py",
+    "reports/ottaviani2014-sla-critical-count/evidence/solver-attempt.log"
+  ],
+  "replayed": []
+}

@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-195 papers attempted.
+196 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 1 |
 | D | reimplemented only | 2 |
 | X | not reproduced, cause diagnosed | 7 |
-| - | blocked or not yet run | 40 |
+| - | blocked or not yet run | 41 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 151, other 5, physics 27, statistics 8
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 6, not-stated 2, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 34
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 8
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 6, not-stated 3, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 35
 
 Data as of 2026-12-03T23:42:51Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-03T23:42:51Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-195 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+196 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1097 candidates considered from 4 of 4 frames: 194 attempted (18%), 210 unreachable, 693 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 126 (did not run), not-possible 8 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 126 (did not run), not-possible 9 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 47 (ran as documented).
 
 ## Results
 
@@ -551,6 +551,7 @@ Authors' original artifact, among all attempted papers: failed 126 (did not run)
 | [murray2013-mcsfa-1307-5558](reports/murray2013-mcsfa-1307-5558/result.md) | statistics · 2013 · R | Section 4.3: q=3 MCStFA model, G=2, Chowdary breast and colon cancer matrix (104 samples, 182 genes). (Breast and colon BIC) | -35930.6 ± 0.005 | – | – | – | - | · · · · | - | blocked | never clean |
 | [nardin1992-conhyp-707](reports/nardin1992-conhyp-707/result.md) | numerics · 1992 · Fortran | Real part of CONHYP(A,B,Z,LNCHF=0,IP=10) for A=-15+55i, B=20+25i and Z=-100+200i, using the five literal values appended to the authors’ sample source. (Re CONHYP(A=-15+55i, B=20+25i, Z=-100+200i, LNCHF=0, IP=10)) [shipped reference output] | 2.31146e-12 ± 5e-23 | 2.31146e-12 | -1.30055e-25 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [ong2016-ridc-965](reports/ong2016-ridc-965/result.md) | numerics · 2016 · C/C++ | First component sol[0] printed by ./explicit 4 10 (RIDC forward Euler, order 4, nt = 10, u_i' = -(i+1) t u_i on [0,1], u_i(0) = 1), as in the shipped reference n1.ref line 1. Registered by scout (queue entry); the value is the artifact's own reference output, not a verified paper table (DOI not verified by scout). (SOL0_RIDC4_NT10) [shipped reference output] | 0.606522 ± 1e-11 | 0.606522 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
+| [ottaviani2014-sla-critical-count](reports/ottaviani2014-sla-critical-count/result.md) | numerics · 2014 · not-stated | Section 1, Example 2: count of real critical points of the weighted rank-one approximation objective for the displayed 3x3 U and Lambda matrices. (Real critical points in Example 2) | 19 ± 0 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [paciorek1970-dei-385](reports/paciorek1970-dei-385/result.md) | numerics · 1970 · Fortran | TEST01 of the shipped driver: DEI(2.0), the exponential integral, as printed in the Computed column of the shipped res file (row X = 2.0000), is 4.9542344. Registered by scout from the artifact's own reference output. Tolerance 2e-7 absolute, fixed before any run. (DEI_TEST01_X2) [shipped reference output] | 4.95423 ± 2e-07 | 4.95423 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [pardalos1997-grasp-769](reports/pardalos1997-grasp-769/result.md) | numerics · 1997 · Fortran | Cost of the best permutation found by GRASP for the 6-by-6 QAP test instance, seed 270001, 1000 iterations, alpha 0.25, beta 0.50, look4 -1, as printed in the shipped reference output RES. Registered tolerance: abs 0.5 (integer cost, exact match). (best QAP cost (GRASP, seed 270001)) [shipped reference output] | 4490 ± 0.5 | 4490 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [pashov2000-ipa-adlv](reports/pashov2000-ipa-adlv/result.md) | physics · 2000 · Fortran | The first computed-energy record for v=0, J=10 in the authors' shipped Energout.tst is 54.09668, with an absolute tolerance of 5e-6. (EOUT_V0_J10) [shipped reference output] | 54.0967 ± 5e-06 | 54.0967 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |

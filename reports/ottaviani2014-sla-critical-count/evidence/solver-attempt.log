@@ -1,0 +1,31 @@
+Exact paper instance
+  source: arXiv:1311.2376v3, Section 1, Example 2
+  U = [[-59, 11, 59], [11, 59, -59], [59, -59, 11]]
+  Lambda = [[9, 6, 1], [6, 1, 9], [1, 9, 6]]
+
+Original-artifact disposition
+  The registered arXiv source archive is the paper source; the queue entry says no runnable author repository or software commit exists. No paper code was run. G1 original attempt outcome: not-possible.
+
+Sandbox pins
+  Python 3.12.3
+  SymPy 1.14.0
+  mpmath 1.3.0
+  SymPy was installed to /work/python in the scratch directory by a fetch-only sandbox step.
+
+Attempt 1 (five-variable rank-one chart)
+  command: tools/sandbox.sh --fetch ottaviani2014-sla-critical-count -- python3 -m pip install --target /work/python sympy==1.14.0
+  command: tools/sandbox.sh ottaviani2014-sla-critical-count -- python3 -c 'import sys; sys.path.insert(0,"/work/python"); exec(open("/work/count.py").read())'
+  produced: SymPy grevlex Groebner basis with 35 polynomials; zero-dimensional=True. Basis total degrees: 4 repeated 23 times, 3 repeated 11 times, 2 once.
+  limitation: FGLM conversion to lexicographic order did not finish. The process was stopped at 4m07s after the host observed about 3.1 GiB RSS, at the sandbox MemoryMax boundary. No root list or value was produced.
+
+Attempt 2 (eliminate factor variables; two-variable chart)
+  implementation: reports/ottaviani2014-sla-critical-count/impl/count.py
+  command: tools/sandbox.sh ottaviani2014-sla-critical-count -- python3 -c 'import sys; sys.path.insert(0,"/work/python"); exec(open("/work/count.py").read())'
+  observation: process ran for about 4m30s at approximately 230 MiB RSS and one CPU. It produced no stdout before it was stopped. No root count or claim value was produced.
+
+Alternative solver check
+  command: tools/sandbox.sh --fetch ottaviani2014-sla-critical-count -- python3 -m pip install --target /work/phcpy phcpy
+  outcome: pip reported no matching distribution for phcpy.
+
+Disposition
+  The exact fixed-system input is specified, but the available sandbox solver attempts did not isolate all real roots within this wake. The one-pivot chart also does not by itself establish coverage of rank-one critical points with a zero pivot. The registered value 19 is not recorded as ours. Next bounded action: on a later rerun wake, use or install a solver that can enumerate/isolate all real roots of the full critical system under the sandbox limits, including chart boundaries; then verify the total 39 and real count independently before recording a value.

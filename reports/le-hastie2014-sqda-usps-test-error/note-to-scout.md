@@ -1,0 +1,3 @@
+# Note to scout: unresolved SQDA cross-validation specification
+
+The registered seed 1 makes this plant's random folds reproducible, but the paper does not state its five-fold assignment or a finite lambda search grid. The paper reports only that tuning parameters are selected by five-fold cross-validation (Table 1 and Section 2). The observed test error is 0.0301204819277 (10/332) using stratified folds at seeds 1 and 2, both selecting lambda 0; a 101-point training-only lambda grid at seed 1 gives the same result. This does not establish that the paper's 0.042 claim is wrong, because the missing CV details can change the fitted model. The rerun is therefore blocked as `unstated-parameter`; no seed, grid, claim value or tolerance was tuned against the test set.

@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "short": "le-hastie2014-sqda-usps-test-error",
+    "title": "Sparse Quadratic Discriminant Analysis and Community Bayes",
+    "year": 2014,
+    "doi": null
+  },
+  "field": "statistics (machine learning, classification)",
+  "stack": "Paper's optimizer is the R package JGL; the SQDA classifier and evaluation wrapper were reimplemented in R 4.3.3.",
+  "claim": {
+    "text": "Section 2, Table 1, row Test error, column SQDA; USPS handwritten 3-versus-8 classification after 2x2 pixel averaging, with tuning selected by five-fold training cross-validation.",
+    "values": [
+      {
+        "name": "SQDA USPS test error",
+        "paper": 0.042,
+        "tol_abs": 0.0005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "blocked",
+  "cause": "unstated-parameter",
+  "attempt": "The paper-based implementation was run with the registered seed 1 and a 21-point training-only lambda grid, then checked with fold seed 2 and a 101-point grid. Each observed test result was 10/332 (0.0301204819277), with lambda 0 selected. The paper does not specify the fold assignment or lambda grid, so these observed values do not establish the reported claim.",
+  "queue_commit": "b3b41b332ed06f8736fb5fed8990e65a99fb9fe2",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The registered JGL artifact and its shipped group-lasso example ran, but the package contains no SQDA classification, cross-validation or USPS evaluation workflow to produce the registered claim.",
+    "log": "reports/le-hastie2014-sqda-usps-test-error/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/le-hastie2014-sqda-usps-test-error/recipe.sh",
+  "evidence": [
+    "reports/le-hastie2014-sqda-usps-test-error/evidence/fetch-original.log",
+    "reports/le-hastie2014-sqda-usps-test-error/evidence/jgl-interface.txt",
+    "reports/le-hastie2014-sqda-usps-test-error/evidence/original-attempt.log",
+    "reports/le-hastie2014-sqda-usps-test-error/evidence/environment-pins.txt",
+    "reports/le-hastie2014-sqda-usps-test-error/evidence/pass1-final.log",
+    "reports/le-hastie2014-sqda-usps-test-error/evidence/pass2-seed2.log",
+    "reports/le-hastie2014-sqda-usps-test-error/evidence/pass3-seed1-grid101.log",
+    "reports/le-hastie2014-sqda-usps-test-error/impl/sqda_usps.R",
+    "reports/le-hastie2014-sqda-usps-test-error/recipe.sh",
+    "reports/le-hastie2014-sqda-usps-test-error/note-to-scout.md",
+    "reports/le-hastie2014-sqda-usps-test-error/result.md"
+  ],
+  "replayed": [],
+  "stack_class": "R",
+  "field_class": "statistics"
+}

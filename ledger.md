@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-215 papers attempted.
+216 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 7 |
 | X | not reproduced, cause diagnosed | 7 |
-| - | blocked or not yet run | 47 |
+| - | blocked or not yet run | 48 |
 
-By field: astronomy 1, biology 3, ecology 1, numerics 153, other 5, physics 27, statistics 25
-By stack: C/C++ 28, Fortran 143, Java 1, MATLAB/Octave 13, Python 2, R 14, not-stated 10, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 53, 2020 1
+By field: astronomy 1, biology 3, ecology 1, numerics 153, other 5, physics 27, statistics 26
+By stack: C/C++ 28, Fortran 143, Java 1, MATLAB/Octave 13, Python 2, R 15, not-stated 10, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 54, 2020 1
 
 Data as of 2026-12-04T12:12:54Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T12:12:54Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-215 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+216 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1152 candidates considered from 4 of 4 frames: 210 attempted (18%), 210 unreachable, 732 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 129 (did not run), not-possible 19 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 52 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 130 (did not run), not-possible 19 (no code exists to run), partial 15 (ran only through a workaround or for part of the claim), succeeded 52 (ran as documented).
 
 ## Results
 
@@ -525,6 +525,7 @@ Authors' original artifact, among all attempted papers: failed 129 (did not run)
 | [laurie1982-cubtri-584](reports/laurie1982-cubtri-584/result.md) | numerics · 1982 · Fortran | Integral of EXP(SIN(X)*COS(Y)) over the triangle (0,1),(0,0),(1,0), computed by CUBTRI at EPS=1E-3 (MCALLS=20000, NW=5000), IER expected 0. The reference is the driver's ACTUAL(4) = .6918104506612316 (16 digits, credited to Haegemans 1977). Registered tol_abs 6.918104506612316e-4 (1e-3 relative to the reference), fixed before the run. (cubtri_int4_eps1e-3) [shipped reference output] | 0.69181 ± 0.00069181 | 0.69181 | -2.15652e-08 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [lawrence2012-wrightomega-917](reports/lawrence2012-wrightomega-917/result.md) | numerics · 2012 · C/C++ | The first row of the authors' shipped C/Drivers/results.dat in Netlib 917.zip is '-2.000000 6.283185 -3.689001 3.962752' (columns: Re z, Im z, Re omega(z), Im omega(z)). test_boundary.c generates that row at z = nextafter(-2.0,1.0) + i*nextafter(2*pi,-1.0), region 1 boundary, i=0, by calling wrightomega_ext; the claimed values are the computed Re and Im columns, compared componentwise with an absolute tolerance of 1e-5 fixed by the scout at 2026-11-27T19:05:12Z. Deterministic: no random numbers and the inputs are hard-coded. The ACM article was not fetched; this is a shipped-reference (artifact match) claim. (Re omega(z) first boundary row (shipped C/Drivers/results.dat)) [shipped reference output] | -3.689 ± 1e-05 | -3.689 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [lawrence2012-wrightomega-917](reports/lawrence2012-wrightomega-917/result.md) | numerics · 2012 · C/C++ | The first row of the authors' shipped C/Drivers/results.dat in Netlib 917.zip is '-2.000000 6.283185 -3.689001 3.962752' (columns: Re z, Im z, Re omega(z), Im omega(z)). test_boundary.c generates that row at z = nextafter(-2.0,1.0) + i*nextafter(2*pi,-1.0), region 1 boundary, i=0, by calling wrightomega_ext; the claimed values are the computed Re and Im columns, compared componentwise with an absolute tolerance of 1e-5 fixed by the scout at 2026-11-27T19:05:12Z. Deterministic: no random numbers and the inputs are hard-coded. The ACM article was not fetched; this is a shipped-reference (artifact match) claim. (Im omega(z) first boundary row (shipped C/Drivers/results.dat)) [shipped reference output] | 3.96275 ± 1e-05 | 3.96275 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
+| [le-hastie2014-sqda-usps-test-error](reports/le-hastie2014-sqda-usps-test-error/result.md) | statistics · 2014 · R | Section 2, Table 1, row Test error, column SQDA; USPS handwritten 3-versus-8 classification after 2x2 pixel averaging, with tuning selected by five-fold training cross-validation. (SQDA USPS test error) | 0.042 ± 0.0005 | – | – | – | reimplemented | ✓ ✓ · · | - | blocked | never clean |
 | [leis1988-odessa-658](reports/leis1988-odessa-658/result.md) | numerics · 1988 · Fortran | Y(1) at T = 4.0 of the demo's first output block (METH 1, MITER 0) is 0.905516, as printed in the source comments. Absolute tolerance 1e-5. (chemical kinetics demo, Y(1) at T=4.0, METH 1 MITER 0) [shipped reference output] | 0.905516 ± 1e-05 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [levine1969-student-t-344](reports/levine1969-student-t-344/result.md) | statistics · 1969 · Fortran | The computed CDF printed by TOMS344_PRB for DF=1, X=0.3250 (row 1, computed column) is 0.7999537587165833, as in the shipped reference output res. Absolute tolerance 1e-6. (TTEST, DF=1, X=0.3250, two-tailed CDF transform (computed column)) [shipped reference output] | 0.799954 ± 1e-06 | 0.799954 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [lewis1982-gps-582](reports/lewis1982-gps-582/result.md) | numerics · 1982 · Fortran | GPSKCA on the BCSPWR01 power-network matrix (order 39): BANDWIDTH 6, PROFILE 100, GPSKCA ERROR CODE 0, from the shipped sample output (artifact-reference). Integers, exact tolerance. (BANDWIDTH) [shipped reference output] | 6 ± 0 | 6 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
@@ -668,7 +669,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | dependency-rot | 1 |
 | missing-code | 1 |
 | missing-data | 0 |
-| unstated-parameter | 5 |
+| unstated-parameter | 6 |
 | numerical-discrepancy | 6 |
 | nondeterminism | 1 |
 | platform | 1 |

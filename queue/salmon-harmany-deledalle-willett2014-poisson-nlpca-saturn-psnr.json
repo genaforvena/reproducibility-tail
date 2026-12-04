@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Poisson noise reduction with non-local PCA",
+    "authors": [
+      "Joseph Salmon",
+      "Zachary Harmany",
+      "Charles-Alban Deledalle",
+      "Rebecca Willett"
+    ],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1206.0338v4"
+  },
+  "code": {
+    "url": "https://josephsalmon.eu/code/demos/NLPCA_code.zip",
+    "archive": "NLPCA_code.zip, original MATLAB toolbox; SHA-256 71b76e110edeba56da0e3344f7b7bdb74dbe07e1dc8ccf82213168d725c781f5. The archive includes DEMO_NLMPCA_online.m and data/saturn.tif."
+  },
+  "field": "statistics (image processing, photon-limited image denoising)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper does not state its noise seed. The corresponding author’s public demo fixes rng(1) for the Saturn image at peak=0.1; this seed is preregistered for the sample claim.",
+    "location": "Section 7.4, Table 2, Saturn column, Peak=0.1 block, NLPCA row.",
+    "metric": "Peak signal-to-noise ratio (dB) of the authors’ Poisson NLPCA denoised Saturn image at peak=0.1.",
+    "paper_value": 20.4,
+    "values": [
+      {
+        "name": "Saturn Poisson NLPCA PSNR, peak 0.1",
+        "paper": 20.4,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "Table 2 prints PSNR to two decimal places; half a unit in the last printed place is 0.005 dB. The author demo supplies the fixed RNG seed and experimental settings before any rerun."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 5,
+    "basis": "The author demo reports 165 seconds for a 256×256 Saturn crop on MATLAB; five minutes allows runtime variation.",
+    "data_size": "1.45 MB compressed toolbox archive; included Saturn image is 144 KB.",
+    "data_licence": "Archive LICENSE.txt states GPL-3-or-later; README also says nonprofit-only use. Preserve both terms when fetching; no external image data."
+  },
+  "why": "Table 2 reports a numerical PSNR for the paper’s Poisson NLPCA method, and the corresponding author publishes the MATLAB demo, Saturn input image, parameter settings, and fixed RNG seed.",
+  "registered": "2026-12-04T12:43:00Z"
+}

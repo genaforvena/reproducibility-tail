@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "High-order Composite Likelihood Inference for Max-Stable Distributions and Processes",
+    "authors": [
+      "Stefano Castruccio",
+      "Raphaël Huser",
+      "Marc G. Genton"
+    ],
+    "year": 2015,
+    "url": "https://arxiv.org/abs/1411.0086v3"
+  },
+  "code": {
+    "url": "https://arxiv.org/abs/1411.0086v3",
+    "archive": "No executable source archive was identified in the arXiv source bundle; the paper specifies the Reich–Shaby model, simulation design, composite likelihood and optimizer sufficiently for a fresh implementation. The paper states MATLAB was used."
+  },
+  "field": "statistics (extreme-value processes and composite likelihood)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper says all simulations used the same random seed but does not publish its value. Seed 1 is fixed by the scout for the 1,000 experiments before rerun.",
+    "location": "Section 4.2, Table 1, Reich–Shaby model, tau=0.1, alpha=0.3, q=2, alpha-hat root relative efficiency.",
+    "metric": "Root relative efficiency (percent) of the q=2 composite-likelihood alpha estimator versus the full-likelihood estimator over 1,000 simulated experiments, each with 50 replicates at Q=11 stations.",
+    "paper_value": 76,
+    "values": [
+      {
+        "name": "Root relative efficiency, alpha-hat, tau=0.1, alpha=0.3, q=2",
+        "paper": 76,
+        "tol_abs": 5
+      }
+    ],
+    "tolerance": {
+      "abs": 5,
+      "basis": "The table rounds efficiency to whole percentage points, and the paper does not disclose the original random seed. Five percentage points accommodates a fixed-seed Monte Carlo estimate while remaining tight enough to distinguish the reported 76% result from nearby table entries."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 45,
+    "basis": "One parameter configuration and one low-order likelihood comparison over the paper’s 1,000 experiments of 50 replicates each; substantially smaller than the paper’s complete parameter sweep.",
+    "data_size": "Generated simulation inputs; no external data.",
+    "data_licence": "No external data."
+  },
+  "why": "Table 1 reports a numerical efficiency for the paper’s max-stable composite-likelihood method; the simulation design is fully described and can be reimplemented from the paper.",
+  "registered": "2026-12-04T12:45:00Z"
+}

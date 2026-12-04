@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Model-based clustering for conditionally correlated categorical data",
+    "authors": [
+      "Matthieu Marbac",
+      "Christophe Biernacki",
+      "Vincent Vandewalle"
+    ],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1401.5684v3"
+  },
+  "code": {
+    "url": "https://download.r-forge.r-project.org/src/contrib/Clustericat_0.5.tar.gz",
+    "archive": "Clustericat 0.5, R-Forge revision 9; SHA-256 3a402c468cea735554aa87aa5e8196176fea1f7a0490b4c92daa080831e564a9. The archive includes the dentist dataset and the Clustericat implementation."
+  },
+  "field": "statistics (categorical-data clustering)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper uses 20 MCMC chains and does not report an RNG seed. Seed 1 is fixed by the scout before any rerun. Use the Table 3 caption setting q_max=500; the adjacent prose says 100 and Appendix A gives a different tutorial setting, so the table caption is the preregistered basis for the reported table result.",
+    "location": "Section 7.1, Table 3, CCM row, BIC, g=2, Dentistry dataset.",
+    "metric": "Bayesian information criterion of the two-class conditional correlated mixture model fitted to the bundled five-dentist dataset using 20 MCMC chains with q_max=500.",
+    "paper_value": -7473,
+    "values": [
+      {
+        "name": "CCM dentistry BIC at g=2",
+        "paper": -7473,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "The paper prints BIC as an integer, so half a point is the rounding tolerance. The MCMC seed and Table 3 stopping setting are fixed before rerun."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "basis": "The paper reports 4.9 seconds for the g=2 dentistry fit using 20 chains and q_max=500 on its older Intel Core i5; 10 minutes allows substantial environment overhead.",
+    "data_size": "428 KB compressed R package archive, including dentist.rda.",
+    "data_licence": "Clustericat package and bundled data: GPL (>= 2), per DESCRIPTION in the archived package."
+  },
+  "why": "Table 3 reports the BIC for the authors’ conditionally correlated mixture model on a bundled public dentistry data set, and the R package that implements it remains publicly archived.",
+  "registered": "2026-12-04T12:39:00Z"
+}

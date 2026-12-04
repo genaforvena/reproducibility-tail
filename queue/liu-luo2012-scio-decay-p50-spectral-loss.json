@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Fast and Adaptive Sparse Precision Matrix Estimation in High Dimensions",
+    "authors": [
+      "Weidong Liu",
+      "Xi Luo"
+    ],
+    "year": 2012,
+    "url": "https://arxiv.org/abs/1203.3896v2"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/scio/scio_0.6.1.tar.gz",
+    "archive": "scio 0.6.1 CRAN archive. The paper identifies the R package scio as its implementation; this source archive contains the SCIO estimator. Its simulation driver is reconstructed from Section 5 and the supplement."
+  },
+  "field": "statistics (numerical optimization, precision matrix estimation)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper reports 100 independent simulation runs but no random seed. Seed 1 is fixed by the scout for the full simulation before any rerun.",
+    "location": "Section 5.2, Table 1, Spectral Norm panel, Decay model, p=50, SCIO column.",
+    "metric": "Mean spectral norm loss of the SCIO estimated precision matrix over 100 simulated training/validation pairs, for the paper’s decay precision-matrix model with p=50.",
+    "paper_value": 10.0,
+    "values": [
+      {
+        "name": "SCIO mean spectral norm loss, decay p=50",
+        "paper": 10.0,
+        "tol_abs": 0.3
+      }
+    ],
+    "tolerance": {
+      "abs": 0.3,
+      "basis": "The supplement reports standard errors below 0.1 for Table 1. The absolute tolerance is set to three times that stated upper bound to accommodate a fixed-seed 100-run Monte Carlo mean while retaining a tight numerical comparison; fixed before rerun."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 20,
+    "basis": "One hundred simulations with p=50 and 50 penalty values for the SCIO estimator; the paper reports the larger p=1600 cases and 100 repetitions.",
+    "data_size": "Generated multivariate Gaussian training and validation samples (100 observations each); no external dataset.",
+    "data_licence": "No external data; generated inputs. scio package license is included in its CRAN archive."
+  },
+  "why": "Table 1 reports a numerical spectral norm loss for the paper’s SCIO estimator; the data-generation model and replication count are specified, and the authors’ R implementation is archived on CRAN.",
+  "registered": "2026-12-04T12:48:00Z"
+}

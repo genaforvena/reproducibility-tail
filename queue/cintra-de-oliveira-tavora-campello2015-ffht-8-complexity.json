@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Fast Finite Field Hartley Transforms Based on Hadamard Decomposition",
+    "authors": [
+      "H. M. de Oliveira",
+      "R. G. F. Távora",
+      "R. J. Cintra",
+      "R. M. Campello de Souza"
+    ],
+    "year": 2015,
+    "url": "https://arxiv.org/abs/1502.00277v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/abs/1502.00277v1",
+    "archive": "No executable source archive was identified. The paper gives the full 8-point FFHT decomposition and coefficients; rerun implements that transform and instruments its finite-field operations."
+  },
+  "field": "numerical methods (finite-field signal processing)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 3.3, Table 2, Proposed algorithm, 8-point FFHT, M(8)+A(8).",
+    "metric": "Number of finite-field multiplications plus additions executed by the proposed 8-point FFHT transform, using GF(7) Gaussian-integer coefficients and the published Hadamard decomposition.",
+    "paper_value": 24,
+    "values": [
+      {
+        "name": "Total arithmetic operations for proposed 8-point FFHT",
+        "paper": 24,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "abs": 0,
+      "basis": "The operation count is an exact integer claim; the transform and operation model are explicitly specified in Section 3.3 and Table 2."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 5,
+    "basis": "A single 8-point transform and operation-count instrumentation; all arithmetic is over the small finite field specified by the paper.",
+    "data_size": "Eight fixed input coefficients; no external data.",
+    "data_licence": "No external data."
+  },
+  "why": "Table 2 reports the measured arithmetic complexity of the authors’ implemented 8-point finite-field transform, and Section 3.3 fully specifies the decomposition needed to implement and instrument it.",
+  "registered": "2026-12-04T12:47:00Z"
+}

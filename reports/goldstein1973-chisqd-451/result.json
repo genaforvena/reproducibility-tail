@@ -72,6 +72,17 @@
       "why": "agrees with the record",
       "log": "reports/goldstein1973-chisqd-451/evidence/replay-2026-11-27T093449Z.log",
       "seconds": 66
+    },
+    {
+      "utc": "2026-12-04T09:53:16Z",
+      "kind": "clean",
+      "values": {
+        "CHISQD(0.5, 10)": 9.341793
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/goldstein1973-chisqd-451/evidence/replay-2026-12-04T095316Z.log",
+      "seconds": 63
     }
   ],
   "patch": {

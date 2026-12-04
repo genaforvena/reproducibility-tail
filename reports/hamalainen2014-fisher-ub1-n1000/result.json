@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The Section 2 probability forms p0*P(XA)P(not-X not-A)/delta and p0*(1+P(X not-A)P(not-X A)/delta) agree; separately, the Section 1 Fisher-tail sum is 0.00961714689192479 and is below ub1=0.0107264252242418."
   },
@@ -48,5 +48,17 @@
     "reports/hamalainen2014-fisher-ub1-n1000/evidence/pass2.log",
     "reports/hamalainen2014-fisher-ub1-n1000/impl/ub1.py"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-04T10:10:40Z",
+      "kind": "clean",
+      "values": {
+        "ub1_n1000_mxa269": 0.0107264252242418
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/hamalainen2014-fisher-ub1-n1000/evidence/replay-2026-12-04T101040Z.log",
+      "seconds": 0
+    }
+  ]
 }

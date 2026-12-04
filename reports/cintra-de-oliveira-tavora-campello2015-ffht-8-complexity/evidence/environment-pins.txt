@@ -1,0 +1,10 @@
+Reproduction environment
+
+Execution path: tools/sandbox.sh; root filesystem read-only, network disabled for computation, writable scratch /mnt/mishe-scratch/reproducibility-tail/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity.
+Runtime: Python 3.12.3, as reported inside the sandbox.
+Dependencies: Python standard library only; no packages installed.
+Arithmetic: integers reduced modulo 7 (the paper's GF(7) example); implementation instruments additions/subtractions and the two shared multiplications by 3.
+Input vector: [0, 1, 2, 3, 4, 5, 6, 0].
+Independent check: direct multiplication by the printed 8-point transform matrix in Section 3.3, with arithmetic modulo 7.
+Recipe command: bash reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/recipe.sh
+Run logs: reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/evidence/pass1.log and pass2.log.

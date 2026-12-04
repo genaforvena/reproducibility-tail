@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "cintra-de-oliveira-tavora-campello2015-ffht-8-complexity",
+    "title": "Fast Finite Field Hartley Transforms Based on Hadamard Decomposition",
+    "year": 2015,
+    "doi": "10.48550/arXiv.1502.00277"
+  },
+  "field": "numerical methods (finite-field signal processing)",
+  "field_class": "numerics",
+  "stack": "The article specifies the method mathematically and publishes no executable implementation; rerun uses Python 3.12.3.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 3.3, Table 2, Proposed algorithm, 8-point FFHT: total finite-field multiplications plus additions M(8)+A(8).",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Total arithmetic operations for proposed 8-point FFHT",
+        "paper": 24,
+        "tol_abs": 0,
+        "ours": 24
+      }
+    ],
+    "determinism": "deterministic"
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered entry and the fetched arXiv source archive establish that no executable author program was published; the source archive is a TeX manuscript. Implemented the Section 3.3 Hadamard decomposition over GF(7) and instrumented its operations. Two sandbox runs each count 14 + 8 = 22 additions and 2 shared multiplications by 3, totaling 24. The fast decomposition agrees with direct multiplication by the paper's printed 8-point transform matrix on all eight basis vectors, and on input [0,1,2,3,4,5,6,0].",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The queue entry identifies no executable source archive or implementation link. Fetching the published arXiv source archive produced only the TeX manuscript, with no authors' program to execute.",
+    "log": "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "pass"
+  },
+  "recipe": "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/recipe.sh",
+  "queue_commit": "85dfbc10fd3fb32c7ce46a514b42bb8a2ab8a524",
+  "replayed": [],
+  "evidence": [
+    "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/claimed",
+    "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/impl/ffht.py",
+    "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/impl/crosscheck.py",
+    "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/evidence/original-attempt.log",
+    "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/evidence/environment-pins.txt",
+    "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/evidence/pass1.log",
+    "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/evidence/pass2.log",
+    "reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/evidence/recipe-run.log"
+  ]
+}

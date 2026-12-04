@@ -20,7 +20,7 @@ By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, 
 By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 10, Python 2, R 8, not-stated 4, other 4
 By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 38
 
-Data as of 2026-12-04T01:12:12Z (the newest replay or funnel entry).
+Data as of 2026-12-04T01:19:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 199 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1100 candidates considered from 4 of 4 frames: 196 attempted (18%), 210 unreachable, 694 rejected.**
+**1101 candidates considered from 4 of 4 frames: 196 attempted (18%), 210 unreachable, 695 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
-| stat-co-2010-2015 | 1872 | 160 | 124 | 78% | 10 | 0 | 114 |
+| stat-co-2010-2015 | 1872 | 160 | 125 | 78% | 10 | 0 | 115 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
 | why a candidate was not attempted | candidates |
@@ -44,7 +44,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | no-numeric-claim | 94 |
 | claim-not-located | 180 |
 | no-method-description | 1 |
-| stochastic-no-seed | 80 |
+| stochastic-no-seed | 81 |
 | no-code | 4 |
 | runtime | 7 |
 | machine-dependent | 66 |
@@ -64,7 +64,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 61 (6%) | 10 (5%) |
 | Python | 7 (1%) | 2 (1%) |
 | R | 26 (2%) | 4 (2%) |
-| not-stated | 302 (27%) | 4 (2%) |
+| not-stated | 303 (28%) | 4 (2%) |
 | other | 37 (3%) | 6 (3%) |
 
 ### Unreachable

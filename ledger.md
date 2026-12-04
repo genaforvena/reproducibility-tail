@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-203 papers attempted.
+204 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 43 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 4 |
-| D | reimplemented only | 3 |
+| D | reimplemented only | 4 |
 | X | not reproduced, cause diagnosed | 7 |
 | - | blocked or not yet run | 43 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 15
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 11, Python 2, R 8, not-stated 7, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 42
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 16
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 11, Python 2, R 8, not-stated 8, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 43
 
 Data as of 2026-12-04T03:00:40Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T03:00:40Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-203 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+204 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1118 candidates considered from 4 of 4 frames: 202 attempted (18%), 210 unreachable, 706 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 14 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 15 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -432,6 +432,7 @@ Authors' original artifact, among all attempted papers: failed 127 (did not run)
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 cg iterations) [shipped reference output] | 32 ± 0 | 32 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 function evaluations) [shipped reference output] | 55 ± 0 | 55 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 gradient evaluations) [shipped reference output] | 45 ± 0 | 45 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
+| [hamalainen2014-fisher-ub1-n1000](reports/hamalainen2014-fisher-ub1-n1000/result.md) | statistics · 2014 · not-stated | Section 8, Table 2, setting 1, row m(XA)=269: ub1 for n=1000, m(X)=500 and m(A)=500. (ub1_n1000_mxa269) | 0.0107 ± 5e-05 | 0.0107264 | 2.64252e-05 | 53% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [hamilton1995-gfsrpc-acvx](reports/hamilton1995-gfsrpc-acvx/result.md) | numerics · 1995 · Fortran | First signed 32-bit pseudorandom integer in the VAX-XOR test from the shipped SAMP.OUT reference, using seed 19940103. (first signed integer, VAX-XOR, seed 19940103) [shipped reference output] | -1.61912e+09 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [hamilton1997-ranluxi-1550](reports/hamilton1997-ranluxi-1550/result.md) | physics · 1997 · Fortran | The first pseudorandom value from the authors' shipped LUXTST driver at luxury p=389, initialized with RLUXGO(389,1,0,0). (RANLUX RVEC(1), p=389, seed=1) [shipped reference output] | 0.945895 ± 1e-08 | – | – | – | patched | ✓ ✗ ✓ · | - | blocked | never clean |
 | [hanson2004-givens-830](reports/hanson2004-givens-830/result.md) | numerics · 2004 · Fortran | The first element of the scaled x-vector in the first test of the shipped reference output res1 (rotm_battery.f90 on data3): 14.519450 (E16.8 print), compared with tolerance 1e-5 absolute. (rotm-x1-scaled) [shipped reference output] | 14.5195 ± 1e-05 | 14.5195 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

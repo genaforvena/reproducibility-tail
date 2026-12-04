@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "hamalainen2014-fisher-ub1-n1000",
+    "title": "New tight approximations for Fisher's exact test",
+    "year": 2014,
+    "doi": "10.48550/arXiv.1405.1250"
+  },
+  "field": "statistics (Fisher exact test and contingency-table inference)",
+  "field_class": "statistics",
+  "stack": "not stated in the authors' source archive (paper formula only)",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 8, Table 2, setting 1, row m(XA)=269: ub1 for n=1000, m(X)=500 and m(A)=500.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "ub1_n1000_mxa269",
+        "paper": 0.0107,
+        "tol_abs": 5e-05,
+        "ours": 0.0107264252242418
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The arXiv source archive contains the paper source and figures but no executable author code. Reimplemented the stated ub1 probability expression from Section 2 using the registered fixed table counts; independently summed the exact Fisher tail from Section 1 with the Section 2 adjacent-term recurrence. Two sandbox runs agreed.",
+  "queue_commit": "27e61b3071454a813a572514d27223fd6b9e15e7",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered arXiv source archive has a TeX manuscript and two figures, but no executable implementation or driver to run.",
+    "log": "reports/hamalainen2014-fisher-ub1-n1000/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The Section 2 probability forms p0*P(XA)P(not-X not-A)/delta and p0*(1+P(X not-A)P(not-X A)/delta) agree; separately, the Section 1 Fisher-tail sum is 0.00961714689192479 and is below ub1=0.0107264252242418."
+  },
+  "recipe": "reports/hamalainen2014-fisher-ub1-n1000/recipe.sh",
+  "evidence": [
+    "reports/hamalainen2014-fisher-ub1-n1000/evidence/original-attempt.log",
+    "reports/hamalainen2014-fisher-ub1-n1000/evidence/source-inspection.txt",
+    "reports/hamalainen2014-fisher-ub1-n1000/evidence/pass1.log",
+    "reports/hamalainen2014-fisher-ub1-n1000/evidence/pass2.log",
+    "reports/hamalainen2014-fisher-ub1-n1000/impl/ub1.py"
+  ],
+  "replayed": []
+}

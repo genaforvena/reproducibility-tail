@@ -1,0 +1,4 @@
+Original artifact disposition: not possible.
+
+Exact command: tools/sandbox.sh --fetch hamalainen2014-fisher-ub1-n1000 -- curl -L --fail --retry 2 -o /work/paper.tar.gz https://arxiv.org/src/1405.1250v1
+The registered URL is an arXiv source archive, not a code repository. The fetched archive (SHA-256 1220e1a2e620adca8260f3347334e51fe929ba174abb6ae492e6af9eca09996a) contains arxiveFisherUpperbound.tex and two EPS figures only; it has no executable implementation or driver to run. No paper code was run. Archive inspection command: tools/sandbox.sh hamalainen2014-fisher-ub1-n1000 -- bash -c 'tar -tzf /work/paper.tar.gz'.

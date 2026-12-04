@@ -1,0 +1,11 @@
+Fetched source: https://arxiv.org/src/1405.1250v1
+Archive SHA-256: 1220e1a2e620adca8260f3347334e51fe929ba174abb6ae492e6af9eca09996a
+Archive members: arxiveFisherUpperbound.tex; ubhyv1000_200_250.eps; ubhyv1000_200_250zoom.eps. No runnable author code or driver is present.
+
+Inspected inside tools/sandbox.sh hamalainen2014-fisher-ub1-n1000:
+- arxiveFisherUpperbound.tex lines 74-82 give the one-sided Fisher tail as the sum of hypergeometric terms p_i.
+- Lines 197-206 give the adjacent-term ratio q_i.
+- Lines 236-245 name the simpler bound ub1 and state its probability expression, including ub1 = p0 * P(XA)P(not-X not-A)/delta(X,A) = p0 * (1 + P(X not-A)P(not-X A)/delta(X,A)).
+- Lines 455-460 show Table 2, setting 1: n=1000, m(X)=500, m(A)=500; row m(XA)=269 reports p_F=0.0096 and ub1=0.0107.
+
+The reimplementation uses the displayed probability expression for ub1. It independently computes the exact Fisher tail by summing p_i from the Section 1 formula using the Section 2 q_i recurrence, and verifies that ub1 is not below that tail. This cross-check does not alter the registered target.

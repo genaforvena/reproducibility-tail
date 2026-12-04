@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "Parameterization of Copulas and Covariance Decay of Stochastic Processes",
+    "authors": "Guilherme Pumi and S\u00edlvia R. C. Lopes",
+    "year": 2012,
+    "doi": "10.48550/arXiv.1204.3339",
+    "url": "https://arxiv.org/abs/1204.3339v2"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1204.3339v2",
+    "commit": "arXiv source archive 1204.3339v2; no executable implementation or software repository is linked from the paper; reimplementation uses the published Section 6 method."
+  },
+  "field": "statistics (time-series parameter estimation)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The paper does not publish its RNG seed. Seed 1 is fixed here before any run and defines this reproduction stream, not an author seed.",
+    "location": "Section 6.2 and Table 6.1, Gaussian AR(1) model, true coefficient \u03c6=0.5: mean estimated coefficient across 1,000 replications of length n=1,000, using maximum lag m=1.",
+    "metric": "Mean of 1,000 copula-based estimates of the AR(1) coefficient.",
+    "paper_value": 0.497,
+    "values": [
+      {
+        "name": "AR(1) mean estimate at phi=0.5",
+        "paper": 0.497,
+        "tol_abs": 0.001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.001,
+      "basis": "Fixed before any run. The table reports MSE 0.0002, implying standard error about sqrt(0.0002/1000)=0.000447 for the 1,000-replication mean; 0.001 is approximately two standard errors and allows for the paper\u2019s four-decimal rounding."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 1,
+    "basis": "1,000 generated series of length 1,000 with a single-lag estimate each; estimated below one CPU minute for a straightforward implementation.",
+    "data_size": "Synthetic inputs only; no external dataset.",
+    "data_licence": "Not applicable; samples are generated from the specified Gaussian AR(1) model."
+  },
+  "why": "The paper fully specifies a small seeded Monte Carlo experiment and publishes the mean estimate and MSE; the reported estimate requires running the copula-based estimator on generated AR(1) series.",
+  "registered": "2026-12-04T01:31:38Z"
+}

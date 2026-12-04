@@ -1,0 +1,32 @@
+diff --git a/code/Application/FRED/mainfunctionsinC.cpp b/code/Application/FRED/mainfunctionsinC.cpp
+index ec5a000..a048955 100644
+--- a/code/Application/FRED/mainfunctionsinC.cpp
++++ b/code/Application/FRED/mainfunctionsinC.cpp
+@@ -592,7 +592,13 @@ colvec ThreshUpdateOO(const mat& ZZ, double lam,const mat& Y,double eps, List gr
+ 	  List active(n1);
+ 	  List betaActive2(3);
+  
+-	  if(max(groups)==0)
++	  int count=0;
++	  for(int i=0; i<n1; ++i)
++		  {
++			  NumericVector g1=groups[i];
++			  count+=max(g1);
++		  }
++	  if(count==0)
+ 		  {
+ 
+ 			  B.zeros(kp);
+diff --git a/code/Application/FRED/mainfunctionsinR.R b/code/Application/FRED/mainfunctionsinR.R
+index 4e116bd..ba41a00 100644
+--- a/code/Application/FRED/mainfunctionsinR.R
++++ b/code/Application/FRED/mainfunctionsinR.R
+@@ -792,7 +792,7 @@ setMethod(
+ 
+             }
+ 
+-        if(class(ZFull$Y)!="matrix" ){
++        if(!is.matrix(ZFull$Y)){
+             ZFull$Y <- matrix(ZFull$Y,ncol=1)
+         }
+ 

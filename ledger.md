@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-206 papers attempted.
+207 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 5 |
 | X | not reproduced, cause diagnosed | 7 |
-| - | blocked or not yet run | 44 |
+| - | blocked or not yet run | 45 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 18
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 9, not-stated 8, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 45
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 19
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 12, Python 2, R 10, not-stated 8, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 45, 2020 1
 
 Data as of 2026-12-04T05:40:54Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T05:40:54Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-206 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+207 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1131 candidates considered from 4 of 4 frames: 205 attempted (18%), 210 unreachable, 716 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 17 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 128 (did not run), not-possible 17 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -559,6 +559,7 @@ Authors' original artifact, among all attempted papers: failed 127 (did not run)
 | [muller2009-motion4d-aeex](reports/muller2009-motion4d-aeex/result.md) | physics · 2009 · C/C++ | Geodesic precession of the transported e1 tetrad vector after one circular orbit, from the authors' documented m4dTestCircular driver with argument 6; the shipped expected-results file gives 105.444588 degrees. (precession) [shipped reference output] | 105.445 ± 1e-05 | 105.445 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-02 ok |
 | [murray2013-mcsfa-1307-5558](reports/murray2013-mcsfa-1307-5558/result.md) | statistics · 2013 · R | Section 4.3: q=3 MCStFA model, G=2, Chowdary breast and colon cancer matrix (104 samples, 182 genes). (Breast and colon BIC) | -35930.6 ± 0.005 | – | – | – | - | · · · · | - | blocked | never clean |
 | [nardin1992-conhyp-707](reports/nardin1992-conhyp-707/result.md) | numerics · 1992 · Fortran | Real part of CONHYP(A,B,Z,LNCHF=0,IP=10) for A=-15+55i, B=20+25i and Z=-100+200i, using the five literal values appended to the authors’ sample source. (Re CONHYP(A=-15+55i, B=20+25i, Z=-100+200i, LNCHF=0, IP=10)) [shipped reference output] | 2.31146e-12 ± 5e-23 | 2.31146e-12 | -1.30055e-25 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [nicholson2020-hlag-elementwise-gdp-fyff-lags](reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/result.md) | statistics · 2020 · R | Section 6.1.2, paragraph before Figure 14: fitted elementwise HLag^E_40 model for the Medium-Large VAR; the paper states that two FYFF lagged components are included in the GDP251 forecasting equation. (gdp251_fyff_lag_count) | 2 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [ong2016-ridc-965](reports/ong2016-ridc-965/result.md) | numerics · 2016 · C/C++ | First component sol[0] printed by ./explicit 4 10 (RIDC forward Euler, order 4, nt = 10, u_i' = -(i+1) t u_i on [0,1], u_i(0) = 1), as in the shipped reference n1.ref line 1. Registered by scout (queue entry); the value is the artifact's own reference output, not a verified paper table (DOI not verified by scout). (SOL0_RIDC4_NT10) [shipped reference output] | 0.606522 ± 1e-11 | 0.606522 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [ottaviani2014-sla-critical-count](reports/ottaviani2014-sla-critical-count/result.md) | numerics · 2014 · not-stated | Section 1, Example 2: count of real critical points of the weighted rank-one approximation objective for the displayed 3x3 U and Lambda matrices. (Real critical points in Example 2) | 19 ± 0 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [paciorek1970-dei-385](reports/paciorek1970-dei-385/result.md) | numerics · 1970 · Fortran | TEST01 of the shipped driver: DEI(2.0), the exponential integral, as printed in the Computed column of the shipped res file (row X = 2.0000), is 4.9542344. Registered by scout from the artifact's own reference output. Tolerance 2e-7 absolute, fixed before any run. (DEI_TEST01_X2) [shipped reference output] | 4.95423 ± 2e-07 | 4.95423 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

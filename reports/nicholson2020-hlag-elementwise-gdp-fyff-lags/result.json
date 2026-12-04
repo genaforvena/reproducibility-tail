@@ -1,0 +1,65 @@
+{
+  "paper": {
+    "short": "nicholson2020-hlag-elementwise-gdp-fyff-lags",
+    "title": "High Dimensional Forecasting via Interpretable Vector Autoregression",
+    "year": 2020,
+    "doi": "10.48550/arXiv.1412.5250"
+  },
+  "field": "statistics (high-dimensional time-series forecasting)",
+  "field_class": "statistics",
+  "stack": "R (author HLAG application code with Rcpp/C++)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 6.1.2, paragraph before Figure 14: fitted elementwise HLag^E_40 model for the Medium-Large VAR; the paper states that two FYFF lagged components are included in the GDP251 forecasting equation.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "gdp251_fyff_lag_count",
+        "paper": 2,
+        "tol_abs": 0,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The unmodified author source failed to compile in six sandbox attempts. Two compatibility edits in the scratch source allowed the authors' Medium-Large elementwise fit to complete. A focused driver then measured four zero coefficients for the script's GDPC1/FEDFUNDS series in two numerical environments. The frozen claim instead names GDP251/FYFF and describes a 195-quarter window, while the current script selects GDPC1/FEDFUNDS and its bundled data provides 238 rows. The mapping is not evidenced, so the candidate zero is not assigned to the registered claim and ours remains null.",
+  "queue_commit": "9eb6823d3b84460f1ab01b633fca690ae82ce698",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The documented mediumlarge.R script was run in the sandbox with R 4.3.3 and the declared R packages. Its C++ source failed to compile at mainfunctionsinC.cpp:595 because max(groups) triggers an invalid Rcpp sugar cast. Six original attempts, including Rcpp/Armadillo version combinations, are documented in evidence/attempts.md.",
+    "log": "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/original-attempt-6.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "claim identity",
+    "missing": "A traceable mapping from GDP251 and FYFF in the frozen paper claim to the author script's GDPC1 and FEDFUNDS variables and the 195-quarter versus 238-row sample. Resolver: scout. Bounded action: compare the paper's stated series/window with the pinned script and bundled data, then record whether this frozen claim is identifiable or whether a separate new claim is needed. The queue claim and tolerance must remain unchanged.",
+    "trigger": "scout records a source-backed series and sample mapping or a new pre-registration is made"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/claimed",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/attempts.md",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/focused-hvarelem.R",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/source-compatibility.patch",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/original-attempt-6.log",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/patched-attempt-1.log",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/patched-attempt-2.log",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/patched-attempt-3.log",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/patched-attempt-4.log",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/patched-attempt-5.log",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/patched-attempt-6.log",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/evidence/patched-attempt-7.log",
+    "reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/note-to-scout.md"
+  ],
+  "replayed": []
+}

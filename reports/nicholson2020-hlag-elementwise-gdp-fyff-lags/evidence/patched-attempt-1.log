@@ -1,0 +1,93 @@
+
+Attaching package: ‘zoo’
+
+The following objects are masked from ‘package:base’:
+
+    as.Date, as.Date.numeric
+
+Registered S3 methods overwritten by 'RcppEigen':
+  method               from         
+  predict.fastLm       RcppArmadillo
+  print.fastLm         RcppArmadillo
+  summary.fastLm       RcppArmadillo
+  print.summary.fastLm RcppArmadillo
+
+Attaching package: ‘RcppEigen’
+
+The following objects are masked from ‘package:RcppArmadillo’:
+
+    fastLm, fastLmPure
+
+R.matlab v3.8.1 (2026-09-30 20:50:02 UTC) successfully loaded. See ?R.matlab for help.
+
+Attaching package: ‘R.matlab’
+
+The following objects are masked from ‘package:base’:
+
+    getOption, isOpen
+
+[[1]]
+[1] "lattice"   "stats"     "graphics"  "grDevices" "utils"     "datasets" 
+[7] "methods"   "base"     
+
+[[2]]
+[1] "Rcpp"      "lattice"   "stats"     "graphics"  "grDevices" "utils"    
+[7] "datasets"  "methods"   "base"     
+
+[[3]]
+ [1] "MASS"      "Rcpp"      "lattice"   "stats"     "graphics"  "grDevices"
+ [7] "utils"     "datasets"  "methods"   "base"     
+
+[[4]]
+ [1] "MASS"      "Rcpp"      "lattice"   "stats"     "graphics"  "grDevices"
+ [7] "utils"     "datasets"  "methods"   "base"     
+
+[[5]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[6]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[7]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[8]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[9]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[10]]
+ [1] "RcppArmadillo" "zoo"           "MASS"          "Rcpp"         
+ [5] "lattice"       "stats"         "graphics"      "grDevices"    
+ [9] "utils"         "datasets"      "methods"       "base"         
+
+[[11]]
+ [1] "RcppEigen"     "RcppArmadillo" "zoo"           "MASS"         
+ [5] "Rcpp"          "lattice"       "stats"         "graphics"     
+ [9] "grDevices"     "utils"         "datasets"      "methods"      
+[13] "base"         
+
+[[12]]
+ [1] "R.matlab"      "RcppEigen"     "RcppArmadillo" "zoo"          
+ [5] "MASS"          "Rcpp"          "lattice"       "stats"        
+ [9] "graphics"      "grDevices"     "utils"         "datasets"     
+[13] "methods"       "base"         
+
+sh: 1: x86_64-conda-linux-gnu-c++: not found
+/bin/sh: 1: x86_64-conda-linux-gnu-c++: not found
+make: *** [/work/renv/lib/R/etc/Makeconf:200: mainfunctionsinC.o] Error 127
+x86_64-conda-linux-gnu-c++ -std=gnu++11 -I"/work/renv/lib/R/include" -DNDEBUG -I../inst/include -fopenmp  -I"/work/renv/lib/R/library/Rcpp/include" -I"/work/renv/lib/R/library/RcppArmadillo/include" -I"/work/HLAG/code/Application/FRED" -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/renv/include -I/work/renv/include -Wl,-rpath-link,/work/renv/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1773736293962/work=/usr/local/src/conda/r-base-4.3.3 -fdebug-prefix-map=/work/renv=/usr/local/src/conda-prefix  -c mainfunctionsinC.cpp -o mainfunctionsinC.o
+Error in sourceCpp("mainfunctionsinC.cpp") : 
+  Error 1 occurred building shared library.
+
+WARNING: The tools required to build C++ code for R were not found.
+
+Please install GNU development tools including a C++ compiler.
+
+Execution halted

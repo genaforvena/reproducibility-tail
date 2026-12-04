@@ -46,7 +46,8 @@
     "reports/robinson2014-broom-tidy-lm/evidence/recipe-run.log",
     "reports/robinson2014-broom-tidy-lm/evidence/source-inspection.txt",
     "reports/robinson2014-broom-tidy-lm/evidence/conda-lock.txt",
-    "reports/robinson2014-broom-tidy-lm/impl/run.R"
+    "reports/robinson2014-broom-tidy-lm/impl/run.R",
+    "reports/robinson2014-broom-tidy-lm/evidence/recipe-attempt-01.txt"
   ],
   "replayed": []
 }

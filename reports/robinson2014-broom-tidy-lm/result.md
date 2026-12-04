@@ -9,3 +9,5 @@
 **Evidence.** `evidence/original-attempt.log` is the original package install and two paper-code runs. `evidence/recipe-run.log` records a full clean rebuild, archive hash checks, package install and two matching values. `evidence/source-inspection.txt` records the authors' session information, exact paper code locations (Section 2, lines 61–72), and broom package metadata. `evidence/conda-lock.txt` pins the environment. The implementation driver preserves those paper lines and extracts the registered coefficient in `impl/run.R`.
 
 G1, G2, G3 pass; G5 remains scheduled for the independent clean replay duty. G6 is not applicable.
+
+The first clean-recipe attempt failed at conda environment installation because the explicit lock capture included a display header. The failure and recovery are preserved in `evidence/recipe-attempt-01.txt`; the corrected full recipe passed from a clean scratch directory.

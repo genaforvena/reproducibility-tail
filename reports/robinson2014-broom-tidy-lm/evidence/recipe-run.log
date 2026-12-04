@@ -1,0 +1,32 @@
+== fetch pinned paper source, broom source, and micromamba
+af11bfbf29aab3a987c7d4b0c3350678d4f1dc9d6bde35397c7def94bf015460  /work/broom-paper.tar.gz
+3122dd8a24b9feadf88d30b78c75e372a6fc9eadec10e6a9593c046a5e985b8f  /work/broom-0.3.4.tar.gz
+/work/broom-paper.tar.gz: OK
+/work/broom-0.3.4.tar.gz: OK
+== install the exact recorded conda package set
+== unpack and install the authors’ unchanged broom source
+* installing *source* package ‘broom’ ...
+** this is package ‘broom’ version ‘0.3.4’
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (broom)
+== authors’ Section 2 example, twice in independent Rscript processes
+         term  estimate std.error  statistic      p.value
+1 (Intercept) 19.746223 5.2520617   3.759709 7.650466e-04
+2          wt -5.047982 0.4839974 -10.429771 2.518948e-11
+3        qsec  0.929198 0.2650173   3.506179 1.499883e-03
+VALUE wt_coefficient_estimate -5.047981982843277 
+         term  estimate std.error  statistic      p.value
+1 (Intercept) 19.746223 5.2520617   3.759709 7.650466e-04
+2          wt -5.047982 0.4839974 -10.429771 2.518948e-11
+3        qsec  0.929198 0.2650173   3.506179 1.499883e-03
+VALUE wt_coefficient_estimate -5.047981982843277 
+VALUE wt_coefficient_estimate -5.047981982843277

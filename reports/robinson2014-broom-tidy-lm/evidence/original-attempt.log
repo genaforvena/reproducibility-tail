@@ -1,0 +1,10 @@
+         term  estimate std.error  statistic      p.value
+1 (Intercept) 19.746223 5.2520617   3.759709 7.650466e-04
+2          wt -5.047982 0.4839974 -10.429771 2.518948e-11
+3        qsec  0.929198 0.2650173   3.506179 1.499883e-03
+VALUE wt_coefficient_estimate -5.047981982843277 
+         term  estimate std.error  statistic      p.value
+1 (Intercept) 19.746223 5.2520617   3.759709 7.650466e-04
+2          wt -5.047982 0.4839974 -10.429771 2.518948e-11
+3        qsec  0.929198 0.2650173   3.506179 1.499883e-03
+VALUE wt_coefficient_estimate -5.047981982843277 

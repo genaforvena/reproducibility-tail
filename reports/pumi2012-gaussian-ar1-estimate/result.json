@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "short": "pumi2012-gaussian-ar1-estimate",
+    "title": "Parameterization of Copulas and Covariance Decay of Stochastic Processes",
+    "year": 2012,
+    "doi": "10.48550/arXiv.1204.3339"
+  },
+  "field": "statistics (time-series parameterization and covariance decay)",
+  "field_class": "statistics",
+  "stack": "No runnable author software is linked; the registered source is a TeX manuscript.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 6.2 and Table 6.1, Gaussian AR(1) with true coefficient phi=0.5: mean estimated coefficient across 1,000 replications of length n=1,000, maximum lag m=1, seed 1; target is absent from the registered paper source.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "AR(1) mean estimate at phi=0.5",
+        "paper": 0.497,
+        "tol_abs": 0.001,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "not-applicable",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "Fetched the registered official arXiv source archive and inspected its primary TeX manuscript. It has six sections ending in Conclusions and Final Remarks; the Gaussian AR(1) example states rho_n=phi^|n| as a covariance parameterization. There is no Section 6.2/Table 6.1, 1,000-replication estimate, or reported mean 0.497. The claim and tolerance were not edited; no value was computed because the target is absent.",
+  "queue_commit": "d9888bfb64bf5f73fc37e8bae2c09efcd81797d6",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The queue record links only the official arXiv manuscript and states that no executable implementation or software repository is linked. The fetched source archive contains the TeX manuscript, not runnable author code.",
+    "log": "reports/pumi2012-gaussian-ar1-estimate/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/pumi2012-gaussian-ar1-estimate/recipe.sh",
+  "evidence": [
+    "reports/pumi2012-gaussian-ar1-estimate/claimed",
+    "reports/pumi2012-gaussian-ar1-estimate/evidence/arxiv-1204.3339v2-source.tar.gz",
+    "reports/pumi2012-gaussian-ar1-estimate/evidence/source-inspection.txt",
+    "reports/pumi2012-gaussian-ar1-estimate/evidence/original-attempt.log",
+    "reports/pumi2012-gaussian-ar1-estimate/note-to-scout.md",
+    "reports/pumi2012-gaussian-ar1-estimate/recipe.sh"
+  ],
+  "replayed": []
+}

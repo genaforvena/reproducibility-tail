@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-202 papers attempted.
+203 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 4 |
 | D | reimplemented only | 3 |
 | X | not reproduced, cause diagnosed | 7 |
-| - | blocked or not yet run | 42 |
+| - | blocked or not yet run | 43 |
 
-By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 14
-By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 11, Python 2, R 8, not-stated 6, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 41
+By field: astronomy 1, biology 2, ecology 1, numerics 152, other 5, physics 27, statistics 15
+By stack: C/C++ 27, Fortran 143, Java 1, MATLAB/Octave 11, Python 2, R 8, not-stated 7, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 42
 
 Data as of 2026-12-04T02:46:22Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-04T02:46:22Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-202 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+203 papers have been attempted in total. 7 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1117 candidates considered from 4 of 4 frames: 201 attempted (18%), 210 unreachable, 706 rejected.**
 
@@ -284,7 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 13 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 127 (did not run), not-possible 14 (no code exists to run), partial 14 (ran only through a workaround or for part of the claim), succeeded 48 (ran as documented).
 
 ## Results
 
@@ -583,6 +583,7 @@ Authors' original artifact, among all attempted papers: failed 127 (did not run)
 | [piessens1973-bromin-453](reports/piessens1973-bromin-453/result.md) | numerics · 1973 · Fortran | The shipped driver's TEST01 (N = 6, S = 0.00000) prints the 12 values in the shipped res file (XR, XI, WR, WI for three abscissas); the run must reproduce them to absolute tolerance 1e-3 (fixed in the queue entry). The claim is artifact-reference: the paper's own values were not located (paywalled), so this checks the shipped code against its shipped output. (TEST01 N=6 S=0 row 3 WI) [shipped reference output] | 13.1079 ± 0.001 | 13.1079 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [piessens1991-quadpack-691](reports/piessens1991-quadpack-691/result.md) | numerics · 1991 · Fortran | The DQXGS numerical approximation for the integral of sqrt(x/(1-x))*log(x) on (0,1), at RTOL=1e-13 and ATOL=1e-20, compared with the exact integral printed in the authors' DTEST driver. (DQXGS integral estimate at RTOL=1e-13) [shipped reference output] | -0.60679 ± 1e-12 | -0.606789 | 1.23326e-06 | 123325991% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [preusser1990-c1c2-684](reports/preusser1990-c1c2-684/result.md) | numerics · 1990 · Fortran | PROGRAM DFC1C2 (default REAL build) prints COMPUTED VALUE for Z(44,3) on the example's rectangular grid that agrees with the author's expected constant 3.035646151154, tolerance 1e-3 absolute, fixed in the queue entry. (Z(44,3) of DFC1C2 (default REAL build)) [shipped reference output] | 3.03565 ± 0.001 | 3.03551 | -0.000138949 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
+| [pumi2012-gaussian-ar1-estimate](reports/pumi2012-gaussian-ar1-estimate/result.md) | statistics · 2012 · not-stated | Section 6.2 and Table 6.1, Gaussian AR(1) with true coefficient phi=0.5: mean estimated coefficient across 1,000 replications of length n=1,000, maximum lag m=1, seed 1; target is absent from the registered paper source. (AR(1) mean estimate at phi=0.5) | 0.497 ± 0.001 | – | – | – | not-applicable | ✓ · · · | - | blocked | never clean |
 | [punzo2016-wine-cnm-bic](reports/punzo2016-wine-cnm-bic/result.md) | statistics · 2016 · R | Section 7.3 (wine data), Table 11, CNMs row: BIC-selected (G, parsimonious structure) over G in {1,2,3,4} and the 14 structures, labels ignored, seed 1 (selected_G) | 3 ± 0 | 3 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [punzo2016-wine-cnm-bic](reports/punzo2016-wine-cnm-bic/result.md) | statistics · 2016 · R | Section 7.3 (wine data), Table 11, CNMs row: BIC-selected (G, parsimonious structure) over G in {1,2,3,4} and the 14 structures, labels ignored, seed 1 (selected_structure_index) | 7 ± 0 | 7 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [purcell2011-fig5-hopf](reports/purcell2011-fig5-hopf/result.md) | biology · 2011 · MATLAB/Octave | Input concentration I (nM) of the Hopf bifurcation of equilibrium c1, Figure 5 caption (~7 nM) (Hopf input I (nM)) | 7 ± 0.5 | 7.1875 | 0.1875 | 38% | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-03 ok |

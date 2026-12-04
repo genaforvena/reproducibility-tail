@@ -1,0 +1,9 @@
+Registered source: https://arxiv.org/src/1204.3339v2
+Fetched in tools/sandbox.sh --fetch on 2026-12-04; archive SHA-256:
+a464cadc0b4f16a9c2222a2267630310241d2067174ded013b682de5f92a2312  arxiv-1204.3339v2-source.tar.gz
+
+Extracted primary manuscript: decay_2.tex
+Lines 61-69 identify the paper as “Parameterization of Copulas and Covariance Decay of Stochastic Processes” by Guilherme Pumi and Sílvia R.C. Lopes. The abstract describes constructing processes by parameterizing copulas and covariance decay.
+Lines 76, 88, 167, 225, 260, and 418 show the six section headings: Introduction; Preliminaries; Archimedean Family; Extreme Value Copulas; General Theory; Conclusions and Final Remarks.
+Lines 303-309 give the Gaussian copula examples, including rho_n=phi^|n| for a Gaussian AR(1) process. This is a covariance parameterization, not a Monte Carlo parameter-estimation procedure.
+The manuscript has no table environment, no Table 6.1, and no reported mean estimate 0.497. Targeted search for table environments, “Table 6.1”, “0.497”, and 1,000-replication mean-estimation text returned no matches.

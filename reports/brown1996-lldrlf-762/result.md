@@ -14,9 +14,9 @@
 
 **Patch (build-only).** `verify_sources.py` manifests: pre = mid, 5 files compared, nothing modified, removed or added in the tree. Build tool changes: none. Kind `build-only`, so G2 is not needed.
 
-**Gates.** G1 pass (failed original attempt logged). G2 n/a (build-only). G3 pass (two passes in fresh run directories give the same value). G5 pending: a clean replay is run next, see the ledger.
+**Gates.** G1 pass (failed original attempt logged). G2 n/a (build-only). G3 pass (two passes in fresh run directories give the same value). G5 pass: the clean replay on 2026-12-04 rebuilt and reran the recipe in the sandbox, printed `VALUE logf_W-1000 -1.4180151734062165E+03`, and agreed with the recorded value. Full replay output: `evidence/replay-2026-12-04T115413Z.log`.
 
-**Evidence.** `reports/brown1996-lldrlf-762/evidence/`: archive hash check, gfortran version, unpack listing, shipped RES1, manifests, build log, run-pass1 and run-pass2 outputs, recipe run log.
+**Evidence.** `reports/brown1996-lldrlf-762/evidence/`: archive hash check, gfortran version, unpack listing, shipped RES1, manifests, build log, run-pass1 and run-pass2 outputs, recipe run log, and the fresh clean replay log.
 
 **Environment pins.** GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0; `tools/sandbox.sh` (bwrap, no network after fetch); archive sha256 `a4d88389baadaec61bce2de0ea4c28d76c53996ba0e25b5e55d901e67c9a4b51`.
 

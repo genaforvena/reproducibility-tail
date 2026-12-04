@@ -1,0 +1,31 @@
+== fetch: 762.gz (sha256 checked, gunzip); gfortran 16 into /work/env16 if missing
+/work/762.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack: verbatim here-document bodies into the archive's directory tree (no shell archive is executed)
+/work/tree/Doc/readme
+/work/tree/Drivers/Dp/RES1
+/work/tree/Drivers/Dp/driver1.f
+/work/tree/Drivers/Dp/driver2.f
+/work/tree/Src/Dp/others.f
+/work/tree/Src/Dp/port.f
+/work/tree/Src/Dp/src.f
+== G1 original attempt: no makefile is shipped; compile the authors' sources with the sandbox toolchain as shipped
+g77: not on PATH
+no Fortran compiler on PATH: build cannot start (exit 127)
+== G1 retry with gfortran from the sandbox env16 (compiler only; no source change)
+Warning: Deleted feature: Assigned GOTO statement at (1)
+others.f exit=0
+== manifest pre (right after unpack, before any patch)
+== patch step: none in the tree (the driver is compiled from the authors' name, outside the tree)
+== manifest mid (immediately before the build commands)
+== build pass: gfortran -O2 on the authors' double-precision sources and driver1.f (5 commands)
+build_exit=0
+== manifest post (after the build)
+brown1996-lldrlf-762: patch kind build-only: compared 5; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+== driver input file (no, no, no; blank lines for PAUSE; no to continue)
+804 /work/stdin.txt
+== run pass 1 (-O2 build): timeout 120, stdout is the driver's table
+== run pass 2: fresh run directory, same built binary (new directory, new process)
+OBSERVED pass1 logf_W-1000 -1.4180151734062165E+03
+OBSERVED pass2 logf_W-1000 -1.4180151734062165E+03
+VALUE logf_W-1000 -1.4180151734062165E+03

@@ -1,0 +1,4 @@
+Development attempt 1 (not the published-artifact attempt)
+
+Command: tools/sandbox.sh kuriki2011-abstract-tube-k4-count -- python3 /work/impl/abstract_tube.py
+The initial tableau transcription looped on J=(0,) and hit its 10,000 pivot guard. The trace showed RHS signs unchanged at i0=2 and repeated j0=2. That implementation was abandoned; no result was taken from it. The final implementation uses exact Fourier–Motzkin elimination over the registered perturbed inequalities.

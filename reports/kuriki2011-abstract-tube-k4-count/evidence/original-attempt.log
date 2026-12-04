@@ -1,0 +1,6 @@
+Original artifact attempt (G1)
+
+Command: tools/sandbox.sh --fetch kuriki2011-abstract-tube-k4-count -- bash -lc 'curl -fL --retry 2 https://arxiv.org/src/1110.2824v1 -o /work/source.tar.gz && sha256sum /work/source.tar.gz && tar -tzf /work/source.tar.gz'
+Environment: tools/sandbox.sh fetch scope; no paper executable was run.
+Observed archive SHA-256: 80a68f3f166ee081fb45c4a980f72d059a6f57d6349bdcd028a2b9682b4e33ca
+Members: SR.eps, TK5.eps, pivot-arxiv-13oct2011.bbl, pivot-arxiv-13oct2011.tex, ws-procs9x6.bst, wstmp.cls. The archive has the paper source and figures, but no R prototype, executable code, or driver. Original artifact outcome: not-possible.

@@ -24,12 +24,12 @@
         "name": "class_d_n600_c4_max_error",
         "paper": 0.00112,
         "tol_abs": 5e-06,
-        "ours": null
+        "ours": 0.00112
       }
     ]
   },
   "basis": "patched",
-  "verdict": "blocked",
+  "verdict": "reproduced",
   "cause": null,
   "attempt": "bash reports/y12m-class-d-n600-error/recipe.sh",
   "queue_commit": "18fc170875feab8c8556723d0d3404c0100d9fd4",
@@ -42,10 +42,10 @@
   "gates": {
     "G1": "pass",
     "G2": "pass",
-    "G3": "fail",
+    "G3": "pass",
     "G5": "na",
     "G6": "na",
-    "cross_check": "Two direct sandbox runs agree with the reference at 1.12E-03, but the clean recipe attempt stopped before compiling because it copied /work/itime.f onto itself; the recipe is corrected, clean execution remains unverified."
+    "cross_check": "The clean recipe rebuilt the pinned GNU Fortran 16.2.0 environment, compiled the authors' Y12M source with the timing-only shim, ran the registered input twice in separate sandbox directories, and compared the complete outputs. Both report the first class-d n=600, c=4 maximum error as 1.12E-03, matching the registered 0.00112 within 5e-06."
   },
   "recipe": "reports/y12m-class-d-n600-error/recipe.sh",
   "evidence": [
@@ -60,6 +60,7 @@
     "reports/y12m-class-d-n600-error/evidence/pass1.log",
     "reports/y12m-class-d-n600-error/evidence/pass2.log",
     "reports/y12m-class-d-n600-error/evidence/recipe-attempt-1.log",
+    "reports/y12m-class-d-n600-error/evidence/recipe-attempt-3.log",
     "reports/y12m-class-d-n600-error/impl/itime.f"
   ]
 }

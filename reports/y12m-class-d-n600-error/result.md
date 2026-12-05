@@ -4,7 +4,7 @@
 
 The registered artifact reference is the first class-d case in Netlib's `y12m/ex/maind.d`: input `1 600 600 600 4 44 204`, with the first solve at `n=600`, `c=4`. The reported metric is `the largest error is: 1.12e-03`, defined by the driver as `max_i abs(b(i)-1.)`. The registered absolute tolerance is `5e-6`, half the reference's last printed unit.
 
-Both direct sandboxed runs print `1.12E-03` for that first case. Difference from the registered value is zero at the reference's recorded precision. The clean recipe attempt rebuilt the environment and sources, then stopped at a redundant copy of the timing shim before compiling. The verdict is therefore **blocked** pending a clean recipe run, basis **patched**.
+The clean recipe rebuilt the environment and sources, ran the registered input twice from separate sandbox directories, and compared the complete outputs. Both runs print `1.12E-03` for the first case. Difference from the registered value is zero at the reference's recorded precision, within the registered `5e-6` tolerance. The verdict is **reproduced**, basis **patched**.
 
 ## Artifact and patch basis
 
@@ -23,7 +23,8 @@ The environment uses GNU Fortran 16.2.0 (`conda-forge gcc 16.2.0-7`); all resolv
 - `evidence/reference/maind.d` is the shipped reference, hash `88f4e154a55935f1635cfee6381b4789342e6a92117881d80e1f50fa26a1bbaa`.
 - `evidence/source-hashes.txt` records every fetched source hash; the registered hashes match.
 - `evidence/original-attempt-g1.log` records the unresolved dependencies in the registered source set. `evidence/original-attempt-no-timer.log` records the remaining `itime` link failure before the compatibility function.
-- `evidence/pass1.log` and `evidence/pass2.log` are the two successful sandbox runs. Both report the first-case error as `1.12E-03`.
+- `evidence/pass1.log` and `evidence/pass2.log` are the two successful sandbox runs from the clean recipe. Both report the first-case error as `1.12E-03`; the recipe compared them byte-for-byte.
+- `evidence/recipe-attempt-3.log` records a successful clean recipe invocation, including the pinned compiler version and `VALUE class_d_n600_c4_max_error 1.12E-03`.
 - `evidence/environment-lock.txt` pins the compiler environment. `impl/itime.f` is the only new implementation code.
 
-The recipe copy error is fixed in `recipe.sh`. Next action is to rerun that recipe from an empty scratch directory; only then can the verdict be changed to reproduced and G3 passed. G5 clean replay remains pending after that.
+The redundant output-copy error is fixed in `recipe.sh`; the clean run now succeeds. G3 passes. G5 remains pending the scheduled independent clean replay.

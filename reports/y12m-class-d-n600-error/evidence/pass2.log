@@ -1,5 +1,67 @@
-Command: tools/sandbox.sh y12m-class-d-n600-error -- bash -c 'cd /work/run2; printf "1 600 600 600 4 44 204\n" | /work/bin/micromamba run -p /work/env /work/maind'
-Observed output excerpt from the sandbox run:
+ indexp,nstart,nincr,nend,cstart,cincr,cend:
+           1         600         600         600           4          44         204
 1matrix of class d,with parameters n= 600  c=   4
+0the number of non-zero elements in the original matrix is equal to:              2455
+ subs after y12mae:         0.00
 0the largest error is:   1.12E-03
-The full direct-run output was returned in the wake transcript; this excerpt records the registered first case.
+0the largest number of elements in a:    3334
+0the number of collections in row list   0
+0the number of collections in column list   0
+0the largest element in original matrix  1.00E+03
+0the largest element in lu-matrix  5.02E+03
+0the growth factor is:  5.02E+00
+0the minimal pivotal element  1.00E+00
+0the drop tolerance:   1.00E-12,     the stability factor:   1.60E+01
+0the error diagnostic parameter =    0
+1matrix of class d,with parameters n= 600  c=  48
+0the number of non-zero elements in the original matrix is equal to:              2455
+ subs after y12mae:         0.00
+0the largest error is:   2.34E-03
+0the largest number of elements in a:    6483
+0the number of collections in row list   0
+0the number of collections in column list   0
+0the largest element in original matrix  1.00E+03
+0the largest element in lu-matrix  1.01E+05
+0the growth factor is:  1.01E+02
+0the minimal pivotal element  9.69E-02
+0the drop tolerance:   1.00E-12,     the stability factor:   1.60E+01
+0the error diagnostic parameter =    0
+1matrix of class d,with parameters n= 600  c=  92
+0the number of non-zero elements in the original matrix is equal to:              2455
+ subs after y12mae:         0.00
+0the largest error is:   3.29E-04
+0the largest number of elements in a:    6064
+0the number of collections in row list   0
+0the number of collections in column list   0
+0the largest element in original matrix  1.00E+03
+0the largest element in lu-matrix  9.36E+03
+0the growth factor is:  9.36E+00
+0the minimal pivotal element  7.40E-01
+0the drop tolerance:   1.00E-12,     the stability factor:   1.60E+01
+0the error diagnostic parameter =    0
+1matrix of class d,with parameters n= 600  c= 136
+0the number of non-zero elements in the original matrix is equal to:              2455
+ subs after y12mae:         0.00
+0the largest error is:   6.92E-04
+0the largest number of elements in a:    5976
+0the number of collections in row list   0
+0the number of collections in column list   0
+0the largest element in original matrix  1.00E+03
+0the largest element in lu-matrix  2.98E+04
+0the growth factor is:  2.98E+01
+0the minimal pivotal element  6.29E-01
+0the drop tolerance:   1.00E-12,     the stability factor:   1.60E+01
+0the error diagnostic parameter =    0
+1matrix of class d,with parameters n= 600  c= 180
+0the number of non-zero elements in the original matrix is equal to:              2455
+ subs after y12mae:         0.00
+0the largest error is:   8.92E-04
+0the largest number of elements in a:    5843
+0the number of collections in row list   0
+0the number of collections in column list   0
+0the largest element in original matrix  1.00E+03
+0the largest element in lu-matrix  1.06E+05
+0the growth factor is:  1.06E+02
+0the minimal pivotal element  2.30E+00
+0the drop tolerance:   1.00E-12,     the stability factor:   1.60E+01
+0the error diagnostic parameter =    0

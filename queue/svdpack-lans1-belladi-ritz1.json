@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Large Scale Singular Value Computations",
+    "authors": [
+      "Michael W. Berry"
+    ],
+    "year": 1992,
+    "venue": "International Journal of Supercomputer Applications, 6(1), 13\u201349",
+    "doi": null,
+    "url": "https://netlib.org/svdpack/ijsa.ps"
+  },
+  "code": {
+    "url": "https://netlib.org/svdpack/las1",
+    "archive": "Netlib SVDPACK source file las1 fetched 2026-12-05; SHA-256 de86d9db55e39052f34b304c2d0d8f9724652626e083c44f702162a2082cde8c",
+    "commit": "Netlib file fetched 2026-12-05; no version tag stated"
+  },
+  "field": "numerics (sparse singular value computations)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "The first computed Ritz value in the shipped SVDPACK sample output `lao9`, for the BELLCORE ADI term-document matrix (transposed) and the LAS1 cyclic eigenproblem. Sample parameter file `lai5` selects BELLADI, LANMAX=82, MAXPRS=10, interval [-1e-30,1e-30], vectors true, KAPPA=1e-6; sample sparse matrix is `lai7`. The output labels the first computed Ritz value as -2.07867600616909E+01.",
+    "metric": "First computed Ritz value reported by the LAS1 Lanczos iteration for the sample BELLADI input; it is an output of the iterative numerical method.",
+    "paper_value": "Not used: the shipped test output is the oracle.",
+    "reference": {
+      "file": "lao9",
+      "sha256": "af555d9a21c1397cbf2876f2138f63dd5389b169107ff0afdd0e6ac77ff3a9a7",
+      "archive": "https://netlib.org/svdpack/lao9"
+    },
+    "values": [
+      {
+        "name": "belladi_las1_ritz1",
+        "paper": -20.7867600616909,
+        "tol_abs": 5e-14
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-14,
+      "basis": "Fixed before any run. The shipped reference prints this Ritz value to 14 digits after the decimal point in scientific notation; 5e-14 is half one unit in the last printed decimal."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 15,
+    "basis": "A single sparse 456-by-456 Lanczos example with 82 maximum steps is expected to complete well under one CPU hour.",
+    "data_size": "The sample sparse matrix and parameter file are small; no external data is required.",
+    "data_licence": "No licence statement located in the Netlib package."
+  },
+  "why": "SVDPACK is a public Fortran sparse SVD package with a supplied parameter file, sample sparse matrix, and computed Ritz-value output that exercises the numerical method.",
+  "registered": "2026-12-05T15:54:27Z"
+}

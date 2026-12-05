@@ -64,7 +64,14 @@
     "reason": "The archive's single file holds six unnamed main programs (four subroutines then six test drivers, as its own header states); gfortran reports 'Two main PROGRAMs' at link/compile, so no single executable exists as shipped.",
     "log": "reports/carlson1981-elliptic-577/evidence/original-attempt-build.log"
   },
-  "diagnostics": {},
+  "diagnostics": {
+    "replay_2026_12_04": {
+      "disposition": "failed replay environment; not a numerical change",
+      "evidence": "reports/carlson1981-elliptic-577/evidence/replay-2026-12-04T125123Z.log",
+      "cause": "micromamba download returned HTTP 500; gfortran was absent, so build and run exited 127; recipe nevertheless exited successfully after printing an empty VALUE token",
+      "repair": "recipe now exits nonzero when the driver yields no numeric value; keep the CHANGED replay entry and do not replay this result again"
+    }
+  },
   "second_pass": null,
   "queue_commit": "42cf91ea377a6dee45392159e699f39cab622bde",
   "recipe": "reports/carlson1981-elliptic-577/recipe.sh",

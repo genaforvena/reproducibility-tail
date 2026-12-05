@@ -80,4 +80,6 @@ grep -n "run_exit" "$E/run-pass1.txt"
 # Observed value: the output row whose X,Y,Z,P are 2,3,4,5 (set 22), column RJ, D-format converted to a number.
 val() { awk '{ if (NF>=6) { a=$2; b=$3; c=$4; d=$5; e=$6; gsub(/D/,"E",a); gsub(/D/,"E",b); gsub(/D/,"E",c); gsub(/D/,"E",d); gsub(/D/,"E",e);
   if (a+0==2 && b+0==3 && c+0==4 && d+0==5) { printf "%.17g\n", e+0; exit } } }' "$1"; }
-echo "VALUE rj_2345 $(val "$E/run-pass1.txt")"
+value="$(val "$E/run-pass1.txt")"
+if [[ -z "$value" ]]; then echo "ERROR: RJ driver produced no value (inspect run-pass1.txt)" >&2; exit 1; fi
+echo "VALUE rj_2345 $value"

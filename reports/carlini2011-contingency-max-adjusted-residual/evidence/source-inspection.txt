@@ -1,0 +1,27 @@
+Paper source: Fabio Carlini and Fabio Rapallo, “Outliers and patterns of outliers in contingency tables with Algebraic Statistics,” arXiv:1102.0927v2 (5 Oct 2011), https://arxiv.org/html/1102.0927v2
+Inspected: 2026-12-05, official arXiv HTML page, Section 3, Example 1 (web retrieval lines 160–176).
+
+The paper's Eq. (5) is a 4x4 table:
+  7 2 2 2
+  2 2 2 2
+  2 2 2 2
+  3 2 2 2
+
+Immediately after Eq. (5), the paper defines the adjusted residual as
+  Z_ij = (f_ij - f_i+ f_+j/N) / sqrt(f_i+ (N-f_i+) f_+j (N-f_+j) / N^3),
+where N is the sample size and f_i+, f_+j are row and column sums. It reports
+z = 1.5670 as the largest adjusted residual. The dimensions in the queue's
+descriptive rationale say 3x4; the published example is 4x4. The registered
+claim location, statistic, value, and tolerance identify this Example 1
+calculation; no registered field or tolerance was changed.
+
+The supplied arXiv source archive was fetched inside the sandbox from
+https://arxiv.org/src/1102.0927v2. SHA-256:
+ff17c358643481bbed7a6dcd72c6955f2d7748a0d983ea6e3c9ff7938b1d7502
+Its complete tar listing is `decsci.bst`, `patterns_Arx.bbl`, and
+`patterns_Arx.tex`; it contains the manuscript sources but no executable
+program or driver to run. The fetching and listing command, including an
+initial shell-invocation error, is recorded in original-attempt.log.
+
+The implementation in ../impl/adjusted_residual.py transcribes only the
+published table and formula. There are no unstated parameters or random seeds.

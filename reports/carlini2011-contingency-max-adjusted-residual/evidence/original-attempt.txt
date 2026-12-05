@@ -1,0 +1,12 @@
+Attempt 1 (failed before fetch; command shell mismatch):
+Command: tools/sandbox.sh --fetch carlini2011-contingency-max-adjusted-residual -- sh -c 'set -euo pipefail; curl -fsSL https://arxiv.org/src/1102.0927v2 -o /work/arxiv-source.tar; sha256sum /work/arxiv-source.tar; file /work/arxiv-source.tar; tar -tzf /work/arxiv-source.tar | head -80'
+Exit: 2
+Output: sh: 1: set: Illegal option -o pipefail
+Disposition: retry with bash -c; no paper code executed.
+
+ff17c358643481bbed7a6dcd72c6955f2d7748a0d983ea6e3c9ff7938b1d7502  /work/arxiv-source.tar
+/work/arxiv-source.tar: gzip compressed data, last modified: Thu Oct  6 00:01:59 2011, from Unix, original size modulo 2^32 92160
+decsci.bst
+patterns_Arx.bbl
+patterns_Arx.tex
+Exit: 0

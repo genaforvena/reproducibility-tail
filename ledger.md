@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-232 papers attempted.
+233 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 48 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 6 |
-| D | reimplemented only | 8 |
+| D | reimplemented only | 9 |
 | X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 58 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 157, other 5, physics 28, statistics 35
-By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 17, Python 2, R 21, not-stated 12, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 70, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 157, other 5, physics 28, statistics 36
+By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 17, Python 2, R 21, not-stated 13, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 71, 2020 1
 
-Data as of 2026-12-05T08:17:25Z (the newest replay or funnel entry).
+Data as of 2026-12-05T08:23:23Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-232 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+233 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1238 candidates considered from 4 of 4 frames: 230 attempted (19%), 210 unreachable, 798 rejected.**
 
@@ -285,7 +285,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 136 (did not run), not-possible 25 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 54 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 136 (did not run), not-possible 26 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 54 (ran as documented).
 
 ## Results
 
@@ -373,6 +373,7 @@ Authors' original artifact, among all attempted papers: failed 136 (did not run)
 | [businger1969-csvd-358](reports/businger1969-csvd-358/result.md) | numerics · 1969 · Fortran | The first (largest) singular value returned by Algorithm 358 CSVD for TEST01's fixed-seed 5x5 complex matrix. (TEST01 largest singular value) [shipped reference output] | 2.43285 ± 1e-05 | 2.43285 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [cabay1997-vecpade-766](reports/cabay1997-vecpade-766/result.md) | numerics · 1997 · Fortran | ? (System S, z**1 coefficient matrix, entry (2,3), times 37 (RES1 value -131)) | -131 ± 0.5 | -131 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [caliari2008-padua2d-886](reports/caliari2008-padua2d-886/result.md) | numerics · 2008 · Fortran | Normalized true error of the Padua interpolant at degree 60 for the Franke function F1 on the unit square (drvrec, FAMILY 1, NTG1 100), Table I of the pre-publication draft: 2E-11. Absolute tolerance 5e-12 (the printed value stands for [1.5E-11, 2.5E-11]). Registered 2026-11-27T03:28Z. (normalized true error, F1, degree 60, square) | 2e-11 ± 5e-12 | 2.468e-11 | 4.68e-12 | 94% ⚠ | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |
+| [carlini2011-contingency-max-adjusted-residual](reports/carlini2011-contingency-max-adjusted-residual/result.md) | statistics · 2011 · not-stated | Section 3, Example 1, synthetic 3x4 contingency table and adjusted residual calculation; maximum absolute adjusted residual under the independence model. (Maximum absolute adjusted residual for Example 1 table) | 1.567 ± 0.0001 | 1.56697 | -3.33075e-05 | 33% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [carlson1981-elliptic-577](reports/carlson1981-elliptic-577/result.md) | numerics · 1981 · Fortran | RJ(2,3,4,5) from the Algorithm 577 subroutine RJ, called with ERRTOL = 1.D-3 by the RJ test driver (check value in the driver comment: 0.14297 57966 71567 53833 23308). Registered tol_abs 1.4297579667156755e-4 (ERRTOL 1e-3 times the value). (rj_2345) [shipped reference output] | 0.142976 ± 0.000142976 | 0.142976 | -2.77556e-17 | 0% | patched (build-only) | ✓ ✓ ✓ ✗ | B | reproduced | 2026-12-04 CHANGED |
 | [castruccio-huser-genton2015-reich-shaby-rre-alpha-q2](reports/castruccio-huser-genton2015-reich-shaby-rre-alpha-q2/result.md) | statistics · 2015 · MATLAB/Octave | Section 4.2, Table 1, Reich–Shaby model, tau=0.1, alpha=0.3, q=2; registered seed 1. (Root relative efficiency, alpha-hat, tau=0.1, alpha=0.3, q=2) | 76 ± 5 | – | – | – | not-applicable | · · · · | - | blocked | never clean |
 | [celledoni2010-frb-903](reports/celledoni2010-frb-903/result.md) | numerics · 2010 · Fortran | Line 14 of the shipped reference output Fortran77/Drivers/out_example0.dat (inside 903.zip): the first component of the output angular momentum PIOUT(1) after one exact step (Np = 0) of length h = 0.1 for the free rigid body, from init_example0.dat. Registered value -0.7088447919224319, absolute tolerance 1e-10, fixed before any run. The claim is the code's own printed output, not a table value from the paper. (PIOUT1_h0p1) [shipped reference output] | -0.708845 ± 1e-10 | -0.708845 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |

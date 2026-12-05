@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "carlini2011-contingency-max-adjusted-residual",
+    "title": "Outliers and patterns of outliers in contingency tables with Algebraic Statistics",
+    "year": 2011,
+    "doi": null
+  },
+  "field": "statistics (algebraic statistics, contingency tables)",
+  "stack": "The paper does not state a code language; the calculation was reimplemented in Python 3.12.3.",
+  "claim": {
+    "text": "Section 3, Example 1, synthetic 3x4 contingency table and adjusted residual calculation; maximum absolute adjusted residual under the independence model.",
+    "values": [
+      {
+        "name": "Maximum absolute adjusted residual for Example 1 table",
+        "paper": 1.5670,
+        "tol_abs": 0.0001,
+        "ours": 1.5669666925
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched the registered authors' arXiv source archive; it contains the manuscript and bibliography but no executable artifact. Implemented the paper's Example 1 table and adjusted-residual formula from Section 3; two clean sandbox recipe runs agree.",
+  "queue_commit": "4e7597c5990ad4c82579729c1e46d4e76dbd909d",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered arXiv source archive contains only a bibliography style file, bibliography, and manuscript; it has no executable program or driver to run.",
+    "log": "reports/carlini2011-contingency-max-adjusted-residual/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/carlini2011-contingency-max-adjusted-residual/recipe.sh",
+  "evidence": [
+    "reports/carlini2011-contingency-max-adjusted-residual/evidence/original-attempt.txt",
+    "reports/carlini2011-contingency-max-adjusted-residual/evidence/source-inspection.txt",
+    "reports/carlini2011-contingency-max-adjusted-residual/evidence/recipe-runs.txt",
+    "reports/carlini2011-contingency-max-adjusted-residual/evidence/recipe-pass1.txt",
+    "reports/carlini2011-contingency-max-adjusted-residual/evidence/recipe-pass2.txt",
+    "reports/carlini2011-contingency-max-adjusted-residual/impl/adjusted_residual.py",
+    "reports/carlini2011-contingency-max-adjusted-residual/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-05T08:23:19Z",
+      "value": 1.5669666925,
+      "ok": true
+    },
+    {
+      "utc": "2026-12-05T08:23:23Z",
+      "value": 1.5669666925,
+      "ok": true
+    }
+  ],
+  "stack_class": "not-stated",
+  "field_class": "statistics"
+}

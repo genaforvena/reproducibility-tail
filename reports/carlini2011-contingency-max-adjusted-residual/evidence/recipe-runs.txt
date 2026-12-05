@@ -1,0 +1,7 @@
+Pass 1 command: env LOG=reports/carlini2011-contingency-max-adjusted-residual/evidence/recipe-pass1.log bash reports/carlini2011-contingency-max-adjusted-residual/recipe.sh
+Pass 1 output: Python 3.12.3; VALUE Maximum absolute adjusted residual for Example 1 table 1.5669666925
+
+Pass 2 command: env LOG=reports/carlini2011-contingency-max-adjusted-residual/evidence/recipe-pass2.log bash reports/carlini2011-contingency-max-adjusted-residual/recipe.sh
+Pass 2 output: Python 3.12.3; VALUE Maximum absolute adjusted residual for Example 1 table 1.5669666925
+
+Both passes used the same CPython 3.12.3 interpreter and Python standard library only. Each recipe removed the paper-specific scratch directory before copying the implementation into it, then executed it only via tools/sandbox.sh with networking disabled. Both runs completed successfully.

@@ -1,0 +1,2 @@
+Python 3.12.3
+VALUE Maximum absolute adjusted residual for Example 1 table 1.5669666925

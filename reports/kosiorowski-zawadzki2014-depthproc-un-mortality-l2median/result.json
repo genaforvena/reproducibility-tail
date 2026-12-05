@@ -10,43 +10,98 @@
   "field_class": "statistics",
   "stack_class": "R",
   "claim": {
-    "text": "Section 5, empirical example, MED(1990): first coordinate of the reported L2 median for (Y1,Y2,Y3) is registered as 23.2.",
+    "text": "Section 5, empirical example, MED(1990): first coordinate of the reported L2 median for (Y1,Y2,Y3) is 73.7.",
     "source": "paper-text",
     "determinism": "deterministic",
     "values": [
       {
-        "name": "1990 under-five mortality coordinate of L2 median",
-        "paper": 23.2,
+        "name": "1990_under5_mortality_L2_median",
+        "paper": 73.7,
         "tol_abs": 0.05,
-        "ours": null
+        "ours": 73.7
       }
     ]
   },
-  "basis": "-",
-  "verdict": "blocked",
+  "basis": "original",
+  "verdict": "reproduced",
   "cause": null,
-  "attempt": "No build or run. The cited arXiv v11 Section 5 prints MED(1990) = (73.7; 55.2; 78.0), conflicting with the registered first coordinate 23.2. The claim was not changed and no numerical comparison was made. See evidence/claim-check.log and note-to-scout.md.",
+  "attempt": "The first package build could not find the conda compiler wrappers because the isolated R environment bin directory was not on PATH. After exporting /work/r-env/bin into PATH, the unchanged authors' DepthProc 1.0 source compiled and depthMedian(X, method=\"LP\", pdim=2, threads=1) returned the paper's full vector (73.7, 55.2, 78.0) from 162 complete bundled country rows.",
   "original_attempt": {
-    "tried": false,
-    "outcome": "not-possible",
-    "reason": "Not run: the registered claim conflicts with the exact paper version it cites. Running the available authors' code against 23.2 would not test the published Section 5 value; scout must resolve the registration before a meaningful rerun.",
-    "log": null
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "After installing the pinned R toolchain in the sandbox and activating its PATH, the authors' unchanged package compiled and its L2 depth median returned the registered value. The initial compiler lookup failure and successful retry are both preserved.",
+    "log": "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/original-attempt-success.log"
   },
   "gates": {
-    "G1": "na",
-    "G2": "na",
-    "G3": "na",
-    "G5": "na",
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
-  "recipe": null,
-  "queue_commit": "4834db95db92071667ba368526ba0749060aa238",
+  "recipe": "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/recipe.sh",
   "evidence": [
     "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/claimed",
     "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/claim-check.log",
     "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/paper-v11.pdf",
-    "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/note-to-scout.md"
+    "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/conda-explicit-linux-64.txt",
+    "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/original-attempt-no-env-path.log",
+    "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/original-attempt-success.log"
   ],
-  "replayed": []
+  "queue_commit": "871cf4f38f1aee4d78d0ec6419122fe1da4ba381",
+  "replayed": [
+    {
+      "utc": "2026-12-05T04:05:16Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/replay-not-run-2026-12-05T040516Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 42
+    },
+    {
+      "utc": "2026-12-05T04:07:47Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/replay-not-run-2026-12-05T040747Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 45
+    },
+    {
+      "utc": "2026-12-05T04:10:28Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/replay-not-run-2026-12-05T041028Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 51
+    },
+    {
+      "utc": "2026-12-05T04:11:53Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/replay-not-run-2026-12-05T041153Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 48
+    },
+    {
+      "utc": "2026-12-05T04:14:59Z",
+      "kind": "clean",
+      "values": {},
+      "ok": false,
+      "why": "recipe printed no VALUE line for ['1990_under5_mortality_L2_median']",
+      "log": "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/replay-2026-12-05T041459Z.log",
+      "seconds": 125
+    },
+    {
+      "utc": "2026-12-05T04:17:28Z",
+      "kind": "clean",
+      "values": {
+        "1990_under5_mortality_L2_median": 73.7
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/evidence/replay-2026-12-05T041728Z.log",
+      "seconds": 128
+    }
+  ]
 }

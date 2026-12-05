@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "FDLIBM Version 5.3 release README",
+    "authors": [
+      "Sun Microsystems, Inc."
+    ],
+    "year": 2002,
+    "venue": "Sun FDLIBM 5.3; archival software listing identifies this copy as revised October 2002",
+    "doi": null,
+    "url": "https://netlib.org/fdlibm/readme"
+  },
+  "code": {
+    "url": "https://www.validlab.com/software/fdlibm53.tar.gz",
+    "archive": "sha256 9e2c9c1601039d55da2ae0c5d9d2b5d88a3bc877e6ac9bff781c1f60c4faec99",
+    "commit": "FDLIBM 5.3 archive; ValidLab software page says revised October 2002; downloaded 2026-12-05"
+  },
+  "field": "numerics (IEEE double-precision special functions)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "fdlibm53/README, Section 4, Example 2: the printed output for the mode set to _IEEE_ is `IEEE: y0(1e300) = -1.36813604503424810557e-151`.",
+    "metric": "The binary64 value returned by the FDLIBM 5.3 y0 function for input 1e300 in IEEE mode.",
+    "paper_value": "Not used: the shipped README's computed reference output is the oracle.",
+    "reference": {
+      "file": "fdlibm53/README",
+      "sha256": "c6f96d4eea94d45a47d5852ac96d3ec55fc1a04cff25d909c4264c7a8c5c11b9",
+      "archive": "https://www.validlab.com/software/fdlibm53.tar.gz sha256 9e2c9c1601039d55da2ae0c5d9d2b5d88a3bc877e6ac9bff781c1f60c4faec99"
+    },
+    "values": [
+      {
+        "name": "ieee_y0_1e300",
+        "paper": -1.3681360450342481e-151,
+        "tol_abs": 1e-166
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-166,
+      "basis": "Fixed before any run. The reference is printed to 21 significant decimal digits; a 1e-166 absolute tolerance is about 6 binary64 ulps at this magnitude (7.4e-16 relative), allowing small platform rounding while keeping the result tightly matched."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "basis": "Building the small C library and running the included one-function example should take well under an hour, with margin for sandbox setup.",
+    "data_size": "No external data; the archived source is about 100 KB.",
+    "data_licence": "No external data. The README says the library is freely distributable; source headers grant use, copy, modification and distribution provided copyright notices are preserved."
+  },
+  "why": "The reachable FDLIBM 5.3 source archive includes a deterministic y0 example and its expected IEEE-mode output in the shipped README.",
+  "registered": "2026-12-05T14:27:10Z"
+}

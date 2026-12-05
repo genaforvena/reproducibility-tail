@@ -75,6 +75,17 @@
       "why": "agrees with the record",
       "log": "reports/fullerton1972-gamma-435/evidence/replay-2026-11-27T170434Z.log",
       "seconds": 65
+    },
+    {
+      "utc": "2026-12-05T09:32:35Z",
+      "kind": "clean",
+      "values": {
+        "computed_A11_X16": 0.92250806
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fullerton1972-gamma-435/evidence/replay-2026-12-05T093235Z.log",
+      "seconds": 64
     }
   ],
   "patch": {

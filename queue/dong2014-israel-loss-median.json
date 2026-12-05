@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Risk Margin Quantile Function Via Parametric and Non-Parametric Bayesian Quantile Regression",
+    "authors": [
+      "Alice X.D. Dong",
+      "Jennifer S.K. Chan",
+      "Gareth W. Peters"
+    ],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1402.2492v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/pdf/1402.2492v1",
+    "commit": "No executable code archive identified; paper states that the R and WinBUGS MCMC algorithms are available upon request. Rerun will reimplement the registered deterministic data-summary calculation from the paper's printed dataset."
+  },
+  "field": "statistics (insurance risk and loss reserving)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 5, paragraph introducing the Israel dataset; Appendix I, Figure 18 gives the full paid-claim triangle.",
+    "metric": "Median of the 171 paid claim amounts in the Israel loss triangle, after the paper's stated replacement of two zeros by 0.01.",
+    "paper_value": 3871,
+    "values": [
+      {
+        "name": "israel_paid_claim_median",
+        "paper": 3871,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "Fixed before any run. The paper reports the median as a whole number, so half a unit in the last displayed place allows the stated rounding while checking the calculation to the published precision."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 1,
+    "basis": "The deterministic calculation sorts 171 printed values and selects the middle observation; implementation and comparison are well under one CPU minute.",
+    "data_size": "171 paid claim amounts, printed in Appendix I, Figure 18; no external dataset download is needed.",
+    "data_licence": "The data are published in the open arXiv paper; no separate data licence is stated."
+  },
+  "why": "The paper publishes the complete small loss triangle and its median, enabling a deterministic numerical check from an explicit input despite the original MCMC code not being released with the paper.",
+  "registered": "2026-12-05T08:57:20Z"
+}

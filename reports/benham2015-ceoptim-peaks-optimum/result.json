@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "benham2015-ceoptim-peaks-optimum",
+    "title": "CEoptim: Cross-Entropy R Package for Optimization",
+    "year": 2015,
+    "doi": "10.48550/arXiv.1503.01842"
+  },
+  "field": "statistics (stochastic optimization)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Best objective value returned by CEoptim when maximizing the paper’s two-variable peaks function from mean (-3,-3) and standard deviations (10,10), using the package defaults and seed 1234.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "peaks_maximum_seed_1234",
+        "paper": 8.106214,
+        "tol_abs": 5e-07,
+        "ours": 8.106214
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched the queue-pinned CEoptim 1.1 source archive inside tools/sandbox.sh --fetch and verified its SHA256. Installed R 4.4.3 plus the declared dependencies from the recorded conda-forge explicit lockfile using micromamba 2.10.0. Ran the Section 5.1 code from arXiv v1 with seed 1234 in the sandbox; CEoptim returned optimum 8.106214, optimizer (-0.009390034, 1.581405), and 7 iterations. A second run from the same pinned environment returned the same value. No patch or reimplementation was used.",
+  "queue_commit": "9b30cd7ad85f6c4343a2c98dd063a6b6fdf9659e",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors’ CEoptim 1.1 package installed and the Section 5.1 paper code completed without a workaround, returning the published optimum 8.106214 in 7 iterations.",
+    "log": "reports/benham2015-ceoptim-peaks-optimum/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The published Section 5.1 output and two sandbox runs agree at 8.106214; both runs used seed 1234 and the same pinned CEoptim 1.1 archive and R environment."
+  },
+  "recipe": "reports/benham2015-ceoptim-peaks-optimum/recipe.sh",
+  "evidence": [
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/arxiv-1503.01842v1.pdf",
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/paper-excerpt.txt",
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/peaks.R",
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/micromamba-2.10.0.tar.bz2",
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/conda-explicit.txt",
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/fetch-and-build-env.txt",
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/original-attempt.txt",
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/pass2.txt",
+    "reports/benham2015-ceoptim-peaks-optimum/evidence/recipe-run.txt"
+  ],
+  "replayed": []
+}

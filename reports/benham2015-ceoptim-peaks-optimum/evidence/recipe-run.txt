@@ -1,0 +1,932 @@
+== fetch and verify the authors\x27 CEoptim 1.1 source archive; build pinned R environment
+CEoptim_1.1.tar.gz: OK
+micromamba.tar.bz2: OK
+2.10.0
+Transaction
+
+  Prefix: /work/env
+
+  Updating specs:
+
+   - _openmp_mutex==4.5=20_gnu
+   - _r-mutex==1.0.1=anacondar_1
+   - binutils_impl_linux-64==2.46.1=bootstrap_h59bd682_3
+   - binutils_linux-64==2.46.1=bootstrap_h4852527_3
+   - bwidget==1.10.1=hfc2019e_3
+   - bzip2==1.0.8=hda65f42_10
+   - c-ares==1.34.9=hebe6cf0_0
+   - ca-certificates==2026.11.20=hbd8a1cb_0
+   - cairo==1.18.6=h9f5ca07_2
+   - curl==8.23.0=h4c5f8ca_1
+   - font-ttf-dejavu-sans-mono==2.37=hab24e00_0
+   - font-ttf-inconsolata==3.0=h77eed37_0
+   - font-ttf-source-code-pro==2.38=h77eed37_0
+   - font-ttf-ubuntu==0.83=h77eed37_4
+   - fontconfig==2.18.4=h4db4eae_0
+   - fonts-conda-ecosystem==1=0
+   - fonts-conda-forge==1=hc364b38_1
+   - fribidi==1.0.18=h7cc23a3_0
+   - gcc_impl_linux-64==16.2.0=h9891192_7
+   - gcc_linux-64==16.2.0=h0ab548f_4
+   - gfortran_impl_linux-64==16.2.0=hf930d89_7
+   - graphite2==1.3.15=h54a6638_1
+   - gsl==2.8=h3cd6761_2
+   - gxx_impl_linux-64==16.2.0=h0d273dc_7
+   - gxx_linux-64==16.2.0=h223162a_4
+   - icu==79.1=py314hb486520_0
+   - kernel-headers_linux-64==6.12.0=he073ed8_6
+   - keyutils==1.6.3=h7cc23a3_1
+   - krb5==1.22.3=hcdfc7bb_1
+   - ld_impl_linux-64==2.46.1=bootstrap_ha15bf96_3
+   - lerc==4.3.0=he78707d_0
+   - libblas==3.11.0=12_h4a7cf45_openblas
+   - libcblas==3.11.0=12_h0358290_openblas
+   - libcurl==8.23.0=h4c5f8ca_1
+   - libdeflate==1.27=h3e2fecd_0
+   - libedit==3.1.20260512=pl5321h373387f_0
+   - libev==4.33=h280c20c_3
+   - libexpat==2.11.0=hd2095e1_0
+   - libffi==3.7.0=h81df57d_1
+   - libfreetype==2.15.0=ha770c72_0
+   - libfreetype6==2.15.0=h5e6c136_0
+   - libgcc==16.2.0=ha9f2e26_7
+   - libgcc-devel_linux-64==16.2.0=he3ce08f_107
+   - libgfortran==16.2.0=h69a702a_7
+   - libgfortran5==16.2.0=h6b99dfc_7
+   - libglib==2.90.2=hb382ddc_0
+   - libgomp==16.2.0=he0feb66_7
+   - libharfbuzz==15.2.0=h3ca84f1_0
+   - libiconv==1.18=h0cb94f2_3
+   - libjpeg-turbo==3.2.1=h7cc23a3_0
+   - liblapack==3.11.0=12_h47877c9_openblas
+   - liblzma==5.8.5=h7cc23a3_0
+   - libnghttp2==1.71.0=hc5e5977_0
+   - libopenblas==0.3.34=pthreads_hf13c14d_2
+   - libpango==1.58.2=hce4e988_3
+   - libpng==1.6.59=h922cc85_0
+   - libpsl==0.23.1=h7fe8442_2
+   - libsanitizer==16.2.0=h3048135_7
+   - libssh2==1.11.1=h1814cea_3
+   - libstdcxx==16.2.0=h934c35e_7
+   - libstdcxx-devel_linux-64==16.2.0=h86e191b_107
+   - libtiff==4.7.2=h57b6509_4
+   - libuuid==2.42.4=hcfc3c73_1
+   - libwebp-base==1.6.0=hd42ef1d_1
+   - libxcb==1.17.0=hb83e432_3
+   - libzlib==1.3.2=hc0fcb76_4
+   - make==4.4.1=h1114479_4
+   - ncurses==6.6=hdb14827_1
+   - openssl==3.6.5=h781a0a9_0
+   - pcre2==10.49=h8b3dc9c_0
+   - pixman==0.46.4=h54a6638_3
+   - pthread-stubs==0.4=h7cc23a3_1004
+   - r-base==4.4.3=h06db8f6_16
+   - r-cli==3.6.6=r44h3697838_0
+   - r-coda==0.19.4.1=r44hc72bb7e_2
+   - r-crayon==1.5.3=r44hc72bb7e_2
+   - r-ellipsis==0.3.3=r44h54b55ab_0
+   - r-expm==1.0.0=r44h11cdb10_1
+   - r-fansi==1.0.7=r44h54b55ab_0
+   - r-generics==0.1.4=r44hc72bb7e_1
+   - r-glue==1.8.1=r44h54b55ab_0
+   - r-lattice==0.23.1=r44hddc5280_0
+   - r-lifecycle==1.0.5=r44hc72bb7e_0
+   - r-magrittr==2.0.5=r44h54b55ab_0
+   - r-mass==7.3.66=r44h54b55ab_0
+   - r-matrix==1.7.6=r44h0e4624f_0
+   - r-msm==1.8.2=r44h0e4624f_1
+   - r-mvtnorm==1.4.2=r44h11cdb10_0
+   - r-network==1.20.0=r44h54b55ab_0
+   - r-pillar==1.11.1=r44hc72bb7e_0
+   - r-pkgconfig==2.0.3=r44hc72bb7e_5
+   - r-rlang==1.3.0=r44h3697838_0
+   - r-sna==2.8=r44h54b55ab_1
+   - r-statnet.common==4.13.0=r44h54b55ab_0
+   - r-survival==3.8.12=r44hddc5280_0
+   - r-tibble==3.3.1=r44h54b55ab_0
+   - r-utf8==1.2.6=r44h54b55ab_1
+   - r-vctrs==0.7.3=r44h3697838_0
+   - readline==8.3=hd6e31c0_1
+   - sed==4.10=h529d415_1
+   - sysroot_linux-64==2.39=hc4b9eeb_6
+   - tk==8.6.13=noxft_h1df4ec4_4
+   - tktable==2.10=h0eb2ad0_11
+   - tzdata==2026e=h5d301ff_0
+   - xorg-libice==1.1.2=h280c20c_0
+   - xorg-libsm==1.2.6=h0d788c3_1
+   - xorg-libx11==1.8.14=hb83e432_0
+   - xorg-libxau==1.0.12=h7cc23a3_2
+   - xorg-libxdmcp==1.1.5=h7cc23a3_2
+   - xorg-libxext==1.3.7=h7cc23a3_1
+   - xorg-libxrender==0.9.13=h7cc23a3_0
+   - xorg-libxt==1.3.1=h7cc23a3_1
+   - zstd==1.6.0=h5c3369b_0
+
+
+  Package                           Version  Build                 Channel         Size
+─────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                       4.5  20_gnu                conda-forge         
+  + _r-mutex                          1.0.1  anacondar_1           conda-forge         
+  + binutils_impl_linux-64           2.46.1  bootstrap_h59bd682_3  conda-forge         
+  + binutils_linux-64                2.46.1  bootstrap_h4852527_3  conda-forge         
+  + bwidget                          1.10.1  hfc2019e_3            conda-forge         
+  + bzip2                             1.0.8  hda65f42_10           conda-forge         
+  + c-ares                           1.34.9  hebe6cf0_0            conda-forge         
+  + ca-certificates              2026.11.20  hbd8a1cb_0            conda-forge         
+  + cairo                            1.18.6  h9f5ca07_2            conda-forge         
+  + curl                             8.23.0  h4c5f8ca_1            conda-forge         
+  + font-ttf-dejavu-sans-mono          2.37  hab24e00_0            conda-forge         
+  + font-ttf-inconsolata              3.000  h77eed37_0            conda-forge         
+  + font-ttf-source-code-pro          2.038  h77eed37_0            conda-forge         
+  + font-ttf-ubuntu                    0.83  h77eed37_4            conda-forge         
+  + fontconfig                       2.18.4  h4db4eae_0            conda-forge         
+  + fonts-conda-ecosystem                 1  0                     conda-forge         
+  + fonts-conda-forge                     1  hc364b38_1            conda-forge         
+  + fribidi                          1.0.18  h7cc23a3_0            conda-forge         
+  + gcc_impl_linux-64                16.2.0  h9891192_7            conda-forge         
+  + gcc_linux-64                     16.2.0  h0ab548f_4            conda-forge         
+  + gfortran_impl_linux-64           16.2.0  hf930d89_7            conda-forge         
+  + graphite2                        1.3.15  h54a6638_1            conda-forge         
+  + gsl                                 2.8  h3cd6761_2            conda-forge         
+  + gxx_impl_linux-64                16.2.0  h0d273dc_7            conda-forge         
+  + gxx_linux-64                     16.2.0  h223162a_4            conda-forge         
+  + icu                                79.1  py314hb486520_0       conda-forge         
+  + kernel-headers_linux-64          6.12.0  he073ed8_6            conda-forge         
+  + keyutils                          1.6.3  h7cc23a3_1            conda-forge         
+  + krb5                             1.22.3  hcdfc7bb_1            conda-forge         
+  + ld_impl_linux-64                 2.46.1  bootstrap_ha15bf96_3  conda-forge         
+  + lerc                              4.3.0  he78707d_0            conda-forge         
+  + libblas                          3.11.0  12_h4a7cf45_openblas  conda-forge         
+  + libcblas                         3.11.0  12_h0358290_openblas  conda-forge         
+  + libcurl                          8.23.0  h4c5f8ca_1            conda-forge         
+  + libdeflate                         1.27  h3e2fecd_0            conda-forge         
+  + libedit                    3.1.20260512  pl5321h373387f_0      conda-forge         
+  + libev                              4.33  h280c20c_3            conda-forge         
+  + libexpat                         2.11.0  hd2095e1_0            conda-forge         
+  + libffi                            3.7.0  h81df57d_1            conda-forge         
+  + libfreetype                      2.15.0  ha770c72_0            conda-forge         
+  + libfreetype6                     2.15.0  h5e6c136_0            conda-forge         
+  + libgcc                           16.2.0  ha9f2e26_7            conda-forge         
+  + libgcc-devel_linux-64            16.2.0  he3ce08f_107          conda-forge         
+  + libgfortran                      16.2.0  h69a702a_7            conda-forge         
+  + libgfortran5                     16.2.0  h6b99dfc_7            conda-forge         
+  + libglib                          2.90.2  hb382ddc_0            conda-forge         
+  + libgomp                          16.2.0  he0feb66_7            conda-forge         
+  + libharfbuzz                      15.2.0  h3ca84f1_0            conda-forge         
+  + libiconv                           1.18  h0cb94f2_3            conda-forge         
+  + libjpeg-turbo                     3.2.1  h7cc23a3_0            conda-forge         
+  + liblapack                        3.11.0  12_h47877c9_openblas  conda-forge         
+  + liblzma                           5.8.5  h7cc23a3_0            conda-forge         
+  + libnghttp2                       1.71.0  hc5e5977_0            conda-forge         
+  + libopenblas                      0.3.34  pthreads_hf13c14d_2   conda-forge         
+  + libpango                         1.58.2  hce4e988_3            conda-forge         
+  + libpng                           1.6.59  h922cc85_0            conda-forge         
+  + libpsl                           0.23.1  h7fe8442_2            conda-forge         
+  + libsanitizer                     16.2.0  h3048135_7            conda-forge         
+  + libssh2                          1.11.1  h1814cea_3            conda-forge         
+  + libstdcxx                        16.2.0  h934c35e_7            conda-forge         
+  + libstdcxx-devel_linux-64         16.2.0  h86e191b_107          conda-forge         
+  + libtiff                           4.7.2  h57b6509_4            conda-forge         
+  + libuuid                          2.42.4  hcfc3c73_1            conda-forge         
+  + libwebp-base                      1.6.0  hd42ef1d_1            conda-forge         
+  + libxcb                           1.17.0  hb83e432_3            conda-forge         
+  + libzlib                           1.3.2  hc0fcb76_4            conda-forge         
+  + make                              4.4.1  h1114479_4            conda-forge         
+  + ncurses                             6.6  hdb14827_1            conda-forge         
+  + openssl                           3.6.5  h781a0a9_0            conda-forge         
+  + pcre2                             10.49  h8b3dc9c_0            conda-forge         
+  + pixman                           0.46.4  h54a6638_3            conda-forge         
+  + pthread-stubs                       0.4  h7cc23a3_1004         conda-forge         
+  + r-base                            4.4.3  h06db8f6_16           conda-forge         
+  + r-cli                             3.6.6  r44h3697838_0         conda-forge         
+  + r-coda                         0.19_4.1  r44hc72bb7e_2         conda-forge         
+  + r-crayon                          1.5.3  r44hc72bb7e_2         conda-forge         
+  + r-ellipsis                        0.3.3  r44h54b55ab_0         conda-forge         
+  + r-expm                            1.0_0  r44h11cdb10_1         conda-forge         
+  + r-fansi                           1.0.7  r44h54b55ab_0         conda-forge         
+  + r-generics                        0.1.4  r44hc72bb7e_1         conda-forge         
+  + r-glue                            1.8.1  r44h54b55ab_0         conda-forge         
+  + r-lattice                        0.23_1  r44hddc5280_0         conda-forge         
+  + r-lifecycle                       1.0.5  r44hc72bb7e_0         conda-forge         
+  + r-magrittr                        2.0.5  r44h54b55ab_0         conda-forge         
+  + r-mass                           7.3_66  r44h54b55ab_0         conda-forge         
+  + r-matrix                          1.7_6  r44h0e4624f_0         conda-forge         
+  + r-msm                             1.8.2  r44h0e4624f_1         conda-forge         
+  + r-mvtnorm                         1.4_2  r44h11cdb10_0         conda-forge         
+  + r-network                        1.20.0  r44h54b55ab_0         conda-forge         
+  + r-pillar                         1.11.1  r44hc72bb7e_0         conda-forge         
+  + r-pkgconfig                       2.0.3  r44hc72bb7e_5         conda-forge         
+  + r-rlang                           1.3.0  r44h3697838_0         conda-forge         
+  + r-sna                               2.8  r44h54b55ab_1         conda-forge         
+  + r-statnet.common                 4.13.0  r44h54b55ab_0         conda-forge         
+  + r-survival                       3.8_12  r44hddc5280_0         conda-forge         
+  + r-tibble                          3.3.1  r44h54b55ab_0         conda-forge         
+  + r-utf8                            1.2.6  r44h54b55ab_1         conda-forge         
+  + r-vctrs                           0.7.3  r44h3697838_0         conda-forge         
+  + readline                            8.3  hd6e31c0_1            conda-forge         
+  + sed                                4.10  h529d415_1            conda-forge         
+  + sysroot_linux-64                   2.39  hc4b9eeb_6            conda-forge         
+  + tk                               8.6.13  noxft_h1df4ec4_4      conda-forge         
+  + tktable                            2.10  h0eb2ad0_11           conda-forge         
+  + tzdata                            2026e  h5d301ff_0            conda-forge         
+  + xorg-libice                       1.1.2  h280c20c_0            conda-forge         
+  + xorg-libsm                        1.2.6  h0d788c3_1            conda-forge         
+  + xorg-libx11                      1.8.14  hb83e432_0            conda-forge         
+  + xorg-libxau                      1.0.12  h7cc23a3_2            conda-forge         
+  + xorg-libxdmcp                     1.1.5  h7cc23a3_2            conda-forge         
+  + xorg-libxext                      1.3.7  h7cc23a3_1            conda-forge         
+  + xorg-libxrender                  0.9.13  h7cc23a3_0            conda-forge         
+  + xorg-libxt                        1.3.1  h7cc23a3_1            conda-forge         
+  + zstd                              1.6.0  h5c3369b_0            conda-forge         
+
+  Summary:
+
+  Install: 113 packages
+
+  Total download: 0 B
+
+─────────────────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/_r-mutex-1.0.1-anacondar_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/binutils_linux-64-2.46.1-bootstrap_h4852527_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/bwidget-1.10.1-hfc2019e_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/c-ares-1.34.9-hebe6cf0_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/cairo-1.18.6-h9f5ca07_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/curl-8.23.0-h4c5f8ca_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/font-ttf-dejavu-sans-mono-2.37-hab24e00_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/font-ttf-inconsolata-3.000-h77eed37_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/font-ttf-source-code-pro-2.038-h77eed37_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/font-ttf-ubuntu-0.83-h77eed37_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/fontconfig-2.18.4-h4db4eae_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/fonts-conda-ecosystem-1-0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/fonts-conda-forge-1-hc364b38_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/fribidi-1.0.18-h7cc23a3_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gcc_impl_linux-64-16.2.0-h9891192_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gcc_linux-64-16.2.0-h0ab548f_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gfortran_impl_linux-64-16.2.0-hf930d89_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/graphite2-1.3.15-h54a6638_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gsl-2.8-h3cd6761_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gxx_impl_linux-64-16.2.0-h0d273dc_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gxx_linux-64-16.2.0-h223162a_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/icu-79.1-py314hb486520_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/kernel-headers_linux-64-6.12.0-he073ed8_6/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/keyutils-1.6.3-h7cc23a3_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/krb5-1.22.3-hcdfc7bb_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/lerc-4.3.0-he78707d_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libblas-3.11.0-12_h4a7cf45_openblas/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libcblas-3.11.0-12_h0358290_openblas/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libcurl-8.23.0-h4c5f8ca_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libdeflate-1.27-h3e2fecd_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libev-4.33-h280c20c_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/libgcc-devel_linux-64-16.2.0-he3ce08f_107/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libglib-2.90.2-hb382ddc_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libgomp-16.2.0-he0feb66_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libharfbuzz-15.2.0-h3ca84f1_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libjpeg-turbo-3.2.1-h7cc23a3_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/liblapack-3.11.0-12_h47877c9_openblas/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.5-h7cc23a3_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libnghttp2-1.71.0-hc5e5977_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libopenblas-0.3.34-pthreads_hf13c14d_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libpango-1.58.2-hce4e988_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libpng-1.6.59-h922cc85_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libpsl-0.23.1-h7fe8442_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libsanitizer-16.2.0-h3048135_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/libstdcxx-devel_linux-64-16.2.0-h86e191b_107/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libxcb-1.17.0-hb83e432_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.2-hc0fcb76_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/make-4.4.1-h1114479_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/openssl-3.6.5-h781a0a9_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/pcre2-10.49-h8b3dc9c_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/pixman-0.46.4-h54a6638_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/pthread-stubs-0.4-h7cc23a3_1004/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-base-4.4.3-h06db8f6_16/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-cli-3.6.6-r44h3697838_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-coda-0.19_4.1-r44hc72bb7e_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-crayon-1.5.3-r44hc72bb7e_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-ellipsis-0.3.3-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-expm-1.0_0-r44h11cdb10_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-fansi-1.0.7-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-generics-0.1.4-r44hc72bb7e_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-glue-1.8.1-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-lattice-0.23_1-r44hddc5280_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-lifecycle-1.0.5-r44hc72bb7e_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-magrittr-2.0.5-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-mass-7.3_66-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-matrix-1.7_6-r44h0e4624f_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-msm-1.8.2-r44h0e4624f_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-mvtnorm-1.4_2-r44h11cdb10_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-network-1.20.0-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-pillar-1.11.1-r44hc72bb7e_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-pkgconfig-2.0.3-r44hc72bb7e_5/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-rlang-1.3.0-r44h3697838_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-sna-2.8-r44h54b55ab_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-statnet.common-4.13.0-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-survival-3.8_12-r44hddc5280_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-tibble-3.3.1-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-utf8-1.2.6-r44h54b55ab_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-vctrs-0.7.3-r44h3697838_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/readline-8.3-hd6e31c0_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/sed-4.10-h529d415_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/sysroot_linux-64-2.39-hc4b9eeb_6/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/tktable-2.10-h0eb2ad0_11/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libice-1.1.2-h280c20c_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libsm-1.2.6-h0d788c3_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libx11-1.8.14-hb83e432_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxau-1.0.12-h7cc23a3_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxdmcp-1.1.5-h7cc23a3_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxext-1.3.7-h7cc23a3_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxrender-0.9.13-h7cc23a3_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxt-1.3.1-h7cc23a3_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking _openmp_mutex-4.5-20_gnu
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking _r-mutex-1.0.1-anacondar_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/_r-mutex-1.0.1-anacondar_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking binutils_linux-64-2.46.1-bootstrap_h4852527_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/binutils_linux-64-2.46.1-bootstrap_h4852527_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking bwidget-1.10.1-hfc2019e_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/bwidget-1.10.1-hfc2019e_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking bzip2-1.0.8-hda65f42_10
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking c-ares-1.34.9-hebe6cf0_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/c-ares-1.34.9-hebe6cf0_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking ca-certificates-2026.11.20-hbd8a1cb_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking cairo-1.18.6-h9f5ca07_2
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/cairo-1.18.6-h9f5ca07_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking curl-8.23.0-h4c5f8ca_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/curl-8.23.0-h4c5f8ca_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking font-ttf-dejavu-sans-mono-2.37-hab24e00_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/font-ttf-dejavu-sans-mono-2.37-hab24e00_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking font-ttf-inconsolata-3.000-h77eed37_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/font-ttf-inconsolata-3.000-h77eed37_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking font-ttf-source-code-pro-2.038-h77eed37_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/font-ttf-source-code-pro-2.038-h77eed37_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking font-ttf-ubuntu-0.83-h77eed37_4
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/font-ttf-ubuntu-0.83-h77eed37_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking fontconfig-2.18.4-h4db4eae_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/fontconfig-2.18.4-h4db4eae_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking fonts-conda-ecosystem-1-0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/fonts-conda-ecosystem-1-0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking fonts-conda-forge-1-hc364b38_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/fonts-conda-forge-1-hc364b38_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking fribidi-1.0.18-h7cc23a3_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/fribidi-1.0.18-h7cc23a3_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking gcc_impl_linux-64-16.2.0-h9891192_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gcc_impl_linux-64-16.2.0-h9891192_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking gcc_linux-64-16.2.0-h0ab548f_4
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gcc_linux-64-16.2.0-h0ab548f_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking gfortran_impl_linux-64-16.2.0-hf930d89_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gfortran_impl_linux-64-16.2.0-hf930d89_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking graphite2-1.3.15-h54a6638_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/graphite2-1.3.15-h54a6638_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking gsl-2.8-h3cd6761_2
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gsl-2.8-h3cd6761_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking gxx_impl_linux-64-16.2.0-h0d273dc_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gxx_impl_linux-64-16.2.0-h0d273dc_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking gxx_linux-64-16.2.0-h223162a_4
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/gxx_linux-64-16.2.0-h223162a_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking icu-79.1-py314hb486520_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/icu-79.1-py314hb486520_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking kernel-headers_linux-64-6.12.0-he073ed8_6
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/kernel-headers_linux-64-6.12.0-he073ed8_6/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking keyutils-1.6.3-h7cc23a3_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/keyutils-1.6.3-h7cc23a3_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking krb5-1.22.3-hcdfc7bb_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/krb5-1.22.3-hcdfc7bb_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking lerc-4.3.0-he78707d_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/lerc-4.3.0-he78707d_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libblas-3.11.0-12_h4a7cf45_openblas
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libblas-3.11.0-12_h4a7cf45_openblas/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libcblas-3.11.0-12_h0358290_openblas
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libcblas-3.11.0-12_h0358290_openblas/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libcurl-8.23.0-h4c5f8ca_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libcurl-8.23.0-h4c5f8ca_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libdeflate-1.27-h3e2fecd_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libdeflate-1.27-h3e2fecd_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libedit-3.1.20260512-pl5321h373387f_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libev-4.33-h280c20c_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libev-4.33-h280c20c_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libexpat-2.11.0-hd2095e1_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libffi-3.7.0-h81df57d_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libfreetype-2.15.0-ha770c72_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libfreetype6-2.15.0-h5e6c136_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libgcc-16.2.0-ha9f2e26_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libgcc-devel_linux-64-16.2.0-he3ce08f_107
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/libgcc-devel_linux-64-16.2.0-he3ce08f_107/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libgfortran-16.2.0-h69a702a_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libgfortran5-16.2.0-h6b99dfc_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libglib-2.90.2-hb382ddc_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libglib-2.90.2-hb382ddc_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libgomp-16.2.0-he0feb66_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libgomp-16.2.0-he0feb66_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libharfbuzz-15.2.0-h3ca84f1_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libharfbuzz-15.2.0-h3ca84f1_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libiconv-1.18-h0cb94f2_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libjpeg-turbo-3.2.1-h7cc23a3_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libjpeg-turbo-3.2.1-h7cc23a3_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking liblapack-3.11.0-12_h47877c9_openblas
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/liblapack-3.11.0-12_h47877c9_openblas/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking liblzma-5.8.5-h7cc23a3_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.5-h7cc23a3_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libnghttp2-1.71.0-hc5e5977_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libnghttp2-1.71.0-hc5e5977_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libopenblas-0.3.34-pthreads_hf13c14d_2
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libopenblas-0.3.34-pthreads_hf13c14d_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libpango-1.58.2-hce4e988_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libpango-1.58.2-hce4e988_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libpng-1.6.59-h922cc85_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libpng-1.6.59-h922cc85_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libpsl-0.23.1-h7fe8442_2
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libpsl-0.23.1-h7fe8442_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libsanitizer-16.2.0-h3048135_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libsanitizer-16.2.0-h3048135_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libssh2-1.11.1-h1814cea_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libstdcxx-16.2.0-h934c35e_7
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libstdcxx-devel_linux-64-16.2.0-h86e191b_107
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/libstdcxx-devel_linux-64-16.2.0-h86e191b_107/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libtiff-4.7.2-h57b6509_4
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libuuid-2.42.4-hcfc3c73_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libwebp-base-1.6.0-hd42ef1d_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libxcb-1.17.0-hb83e432_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libxcb-1.17.0-hb83e432_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking libzlib-1.3.2-hc0fcb76_4
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.2-hc0fcb76_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking make-4.4.1-h1114479_4
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/make-4.4.1-h1114479_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking ncurses-6.6-hdb14827_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking openssl-3.6.5-h781a0a9_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/openssl-3.6.5-h781a0a9_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking pcre2-10.49-h8b3dc9c_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/pcre2-10.49-h8b3dc9c_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking pixman-0.46.4-h54a6638_3
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/pixman-0.46.4-h54a6638_3/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking pthread-stubs-0.4-h7cc23a3_1004
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/pthread-stubs-0.4-h7cc23a3_1004/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-base-4.4.3-h06db8f6_16
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-base-4.4.3-h06db8f6_16/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-cli-3.6.6-r44h3697838_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-cli-3.6.6-r44h3697838_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-coda-0.19_4.1-r44hc72bb7e_2
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-coda-0.19_4.1-r44hc72bb7e_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-crayon-1.5.3-r44hc72bb7e_2
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-crayon-1.5.3-r44hc72bb7e_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-ellipsis-0.3.3-r44h54b55ab_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-ellipsis-0.3.3-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-expm-1.0_0-r44h11cdb10_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-expm-1.0_0-r44h11cdb10_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-fansi-1.0.7-r44h54b55ab_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-fansi-1.0.7-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-generics-0.1.4-r44hc72bb7e_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-generics-0.1.4-r44hc72bb7e_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-glue-1.8.1-r44h54b55ab_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-glue-1.8.1-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-lattice-0.23_1-r44hddc5280_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-lattice-0.23_1-r44hddc5280_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-lifecycle-1.0.5-r44hc72bb7e_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-lifecycle-1.0.5-r44hc72bb7e_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-magrittr-2.0.5-r44h54b55ab_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-magrittr-2.0.5-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-mass-7.3_66-r44h54b55ab_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-mass-7.3_66-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-matrix-1.7_6-r44h0e4624f_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-matrix-1.7_6-r44h0e4624f_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-msm-1.8.2-r44h0e4624f_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-msm-1.8.2-r44h0e4624f_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-mvtnorm-1.4_2-r44h11cdb10_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-mvtnorm-1.4_2-r44h11cdb10_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-network-1.20.0-r44h54b55ab_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-network-1.20.0-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-pillar-1.11.1-r44hc72bb7e_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-pillar-1.11.1-r44hc72bb7e_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-pkgconfig-2.0.3-r44hc72bb7e_5
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/r-pkgconfig-2.0.3-r44hc72bb7e_5/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-rlang-1.3.0-r44h3697838_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-rlang-1.3.0-r44h3697838_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-sna-2.8-r44h54b55ab_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-sna-2.8-r44h54b55ab_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-statnet.common-4.13.0-r44h54b55ab_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-statnet.common-4.13.0-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-survival-3.8_12-r44hddc5280_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-survival-3.8_12-r44hddc5280_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-tibble-3.3.1-r44h54b55ab_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-tibble-3.3.1-r44h54b55ab_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-utf8-1.2.6-r44h54b55ab_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-utf8-1.2.6-r44h54b55ab_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking r-vctrs-0.7.3-r44h3697838_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/r-vctrs-0.7.3-r44h3697838_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking readline-8.3-hd6e31c0_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/readline-8.3-hd6e31c0_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking sed-4.10-h529d415_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/sed-4.10-h529d415_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking sysroot_linux-64-2.39-hc4b9eeb_6
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/sysroot_linux-64-2.39-hc4b9eeb_6/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking tk-8.6.13-noxft_h1df4ec4_4
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking tktable-2.10-h0eb2ad0_11
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/tktable-2.10-h0eb2ad0_11/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking tzdata-2026e-h5d301ff_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking xorg-libice-1.1.2-h280c20c_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libice-1.1.2-h280c20c_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking xorg-libsm-1.2.6-h0d788c3_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libsm-1.2.6-h0d788c3_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking xorg-libx11-1.8.14-hb83e432_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libx11-1.8.14-hb83e432_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking xorg-libxau-1.0.12-h7cc23a3_2
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxau-1.0.12-h7cc23a3_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking xorg-libxdmcp-1.1.5-h7cc23a3_2
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxdmcp-1.1.5-h7cc23a3_2/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking xorg-libxext-1.3.7-h7cc23a3_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxext-1.3.7-h7cc23a3_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking xorg-libxrender-0.9.13-h7cc23a3_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxrender-0.9.13-h7cc23a3_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking xorg-libxt-1.3.1-h7cc23a3_1
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/xorg-libxt-1.3.1-h7cc23a3_1/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+Linking zstd-1.6.0-h5c3369b_0
+warning  libmamba Could not validate package '/work/.local/share/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0/info/repodata_record.json': md5 and sha256 sum unknown.
+    Set safety_checks to disabled to override this warning.
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate /work/env
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /work/env mycommand
+
+R version 4.4.3 (2025-02-28) -- "Trophy Case"
+Copyright (C) 2025 The R Foundation for Statistical Computing
+== G1 original attempt, pass 1: install authors\x27 package and run Section 5.1 code
+* installing *source* package ‘CEoptim’ ...
+** package ‘CEoptim’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (CEoptim)
+Loading required package: CEoptim
+Loading required package: MASS
+Loading required package: msm
+Loading required package: sna
+Loading required package: statnet.common
+
+Attaching package: ‘statnet.common’
+
+The following object is masked from ‘package:MASS’:
+
+    enlist
+
+The following objects are masked from ‘package:base’:
+
+    attr, order, replace
+
+Loading required package: network
+
+‘network’ 1.20.0 (2026-02-06), part of the Statnet Project
+* ‘news(package="network")’ for changes since last version
+* ‘citation("network")’ for citation information
+* ‘https://statnet.org’ for help, support, and other information
+
+sna: Tools for Social Network Analysis
+Version 2.8 created on 2024-09-07.
+copyright (c) 2005, Carter T. Butts, University of California-Irvine
+ For citation information, type citation("sna").
+ Type help(package="sna") to get started.
+
+Optimizer for continuous part: 
+ -0.009390034 1.581405 
+Optimum: 
+ 8.106214 
+Number of iterations: 
+ 7 
+Total number of function evaluations: 
+ 700 
+Convergence: 
+ Variance converged 
+VALUE peaks_maximum_seed_1234 8.106214
+== pass 2: repeat the paper code with seed 1234 in the same pinned environment
+Loading required package: CEoptim
+Loading required package: MASS
+Loading required package: msm
+Loading required package: sna
+Loading required package: statnet.common
+
+Attaching package: ‘statnet.common’
+
+The following object is masked from ‘package:MASS’:
+
+    enlist
+
+The following objects are masked from ‘package:base’:
+
+    attr, order, replace
+
+Loading required package: network
+
+‘network’ 1.20.0 (2026-02-06), part of the Statnet Project
+* ‘news(package="network")’ for changes since last version
+* ‘citation("network")’ for citation information
+* ‘https://statnet.org’ for help, support, and other information
+
+sna: Tools for Social Network Analysis
+Version 2.8 created on 2024-09-07.
+copyright (c) 2005, Carter T. Butts, University of California-Irvine
+ For citation information, type citation("sna").
+ Type help(package="sna") to get started.
+
+Optimizer for continuous part: 
+ -0.009390034 1.581405 
+Optimum: 
+ 8.106214 
+Number of iterations: 
+ 7 
+Total number of function evaluations: 
+ 700 
+Convergence: 
+ Variance converged 
+VALUE peaks_maximum_seed_1234 8.106214
+VALUE peaks_maximum_seed_1234 8.106214
+VALUE peaks_maximum_seed_1234 8.106214

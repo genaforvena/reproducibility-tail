@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-235 papers attempted.
+236 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 49 |
+| A | authors' code, run clean | 50 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 10 |
 | X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 58 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 157, other 5, physics 28, statistics 38
-By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 18, Python 2, R 22, not-stated 13, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 73, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 157, other 5, physics 28, statistics 39
+By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 18, Python 2, R 23, not-stated 13, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 74, 2020 1
 
 Data as of 2026-12-05T10:08:41Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T10:08:41Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-235 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+236 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1244 candidates considered from 4 of 4 frames: 232 attempted (19%), 210 unreachable, 802 rejected.**
 
@@ -285,7 +285,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 136 (did not run), not-possible 27 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 55 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 136 (did not run), not-possible 27 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 56 (ran as documented).
 
 ## Results
 
@@ -324,6 +324,7 @@ Authors' original artifact, among all attempted papers: failed 136 (did not run)
 | [bai1997-srrit-776](reports/bai1997-srrit-776/result.md) | numerics · 1997 · Fortran | WR, first converged real eigenvalue, of the BWM problem (test matrix size 200, after 2000 SRRIT iterations) printed by the authors' double-precision driver, registered as -1235.506919564 (tol_abs 1e-6). Revised by scout in 9e8879b from the earlier RWK 496 location, which prints 1.0 first; the value is in the BWM block. (WR, first converged eigenvalue, BWM 200x200 (double precision)) [shipped reference output] | -1235.51 ± 1e-06 | -1235.51 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [bartolucci2012-multilcirt-naep-final-merge](reports/bartolucci2012-multilcirt-naep-final-merge/result.md) | statistics · 2012 · R | Section 5.1, Table 3, step h=11 (final NAEP item-clustering aggregation): LR statistic, the third column of class_item's output height. (NAEP final clustering LR statistic) | 45.408 ± 0.0005 | – | – | – | - | · · · · | - | blocked | never clean |
 | [belson2014-modred-945](reports/belson2014-modred-945/result.md) | numerics · 2014 · Python | The second SISO Markov parameter computed by the authors' OKID implementation from the fixed archived SISO input and output series. (SISO second OKID Markov parameter) [shipped reference output] | 0.660148 ± 0.001 | 0.660148 | 2.67564e-14 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [benham2015-ceoptim-peaks-optimum](reports/benham2015-ceoptim-peaks-optimum/result.md) | statistics · 2015 · R | Best objective value returned by CEoptim when maximizing the paper’s two-variable peaks function from mean (-3,-3) and standard deviations (10,10), using the package defaults and seed 1234. (peaks_maximum_seed_1234) | 8.10621 ± 5e-07 | 8.10621 | 0 | 0% | original | ✓ · ✓ · | A | reproduced | never clean |
 | [bennaceur2005-hfbrad-150sn](reports/bennaceur2005-hfbrad-150sn/result.md) | physics · 2005 · Fortran | Section 8.1, Table 5: 150Sn, force SLy4ρ+δρ, Dirichlet boundary condition; total binding energy E = -1131.863 MeV. The registered case is N=100, Z=50 in a 30 fm box at 0.2 fm mesh spacing, with SLy4ρ+δρ pairing. (150Sn Dirichlet total binding energy (MeV)) | -1131.86 ± 0.0005 | -1131.86 | -7.23e-05 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [benner2000-hamiltonian-square-reduced-800](reports/benner2000-hamiltonian-square-reduced-800/result.md) | numerics · 2000 · Fortran | First eigenvalue real part printed as 11.5734 in the authors' shipped Fortran77/Dp/Drivers/res1 by driver1.f on the fixed 3x3 Hamiltonian in data1 after DHABL, DHASRD and DHAEVS; absolute tolerance 5e-5 (first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)) [shipped reference output] | 11.5734 ± 5e-05 | 11.5734 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [benner2006-hapack-854](reports/benner2006-hapack-854/result.md) | numerics · 2006 · Fortran | WR(1), the real part of the first stable eigenvalue of the DHAESU example (tdhaesu.f reading dhaesu.dat, N=5), as the shipped reference output dhaesu.res prints it in 'The stable eigenvalues', row i=1: -3.1941 (4 decimals). (WR(1), DHAESU example first stable eigenvalue) [shipped reference output] | -3.1941 ± 0.0001 | -3.1941 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |

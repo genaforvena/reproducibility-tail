@@ -1,0 +1,67 @@
+{
+  "paper": {
+    "short": "slaney1990-magic-r10-count",
+    "title": "MaGIC: Matrix Generator for Implication Connectives, Version 1.1 Notes and Guide",
+    "year": 1990,
+    "doi": null
+  },
+  "field": "numerics (finite model generation for nonclassical logic)",
+  "stack": "C (MaGIC 1.1 sequential program)",
+  "field_class": "numerics",
+  "stack_class": "C/C++",
+  "claim": {
+    "source": "paper-text",
+    "text": "Section 6.2, R10 benchmark: number of good R matrices generated for all sizes up to and including 10, with summary TTY output and no file output.",
+    "values": [
+      {
+        "name": "R10 good matrices generated",
+        "paper": 742,
+        "tol_abs": 0,
+        "ours": 742
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The first documented `make depend && make sequential` attempt failed because the Netlib directory exposes lower-case filenames while the guide and Makefile request mixed-case names. A first parallel-build probe also failed at the Sequent-only `<parallel/parallel.h>`. Recovery used the published sequential driver at https://netlib.org/magic/magic1.c and scratch symlinks for the case-preserving names; no algorithm source was edited. The documented `make depend` and `make sequential` then built with `LOCLIB=` (the Sequent-only -lseq is unavailable) and `MAGLIB=/work/magic/mstuff` (the fetched bundled data path). Section 6.2's R10 settings were applied: logic R, size limit 10, summary TTY output, no file output. The result is 742 good matrices, exactly the paper's integer value (absolute tolerance 0). The run reports 7,766 bad candidates tested versus the paper's 7,554 descriptive count; that secondary quantity was not preregistered and does not change the registered claim. The first scripted run reached the same 742 but was stopped at MaGIC's terminal pause; its log is retained separately and is not counted as a clean pass. The complete manual pass and clean recipe pass both report 742. The clean G5 replay also produced 742 in the captured run, but replay.py could not parse it because the recipe appended `VALUE ...` to the program's final line without a leading newline. G5 is recorded as failed/CHANGED; that entry is preserved and will not be replayed again. The recipe's VALUE-line separator is now corrected.",
+  "queue_commit": "2d029fc516b44c19ebe67a0e583f1cc46c755e3b",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' documented dependency build cannot find MaGIC.m4 and MaGIC.U under the mixed-case names the Makefile requires; Netlib exposes them as magic.m4 and magic.u. The index also omits MaGIC1.c, though the published lowercase magic1.c URL exists. The failed original log is preserved.",
+    "log": "reports/slaney1990-magic-r10-count/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "fail",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/slaney1990-magic-r10-count/recipe.sh",
+  "evidence": [
+    "reports/slaney1990-magic-r10-count/evidence/original-attempt.log",
+    "reports/slaney1990-magic-r10-count/evidence/parallel-build-failure.log",
+    "reports/slaney1990-magic-r10-count/evidence/build.log",
+    "reports/slaney1990-magic-r10-count/evidence/clean-build.log",
+    "reports/slaney1990-magic-r10-count/evidence/paused-run.log",
+    "reports/slaney1990-magic-r10-count/evidence/pass1-stdout.txt",
+    "reports/slaney1990-magic-r10-count/evidence/recipe-pass-stdout.txt",
+    "reports/slaney1990-magic-r10-count/evidence/netlib-source-sha256.txt",
+    "reports/slaney1990-magic-r10-count/evidence/toolchain.txt",
+    "reports/slaney1990-magic-r10-count/evidence/source-recovery.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-05T17:14:27Z",
+      "kind": "clean",
+      "values": {},
+      "ok": false,
+      "why": "recipe printed no VALUE line for ['R10 good matrices generated']",
+      "log": "reports/slaney1990-magic-r10-count/evidence/replay-2026-12-05T171427Z.log",
+      "seconds": 20
+    }
+  ]
+}

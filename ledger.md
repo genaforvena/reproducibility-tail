@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-243 papers attempted.
+244 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 51 |
-| B | authors' code with build fixes | 103 |
+| B | authors' code with build fixes | 104 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 14 |
 | X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 60 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 158, other 5, physics 28, statistics 45
-By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 81, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 159, other 5, physics 28, statistics 45
+By stack: C/C++ 31, Fortran 144, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 60, 2000 54, 2010 81, 2020 1
 
-Data as of 2026-12-05T16:44:21Z (the newest replay or funnel entry).
+Data as of 2026-12-05T17:14:27Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-243 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+244 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1287 candidates considered from 4 of 4 frames: 241 attempted (19%), 211 unreachable, 835 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 137 (did not run), not-possible 32 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 138 (did not run), not-possible 32 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
 
 ## Results
 
@@ -649,6 +649,7 @@ Authors' original artifact, among all attempted papers: failed 137 (did not run)
 | [schrauf1988-gbsol-664](reports/schrauf1988-gbsol-664/result.md) | numerics · 1988 · Fortran | Third bundled test's GBSOL error status JERR for M=21, NA=7, N=1000; shipped sample output reports 1, absolute tolerance 0.5. (GBSOL JERR, test 3) [shipped reference output] | 1 ± 0.5 | 1 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [seshadri2016-densitymatching-simple-optimum](reports/seshadri2016-densitymatching-simple-optimum/result.md) | numerics · 2016 · MATLAB/Octave | Section 5.1, Table 1, row for 10,000 quadrature points: optimal s for f(s,omega)=s*omega+3.5 against the uniform target density on [3,4]. (simple_response_optimal_s_10000) | 0.3467 ± 5e-05 | 0.346734 | 3.4173e-05 | 68% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-05 ok |
 | [shellman2003-befix-825](reports/shellman2003-befix-825/result.md) | numerics · 2003 · C/C++ | The 'average number of evaluations' printed for the first BEFix block of the large test (65025 cases, epsilon = 0.0001, q = 1, residual criterion) by the shipped driver, as in line 42 of the shipped reference C/Drivers/bigtest.res (inside 825.gz). Registered value 20.417255, absolute tolerance 1e-6, fixed before any run. The claim is the code's own printed output, not a table value from the paper. (BEFIX_AVG_EVALS_EPS1E-4_Q1) [shipped reference output] | 20.4173 ± 1e-06 | 20.4173 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [slaney1990-magic-r10-count](reports/slaney1990-magic-r10-count/result.md) | numerics · 1990 · C/C++ | Section 6.2, R10 benchmark: number of good R matrices generated for all sizes up to and including 10, with summary TTY output and no file output. (R10 good matrices generated) | 742 ± 0 | 742 | 0 | exact | patched | ✓ ✓ ✓ ✗ | B | reproduced | 2026-12-05 CHANGED |
 | [smith1991-fmpack-693](reports/smith1991-fmpack-693/result.md) | numerics · 1991 · Fortran | SQRT(3) to 40 decimal places, as printed by the authors' PROGRAM TEST (FPSET(40), FPI2M(3), FPSQRT, FPPRNT with JFORM2=40), registered as the exact string 1.7320508075688772935274463415058723669428 with tol_abs 5e-41. Registered by scout in the queue entry (claim commit 67bfb41); the exact-string rule is the owner-approved narrow one (commit 2e57688). (SQRT(3) to 40 decimal places) [shipped reference output] | 1.7320508075688772935274463415058723669428 ± 5e-41 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [smith2001-fm-814](reports/smith2001-fm-814/result.md) | numerics · 2001 · Fortran | SampleFM (sample 3, Zeta(3) by Gosper's series at 60 digits in the FM package) prints Zeta(3) = 1.202056903159594285...; the value rounded to double, 1.2020569031595942, must agree within absolute tolerance 1e-15 (fixed in the queue entry). (Zeta(3) sample 3) [shipped reference output] | 1.20206 ± 1e-15 | 1.20206 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [smith2010-fm-911](reports/smith2010-fm-911/result.md) | numerics · 2010 · Fortran | SampleFM (author's sample driver) sample 2 prints the real root of x**5-3x**4+x**3-4x**2+x-6 to 500 decimal places; its double rounding 3.1206562153267265 agrees with the registered value to 1e-15 absolute. (real root of x**5-3x**4+x**3-4x**2+x-6 (SampleFM.out sample 2, 500-digit value rounded to double; the first 16 significant digits are 3.120656215326726)) [shipped reference output] | 3.12066 ± 1e-15 | 3.12066 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |

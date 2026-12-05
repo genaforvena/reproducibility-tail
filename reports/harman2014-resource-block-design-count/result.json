@@ -1,0 +1,55 @@
+{
+  "paper": {
+    "short": "harman2014-resource-block-design-count",
+    "title": "Heuristic construction of exact experimental designs under multiple resource constraints",
+    "year": 2014,
+    "doi": "https://doi.org/10.1002/asmb.2117"
+  },
+  "field": "statistics (optimal experimental design)",
+  "field_class": "statistics",
+  "stack": "MATLAB/Octave (authors' MATLAB source run with GNU Octave)",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Section 3.1, block model with limits on treatment replications: number of blocks in the best feasible exact design returned by Algorithm 1 for v=16 treatments, replication limits (4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,56), and a 120-second search limit.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "block_count",
+        "paper": 65,
+        "tol_abs": 0.5,
+        "ours": 65
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "attempt": "The authors' content-pinned Example1b.m and Hugo.m were run unmodified through tools/sandbox.sh under GNU Octave 10.3.0 with octave-statistics 1.8.2, RNG seed 20261205 (twister), and the registered 120-second algorithm limit. The returned design has sum(w)=65 selected treatment pairs, equal to 65 blocks and the registered paper value. The recipe ran from clean scratch twice; both runs returned 65. Octave emitted a filename/function-name warning for Hugo.m but successfully resolved Example1b's Hugo call.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "Both authors' source files matched the registered SHA-256 values and the documented Example1b-to-Hugo call completed in the sandbox without source edits.",
+    "log": "reports/harman2014-resource-block-design-count/evidence/original-attempt.log"
+  },
+  "queue_commit": "0ce16382fcc669d6e291b03fe818c4094a4895cf",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The clean recipe produced block_count 65 twice under the fixed seed and environment lock; the registered tolerance permits only the integer 65. The run log notes Octave's warning that Hugo.m's first function is named HugoFinal, while the filename call still succeeded."
+  },
+  "recipe": "reports/harman2014-resource-block-design-count/recipe.sh",
+  "evidence": [
+    "reports/harman2014-resource-block-design-count/evidence/source-and-environment.md",
+    "reports/harman2014-resource-block-design-count/evidence/environment-linux-64.lock",
+    "reports/harman2014-resource-block-design-count/evidence/original-attempt.log",
+    "reports/harman2014-resource-block-design-count/evidence/environment-invocation-failure.log",
+    "reports/harman2014-resource-block-design-count/evidence/toolchain-solve-failure.log",
+    "reports/harman2014-resource-block-design-count/evidence/toolchain-install.log",
+    "reports/harman2014-resource-block-design-count/evidence/recipe-initial-failure.log",
+    "reports/harman2014-resource-block-design-count/evidence/recipe-run-1.log",
+    "reports/harman2014-resource-block-design-count/evidence/recipe-run-2.log"
+  ],
+  "replayed": []
+}

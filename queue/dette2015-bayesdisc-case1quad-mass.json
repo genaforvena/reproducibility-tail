@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Efficient computation of Bayesian optimal discriminating designs",
+    "authors": [
+      "Holger Dette",
+      "Roman Guchenko",
+      "Viatcheslav B. Melas"
+    ],
+    "year": 2015,
+    "url": "https://arxiv.org/abs/1508.00279v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/pdf/1508.00279v1",
+    "commit": "No executable author code archive is linked. The paper describes its exchange, gradient, and quadratic-programming algorithms in Sections 3–4; an independent implementation can use the R-based method and the complete case (1) model inputs in Eqs. (4.2)–(4.3)."
+  },
+  "field": "statistics (Bayesian optimal experimental design)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Table 1, case (1), quadratic-programming (quad) method; the models and equal-variance setting are specified in Eqs. (4.2)–(4.3)(1).",
+    "metric": "Optimal design weight at the first support point x=0.130.",
+    "paper_value": 0.489,
+    "values": [
+      {
+        "name": "case1_quad_weight_at_x_0_130",
+        "paper": 0.489,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "Fixed before any run at 2026-12-05. The design mass is printed to three decimal places; half a unit in the last displayed place requires the computed weight to match that report within rounding."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "basis": "Table 1 reports 0.06 seconds for the quadratic-programming method in case (1) on the authors' machine; ten minutes allows a clean independent implementation and convergence checks while staying well under one CPU hour.",
+    "data_size": "No external data. The case uses the paper's regression functions on [0.1,5], fixed parameters, and equal constant variances.",
+    "data_licence": "Not applicable; no external dataset."
+  },
+  "why": "The fixed local KL design is a deterministic optimization output whose support and weights require running the described design method; all case inputs and a numerical reference appear in the paper.",
+  "registered": "2026-12-05T11:10:14Z"
+}

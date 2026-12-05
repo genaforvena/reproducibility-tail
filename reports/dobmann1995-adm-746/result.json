@@ -94,6 +94,17 @@
       "why": "agrees with the record",
       "log": "reports/dobmann1995-adm-746/evidence/replay-2026-11-27T115002Z.log",
       "seconds": 92
+    },
+    {
+      "utc": "2026-12-05T07:59:31Z",
+      "kind": "clean",
+      "values": {
+        "tp1_generated_derivative_error": 0.000451
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/dobmann1995-adm-746/evidence/replay-2026-12-05T075931Z.log",
+      "seconds": 87
     }
   ],
   "evidence": [

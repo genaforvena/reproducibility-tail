@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "iotools: High-Performance I/O Tools for R",
+    "authors": [
+      "Taylor Arnold",
+      "Michael Kane",
+      "Simon Urbanek"
+    ],
+    "year": 2015,
+    "url": "https://arxiv.org/abs/1510.00041v2"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/iotools/iotools_0.1-12.tar.gz",
+    "commit": "CRAN source archive iotools 0.1-12 (2015-07-31)",
+    "archive": "iotools_0.1-12.tar.gz",
+    "archive_sha256": "9dd635c4268efed6649426347ad24f97fa9d229c55780dc27d0112d4a1cd4cac",
+    "note": "The paper links supplemental benchmark scripts at https://github.com/statsmaths/iotools-supplement, but that repository now returns not found. The paper describes the full OLS calculation; rerun may reimplement its chunk-wise calculation from the paper and use this archived iotools source. No paper code was run."
+  },
+  "field": "statistics (large-data processing)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the fixed airline dataset and specified linear-model construction yield a fixed OLS coefficient; no random input is described",
+    "location": "Section 2, “Fitting the model with mstrsplit and chunk.apply”, printed coefficient vector for the full Airline on-time performance dataset.",
+    "metric": "OLS slope coefficient for DepDelay in the regression ArrDelay ~ DayOfWeek + DepTime + Month + DepDelay, computed from the full 1987–2008 airline dataset using the paper’s chunked normal-equation method.",
+    "paper_value": 0.9329374752,
+    "values": [
+      {
+        "name": "ols_depdelay_coefficient",
+        "paper": 0.9329374752,
+        "tol_abs": 5e-11
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-11,
+      "basis": "Fixed before any run. The paper prints this coefficient to ten decimal places, so half a unit in the last displayed decimal allows only the printed rounding."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 45,
+    "basis": "The full example processes roughly 120 million rows. The paper gives a 68.257-second read.csv time for the 7,009,728-row 2008 file; 45 minutes allows for processing all years, chunked matrix construction and regression on a slower CPU while staying under one hour.",
+    "data_size": "About 1.6 GB compressed total, processed as separate yearly files so only one input file needs to be present at a time; the ASA data-expo page reports 12 GB uncompressed total.",
+    "data_licence": "Public U.S. Department of Transportation airline on-time records distributed through the ASA Data Expo 2009 dataset and Harvard Dataverse (doi:10.7910/DVN/HG7NV7). No explicit reuse license was located on the inspected ASA page; rerun should preserve the source terms with its fetched data."
+  },
+  "why": "The paper specifies a deterministic chunk-wise OLS calculation, prints a coefficient that requires processing the public airline records, and links an archived R implementation package; the missing supplement does not prevent a bounded reimplementation from the paper description.",
+  "registered": "2026-12-05T08:33:40Z"
+}

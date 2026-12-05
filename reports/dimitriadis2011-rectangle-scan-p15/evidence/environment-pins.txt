@@ -1,0 +1,6 @@
+Host/sandbox-visible platform: x86_64; sandbox uses the read-only `/usr` tree and runs with network disabled.
+Compiler: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0.
+Build command: g++ -std=c++17 -O2 -pipe -x c++ -o /work/rectangle-scan -
+Runtime command: /work/rectangle-scan
+Sandbox wrapper: tools/sandbox.sh dimitriadis2011-rectangle-scan-p15 -- ...
+Compiler, executable, source and run are inside the sandbox. Source SHA-256: 97575dafc9d00d3c99cabf9f9af1950acff5d48e86234b47d02b58f21f32c385. Produced executable SHA-256: 57ae4eaa7a2773b343ce0b3e5863f6d2380bb434cec1d4056866e69352f9af8f (temporary at /mnt/mishe-scratch/reproducibility-tail/dimitriadis2011-rectangle-scan-p15/rectangle-scan; delete after report commit).

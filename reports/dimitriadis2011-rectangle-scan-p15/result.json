@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "short": "dimitriadis2011-rectangle-scan-p15",
+    "title": "Rigorous Computing of Rectangle Scan Probabilities for Markov Increments",
+    "year": 2011,
+    "doi": null
+  },
+  "field": "statistics (scan statistics)",
+  "field_class": "statistics",
+  "stack": "R",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 6.1 and Table 3, k=15 row: probability that every three-adjacent-day count sum is at most 15, with n=500, d=365, and p=(1/d,...,1/d).",
+    "source": "paper-text",
+    "determinism": "deterministic: fixed n, d, equal cell probabilities and scan threshold",
+    "values": [
+      {
+        "name": "markov_rectangle_scan_probability_k15",
+        "paper": 0.9979961,
+        "tol_abs": 1e-7,
+        "ours": 0.99799604911293982
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered URL contains the paper but no executable author archive. Reimplemented the paper's conditional multinomial recursion from Sections 2, 4 and 6.1 in reports/dimitriadis2011-rectangle-scan-p15/impl/rectangle_scan.cpp. Exact command for each pass: SANDBOX_WALL_SECONDS=900 rtk bash reports/dimitriadis2011-rectangle-scan-p15/recipe.sh. With sandbox-visible g++ 13.3.0 and -std=c++17 -O2 -pipe, two clean builds/runs exited 0 and each printed VALUE markov_rectangle_scan_probability_k15 0.99799604911293982. Logs and pins are in evidence/attempt-1.log, evidence/attempt-2.log and evidence/environment-pins.txt.",
+  "queue_commit": "2f7b4451e85c951079fae7a923e756a536bb1499",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered code URL is the paper itself; the paper describes an R implementation but supplies no executable author archive or run command. No original program was available to execute.",
+    "log": "reports/dimitriadis2011-rectangle-scan-p15/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/dimitriadis2011-rectangle-scan-p15/recipe.sh",
+  "evidence": [
+    "reports/dimitriadis2011-rectangle-scan-p15/claimed",
+    "reports/dimitriadis2011-rectangle-scan-p15/result.md",
+    "reports/dimitriadis2011-rectangle-scan-p15/impl/rectangle_scan.cpp",
+    "reports/dimitriadis2011-rectangle-scan-p15/recipe.sh",
+    "reports/dimitriadis2011-rectangle-scan-p15/evidence/original-attempt.log",
+    "reports/dimitriadis2011-rectangle-scan-p15/evidence/paper-method-notes.md",
+    "reports/dimitriadis2011-rectangle-scan-p15/evidence/environment-pins.txt",
+    "reports/dimitriadis2011-rectangle-scan-p15/evidence/attempt-1.log",
+    "reports/dimitriadis2011-rectangle-scan-p15/evidence/attempt-2.log"
+  ],
+  "replayed": []
+}

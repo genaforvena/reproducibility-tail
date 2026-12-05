@@ -1,0 +1,65 @@
+{
+  "paper": {
+    "short": "Y12M sparse linear equation solver",
+    "title": "Y12M sparse linear equation solver documentation and test output",
+    "year": null,
+    "doi": null
+  },
+  "field": "numerics (sparse linear systems)",
+  "field_class": "numerics",
+  "stack": "Fortran 77",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The first class-d n=600, c=4 Y12M test case reports the maximum absolute solution error.",
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "seed": null,
+    "reference": {
+      "file": "reports/y12m-class-d-n600-error/evidence/reference/maind.d",
+      "sha256": "88f4e154a55935f1635cfee6381b4789342e6a92117881d80e1f50fa26a1bbaa",
+      "archive": "https://netlib.org/y12m/ex/maind.d"
+    },
+    "values": [
+      {
+        "name": "class_d_n600_c4_max_error",
+        "paper": 0.00112,
+        "tol_abs": 5e-06,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "bash reports/y12m-class-d-n600-error/recipe.sh",
+  "queue_commit": "18fc170875feab8c8556723d0d3404c0100d9fd4",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The registered source set does not link without the additional Y12M routines and matre1 dependency. After these published routines were fetched, the authors\u2019 timing helper still references nonstandard itime_, absent from the resolved compiler environment. The original source compiled and ran only after adding the timing-only compatibility routine impl/itime.f.",
+    "log": "reports/y12m-class-d-n600-error/evidence/original-attempt-g1.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "fail",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Two direct sandbox runs agree with the reference at 1.12E-03, but the clean recipe attempt stopped before compiling because it copied /work/itime.f onto itself; the recipe is corrected, clean execution remains unverified."
+  },
+  "recipe": "reports/y12m-class-d-n600-error/recipe.sh",
+  "evidence": [
+    "reports/y12m-class-d-n600-error/result.md",
+    "reports/y12m-class-d-n600-error/evidence/reference/maind.d",
+    "reports/y12m-class-d-n600-error/evidence/source-hashes.txt",
+    "reports/y12m-class-d-n600-error/evidence/environment-lock.txt",
+    "reports/y12m-class-d-n600-error/evidence/fetch-and-pins.txt",
+    "reports/y12m-class-d-n600-error/evidence/original-attempt-g1.log",
+    "reports/y12m-class-d-n600-error/evidence/original-attempt-no-timer.log",
+    "reports/y12m-class-d-n600-error/evidence/original-attempt-compile.log",
+    "reports/y12m-class-d-n600-error/evidence/pass1.log",
+    "reports/y12m-class-d-n600-error/evidence/pass2.log",
+    "reports/y12m-class-d-n600-error/evidence/recipe-attempt-1.log",
+    "reports/y12m-class-d-n600-error/impl/itime.f"
+  ]
+}

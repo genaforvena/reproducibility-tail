@@ -233,7 +233,8 @@ def build(repo: Path) -> str:
     for title, key in (("field", "field_class"), ("stack", "stack_class"), ("decade", None)):
         c = collections.Counter()
         for r in rows:
-            c[(r.get("paper", {}).get("year", 0) // 10 * 10 if key is None else r.get(key, "unclassified"))] += 1
+            year = r.get("paper", {}).get("year")
+            c[((year // 10 * 10) if isinstance(year, int) else "unclassified") if key is None else r.get(key, "unclassified")] += 1
         out.append(f"By {title}: " + (", ".join(f"{k} {v}" for k, v in sorted(c.items(), key=lambda x: str(x[0]))) or "none"))
     when = sorted([e["utc"] for r in rows for e in (r.get("replayed") or []) if e.get("utc")]
                   + [x["utc"] for x in load_funnel(repo)[1] if x.get("utc")])

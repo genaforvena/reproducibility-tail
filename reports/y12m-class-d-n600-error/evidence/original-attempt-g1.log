@@ -1,0 +1,9 @@
+/work/env/bin/x86_64-conda-linux-gnu-ld: /tmp/ccE6nDer.o: in function `MAIN__':
+maind.f:(.text+0x8a7): undefined reference to `matre1_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: maind.f:(.text+0xa32): undefined reference to `y12cck_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: maind.f:(.text+0xad2): undefined reference to `y12cck_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: /tmp/ccQ705WS.o: in function `y12mae_':
+y12mae.f:(.text+0x10b): undefined reference to `y12mbe_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: y12mae.f:(.text+0x15b): undefined reference to `y12mce_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: y12mae.f:(.text+0x19b): undefined reference to `y12mde_'
+collect2: error: ld returned 1 exit status

@@ -1,0 +1,4 @@
+Clean recipe invocation: bash reports/y12m-class-d-n600-error/recipe.sh
+It removed prior scratch, fetched registered Netlib files, and installed GNU Fortran 16.2.0 from the explicit conda-forge lock. It then stopped before compilation with this error:
+cp: /work/itime.f and /work/itime.f are the same file
+That redundant copy was removed from recipe.sh. A clean rerun remains required.

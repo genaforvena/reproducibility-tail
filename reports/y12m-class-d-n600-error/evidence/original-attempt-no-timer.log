@@ -1,0 +1,3 @@
+/work/env/bin/x86_64-conda-linux-gnu-ld: /tmp/ccvXpB7T.o: in function `y12cck_':
+y12cck.f:(.text+0x18): undefined reference to `itime_'
+collect2: error: ld returned 1 exit status

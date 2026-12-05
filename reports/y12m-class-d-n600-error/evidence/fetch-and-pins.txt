@@ -1,0 +1,4 @@
+Fetched public Y12M sources inside tools/sandbox.sh --fetch from https://netlib.org/y12m/ and /y12m/ex/.
+Compiler environment installed in the same fetch step using micromamba 2.5.0 (reported by binary) and explicit conda-forge lock in environment-lock.txt.
+Resolved compiler: GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0.
+Registered source hashes and all fetched source hashes: source-hashes.txt.

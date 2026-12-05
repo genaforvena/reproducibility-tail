@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-247 papers attempted.
+248 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 14 |
 | X | not reproduced, cause diagnosed | 9 |
-| - | blocked or not yet run | 62 |
+| - | blocked or not yet run | 63 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 162, other 5, physics 28, statistics 45
-By stack: C/C++ 32, Fortran 146, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 19, 1990 60, 2000 55, 2010 81, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 163, other 5, physics 28, statistics 45
+By stack: C/C++ 32, Fortran 147, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 22, 1980 19, 1990 60, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-05T18:44:47Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T18:44:47Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-247 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+248 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1298 candidates considered from 4 of 4 frames: 244 attempted (19%), 211 unreachable, 843 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 140 (did not run), not-possible 32 (no code exists to run), partial 18 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 141 (did not run), not-possible 32 (no code exists to run), partial 18 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
 
 ## Results
 
@@ -681,6 +681,7 @@ Authors' original artifact, among all attempted papers: failed 140 (did not run)
 | [winkler1985-groebner-basis-628](reports/winkler1985-groebner-basis-628/result.md) | numerics · 1985 · Fortran | Section 3, Example 1: coefficient of z^7 in the first polynomial of the lexicographic Groebner basis for the paper's three-polynomial system. The first displayed polynomial is z^7 - (1/2)z^6 + (1/16)z^5 + (13/4)z^4 + (75/16)z^3 - (171/8)z^2 + (133/8)z - 15/4. (Leading coefficient of first basis polynomial) | 1 ± 0.5 | 1 | 0 | 0% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-01 ok |
 | [wise2000-polsys-plp-801](reports/wise2000-polsys-plp-801/result.md) | numerics · 2000 · Fortran | TWO QUADRICS real finite solution (first INPUT.DAT problem, TRACKTOL 1e-4, FINALTOL 1e-14, seed 32749): Re X(2) = -0.788344824094120 as printed in the shipped OUTPUT.DAT, absolute tolerance 1e-6. (TWO QUADRICS real finite solution, Re X(2)) [shipped reference output] | -0.788345 ± 1e-06 | -0.788345 | -1.89848e-14 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [xin2010-stochastic-stepwise-table2](reports/xin2010-stochastic-stepwise-table2/result.md) | statistics · 2010 · not-stated | Section 2.4, Table 2, n=500, Weak Signal column (j=1): number selected among 100 simulations, under the model of Section 1.3 with alpha=0.15. (ST2E weak-signal selections at n=500) | 99 ± 3 | – | – | – | - | ✓ · · · | - | blocked | never clean |
+| [Y12M sparse linear equation solver](reports/y12m-class-d-n600-error/result.md) | numerics · None · Fortran | The first class-d n=600, c=4 Y12M test case reports the maximum absolute solution error. (class_d_n600_c4_max_error) [shipped reference output] | 0.00112 ± 5e-06 | – | – | – | patched | ✓ ✓ ✗ · | - | blocked | never clean |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (mult_root_4) [shipped reference output] | 5 ± 0 | 5 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (mult_root_3) [shipped reference output] | 10 ± 0 | 10 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (mult_root_2) [shipped reference output] | 20 ± 0 | 20 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |

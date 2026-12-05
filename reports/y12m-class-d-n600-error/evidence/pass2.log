@@ -1,0 +1,5 @@
+Command: tools/sandbox.sh y12m-class-d-n600-error -- bash -c 'cd /work/run2; printf "1 600 600 600 4 44 204\n" | /work/bin/micromamba run -p /work/env /work/maind'
+Observed output excerpt from the sandbox run:
+1matrix of class d,with parameters n= 600  c=   4
+0the largest error is:   1.12E-03
+The full direct-run output was returned in the wake transcript; this excerpt records the registered first case.

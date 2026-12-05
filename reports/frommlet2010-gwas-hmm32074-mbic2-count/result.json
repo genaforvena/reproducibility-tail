@@ -1,0 +1,59 @@
+{
+  "paper": {
+    "short": "frommlet2010-gwas-hmm32074-mbic2-count",
+    "title": "A model selection approach to genome wide association studies",
+    "year": 2010,
+    "doi": "10.48550/arXiv.1010.0124"
+  },
+  "field": "computational biology (genome-wide association / statistical genomics)",
+  "field_class": "biology",
+  "stack": "No separate paper code artifact was linked or located; the paper does not state a language for its analysis code.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 4, Table 2, row hmm32074-S, with population dummy variables: mBIC2 selects 11 SNPs.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "mBIC2 selected SNP count for hmm32074-S with population indicators",
+        "paper": 11,
+        "tol_abs": 0.5,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "unstated-parameter",
+  "attempt": "The published method reports MAF > 0.05 and the pre- and post-identity marker totals, but omits the HapMap release, MAF sample frame, missing-call rule, and identity semantics. Diagnostics using pinned HapMap Phase II r24 inputs in 210- and 270-person frames matched neither pair of totals. The registered model-selection claim was not run.",
+  "queue_commit": "2f5b6da000f0b756dcd772e4b994e1f3289e593c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered queue entry links the paper but no separate authors' code artifact; the paper's described analysis must be reimplemented. The paper does not provide enough information to determine the exact marker input and filter semantics before model search.",
+    "log": "reports/frommlet2010-gwas-hmm32074-mbic2-count/evidence/filter-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "A published specification of the HapMap Phase II snapshot, MAF sample frame, missing-call handling, and identity rule sufficient to explain the paper's 2,698,476 and 2,145,627 marker counts. Resolver: rerun, if published provenance or an archival source can establish those inputs. Bounded action: inspect only relevant published paper, supplement, or public dataset provenance if it becomes available; otherwise preserve the blocked result. Disposition: no model search until the specified marker set can be reproduced.",
+    "trigger": "published source evidence pins the HapMap snapshot and all marker-filter semantics"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/frommlet2010-gwas-hmm32074-mbic2-count/claimed",
+    "reports/frommlet2010-gwas-hmm32074-mbic2-count/evidence/paper-v1.pdf",
+    "reports/frommlet2010-gwas-hmm32074-mbic2-count/evidence/paper-v1.txt",
+    "reports/frommlet2010-gwas-hmm32074-mbic2-count/evidence/filter-attempt.txt",
+    "reports/frommlet2010-gwas-hmm32074-mbic2-count/evidence/source-preflight.txt",
+    "reports/frommlet2010-gwas-hmm32074-mbic2-count/evidence/source-sha256.txt",
+    "reports/frommlet2010-gwas-hmm32074-mbic2-count/evidence/source-validation.txt"
+  ],
+  "replayed": []
+}

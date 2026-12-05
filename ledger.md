@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-230 papers attempted.
+231 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 8 |
 | X | not reproduced, cause diagnosed | 9 |
-| - | blocked or not yet run | 56 |
+| - | blocked or not yet run | 57 |
 
-By field: astronomy 1, biology 4, ecology 1, numerics 157, other 5, physics 28, statistics 34
-By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 17, Python 2, R 20, not-stated 11, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 68, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 157, other 5, physics 28, statistics 34
+By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 17, Python 2, R 20, not-stated 12, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 69, 2020 1
 
 Data as of 2026-12-05T05:18:41Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T05:18:41Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-230 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+231 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1236 candidates considered from 4 of 4 frames: 228 attempted (18%), 210 unreachable, 798 rejected.**
 
@@ -285,7 +285,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 135 (did not run), not-possible 24 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 54 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 135 (did not run), not-possible 25 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 54 (ran as documented).
 
 ## Results
 
@@ -413,6 +413,7 @@ Authors' original artifact, among all attempted papers: failed 135 (did not run)
 | [freund-grigas-mazumder2015-ifrank-movielens10m-rank](reports/freund-grigas-mazumder2015-ifrank-movielens10m-rank/result.md) | numerics · 2015 · MATLAB/Octave | Table 3, MovieLens10M dataset, IF-(0,infinity) method, relative optimality gap 10^-2: final solution rank 79; rank counts singular values above 10^-6. (MovieLens10M IF-(0,infinity) final rank at gap 10^-2) | 79 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [fritsch1973-lambertw-443](reports/fritsch1973-lambertw-443/result.md) | numerics · 1973 · Fortran | TEST01 of the shipped driver: WEW_A(x = 1.0), the Computed column, is 0.56714326 (printed to 8 decimals in the shipped res). Registered by scout from the artifact's own reference output, not a paper table. Tolerance 1e-7 absolute, fixed before any run. (W_WEW_A_AT_1) [shipped reference output] | 0.567143 ± 1e-07 | 0.567143 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [froese-fischer1987-hf86-o3p](reports/froese-fischer1987-hf86-o3p/result.md) | physics · 1987 · Fortran | The non-relativistic Hartree-Fock total energy for neutral oxygen 3P, Z=8, configuration 1s(2) 2s(2) 2p(4), matches the paper's test run. (O 3P non-relativistic total energy (hartree)) | -74.8094 ± 1e-07 | -74.8094 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
+| [frommlet2010-gwas-hmm32074-mbic2-count](reports/frommlet2010-gwas-hmm32074-mbic2-count/result.md) | biology · 2010 · not-stated | Section 4, Table 2, row hmm32074-S, with population dummy variables: mBIC2 selects 11 SNPs. (mBIC2 selected SNP count for hmm32074-S with population indicators) | 11 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [fullerton1972-gamma-435](reports/fullerton1972-gamma-435/result.md) | numerics · 1972 · Fortran | Shipped driver table, row A = 11.0000, X = 16.0000, column 'Computed / Gamma(A)' = 0.92250806, absolute tolerance 1e-6, registered by scout from the artifact's own reference output (Fortran/Sp/Drivers/res). The claim is the code's computed value, not the exact value 0.92260396. (computed_A11_X16) [shipped reference output] | 0.922508 ± 1e-06 | 0.922508 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [fullerton1986-aadu-fd](reports/fullerton1986-aadu-fd/result.md) | physics · 1986 · Fortran | Published test-run output, first output page labeled FD, p. 183: XNU=0.5 and ALPHA=100 prints 0.66674892047782E+03. Registered before the run; absolute tolerance 1e-9. (FD(0.5, 100) test-run output) | 666.749 ± 1e-09 | 666.749 | -2.00089e-11 | 2% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [gagunashvili2012-chicom-stat-test1](reports/gagunashvili2012-chicom-stat-test1/result.md) | physics · 2012 · Fortran | Section 3, Test 1 reports STAT = 4.7391 for the fixed five-bin MODE 1 inputs. The absolute tolerance 0.00005 is fixed in the queue entry. (Test 1 STAT) | 4.7391 ± 5e-05 | 4.73901 | -9.28031e-05 | 186% ⚠ | reimplemented | ✓ ✓ ✓ · | X | not-reproduced | never clean |
@@ -684,7 +685,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | dependency-rot | 1 |
 | missing-code | 1 |
 | missing-data | 0 |
-| unstated-parameter | 8 |
+| unstated-parameter | 9 |
 | numerical-discrepancy | 8 |
 | nondeterminism | 1 |
 | platform | 1 |

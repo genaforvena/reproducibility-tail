@@ -1,0 +1,40 @@
+{
+  "paper": {
+    "title": "Outliers and patterns of outliers in contingency tables with Algebraic Statistics",
+    "authors": ["Elisa Carlini", "Fabio Rapallo"],
+    "year": 2011,
+    "url": "https://arxiv.org/abs/1102.0927v2"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1102.0927v2",
+    "commit": "Official arXiv source archive 1102.0927v2; no executable code archive identified. The paper gives the synthetic 3x4 table and the adjusted-residual formula; rerun can implement this calculation directly.",
+    "archive": "No executable code archive identified; complete small input and formula are specified in the paper."
+  },
+  "field": "statistics (algebraic statistics, contingency tables)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 3, Example 1, synthetic 3x4 contingency table and adjusted residual calculation",
+    "metric": "Maximum absolute adjusted residual under the independence model",
+    "paper_value": 1.5670,
+    "values": [
+      {
+        "name": "Maximum absolute adjusted residual for Example 1 table",
+        "paper": 1.5670,
+        "tol_abs": 0.0001
+      }
+    ],
+    "determinism": "deterministic: the full contingency table, independence model and adjusted-residual formula are fixed",
+    "tolerance": {
+      "abs": 0.0001,
+      "basis": "The article reports four decimal places; 1e-4 allows final rounding while checking the calculation to the published precision."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for adjusted residuals of the 12 cells in a 3x4 table; no paper code was run.",
+    "data_size": "No external data; the paper supplies a synthetic 3x4 table.",
+    "data_licence": "Not applicable; synthetic table printed in the paper."
+  },
+  "why": "The paper gives a complete synthetic input, a computable numerical statistic and its published value, so the fixed calculation can be independently reimplemented and checked.",
+  "registered": "2026-12-05T04:54:45Z"
+}

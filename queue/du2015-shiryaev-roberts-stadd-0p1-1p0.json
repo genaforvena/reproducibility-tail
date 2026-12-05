@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "On Robustness of the Shiryaev–Roberts Change-Point Detection Procedure under Parameter Misspecification in the Post-Change Distribution",
+    "authors": [
+      "Wenyu Du",
+      "Aleksey S. Polunchenko",
+      "Grigory Sokolov"
+    ],
+    "year": 2015,
+    "venue": "arXiv preprint, subsequently published in Communications in Statistics—Simulation and Computation",
+    "doi": "10.1080/03610918.2015.1039131",
+    "url": "https://arxiv.org/abs/1504.04722v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1504.04722v1",
+    "commit": "Official arXiv source archive 1504.04722v1; paper describes a MATLAB implementation of numerical integral-equation methods but includes no executable implementation. The method is to be reimplemented from Sections 2–3 and the cited Moustakides and Polunchenko methods.",
+    "archive": "No executable code archive identified; method and Gaussian model are specified in the paper."
+  },
+  "field": "statistics (sequential change-point detection)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 3, Table 2, ARL to false alarm = 10^2, row putative post-change mean θ̃=0.1, column true post-change mean θ=1.0; top number in the cell",
+    "metric": "Stationary Average Detection Delay (STADD) of the out-of-tune Shiryaev–Roberts procedure",
+    "paper_value": 9.86,
+    "values": [
+      {
+        "name": "STADD at theta_tilde 0.1, theta 1.0, ARL 100",
+        "paper": 9.86,
+        "tol_abs": 0.05
+      }
+    ],
+    "determinism": "deterministic: the Gaussian model, parameters, detection threshold, ARL target and integral-equation method are fixed; the published output is a deterministic numerical calculation",
+    "tolerance": {
+      "abs": 0.05,
+      "basis": "Table 2 rounds STADD to two decimal places. The authors report numerical methods set up for accuracy on the order of a fraction of a percent; an absolute tolerance of 0.05 is about 0.5% of 9.86 and accommodates that stated numerical accuracy while still testing the reported value."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "About 20 CPU minutes for a single parameter pair and ARL target using the paper's integral-equation method; the paper computes a full grid of parameter pairs, so this is a bounded subset. No code was run to time it.",
+    "data_size": "No external data; the model uses specified Gaussian distributions.",
+    "data_licence": "Not applicable; no external data."
+  },
+  "why": "The paper reports a deterministic numerical performance value for a fully specified Gaussian change-point scenario; its equations and cited integral-equation method permit reimplementation despite the absence of an executable code archive.",
+  "registered": "2026-12-05T04:48:37Z"
+}

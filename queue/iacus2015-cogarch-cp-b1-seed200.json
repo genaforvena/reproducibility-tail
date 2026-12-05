@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Estimation and Simulation of a COGARCH(p,q) model in the YUIMA project",
+    "authors": [
+      "Stefano M. Iacus",
+      "Lorenzo Mercuri",
+      "Edit Rroji"
+    ],
+    "year": 2015,
+    "url": "https://arxiv.org/abs/1505.03914v1"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/yuima/yuima_1.0.71.tar.gz",
+    "commit": "YUIMA package 1.0.71, archived 2015-05-14; SHA256 2e02e02fc2f80942d40ff40bc43217de34af36f5f1595a058f06d34de5410b2b",
+    "archive": "CRAN source archive yuima_1.0.71.tar.gz",
+    "archive_sha256": "2e02e02fc2f80942d40ff40bc43217de34af36f5f1595a058f06d34de5410b2b",
+    "note": "The article identifies yuima as the implementation; the archived CRAN tarball was fetched and hashed, not executed."
+  },
+  "field": "statistics (stochastic processes)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 6.1, first COGARCH(1,1) compound-Poisson example, output of summary(res.cp), coefficient table",
+    "metric": "Estimated COGARCH volatility parameter b1 from the seed-200 simulated path",
+    "paper_value": 0.06783324,
+    "values": [
+      {
+        "name": "COGARCH(1,1) compound-Poisson b1 estimate",
+        "paper": 0.06783324,
+        "tol_abs": 0.0001
+      }
+    ],
+    "determinism": "stochastic with seed 200, fixed in the paper with set.seed(numSeed); numSeed is 200",
+    "tolerance": {
+      "abs": 0.0001,
+      "basis": "The seed and all simulation parameters are fixed; the paper prints the estimate to eight significant digits. An absolute tolerance of 1e-4 allows small optimizer and platform differences while remaining far below the estimate's reported standard error."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 CPU minutes for a 24,000-step simulated path and the two-stage GMM estimate, based on the paper's small single-path example; no code was run to time it.",
+    "data_size": "No external data; the paper simulates 24,000 observations.",
+    "data_licence": "Synthetic data generated from published model parameters; no external data licence applies. The yuima archive is GPL-2."
+  },
+  "why": "The paper publishes a computed COGARCH parameter estimate from a fully specified simulation with an explicit seed, and its R implementation is available as a versioned public CRAN archive.",
+  "registered": "2026-12-05T04:43:59Z"
+}

@@ -83,6 +83,19 @@
       "why": "agrees with the record",
       "log": "reports/hu1998-schwarzchristoffel-785/evidence/replay-2026-11-27T060014Z.log",
       "seconds": 60
+    },
+    {
+      "utc": "2026-12-05T23:09:54Z",
+      "kind": "clean",
+      "values": {
+        "ex1 U": 0.4559381277686,
+        "ex1 Re C": 1.8134230823216,
+        "ex1 Im C": -1.8134230823303
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/hu1998-schwarzchristoffel-785/evidence/replay-2026-12-05T230954Z.log",
+      "seconds": 59
     }
   ],
   "patch": {

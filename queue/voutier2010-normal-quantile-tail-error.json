@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "A New Approximation to the Normal Distribution Quantile Function",
+    "authors": ["Paul M. Voutier"],
+    "year": 2010,
+    "doi": "https://doi.org/10.48550/arXiv.1002.0567",
+    "url": "https://arxiv.org/abs/1002.0567v2"
+  },
+  "code": {
+    "url": "https://arxiv.org/abs/1002.0567v2",
+    "commit": "No separate code artifact is linked in the paper or located in the targeted public-code search. The formula and numerical method are described in Sections 2.2.1 and 2.2.2; rerun must reimplement from the paper."
+  },
+  "field": "numerics (normal quantile approximation)",
+  "stack": "Java",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 2.2.1, lower-tail approximation on e^(-37^2/2) < p < 0.0465: the paper reports maximum absolute error less than 2.458e-5.",
+    "metric": "Maximum absolute error between the Section 2.2.1 approximation and the standard normal quantile over its stated lower-tail interval.",
+    "paper_value": "less than 2.458e-5",
+    "values": [
+      {
+        "name": "Lower-tail maximum absolute quantile error",
+        "paper": 0.00002458,
+        "tol_abs": 5e-9
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-9,
+      "basis": "Half of the last printed decimal unit in the reported 2.458e-5 error bound. This fixes a four-significant-digit comparison before any rerun."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 5,
+    "basis": "The stated interval and rational tail formula are small; numerically locating and checking the maximum error should take well under one minute, with five minutes reserved for a stable high-precision check.",
+    "data_size": "No external data.",
+    "data_licence": "No external data."
+  },
+  "why": "The paper gives a deterministic approximation, its interval and a numeric maximum-error bound; the method is sufficiently described for a bounded independent implementation even though no separate code artifact was located.",
+  "registered": "2026-12-05T01:39:00Z"
+}

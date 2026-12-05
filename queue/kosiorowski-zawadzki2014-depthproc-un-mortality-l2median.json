@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "DepthProc: An R Package for Robust Exploration of Multidimensional Economic Phenomena",
+    "authors": ["Daniel Kosiorowski", "Zygmunt Zawadzki"],
+    "year": 2014,
+    "doi": "https://doi.org/10.48550/arXiv.1408.4542",
+    "url": "https://arxiv.org/abs/1408.4542v11"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/DepthProc/DepthProc_1.0.tar.gz",
+    "archive": "CRAN DepthProc 1.0 source archive, retrieved 2026-12-05; 675 KB; SHA-256 70f7f15cc799aef0f9d31b3c59780e5e9b9724cafbb060fc984c3a4e014d71ed",
+    "archive_sha256": "70f7f15cc799aef0f9d31b3c59780e5e9b9724cafbb060fc984c3a4e014d71ed",
+    "commit": "CRAN archived source release 1.0, dated 2014-08-20; source listing inspected, not executed. The archive bundles under5.mort, inf.mort, and maesles.imm data used by the paper."
+  },
+  "field": "statistics (robust multivariate analysis)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 5, empirical example, MED(1990): the first coordinate of the reported L2 median for (Y1,Y2,Y3) is 23.2.",
+    "metric": "Y1 coordinate of the L2 median across countries in 1990 for under-five mortality (Y1), infant mortality (Y2), and measles immunization (Y3), using the U.N. 4MG dataset bundled with DepthProc 1.0.",
+    "paper_value": "MED(1990) = (23.2; 19.6; 86.0)",
+    "values": [
+      {
+        "name": "1990 under-five mortality coordinate of L2 median",
+        "paper": 23.2,
+        "tol_abs": 0.05
+      }
+    ],
+    "tolerance": {
+      "abs": 0.05,
+      "basis": "Half of the last printed decimal unit in the one-decimal median coordinate; fixed before the rerun."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 5,
+    "basis": "Computing an L2 median on the bundled country data should take well under one minute; five minutes allows for installing the period package dependencies.",
+    "data_size": "The complete DepthProc 1.0 source archive is 675 KB and bundles the three cited U.N. datasets.",
+    "data_licence": "GPL-2, as stated by the paper and the package archive metadata."
+  },
+  "why": "The paper reports a deterministic multivariate median from public bundled data, and the matching 2014 R package release includes the data and implements the method needed to compute it.",
+  "registered": "2026-12-05T01:40:00Z"
+}

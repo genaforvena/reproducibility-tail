@@ -41,7 +41,6 @@ printf "1 600 600 600 4 44 204\\n" | /work/bin/micromamba run -p /work/env /work
 cd /work/run2
 printf "1 600 600 600 4 44 204\\n" | /work/bin/micromamba run -p /work/env /work/maind > /work/pass2.out
 cmp /work/pass1.out /work/pass2.out
-cp /work/pass1.out /work/pass2.out /work/
 '
 cp "$SCR/pass1.out" "$E/pass1.log"
 cp "$SCR/pass2.out" "$E/pass2.log"

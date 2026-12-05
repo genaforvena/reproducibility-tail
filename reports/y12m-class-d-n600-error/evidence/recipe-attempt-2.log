@@ -1,0 +1,3 @@
+Command: rtk bash reports/y12m-class-d-n600-error/recipe.sh
+Environment: clean tools/sandbox.sh --fetch; GNU Fortran 16.2.0 from the pinned micromamba environment.
+Outcome: build and both sandbox runs completed, but the recipe exited 1 after the inner sandbox reported `cp: '/work/pass1.out' and '/work/pass1.out' are the same file` (and likewise for pass2). The redundant copy from /work files back into /work prevented the outer evidence copy and VALUE line. Removed that redundant copy; the corrected recipe has not yet been rerun.

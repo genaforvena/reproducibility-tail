@@ -79,6 +79,17 @@
       "why": "agrees with the record",
       "log": "reports/celledoni2010-frb-903/evidence/replay-2026-11-27T172828Z.log",
       "seconds": 65
+    },
+    {
+      "utc": "2026-12-05T01:47:25Z",
+      "kind": "clean",
+      "values": {
+        "PIOUT1_h0p1": -0.7088447919224319
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/celledoni2010-frb-903/evidence/replay-2026-12-05T014725Z.log",
+      "seconds": 63
     }
   ],
   "patch": {

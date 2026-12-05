@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "CEoptim: Cross-Entropy R Package for Optimization",
+    "authors": [
+      "Tim Benham",
+      "Qibin Duan",
+      "Dirk P. Kroese",
+      "Benoît Liquet"
+    ],
+    "year": 2015,
+    "doi": "10.48550/arXiv.1503.01842",
+    "url": "https://arxiv.org/abs/1503.01842v1"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/CEoptim/CEoptim_1.1.tar.gz",
+    "commit": "CRAN source archive CEoptim_1.1.tar.gz, Version 1.1, Date 2015-08-22; SHA256 7d08616170e9a9fea467f91c9b74d6c767807684d34fdb9fd714554e4b101d8c",
+    "archive": "CEoptim_1.1.tar.gz",
+    "archive_sha256": "7d08616170e9a9fea467f91c9b74d6c767807684d34fdb9fd714554e4b101d8c"
+  },
+  "field": "statistics (stochastic optimization)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1234,
+    "seed_note": "Section 5.1 explicitly runs set.seed(1234); this fixes the random stream for the CE optimization example.",
+    "location": "Section 5.1, “Maximizing the peaks function,” arXiv v1 pp. 9–10: console output reports Optimum 8.106214 after maximizing the stated peaks function with CEoptim.",
+    "metric": "Best objective value returned by CEoptim when maximizing the paper’s two-variable peaks function from mean (-3,-3) and standard deviations (10,10), using the package defaults and seed 1234.",
+    "paper_value": 8.106214,
+    "values": [
+      {
+        "name": "peaks_maximum_seed_1234",
+        "paper": 8.106214,
+        "tol_abs": 5e-07
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-07,
+      "basis": "Fixed before any run. The article prints the objective to six decimal places, so half a unit in the last reported decimal allows only final display rounding; the seed and CEoptim 1.1 archive are pinned."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 2,
+    "basis": "The paper’s two-variable example reports seven iterations; two minutes allows for package setup and the 100-sample default per iteration.",
+    "data_size": "No external data; the peaks objective is defined in the paper.",
+    "data_licence": "No external data. CEoptim source archive is GPL (>= 2.0); dependencies are declared in its DESCRIPTION."
+  },
+  "why": "The paper supplies an executable R package archive, a fixed seed, the full peaks objective and inputs, and a numeric optimization result that requires running CEoptim.",
+  "registered": "2026-12-05T07:00:11Z"
+}

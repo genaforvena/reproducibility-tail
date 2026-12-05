@@ -35,7 +35,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The two fresh runs of the patched authors' library agree exactly and match the registered IEEE-mode output."
   },
@@ -58,7 +58,19 @@
     "reports/fdlibm2002-y0-large-argument-ieee/evidence/attempt-886-manifest.pre",
     "reports/fdlibm2002-y0-large-argument-ieee/evidence/attempt-886-manifest.mid"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-05T22:31:36Z",
+      "kind": "clean",
+      "values": {
+        "ieee_y0_1e300": -1.3681360450342481e-151
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fdlibm2002-y0-large-argument-ieee/evidence/replay-2026-12-05T223136Z.log",
+      "seconds": 7
+    }
+  ],
   "patch": {
     "kind": "build-only",
     "archive_sha256": "9e2c9c1601039d55da2ae0c5d9d2b5d88a3bc877e6ac9bff781c1f60c4faec99",

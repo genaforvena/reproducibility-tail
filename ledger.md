@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-238 papers attempted.
+239 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 50 |
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 6 |
-| D | reimplemented only | 11 |
+| D | reimplemented only | 12 |
 | X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 59 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 158, other 5, physics 28, statistics 40
-By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 19, Python 2, R 24, not-stated 13, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 76, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 158, other 5, physics 28, statistics 41
+By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 19, Python 2, R 25, not-stated 13, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 77, 2020 1
 
 Data as of 2026-12-05T11:46:30Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T11:46:30Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-238 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+239 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1265 candidates considered from 4 of 4 frames: 236 attempted (19%), 210 unreachable, 819 rejected.**
 
@@ -285,7 +285,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 137 (did not run), not-possible 28 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 56 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 137 (did not run), not-possible 29 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 56 (ran as documented).
 
 ## Results
 
@@ -397,6 +397,7 @@ Authors' original artifact, among all attempted papers: failed 137 (did not run)
 | [demetriou2007-l2wpma-863](reports/demetriou2007-l2wpma-863/result.md) | numerics · 2007 · Fortran | Shipped reference Data/Appndx_B/WIVAPP (Appendix B of Doc/INSTDE04.txt): the data indices of the extrema of the best monotone fit, DRIVER1 on Data/Appndx_B/XFWDAT with KSECTN 5, default weights. Claim values: indices 0..5 = 1, 8, 27, 46, 69, 75, exact match (tolerance 0). (extremum index 4) [shipped reference output] | 69 ± 0 | 69 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [demetriou2007-l2wpma-863](reports/demetriou2007-l2wpma-863/result.md) | numerics · 2007 · Fortran | Shipped reference Data/Appndx_B/WIVAPP (Appendix B of Doc/INSTDE04.txt): the data indices of the extrema of the best monotone fit, DRIVER1 on Data/Appndx_B/XFWDAT with KSECTN 5, default weights. Claim values: indices 0..5 = 1, 8, 27, 46, 69, 75, exact match (tolerance 0). (extremum index 5) [shipped reference output] | 75 ± 0 | 75 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [Dobmann, Liepelt, Schittkowski 1995 (TOMS 746, ADM)](reports/dobmann1995-adm-746/result.md) | numerics · 1995 · Fortran | Generated derivative error for TP1 (Rosenbrock, X=(-2,1), MAXFUN=10000) as printed by the shipped driver output Results/tp1.res: 0.451D-03. Registered tolerance abs 5e-6 (half unit of the printed third digit). (tp1_generated_derivative_error) [shipped reference output] | 0.000451 ± 5e-06 | 0.000451 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
+| [dong2014-israel-loss-median](reports/dong2014-israel-loss-median/result.md) | statistics · 2014 · R | Section 5 and Appendix I Figure 18: median of the 171 Israel paid claim amounts, after the two zero amounts are replaced with 0.01 as stated in Section 5. (israel_paid_claim_median) | 3871 ± 0.5 | 3871 | 0 | 0% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [donnelly1973-bivnor-462](reports/donnelly1973-bivnor-462/result.md) | numerics · 1973 · Fortran | BIVNOR(h=0.8, k=-1.5, r=-0.9), the standard bivariate normal CDF, as the shipped reference output (archive file Fortran/Dp/Drivers/res) prints it in its first row: 0.147355, printed with g14.6 (six significant digits). (BIVNOR(0.8, -1.5, -0.9)) [shipped reference output] | 0.147355 ± 5e-07 | 0.147355 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [dorrer1968-fdist-322](reports/dorrer1968-fdist-322/result.md) | numerics · 1968 · Fortran | Shipped test driver (PROGRAM tstprob, 322.txt lines 190-192 and 210): the upper-tail probability p = 1 - PROB(nf1, nf2, f) for two F-ratios in the 0.05 block of the DATA tables, F=161.45 with (1,1) df (entry 51) and F=2.9782 with (10,10) df (entry 63), against the printed expected 0.05. tol_abs 5e-4, fixed in the queue entry. Artifact-reference claim: the shipped expected values, not a value read from the CACM article. (p for F=161.45 with (1,1) df) | 0.05 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
 | [dorrer1968-fdist-322](reports/dorrer1968-fdist-322/result.md) | numerics · 1968 · Fortran | Shipped test driver (PROGRAM tstprob, 322.txt lines 190-192 and 210): the upper-tail probability p = 1 - PROB(nf1, nf2, f) for two F-ratios in the 0.05 block of the DATA tables, F=161.45 with (1,1) df (entry 51) and F=2.9782 with (10,10) df (entry 63), against the printed expected 0.05. tol_abs 5e-4, fixed in the queue entry. Artifact-reference claim: the shipped expected values, not a value read from the CACM article. (p for F=2.9782 with (10,10) df) | 0.05 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |

@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "dong2014-israel-loss-median",
+    "title": "Risk Margin Quantile Function Via Parametric and Non-Parametric Bayesian Quantile Regression",
+    "year": 2014,
+    "doi": null
+  },
+  "field": "statistics (insurance risk and loss reserving)",
+  "field_class": "statistics",
+  "stack": "R (authors' R and WinBUGS algorithms were available upon request; no executable archive identified)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 5 and Appendix I Figure 18: median of the 171 Israel paid claim amounts, after the two zero amounts are replaced with 0.01 as stated in Section 5.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "israel_paid_claim_median",
+        "paper": 3871,
+        "tol_abs": 0.5,
+        "ours": 3871
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "attempt": "The 171 values printed in Appendix I Figure 18 were transcribed row by row. The recipe ran the median calculation twice in the sandbox; both runs returned 3871, matching the registered value within the absolute tolerance 0.5. This checks the printed data summary, not the unavailable R/WinBUGS algorithms.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The queue entry records that the paper's R and WinBUGS algorithms were available upon request and that no executable code archive was identified.",
+    "log": "reports/dong2014-israel-loss-median/evidence/original-attempt.log"
+  },
+  "queue_commit": "88c2049686b6449538b9dd99763b1644a7045bf5",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "The row lengths are 18 through 1, totaling 171 as stated in Section 5. Two independent clean recipe invocations both calculate a median of 3871 from the retained transcription."
+  },
+  "recipe": "reports/dong2014-israel-loss-median/recipe.sh",
+  "evidence": [
+    "reports/dong2014-israel-loss-median/evidence/paper.pdf",
+    "reports/dong2014-israel-loss-median/evidence/figure18.png",
+    "reports/dong2014-israel-loss-median/evidence/original-attempt.log",
+    "reports/dong2014-israel-loss-median/evidence/source-and-environment.md",
+    "reports/dong2014-israel-loss-median/evidence/recipe-run.log",
+    "reports/dong2014-israel-loss-median/evidence/recipe-repeat.log"
+  ],
+  "replayed": []
+}

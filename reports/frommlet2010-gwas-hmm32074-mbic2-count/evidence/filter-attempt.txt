@@ -1,0 +1,61 @@
+Frommlet marker-filter implementation attempt
+UTC date: 2026-12-05
+
+Paper evidence
+-------------
+Frommlet et al. (2010), Section 4, pp. 16-17 (public arXiv v1 PDF, SHA256
+eb031cd9e504558becae909b138573e5245391b8b91c48aef63c8a30d2bdbe7d): the four
+HapMap populations are pooled, MAF > 0.05 is reported to leave 2,698,476 SNPs,
+and filtering identical SNPs is reported to leave 2,145,627. The text does not
+specify the exact handling of missing genotypes or define "identical" further.
+
+First attempt (failed)
+---------------------
+Command: `rtk tools/sandbox.sh frommlet2010-gwas-hmm32074-mbic2-count --
+python3 /work/filter_markers.py`
+Implementation: an earlier version zipped the four population files by row.
+It stopped at chromosome 1 because rows were not aligned: CEU/YRI/CHB/JPT had
+rs2949421 at chr1:45413, rs2949420 at chr1:45257 and rs4030303 at chr1:72434.
+This establishes that population files must be joined by marker ID, not row.
+
+Second attempt (completed; count mismatch)
+------------------------------------------
+Command: `rtk tools/sandbox.sh frommlet2010-gwas-hmm32074-mbic2-count --
+python3 /work/filter_markers.py`
+The recipe source was reports/frommlet2010-gwas-hmm32074-mbic2-count/impl/
+filter_markers.py, copied to /work/filter_markers.py before sandbox entry.
+Environment: Python 3.12.3, read-only root, no network, default 3 GiB memory,
+200% CPU quota, one-hour runtime; inputs are the pinned gzip files listed in
+source-sha256.txt.
+
+Output: 3,976,554 marker IDs in the union of population files; 2,614,119 had
+pooled MAF > 0.05 across available calls for the 210 joined individuals;
+2,520,018 distinct dosage vectors remained. The pooled MAF count differs from
+the paper by -84,357 and the distinct-vector count by +374,391. This pass is
+not a reproduction of those intermediate counts and is not evidence for the
+registered 11-SNP claim.
+
+Diagnosis remains open. The paper does not spell out whether the MAF threshold
+is pooled over 210, applied within each population, or whether absent calls are
+handled specially. It also does not define whether identical markers ignore
+missing calls.
+
+Third diagnostic pass (completed)
+---------------------------------
+Command: `rtk tools/sandbox.sh frommlet2010-gwas-hmm32074-mbic2-count --
+python3 -u /work/filter_markers.py`
+The implementation additionally counted MAF > 0.05 within each population and
+the union of markers passing in at least one population. It reported the same
+pooled count (2,614,119) and exact-vector distinct count (2,520,018), plus:
+3,049,820 markers pass in at least one population; 2,930,467 unique vectors
+remain under that union rule. Per-population pass counts are CEU 2,214,446,
+YRI 2,426,824, CHB 2,050,435 and JPT 2,037,360. Neither pooled nor any-pop
+filtering reproduces 2,698,476. This run's exact-vector count remains above
+the paper's 2,145,627.
+
+A check of the HapMap chr1 CEU file found only `QC+` in its QC_code column
+(307,691 rows), so ignoring other QC codes does not explain the mismatch in
+that file. Missing-call normalization remains untested. Do not tune any rule
+to force the paper's totals. Further investigation should establish whether
+the paper's SNP source, cross-population union/intersection, or missing-call
+convention differs from the current interpretation before model search.

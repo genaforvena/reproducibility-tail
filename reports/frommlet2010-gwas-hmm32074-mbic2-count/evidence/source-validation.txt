@@ -1,0 +1,81 @@
+Frommlet source-fetch and sample-join checkpoint
+UTC date: 2026-12-05
+
+Scope
+-----
+Only public data referenced for the registered claim was fetched. No paper code
+exists in the queue artifact link, and no association/model-selection search was
+run. Data files remain in /mnt/mishe-scratch/reproducibility-tail/
+frommlet2010-gwas-hmm32074-mbic2-count/data pending later rerun work.
+
+Fetch and integrity
+-------------------
+Fetch was performed under tools/sandbox.sh --fetch for the registered paper ID.
+It requested chromosomes 1-22 for CEU, YRI, CHB and JPT from HapMap Phase II r24,
+forward-strand, non-redundant build 36, plus GEO GSE6536_series_matrix.txt.gz.
+The fixed source URLs and preflight HEAD byte sizes are recorded in
+source-preflight.txt. All 88 HapMap gzip files and the GEO series matrix passed
+gzip -t. source-sha256.txt contains SHA256 for these 89 archives. Their combined
+size was 605,051,952 bytes. The separately fetched GPL2507 annotation gzip passed
+gzip -t and has SHA256
+98541033a4ef488ef884e872778089c6502505a24b3b8583ceacd0ad9e78c85e; including it,
+the fetched compressed data totals 608,687,865 bytes.
+
+Environment for validation
+--------------------------
+tools/sandbox.sh defaults: MemoryMax 3G, CPUQuota 200%, RuntimeMaxSec 3600,
+network disabled for validation. Inside sandbox: Python 3.12.3, curl 8.5.0,
+gzip 1.12. Host disk-floor observation after fetch: free 69.0 GiB, required floor
+60 GiB, scratch total 6.41 GiB, plant cap 20 GiB.
+
+Sample and trait join
+--------------------
+Command: tools/sandbox.sh frommlet2010-gwas-hmm32074-mbic2-count -- python3
+/work/validate_sources.py
+
+The implementation is kept in ../impl/validate_sources.py. It reads the GSE6536
+matrix in /work/data, selects the _across_population_normalised columns and the
+unrelated CEU/YRI parents plus CHB/JPT samples, strips the title suffix, then
+checks the IDs against the HapMap genotype headers for every chromosome and
+population. It also checks the hmm32074-S row for finite values in those same
+columns. Output:
+
+  GSE6536 total sample columns: 480
+  across-population-normalised unique individuals: 210
+  CEU genotype overlap: 60
+  YRI genotype overlap: 60
+  CHB genotype overlap: 45
+  JPT genotype overlap: 45
+  hmm32074-S finite values: 210
+  hmm32074-S range: 5.976907 6.705111
+
+The target ID is also present in the GPL2507 annotation as “Gnomon: hmm32074”.
+The normalization and 210-person pool agree with Frommlet et al. (2010),
+Section 4, pp. 16-17. This validates the sample/trait join only; it does not
+validate the SNP filters, identical-marker filtering, effective-marker
+clustering, candidate search or final mBIC2 selection.
+
+Failed attempts preserved
+-------------------------
+An initial inline Python fetch command had invalid one-line function syntax and
+fetched nothing. A subsequent shell command quoted the HapMap URL base incorrectly;
+its child curl commands reported “URL rejected: No host part in the URL”, and
+produced partial/invalid local files. Both were stopped. A corrected parallel
+fetch with the URL base set inside each worker completed; an initial worker saw
+one transient TLS error, so the fetch was rerun with retry-all-errors. The final
+integrity check passed for all inputs.
+
+The first source-validation pass selected all normalized titles and found 270,
+which included the 60 CEU/YRI children excluded by the paper. Filtering the GEO
+sample characteristic to CEU/YRI parents plus CHB/JPT yields 210. A subsequent
+zero-overlap result came from treating the whitespace-delimited HapMap header as
+tab-delimited; changing that reader to split on whitespace produced the complete
+overlap above. No values were tuned to the reported result.
+
+Next step
+---------
+Implement the paper's genotype filtering and model-selection steps in a full
+recipe, then verify the reported MAF and identical-marker counts (2,698,476 and
+2,145,627) before attempting the one-gene search. Keep the 11-SNP claim and
+tolerance 0.5 unchanged. No final result.json exists yet, so the gates duty
+remains RED.

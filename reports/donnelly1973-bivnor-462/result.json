@@ -112,6 +112,17 @@
       "why": "agrees with the record",
       "log": "reports/donnelly1973-bivnor-462/evidence/replay-2026-11-27T131537Z.log",
       "seconds": 61
+    },
+    {
+      "utc": "2026-12-05T08:17:25Z",
+      "kind": "clean",
+      "values": {
+        "BIVNOR(0.8, -1.5, -0.9)": 0.147355
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/donnelly1973-bivnor-462/evidence/replay-2026-12-05T081725Z.log",
+      "seconds": 61
     }
   ]
 }

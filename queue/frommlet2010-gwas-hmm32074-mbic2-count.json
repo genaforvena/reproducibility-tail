@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "A model selection approach to genome wide association studies",
+    "authors": [
+      "Florian Frommlet",
+      "Felix Ruhaltinger",
+      "Piotr Twaróg",
+      "Małgorzata Bogdan"
+    ],
+    "year": 2010,
+    "doi": "https://doi.org/10.48550/arXiv.1010.0124",
+    "url": "https://arxiv.org/abs/1010.0124v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/abs/1010.0124v1",
+    "commit": "No separate paper code artifact was linked or located. Reimplement the model selection search described in Sections 2.3–4 against the public HapMap and gene-expression data cited by the paper."
+  },
+  "field": "computational biology (genome-wide association / statistical genomics)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 4, Table 2, row hmm32074-S, with population dummy variables: the mBIC2 model selects 11 SNPs.",
+    "metric": "Count of SNPs selected by mBIC2 for gene hmm32074-S in the model that includes population dummy variables.",
+    "paper_value": "11 SNPs",
+    "values": [
+      {
+        "name": "mBIC2 selected SNP count for hmm32074-S with population indicators",
+        "paper": 11,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "Half an SNP; the published metric is an integer count, so only the exact count 11 passes."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 55,
+    "basis": "A single gene-specific Table 2 result uses the paper’s stepwise/all-subsets model search; estimate is below the one-hour cap but near it because input filtering spans 2,145,627 deduplicated markers. The estimate must be revised if the one-gene recipe exceeds the cap.",
+    "data_size": "Estimate under 5 GB for HapMap Phase II genotypes and public expression data for 210 unrelated individuals; verify source-file sizes before fetching.",
+    "data_licence": "The paper describes the HapMap genotype and cited gene-expression data as publicly available; do not redistribute inputs and record the source terms at fetch time."
+  },
+  "why": "The paper reports a deterministic model-selection count on identified public human genotype and expression data, and describes the model-search procedure sufficiently for a bounded reimplementation of one gene result.",
+  "registered": "2026-12-05T01:54:26Z"
+}

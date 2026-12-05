@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-227 papers attempted.
+228 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 8 |
 | X | not reproduced, cause diagnosed | 8 |
-| - | blocked or not yet run | 55 |
+| - | blocked or not yet run | 56 |
 
-By field: astronomy 1, biology 4, ecology 1, numerics 155, other 5, physics 28, statistics 33
-By stack: C/C++ 30, Fortran 144, Java 1, MATLAB/Octave 16, Python 2, R 19, not-stated 11, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 65, 2020 1
+By field: astronomy 1, biology 4, ecology 1, numerics 156, other 5, physics 28, statistics 33
+By stack: C/C++ 30, Fortran 144, Java 1, MATLAB/Octave 17, Python 2, R 19, not-stated 11, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 66, 2020 1
 
 Data as of 2026-12-05T02:20:58Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T02:20:58Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-227 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+228 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1223 candidates considered from 4 of 4 frames: 225 attempted (18%), 210 unreachable, 788 rejected.**
 
@@ -285,7 +285,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 134 (did not run), not-possible 23 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 135 (did not run), not-possible 23 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
 
 ## Results
 
@@ -409,6 +409,7 @@ Authors' original artifact, among all attempted papers: failed 134 (did not run)
 | [filippone-engler2015-ulisse-concrete-ess](reports/filippone-engler2015-ulisse-concrete-ess/result.md) | statistics · 2015 · C/C++ | Section 5.1 reports an effective sample size of about 0.1% for the 40,000-iteration SGLD chain on Concrete data. (Concrete-data SGLD effective sample size fraction) | 0.001 ± 0.0005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [fouskakis2013-pcep-uscrime-x1](reports/fouskakis2013-pcep-uscrime-x1/result.md) | statistics · 2013 · not-stated | Section 7.2, Table 2, row X1 (percentage of males aged 14-24), PCEP posterior marginal inclusion probability for transformed and centered UScrime data. (PCEP posterior inclusion probability for X1) | 0.828 ± 0.0005 | 0.827562 | -0.000438436 | 88% ⚠ | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [fraysse2008-fgmres-881](reports/fraysse2008-fgmres-881/result.md) | numerics · 2008 · Fortran | The number of outer FGMRES iterations reported by the bundled deterministic double-precision test driver. (Double-precision driver outer iterations) [shipped reference output] | 11 ± 0.5 | 11 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-01 ok |
+| [freund-grigas-mazumder2015-if01-movielens10m-rank](reports/freund-grigas-mazumder2015-if01-movielens10m-rank/result.md) | numerics · 2015 · MATLAB/Octave | Table 3, MovieLens10M, IF-(0,1), relative optimality gap 10^-2: final solution rank 79. (MovieLens10M IF-(0,1) final rank at gap 10^-2) | 79 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [freund-grigas-mazumder2015-ifrank-movielens10m-rank](reports/freund-grigas-mazumder2015-ifrank-movielens10m-rank/result.md) | numerics · 2015 · MATLAB/Octave | Table 3, MovieLens10M dataset, IF-(0,infinity) method, relative optimality gap 10^-2: final solution rank 79; rank counts singular values above 10^-6. (MovieLens10M IF-(0,infinity) final rank at gap 10^-2) | 79 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [fritsch1973-lambertw-443](reports/fritsch1973-lambertw-443/result.md) | numerics · 1973 · Fortran | TEST01 of the shipped driver: WEW_A(x = 1.0), the Computed column, is 0.56714326 (printed to 8 decimals in the shipped res). Registered by scout from the artifact's own reference output, not a paper table. Tolerance 1e-7 absolute, fixed before any run. (W_WEW_A_AT_1) [shipped reference output] | 0.567143 ± 1e-07 | 0.567143 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [froese-fischer1987-hf86-o3p](reports/froese-fischer1987-hf86-o3p/result.md) | physics · 1987 · Fortran | The non-relativistic Hartree-Fock total energy for neutral oxygen 3P, Z=8, configuration 1s(2) 2s(2) 2p(4), matches the paper's test run. (O 3P non-relativistic total energy (hartree)) | -74.8094 ± 1e-07 | -74.8094 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
@@ -685,4 +686,4 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | numerical-discrepancy | 7 |
 | nondeterminism | 1 |
 | platform | 1 |
-| other | 6 |
+| other | 7 |

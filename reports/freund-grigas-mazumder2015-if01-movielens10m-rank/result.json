@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "short": "freund-grigas-mazumder2015-if01-movielens10m-rank",
+    "title": "An Extended Frank-Wolfe Method with In-Face Directions, and its Application to Low-Rank Matrix Completion",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "numerics (low-rank matrix completion)",
+  "stack": "MATLAB/Octave",
+  "field_class": "numerics",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Table 3, MovieLens10M, IF-(0,1), relative optimality gap 10^-2: final solution rank 79.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "MovieLens10M IF-(0,1) final rank at gap 10^-2",
+        "paper": 79,
+        "tol_abs": 0.5,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "other",
+  "attempt": "The original runner failed because its generated movielens_10M.mat input is absent, and the authors' reader then failed because Octave lacks MATLAB lsqr. A sandbox compatibility implementation enabled the reader and a bounded IF-(0,1) diagnostic. The diagnostic stopped at the solver's 800-second limit with rank 52 at own-history relative gap 0.0890977938183, not the registered 10^-2 gap. The paper's Table 3 postprocessor uses the maximum lower bound across nine methods. Running the remaining methods would exceed the registered 45 CPU-minute estimate, so no value for the registered claim is known.",
+  "queue_commit": "7e85a7181be793354d34e8e3da72b735761be340",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' MovieLens runner halted because movielens_10M.mat is not shipped with the source; the authors' reader halted because Octave 10.3.0 does not implement MATLAB lsqr.",
+    "log": "reports/freund-grigas-mazumder2015-if01-movielens10m-rank/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/freund-grigas-mazumder2015-if01-movielens10m-rank/recipe.sh",
+  "evidence": [
+    "reports/freund-grigas-mazumder2015-if01-movielens10m-rank/evidence/original-attempt.log",
+    "reports/freund-grigas-mazumder2015-if01-movielens10m-rank/evidence/input-reader-octave.log",
+    "reports/freund-grigas-mazumder2015-if01-movielens10m-rank/evidence/input-reader-lsqr.log",
+    "reports/freund-grigas-mazumder2015-if01-movielens10m-rank/evidence/if01-run-timeout.log",
+    "reports/freund-grigas-mazumder2015-if01-movielens10m-rank/evidence/if01-run-800s.txt",
+    "reports/freund-grigas-mazumder2015-if01-movielens10m-rank/evidence/octave-lock.txt"
+  ],
+  "replayed": []
+}

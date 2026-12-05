@@ -74,6 +74,17 @@
       "why": "agrees with the record",
       "log": "reports/snyder1993-fresnel-723/evidence/replay-2026-11-27T110830Z.log",
       "seconds": 70
+    },
+    {
+      "utc": "2026-12-05T11:59:02Z",
+      "kind": "clean",
+      "values": {
+        "C(1.0)": 0.7798934
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/snyder1993-fresnel-723/evidence/replay-2026-12-05T115902Z.log",
+      "seconds": 65
     }
   ],
   "patch": {

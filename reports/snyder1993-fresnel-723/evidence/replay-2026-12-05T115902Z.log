@@ -1,0 +1,45 @@
+== fetch: 723.gz (sha256 checked, gunzip); gfortran 16 into /work/env16 if missing
+/work/723.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack: verbatim here-document bodies into the archive's directory tree (no shell archive is executed)
+/work/tree/Doc/makefile
+/work/tree/Drivers/Dp/RES
+/work/tree/Drivers/Dp/driver.f
+/work/tree/Drivers/Sp/RES
+/work/tree/Drivers/Sp/driver.f
+/work/tree/Src/Dp/amach.f
+/work/tree/Src/Dp/dcospx.f
+/work/tree/Src/Dp/dcspxx.f
+/work/tree/Src/Dp/derm1.f
+/work/tree/Src/Dp/derv1.f
+/work/tree/Src/Dp/dfrenl.f
+/work/tree/Src/Dp/dsinpx.f
+/work/tree/Src/Dp/dsnpxx.f
+/work/tree/Src/Dp/erfin.f
+/work/tree/Src/Dp/ermsg.f
+/work/tree/Src/Sp/amach.f
+/work/tree/Src/Sp/erfin.f
+/work/tree/Src/Sp/ermsg.f
+/work/tree/Src/Sp/scospx.f
+/work/tree/Src/Sp/scspxx.f
+/work/tree/Src/Sp/serm1.f
+/work/tree/Src/Sp/serv1.f
+/work/tree/Src/Sp/sfrenl.f
+/work/tree/Src/Sp/ssinpx.f
+/work/tree/Src/Sp/ssnpxx.f
+== G1 original attempt: the authors' Doc/makefile as shipped (no compiler variables), before any substitution
+make_exit=2
+== G1 retry after the toolchain is in the sandbox: the same makefile with F77=gfortran (compiler name only)
+make_exit=2
+== manifest pre (right after unpack, before any patch)
+== patch step: none in the tree (the driver is staged by name in /work/build, outside the tree)
+== manifest mid (immediately before the build commands)
+== build pass: gfortran -O2 on the authors' double-precision driver and routines (13 commands)
+build_exit=0
+== manifest post (after the build)
+snyder1993-fresnel-723: patch kind build-only: compared 23; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+== run pass 1 (-O2 build): timeout 120, stdout is the driver's table
+== run pass 2: fresh run directory, same built binary (new directory, new process)
+OBSERVED pass1 C_1.0 7.7989340E-01
+OBSERVED pass2 C_1.0 7.7989340E-01
+VALUE C(1.0) 7.7989340E-01

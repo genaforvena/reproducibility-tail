@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "title": "Heuristic construction of exact experimental designs under multiple resource constraints",
+    "authors": [
+      "Rostislav Harman",
+      "Andrej Bachratá",
+      "Lucia Filová"
+    ],
+    "year": 2014,
+    "doi": "https://doi.org/10.1002/asmb.2117",
+    "url": "https://arxiv.org/abs/1402.7263v2"
+  },
+  "code": {
+    "url": "https://www.iam.fmph.uniba.sk/design/",
+    "commit": "Authors’ public MATLAB source files, content-pinned by SHA-256 on 2026-12-05",
+    "files": {
+      "Example1b.m": {
+        "url": "https://www.iam.fmph.uniba.sk/design/Example1b.m",
+        "sha256": "72f9764dff501c431f22da840169520689b0e3db03bfa8136f4b2923010fc0f4"
+      },
+      "Hugo.m": {
+        "url": "https://www.iam.fmph.uniba.sk/design/Hugo.m",
+        "sha256": "0b5a24a38954b73fabf3f53de30d68a809abe570dd7f711d4947384639a5de85"
+      }
+    },
+    "note": "Example1b.m constructs the Section 3.1 block-model inputs and calls Hugo.m, the authors’ Algorithm 1 implementation. Public links and bytes were checked; no paper code was run."
+  },
+  "field": "statistics (optimal experimental design)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic: MATLAB RNG seed 20261205 fixed before Example1b is run; the heuristic can randomly choose a neighboring design when blocked",
+    "location": "Section 3.1, block model with limits on treatment replications; result paragraph following the treatment-limit vector",
+    "metric": "Number of blocks in the best feasible exact design returned by Algorithm 1 for v=16 treatments, maximum treatment replications (4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,56), and a 120-second search limit; count the selected treatment pairs in the returned design.",
+    "paper_value": 65,
+    "values": [
+      {
+        "name": "block_count",
+        "paper": 65,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "The output is an integer design count; half a block is the nearest-integer boundary and permits only a count of 65."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 2,
+    "basis": "The paper reports a 120-second limit for this class of search; the rerun may use that cap.",
+    "data_size": "No external dataset; the paper and example code specify the design problem.",
+    "data_licence": "Not applicable; no external data."
+  },
+  "why": "The paper reports a concrete resource-constrained design count that requires the tabu-search heuristic, and the authors link the MATLAB implementation and example on a public page.",
+  "registered": "2026-12-05T11:33:00Z"
+}

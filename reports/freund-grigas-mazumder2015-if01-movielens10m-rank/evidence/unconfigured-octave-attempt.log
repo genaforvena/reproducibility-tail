@@ -1,0 +1,5 @@
+error: 'rng' undefined near line 1, column 1
+error: called from
+    movielens10M_run at line 1 column 1
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit

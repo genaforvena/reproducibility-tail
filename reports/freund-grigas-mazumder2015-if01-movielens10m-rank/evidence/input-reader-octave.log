@@ -1,0 +1,10 @@
+10.3.0
+'rng' is a function from the file /work/octave/share/octave/10.3.0/m/general/rng.m
+error: 'lsqr' undefined near line 31, column 17
+
+The ‘lsqr’ function is not yet implemented in Octave.
+
+Please read <https://www.octave.org/missing.html> to learn how you can
+contribute missing functionality.
+error: called from
+    read_movielens_10M at line 31 column 5

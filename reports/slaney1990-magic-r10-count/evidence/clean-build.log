@@ -1,0 +1,17 @@
+echo '# DO NOT DELETE THIS LINE, MAKE DEPEND NEEDS IT' > dependencies
+for i in MaGIC.m4 MaGIC.U; \
+do \
+   /lib/cpp -M $i >> dependencies; \
+done
+sed 's/^MaGIC.o4*:/MaGIC.c:/' dependencies > dependencies.2
+for i in MaGIC1.c; \
+do \
+   /lib/cpp -M $i >> dependencies.2; \
+done
+sed '/^\# DO NOT DELETE/,$d' Makefile > Makefile.tmp
+cat Makefile.tmp dependencies.2 > Makefile
+rm Makefile.tmp dependencies dependencies.2
+cc -O  -w -DDATA_DIR=\"/work/magic/mstuff/\"   -c -o MaGIC1.o MaGIC1.c
+cc -o smagic MaGIC1.o 
+/usr/bin/ld: MaGIC1.o: in function `readin':
+MaGIC1.c:(.text+0x4f19): warning: the `gets' function is dangerous and should not be used.

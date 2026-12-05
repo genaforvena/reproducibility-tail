@@ -1,0 +1,56 @@
+m4 ./monmacs/c.m4.monmacs ./monmacs/c.m4.smacs MaGIC.m4 MaGIC.U > MaGIC.c
+m4:MaGIC.U:103: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:103: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:103: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:103: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:103: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:108: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:109: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:110: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:111: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:112: Warning: excess arguments to builtin `ifelse' ignored
+m4:MaGIC.U:178: Warning: excess arguments to builtin `ifelse' ignored
+(cd ./monmacs; make mplib.a)
+make[1]: Entering directory '/work/magic/monmacs'
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:25: warning: ignoring prerequisites on suffix rule definition
+Makefile:32: warning: ignoring prerequisites on suffix rule definition
+Makefile:25: warning: ignoring prerequisites on suffix rule definition
+Makefile:32: warning: ignoring prerequisites on suffix rule definition
+make shmem.c
+make[2]: Entering directory '/work/magic/monmacs'
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:25: warning: ignoring prerequisites on suffix rule definition
+Makefile:32: warning: ignoring prerequisites on suffix rule definition
+Makefile:25: warning: ignoring prerequisites on suffix rule definition
+Makefile:32: warning: ignoring prerequisites on suffix rule definition
+m4 c.m4.monmacs \
+   c.m4.smacs \
+   shmem.U > shmem.c
+make[2]: Leaving directory '/work/magic/monmacs'
+make shmem.o
+make[2]: Entering directory '/work/magic/monmacs'
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:29: warning: ignoring prerequisites on suffix rule definition
+Makefile:25: warning: ignoring prerequisites on suffix rule definition
+Makefile:32: warning: ignoring prerequisites on suffix rule definition
+Makefile:25: warning: ignoring prerequisites on suffix rule definition
+Makefile:32: warning: ignoring prerequisites on suffix rule definition
+cc -c -O -w -fcommon -DDATA_DIR=\"/work/magic/mstuff/\" shmem.c 
+shmem.c:196:10: fatal error: parallel/parallel.h: No such file or directory
+  196 | #include <parallel/parallel.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [Makefile:29: shmem.o] Error 1
+make[2]: Leaving directory '/work/magic/monmacs'
+make[1]: *** [Makefile:26: shmem.o] Error 2
+make[1]: Leaving directory '/work/magic/monmacs'
+make: *** [makefile:77: monmacs/mplib.a] Error 2

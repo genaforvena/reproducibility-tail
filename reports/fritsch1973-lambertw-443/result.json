@@ -95,6 +95,17 @@
       "why": "agrees with the record",
       "log": "reports/fritsch1973-lambertw-443/evidence/replay-2026-11-27T142334Z.log",
       "seconds": 59
+    },
+    {
+      "utc": "2026-12-05T09:07:53Z",
+      "kind": "clean",
+      "values": {
+        "W_WEW_A_AT_1": 0.56714326
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fritsch1973-lambertw-443/evidence/replay-2026-12-05T090753Z.log",
+      "seconds": 62
     }
   ]
 }

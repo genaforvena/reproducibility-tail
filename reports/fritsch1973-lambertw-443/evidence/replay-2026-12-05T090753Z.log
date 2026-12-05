@@ -1,0 +1,35 @@
+== fetch: 443.gz (sha256 checked), shell archive unpacked to /work/pre; gfortran (conda-forge) if missing
+sha256 bf664e74f2700a5c8a2f6c27b4cbc9e1d7b37c19a792764fd73c6941f642026f expected bf664e74f2700a5c8a2f6c27b4cbc9e1d7b37c19a792764fd73c6941f642026f
+/work/443.gz: OK
+text sha256 b0ad6d705c4ca2ca094039f176486720d0a39a5d732185f789ae4b9a628da4e1 expected b0ad6d705c4ca2ca094039f176486720d0a39a5d732185f789ae4b9a628da4e1
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+/work/pre/Fortran/Sp/Drivers/Makefile
+/work/pre/Fortran/Sp/Drivers/driver.f
+/work/pre/Fortran/Sp/Drivers/res
+/work/pre/Fortran/Sp/Src/src.f
+== manifest pre (right after unpack, before any build step)
+195c3ecd34503798d460d990c195db61234578fcf2044dab97945beb4a634c37  Fortran/Sp/Drivers/Makefile
+bd4fd9df5940464eac44cacbb8e429c994823a690c55edeb3cbe1bfea8f4fc3a  Fortran/Sp/Drivers/driver.f
+f692259c985a31ccc04c3cd410c3a0e849692d9c92ed34ffa4438a31011dfcf7  Fortran/Sp/Src/src.f
+== G1 original attempt: the authors' Makefile in the shipped layout, run in a copy
+gfortran  -c driver.f
+make: *** No rule to make target 'src.f', needed by 'src.o'.  Stop.
+make_exit=2
+== manifest mid (after the patch step, which is none to any source file; immediately before the build)
+== build (the Makefile's rules, with src.f taken from ../Src) and run
+../Src/src.f:45:72:
+
+   45 |       IF ( X - 6.46 ) 30, 30, 40
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+../Src/src.f:119:72:
+
+  119 |       IF ( X - .7385 ) 30, 30, 40
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+run_exit=0
+== manifest post (after the build)
+== evidence: Res against the shipped res
+diff_exit=0 (0 = identical to the shipped res)
+== values
+VALUE W_WEW_A_AT_1 0.56714326

@@ -36,14 +36,14 @@
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
-    "reason": "The registered source set does not link without the additional Y12M routines and matre1 dependency. After these published routines were fetched, the authors\u2019 timing helper still references nonstandard itime_, absent from the resolved compiler environment. The original source compiled and ran only after adding the timing-only compatibility routine impl/itime.f.",
+    "reason": "The registered source set does not link without the additional Y12M routines and matre1 dependency. After these published routines were fetched, the authors’ timing helper still references nonstandard itime_, absent from the resolved compiler environment. The original source compiled and ran only after adding the timing-only compatibility routine impl/itime.f.",
     "log": "reports/y12m-class-d-n600-error/evidence/original-attempt-g1.log"
   },
   "gates": {
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The clean recipe rebuilt the pinned GNU Fortran 16.2.0 environment, compiled the authors' Y12M source with the timing-only shim, ran the registered input twice in separate sandbox directories, and compared the complete outputs. Both report the first class-d n=600, c=4 maximum error as 1.12E-03, matching the registered 0.00112 within 5e-06."
   },
@@ -62,5 +62,18 @@
     "reports/y12m-class-d-n600-error/evidence/recipe-attempt-1.log",
     "reports/y12m-class-d-n600-error/evidence/recipe-attempt-3.log",
     "reports/y12m-class-d-n600-error/impl/itime.f"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-05T22:11:25Z",
+      "kind": "clean",
+      "values": {
+        "class_d_n600_c4_max_error": 0.00112
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/y12m-class-d-n600-error/evidence/replay-2026-12-05T221125Z.log",
+      "seconds": 170
+    }
   ]
 }

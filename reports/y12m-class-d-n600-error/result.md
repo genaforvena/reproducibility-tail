@@ -27,4 +27,4 @@ The environment uses GNU Fortran 16.2.0 (`conda-forge gcc 16.2.0-7`); all resolv
 - `evidence/recipe-attempt-3.log` records a successful clean recipe invocation, including the pinned compiler version and `VALUE class_d_n600_c4_max_error 1.12E-03`.
 - `evidence/environment-lock.txt` pins the compiler environment. `impl/itime.f` is the only new implementation code.
 
-The redundant output-copy error is fixed in `recipe.sh`; the clean run now succeeds. G3 passes. G5 remains pending the scheduled independent clean replay.
+The redundant output-copy error is fixed in `recipe.sh`; the clean run now succeeds. G3 passes. The independent clean replay on 2026-12-05 rebuilt the environment and sources from scratch and emitted `VALUE class_d_n600_c4_max_error 1.12E-03`; it agrees with the recorded value. G5 passes. The replay log is `evidence/replay-2026-12-05T221125Z.log`.

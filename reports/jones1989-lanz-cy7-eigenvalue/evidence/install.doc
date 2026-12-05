@@ -1,0 +1,140 @@
+**********************************************************************
+*                  LANZ Software Documentation                       *
+* Author: Mark Jones                                                 *
+* Filename: documents/install.doc                                    *
+* Description: Instructions for installing LANZ                      *
+**********************************************************************
+
+What you should have
+--------------------
+You should have received four files:
+lanz.file1 lanz.file2 lanz.file3 lanz.file4
+
+Two sets of installation instructions exist:
+1) if you are on a target architecture, see "Installing LANZ on one of the
+   five target architectures."
+2) if you are not on a target architecture, see "Installing LANZ on any
+   architecture."
+
+
+Installing LANZ on one of the five target architectures
+-------------------------------------------------------
+
+Target Architectures: cray (specifically the cray ymp)
+                      convex (specifically the convex 220)
+                      sun3
+                      sun4
+                      Encore Multimax
+
+List of LANZ versions names:
+convex -- Convex 220 (non-parallel)
+cray   -- CRAY Y-MP (non-parallel)
+encore -- Parallel Encore Multimax (using the Force programming Language)
+pymp   -- Parallel CRAY Y-MP (using the Force programming Language)
+sun3   -- for the Sun-3
+sun4   -- for the Sun-4 and Sparc Workstations
+
+Installation of LANZ, depending on your architecture, may take up
+to 3.5mb of disk space.  After installing LANZ, if you desire, you
+can delete all but one or two files created by the installation
+process.
+
+Installation of LANZ on a target architecture will require only lanz.file1
+and lanz.file2.  These two files have been built using the UNIX "shar"
+command.  Before installing LANZ, you should move to the directory under
+which you wish to put LANZ.  Installing LANZ will create a directory called
+lanz_src in your current directory.
+
+To create the LANZ directory structure and place the files in the correct
+directories, type at the command prompt
+/bin/sh lanz.file1
+/bin/sh lanz.file2
+
+After these commands are completed, LANZ is in place and, if you wish,
+you can remove the files: lanz.file1, lanz.file2, lanz.file3, and lanz.file4.
+
+At this point the directory structure of LANZ looks like:
+                        lanz_src
+       ____________________|_____________________________
+       |          |              |            |         |
+      MAX      Makedir       documents    matrices    *.obj
+ (the MAX   (Makefile info)  (LANZ        (test data) (locations for
+  program)                    documents)               object files)
+
+Every directory in LANZ, including lanz_src, contains a README file
+describing that directory's contents and purpose (with the exception
+of the *.obj directories which are simply destinations for object files).
+
+Before proceeding further, you should check in the documents directory that has
+been created and see if a "notes" files exists for your architecture.  For
+example, the sun-4 notes file is called notes.sun4.  This file may contain
+important information regarding LANZ on your architecture.
+
+To execute the next steps, you must move into the lanz_src directory.
+
+To build the LANZ library execute one of the following (depending on what
+machine you are on):
+make cray_lib
+make pymp_lib
+make convex_lib
+make sun3_lib
+make sun4_lib
+make encore_lib
+
+This will create a library that you can link to from other programs.
+On a Sun-4, the library would be located in "lanz_src/sun4.obj/lanz.sun4.a".
+On the Encore, the library would be located in
+"lanz_src/encore.obj/lanz.encore.a".  See the latex document "lanz.tex" for
+the calling sequence of LANZ().
+
+To compile and test program and link it to the LANZ library execute one of
+the following:
+make cray
+make pymp
+make convex
+make sun3
+make sun4
+make encore
+
+A description of the test program is given in driver.doc.  An automatic
+testing procedure is also provided, see the README file in the
+lanz_src/matrices directory.  The executable generated from the test 
+driver program will reside in the "matrices" directory and will be called 
+either lanz.cray, lanz.pymp, lanz.convex, lanz.sun3, lanz.sun4, or lanz.encore.
+
+
+
+Installing LANZ on a non-target architectures
+-------------------------------------------------------
+
+Two approaches are possible for using LANZ on a non-target architecture.
+The first approach would be to try to follow the directions for a target
+architecture that closely matches the architecture that you are on.  If
+problems are encountered then either the Makefiles or the code itself can
+be modified.
+
+The second approach is to use (and possibly modify) the generic version of
+LANZ.  This approach uses lanz.file3 and lanz.file4.  The first file,
+lanz.file3 contains all the FORTRAN source code needed for LANZ and the test
+program (the subroutines of the test program come first and can be deleted
+if desired).  The second file, lanz.file4, contains the machine dependent
+modules required by LANZ (documented in mach_dep.doc).  These routines are
+written in C and can be replaced, if necessary, by the user.  The two files
+should be compiled and linked to create LANZ (a task that is varies from
+architecture to architecture).
+
+For illustration purposes, the installation steps needed to create an executable
+version of LANZ, including the test programs, on the IBM 3090 running AIX
+are now given.
+
+First the two files are given suffixes that reflect the type of source code
+contained in them:
+mv lanz.file3 lanz.file3.f
+mv lanz.file4 lanz.file4.c
+
+Then the C compiler is called to create lanz.file4.o:
+cc -O -c lanz.file4.c
+
+Lastly the FORTRAN compiler is called to create the executable, lanz.ibm:
+fvs -xa -f'opt(3) vec' -o lanz.ibm lanz.file3.f lanz.file4.o
+

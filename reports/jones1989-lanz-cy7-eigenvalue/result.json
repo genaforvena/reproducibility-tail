@@ -1,0 +1,73 @@
+{
+  "paper": {
+    "short": "jones1989-lanz-cy7-eigenvalue",
+    "title": "The Use of Lanczos's Method to Solve the Large Generalized Symmetric Definite Eigenvalue Problem",
+    "year": 1989,
+    "doi": null
+  },
+  "field": "numerics (sparse generalized symmetric eigenvalue problem)",
+  "field_class": "numerics",
+  "stack": "Fortran LANZ package with included CY7 matrices",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The eigenvalue nearest shift 0 for LANZ test 1 on the included CY7 stiffness and diagonal mass matrices.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "test 1 eigenvalue nearest shift 0",
+        "paper": 168953.6194323313,
+        "tol_abs": 20.0,
+        "ours": null
+      }
+    ],
+    "reference": {
+      "file": "reports/jones1989-lanz-cy7-eigenvalue/evidence/out1",
+      "archive": "https://netlib.org/lanz/lanz_file1.tgz, SHA-256 6f022d2a181a025f98596104531f087384612b6d8d70b3c2c523989589cacf56",
+      "sha256": "38e79f514cf208f2083809016ae577b43386dafb75c1de0d6954ff8007449336"
+    }
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The two registered Netlib archives were fetched and matched their pinned SHA-256 values. The package's documented Sun-4 build was tried after unpacking both archive parts together. It first failed because the sandbox lacked f77. GNU Fortran 16.2.0 was installed in the sandbox as required by G1; retrying with an f77 alias failed at the MAX translator link because external iargc_, getarg_ and lnblnk_ symbols are unavailable. Adding -fall-intrinsics -std=legacy did not resolve those symbols. A separate experimental Fortran ABI shim was preserved but its build made no observable progress and was interrupted before any executable or test output appeared. No eigenvalue was produced.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' documented make sun4 command could not find f77. After installing GNU Fortran 16.2.0 in the sandbox, the unmodified source still failed to link the MAX translator on iargc_, getarg_ and lnblnk_. Retrying with legacy/intrinsic flags failed with the same undefined symbols.",
+    "log": "reports/jones1989-lanz-cy7-eigenvalue/evidence/original-attempt-build.log"
+  },
+  "queue_commit": "cdc048c8531cfc03cdfc72e6ba109c4c4677601d",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "A compiler/runtime compatibility path that links the package's MAX translator and builds LANZ test 1 without altering its numerical implementation.",
+    "resolver": "rerun",
+    "action": "On a future wake, try a bounded compiler/runtime compatibility route only if it can be kept separate from LANZ's numerical source; preserve all failed logs and compare the test 1 result only if the authored executable runs.",
+    "trigger": "A compatible historical Fortran runtime or a documented LANZ compiler compatibility path becomes available."
+  },
+  "recipe": "reports/jones1989-lanz-cy7-eigenvalue/recipe.sh",
+  "evidence": [
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/lanz_file1.tgz",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/lanz_file2.tgz",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/out1",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/input.test1",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/install.doc",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/autotest",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/gfortran-version.txt",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/combined-original-attempt.log",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/original-attempt-build.log",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/gnu-build-with-f77.log",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/gnu-build-legacy-flags.log",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/abandoned-abi-shim.f90",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/gnu-build-with-abi-shim.log",
+    "reports/jones1989-lanz-cy7-eigenvalue/evidence/recipe-run.log"
+  ],
+  "replayed": []
+}

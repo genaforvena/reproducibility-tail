@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-245 papers attempted.
+246 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 14 |
 | X | not reproduced, cause diagnosed | 9 |
-| - | blocked or not yet run | 61 |
+| - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 160, other 5, physics 28, statistics 45
-By stack: C/C++ 31, Fortran 145, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 18, 1990 60, 2000 54, 2010 81, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 161, other 5, physics 28, statistics 45
+By stack: C/C++ 31, Fortran 146, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 19, 1990 60, 2000 54, 2010 81, 2020 1
 
 Data as of 2026-12-05T18:00:08Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T18:00:08Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-245 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+246 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1297 candidates considered from 4 of 4 frames: 243 attempted (19%), 211 unreachable, 843 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 139 (did not run), not-possible 32 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 140 (did not run), not-possible 32 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
 
 ## Results
 
@@ -510,6 +510,7 @@ Authors' original artifact, among all attempted papers: failed 139 (did not run)
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc mediumARMA1 log-likelihood) [shipped reference output] | -52.084 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |
 | [jonasson2008-varma-878](reports/jonasson2008-varma-878/result.md) | statistics · 2008 · MATLAB/Octave | varma_llc log-likelihood for the ten named test cases in comparison.txt (varma_llc column, tol_abs 1e-6). The registered values come from MATLAB's randn stream after randn('state',1); Octave's stream differs, so the data differ. Blocked: the claim does not state its data or random stream. (varma_llc mediumARMA2 log-likelihood) [shipped reference output] | -53.7619 ± 1e-06 | – | – | – |  | ✓ · ✓ · | - | blocked | never clean |
 | [jonasson2009-dispmodule-892](reports/jonasson2009-dispmodule-892/result.md) | numerics · 2009 · Fortran | The demo prints A(3,3)=EXP(5) as 148.413 in the shipped expected output. (Demo A(3,3) formatted display) [shipped reference output] | 148.413 ± 0.0005 | 148.413 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [jones1989-lanz-cy7-eigenvalue](reports/jones1989-lanz-cy7-eigenvalue/result.md) | numerics · 1989 · Fortran | The eigenvalue nearest shift 0 for LANZ test 1 on the included CY7 stiffness and diagonal mass matrices. (test 1 eigenvalue nearest shift 0) [shipped reference output] | 168954 ± 20 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [jones1995-incomplete-cholesky-740](reports/jones1995-incomplete-cholesky-740/result.md) | numerics · 1995 · Fortran | Frobenius norm of the lower symmetric half of A - L*L^T for the 20x20 arrowhead test matrix (STANDARD incomplete Cholesky variant), printed by the shipped no-input driver as 4.82D-01 in the c*** output block of the single source in netlib TOMS 740.gz; absolute tolerance 5e-4 (arrowhead-standard-fnorm) [shipped reference output] | 0.482 ± 0.0005 | 0.482 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [jung1995-rapgap-adar](reports/jung1995-rapgap-adar/result.md) | physics · 1995 · Fortran | Monte Carlo integrated cross section for the archived default e-p process (IPRO=13), seed 213123, 5,000 events. (RAPGAP default-process cross section (nb), seed 213123, 5000 events) [shipped reference output] | 12.2098 ± 5e-06 | – | – | – | patched | ✓ ✗ · · | - | blocked | never clean |
 | [kaufmann1990-serrg2-685](reports/kaufmann1990-serrg2-685/result.md) | numerics · 1990 · Fortran | Example 1, order 2, mesh 33, uniform maximum solution error, fixed input row (2,5,1) from the shipped TOMS EXAMPLE.DAT; reference .150E-02. (Example1_order2_mesh33_uniform_max_error) [shipped reference output] | 0.0015 ± 5e-06 | – | – | – | patched | ✓ ✗ ✓ · | - | blocked | never clean |

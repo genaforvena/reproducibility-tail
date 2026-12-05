@@ -17,13 +17,13 @@
   "claim": {
     "source": "paper-text",
     "determinism": "deterministic",
-    "location": "Section 5, empirical example, MED(1990): the first coordinate of the reported L2 median for (Y1,Y2,Y3) is 23.2.",
+    "location": "Section 5, empirical example, MED(1990): the first coordinate of the reported L2 median for (Y1,Y2,Y3) is 73.7.",
     "metric": "Y1 coordinate of the L2 median across countries in 1990 for under-five mortality (Y1), infant mortality (Y2), and measles immunization (Y3), using the U.N. 4MG dataset bundled with DepthProc 1.0.",
-    "paper_value": "MED(1990) = (23.2; 19.6; 86.0)",
+    "paper_value": "MED(1990) = (73.7; 55.2; 78.0)",
     "values": [
       {
         "name": "1990 under-five mortality coordinate of L2 median",
-        "paper": 23.2,
+        "paper": 73.7,
         "tol_abs": 0.05
       }
     ],

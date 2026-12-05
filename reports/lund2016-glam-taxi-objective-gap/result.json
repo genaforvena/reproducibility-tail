@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "short": "lund2016-glam-taxi-objective-gap",
+    "title": "Penalized estimation in large-scale generalized linear array models",
+    "year": 2017,
+    "doi": "10.1080/10618600.2017.1279548"
+  },
+  "field": "statistics (computational statistics)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 4.2.2, Figure 5: maximum relative objective deviation for the January 2013 Manhattan taxi benchmark.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "NYC taxi maximum relative objective deviation",
+        "paper": 0.015,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "missing-data",
+  "attempt": "The registered glamlasso 2.0.1 source was fetched and installed after R was found missing; the package compiled and loaded under sandboxed R 4.2.3. The paper's benchmark supplement returned HTTP 403, and its cited all-year taxi archive is 4,102,781,969 bytes, exceeding the sandbox's 2 GiB per-file limit. No claim value was produced.",
+  "queue_commit": "51b500b621c574bef8b79f7d361c1e9835ad3f87",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' registered package compiled and loaded, but the supplementary benchmark runner and January inputs were unavailable: the direct official supplement fetch returned HTTP 403, while the cited all-year trip archive exceeds the sandbox per-file limit. The benchmark claim was not run.",
+    "log": "reports/lund2016-glam-taxi-objective-gap/evidence/attempts.md"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/lund2016-glam-taxi-objective-gap/recipe.sh",
+  "evidence": [
+    "reports/lund2016-glam-taxi-objective-gap/evidence/attempts.md",
+    "reports/lund2016-glam-taxi-objective-gap/evidence/original-package-install.log",
+    "reports/lund2016-glam-taxi-objective-gap/evidence/environment-explicit.txt"
+  ],
+  "replayed": []
+}

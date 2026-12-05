@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-231 papers attempted.
+232 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 8 |
 | X | not reproduced, cause diagnosed | 9 |
-| - | blocked or not yet run | 57 |
+| - | blocked or not yet run | 58 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 157, other 5, physics 28, statistics 34
-By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 17, Python 2, R 20, not-stated 12, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 69, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 157, other 5, physics 28, statistics 35
+By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 17, Python 2, R 21, not-stated 12, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 70, 2020 1
 
 Data as of 2026-12-05T07:05:20Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T07:05:20Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-231 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+232 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1237 candidates considered from 4 of 4 frames: 229 attempted (19%), 210 unreachable, 798 rejected.**
 
@@ -285,7 +285,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 135 (did not run), not-possible 25 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 54 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 136 (did not run), not-possible 25 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 54 (ran as documented).
 
 ## Results
 
@@ -549,6 +549,7 @@ Authors' original artifact, among all attempted papers: failed 135 (did not run)
 | [linz1972-fourier-cosine-integral-427](reports/linz1972-fourier-cosine-integral-427/result.md) | numerics · 1972 · Fortran | In the authors' shipped Fortran/Sp/Drivers/res member of Netlib 427.gz, TEST01 (f(x)=1/(X*X+1), effect of the upper limit T) first data row prints W=1, T=5, VALUE=0.571638 under FORMAT 4(2x,g14.6). The VALUE column is computed by the authors' FRCOS adaptive quadrature from literal constants in driver.f (ET=1e-4, HL=1); the neighbouring EXACT column 0.577864 is a closed-form integral and is not the claim. Absolute tolerance 5e-5, fixed by the scout before any run. (TEST01 W=1 T=5 VALUE (shipped res)) [shipped reference output] | 0.571638 ± 5e-05 | 0.571638 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [liu-luo2012-scio-decay-p50-spectral-loss](reports/liu-luo2012-scio-decay-p50-spectral-loss/result.md) | statistics · 2012 · R | Section 5.2, Table 1, Spectral Norm panel, Decay model, p=50, SCIO column: mean spectral norm loss across 100 simulations; the scout fixed seed 1 in the pre-registration. (SCIO mean spectral norm loss, decay p=50) | 10 ± 0.3 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [lozanoduran2016-genus-964](reports/lozanoduran2016-genus-964/result.md) | numerics · 2016 · Fortran | Genus of the Random2 case (128 x 128 x 128 voxel array, shipped as Fortran90/data/random.128.dat), paper Table III value 87325, absolute tolerance 0 (integer count). (genus, Random2) | 87325 ± 0 | 87325 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [lund2016-glam-taxi-objective-gap](reports/lund2016-glam-taxi-objective-gap/result.md) | statistics · 2017 · R | Section 4.2.2, Figure 5: maximum relative objective deviation for the January 2013 Manhattan taxi benchmark. (NYC taxi maximum relative objective deviation) | 0.015 ± 0.005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [macak1999-spats-adkn](reports/macak1999-spats-adkn/result.md) | physics · 1999 · C/C++ | Test run, p. 254: integer count of sputtered Al particles collected at the probe in the paper's 50,000,000-particle Monte Carlo run (seed 1). Registered by scout in queue/macak1999-spats-adkn.json. (Particles collected at probe (50,000,000 generated, seed 1)) | 36430 ± 0.5 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [macleod1998-fermi-dirac-779](reports/macleod1998-fermi-dirac-779/result.md) | numerics · 1998 · Fortran | COMP. VALUE printed by the authors' DP driver fdtestdp.f for the 8th registered argument of FDM0P5, FDP0P5, FDP1P5, FDP2P5 (x = -4 and x = 3), against the EXACT VALUE table in the driver (FDM0P5(-4)) [shipped reference output] | 0.0180819 ± 1.80819e-07 | 0.0180819 | -2.9914e-09 | 2% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [macleod1998-fermi-dirac-779](reports/macleod1998-fermi-dirac-779/result.md) | numerics · 1998 · Fortran | COMP. VALUE printed by the authors' DP driver fdtestdp.f for the 8th registered argument of FDM0P5, FDP0P5, FDP1P5, FDP2P5 (x = -4 and x = 3), against the EXACT VALUE table in the driver (FDM0P5(3)) [shipped reference output] | 1.85349 ± 1.85349e-05 | 1.85349 | -8.86015e-08 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
@@ -684,7 +685,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 |---|---|
 | dependency-rot | 1 |
 | missing-code | 1 |
-| missing-data | 0 |
+| missing-data | 1 |
 | unstated-parameter | 9 |
 | numerical-discrepancy | 8 |
 | nondeterminism | 1 |

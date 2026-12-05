@@ -17,8 +17,8 @@
       {
         "name": "markov_rectangle_scan_probability_k15",
         "paper": 0.9979961,
-        "tol_abs": 1e-7,
-        "ours": 0.99799604911293982
+        "tol_abs": 1e-07,
+        "ours": 0.9979960491129398
       }
     ]
   },
@@ -37,7 +37,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -53,5 +53,17 @@
     "reports/dimitriadis2011-rectangle-scan-p15/evidence/attempt-1.log",
     "reports/dimitriadis2011-rectangle-scan-p15/evidence/attempt-2.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-05T14:30:52Z",
+      "kind": "clean",
+      "values": {
+        "markov_rectangle_scan_probability_k15": 0.9979960491129398
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/dimitriadis2011-rectangle-scan-p15/evidence/replay-2026-12-05T143052Z.log",
+      "seconds": 1
+    }
+  ]
 }

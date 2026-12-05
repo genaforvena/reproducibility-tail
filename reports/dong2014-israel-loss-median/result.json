@@ -35,7 +35,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "pass",
     "cross_check": "The row lengths are 18 through 1, totaling 171 as stated in Section 5. Two independent clean recipe invocations both calculate a median of 3871 from the retained transcription."
   },
@@ -48,5 +48,17 @@
     "reports/dong2014-israel-loss-median/evidence/recipe-run.log",
     "reports/dong2014-israel-loss-median/evidence/recipe-repeat.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-05T15:23:37Z",
+      "kind": "clean",
+      "values": {
+        "israel_paid_claim_median": 3871.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/dong2014-israel-loss-median/evidence/replay-2026-12-05T152337Z.log",
+      "seconds": 0
+    }
+  ]
 }

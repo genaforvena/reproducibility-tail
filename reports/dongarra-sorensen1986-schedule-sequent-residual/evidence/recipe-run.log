@@ -1,0 +1,30 @@
+== reset this paper's owned scratch directory
+== fetch and verify the published shell archive
+/work/schedule.sh: OK
+== extract the authors' archive inside the sandbox
+6de0d11438d9fc8aaeb5fd01cc459b8c3e6057485e51da67ff56de9358059e06  /home/mesh-home/reproducibility-tail/reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/oldtest
+== G1 documented build attempt
+documented build failed with exit 2
+fortran -g -c -mp maindp.f
+make: fortran: No such file or directory
+make: *** [makefile:48: maindp.o] Error 127
+== install the available GNU Fortran toolchain in the sandbox
+== retry the source build with GNU Fortran, removing only the unsupported -mp flag
+GNU Fortran build failed with exit 2
+make -f make1 sched
+make[1]: Entering directory '/work'
+fortran -g -c -mp ftsubs.f
+ftsubs.f:1:2:
+
+    1 | $STDUNIT
+      |  1
+Error: Non-numeric character in statement label at (1)
+ftsubs.f:2:2:
+
+    2 | $ALIGNWARN
+      |  1
+Error: Non-numeric character in statement label at (1)
+make[1]: *** [make1:10: ftsubs.o] Error 1
+make[1]: Leaving directory '/work'
+make: *** [makefile:41: sched] Error 2
+BLOCKED: the authors' Sequent compiler/runtime is unavailable; no residual was produced.

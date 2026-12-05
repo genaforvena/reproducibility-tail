@@ -1,0 +1,16 @@
+make -f make1 sched
+make[1]: Entering directory '/work'
+fortran -g -c -mp ftsubs.f
+ftsubs.f:1:2:
+
+    1 | $STDUNIT
+      |  1
+Error: Non-numeric character in statement label at (1)
+ftsubs.f:2:2:
+
+    2 | $ALIGNWARN
+      |  1
+Error: Non-numeric character in statement label at (1)
+make[1]: *** [make1:10: ftsubs.o] Error 1
+make[1]: Leaving directory '/work'
+make: *** [makefile:41: sched] Error 2

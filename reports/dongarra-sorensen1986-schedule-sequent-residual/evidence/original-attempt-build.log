@@ -1,0 +1,3 @@
+fortran -g -c -mp maindp.f
+make: fortran: No such file or directory
+make: *** [makefile:48: maindp.o] Error 127

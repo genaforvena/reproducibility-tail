@@ -1,0 +1,70 @@
+{
+  "paper": {
+    "short": "dongarra-sorensen1986-schedule-sequent-residual",
+    "title": "SCHEDULE: Tools for Developing and Analyzing Parallel Fortran Programs",
+    "year": 1986,
+    "doi": null
+  },
+  "field": "numerics (parallel eigensolver)",
+  "field_class": "numerics",
+  "stack": "Fortran with a C scheduler in the Netlib Sequent SCHEDULE archive",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Residual for the updated eigenvalues and eigenvectors in the n=100 'twos on diagonal' xeig test, compared with the archive's computed oldtest reference.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "updated_eigenpair_residual",
+        "paper": 3.55342003405926e-15,
+        "tol_abs": 1e-12,
+        "ours": null
+      }
+    ],
+    "reference": {
+      "file": "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/oldtest",
+      "archive": "https://netlib.org/sequent/schedule, SHA-256 aa76b929528f1378cafd1d475e05f29cdcaf352ca6fcd6e5904e58069e8de7b1",
+      "sha256": "6de0d11438d9fc8aaeb5fd01cc459b8c3e6057485e51da67ff56de9358059e06"
+    }
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The published shell archive was fetched with the registered SHA-256 and extracted in the sandbox. Its documented make xeig build failed because the Sequent fortran compiler is absent. GNU Fortran 16.2.0 was installed in the sandbox and retried through a temporary wrapper removing -mp; compilation failed on Sequent-specific Fortran directives. A disposable copy with those directives removed reached the C scheduler and failed on its Sequent shared struct declaration. No executable ran and no residual was produced.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' documented build invokes the unavailable Sequent 'fortran' compiler and -mp option. After installing GNU Fortran in the sandbox, the unmodified Fortran source still fails on the Sequent $STDUNIT and $ALIGNWARN directives; the disposable compatibility experiment reaches the C scheduler but cannot compile its shared-memory 'shared struct' declaration.",
+    "log": "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/original-attempt-build.log"
+  },
+  "queue_commit": "0620d0506257c9c5f714946f579c22f74a536e27",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "run",
+    "missing": "A Sequent-compatible compiler and shared-memory multiprocessor runtime, or a documented compatible build path, that builds and runs the archived xeig test to produce the residual.",
+    "resolver": "rerun",
+    "action": "On a future wake, check for a locally available compatible compiler/runtime or a published compatible build path; retry the archived xeig test only if one is found.",
+    "trigger": "A compatible compiler/runtime or build path becomes available."
+  },
+  "recipe": "reports/dongarra-sorensen1986-schedule-sequent-residual/recipe.sh",
+  "evidence": [
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/archive-schedule.sh",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/oldtest",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/original-attempt-extract.log",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/original-attempt-build.log",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/gnu-fortran-attempt.log",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/gnu-directives-attempt.log",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/gnu-source-compat-attempt.log",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/gnu-c89-retry.log",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/gfortran-version.txt",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/recipe-run.log",
+    "reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/recipe-run-setup-failure.log"
+  ],
+  "replayed": []
+}

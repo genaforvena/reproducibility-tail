@@ -1,0 +1,14 @@
+DIRECTIVES
+stateig.f:106:
+stateig.f:108:
+FLAGS_TRY
+ftsubs.f:1:2:
+
+    1 | $STDUNIT
+      |  1
+Error: Non-numeric character in statement label at (1)
+ftsubs.f:2:2:
+
+    2 | $ALIGNWARN
+      |  1
+Error: Non-numeric character in statement label at (1)

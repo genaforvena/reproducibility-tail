@@ -1,0 +1,98 @@
+make -f make1 sched
+make[1]: Entering directory '/work/gnu'
+fortran -g -c -mp ftsubs.f
+cc -g -c putq.c
+putq.c:11:7: error: expected ';' before 'struct'
+   11 | shared struct parms indx[1000];
+      |       ^~~~~~~
+      |       ;
+putq.c:12:1: error: return type defaults to 'int' [-Wimplicit-int]
+   12 | sched_(nprocs,parms)
+      | ^~~~~~
+putq.c: In function 'sched_':
+putq.c:12:1: warning: old-style function definition [-Wold-style-definition]
+putq.c:24:9: error: implicit declaration of function 'bcopy' [-Wimplicit-function-declaration]
+   24 |         bcopy(&parms, &indx[0], sizeof(struct parms));
+      |         ^~~~~
+putq.c:24:9: warning: incompatible implicit declaration of built-in function 'bcopy' [-Wbuiltin-declaration-mismatch]
+putq.c:32:9: error: too many arguments to function 'libopn_'; expected 0, have 1
+   32 |         libopn_(nprocs);
+      |         ^~~~~~~ ~~~~~~
+putq.c:23:13: note: declared here
+   23 |         int libopn_();
+      |             ^~~~~~~
+putq.c: At top level:
+putq.c:35:1: error: return type defaults to 'int' [-Wimplicit-int]
+   35 | putq_(jobtag,parms)
+      | ^~~~~
+putq.c: In function 'putq_':
+putq.c:35:1: warning: old-style function definition [-Wold-style-definition]
+putq.c:50:9: warning: incompatible implicit declaration of built-in function 'bcopy' [-Wbuiltin-declaration-mismatch]
+   50 |         bcopy(&parms, &indx[j], sizeof(struct parms));
+      |         ^~~~~
+putq.c:56:9: error: too many arguments to function 'place_'; expected 0, have 1
+   56 |         place_(jobtag);
+      |         ^~~~~~ ~~~~~~
+putq.c:48:13: note: declared here
+   48 |         int place_();
+      |             ^~~~~~
+putq.c: At top level:
+putq.c:59:1: error: return type defaults to 'int' [-Wimplicit-int]
+   59 | spawn_(parent,jobtag,parms)
+      | ^~~~~~
+putq.c: In function 'spawn_':
+putq.c:59:1: warning: old-style function definition [-Wold-style-definition]
+putq.c:79:9: warning: incompatible implicit declaration of built-in function 'bcopy' [-Wbuiltin-declaration-mismatch]
+   79 |         bcopy(&parms, &indx[j], sizeof(struct parms));
+      |         ^~~~~
+putq.c:91:9: error: too many arguments to function 'place_'; expected 0, have 1
+   91 |         place_(jobtag);
+      |         ^~~~~~ ~~~~~~
+putq.c:76:13: note: declared here
+   76 |         int place_(),clone_();
+      |             ^~~~~~
+putq.c: At top level:
+putq.c:94:1: error: return type defaults to 'int' [-Wimplicit-int]
+   94 | clone_()
+      | ^~~~~~
+putq.c:101:1: error: return type defaults to 'int' [-Wimplicit-int]
+  101 | work_(id,jobtag)
+      | ^~~~~
+putq.c: In function 'work_':
+putq.c:101:1: warning: old-style function definition [-Wold-style-definition]
+putq.c:115:12: error: too many arguments to function 'indx[0].subname'; expected 0, have 20
+  115 |            indx[0].subname(indx[0].parms[0], indx[0].parms[1],
+      |            ^~~~            ~~~~~~~~~~~~~~~~
+putq.c:8:11: note: declared here
+    8 |   int   (*subname)();
+      |           ^~~~~~~
+putq.c:127:18: error: too many arguments to function 'gtprb_'; expected 0, have 2
+  127 |          myjob = gtprb_(id,jobtag);
+      |                  ^~~~~~ ~~
+putq.c:104:23: note: declared here
+  104 |         int start2_(),gtprb_();
+      |                       ^~~~~~
+putq.c:139:15: error: implicit declaration of function 'chekin_' [-Wimplicit-function-declaration]
+  139 |               chekin_(jobtag);
+      |               ^~~~~~~
+putq.c:140:23: error: too many arguments to function 'gtprb_'; expected 0, have 2
+  140 |               myjob = gtprb_(id,jobtag);
+      |                       ^~~~~~ ~~
+putq.c:104:23: note: declared here
+  104 |         int start2_(),gtprb_();
+      |                       ^~~~~~
+putq.c:147:16: error: too many arguments to function 'indx[j].subname'; expected 0, have 20
+  147 |                indx[j].subname(indx[j].parms[0], indx[j].parms[1],
+      |                ^~~~            ~~~~~~~~~~~~~~~~
+putq.c:8:11: note: declared here
+    8 |   int   (*subname)();
+      |           ^~~~~~~
+putq.c:158:22: error: too many arguments to function 'gtprb_'; expected 0, have 2
+  158 |              myjob = gtprb_(id,jobtag);
+      |                      ^~~~~~ ~~
+putq.c:104:23: note: declared here
+  104 |         int start2_(),gtprb_();
+      |                       ^~~~~~
+make[1]: *** [make1:11: putq.o] Error 1
+make[1]: Leaving directory '/work/gnu'
+make: *** [makefile:41: sched] Error 2

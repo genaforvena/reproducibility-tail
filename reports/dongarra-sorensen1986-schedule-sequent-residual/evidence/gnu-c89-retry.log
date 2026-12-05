@@ -1,0 +1,10 @@
+make -f make1 sched
+make[1]: Entering directory '/work/gnu'
+cc -g -c putq.c
+putq.c:11:7: error: expected ‘;’ before ‘struct’
+   11 | shared struct parms indx[1000];
+      |       ^~~~~~~
+      |       ;
+make[1]: *** [make1:11: putq.o] Error 1
+make[1]: Leaving directory '/work/gnu'
+make: *** [makefile:41: sched] Error 2

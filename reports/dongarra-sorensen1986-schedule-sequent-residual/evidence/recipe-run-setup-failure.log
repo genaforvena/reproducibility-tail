@@ -1,0 +1,18 @@
+== reset this paper\047s owned scratch directory
+== fetch and verify the published shell archive
+reports/dongarra-sorensen1986-schedule-sequent-residual/recipe.sh: line 22: tools.sandbox.sh: command not found
+cp: cannot stat '/mnt/mishe-scratch/reproducibility-tail/dongarra-sorensen1986-schedule-sequent-residual/schedule.sh': No such file or directory
+== extract the authors\047 archive inside the sandbox
+reports/dongarra-sorensen1986-schedule-sequent-residual/recipe.sh: line 26: tools.sandbox.sh: command not found
+cp: cannot stat '/mnt/mishe-scratch/reproducibility-tail/dongarra-sorensen1986-schedule-sequent-residual/oldtest': No such file or directory
+6de0d11438d9fc8aaeb5fd01cc459b8c3e6057485e51da67ff56de9358059e06  /home/mesh-home/reproducibility-tail/reports/dongarra-sorensen1986-schedule-sequent-residual/evidence/oldtest
+== G1 documented build attempt
+documented build failed with exit 127
+reports/dongarra-sorensen1986-schedule-sequent-residual/recipe.sh: line 31: tools.sandbox.sh: command not found
+== install the available GNU Fortran toolchain in the sandbox
+reports/dongarra-sorensen1986-schedule-sequent-residual/recipe.sh: line 39: tools.sandbox.sh: command not found
+cp: cannot stat '/mnt/mishe-scratch/reproducibility-tail/dongarra-sorensen1986-schedule-sequent-residual/gfortran-version.txt': No such file or directory
+== retry the source build with GNU Fortran, removing only the unsupported -mp flag
+GNU Fortran build failed with exit 127
+reports/dongarra-sorensen1986-schedule-sequent-residual/recipe.sh: line 43: tools.sandbox.sh: command not found
+BLOCKED: the authors\047 Sequent compiler/runtime is unavailable; no residual was produced.

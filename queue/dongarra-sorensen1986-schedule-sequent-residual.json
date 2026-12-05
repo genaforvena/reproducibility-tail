@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "SCHEDULE: Tools for Developing and Analyzing Parallel Fortran Programs",
+    "authors": [
+      "Jack J. Dongarra",
+      "Danny C. Sorensen"
+    ],
+    "year": 1986,
+    "venue": "Argonne National Laboratory Technical Memorandum No. 86",
+    "doi": null,
+    "url": "https://netlib.sandia.gov/sched/paper"
+  },
+  "code": {
+    "url": "https://netlib.org/sequent/schedule",
+    "archive": "sha256 aa76b929528f1378cafd1d475e05f29cdcaf352ca6fcd6e5904e58069e8de7b1 (Netlib Sequent schedule shell archive)",
+    "commit": "Netlib sequent/schedule archive; fetched 2026-12-05"
+  },
+  "field": "numerics (parallel eigensolver)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "The archive's oldtest reference output for xeig, built from maindp.f, newevdp0.f, stateig.f and statses.f; the README says the test output should match oldtest except for timings.",
+    "metric": "Residual reported for the updated eigenvalues and eigenvectors in the n=100 'twos on diagonal' test.",
+    "paper_value": "Not used: the archive's computed reference output is the oracle.",
+    "reference": {
+      "file": "oldtest (member of https://netlib.org/sequent/schedule)",
+      "sha256": null,
+      "archive": "https://netlib.org/sequent/schedule sha256 aa76b929528f1378cafd1d475e05f29cdcaf352ca6fcd6e5904e58069e8de7b1"
+    },
+    "values": [
+      {
+        "name": "updated_eigenpair_residual",
+        "paper": 3.55342003405926e-15,
+        "tol_abs": 1e-12
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-12,
+      "basis": "Fixed before any run. The deterministic archive output prints the residual as 3.55342003405926E-015; 1e-12 absolute tolerance allows rounding and compiler-level floating-point variation while still requiring a near-zero residual."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "basis": "The archive's test suite includes a 100-dimensional eigensolver example and should complete in well under one CPU hour.",
+    "data_size": "No external data; the test inputs and expected output are included in the source archive.",
+    "data_licence": "No external data; the archive does not state a source licence."
+  },
+  "why": "The public SCHEDULE technical memo describes the parallel Fortran package, and its Sequent archive includes an executable eigensolver example with a fixed computed residual reference.",
+  "registered": "2026-12-05T13:44:40Z"
+}

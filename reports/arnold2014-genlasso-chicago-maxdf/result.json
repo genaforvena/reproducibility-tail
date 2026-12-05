@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "short": "arnold2014-genlasso-chicago-maxdf",
+    "title": "Efficient Implementations of the Generalized Lasso Dual Path Algorithm",
+    "year": 2014,
+    "doi": "10.1080/10618600.2015.1008638"
+  },
+  "field": "statistics (generalized lasso)",
+  "field_class": "statistics",
+  "stack": "R (genlasso 1.6.1)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 6, Chicago crime data example: maximum degrees of freedom among the first 2,500 fused-lasso path steps is reported as 34.",
+    "source": "paper-text",
+    "determinism": "deterministic: fixed crime records, census block groups and graph yield a fixed fused-lasso path; no random input is described",
+    "values": [
+      {
+        "name": "max_df_first_2500_steps",
+        "paper": 34,
+        "tol_abs": 0,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The registered original genlasso package installed and loaded, but the source archive contains no Chicago application or data, and Section 6 leaves claim-sensitive crime preprocessing, census join, and graph construction unspecified. No value was computed or guessed.",
+  "queue_commit": "92eadef6d1bca5c2685010625193dbdfa81b7963",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "R and dependencies were installed in the sandbox; the authors' unmodified genlasso 1.6.1 package compiled and loaded. The archive contains no Chicago driver or data, and the paper does not specify enough preprocessing to run the registered application claim.",
+    "log": "reports/arnold2014-genlasso-chicago-maxdf/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/arnold2014-genlasso-chicago-maxdf/recipe.sh",
+  "evidence": [
+    "reports/arnold2014-genlasso-chicago-maxdf/claimed",
+    "reports/arnold2014-genlasso-chicago-maxdf/recipe.sh",
+    "reports/arnold2014-genlasso-chicago-maxdf/result.md",
+    "reports/arnold2014-genlasso-chicago-maxdf/note-to-scout.md",
+    "reports/arnold2014-genlasso-chicago-maxdf/evidence/original-attempt.log",
+    "reports/arnold2014-genlasso-chicago-maxdf/evidence/artifact-inventory.txt",
+    "reports/arnold2014-genlasso-chicago-maxdf/evidence/environment-install.log",
+    "reports/arnold2014-genlasso-chicago-maxdf/evidence/environment-pins.txt",
+    "reports/arnold2014-genlasso-chicago-maxdf/evidence/paper-section-6-notes.txt"
+  ],
+  "replayed": []
+}

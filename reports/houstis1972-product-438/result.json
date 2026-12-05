@@ -70,6 +70,17 @@
       "why": "agrees with the record",
       "log": "reports/houstis1972-product-438/evidence/replay-2026-11-27T153443Z.log",
       "seconds": 61
+    },
+    {
+      "utc": "2026-12-05T18:22:24Z",
+      "kind": "clean",
+      "values": {
+        "VINT_TEST01_N10": 2.65082
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/houstis1972-product-438/evidence/replay-2026-12-05T182224Z.log",
+      "seconds": 73
     }
   ],
   "patch": {

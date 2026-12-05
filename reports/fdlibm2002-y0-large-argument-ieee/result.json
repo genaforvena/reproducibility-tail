@@ -1,0 +1,86 @@
+{
+  "paper": {
+    "short": "FDLIBM 5.3 README Example 2",
+    "title": "FDLIBM Version 5.3 release README",
+    "year": 2002,
+    "doi": null
+  },
+  "field": "numerics (IEEE double-precision special functions)",
+  "field_class": "numerics",
+  "stack": "C",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "The FDLIBM 5.3 README Example 2 reports the IEEE-mode value of y0(1e300).",
+    "values": [
+      {
+        "name": "ieee_y0_1e300",
+        "paper": -1.3681360450342481e-151,
+        "tol_abs": 1e-166,
+        "ours": -1.3681360450342481e-151
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "bash reports/fdlibm2002-y0-large-argument-ieee/recipe.sh",
+  "queue_commit": "5115c80",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The authors' README build and example ran as documented, but GCC 13.3 folded the y0(1e300) call into a builtin: nm showed no y0 symbol in the executable. With the builtin disabled, the library returned NaN until its README-required __LITTLE_ENDIAN build define was set. The patched build uses that documented endian define and disables only the compiler builtin so the call reaches FDLIBM.",
+    "log": "reports/fdlibm2002-y0-large-argument-ieee/evidence/original-attempt-g1.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The two fresh runs of the patched authors' library agree exactly and match the registered IEEE-mode output."
+  },
+  "recipe": "reports/fdlibm2002-y0-large-argument-ieee/recipe.sh",
+  "evidence": [
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/README",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/example2.c",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/archive-hashes.txt",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/fetch.log",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/original-attempt-g1.log",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/manifest.pre",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/manifest.mid",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/manifest.post",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/build.log",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/pass1.log",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/pass2.log",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/attempt-886-recipe-run.log",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/attempt-886-build.log",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/attempt-886-original-g1.log",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/attempt-886-manifest.pre",
+    "reports/fdlibm2002-y0-large-argument-ieee/evidence/attempt-886-manifest.mid"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "9e2c9c1601039d55da2ae0c5d9d2b5d88a3bc877e6ac9bff781c1f60c4faec99",
+    "compared": 85,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "make -C /work/tree/fdlibm53 \"CFLAGS = -D_IEEE_MODE -D__LITTLE_ENDIAN\"",
+      "cc -fno-builtin-y0 -I/work/tree/fdlibm53 /work/example2.c /work/tree/fdlibm53/libm.a -o /work/example2"
+    ],
+    "manifests": {
+      "pre": "reports/fdlibm2002-y0-large-argument-ieee/evidence/manifest.pre",
+      "mid": "reports/fdlibm2002-y0-large-argument-ieee/evidence/manifest.mid",
+      "post": "reports/fdlibm2002-y0-large-argument-ieee/evidence/manifest.post"
+    }
+  }
+}

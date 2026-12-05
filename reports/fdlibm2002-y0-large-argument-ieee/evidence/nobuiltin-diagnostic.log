@@ -1,0 +1,32 @@
+example2.c:2:1: warning: return type defaults to ‘int’ [-Wimplicit-int]
+    2 | main()
+      | ^~~~
+example2.c: In function ‘main’:
+example2.c:6:9: warning: implicit declaration of function ‘printf’ [-Wimplicit-function-declaration]
+    6 |         printf("IEEE: y0(1e300) = %1.20e\n",y0(1e300));
+      |         ^~~~~~
+example2.c:2:1: note: include ‘<stdio.h>’ or provide a declaration of ‘printf’
+    1 | #include "fdlibm.h"
+  +++ |+#include <stdio.h>
+    2 | main()
+example2.c:6:9: warning: incompatible implicit declaration of built-in function ‘printf’ [-Wbuiltin-declaration-mismatch]
+    6 |         printf("IEEE: y0(1e300) = %1.20e\n",y0(1e300));
+      |         ^~~~~~
+example2.c:6:9: note: include ‘<stdio.h>’ or provide a declaration of ‘printf’
+example2.c:13:9: warning: implicit declaration of function ‘exit’ [-Wimplicit-function-declaration]
+   13 |         exit(0);
+      |         ^~~~
+example2.c:2:1: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+    1 | #include "fdlibm.h"
+  +++ |+#include <stdlib.h>
+    2 | main()
+example2.c:13:9: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+   13 |         exit(0);
+      |         ^~~~
+example2.c:13:9: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+000000000000136d T y0
+y0: TLOSS error
+IEEE: y0(1e300) = -nan
+XOPEN y0(1e300) = 0.00000000000000000000e+00
+POSIX y0(1e300) = 0.00000000000000000000e+00
+SVID  y0(1e300) = 0.00000000000000000000e+00

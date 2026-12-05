@@ -1,0 +1,2 @@
+9e2c9c1601039d55da2ae0c5d9d2b5d88a3bc877e6ac9bff781c1f60c4faec99  /work/fdlibm53.tar.gz
+c6f96d4eea94d45a47d5852ac96d3ec55fc1a04cff25d909c4264c7a8c5c11b9  /work/src/fdlibm53/README

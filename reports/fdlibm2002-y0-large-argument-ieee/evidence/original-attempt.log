@@ -1,0 +1,87 @@
+cc -D_IEEE_MODE   -c -o k_standard.o k_standard.c
+cc -D_IEEE_MODE   -c -o k_rem_pio2.o k_rem_pio2.c
+cc -D_IEEE_MODE   -c -o k_cos.o k_cos.c
+cc -D_IEEE_MODE   -c -o k_sin.o k_sin.c
+cc -D_IEEE_MODE   -c -o k_tan.o k_tan.c
+cc -D_IEEE_MODE   -c -o e_acos.o e_acos.c
+cc -D_IEEE_MODE   -c -o e_acosh.o e_acosh.c
+cc -D_IEEE_MODE   -c -o e_asin.o e_asin.c
+cc -D_IEEE_MODE   -c -o e_atan2.o e_atan2.c
+cc -D_IEEE_MODE   -c -o e_atanh.o e_atanh.c
+cc -D_IEEE_MODE   -c -o e_cosh.o e_cosh.c
+cc -D_IEEE_MODE   -c -o e_exp.o e_exp.c
+cc -D_IEEE_MODE   -c -o e_fmod.o e_fmod.c
+cc -D_IEEE_MODE   -c -o e_gamma.o e_gamma.c
+cc -D_IEEE_MODE   -c -o e_gamma_r.o e_gamma_r.c
+cc -D_IEEE_MODE   -c -o e_hypot.o e_hypot.c
+cc -D_IEEE_MODE   -c -o e_j0.o e_j0.c
+cc -D_IEEE_MODE   -c -o e_j1.o e_j1.c
+cc -D_IEEE_MODE   -c -o e_jn.o e_jn.c
+cc -D_IEEE_MODE   -c -o e_lgamma.o e_lgamma.c
+cc -D_IEEE_MODE   -c -o e_lgamma_r.o e_lgamma_r.c
+cc -D_IEEE_MODE   -c -o e_log.o e_log.c
+cc -D_IEEE_MODE   -c -o e_log10.o e_log10.c
+cc -D_IEEE_MODE   -c -o e_pow.o e_pow.c
+cc -D_IEEE_MODE   -c -o e_rem_pio2.o e_rem_pio2.c
+cc -D_IEEE_MODE   -c -o e_remainder.o e_remainder.c
+cc -D_IEEE_MODE   -c -o e_scalb.o e_scalb.c
+cc -D_IEEE_MODE   -c -o e_sinh.o e_sinh.c
+cc -D_IEEE_MODE   -c -o e_sqrt.o e_sqrt.c
+cc -D_IEEE_MODE   -c -o w_acos.o w_acos.c
+cc -D_IEEE_MODE   -c -o w_acosh.o w_acosh.c
+cc -D_IEEE_MODE   -c -o w_asin.o w_asin.c
+cc -D_IEEE_MODE   -c -o w_atan2.o w_atan2.c
+cc -D_IEEE_MODE   -c -o w_atanh.o w_atanh.c
+cc -D_IEEE_MODE   -c -o w_cosh.o w_cosh.c
+cc -D_IEEE_MODE   -c -o w_exp.o w_exp.c
+cc -D_IEEE_MODE   -c -o w_fmod.o w_fmod.c
+cc -D_IEEE_MODE   -c -o w_gamma.o w_gamma.c
+cc -D_IEEE_MODE   -c -o w_gamma_r.o w_gamma_r.c
+cc -D_IEEE_MODE   -c -o w_hypot.o w_hypot.c
+cc -D_IEEE_MODE   -c -o w_j0.o w_j0.c
+cc -D_IEEE_MODE   -c -o w_j1.o w_j1.c
+cc -D_IEEE_MODE   -c -o w_jn.o w_jn.c
+cc -D_IEEE_MODE   -c -o w_lgamma.o w_lgamma.c
+cc -D_IEEE_MODE   -c -o w_lgamma_r.o w_lgamma_r.c
+cc -D_IEEE_MODE   -c -o w_log.o w_log.c
+cc -D_IEEE_MODE   -c -o w_log10.o w_log10.c
+cc -D_IEEE_MODE   -c -o w_pow.o w_pow.c
+cc -D_IEEE_MODE   -c -o w_remainder.o w_remainder.c
+cc -D_IEEE_MODE   -c -o w_scalb.o w_scalb.c
+cc -D_IEEE_MODE   -c -o w_sinh.o w_sinh.c
+cc -D_IEEE_MODE   -c -o w_sqrt.o w_sqrt.c
+cc -D_IEEE_MODE   -c -o s_asinh.o s_asinh.c
+cc -D_IEEE_MODE   -c -o s_atan.o s_atan.c
+cc -D_IEEE_MODE   -c -o s_cbrt.o s_cbrt.c
+cc -D_IEEE_MODE   -c -o s_ceil.o s_ceil.c
+cc -D_IEEE_MODE   -c -o s_copysign.o s_copysign.c
+cc -D_IEEE_MODE   -c -o s_cos.o s_cos.c
+cc -D_IEEE_MODE   -c -o s_erf.o s_erf.c
+cc -D_IEEE_MODE   -c -o s_expm1.o s_expm1.c
+cc -D_IEEE_MODE   -c -o s_fabs.o s_fabs.c
+cc -D_IEEE_MODE   -c -o s_finite.o s_finite.c
+cc -D_IEEE_MODE   -c -o s_floor.o s_floor.c
+cc -D_IEEE_MODE   -c -o s_frexp.o s_frexp.c
+cc -D_IEEE_MODE   -c -o s_ilogb.o s_ilogb.c
+cc -D_IEEE_MODE   -c -o s_isnan.o s_isnan.c
+cc -D_IEEE_MODE   -c -o s_ldexp.o s_ldexp.c
+cc -D_IEEE_MODE   -c -o s_lib_version.o s_lib_version.c
+cc -D_IEEE_MODE   -c -o s_log1p.o s_log1p.c
+cc -D_IEEE_MODE   -c -o s_logb.o s_logb.c
+cc -D_IEEE_MODE   -c -o s_matherr.o s_matherr.c
+cc -D_IEEE_MODE   -c -o s_modf.o s_modf.c
+cc -D_IEEE_MODE   -c -o s_nextafter.o s_nextafter.c
+cc -D_IEEE_MODE   -c -o s_rint.o s_rint.c
+cc -D_IEEE_MODE   -c -o s_scalbn.o s_scalbn.c
+cc -D_IEEE_MODE   -c -o s_signgam.o s_signgam.c
+cc -D_IEEE_MODE   -c -o s_significand.o s_significand.c
+cc -D_IEEE_MODE   -c -o s_sin.o s_sin.c
+cc -D_IEEE_MODE   -c -o s_tan.o s_tan.c
+cc -D_IEEE_MODE   -c -o s_tanh.o s_tanh.c
+ar cru libm.a k_standard.o k_rem_pio2.o k_cos.o k_sin.o k_tan.o e_acos.o e_acosh.o e_asin.o e_atan2.o e_atanh.o e_cosh.o e_exp.o e_fmod.o e_gamma.o e_gamma_r.o e_hypot.o e_j0.o e_j1.o e_jn.o e_lgamma.o e_lgamma_r.o e_log.o e_log10.o e_pow.o e_rem_pio2.o e_remainder.o e_scalb.o e_sinh.o e_sqrt.o w_acos.o w_acosh.o w_asin.o w_atan2.o w_atanh.o w_cosh.o w_exp.o w_fmod.o w_gamma.o w_gamma_r.o w_hypot.o w_j0.o w_j1.o w_jn.o w_lgamma.o w_lgamma_r.o w_log.o w_log10.o w_pow.o w_remainder.o w_scalb.o w_sinh.o w_sqrt.o s_asinh.o s_atan.o s_cbrt.o s_ceil.o s_copysign.o s_cos.o s_erf.o s_expm1.o s_fabs.o s_finite.o s_floor.o s_frexp.o s_ilogb.o s_isnan.o s_ldexp.o s_lib_version.o s_log1p.o s_logb.o s_matherr.o s_modf.o s_nextafter.o s_rint.o s_scalbn.o s_signgam.o s_significand.o s_sin.o s_tan.o s_tanh.o
+ar: `u' modifier ignored since `D' is the default (see `U')
+ranlib libm.a
+example2.c:4:1: warning: return type defaults to ‘int’ [-Wimplicit-int]
+    4 | main()
+      | ^~~~
+IEEE: y0(1e300) = -1.36813604503424810557e-151\nXOPEN y0(1e300) = -1.36813604503424810557e-151\nPOSIX y0(1e300) = -1.36813604503424810557e-151\nSVID  y0(1e300) = -1.36813604503424810557e-151\nmake_exit=0 compile_exit=0 run_exit=0

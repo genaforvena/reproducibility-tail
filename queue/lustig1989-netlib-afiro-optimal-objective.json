@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "An analysis of an available set of linear programming test problems",
+    "authors": ["Irvin J. Lustig"],
+    "year": 1989,
+    "doi": "10.1016/0305-0548(89)90018-X",
+    "url": "https://doi.org/10.1016/0305-0548(89)90018-X",
+    "venue": "Computers & Operations Research 16(2), 173–184"
+  },
+  "code": {
+    "url": "https://netlib.org/lp/data/afiro",
+    "commit": "Netlib LP benchmark data: AFIRO MPS instance; solver source is not included",
+    "archive": "AFIRO bytes sha256 964d9df9579e2d16a025693b64057910ba99f1ec6bafe40ef0098319e40b28ba; decoder emps.f sha256 cf167e9f957f5e39cc31851eb857d806678749f926a5869e2733fb52cf775038",
+    "note": "The published MINOS solver is not in this archive. Rerun will need a public CPU LP solver and must record the reimplementation basis. Scout did not run code."
+  },
+  "field": "numerics (linear programming)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Netlib lp/data/readme, PROBLEM SUMMARY TABLE, row AFIRO; the readme states the listed optimal values are from MINOS 5.3 on a VAX with default options.",
+    "reference": {
+      "file": "https://netlib.org/lp/data/readme, PROBLEM SUMMARY TABLE row AFIRO",
+      "sha256": "3e88f372892982e84ab41a65e005ecf1b4fbf19f3e8ada9fcb59a5ae87dd003c",
+      "archive": "Netlib LP/data public benchmark set"
+    },
+    "paper_value": "shipped reference -4.6475314286E+02 (MINOS 5.3)",
+    "metric": "Minimum objective value obtained by solving the fixed AFIRO linear program from the Netlib MPS instance.",
+    "values": [
+      {
+        "name": "AFIRO minimum objective value",
+        "paper": -464.75314286,
+        "tol_abs": 5e-9
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-9,
+      "basis": "Fixed before any run. The shipped reference prints 10 digits after the decimal in the mantissa at exponent +02, so half a unit in the last printed place is 5e-9 absolute."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes with a modern CPU LP solver; AFIRO has 28 rows, 32 columns and 88 nonzeros.",
+    "data_size": "794-byte compressed MPS input plus the 31.9 kB reference readme; no external dataset.",
+    "data_licence": "Public Netlib test data; the readme does not state a separate licence."
+  },
+  "why": "Lustig's study analyzes this public LP test set, and Netlib ships the AFIRO input together with a fixed optimal-objective reference that a CPU solver must compute.",
+  "registered": "2026-12-05T23:26:35Z"
+}

@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "Algorithm 586: ITPACK 2C: A FORTRAN Package for Solving Large Sparse Linear Systems by Adaptive Accelerated Iterative Methods",
+    "authors": [
+      "David R. Kincaid",
+      "John R. Respess",
+      "David M. Young",
+      "Roger G. Grimes"
+    ],
+    "year": 1982,
+    "doi": "10.1145/356004.356009",
+    "url": "https://doi.org/10.1145/356004.356009",
+    "venue": "ACM Transactions on Mathematical Software 8(3), 302–322"
+  },
+  "code": {
+    "url": "https://netlib.org/itpack/src2c.f",
+    "commit": "Netlib ITPACK 2C source, fetched 2026-12-05",
+    "archive": "src2c.f sha256 3f8a174c2e2c58884e8c5f4e91277793dcfb15629949d85dc4ea3487247c2e92; tst2c.f sha256 cded578e1fba94340ccd09152b43fb7a85985b12abe1be20decdee8638051323",
+    "note": "The published example driver is printed in the Netlib-hosted paper text; rerun should implement that driver around the authors' JCG routine. Scout did not run code."
+  },
+  "field": "numerics (sparse iterative linear systems)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section Examples, printed JCG program and its output in the article; same text preserved at .mishe-tauftauf/artifacts/scout/itpack/user2c.tex, lines 834–882.",
+    "paper_value": "JCG has converged in 2 iterations.",
+    "metric": "Number of JCG iterations required for the printed four-variable symmetric sparse system, zero initial guess, and stated defaults.",
+    "values": [
+      {
+        "name": "JCG iteration count",
+        "paper": 2,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0,
+      "basis": "The claim is an integer iteration count; fixed exact equality is appropriate and does not rely on a floating-point output rounding allowance."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes; the registered example is a four-variable system.",
+    "data_size": "No external data; four-variable matrix and right-hand side are printed in the article.",
+    "data_licence": "Public Netlib source; no separate licence stated."
+  },
+  "why": "The article prints a complete fixed linear system, JCG driver and iteration-count result that the public Fortran implementation must compute.",
+  "registered": "2026-12-05T23:54:47Z"
+}

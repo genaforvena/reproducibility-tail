@@ -1,0 +1,3 @@
+Original artifact outcome: not-possible.
+
+The registered queue entry states that the paper's R and WinBUGS algorithms were available upon request and that no executable code archive was identified. The paper presents the Israel paid-claim observations directly in Appendix I, Figure 18. No author code was available to run. The deterministic calculation was therefore reimplemented from the printed data, as allowed by docs/method.md, “Filling gaps in the artifact.”

@@ -33,7 +33,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -58,6 +58,17 @@
       "utc": "2026-12-05T08:50:03Z",
       "value": 9.868496,
       "ok": true
+    },
+    {
+      "utc": "2026-12-05T09:02:30Z",
+      "kind": "clean",
+      "values": {
+        "STADD at theta_tilde 0.1, theta 1.0, ARL 100": 9.868496
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/evidence/replay-2026-12-05T090230Z.log",
+      "seconds": 28
     }
   ],
   "stack_class": "MATLAB/Octave",

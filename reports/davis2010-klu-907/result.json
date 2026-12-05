@@ -73,6 +73,17 @@
       "why": "agrees with the record",
       "log": "reports/davis2010-klu-907/evidence/replay-2026-11-27T160906Z.log",
       "seconds": 63
+    },
+    {
+      "utc": "2026-12-05T05:18:41Z",
+      "kind": "clean",
+      "values": {
+        "KLU_CONDEST_W156": 1797870000.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/davis2010-klu-907/evidence/replay-2026-12-05T051841Z.log",
+      "seconds": 60
     }
   ],
   "patch": {

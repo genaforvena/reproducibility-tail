@@ -1,0 +1,65 @@
+{
+  "paper": {
+    "short": "du2015-shiryaev-roberts-stadd-0p1-1p0",
+    "title": "On Robustness of the Shiryaev-Roberts Change-Point Detection Procedure under Parameter Misspecification in the Post-Change Distribution",
+    "year": 2015,
+    "doi": "10.1080/03610918.2015.1039131"
+  },
+  "field": "statistics (sequential change-point detection)",
+  "stack": "The paper states its implementation was in MATLAB; this rerun uses CPython 3.12.3.",
+  "claim": {
+    "text": "Section 3, Table 2, row putative post-change mean 0.1 and column true post-change mean 1.0, for ARL target 100: stationary average detection delay (STADD).",
+    "values": [
+      {
+        "name": "STADD at theta_tilde 0.1, theta 1.0, ARL 100",
+        "paper": 9.86,
+        "tol_abs": 0.05,
+        "ours": 9.868496
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched and inspected the registered arXiv source archive; no executable code or driver is present. Reimplemented a Monte Carlo estimator from the paper's Gaussian model and SR recursion. Two clean fixed-seed runs agree.",
+  "queue_commit": "4e7597c5990ad4c82579729c1e46d4e76dbd909d",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered arXiv source archive contains the manuscript, bibliography, class file and figures, but no executable implementation or driver.",
+    "log": "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/recipe.sh",
+  "evidence": [
+    "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/evidence/original-attempt.txt",
+    "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/evidence/source-notes.txt",
+    "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/evidence/recipe-runs.txt",
+    "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/evidence/pass1.log",
+    "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/evidence/pass2.log",
+    "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/evidence/experiment-500k-interval50.log",
+    "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/impl/stadd_mc.py",
+    "reports/du2015-shiryaev-roberts-stadd-0p1-1p0/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-05T08:49:36Z",
+      "value": 9.868496,
+      "ok": true
+    },
+    {
+      "utc": "2026-12-05T08:50:03Z",
+      "value": 9.868496,
+      "ok": true
+    }
+  ],
+  "stack_class": "MATLAB/Octave",
+  "field_class": "statistics"
+}

@@ -1,0 +1,6 @@
+Original artifact attempt (G1)
+
+Registered source: https://arxiv.org/src/1504.04722v1
+Fetch command: tools/sandbox.sh --fetch du2015-shiryaev-roberts-stadd-0p1-1p0 -- bash -c 'curl -L --fail --max-time 60 https://arxiv.org/src/1504.04722v1 -o source.tar; sha256sum source.tar; tar -tf source.tar | head -40; du -h source.tar'
+Environment: sandbox fetch step; network enabled only for this public source fetch. Archive size 929 KiB (932K reported by du). SHA-256: 700f1dd4ed344662131c5e8c15679865ab0c64049a55765385842fec3e8cc00b.
+Archive listing includes DuPolunchenkoSokolov__ComStat2015.tex, the bibliography, elsarticle.cls, and EPS figures. It contains the paper source and figures only; no executable code, driver, or data. The queue also states that no executable code archive was identified. Original execution was therefore not possible; no paper code was run.

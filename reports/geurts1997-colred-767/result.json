@@ -81,6 +81,17 @@
       "why": "agrees with the record",
       "log": "reports/geurts1997-colred-767/evidence/replay-2026-11-27T132930Z.log",
       "seconds": 65
+    },
+    {
+      "utc": "2026-12-05T10:08:41Z",
+      "kind": "clean",
+      "values": {
+        "R(0)(1,1), COLRED example 2": 151.9532407
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/geurts1997-colred-767/evidence/replay-2026-12-05T100841Z.log",
+      "seconds": 65
     }
   ],
   "patch": {

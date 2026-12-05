@@ -1,0 +1,6 @@
+MODE  cl_cpu_by_feat   PRECISION  DOUBLE   Error in file(file, "rt") : cannot open the connection
+Calls: t -> as.matrix -> read.table -> file
+In addition: Warning message:
+In file(file, "rt") :
+  cannot open file '/work/DATASET_REGRESSION/clean/concrete_X.txt': No such file or directory
+Execution halted

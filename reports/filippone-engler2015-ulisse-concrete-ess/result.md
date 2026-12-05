@@ -12,7 +12,7 @@ The author archive is 498240 bytes, SHA-256 `f18264488912024ebb5bbdf4ece6370569b
 
 `SANDBOX_WALL_SECONDS=120 tools/sandbox.sh filippone-engler2015-ulisse-concrete-ess -- sh -c 'cd /work/src/code_ulisse15/test_sgr && PATH=/work/r/bin:$PATH Rscript --vanilla real_data_small.r'`
 
-It failed before computation with `cannot open file '/work/DATASET_REGRESSION/clean/concrete_X.txt': No such file or directory`; the script also requires `concrete_y.txt`. The captured output is in `evidence/original-attempt.log`. The earlier compile attempt and setup notes are recorded on the rerun wall.
+It failed before computation with `cannot open file '/work/DATASET_REGRESSION/clean/concrete_X.txt': No such file or directory`; the script also requires `concrete_y.txt`. The captured output is in `evidence/original-attempt.txt`. The earlier compile attempt and setup notes are recorded on the rerun wall.
 
 ## Why blocked
 

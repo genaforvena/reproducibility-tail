@@ -30,7 +30,7 @@
     "tried": true,
     "outcome": "failed",
     "reason": "The authors' CPU script halted before computation because its required cleaned input files are absent and their preprocessing is not specified in the published paper, archive, or README.",
-    "log": "reports/filippone-engler2015-ulisse-concrete-ess/evidence/original-attempt.log"
+    "log": "reports/filippone-engler2015-ulisse-concrete-ess/evidence/original-attempt.txt"
   },
   "gates": {
     "G1": "pass",
@@ -42,7 +42,7 @@
   },
   "recipe": "reports/filippone-engler2015-ulisse-concrete-ess/recipe.sh",
   "evidence": [
-    "reports/filippone-engler2015-ulisse-concrete-ess/evidence/original-attempt.log"
+    "reports/filippone-engler2015-ulisse-concrete-ess/evidence/original-attempt.txt"
   ],
   "replayed": []
 }

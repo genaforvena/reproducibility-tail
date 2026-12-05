@@ -1,0 +1,66 @@
+{
+  "paper": {
+    "short": "seshadri2016-densitymatching-simple-optimum",
+    "title": "A density-matching approach for optimization under uncertainty",
+    "year": 2016,
+    "doi": "10.1016/j.cma.2016.03.006"
+  },
+  "field": "numerics (optimization under uncertainty)",
+  "field_class": "numerics",
+  "stack": "MATLAB/Octave (authors' registered repository also contains Python airfoil support)",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Section 5.1, Table 1, row for 10,000 quadrature points: optimal s for f(s,omega)=s*omega+3.5 against the uniform target density on [3,4].",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "simple_response_optimal_s_10000",
+        "paper": 0.3467,
+        "tol_abs": 0.00005,
+        "ours": 0.346734173021
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The registered authors' release was fetched and inspected in the sandbox; it contains the airfoil implementation but no Section 5.1 simple-response driver. The Eqs. (23)–(26) objective was reimplemented in closed form. Its unique positive minimizer is 0.346734173021, within the registered tolerance. The exact objective at that minimizer is 0.112166126406, which differs from the paper's secondary Table 1 minimum-distance value 0.016022; the registered claim is only s.",
+  "queue_commit": "d3f7335a08adb6bfbd2d1780400f6a2e6b561952",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The pinned release contains the airfoil/CFD code but no executable implementation or driver for the registered Section 5.1 simple-response example.",
+    "log": "reports/seshadri2016-densitymatching-simple-optimum/evidence/original-inspection.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The unique analytic minimizer matches the registered s value. The exact objective value does not match the secondary Table 1 distance; see result.md."
+  },
+  "recipe": "reports/seshadri2016-densitymatching-simple-optimum/recipe.sh",
+  "evidence": [
+    "reports/seshadri2016-densitymatching-simple-optimum/evidence/original-command.txt",
+    "reports/seshadri2016-densitymatching-simple-optimum/evidence/original-inspection.txt",
+    "reports/seshadri2016-densitymatching-simple-optimum/evidence/paper-method.txt",
+    "reports/seshadri2016-densitymatching-simple-optimum/evidence/pass1-final.log",
+    "reports/seshadri2016-densitymatching-simple-optimum/evidence/pass2-final.log",
+    "reports/seshadri2016-densitymatching-simple-optimum/impl/simple_response.py",
+    "reports/seshadri2016-densitymatching-simple-optimum/recipe.sh",
+    "reports/seshadri2016-densitymatching-simple-optimum/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-05T10:58:52Z",
+      "value": 0.346734173021,
+      "ok": true
+    },
+    {
+      "utc": "2026-12-05T10:58:56Z",
+      "value": 0.346734173021,
+      "ok": true
+    }
+  ]
+}

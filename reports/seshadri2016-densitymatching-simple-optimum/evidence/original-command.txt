@@ -1,0 +1,7 @@
+Original artifact fetch and inspection (all commands run inside tools/sandbox.sh):
+
+tools/sandbox.sh --fetch seshadri2016-densitymatching-simple-optimum -- bash -c 'set -euo pipefail; cd /work; git init artifact; cd artifact; git remote add origin https://github.com/psesh/density-matching.git; git fetch --depth 1 origin f7f3d2a433807658cdce6ff46d2fede706633c7e; git checkout --detach FETCH_HEAD; git rev-parse HEAD; git ls-files; cat README.md; sed -n "1,180p" scripts/DensityMatching_runfile.m'
+
+tools/sandbox.sh seshadri2016-densitymatching-simple-optimum -- bash -c 'set -euo pipefail; cd /work/artifact; printf "== scripts ==\n"; git ls-files scripts; printf "== claim markers ==\n"; if grep -RniE "simple response|0\.3467|10000|Table 1" scripts README.md; then :; else echo "no simple-response/table-1 claim markers in tracked script or README"; fi; printf "== script overview ==\n"; sed -n "1,120p" scripts/DensityMatching_runfile.m; printf "== run instructions ==\n"; grep -niE "run|SU2|airfoil" README.md'
+
+Outputs and the pinned commit are in original-inspection.txt. The command list and file inspection show the authors' release contains airfoil scripts but no Section 5.1 simple-response driver.

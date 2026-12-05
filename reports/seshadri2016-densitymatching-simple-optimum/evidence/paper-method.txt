@@ -1,0 +1,5 @@
+Source checked: arXiv v2 HTML, https://arxiv.org/html/1409.7089v2, Section 5.1 (accessed 2026-12-05).
+
+Paper details used: Eq. (23) is f(s,omega)=s*omega+3.5, with omega standard normal. Eq. (25) gives the normal response density with standard deviation s. Eq. (26) defines the squared L2 objective against the density that is 1 on [3,4] and 0 elsewhere. Table 1's 10,000-point row reports optimal s=0.3467 and minimum distance 0.016022.
+
+The article's Section 5.1 does not provide a runnable simple-response driver; the registered public code repository is described as the airfoil implementation.

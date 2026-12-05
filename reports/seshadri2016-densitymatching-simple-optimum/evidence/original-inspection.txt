@@ -1,0 +1,330 @@
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint: 
+hint: 	git config --global init.defaultBranch <name>
+hint: 
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /work/artifact/.git/
+From https://github.com/psesh/density-matching
+ * branch            f7f3d2a433807658cdce6ff46d2fede706633c7e -> FETCH_HEAD
+HEAD is now at f7f3d2a Update README.md
+
+== PIN ==
+f7f3d2a433807658cdce6ff46d2fede706633c7e
+
+== FILES ==
+README.md
+data/cases/mach1/adjoint_drag/adjoint.vtk
+data/cases/mach1/adjoint_drag/adjointdrag.cfg
+data/cases/mach1/adjoint_drag/of_grad.dat
+data/cases/mach1/adjoint_lift/adjoint.vtk
+data/cases/mach1/adjoint_lift/adjointlift.cfg
+data/cases/mach1/adjoint_lift/of_grad.dat
+data/cases/mach1/nonlinear/uq.cfg
+data/cases/mach10/adjoint_drag/adjoint.vtk
+data/cases/mach10/adjoint_drag/adjointdrag.cfg
+data/cases/mach10/adjoint_drag/of_grad.dat
+data/cases/mach10/adjoint_lift/adjoint.vtk
+data/cases/mach10/adjoint_lift/adjointlift.cfg
+data/cases/mach10/adjoint_lift/of_grad.dat
+data/cases/mach10/nonlinear/uq.cfg
+data/cases/mach11/adjoint_drag/adjoint.vtk
+data/cases/mach11/adjoint_drag/adjointdrag.cfg
+data/cases/mach11/adjoint_drag/of_grad.dat
+data/cases/mach11/adjoint_lift/adjoint.vtk
+data/cases/mach11/adjoint_lift/adjointlift.cfg
+data/cases/mach11/adjoint_lift/of_grad.dat
+data/cases/mach11/nonlinear/uq.cfg
+data/cases/mach12/adjoint_drag/adjoint.vtk
+data/cases/mach12/adjoint_drag/adjointdrag.cfg
+data/cases/mach12/adjoint_drag/of_grad.dat
+data/cases/mach12/adjoint_lift/adjoint.vtk
+data/cases/mach12/adjoint_lift/adjointlift.cfg
+data/cases/mach12/adjoint_lift/of_grad.dat
+data/cases/mach12/nonlinear/uq.cfg
+data/cases/mach13/adjoint_drag/adjoint.vtk
+data/cases/mach13/adjoint_drag/adjointdrag.cfg
+data/cases/mach13/adjoint_drag/of_grad.dat
+data/cases/mach13/adjoint_lift/adjoint.vtk
+data/cases/mach13/adjoint_lift/adjointlift.cfg
+data/cases/mach13/adjoint_lift/of_grad.dat
+data/cases/mach13/nonlinear/uq.cfg
+data/cases/mach14/adjoint_drag/adjoint.vtk
+data/cases/mach14/adjoint_drag/adjointdrag.cfg
+data/cases/mach14/adjoint_drag/of_grad.dat
+data/cases/mach14/adjoint_lift/adjoint.vtk
+data/cases/mach14/adjoint_lift/adjointlift.cfg
+data/cases/mach14/adjoint_lift/of_grad.dat
+data/cases/mach14/nonlinear/uq.cfg
+data/cases/mach15/adjoint_drag/adjoint.vtk
+data/cases/mach15/adjoint_drag/adjointdrag.cfg
+data/cases/mach15/adjoint_drag/of_grad.dat
+data/cases/mach15/adjoint_lift/adjoint.vtk
+data/cases/mach15/adjoint_lift/adjointlift.cfg
+data/cases/mach15/adjoint_lift/of_grad.dat
+data/cases/mach15/nonlinear/uq.cfg
+data/cases/mach16/adjoint_drag/adjoint.vtk
+data/cases/mach16/adjoint_drag/adjointdrag.cfg
+data/cases/mach16/adjoint_drag/of_grad.dat
+data/cases/mach16/adjoint_lift/adjoint.vtk
+data/cases/mach16/adjoint_lift/adjointlift.cfg
+data/cases/mach16/adjoint_lift/of_grad.dat
+data/cases/mach16/nonlinear/uq.cfg
+data/cases/mach17/adjoint_drag/adjoint.vtk
+data/cases/mach17/adjoint_drag/adjointdrag.cfg
+data/cases/mach17/adjoint_drag/of_grad.dat
+data/cases/mach17/adjoint_lift/adjoint.vtk
+data/cases/mach17/adjoint_lift/adjointlift.cfg
+data/cases/mach17/adjoint_lift/of_grad.dat
+data/cases/mach17/nonlinear/uq.cfg
+data/cases/mach18/adjoint_drag/adjoint.vtk
+data/cases/mach18/adjoint_drag/adjointdrag.cfg
+data/cases/mach18/adjoint_drag/of_grad.dat
+data/cases/mach18/adjoint_lift/adjoint.vtk
+data/cases/mach18/adjoint_lift/adjointlift.cfg
+data/cases/mach18/adjoint_lift/of_grad.dat
+data/cases/mach18/nonlinear/uq.cfg
+data/cases/mach19/adjoint_drag/adjoint.vtk
+data/cases/mach19/adjoint_drag/adjointdrag.cfg
+data/cases/mach19/adjoint_drag/of_grad.dat
+data/cases/mach19/adjoint_lift/adjoint.vtk
+data/cases/mach19/adjoint_lift/adjointlift.cfg
+data/cases/mach19/adjoint_lift/of_grad.dat
+data/cases/mach19/nonlinear/uq.cfg
+data/cases/mach2/adjoint_drag/adjoint.vtk
+data/cases/mach2/adjoint_drag/adjointdrag.cfg
+data/cases/mach2/adjoint_drag/of_grad.dat
+data/cases/mach2/adjoint_lift/adjoint.vtk
+data/cases/mach2/adjoint_lift/adjointlift.cfg
+data/cases/mach2/adjoint_lift/of_grad.dat
+data/cases/mach2/nonlinear/uq.cfg
+data/cases/mach20/adjoint_drag/adjoint.vtk
+data/cases/mach20/adjoint_drag/adjointdrag.cfg
+data/cases/mach20/adjoint_drag/of_grad.dat
+data/cases/mach20/adjoint_lift/adjoint.vtk
+data/cases/mach20/adjoint_lift/adjointlift.cfg
+data/cases/mach20/adjoint_lift/of_grad.dat
+data/cases/mach20/nonlinear/uq.cfg
+data/cases/mach21/adjoint_drag/adjoint.vtk
+data/cases/mach21/adjoint_drag/adjointdrag.cfg
+data/cases/mach21/adjoint_drag/of_grad.dat
+data/cases/mach21/adjoint_lift/adjoint.vtk
+data/cases/mach21/adjoint_lift/adjointlift.cfg
+data/cases/mach21/adjoint_lift/of_grad.dat
+data/cases/mach21/nonlinear/uq.cfg
+data/cases/mach3/adjoint_drag/adjoint.vtk
+data/cases/mach3/adjoint_drag/adjointdrag.cfg
+data/cases/mach3/adjoint_drag/of_grad.dat
+data/cases/mach3/adjoint_lift/adjoint.vtk
+data/cases/mach3/adjoint_lift/adjointlift.cfg
+data/cases/mach3/adjoint_lift/of_grad.dat
+data/cases/mach3/nonlinear/uq.cfg
+data/cases/mach4/adjoint_drag/adjoint.vtk
+data/cases/mach4/adjoint_drag/adjointdrag.cfg
+data/cases/mach4/adjoint_drag/of_grad.dat
+data/cases/mach4/adjoint_lift/adjoint.vtk
+data/cases/mach4/adjoint_lift/adjointlift.cfg
+data/cases/mach4/adjoint_lift/of_grad.dat
+data/cases/mach4/nonlinear/uq.cfg
+data/cases/mach5/adjoint_drag/adjoint.vtk
+data/cases/mach5/adjoint_drag/adjointdrag.cfg
+data/cases/mach5/adjoint_drag/of_grad.dat
+data/cases/mach5/adjoint_lift/adjoint.vtk
+data/cases/mach5/adjoint_lift/adjointlift.cfg
+data/cases/mach5/adjoint_lift/of_grad.dat
+data/cases/mach5/nonlinear/uq.cfg
+data/cases/mach6/adjoint_drag/adjoint.vtk
+data/cases/mach6/adjoint_drag/adjointdrag.cfg
+data/cases/mach6/adjoint_drag/of_grad.dat
+data/cases/mach6/adjoint_lift/adjoint.vtk
+data/cases/mach6/adjoint_lift/adjointlift.cfg
+data/cases/mach6/adjoint_lift/of_grad.dat
+data/cases/mach6/nonlinear/uq.cfg
+data/cases/mach7/adjoint_drag/adjoint.vtk
+data/cases/mach7/adjoint_drag/adjointdrag.cfg
+data/cases/mach7/adjoint_drag/of_grad.dat
+data/cases/mach7/adjoint_lift/adjoint.vtk
+data/cases/mach7/adjoint_lift/adjointlift.cfg
+data/cases/mach7/adjoint_lift/of_grad.dat
+data/cases/mach7/nonlinear/uq.cfg
+data/cases/mach8/adjoint_drag/adjoint.vtk
+data/cases/mach8/adjoint_drag/adjointdrag.cfg
+data/cases/mach8/adjoint_drag/of_grad.dat
+data/cases/mach8/adjoint_lift/adjoint.vtk
+data/cases/mach8/adjoint_lift/adjointlift.cfg
+data/cases/mach8/adjoint_lift/of_grad.dat
+data/cases/mach8/nonlinear/uq.cfg
+data/cases/mach9/adjoint_drag/adjoint.vtk
+data/cases/mach9/adjoint_drag/adjointdrag.cfg
+data/cases/mach9/adjoint_drag/of_grad.dat
+data/cases/mach9/adjoint_lift/adjoint.vtk
+data/cases/mach9/adjoint_lift/adjointlift.cfg
+data/cases/mach9/adjoint_lift/of_grad.dat
+data/cases/mach9/nonlinear/uq.cfg
+data/geometry/datum_NACA0012.cfg
+data/geometry/input_file.cfg
+data/geometry/mesh_NACA0012_inv.su2
+data/geometry/perturbed_mesh.su2
+scripts/DensityMatching_runfile.m
+scripts/MatrixComputations.m
+scripts/least_squares_deg5.m
+scripts/paths.py
+scripts/run_CFD.py
+scripts/trapezoidalrule.m
+
+== README ==
+# Density-Matching
+Codes for replicating airfoil results in: <br \>
+*"A density-matching approach for optimization under uncertainty"* <br \>
+Pranay Seshadri, Paul Constantine, Gianluca Iaccarino, Geoffrey Parks
+
+[![DOI](https://zenodo.org/badge/19437/psesh/density-matching.svg)](https://zenodo.org/badge/latestdoi/19437/psesh/density-matching)
+
+Description of airfoil problem<br \>
+**Uncertainty**: Inlet Mach number [0.66,0.69] with a beta(2,2)<br \>
+**Design Parameters**: 16 Hicks-Henne bump function amplitudes (8 suction side, 8 pressure side)<br \>
+**Objective**: Minimize distance to a target<br \>
+
+<br\>
+Note: You will need numpy, scipy and SU2. 
+
+== RUNFILE HEAD ==
+sed: can't read DensityMatching_runfile.m: No such file or directory
+== scripts ==
+scripts/DensityMatching_runfile.m
+scripts/MatrixComputations.m
+scripts/least_squares_deg5.m
+scripts/paths.py
+scripts/run_CFD.py
+scripts/trapezoidalrule.m
+== claim markers ==
+no simple-response/table-1 claim markers in tracked script or README
+== script overview ==
+function DensityMatching_runfile()
+
+clear; close all; clc;
+%xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+%
+% NACA0012 Density-Matching Case Study
+% 
+% Seshadri et al. (2015)
+%
+% MATLAB scripts for carrying out NACA0012 optimization under uncertainty
+% using a new density-matching technique. This is the main file to be executed.
+% This code calls a python script file that runs (in parallel) 21 CFD 2-D
+% Euler solves of an airfoil using Stanford University's SU2 suite of tools.
+% 
+% Optimization problem:
+% a) 16 design variables (Hicks-Henne bump function amplitudes on airfoil)
+% b) 1 uncertainty - inlet Mach number with a beta(2,2) on [0.66,0.69]
+% c) objective is the L/D ratio.
+% d) adjoints for L/D computed using quotient rule
+
+%xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+% History files
+delete 'SQP_HISTORY.txt'
+delete 'nohup.out'
+delete 'MATLABHIST.dat'
+diary('MATLABHIST.dat');
+diary on;
+
+% Optimizer setup
+Aeq = [];
+beq = [];
+Aoo = [];
+boo = [];
+mycon = [];
+
+% New testing!
+initial_solution = 0.0001.*ones(1,16);
+
+% INITIAL DESIGNS FOR STAGE 2 FOR PAPER RESULTS ---------------------------
+% 
+% ---- initial design for Target U[70,80] aggressive design stage 2.
+%initial_solution = [ -0.0007000 	  -0.0030000 	  -0.0029485 	  0.0090000 	 0.0090000 	  0.0060000 	  -0.0030000 	  -0.0007000 	 -0.0007000 	  -0.0030000 	  -0.0070000 	  -0.0048789 	  0.0090000 	  0.0060000 	  0.0030000 	  0.0007000];
+
+% ---- initial design for Gauss[50,10] aggressive design stage 2.
+%initial_solution = [ -0.0007000 	  -0.0030000 	  0.0090000 	  0.0090000 	 0.0090000 	  -0.0004185 	  -0.0030000 	  -0.0007000 	 -0.0007000 	  -0.0030000 	  -0.0070000 	  -0.0070000 	  -0.0070000 	  0.0060000 	  0.0030000 	  0.0007000];
+
+% ---- initial design for Beta(1.5,3.5) aggressive design stage 2.
+%initial_solution = [	 -0.0007000 	  -0.0029362 	  0.0090000 	  0.0090000 	 0.0090000 	  0.0031188 	  -0.0030000 	  -0.0003639 	 -0.0007000 	  -0.0030000 	  -0.0070000 	  -0.0070000 	  0.0051584 	  0.0031188 	  0.0015594 	  0.0007000];
+%
+%--------------------------------------------------------------------------
+
+% Design range for 16 parameters
+design_bounds = [
+-0.0007 0.0007 
+-0.003 0.003 
+-0.007 0.009 
+-0.007 0.009 
+-0.007 0.009 
+-0.006 0.006 
+-0.003 0.003 
+-0.0007 0.0007 
+-0.0007 0.0007 
+-0.003 0.003 
+-0.007 0.009 
+-0.007 0.009 
+-0.007 0.009 
+-0.006 0.006 
+-0.003 0.003 
+-0.0007 0.0007];
+
+% upper and lower design bounds
+lower_bound = design_bounds(:,1)';
+upper_bound = design_bounds(:,2)';
+
+
+%----------------------- BANDWIDTH PARAMETER ------------------------------
+chosen_BW = 50; % Note change to 1 for stage 2 optimization
+%--------------------------------------------------------------------------
+
+% Main function call
+myfun = @(S) computeNACA(S, chosen_BW);
+
+tic % initiate start time
+
+% Optimization options
+options = optimset('Algorithm','sqp', 'TolX', 1e-6, ...
+    'Display', 'iter-detailed', ...
+    'GradObj', 'on', 'MaxFunEvals', 100, 'MaxIter', 3);
+
+[x_optimum,fval,exitflag, output] = fmincon(myfun, ...
+    initial_solution, Aoo , boo,  Aeq, beq, lower_bound, upper_bound, mycon, ...
+    options)
+
+toc % end time
+
+diary off;
+
+end
+
+function [Distance, Gradients, mean_value] = computeNACA(design_vector, chosen_BW)
+
+    % Write out the file with the design_vector
+    delete 'DESIGN_PARAMETERS.txt'
+    delete 'nohup.out'
+    fileID = fopen('DESIGN_PARAMETERS.txt', 'w');
+    fprintf(fileID, '%4.7f\n', design_vector);
+    fclose(fileID);
+    
+    % Call the python code!
+    ! nohup run_CFD.py
+    
+    % To propgate uncertainty in Mach number
+    mach_sparse = linspace(0.66, 0.69, 21); % Mach values at which CFD is computed for surrogate
+    max_mach = max(mach_sparse); min_mach = min(mach_sparse);
+    samples = 1e5; random_values = betarnd(2,2, [1, samples]); % dense sampling of surrogate
+    mach_dense = random_values.*(max_mach - min_mach) + min_mach;
+
+    % Quadrature rule with lower bound, upper bound and number of points
+    lower_bound = -100;
+    upper_bound = 200;
+== run instructions ==
+2:Codes for replicating airfoil results in: <br \>
+8:Description of airfoil problem<br \>
+14:Note: You will need numpy, scipy and SU2. 

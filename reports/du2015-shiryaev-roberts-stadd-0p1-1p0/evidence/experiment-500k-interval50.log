@@ -1,0 +1,3 @@
+METHOD Monte Carlo; seed=20150418; samples=500000; prechange_interval=50; burnin=10000
+ESTIMATE 9.85661200 SE 0.00855506; rough_95pct=9.83984409..9.87337991; prechange_crossings=249028
+VALUE STADD at theta_tilde 0.1, theta 1.0, ARL 100 9.85661200

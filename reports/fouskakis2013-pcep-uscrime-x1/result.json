@@ -33,7 +33,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -57,6 +57,17 @@
       "utc": "2026-12-04T11:06:53Z",
       "value": 0.827561563665,
       "ok": true
+    },
+    {
+      "utc": "2026-12-05T08:45:21Z",
+      "kind": "clean",
+      "values": {
+        "PCEP posterior inclusion probability for X1": 0.827561563665
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fouskakis2013-pcep-uscrime-x1/evidence/replay-2026-12-05T084521Z.log",
+      "seconds": 12
     }
   ],
   "stack_class": "not-stated",

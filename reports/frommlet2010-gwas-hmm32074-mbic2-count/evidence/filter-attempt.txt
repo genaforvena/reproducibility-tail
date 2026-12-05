@@ -59,3 +59,46 @@ that file. Missing-call normalization remains untested. Do not tune any rule
 to force the paper's totals. Further investigation should establish whether
 the paper's SNP source, cross-population union/intersection, or missing-call
 convention differs from the current interpretation before model search.
+
+Fourth diagnostic pass (completed; 270-person frame)
+----------------------------------------------------
+Question: did the paper compute the initial MAF filter on the full four-population
+HapMap panel (including CEU/YRI children), while restricting only expression and
+regression analysis to 210 unrelated people? This is a hypothesis test, not a
+replacement for the registered analysis. The paper says its analysis pool excludes
+the 60 children, but does not state the sample frame for the initial HapMap marker
+count.
+
+Command: `rtk tools.sandbox.sh frommlet2010-gwas-hmm32074-mbic2-count -- python3
+-u /work/filter_markers.py --all-panel`
+
+The diagnostic option was added to `impl/filter_markers.py`. It selects the 270
+across-population-normalised GSE6536 sample IDs for CEU/YRI/CHB/JPT, and applies the
+same rsID join, allele-pair validation, MAF > 0.05 pooled over available calls, and
+exact dosage-vector identity rules used in the 210-person pass. Environment and
+data pins are the same as the second pass above: Python 3.12.3, sandbox read-only
+root, network disabled, 3 GiB memory, 200% CPU, one-hour cap, and gzip inputs pinned
+in `source-sha256.txt`.
+
+Output:
+
+  markers processed: 3976554
+  individuals used: 270
+  markers with MAF > 0.05: 2658862
+  unique genotype vectors after MAF filter: 2577047
+  markers with MAF > 0.05 in any one population: 3052448
+  unique vectors after any-population MAF filter: 2951793
+  markers with CEU MAF > 0.05: 2218432
+  markers with YRI MAF > 0.05: 2431000
+  markers with CHB MAF > 0.05: 2050435
+  markers with JPT MAF > 0.05: 2037360
+
+This changes the pooled MAF count from 2,614,119 (210-person frame) to 2,658,862,
+still 39,614 below the paper's 2,698,476. Exact genotype vectors increase from
+2,520,018 to 2,577,047, still 431,420 above the paper's 2,145,627. The frame
+hypothesis alone is insufficient. The paper's method text also says Stranger's
+25,000 candidate SNP list was unavailable and Frommlet therefore used all HapMap
+Phase II SNPs; it does not pin the release, MAF sample frame or missing-call rule.
+No filter was tuned to the reported counts. Do not start the one-gene model search
+until the marker set and counts can be reconciled or the report is explicitly
+blocked on an unstated data/filter specification.

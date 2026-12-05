@@ -6,16 +6,18 @@ populations, retain MAF > 0.05, then count identical genotype vectors once.
 The vector uses the 210 expression samples established by validate_sources.py.
 """
 import gzip
+import sys
 from pathlib import Path
 
 DATA = Path("/work/data")
 POPS = ("CEU", "YRI", "CHB", "JPT")
 EXPECTED_SAMPLES = {"CEU": 60, "YRI": 60, "CHB": 45, "JPT": 45}
+ALL_PANEL_SAMPLES = {"CEU": 90, "YRI": 90, "CHB": 45, "JPT": 45}
 SUFFIX = "_across_population_normalised"
 MISSING = 3
 
 
-def sample_ids():
+def sample_ids(include_trios=False):
     with gzip.open(DATA / "GSE6536_series_matrix.txt.gz", "rt", encoding="utf-8", errors="replace") as f:
         for line in f:
             row = line.rstrip("\r\n").split("\t")
@@ -25,11 +27,13 @@ def sample_ids():
                 groups = [x.strip('"') for x in row[1:]]
             elif row[0] == '"hmm32074-S"':
                 break
+    prefixes = ("HapMap CEU", "HapMap YRI", "HapMap CHB", "HapMap JPT") if include_trios else (
+        "HapMap CEU_parent", "HapMap YRI_parent", "HapMap CHB", "HapMap JPT")
     result = {title[:-len(SUFFIX)] for title, group in zip(titles, groups)
-              if title.endswith(SUFFIX) and group.startswith((
-                  "HapMap CEU_parent", "HapMap YRI_parent", "HapMap CHB", "HapMap JPT"))}
-    if len(result) != 210:
-        raise ValueError(f"expected 210 selected expression IDs, got {len(result)}")
+              if title.endswith(SUFFIX) and group.startswith(prefixes)}
+    expected = 270 if include_trios else 210
+    if len(result) != expected:
+        raise ValueError(f"expected {expected} selected expression IDs, got {len(result)}")
     return result
 
 
@@ -66,7 +70,11 @@ def read_population(path, selected, expected):
 
 
 def main():
-    selected = sample_ids()
+    include_trios = sys.argv[1:] == ["--all-panel"]
+    if sys.argv[1:] not in ([], ["--all-panel"]):
+        raise SystemExit("usage: filter_markers.py [--all-panel]")
+    selected = sample_ids(include_trios)
+    expected_samples = ALL_PANEL_SAMPLES if include_trios else EXPECTED_SAMPLES
     unique_vectors = set()
     maf_count = 0
     any_population_count = 0
@@ -77,7 +85,7 @@ def main():
         populations = {}
         for pop in POPS:
             path = DATA / f"genotypes_chr{chrom}_{pop}_r24_nr.b36_fwd.txt.gz"
-            populations[pop] = read_population(path, selected, EXPECTED_SAMPLES[pop])
+            populations[pop] = read_population(path, selected, expected_samples[pop])
         marker_ids = set().union(*(set(data) for data in populations.values()))
         for marker in marker_ids:
             total += 1
@@ -85,18 +93,18 @@ def main():
             if len(alleles) != 1:
                 raise ValueError(f"{marker}: allele pair differs between population files: {alleles}")
             vector = b"".join(populations[pop][marker][1] if marker in populations[pop]
-                              else bytes([MISSING]) * EXPECTED_SAMPLES[pop] for pop in POPS)
+                              else bytes([MISSING]) * expected_samples[pop] for pop in POPS)
             n0 = n1 = observed = 0
             passes_in_population = False
             offset = 0
             for pop in POPS:
                 n_pop0 = n_pop1 = n_pop = 0
-                for dosage in vector[offset:offset + EXPECTED_SAMPLES[pop]]:
+                for dosage in vector[offset:offset + expected_samples[pop]]:
                     if dosage != MISSING:
                         n_pop0 += 2 - dosage
                         n_pop1 += dosage
                         n_pop += 2
-                offset += EXPECTED_SAMPLES[pop]
+                offset += expected_samples[pop]
                 if n_pop and min(n_pop0, n_pop1) / n_pop > 0.05:
                     population_counts[pop] += 1
                     passes_in_population = True
@@ -115,6 +123,7 @@ def main():
             del data
         print(f"chromosome {chrom}: processed {len(marker_ids)} marker IDs")
     print(f"markers processed: {total}")
+    print(f"individuals used: {len(selected)}")
     print(f"markers with MAF > 0.05: {maf_count}")
     print(f"unique genotype vectors after MAF filter: {len(unique_vectors)}")
     print(f"markers with MAF > 0.05 in any one population: {any_population_count}")

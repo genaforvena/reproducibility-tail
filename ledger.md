@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-248 papers attempted.
+249 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 51 |
-| B | authors' code with build fixes | 106 |
+| B | authors' code with build fixes | 107 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 14 |
 | X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 163, other 5, physics 28, statistics 45
-By stack: C/C++ 32, Fortran 147, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 22, 1980 19, 1990 60, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 164, other 5, physics 28, statistics 45
+By stack: C/C++ 32, Fortran 148, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 22, 1980 19, 1990 61, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-05T22:31:36Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T22:31:36Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-248 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+249 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1330 candidates considered from 4 of 4 frames: 246 attempted (18%), 211 unreachable, 873 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 141 (did not run), not-possible 32 (no code exists to run), partial 18 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 141 (did not run), not-possible 32 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
 
 ## Results
 
@@ -658,6 +658,7 @@ Authors' original artifact, among all attempted papers: failed 141 (did not run)
 | [smith2010-fm-911](reports/smith2010-fm-911/result.md) | numerics · 2010 · Fortran | SampleFM (author's sample driver) sample 2 prints the real root of x**5-3x**4+x**3-4x**2+x-6 to 500 decimal places; its double rounding 3.1206562153267265 agrees with the registered value to 1e-15 absolute. (real root of x**5-3x**4+x**3-4x**2+x-6 (SampleFM.out sample 2, 500-digit value rounded to double; the first 16 significant digits are 3.120656215326726)) [shipped reference output] | 3.12066 ± 1e-15 | 3.12066 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [snyder1993-fresnel-723](reports/snyder1993-fresnel-723/result.md) | numerics · 1993 · Fortran | C(x), Fresnel cosine integral, double precision, at x = 1.0, as printed by the authors' double-precision driver DRDFRENL. Registered tolerance: abs 1e-6. (C(1.0)) [shipped reference output] | 0.779893 ± 1e-06 | 0.779893 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [surzhykov2005-dirac-radial-integral-aduq](reports/surzhykov2005-dirac-radial-integral-aduq/result.md) | physics · 2005 · other | Section 4.3, pp. 154–155: Dirac_IJ_radial(IL0, 0.01877198124, 1, 1, -1, 2.072432345, -1, free) = -0.23633058961153083452 × 10^-5 atomic units. (I^0_(L=1)(q;a,b), analytic DIRAC integral) | -2.36331e-06 ± 1e-14 | – | – | – | - | ✓ · · · | - | blocked | never clean |
+| [SVDPACK LAS1 BELLADI sample](reports/svdpack-lans1-belladi-ritz1/result.md) | numerics · 1992 · Fortran | The first computed Ritz value in the shipped SVDPACK LAS1 BELLADI sample output. (belladi_las1_ritz1) [shipped reference output] | -20.7868 ± 5e-14 | -20.7868 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [tennyson1986-rotlev-d2h](reports/tennyson1986-rotlev-d2h/result.md) | physics · 1986 · Fortran | Test run output, pp. 269–270, section ROTATIONAL PART OF ROT-VIB CALCULATION: D2H+ E-parity, lowest of six ROTLEV eigenvalues, in cm^-1. (D2H+ E-parity lowest ROTLEV eigenvalue (cm^-1)) | -71427.7 ± 1e-06 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [teodorescu2013-eu-co2-regression-969](reports/teodorescu2013-eu-co2-regression-969/result.md) | statistics · 2013 · not-stated | Section 2, Table 1: R-squared for the paper's fitted quadratic model of transformed annual atmospheric CO2 against selected EU fuel predictors and second-order terms. The paper reports 0.9979; the registered rounding tolerance is 0.00005. (Quadratic model R-squared) | 0.9979 ± 5e-05 | – | – | – | reimplemented | ✓ · · · | - | blocked | never clean |
 | [thomas1978-imug-aaaj](reports/thomas1978-imug-aaaj/result.md) | numerics · 1978 · other | CPC Program Summary for catalogue AAAJ: gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2) is 5. (gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2)) | 5 ± 0.5 | – | – | – | - | · · · · | - | blocked | never clean |

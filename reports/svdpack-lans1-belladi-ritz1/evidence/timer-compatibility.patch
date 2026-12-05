@@ -1,0 +1,11 @@
+--- /work/las1	2026-12-05 22:50:04.432877799 +0000
++++ /work/las1-patched.f	2026-12-05 22:55:42.175870997 +0000
+@@ -339,7 +339,7 @@
+ C
+       REAL*4 FUNCTION TIMER()
+       REAL*4 TMP(2), ETIME
+-      TIMER=ETIME(TMP(1))
++      TIMER=ETIME(TMP)
+       RETURN
+       END
+ C

@@ -1,0 +1,5 @@
+warning: function name 'HugoFinal' does not agree with function filename '/work/Hugo.m'
+warning: called from
+    Example1b at line 29 column 2
+
+VALUE block_count 65

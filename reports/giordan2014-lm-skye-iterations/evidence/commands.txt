@@ -1,0 +1,15 @@
+All commands were run for this paper ID through tools/sandbox.sh. The first two commands used --fetch; all inspection after dependency/data retrieval used the no-network sandbox.
+
+1. Fetch the registered data archive:
+
+tools/sandbox.sh --fetch giordan2014-lm-skye-iterations -- bash -lc 'curl -fL --retry 0 -o /work/robCompositions_2.7.0_current.tar.gz https://cran.r-project.org/src/contrib/robCompositions_2.7.0.tar.gz && sha256sum /work/robCompositions_2.7.0_current.tar.gz'
+
+2. Install the missing R toolchain in the fetch-enabled sandbox:
+
+tools/sandbox.sh --fetch giordan2014-lm-skye-iterations -- bash -lc 'mkdir -p /work/bin && curl -fLsS https://micro.mamba.pm/api/micromamba/linux-64/2.10.0 | tar -xj -C /work/bin --strip-components=1 bin/micromamba && test "$(/work/bin/micromamba --version)" = 2.10.0 && /work/bin/micromamba create -y -p /work/r-env -c conda-forge r-base=4.4.3'
+
+3. Inspect the package, load its data, print the dataset, and hash the produced data bytes (no network):
+
+tools/sandbox.sh giordan2014-lm-skye-iterations -- bash -lc 'mkdir -p /work/pkg && tar -xzf /work/robCompositions_2.7.0_current.tar.gz -C /work/pkg && /work/bin/micromamba run -p /work/r-env Rscript -e '\''load("/work/pkg/robCompositions/data/skyeLavas.rda"); cat("R_VERSION", R.version.string, "\\n"); cat("PACKAGE_VERSION", read.dcf("/work/pkg/robCompositions/DESCRIPTION", fields="Version"), "\\n"); cat("DIMENSIONS", nrow(skyeLavas), ncol(skyeLavas), "\\n"); cat("COLUMNS", paste(names(skyeLavas), collapse=", "), "\\n"); print(skyeLavas)'\''; sha256sum /work/pkg/robCompositions/data/skyeLavas.rda'
+
+No numerical solver or paper code was run. The data inspection commands are retained to support the blocked disposition, not as a reproduction pass.

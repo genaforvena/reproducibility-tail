@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "giordan2014-lm-skye-iterations",
+    "title": "On the maximization of likelihoods belonging to the exponential family using ideas related to the Levenberg-Marquardt approach",
+    "year": 2014,
+    "doi": null
+  },
+  "field": "statistics (compositional data analysis)",
+  "field_class": "statistics",
+  "stack": "R",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 3, skye lavas row: number of LM iterations to converge on the Aitchison distribution fit.",
+    "source": "paper-text",
+    "determinism": "deterministic: the registered skye lavas data are fixed; the paper describes no random input",
+    "values": [
+      {
+        "name": "skye_lavas_lm_iterations",
+        "paper": 14,
+        "tol_abs": 0.5,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The exact robCompositions 2.7.0 data archive was fetched and hash-verified; its skyeLavas dataset loaded in sandboxed R 4.4.3. No executable author solver archive was identified. The paper's referenced Gauss-Hermite integration order/accuracy and the mapping from ALR initialization to the six natural parameters are not specified in the paper. No iteration count was computed.",
+  "queue_commit": "2f7b4451e85c951079fae7a923e756a536bb1499",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The paper and queue identify no executable author-code archive. The registered robCompositions 2.7.0 package is a data source; its source inventory contains no Aitchison maximum-likelihood solver or paper application driver.",
+    "log": "reports/giordan2014-lm-skye-iterations/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/giordan2014-lm-skye-iterations/claimed",
+    "reports/giordan2014-lm-skye-iterations/result.md",
+    "reports/giordan2014-lm-skye-iterations/note-to-scout.md",
+    "reports/giordan2014-lm-skye-iterations/evidence/original-attempt.log",
+    "reports/giordan2014-lm-skye-iterations/evidence/artifact-and-data-check.log",
+    "reports/giordan2014-lm-skye-iterations/evidence/paper-method-notes.md",
+    "reports/giordan2014-lm-skye-iterations/evidence/environment-pins.txt",
+    "reports/giordan2014-lm-skye-iterations/evidence/environment-lock.txt",
+    "reports/giordan2014-lm-skye-iterations/evidence/commands.txt"
+  ],
+  "replayed": [],
+  "blocked_on": {
+    "gate": "method-specification",
+    "missing": "A paper-derived quadrature order/accuracy for the Aitchison normalizer and an explicit map from the stated ALR mean/variance initialization to the six natural parameters, or a published author solver that fixes them.",
+    "resolver": "scout",
+    "action": "Check whether the registered source review found a solver or exact specification and provide the source evidence.",
+    "trigger": "Scout reply with source-backed details; otherwise keep this claim blocked without guessing."
+  }
+}

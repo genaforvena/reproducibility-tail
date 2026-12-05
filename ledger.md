@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-239 papers attempted.
+240 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 12 |
 | X | not reproduced, cause diagnosed | 9 |
-| - | blocked or not yet run | 59 |
+| - | blocked or not yet run | 60 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 158, other 5, physics 28, statistics 41
-By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 19, Python 2, R 25, not-stated 13, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 77, 2020 1
+By field: astronomy 1, biology 5, ecology 1, numerics 158, other 5, physics 28, statistics 42
+By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 19, Python 2, R 26, not-stated 13, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 78, 2020 1
 
 Data as of 2026-12-05T12:20:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T12:20:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-239 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+240 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1268 candidates considered from 4 of 4 frames: 237 attempted (19%), 210 unreachable, 821 rejected.**
 
@@ -285,7 +285,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 137 (did not run), not-possible 29 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 56 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 137 (did not run), not-possible 30 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 56 (ran as documented).
 
 ## Results
 
@@ -438,6 +438,7 @@ Authors' original artifact, among all attempted papers: failed 137 (did not run)
 | [gil2014-marcumq-939](reports/gil2014-marcumq-939/result.md) | numerics · 2014 · Fortran | Reference DATA array q, element 5, in Fortran90/Drivers/testmarq.f90 (inside 939.zip): Q_8(13, 15) = 0.8516869957363, the Marcum-Q value at mu = 8, x = 13, y = 15. Registered by scout from the artifact's own reference data. Tolerance 1e-10 absolute, fixed before any run. (Q_mu8_x13_y15) [shipped reference output] | 0.851687 ± 1e-10 | 0.851687 | 1.33227e-15 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [gil2017-incgamneg-969](reports/gil2017-incgamneg-969/result.md) | numerics · 2017 · Fortran | Shipped driver value gamma*(a,z) at a=-0.03, z=-0.03 (testgamstar.f90 DATA igams(11) = 0.98117651308252274; OutGammStar row '-.3000D-01 -.3000D-01 0.9811765130825D+00'), tol_abs 1e-9, fixed in the queue entry. Artifact-reference claim: the shipped expected value, not a value printed in the paper (the paper states relative accuracy about 1e-13 in this region). (gamma*(-0.03,-0.03)) | 0.981177 ± 1e-09 | 0.981177 | -2.27596e-14 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [gillespie2014-powerlaw-moby-xmin](reports/gillespie2014-powerlaw-moby-xmin/result.md) | statistics · 2014 · R | Section 3.1, ‘Fitting a discrete power law’: the Moby Dick example calls estimate_xmin(pl_m), reports xmin=7 and KS=0.008253, and states that the minimum is achieved at xmin=7. (Moby Dick discrete power-law minimum KS distance) | 0.008253 ± 5e-07 | 0.00825263 | -3.66046e-07 | 73% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |
+| [giordan2014-lm-skye-iterations](reports/giordan2014-lm-skye-iterations/result.md) | statistics · 2014 · R | Table 3, skye lavas row: number of LM iterations to converge on the Aitchison distribution fit. (skye_lavas_lm_iterations) | 14 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [goano1995-fermi-745](reports/goano1995-fermi-745/result.md) | numerics · 1995 · Fortran | The authors' FERTST driver computes FERMID(ORD=0.5, X=5.0) for the row registered in FERTST.IN (FERMID block, row 17); the value must equal the shipped reference 8.8442088952430 to relative tolerance 1e-10 (fixed in the queue entry; recorded here as the absolute tolerance 8.8442088952430e-10 at that value). (FERMID(0.5, 5.0)) [shipped reference output] | 8.84421 ± 8.84421e-10 | 8.84421 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [goldstein1973-chisqd-451](reports/goldstein1973-chisqd-451/result.md) | numerics · 1973 · Fortran | CHISQD(P, N) at P = 0.5, N = 10 (Chi-square quantile, single precision), as printed by the authors' driver. Registered tolerance: abs 1e-5. (CHISQD(0.5, 10)) [shipped reference output] | 9.34179 ± 1e-05 | 9.34179 | -1e-06 | 10% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [greenberg1997-sleuth-775](reports/greenberg1997-sleuth-775/result.md) | numerics · 1997 · Fortran | ELAM value from the queue entry, tol 1e-3 absolute; provisional local reimplementation gives 4871.3813065256945 in both passes (not yet a verdict) (ELAM) | 4871.38 ± 0.001 | – | – | – | - | · · · · | - | blocked | never clean |

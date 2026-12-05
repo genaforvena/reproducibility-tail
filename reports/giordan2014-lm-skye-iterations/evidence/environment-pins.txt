@@ -1,0 +1,9 @@
+Paper: https://arxiv.org/pdf/1410.0793v1
+Dataset source URL: https://cran.r-project.org/src/contrib/robCompositions_2.7.0.tar.gz
+Dataset package SHA-256: 5c37e805a5de86e81171894d86417ee0ea6d410711b17d347b46dddd0a541615
+Extracted data file: robCompositions/data/skyeLavas.rda
+Extracted data SHA-256: 068589fd9e471a8ea9c905bc32ed6a071fe1194f83a5a23af3fa4ee1dd2c87fd
+Sandbox tool: tools/sandbox.sh; root read-only, /work is the run scratch directory.
+Environment installer: micromamba 2.10.0
+R: 4.4.3 (conda-forge)
+No paper implementation was executed. No solver result is available.

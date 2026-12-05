@@ -1,0 +1,14 @@
+Collecting numpy==2.2.6
+  Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.0/62.0 kB 1.7 MB/s eta 0:00:00
+Collecting scipy==1.15.3
+  Downloading scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.0/62.0 kB 1.8 MB/s eta 0:00:00
+Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 4.0 MB/s eta 0:00:00
+Downloading scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.3/37.3 MB 1.9 MB/s eta 0:00:00
+Installing collected packages: numpy, scipy
+Successfully installed numpy-2.2.6 scipy-1.15.3
+VALUE case1_quad_weight_at_x_0_130 0.489066030639
+SUPPORTS {"x": [0.1304455473191301, 2.49849505928546, 2.498669818494874, 5.0], "weights": [0.48906603063909204, 0.3778292346441882, 6.957313503784703e-05, 0.13303516158168197], "criterion": 0.015344174111145893, "steps": 5, "trace": [{"step": 0, "supports": [0.1, 5.0], "weights": [0.49999991682311706, 0.5000000831768829], "criterion": 3.341771450026648e-14, "largest_psi": 0.11045133320037404, "at": 2.3832071079453727, "weight_status": "Optimization terminated successfully"}, {"step": 1, "supports": [0.1, 5.0, 2.3832071079453727], "weights": [0.516344134889881, 0.12014967285608637, 0.36350619225403275], "criterion": 0.0151814670168949, "largest_psi": 0.01540053790027196, "at": 0.1304455473191301, "weight_status": "Optimization terminated successfully"}, {"step": 2, "supports": [5.0, 2.3832071079453727, 0.1304455473191301], "weights": [0.12363503993993284, 0.37667448137124115, 0.49969047868882566], "criterion": 0.01529075756767976, "largest_psi": 0.015432064551319291, "at": 2.49849505928546, "weight_status": "Optimization terminated successfully"}, {"step": 3, "supports": [5.0, 0.1304455473191301, 2.49849505928546], "weights": [0.1330353936108311, 0.4890662751789564, 0.3778983312102122], "criterion": 0.015344174111087471, "largest_psi": 0.01534421469080538, "at": 2.498669818494874, "weight_status": "Optimization terminated successfully"}, {"step": 4, "supports": [5.0, 0.1304455473191301, 2.49849505928546, 2.498669818494874], "weights": [0.13303516158168197, 0.48906603063909204, 0.3778292346441882, 6.957313503784703e-05], "criterion": 0.01534417411114496, "largest_psi": 0.015344209997649516, "at": 5.0, "weight_status": "Optimization terminated successfully"}]}

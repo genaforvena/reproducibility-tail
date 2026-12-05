@@ -34,7 +34,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The three substantive reimplemented masses round to the Table 1 values 0.489, 0.378 and 0.133; two clean recipe executions agree exactly. Eq. (3.4)'s inconsistency with Eq. (2.1) is documented in evidence/paper-notes.md."
   },
@@ -47,5 +47,17 @@
     "reports/dette2015-bayesdisc-case1quad-mass/evidence/pass-1.log",
     "reports/dette2015-bayesdisc-case1quad-mass/evidence/pass-2.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-05T16:07:17Z",
+      "kind": "clean",
+      "values": {
+        "case1_quad_weight_at_x_0_130": 0.489066030639
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/dette2015-bayesdisc-case1quad-mass/evidence/replay-2026-12-05T160717Z.log",
+      "seconds": 83
+    }
+  ]
 }

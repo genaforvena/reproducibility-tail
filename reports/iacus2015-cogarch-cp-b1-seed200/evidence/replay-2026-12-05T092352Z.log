@@ -1,0 +1,82 @@
+/work/yuima_1.0.71.tar.gz: OK
+Loading required package: zoo
+
+Attaching package: ‘zoo’
+
+The following objects are masked from ‘package:base’:
+
+    as.Date, as.Date.numeric
+
+Loading required package: stats4
+Loading required package: expm
+Loading required package: Matrix
+
+Attaching package: ‘expm’
+
+The following object is masked from ‘package:Matrix’:
+
+    expm
+
+Loading required package: cubature
+Loading required package: mvtnorm
+############################################
+This is YUIMA Project package.
+Check for the latest development version at:
+http://R-Forge.R-Project.org/projects/yuima
+############################################
+
+Attaching package: ‘yuima’
+
+The following object is masked from ‘package:stats’:
+
+    simulate
+
+Warning message:
+In yuima.warn("Solution variable (lhs) not specified. Trying to use state variables.") :
+  
+YUIMA: Solution variable (lhs) not specified. Trying to use state variables.
+
+Warning message:
+In yuima.warn("'delta' (re)defined.") : 
+YUIMA: 'delta' (re)defined.
+
+Warning messages:
+1: In yuima.warn("Solution variable (lhs) not specified. Trying to use state variables.") :
+  
+YUIMA: Solution variable (lhs) not specified. Trying to use state variables.
+
+2: In yuima.warn("'delta' (re)defined.") : 
+YUIMA: 'delta' (re)defined.
+
+There were 46 warnings (use warnings() to see them)
+Two Stages GMM estimation 
+
+Call:
+gmm(yuima = sim.cp, start = param.cp, Est.Incr = "IncrPar", objFun = "L2")
+
+Coefficients:
+           Estimate Std. Error
+b1     6.784719e-02 0.06285386
+a1     3.404473e-02 0.02697895
+a0     1.032444e+00         NA
+lambda 1.074176e+00         NA
+eta    3.937114e-09         NA
+sig2   7.836360e-01         NA
+
+ Log.objFun L2: -3.523248 
+
+
+Number of increments: 24000
+
+Average of increments: -0.002113
+
+Standard Dev. of increments: 0.256569
+
+
+-2 log L of increments: 2851.022725
+
+Summary statistics for increments:
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+-2.839877  0.000000  0.000000 -0.002113  0.000000  3.685463 
+
+VALUE b1 6.78471897079e-02 

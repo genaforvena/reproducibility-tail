@@ -1,0 +1,22 @@
+* installing to library ‘/work/r-env/lib/R/library’
+* installing *source* package ‘yuima’ ...
+** package ‘yuima’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+x86_64-conda-linux-gnu-cc -I"/work/r-env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib   -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1746101582396/work=/usr/local/src/conda/r-base-4.2.3 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix  -c carmafilter.c -o carmafilter.o
+x86_64-conda-linux-gnu-cc -I"/work/r-env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r-env/include -I/work/r-env/include -Wl,-rpath-link,/work/r-env/lib   -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/r-env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1746101582396/work=/usr/local/src/conda/r-base-4.2.3 -fdebug-prefix-map=/work/r-env=/usr/local/src/conda-prefix  -c cce_functions.c -o cce_functions.o
+x86_64-conda-linux-gnu-cc -shared -L/work/r-env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r-env/lib -Wl,-rpath-link,/work/r-env/lib -L/work/r-env/lib -o yuima.so carmafilter.o cce_functions.o -L/work/r-env/lib/R/lib -lR
+installing to /work/r-env/lib/R/library/00LOCK-yuima/00new/yuima/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+Creating a new generic function for ‘simulate’ in package ‘yuima’
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (yuima)

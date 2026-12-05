@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "Methods and Programs for Mathematical Functions",
+    "authors": ["Stephen L. Moshier"],
+    "year": 1989,
+    "doi": null,
+    "url": "https://netlib.org/cephes/cephes.doc",
+    "venue": "Prentice-Hall"
+  },
+  "code": {
+    "url": "https://netlib.org/cephes/cmath.tgz",
+    "commit": "Cephes Math Library Release 2.8 (June 2000)",
+    "archive": "SHA-256: edd158659ecf529ccc5d5eb22c1ef2792ad9204cd1e6823bf082b3c05b3be421",
+    "note": "C distribution includes asin.c, sin.c, mtst.c and drand.c. No code was run by scout."
+  },
+  "field": "numerics (elementary functions)",
+  "stack": "C",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "cmath.tgz/mtst.c comment, typical IEEE double precision results with NTRIALS=10000: the maximum relative error for x = sin(asin(x)) is 2.13E-16.",
+    "reference": {
+      "file": "cmath.tgz/mtst.c, embedded typical-results output",
+      "sha256": "424e9db1b979b7772a972178f7ec1e2049ce82d04c3f41641c2cb6afeba3a975",
+      "archive": "https://netlib.org/cephes/cmath.tgz, SHA-256 edd158659ecf529ccc5d5eb22c1ef2792ad9204cd1e6823bf082b3c05b3be421"
+    },
+    "metric": "Maximum relative discrepancy over 10000 pseudorandom arguments after applying the archived asin and sin routines in sequence.",
+    "paper_value": "Shipped reference output 2.13E-16",
+    "values": [{"name": "max relative error sin(asin(x))", "paper": 2.13e-16, "tol_abs": 5e-19}],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-19,
+      "basis": "Fixed before any run. The shipped reference prints 2.13E-16 to three significant digits, so half a unit in the last displayed place is 5e-19."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes to build and run the C consistency driver on IEEE double precision.",
+    "data_size": "No external data; the source archive is 252 kB and includes the test driver and pseudorandom generator.",
+    "data_licence": "Netlib distribution; its readme says the code may be used freely but is copyrighted by the author."
+  },
+  "why": "The published book documents the Cephes mathematical methods, and the linked source archive includes a fixed-seed consistency driver with its typical computed error reference.",
+  "registered": "2026-12-05T21:40:00Z"
+}

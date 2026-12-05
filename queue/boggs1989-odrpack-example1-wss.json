@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "Algorithm 676: ODRPACK: Software for Weighted Orthogonal Distance Regression",
+    "authors": ["Paul T. Boggs", "Richard H. Byrd", "John R. Donaldson", "Robert B. Schnabel"],
+    "year": 1989,
+    "doi": null,
+    "url": "https://netlib.org/odrpack/guide.ps",
+    "venue": "ACM Transactions on Mathematical Software, 15(4), 348-364"
+  },
+  "code": {
+    "url": "https://netlib.org/odrpack/",
+    "commit": "ODRPACK 2.01 distribution; fetched 2026-12-05",
+    "archive": "No packed archive. SHA-256: d_test.f fa11e2eafb1d1c1cab8b5be44834579220bde46c58cf23d6f256fa31b9f8a0b5; d_odr.f e7be85d8b87768a3f5c9e9ea405a6534f1350c7511394950665b00959bee718b; d_lpkbls.f b3ef6c2c683cdaf4fc903a03091478a29389ae7fa217c222951c83e1fd9913bd; d_mprec0.f e5b38d35fab62b66cd0a3068111fc2a77f76ecae5090a2b14ee80a9c10984b24."
+  },
+  "field": "numerics (orthogonal distance regression)",
+  "stack": "Fortran 77",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Netlib ODRPACK 2.01 test.txt, Example 1, final summary for the explicit ODR fit to Draper and Smith (1981), Exercise I, pp. 521-522: final weighted sums of squares = 7.53263957D-04.",
+    "reference": {
+      "file": "Netlib ODRPACK 2.01 test.txt, Example 1 output",
+      "sha256": "28daba09b698293e3cff2cbf82f7286acd183696cc6dffcf203335761115a5e3",
+      "archive": "https://netlib.org/odrpack/test.txt, fetched 2026-12-05"
+    },
+    "metric": "Final weighted sum of squared orthogonal residuals for Example 1 in the shipped ODRPACK test driver.",
+    "paper_value": "Shipped reference output 7.53263957D-04",
+    "values": [{"name": "Example 1 final weighted sum of squares", "paper": 7.53263957e-4, "tol_abs": 5e-13}],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-13,
+      "basis": "Fixed before any run. The reference prints 7.53263957D-04 to nine significant digits; half a unit in the last displayed place is 5e-13."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes to compile the double-precision package and run the 12 small test problems.",
+    "data_size": "No external data; the first example's eight-point data are embedded in d_test.f and the supplied test output is small.",
+    "data_licence": "Public Netlib distribution; the inspected package documentation does not state a separate source licence."
+  },
+  "why": "The published ODRPACK paper is backed by a reachable double-precision Fortran distribution with a test driver and its shipped numerical results.",
+  "registered": "2026-12-05T21:53:00Z"
+}

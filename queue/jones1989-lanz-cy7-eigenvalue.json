@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "title": "The Use of Lanczos's Method to Solve the Large Generalized Symmetric Definite Eigenvalue Problem",
+    "authors": ["Mark T. Jones", "Merrell L. Patrick"],
+    "year": 1989,
+    "doi": null,
+    "url": "https://netlib.org/lanz/",
+    "venue": "ICASE Technical Report 89-67, NASA Langley Research Center"
+  },
+  "code": {
+    "url": "https://netlib.org/lanz/",
+    "commit": "Netlib LANZ archives lanz_file1.tgz and lanz_file2.tgz, fetched 2026-12-05",
+    "archive": "lanz_file1.tgz sha256 6f022d2a181a025f98596104531f087384612b6d8d70b3c2c523989589cacf56; lanz_file2.tgz sha256 d5e7381c424c772b0ad88aa186d6bf112bb183dcc7825d881f27c92272158bac",
+    "note": "Fortran LANZ source is split across the two public archives. file1 includes the CY7 matrices, input.test1 and reference matrices/out1; file2 contains the remaining solver source. Follow the included matrices/autotest instructions for test 1. Do not use any timing line as a claim."
+  },
+  "field": "numerics (sparse generalized symmetric eigenvalue problem)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Shipped reference output lanz_src/matrices/out1, test 1, first row under NUM EIGENVALUE: 1.689536194323313D+05. The input is input.test1 with matrices cy7.k and cy7.m.diag.",
+    "reference": {
+      "file": "lanz_src/matrices/out1, test 1 eigenvalue row",
+      "sha256": "38e79f514cf208f2083809016ae577b43386dafb75c1de0d6954ff8007449336",
+      "archive": "Netlib lanz_file1.tgz sha256 6f022d2a181a025f98596104531f087384612b6d8d70b3c2c523989589cacf56"
+    },
+    "metric": "The eigenvalue nearest shift 0 for Kx = lambda Mx on the included CY7 stiffness and diagonal mass matrices, computed by LANZ test 1.",
+    "paper_value": "Shipped reference eigenvalue 1.689536194323313D+05 in matrices/out1; the test asks for one eigenvalue near shift 0.",
+    "values": [
+      {
+        "name": "test 1 eigenvalue nearest shift 0",
+        "paper": 168953.6194323313,
+        "tol_abs": 20.0
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 20.0,
+      "basis": "Fixed before any run. input.test1 requests relative accuracy 1e-4, which is about 16.9 absolute at this eigenvalue; 20 absolute accommodates that stated solver accuracy while still distinguishing a wrong eigenpair or a materially inaccurate result."
+    },
+    "note": "The included autotest documents small machine-dependent numerical differences. This claim uses the eigenvalue, not timing or resource output."
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes to compile the included Fortran sources and run the small CY7 test 1 case.",
+    "data_size": "Small; the CY7 input matrices and test parameters are included in lanz_file1.tgz.",
+    "data_licence": "Included in the public Netlib LANZ distribution; no separate data licence is stated in the retrieved archive."
+  },
+  "why": "LANZ test 1 computes a nontrivial eigenvalue of an included sparse generalized eigenproblem using the paper's Lanczos method, and the archive preserves its expected result.",
+  "registered": "2026-12-05T17:30:00Z"
+}

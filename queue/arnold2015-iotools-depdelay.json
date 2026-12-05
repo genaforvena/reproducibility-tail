@@ -21,8 +21,8 @@
   "claim": {
     "source": "paper-text",
     "determinism": "deterministic: the fixed airline dataset and specified linear-model construction yield a fixed OLS coefficient; no random input is described",
-    "location": "Section 2, “Fitting the model with mstrsplit and chunk.apply”, printed coefficient vector for the full Airline on-time performance dataset.",
-    "metric": "OLS slope coefficient for DepDelay in the regression ArrDelay ~ DayOfWeek + DepTime + Month + DepDelay, computed from the full 1987–2008 airline dataset using the paper’s chunked normal-equation method.",
+    "location": "Section 2, “Fitting the model with mstrsplit and chunk.apply”, printed coefficient vector for the Airline on-time performance dataset files 1988–2008.",
+    "metric": "OLS slope coefficient for DepDelay in the regression ArrDelay ~ DayOfWeek + DepTime + Month + DepDelay, computed from the 1988–2008 Airline on-time performance dataset using the paper’s chunked normal-equation method.",
     "paper_value": 0.9329374752,
     "values": [
       {

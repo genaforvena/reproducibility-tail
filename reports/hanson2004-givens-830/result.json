@@ -79,6 +79,17 @@
       "why": "agrees with the record",
       "log": "reports/hanson2004-givens-830/evidence/replay-2026-11-27T190207Z.log",
       "seconds": 66
+    },
+    {
+      "utc": "2026-12-05T16:44:21Z",
+      "kind": "clean",
+      "values": {
+        "rotm-x1-scaled": 14.51945
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/hanson2004-givens-830/evidence/replay-2026-12-05T164421Z.log",
+      "seconds": 89
     }
   ],
   "patch": {

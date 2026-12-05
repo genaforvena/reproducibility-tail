@@ -1,0 +1,64 @@
+== fetch: 830.gz (sha256 checked, gunzip); gfortran 16 into /work/env16 when missing
+/work/830.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack: run the shar from its /bin/sh line in a fresh tree
+/work/tree/Fortran90/BenchMark/DBenchmark.f90
+/work/tree/Fortran90/BenchMark/Dbenchmark.res
+/work/tree/Fortran90/BenchMark/Givens_Rotations.f90
+/work/tree/Fortran90/BenchMark/Makefile
+/work/tree/Fortran90/BenchMark/SBenchmark.f90
+/work/tree/Fortran90/BenchMark/Sbenchmark.res
+/work/tree/Fortran90/BenchMark/data_dp
+/work/tree/Fortran90/BenchMark/data_sp
+/work/tree/Fortran90/Drivers/DXrot.f90
+/work/tree/Fortran90/Drivers/Makefile
+/work/tree/Fortran90/Drivers/SXrot.f90
+/work/tree/Fortran90/Drivers/d_rot_battery.f90
+/work/tree/Fortran90/Drivers/d_rotm_battery.f90
+/work/tree/Fortran90/Drivers/data1
+/work/tree/Fortran90/Drivers/data3
+/work/tree/Fortran90/Drivers/ddate_res
+/work/tree/Fortran90/Drivers/gsrot_battery.f90
+/work/tree/Fortran90/Drivers/gsrotm_battery.f90
+/work/tree/Fortran90/Drivers/res1
+/work/tree/Fortran90/Drivers/res10
+/work/tree/Fortran90/Drivers/res11
+/work/tree/Fortran90/Drivers/res12
+/work/tree/Fortran90/Drivers/res2
+/work/tree/Fortran90/Drivers/res3
+/work/tree/Fortran90/Drivers/res4
+/work/tree/Fortran90/Drivers/res5
+/work/tree/Fortran90/Drivers/res6
+/work/tree/Fortran90/Drivers/res7
+/work/tree/Fortran90/Drivers/res8
+/work/tree/Fortran90/Drivers/res9
+/work/tree/Fortran90/Drivers/rot_battery.f90
+/work/tree/Fortran90/Drivers/rotm_battery.f90
+/work/tree/Fortran90/Drivers/s_rot_battery.f90
+/work/tree/Fortran90/Drivers/s_rotm_battery.f90
+/work/tree/Fortran90/Drivers/sdate_res
+/work/tree/Fortran90/Src/Givens_Rotations.f90
+/work/tree/Fortran90/Src/Import_Kinds.f90
+== manifest pre (right after unpack, before any patch)
+== G1 original attempt: the Makefile as shipped (F90 = /opt/NAGWare/bin/f95), in a copy of Drivers (tree untouched)
+make: /opt/NAGWare/bin/f95: No such file or directory
+make: *** [Makefile:115: Import_Kinds.o] Error 127
+make exit=2
+== patch step: no source edit; build layout as symlinks outside the tree, output (res1, .o) written in /work/build only
+ 11016802      4 drwx------   3 mesh-home mesh-home     4096 Dec  5 16:45 .
+ 11016803      4 drwx------   3 mesh-home mesh-home     4096 Dec  5 16:45 ./Fortran90
+ 11016804      4 drwx------   2 mesh-home mesh-home     4096 Dec  5 16:45 ./Fortran90/Drivers
+ 11016808      0 lrwxrwxrwx   1 mesh-home mesh-home       34 Dec  5 16:45 ./Fortran90/Drivers/data3 -> /work/tree/Fortran90/Drivers/data3
+ 11016807      0 lrwxrwxrwx   1 mesh-home mesh-home       45 Dec  5 16:45 ./Fortran90/Drivers/rotm_battery.f90 -> /work/tree/Fortran90/Drivers/rotm_battery.f90
+ 11016806      0 lrwxrwxrwx   1 mesh-home mesh-home       37 Dec  5 16:45 ./Fortran90/Drivers/Makefile -> /work/tree/Fortran90/Drivers/Makefile
+ 11016805      0 lrwxrwxrwx   1 mesh-home mesh-home       24 Dec  5 16:45 ./Fortran90/Src -> /work/tree/Fortran90/Src
+== manifest mid (immediately before the build)
+== build and run: make res1 with the authors' Makefile, compiler and flags overridden on the command line
+gfortran -O2 Import_Kinds.o Givens_Rotations.o rotm_battery.f90
+./a.out < data3 > res1
+make exit=0
+== manifest post (after the build)
+== the produced res1 (first test, first output x-vector) and the shipped res1 from the archive
+0b55a3749e08121c9db582bbf2f72fc796fe2da9a43a8184ed609f9caa3eb00f  /home/mesh-home/reproducibility-tail/reports/hanson2004-givens-830/evidence/shipped-res1.txt
+VALUE rotm-x1-scaled 14.51945
+hanson2004-givens-830: patch kind build-only: compared 17; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0

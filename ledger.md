@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-228 papers attempted.
+229 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 103 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 8 |
-| X | not reproduced, cause diagnosed | 8 |
+| X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 56 |
 
-By field: astronomy 1, biology 4, ecology 1, numerics 156, other 5, physics 28, statistics 33
-By stack: C/C++ 30, Fortran 144, Java 1, MATLAB/Octave 17, Python 2, R 19, not-stated 11, other 4
-By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 66, 2020 1
+By field: astronomy 1, biology 4, ecology 1, numerics 157, other 5, physics 28, statistics 33
+By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 17, Python 2, R 19, not-stated 11, other 4
+By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 67, 2020 1
 
 Data as of 2026-12-05T03:33:32Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T03:33:32Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-228 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+229 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1224 candidates considered from 4 of 4 frames: 225 attempted (18%), 210 unreachable, 789 rejected.**
 
@@ -285,7 +285,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 
-Authors' original artifact, among all attempted papers: failed 135 (did not run), not-possible 23 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 135 (did not run), not-possible 24 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 53 (ran as documented).
 
 ## Results
 
@@ -649,6 +649,7 @@ Authors' original artifact, among all attempted papers: failed 135 (did not run)
 | [van-deun2006-besselint-858](reports/van-deun2006-besselint-858/result.md) | numerics · 2006 · MATLAB/Octave | besselint(sqrt([2 3 5 7 11]), 0, 1) returns I = 6.106434990872165e-02 (Example 5.1 of the shipped driver, experiments.m; printed in the shipped experiments.out) (I_Ex5_1) [shipped reference output] | 0.0610643 ± 1e-10 | 0.0610643 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [varadhan2009-bb-hdp-multistart](reports/varadhan2009-bb-hdp-multistart/result.md) | numerics · 2009 · R | sum(ans$conv) for multiStart(par = p0, fn = hdp, action = "solve"), 300 starts, seed 1234, JSS p. 11 (converged runs) | 284 ± 3 | 287 | 3 | 100% ⚠ | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [verschelde1999-phcpack-795](reports/verschelde1999-phcpack-795/result.md) | numerics · 1999 · other | The black-box solver of PHCpack (phc -b) on the shipped system Demo/cyclic5 (cyclic 5-roots) finds 70 isolated solutions. Registered tolerance: exact (0). The paper's Table VI row for cyclic5 gives n=5, D=120, BZ=120, BS=106, V=70, #sols=70; the shipped Demo/READ_ME table gives the same row. (cyclic5_solutions_regular) [shipped reference output] | 70 ± 0 | 70 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [voutier2010-normal-quantile-tail-error](reports/voutier2010-normal-quantile-tail-error/result.md) | numerics · 2010 · Java | Section 2.2.1 reports maximum absolute error less than 2.458e-5 for its lower-tail approximation on exp(-37^2/2) < p < 0.0465. The registered comparison is absolute error against the standard normal quantile, with absolute tolerance 5e-9. (Lower-tail maximum absolute quantile error) | 2.458e-05 ± 5e-09 | 2.46609e-05 | 8.08598e-08 | 1617% ⚠ | reimplemented | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [wainwright2012-cosmo-transitions-aeml](reports/wainwright2012-cosmo-transitions-aeml/result.md) | physics · 2012 · Python | High-temperature first-order phase transition nucleation temperature in the two-field test model, GeV. (high-temperature nucleation temperature) | 128.1 ± 0.05 | 128.077 | -0.0230287 | 46% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [waki2008-sparsepop-883](reports/waki2008-sparsepop-883/result.md) | numerics · 2008 · MATLAB/Octave | Shipped user manual Doc/UserManual/sect3.tex (section 'The GAMS scalar format'): the printed output of sparsePOP('example1.gms', param) with param.relaxOrder = 3 and SeDuMi eps 1e-9 (SparsePOP 2.00). The example is the POP of example1.m (minimize -2x1+3x2-2x3 subject to a quadratic inequality, two linear inequalities, one linear equality and box bounds). The claim is the line POP.objValue, the approximated optimal value of that POP. (POP.objValue, example1.gms, relaxOrder 3) [shipped reference output] | -7.9551 ± 1e-06 | -7.9551 | 4e-08 | 4% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [wang2008-bacolr-874](reports/wang2008-bacolr-874/result.md) | numerics · 2008 · Fortran | driver1 (single PDE, KCOL = 2, NINT = 42 at TOUT = 1.0) prints UOUT = 0.6602 at XOUT = 0.91, as in the shipped reference output res1; tolerance 1e-3 absolute, fixed in the queue entry. (UOUT(XOUT=0.91) at TOUT=1.0, KCOL=2, NINT=42) [shipped reference output] | 0.6602 ± 0.001 | 0.6602 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
@@ -683,7 +684,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-code | 1 |
 | missing-data | 0 |
 | unstated-parameter | 8 |
-| numerical-discrepancy | 7 |
+| numerical-discrepancy | 8 |
 | nondeterminism | 1 |
 | platform | 1 |
 | other | 7 |

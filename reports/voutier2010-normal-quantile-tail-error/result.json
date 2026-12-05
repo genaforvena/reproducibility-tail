@@ -1,0 +1,72 @@
+{
+  "paper": {
+    "short": "voutier2010-normal-quantile-tail-error",
+    "title": "A New Approximation to the Normal Distribution Quantile Function",
+    "authors": ["Paul M. Voutier"],
+    "year": 2010,
+    "doi": "10.48550/arXiv.1002.0567"
+  },
+  "field": "numerics (normal quantile approximation)",
+  "field_class": "numerics",
+  "stack": "The article describes the method mathematically and reports Java benchmarking, but supplies no software implementation; rerun uses Python standard-library math and a separate Java cross-check.",
+  "stack_class": "Java",
+  "claim": {
+    "text": "Section 2.2.1 reports maximum absolute error less than 2.458e-5 for its lower-tail approximation on exp(-37^2/2) < p < 0.0465. The registered comparison is absolute error against the standard normal quantile, with absolute tolerance 5e-9.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Lower-tail maximum absolute quantile error",
+        "paper": 0.00002458,
+        "tol_abs": 5e-9,
+        "ours": 0.000024660859816449943
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The registered arXiv artifact is a paper with no linked author code, so the original attempt was not possible. Reimplemented the Section 2.2.1 rational approximation from its printed coefficients. The Python 3.12.3 sandbox run maximized absolute error over the stated r interval and found a supremum of 2.4660859816449943e-5 at p approaching 0.0465 from below. A separate Java 17 sandbox check using the Acklam inverse-normal approximation confirmed 2.4661997630071042e-5 at the interior point p=0.0464999999999535, exceeding the registered bound by 8.199763007104351e-8. Two clean recipe runs agree. The cause of the paper's discrepancy is not established.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered arXiv source is the manuscript and no separate runnable code artifact was linked or located in the targeted public-code search. No authors' program exists in the published artifact to run.",
+    "log": "reports/voutier2010-normal-quantile-tail-error/evidence/original-attempt.log"
+  },
+  "second_pass": {
+    "description": "Different runtime and independent inverse-normal algorithm: OpenJDK 17.0.21 evaluates the printed rational approximation and confirms an error above the registered bound at an interior point using Acklam's rational inverse-normal approximation.",
+    "command": "tools/sandbox.sh voutier2010-normal-quantile-tail-error -- bash -lc 'set -euo pipefail; javac /work/BoundaryCheck.java; java -cp /work BoundaryCheck'",
+    "value": 0.000024661997630071042,
+    "log": "reports/voutier2010-normal-quantile-tail-error/evidence/java-second-pass.log"
+  },
+  "queue_commit": "4834db95db92071667ba368526ba0749060aa238",
+  "recipe": "reports/voutier2010-normal-quantile-tail-error/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "pass: two clean Python 3.12.3 recipe runs agree; an independent Java 17 Acklam inverse-normal calculation confirms the discrepancy at an interior point."
+  },
+  "environment": {
+    "python": "Python 3.12.3",
+    "reference": "Python standard library math.erfc, math.exp, math.log, math.sqrt",
+    "cross_check": "OpenJDK 17.0.21; Acklam rational inverse-normal approximation",
+    "sandbox": "tools/sandbox.sh; default MemoryMax 3G, CPUQuota 200%, RuntimeMaxSec 3600"
+  },
+  "evidence": [
+    "reports/voutier2010-normal-quantile-tail-error/claimed",
+    "reports/voutier2010-normal-quantile-tail-error/evidence/paper.pdf",
+    "reports/voutier2010-normal-quantile-tail-error/evidence/paper.txt",
+    "reports/voutier2010-normal-quantile-tail-error/evidence/original-attempt.log",
+    "reports/voutier2010-normal-quantile-tail-error/evidence/environment-pins.txt",
+    "reports/voutier2010-normal-quantile-tail-error/evidence/python-pass-1.log",
+    "reports/voutier2010-normal-quantile-tail-error/evidence/python-pass-2.log",
+    "reports/voutier2010-normal-quantile-tail-error/evidence/java-second-pass.log",
+    "reports/voutier2010-normal-quantile-tail-error/impl/quantile_error.py",
+    "reports/voutier2010-normal-quantile-tail-error/impl/BoundaryCheck.java",
+    "reports/voutier2010-normal-quantile-tail-error/recipe.sh",
+    "reports/voutier2010-normal-quantile-tail-error/result.md"
+  ],
+  "replayed": []
+}

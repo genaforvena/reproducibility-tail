@@ -12,7 +12,7 @@
     "values": [
       {
         "name": "Maximum absolute adjusted residual for Example 1 table",
-        "paper": 1.5670,
+        "paper": 1.567,
         "tol_abs": 0.0001,
         "ours": 1.5669666925
       }
@@ -33,7 +33,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -57,6 +57,17 @@
       "utc": "2026-12-05T08:23:23Z",
       "value": 1.5669666925,
       "ok": true
+    },
+    {
+      "utc": "2026-12-05T08:28:45Z",
+      "kind": "clean",
+      "values": {
+        "Maximum absolute adjusted residual for Example 1 table": 1.5669666925
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/carlini2011-contingency-max-adjusted-residual/evidence/replay-2026-12-05T082845Z.log",
+      "seconds": 0
     }
   ],
   "stack_class": "not-stated",

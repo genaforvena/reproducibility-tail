@@ -20,7 +20,7 @@ By field: astronomy 1, biology 5, ecology 1, numerics 157, other 5, physics 28, 
 By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 18, Python 2, R 22, not-stated 13, other 4
 By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 73, 2020 1
 
-Data as of 2026-12-05T09:50:16Z (the newest replay or funnel entry).
+Data as of 2026-12-05T10:06:03Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 235 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1243 candidates considered from 4 of 4 frames: 232 attempted (19%), 210 unreachable, 801 rejected.**
+**1244 candidates considered from 4 of 4 frames: 232 attempted (19%), 210 unreachable, 802 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
-| stat-co-2010-2015 | 1872 | 280 | 267 | 95% | 46 | 0 | 221 |
+| stat-co-2010-2015 | 1872 | 280 | 268 | 96% | 46 | 0 | 222 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
 | why a candidate was not attempted | candidates |
@@ -44,7 +44,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | no-numeric-claim | 108 |
 | claim-not-located | 182 |
 | no-method-description | 1 |
-| stochastic-no-seed | 154 |
+| stochastic-no-seed | 155 |
 | no-code | 4 |
 | runtime | 9 |
 | machine-dependent | 73 |
@@ -65,7 +65,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 76 (6%) | 17 (7%) |
 | Python | 13 (1%) | 2 (1%) |
 | R | 61 (5%) | 21 (9%) |
-| not-stated | 374 (30%) | 11 (5%) |
+| not-stated | 375 (30%) | 11 (5%) |
 | other | 37 (3%) | 6 (3%) |
 
 ### Unreachable

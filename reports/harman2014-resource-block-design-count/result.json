@@ -35,7 +35,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The clean recipe produced block_count 65 twice under the fixed seed and environment lock; the registered tolerance permits only the integer 65. The run log notes Octave's warning that Hugo.m's first function is named HugoFinal, while the filename call still succeeded."
   },
@@ -51,5 +51,17 @@
     "reports/harman2014-resource-block-design-count/evidence/recipe-run-1.log",
     "reports/harman2014-resource-block-design-count/evidence/recipe-run-2.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-05T17:47:28Z",
+      "kind": "clean",
+      "values": {
+        "block_count": 65.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/harman2014-resource-block-design-count/evidence/replay-2026-12-05T174728Z.log",
+      "seconds": 197
+    }
+  ]
 }

@@ -1,0 +1,11 @@
+Original artifact attempt (G1)
+==============================
+
+Outcome: not-possible. The registered entry links the paper PDF, not an executable
+author archive, and explicitly says no executable author code archive is linked.
+The article describes the algorithm but provides no source code or runnable command.
+There was therefore no original program to execute. The paper PDF was fetched only
+to read the registered method, not treated as an executable artifact.
+
+Queue source: queue/dette2015-bayesdisc-case1quad-mass.json, `code.commit` and
+`code.url`. Queue commit: 0489462154357afea3919cdf45b883aec6793791.

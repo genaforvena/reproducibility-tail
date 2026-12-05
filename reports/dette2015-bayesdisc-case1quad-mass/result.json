@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "short": "dette2015-bayesdisc-case1quad-mass",
+    "title": "Efficient computation of Bayesian optimal discriminating designs",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "statistics (optimal experimental design)",
+  "field_class": "statistics",
+  "stack": "R (paper describes R working precision; no executable author code recovered)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 1, case (1), quadratic-programming method: design weight at the first support point x=0.130; paper prints 0.489 and the registered absolute tolerance is 0.0005.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "case1_quad_weight_at_x_0_130",
+        "paper": 0.489,
+        "tol_abs": 0.0005,
+        "ours": 0.489066030639
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "attempt": "The article provides no executable author source archive. I implemented the local support-exchange method from Algorithm 3.2 and the case (1) model inputs and log-normal objective printed in Section 4.1 and Eqs. (4.2)-(4.3), using Eq. (3.4) literally. Two clean recipe runs produced 0.489066030639, within 0.000066030639 of the registered paper value. The displayed Eq. (3.4) differs from the general KL definition in Eq. (2.1); the standard-KL exploratory implementation gave 0.5223062543 and is retained as a limitation. See result.md and evidence/.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered code URL is the paper PDF, and the queue explicitly records that no executable author code archive is linked. The article provides the method but no runnable author program.",
+    "log": "reports/dette2015-bayesdisc-case1quad-mass/evidence/original-attempt.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The three substantive reimplemented masses round to the Table 1 values 0.489, 0.378 and 0.133; two clean recipe executions agree exactly. Eq. (3.4)'s inconsistency with Eq. (2.1) is documented in evidence/paper-notes.md."
+  },
+  "recipe": "reports/dette2015-bayesdisc-case1quad-mass/recipe.sh",
+  "queue_commit": "0489462154357afea3919cdf45b883aec6793791",
+  "evidence": [
+    "reports/dette2015-bayesdisc-case1quad-mass/evidence/original-attempt.txt",
+    "reports/dette2015-bayesdisc-case1quad-mass/evidence/paper-notes.md",
+    "reports/dette2015-bayesdisc-case1quad-mass/evidence/implementation-debug.log",
+    "reports/dette2015-bayesdisc-case1quad-mass/evidence/pass-1.log",
+    "reports/dette2015-bayesdisc-case1quad-mass/evidence/pass-2.log"
+  ],
+  "replayed": []
+}

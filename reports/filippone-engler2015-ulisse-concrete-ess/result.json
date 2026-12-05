@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "short": "filippone-engler2015-ulisse-concrete-ess",
+    "title": "Enabling scalable stochastic gradient-based inference for Gaussian processes by employing the Unbiased LInear System SolvEr (ULISSE)",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "statistics (Gaussian process regression and stochastic inference)",
+  "stack": "C/C++ and R",
+  "field_class": "statistics",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "Section 5.1 reports an effective sample size of about 0.1% for the 40,000-iteration SGLD chain on Concrete data.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Concrete-data SGLD effective sample size fraction",
+        "paper": 0.001,
+        "tol_abs": 0.0005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "unstated-parameter",
+  "attempt": "The published author archive was fetched and its SHA-256 matched the registered digest. After installing R 4.5.3 and compiling the authors' CPU source in the sandbox with conda-forge GCC 16.2.0, the documented script stopped before computation: /work/DATASET_REGRESSION/clean/concrete_X.txt is absent (and concrete_y.txt is also required). The paper and the archive README do not specify the transformations needed to create these inputs: response/feature columns, scaling or centering, row order, and exclusions. No value was produced; constructing the inputs would require guessing.",
+  "queue_commit": "18f33d73bb05c5a83eaf83ee87492387f99dbd98",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' CPU script halted before computation because its required cleaned input files are absent and their preprocessing is not specified in the published paper, archive, or README.",
+    "log": "reports/filippone-engler2015-ulisse-concrete-ess/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/filippone-engler2015-ulisse-concrete-ess/recipe.sh",
+  "evidence": [
+    "reports/filippone-engler2015-ulisse-concrete-ess/evidence/original-attempt.log"
+  ],
+  "replayed": []
+}

@@ -82,6 +82,17 @@
       "why": "agrees with the record",
       "log": "reports/gil2014-marcumq-939/evidence/replay-2026-11-27T175005Z.log",
       "seconds": 71
+    },
+    {
+      "utc": "2026-12-05T16:26:10Z",
+      "kind": "clean",
+      "values": {
+        "Q_mu8_x13_y15": 0.8516869957363014
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/gil2014-marcumq-939/evidence/replay-2026-12-05T162610Z.log",
+      "seconds": 90
     }
   ],
   "patch": {

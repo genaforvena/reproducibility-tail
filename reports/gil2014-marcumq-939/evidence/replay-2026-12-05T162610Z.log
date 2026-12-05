@@ -1,0 +1,37 @@
+== fetch: 939.zip (sha256 checked), unzipped to /work/pre; gfortran 16.2.0 into /work/env
+/work/pre/939/Fortran90/Src/cons.f90
+/work/pre/939/Fortran90/Src/constants
+/work/pre/939/Fortran90/Src/incgam.f90
+/work/pre/939/Fortran90/Src/marcumq.f90
+  gcc_linux-64              16.2.0   h0ab548f_4            conda-forge
+  gfortran_impl_linux-64    16.2.0   hf930d89_7            conda-forge
+  gfortran_linux-64         16.2.0   hf502a2e_4            conda-forge
+  libgfortran5              16.2.0   h6b99dfc_7            conda-forge
+== manifest pre (right after unpack, before any patch or build)
+5
+== G1 original attempt: the archive Makefile, unchanged (copy of Doc), default FC = g95
+make_exit=2
+make: *** No rule to make target 'cons.f90', needed by 'cons.o'.  Stop.
+== impl driver copied into the scratch dir (the sandbox sees only /work)
+== manifest mid (immediately before the build; the Makefile is used as shipped)
+== build: the archive's Makefile with FC = sandbox gfortran, sources found through VPATH, objects in /work/build;
+   then the value driver is compiled and linked against the authors' modules.
+build_exit=0
+/work/env/bin/x86_64-conda-linux-gnu-gfortran -O -c /work/pre/939/Fortran90/Src/cons.f90
+/work/env/bin/x86_64-conda-linux-gnu-gfortran -O -c /work/pre/939/Fortran90/Src/incgam.f90
+/work/env/bin/x86_64-conda-linux-gnu-gfortran -O -c /work/pre/939/Fortran90/Src/marcumq.f90
+/work/env/bin/x86_64-conda-linux-gnu-gfortran -O -c /work/pre/939/Fortran90/Drivers/testmarq.f90
+/work/env/bin/x86_64-conda-linux-gnu-gfortran  -o testmarq cons.o incgam.o marcumq.o testmarq.o
+-rwx------ 1 mesh-home mesh-home 131496 Dec  5 16:27 testmarq
+-rwx------ 1 mesh-home mesh-home 127488 Dec  5 16:27 valq8
+== manifest post (after the build)
+== record the patch as build-only (exit 0 = no source changed before the build; the G2 paper check is not needed)
+gil2014-marcumq-939: patch kind build-only: compared 5; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+record_exit=0
+== run: the value driver (claimed point) and the archive's own test (relative errors, compared with the shipped outputQP.dat)
+valq8_exit=0
+IERR 0
+VALUE Q_mu8_x13_y15 8.5168699573630136E-01
+testmarq_exit=0
+== values
+VALUE Q_mu8_x13_y15 8.5168699573630136E-01

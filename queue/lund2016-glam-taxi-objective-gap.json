@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "Penalized estimation in large-scale generalized linear array models",
+    "authors": [
+      "Adam Lund",
+      "Martin Vincent",
+      "Niels Richard Hansen"
+    ],
+    "year": 2017,
+    "venue": "Journal of Computational and Graphical Statistics 26(3), 709–724 (2017)",
+    "doi": "10.1080/10618600.2017.1279548",
+    "url": "https://arxiv.org/abs/1510.03298v4"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/glamlasso/glamlasso_2.0.1.tar.gz",
+    "commit": "CRAN glamlasso 2.0.1 archive, published 2016-08-19; SHA256 54d80bced01919be3dccfb19dd9a4e08d94928658b319c46a1098c9cc4b607f5",
+    "archive": "CRAN source archive glamlasso_2.0.1.tar.gz, 21,571 bytes",
+    "archive_sha256": "54d80bced01919be3dccfb19dd9a4e08d94928658b319c46a1098c9cc4b607f5",
+    "note": "The article says supplementary scripts and data cover its real-data examples; the CRAN archive link was fetched as bytes and hashed, not executed. No paper code was run."
+  },
+  "field": "statistics (computational statistics)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 4.2.2, Figure 5 and paragraph after Figure 5: the NYC taxi benchmark's least-penalized models have relative objective-function deviations up to 1.5%.",
+    "metric": "Maximum relative deviation (F(glamlasso)-F(glmnet))/|F(glmnet)| across the 100 fitted models in the NYC taxi benchmark, focused on the least-penalized end of the sequence.",
+    "paper_value": 0.015,
+    "values": [
+      {
+        "name": "NYC taxi maximum relative objective deviation",
+        "paper": 0.015,
+        "tol_abs": 0.005
+      }
+    ],
+    "determinism": "deterministic: fixed January 2013 NYC taxi data, spatial/time filtering, model path and objective formula; no randomized step is described for this benchmark.",
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "The text reports the maximum as 1.5% (one decimal place in percentage units); an absolute ratio tolerance of 0.005 allows half a percentage point for rounding and platform-level optimization differences while checking the same benchmark scale."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "About 45 CPU minutes for the taxi data preparation and 100-model fit; expected under the one-hour CPU cap.",
+    "data_size": "The article's first-week Manhattan array is 33×81×168 (449,064 integer cells); the January 2013 taxi pickup source is public and the paper says benchmark scripts/data are included as supplementary material. Fetched dataset bytes have not been measured.",
+    "data_licence": "Public NYC taxi pickup data; license terms are not stated in the paper."
+  },
+  "why": "The paper publishes a computed objective-deviation benchmark for its R implementation, and a matching dated package source archive and public taxi data are available.",
+  "registered": "2026-12-05T02:20:58Z"
+}

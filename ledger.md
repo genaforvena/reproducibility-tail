@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 225 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1214 candidates considered from 4 of 4 frames: 222 attempted (18%), 210 unreachable, 782 rejected.**
+**1215 candidates considered from 4 of 4 frames: 223 attempted (18%), 210 unreachable, 782 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
 | netlib-liblist | 160 | 40 | 40 | 100% | 0 | 0 | 40 |
-| stat-co-2010-2015 | 1872 | 240 | 238 | 99% | 36 | 0 | 202 |
+| stat-co-2010-2015 | 1872 | 240 | 239 | 100% | 37 | 0 | 202 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
 | why a candidate was not attempted | candidates |
@@ -58,13 +58,13 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 
 | stack | considered | attempted |
 |---|---|---|
-| C/C++ | 102 (8%) | 30 (14%) |
+| C/C++ | 102 (8%) | 30 (13%) |
 | Fortran | 574 (47%) | 143 (64%) |
 | Java | 4 (0%) | 2 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
 | MATLAB/Octave | 73 (6%) | 15 (7%) |
 | Python | 12 (1%) | 2 (1%) |
-| R | 51 (4%) | 15 (7%) |
+| R | 52 (4%) | 16 (7%) |
 | not-stated | 360 (30%) | 9 (4%) |
 | other | 37 (3%) | 6 (3%) |
 

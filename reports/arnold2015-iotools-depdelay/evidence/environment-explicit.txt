@@ -1,0 +1,5 @@
+Sandbox: tools/sandbox.sh; root read-only; writable /work only; --fetch enabled for public source fetch and micromamba bootstrap.
+OS/runtime: x86_64 Linux; conda-forge R 4.4.3 (requested r-base=4.4).
+Compiler: conda-forge GCC 16.2.0; iotools compiled from registered source archive.
+Package: iotools 0.1-12; archive SHA-256 9dd635c4268efed6649426347ad24f97fa9d229c55780dc27d0112d4a1cd4cac.
+Network/data: fetched arXiv PDF and CRAN archive only; no airline data downloaded and no coefficient computation performed.

@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "arnold2015-iotools-depdelay",
+    "title": "iotools: High-Performance I/O Tools for R",
+    "year": 2015,
+    "doi": ""
+  },
+  "field": "statistics (large-data processing)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 2, Fitting the model with mstrsplit and chunk.apply: OLS slope coefficient for DepDelay in ArrDelay ~ DayOfWeek + DepTime + Month + DepDelay, computed from the full 1987–2008 airline dataset using the paper's chunked normal-equation method.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "ols_depdelay_coefficient",
+        "paper": 0.9329374752,
+        "tol_abs": 5e-11,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "other",
+  "attempt": "The registered iotools 0.1-12 source archive was fetched and compiled with sandboxed R 4.4.3. The paper's coefficient code sets data_files to 1988:2008, while the frozen queue claim specifies 1987–2008. Because the registered metric and the paper's documented calculation have different data scope, no coefficient was computed and the claim was not judged.",
+  "queue_commit": "03ee3d0cebf65a7f9885fe987479ae9fb90d7ba1",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' registered iotools package compiled and loaded in the sandbox, but its paper example's 1988–2008 data scope conflicts with the registered 1987–2008 claim. I stopped before running a different calculation; no claim value was produced.",
+    "log": "reports/arnold2015-iotools-depdelay/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/arnold2015-iotools-depdelay/recipe.sh",
+  "evidence": [
+    "reports/arnold2015-iotools-depdelay/evidence/attempts.md",
+    "reports/arnold2015-iotools-depdelay/evidence/environment-explicit.txt",
+    "reports/arnold2015-iotools-depdelay/evidence-paper.pdf",
+    "reports/arnold2015-iotools-depdelay/evidence-source.tar.gz",
+    "reports/arnold2015-iotools-depdelay/original-attempt.log"
+  ],
+  "replayed": []
+}

@@ -26,7 +26,7 @@ cd "$root"
 exec > >(tee "$LOG") 2>&1
 
 echo "== fetch: 577.gz (sha256 checked, gunzip); gfortran 16 into /work/env16 if missing"
-tools/sandbox.sh --fetch "$ID" -- sh -c "cd /work; \
+tools/sandbox.sh --fetch "$ID" -- sh -c "set -eu; cd /work; \
   test -s /work/577.gz || curl -fsSL -o /work/577.gz '$URL'; echo '$SHA  /work/577.gz' | sha256sum -c - > /work/sha.txt 2>&1; \
   gunzip -kf /work/577.gz; \
   test -x /work/bin/micromamba || { mkdir -p /work/bin; curl -fsSL -o /work/mm.tar.bz2 https://micro.mamba.pm/api/micromamba/linux-64/latest; tar -xjf /work/mm.tar.bz2 -C /work bin/micromamba; }; \

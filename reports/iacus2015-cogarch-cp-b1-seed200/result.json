@@ -1,0 +1,83 @@
+{
+  "paper": {
+    "short": "iacus2015-cogarch-cp-b1-seed200",
+    "title": "Estimation and Simulation of a COGARCH(p,q) model in the YUIMA project",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "statistics (stochastic processes)",
+  "field_class": "statistics",
+  "stack": "R (YUIMA 1.0.71)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 6.1, summary(res.cp) coefficient table: seed-200 COGARCH(1,1) compound-Poisson b1 estimate is 0.06783324, tolerance 0.0001 absolute.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "COGARCH(1,1) compound-Poisson b1 estimate",
+        "paper": 0.06783324,
+        "tol_abs": 0.0001,
+        "ours": 0.0678471897079
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Installed the registered, unmodified yuima 1.0.71 CRAN source archive under R 4.2.3 in the sandbox. The paper’s Section 6.1 simulation and GMM estimation ran with seed 200 and returned b1=0.0678471897079, within the registered absolute tolerance. Two clean-recipe attempts failed before a value: the first exposed an invalid explicit-lock header and the second a nested-shell sed quoting error; both logs are retained. The next clean run rebuilt and ran successfully and produced the same numeric value, but its VALUE label was b1 rather than the registered claim name, so the replay protocol recorded G5 fail. The recipe label has been corrected; the CHANGED replay record is preserved and will not be replayed again.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors’ yuima 1.0.71 source package installed and loaded unmodified, and the Section 6.1 code ran as printed.",
+    "log": "reports/iacus2015-cogarch-cp-b1-seed200/evidence/original-example.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "fail",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "queue_commit": "4e7597c5990ad4c82579729c1e46d4e76dbd909d",
+  "recipe": "reports/iacus2015-cogarch-cp-b1-seed200/recipe.sh",
+  "evidence": [
+    "reports/iacus2015-cogarch-cp-b1-seed200/evidence/paper.pdf",
+    "reports/iacus2015-cogarch-cp-b1-seed200/evidence/yuima_1.0.71.tar.gz",
+    "reports/iacus2015-cogarch-cp-b1-seed200/evidence/original-install.log",
+    "reports/iacus2015-cogarch-cp-b1-seed200/evidence/original-example.log",
+    "reports/iacus2015-cogarch-cp-b1-seed200/evidence/environment-explicit.txt",
+    "reports/iacus2015-cogarch-cp-b1-seed200/evidence/replay-not-run-2026-12-05T092033Z.log",
+    "reports/iacus2015-cogarch-cp-b1-seed200/evidence/replay-not-run-2026-12-05T092213Z.log",
+    "reports/iacus2015-cogarch-cp-b1-seed200/evidence/replay-2026-12-05T092352Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-05T09:20:33Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/iacus2015-cogarch-cp-b1-seed200/evidence/replay-not-run-2026-12-05T092033Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 35
+    },
+    {
+      "utc": "2026-12-05T09:22:13Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/iacus2015-cogarch-cp-b1-seed200/evidence/replay-not-run-2026-12-05T092213Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 66
+    },
+    {
+      "utc": "2026-12-05T09:23:52Z",
+      "kind": "clean",
+      "values": {
+        "b1": 0.0678471897079
+      },
+      "ok": false,
+      "why": "recipe printed no VALUE line for ['COGARCH(1,1) compound-Poisson b1 estimate']",
+      "log": "reports/iacus2015-cogarch-cp-b1-seed200/evidence/replay-2026-12-05T092352Z.log",
+      "seconds": 65
+    }
+  ]
+}

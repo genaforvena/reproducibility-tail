@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-249 papers attempted.
+250 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 51 |
-| B | authors' code with build fixes | 107 |
+| B | authors' code with build fixes | 108 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 14 |
 | X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 164, other 5, physics 28, statistics 45
-By stack: C/C++ 32, Fortran 148, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 22, 1980 19, 1990 61, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 165, other 5, physics 28, statistics 45
+By stack: C/C++ 32, Fortran 149, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 22, 1980 20, 1990 61, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-05T23:26:35Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T23:26:35Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-249 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+250 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1337 candidates considered from 4 of 4 frames: 247 attempted (18%), 211 unreachable, 879 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 141 (did not run), not-possible 32 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 142 (did not run), not-possible 32 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
 
 ## Results
 
@@ -667,6 +667,7 @@ Authors' original artifact, among all attempted papers: failed 141 (did not run)
 | [toms1991-colvi2-689](reports/toms1991-colvi2-689/result.md) | numerics · 1991 · Fortran | PASS 1 of the shipped test program (DEFOPT=21, REQTOL=1e-3, fixed step 1.0 on the 50-step problem): GLOB.ERR. for the first component at t = 50, as printed by the driver: -.1165398569E-06. Tolerance 1e-9 absolute, fixed before any run (queue entry). Claim is the GLOB.ERR. value only; the count fields are not claimed. (GLOB_ERR_PASS1) [shipped reference output] | -1.1654e-07 ± 1e-09 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [torres2010-kalman-900](reports/torres2010-kalman-900/result.md) | numerics · 2010 · Fortran | The Example0d extended Kalman filter estimate at t=4.4 from the authors' shipped deterministic reference output. (Example0d EKF state at t=4.4) [shipped reference output] | 1.14536 ± 1e-10 | 1.14536 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [van-deun2006-besselint-858](reports/van-deun2006-besselint-858/result.md) | numerics · 2006 · MATLAB/Octave | besselint(sqrt([2 3 5 7 11]), 0, 1) returns I = 6.106434990872165e-02 (Example 5.1 of the shipped driver, experiments.m; printed in the shipped experiments.out) (I_Ex5_1) [shipped reference output] | 0.0610643 ± 1e-10 | 0.0610643 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
+| [vanhuffel1987-dtls-example](reports/vanhuffel1987-dtls-example/result.md) | numerics · 1987 · Fortran | First component X(1,1) of the TLS solution for the documented M=6, N=3, L=1 example in Netlib dtls-doc sections 9.2–9.3. (DTLS example X(1,1)) [shipped reference output] | 0.500254 ± 5e-07 | 0.500254 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [varadhan2009-bb-hdp-multistart](reports/varadhan2009-bb-hdp-multistart/result.md) | numerics · 2009 · R | sum(ans$conv) for multiStart(par = p0, fn = hdp, action = "solve"), 300 starts, seed 1234, JSS p. 11 (converged runs) | 284 ± 3 | 287 | 3 | 100% ⚠ | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [verschelde1999-phcpack-795](reports/verschelde1999-phcpack-795/result.md) | numerics · 1999 · other | The black-box solver of PHCpack (phc -b) on the shipped system Demo/cyclic5 (cyclic 5-roots) finds 70 isolated solutions. Registered tolerance: exact (0). The paper's Table VI row for cyclic5 gives n=5, D=120, BZ=120, BS=106, V=70, #sols=70; the shipped Demo/READ_ME table gives the same row. (cyclic5_solutions_regular) [shipped reference output] | 70 ± 0 | 70 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [voutier2010-normal-quantile-tail-error](reports/voutier2010-normal-quantile-tail-error/result.md) | numerics · 2010 · Java | Section 2.2.1 reports maximum absolute error less than 2.458e-5 for its lower-tail approximation on exp(-37^2/2) < p < 0.0465. The registered comparison is absolute error against the standard normal quantile, with absolute tolerance 5e-9. (Lower-tail maximum absolute quantile error) | 2.458e-05 ± 5e-09 | 2.46609e-05 | 8.08598e-08 | 1617% ⚠ | reimplemented | ✓ ✓ ✓ · | X | not-reproduced | never clean |

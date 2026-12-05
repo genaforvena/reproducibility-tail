@@ -1,0 +1,19 @@
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccWUyrag.o: in function `dtls_':
+dtls.clean.f:(.text+0x1fa): undefined reference to `dsvdc_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: dtls.clean.f:(.text+0x3d7): undefined reference to `dcopy_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: dtls.clean.f:(.text+0x592): undefined reference to `dqrdc_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: dtls.clean.f:(.text+0x707): undefined reference to `daxpy_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: dtls.clean.f:(.text+0x7ff): undefined reference to `ddot_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccsn91Rh.o: in function `bidiag_':
+bidiag.clean.f:(.text+0x21c): undefined reference to `ddot_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: bidiag.clean.f:(.text+0x276): undefined reference to `daxpy_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: bidiag.clean.f:(.text+0x410): undefined reference to `dnrm2_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: bidiag.clean.f:(.text+0x4df): undefined reference to `dscal_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: bidiag.clean.f:(.text+0x572): undefined reference to `dnrm2_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: bidiag.clean.f:(.text+0x610): undefined reference to `dscal_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: bidiag.clean.f:(.text+0x829): undefined reference to `daxpy_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: bidiag.clean.f:(.text+0x92e): undefined reference to `daxpy_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccpOMhCm.o: in function `cancel_':
+cancel.clean.f:(.text+0x1d9): undefined reference to `drot_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: cancel.clean.f:(.text+0x380): undefined reference to `drot_'
+collect2: error: ld returned 1 exit status

@@ -1,0 +1,13 @@
+
+ IERR =   0   IWARN =   0
+
+ COMPUTED RANK =  3
+
+ SINGULAR VALUES S(I) OF C = 
+    0.322815D+01   0.871560D+00   0.369726D+00   0.128626D-03
+
+ TLS SOLUTION :
+ ************
+
+ X(*, 1) = 
+    0.500254D+00   0.800251D+00   0.299492D+00

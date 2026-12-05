@@ -10,7 +10,7 @@
   "field_class": "statistics",
   "stack_class": "R",
   "claim": {
-    "text": "Section 2, Fitting the model with mstrsplit and chunk.apply: OLS slope coefficient for DepDelay in ArrDelay ~ DayOfWeek + DepTime + Month + DepDelay, computed from the full 1987–2008 airline dataset using the paper's chunked normal-equation method.",
+    "text": "Section 2, Fitting the model with mstrsplit and chunk.apply: OLS slope coefficient for DepDelay in ArrDelay ~ DayOfWeek + DepTime + Month + DepDelay, computed from the 1988\u20132008 airline dataset using the paper's chunked normal-equation method.",
     "source": "paper-text",
     "values": [
       {
@@ -24,12 +24,12 @@
   "basis": "-",
   "verdict": "blocked",
   "cause": "other",
-  "attempt": "The registered iotools 0.1-12 source archive was fetched and compiled with sandboxed R 4.4.3. The paper's coefficient code sets data_files to 1988:2008, while the frozen queue claim specifies 1987–2008. Because the registered metric and the paper's documented calculation have different data scope, no coefficient was computed and the claim was not judged.",
-  "queue_commit": "03ee3d0cebf65a7f9885fe987479ae9fb90d7ba1",
+  "attempt": "The scope discrepancy in the earlier blocked attempt was resolved by scout's queue revision f10c9dd: the paper example and registered claim both use the 1988\u20132008 files. The authors' iotools 0.1-12 package build attempt is preserved and passed, but no airline data or coefficient was produced. This remains blocked pending the full 1988\u20132008 calculation and a recipe that emits the claimed VALUE; ours is UNKNOWN.",
+  "queue_commit": "f10c9ddfb6392f33491e7d8066796ca346e0b377",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
-    "reason": "The authors' registered iotools package compiled and loaded in the sandbox, but its paper example's 1988–2008 data scope conflicts with the registered 1987–2008 claim. I stopped before running a different calculation; no claim value was produced.",
+    "reason": "The authors' registered iotools package compiled and loaded in the sandbox, but the archive contains no benchmark driver. The earlier stop was caused by the now-resolved 1987\u20132008 scope mismatch; after scout corrected the queue to the paper's 1988\u20132008 scope, the full coefficient calculation still has not been run.",
     "log": "reports/arnold2015-iotools-depdelay/original-attempt.log"
   },
   "gates": {
@@ -46,7 +46,8 @@
     "reports/arnold2015-iotools-depdelay/evidence/environment-explicit.txt",
     "reports/arnold2015-iotools-depdelay/evidence-paper.pdf",
     "reports/arnold2015-iotools-depdelay/evidence-source.tar.gz",
-    "reports/arnold2015-iotools-depdelay/original-attempt.log"
+    "reports/arnold2015-iotools-depdelay/original-attempt.log",
+    "reports/arnold2015-iotools-depdelay/evidence/scope-reconciliation.md"
   ],
   "replayed": []
 }

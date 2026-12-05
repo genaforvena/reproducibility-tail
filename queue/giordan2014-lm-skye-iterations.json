@@ -1,0 +1,40 @@
+{
+  "paper": {
+    "title": "On the maximization of likelihoods belonging to the exponential family using ideas related to the Levenberg-Marquardt approach",
+    "authors": ["Marco Giordan", "Federico Vaggi", "Ron Wehrens"],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1410.0793v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/pdf/1410.0793v1",
+    "commit": "No executable author code archive identified; the paper specifies the LM iteration and stopping criteria in Eq. (4) and Sec. 3.1. Rerun may reimplement this method. Its public input data are in robCompositions 2.7.0 (CRAN source archive SHA256 5c37e805a5de86e81171894d86417ee0ea6d410711b17d347b46dddd0a541615)."
+  },
+  "field": "statistics (compositional data analysis)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Table 3, skye lavas row; Section 4.2.2 specifies the dataset and iron log-ratio reference. Equations (4) and (6) and Section 3.1 specify the LM update and stopping criteria.",
+    "metric": "Number of LM iterations to converge on the skye lavas compositional dataset.",
+    "paper_value": 14,
+    "values": [
+      {
+        "name": "skye_lavas_lm_iterations",
+        "paper": 14,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "abs": 0.5,
+      "basis": "Fixed before any run. The paper reports an integer iteration count; half a unit in the last displayed place requires the computed discrete count to equal 14."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "basis": "The skye lavas case has three compositional variables and the paper's LM likelihood optimization should complete well under one CPU hour.",
+    "data_size": "The public robCompositions 2.7.0 source archive is 1.8 MB; the input dataset is a single included data object.",
+    "data_licence": "CRAN package robCompositions is licensed GPL-2 or GPL-3; the public data object is distributed in that package."
+  },
+  "why": "The paper reports a numeric iteration count for a fixed, publicly distributed dataset and provides the LM update, initialization method, and stopping thresholds needed for an independent deterministic check.",
+  "registered": "2026-12-05T10:43:15Z"
+}

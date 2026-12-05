@@ -1,0 +1,40 @@
+{
+  "paper": {
+    "title": "Rigorous Computing of Rectangle Scan Probabilities for Markov Increments",
+    "authors": ["Jannis Dimitriadis"],
+    "year": 2011,
+    "url": "https://arxiv.org/abs/1109.3254v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/pdf/1109.3254v1",
+    "commit": "The paper reports an R implementation of Algorithm A but links no executable archive. Rerun may reimplement Algorithm A from Sections 2–6.1; the complete input parameters are printed in Section 6.1 and Table 3."
+  },
+  "field": "statistics (scan statistics)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 6.1 and Table 3, k=15 row; the input n=500, d=365, p=(1/d,...,1/d) is stated in the table caption.",
+    "metric": "Seven-decimal approximation to the probability that every three-adjacent-day count sum is at most 15.",
+    "paper_value": 0.9979961,
+    "values": [
+      {
+        "name": "markov_rectangle_scan_probability_k15",
+        "paper": 0.9979961,
+        "tol_abs": 1e-7
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-7,
+      "basis": "The paper explicitly states that the nearest seven-decimal probability representation has absolute error below 10^-7 for this row."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 45,
+    "basis": "The paper computes this exact n=500, d=365 case with its R implementation; estimate 45 CPU minutes for a faithful implementation of the published interval algorithm.",
+    "data_size": "No external dataset; all inputs are n=500, d=365, equal cell probabilities, scan length 3, and threshold k=15.",
+    "data_licence": "No external dataset; parameters are published in the paper."
+  },
+  "why": "The paper gives a deterministic interval algorithm, all model inputs, and a seven-decimal probability claim with an explicit error bound, making this a bounded CPU reproduction target.",
+  "registered": "2026-12-05T10:44:36Z"
+}

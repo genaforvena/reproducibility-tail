@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "A density-matching approach for optimization under uncertainty",
+    "authors": [
+      "Pranay Seshadri",
+      "Paul Constantine",
+      "Gianluca Iaccarino",
+      "Geoffrey Parks"
+    ],
+    "year": 2016,
+    "doi": "10.1016/j.cma.2016.03.006",
+    "url": "https://arxiv.org/abs/1409.7089v2"
+  },
+  "code": {
+    "url": "https://github.com/psesh/density-matching",
+    "commit": "f7f3d2a433807658cdce6ff46d2fede706633c7e",
+    "note": "Public MATLAB/Python repository verified at this commit. README and DensityMatching_runfile.m show the shipped scripts reproduce the airfoil case and invoke SU2; they do not implement Section 5.1's simple response example. Rerun should implement that paper-described example separately. No paper code was run."
+  },
+  "field": "numerics (optimization under uncertainty)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 5.1, Table 1, row for 10,000 quadrature points: the simple response model (23) reports optimal s = 0.3467 and minimum distance 0.016022.",
+    "metric": "Optimal design parameter s minimizing the squared L2 distance (26) between the response density for f(s,ω)=sω+3.5, ω standard normal, and the uniform target density on [3,4], using the paper's 10,000-point trapezoidal quadrature.",
+    "paper_value": 0.3467,
+    "values": [
+      {
+        "name": "simple_response_optimal_s_10000",
+        "paper": 0.3467,
+        "tol_abs": 0.00005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.00005,
+      "basis": "Fixed before any run. The paper reports s to four decimal places, so half a unit in the last displayed decimal allows only the printed rounding. The reported minimum distance is retained as a secondary cross-check, not an additional claim."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 2,
+    "basis": "The fixed one-dimensional normal-density objective with 10,000 trapezoidal points and a small scalar optimization is CPU-light; this estimate includes reimplementation and comparison.",
+    "data_size": "No external data; all inputs are specified in Section 5.1.",
+    "data_licence": "No external data. The paper is open access under CC BY; the linked repository has its own license terms."
+  },
+  "why": "The paper specifies the deterministic model, target density, objective, quadrature approach, and exact tabulated optimizer output; although the public artifact covers only the more expensive airfoil case, the simple example is fully specified for a bounded reimplementation.",
+  "registered": "2026-12-05T07:29:36Z"
+}

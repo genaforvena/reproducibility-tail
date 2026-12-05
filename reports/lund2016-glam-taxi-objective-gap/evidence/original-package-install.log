@@ -1,0 +1,19 @@
+* installing to library ‘/work/renv/lib/R/library’
+* installing *source* package ‘glamlasso’ ...
+** package ‘glamlasso’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+x86_64-conda-linux-gnu-c++ -std=gnu++11 -I"/work/renv/lib/R/include" -DNDEBUG  -I'/work/renv/lib/R/library/Rcpp/include' -I'/work/renv/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/renv/include -I/work/renv/include -Wl,-rpath-link,/work/renv/lib   -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1746101582396/work=/usr/local/src/conda/r-base-4.2.3 -fdebug-prefix-map=/work/renv=/usr/local/src/conda-prefix  -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++11 -I"/work/renv/lib/R/include" -DNDEBUG  -I'/work/renv/lib/R/library/Rcpp/include' -I'/work/renv/lib/R/library/RcppArmadillo/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/renv/include -I/work/renv/include -Wl,-rpath-link,/work/renv/lib   -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1746101582396/work=/usr/local/src/conda/r-base-4.2.3 -fdebug-prefix-map=/work/renv=/usr/local/src/conda-prefix  -c rcppfunc.cpp -o rcppfunc.o
+x86_64-conda-linux-gnu-c++ -std=gnu++11 -shared -L/work/renv/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/renv/lib -Wl,-rpath-link,/work/renv/lib -L/work/renv/lib -o glamlasso.so RcppExports.o rcppfunc.o -llapack -lblas -lgfortran -lm -lquadmath -L/work/renv/lib/R/lib -lR
+installing to /work/renv/lib/R/library/00LOCK-glamlasso/00new/glamlasso/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (glamlasso)

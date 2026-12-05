@@ -20,7 +20,7 @@ By field: astronomy 1, biology 5, ecology 1, numerics 158, other 5, physics 28, 
 By stack: C/C++ 30, Fortran 144, Java 2, MATLAB/Octave 19, Python 2, R 27, not-stated 13, other 4
 By decade: 0 1, 1960 8, 1970 22, 1980 17, 1990 59, 2000 54, 2010 79, 2020 1
 
-Data as of 2026-12-05T14:17:43Z (the newest replay or funnel entry).
+Data as of 2026-12-05T14:20:33Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,12 +28,12 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 241 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1272 candidates considered from 4 of 4 frames: 238 attempted (19%), 210 unreachable, 824 rejected.**
+**1273 candidates considered from 4 of 4 frames: 238 attempted (19%), 211 unreachable, 824 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
-| netlib-liblist | 160 | 80 | 47 | 59% | 2 | 0 | 45 |
+| netlib-liblist | 160 | 80 | 48 | 60% | 2 | 1 | 45 |
 | stat-co-2010-2015 | 1872 | 320 | 289 | 90% | 50 | 0 | 239 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
@@ -51,7 +51,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | restricted-data | 2 |
 | gpu | 4 |
 | other | 25 |
-| unreachable-code | 210 |
+| unreachable-code | 211 |
 | unreachable-data | 0 |
 
 Survivorship: each stack's count (and share) among all candidates considered, and among those attempted.
@@ -59,13 +59,13 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | stack | considered | attempted |
 |---|---|---|
 | C/C++ | 105 (8%) | 31 (13%) |
-| Fortran | 579 (46%) | 144 (61%) |
+| Fortran | 579 (45%) | 144 (61%) |
 | Java | 4 (0%) | 2 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
 | MATLAB/Octave | 79 (6%) | 18 (8%) |
 | Python | 13 (1%) | 2 (1%) |
 | R | 66 (5%) | 24 (10%) |
-| not-stated | 388 (31%) | 11 (5%) |
+| not-stated | 389 (31%) | 11 (5%) |
 | other | 37 (3%) | 6 (3%) |
 
 ### Unreachable
@@ -284,6 +284,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAHP. Its live summary and the archive/repository checks did not recover a paper identity, code or method description sufficient to rebuild the computation. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code AAOV. Its linked summary could not be retrieved, and the archive/repository checks did not recover a paper identity or method description sufficient to rebuild the computation; no usable code archive was found. No paper code was run. | wayback, software-heritage, zenodo | 2026-12-03 |
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
+| Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
 Authors' original artifact, among all attempted papers: failed 137 (did not run), not-possible 31 (no code exists to run), partial 17 (ran only through a workaround or for part of the claim), succeeded 56 (ran as documented).
 

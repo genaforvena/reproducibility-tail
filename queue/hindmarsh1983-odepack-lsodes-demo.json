@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "ODEPACK, A Systematized Collection of ODE Solvers",
+    "authors": ["Alan C. Hindmarsh"],
+    "year": 1983,
+    "doi": null,
+    "url": "https://netlib.org/odepack/opkd-sum",
+    "venue": "Scientific Computing, vol. 1 of IMACS Transactions on Scientific Computation, pp. 55-64"
+  },
+  "code": {
+    "url": "https://netlib.org/odepack/",
+    "commit": "Netlib ODEPACK distribution; fetched 2026-12-05",
+    "archive": "No packed archive. SHA-256: opkdmain.f da31255ff43e3a13c2c0ccaed51c3cd260b8ac9d9082f34b8587c9007d9a2376; opkddemos e545f949188bf3a3693acecad3f62a7e8c5476557315b6309113ef815299042a",
+    "note": "The frame item sodepack points to the central ODEPACK directory, which supplies both precision variants. This claim uses the double-precision DLSODES demonstration and its shipped sample output. No code was run."
+  },
+  "field": "numerics (ordinary differential equations)",
+  "stack": "Fortran 77",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Netlib odepack/opkddemos, DLSODES demonstration output, run with mf=10, reported solution at t=1.0: first entry of y array (0.668730E+00). The demonstration source defines the 9-by-9 sparse system and initial vector (1,2,...,9).",
+    "reference": {
+      "file": "odepack/opkddemos, DLSODES demonstration source and sample output",
+      "sha256": "e545f949188bf3a3693acecad3f62a7e8c5476557315b6309113ef815299042a",
+      "archive": "https://netlib.org/odepack/opkddemos, fetched 2026-12-05"
+    },
+    "metric": "First component of DLSODES's computed solution at t=1.0 for the shipped nine-equation sparse linear ODE demonstration.",
+    "paper_value": "Shipped result 0.668730E+00 in the DLSODES demonstration output.",
+    "values": [{"name": "DLSODES demo y(1) at t=1", "paper": 0.668730, "tol_abs": 5e-7}],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-7,
+      "basis": "Fixed before any run. The shipped reference prints this solution component to six decimal places; half a unit in the last printed place is 5e-7."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes for the small demonstration after obtaining a Fortran 77 compiler.",
+    "data_size": "No external data; the nine-equation system and initial vector are embedded in the demonstration source.",
+    "data_licence": "Public Netlib distribution; no separate code licence is stated in the files inspected."
+  },
+  "why": "The archived ODEPACK distribution includes a deterministic LSODES demonstration with a fixed sparse ODE input and a published computed solution component that requires running the solver.",
+  "registered": "2026-12-05T18:35:00Z"
+}

@@ -1,0 +1,51 @@
+== fetch: 546.gz (sha256 checked), gunzipped to /work/pre/546/546.f; gfortran into /work/env if missing
+fetch_ok
+== pass 1 (G1): the file as shipped, gfortran default optimisation, then run the test program
+build_exit=0
+19
+run_exit=0
+ CHECKOUT SOLVEBLOK ROUTINES
+ IFLAG = 1, MAXIMUM ERROR =.1192E-06
+
+ IPIVOT =   3 1 2   3 1 2   3 2 1   1 2 3   4 1 2 3
+
+  I     X(I)       ERROR(I)
+  1    1.10000  0.00000E+00
+  2    1.00000 -0.11921E-06
+  3    0.90000 -0.59605E-07
+  4    0.80000  0.00000E+00
+  5    0.70000  0.00000E+00
+  6    0.60000  0.00000E+00
+  7    0.50000  0.00000E+00
+  8    0.40000  0.00000E+00
+  9    0.30000  0.00000E+00
+ 10    0.20000  0.29802E-07
+ 11    0.10000 -0.74506E-08
+
+
+ DETERMINANT = 0.24188228E+07   ERROR = 0.75000E+00
+== pass 2 (G3): clean copy of the same file, compiled -O2, run
+build_exit=0
+run_exit=0
+ CHECKOUT SOLVEBLOK ROUTINES
+ IFLAG = 1, MAXIMUM ERROR =.1192E-06
+
+ IPIVOT =   3 1 2   3 1 2   3 2 1   1 2 3   4 1 2 3
+
+  I     X(I)       ERROR(I)
+  1    1.10000  0.00000E+00
+  2    1.00000 -0.11921E-06
+  3    0.90000 -0.59605E-07
+  4    0.80000  0.00000E+00
+  5    0.70000  0.00000E+00
+  6    0.60000  0.00000E+00
+  7    0.50000  0.00000E+00
+  8    0.40000  0.00000E+00
+  9    0.30000  0.00000E+00
+ 10    0.20000  0.29802E-07
+ 11    0.10000 -0.74506E-08
+
+
+ DETERMINANT = 0.24188228E+07   ERROR = 0.75000E+00
+== values: DETERMINANT as printed by the program, both passes (host, text only)
+VALUE DETERMINANT_546_TEST 2418822.8

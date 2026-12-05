@@ -69,6 +69,17 @@
       "why": "agrees with the record",
       "log": "reports/damore2014-reliadiff-946/evidence/replay-2026-11-27T154927Z.log",
       "seconds": 371
+    },
+    {
+      "utc": "2026-12-05T04:57:43Z",
+      "kind": "clean",
+      "values": {
+        "RELIADIFF_FCOMP_X5": 1.29653819
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/damore2014-reliadiff-946/evidence/replay-2026-12-05T045743Z.log",
+      "seconds": 249
     }
   ],
   "patch": {

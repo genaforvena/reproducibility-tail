@@ -1,0 +1,3 @@
+Command: SANDBOX_WALL_SECONDS=900 rtk bash reports/dimitriadis2011-rectangle-scan-p15/recipe.sh
+Exit: 0
+stdout: VALUE markov_rectangle_scan_probability_k15 0.99799604911293982

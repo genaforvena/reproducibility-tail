@@ -1,0 +1,3 @@
+Original-artifact disposition: not-possible.
+The registered code URL is the paper itself (arXiv:1109.3254v1), and the registration says it reports an R implementation but links no executable archive. The paper's Section 6 describes the R program, but the public arXiv page lists the paper PDF, HTML, and TeX source only. No author code archive or runnable command is supplied, so there is no original program to execute. The calculation therefore uses the explicitly allowed reimplementation route from Sections 2–6.1; this is not a failed run of author code.
+Source: https://arxiv.org/html/1109.3254v1 (Sections 2, 4, 6, 6.1; lines 60–85, 120–132, 252–268).

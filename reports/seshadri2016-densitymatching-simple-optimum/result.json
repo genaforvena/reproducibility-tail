@@ -16,7 +16,7 @@
       {
         "name": "simple_response_optimal_s_10000",
         "paper": 0.3467,
-        "tol_abs": 0.00005,
+        "tol_abs": 5e-05,
         "ours": 0.346734173021
       }
     ]
@@ -61,6 +61,17 @@
       "utc": "2026-12-05T10:58:56Z",
       "value": 0.346734173021,
       "ok": true
+    },
+    {
+      "utc": "2026-12-05T11:22:56Z",
+      "kind": "clean",
+      "values": {
+        "simple_response_optimal_s_10000": 0.346734173021
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/seshadri2016-densitymatching-simple-optimum/evidence/replay-2026-12-05T112256Z.log",
+      "seconds": 0
     }
   ]
 }

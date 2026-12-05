@@ -63,6 +63,17 @@
       "why": "agrees with the record",
       "log": "reports/deboor1980-solveblok-546/evidence/replay-2026-11-27T181049Z.log",
       "seconds": 59
+    },
+    {
+      "utc": "2026-12-05T07:05:20Z",
+      "kind": "clean",
+      "values": {
+        "DETERMINANT_546_TEST": 2418822.8
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/deboor1980-solveblok-546/evidence/replay-2026-12-05T070520Z.log",
+      "seconds": 64
     }
   ],
   "evidence": [

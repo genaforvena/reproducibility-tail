@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "title": "Analysis of the Total Least Squares Problem and Its Use in Parameter Estimation",
+    "authors": ["Sabine Van Huffel"],
+    "year": 1987,
+    "doi": null,
+    "url": "https://netlib.org/vanhuffel/dtls-doc",
+    "venue": "Doctoral dissertation, Dept. of Electrical Engineering, Katholieke Universiteit Leuven, June 1987"
+  },
+  "code": {
+    "url": "https://netlib.org/vanhuffel/",
+    "commit": "Netlib vanhuffel directory; public source and documentation files fetched 2026-12-05",
+    "archive": "No packed archive. SHA-256: dtls.f 589ff99aadfcaf8d0e8ed1562dfa9701953f4abfe4d827d556ce484e2d08dd01; dtls-doc d43d44dedea6a1615f1f2308b05637578785684fa819f5e65f7ad49a250cb722; dependencies bidiag.f 78f84b5a3c486903c6521f30795febd3657c25e995dff6cc1ed6094f0f135e89, cancel.f a94a0474def8130040b1ad05eb78b9c8f59ac3d65f532627799ad6d11817b5bd, damin.f c2a7fae1ea290d2b9ba8f7d5be0644b81470d40ebb7b7d8c4c2c9d6f1037dce7, housh.f 32abc7723ee059fd82fb767fc020622f8aaa6d64ce9b5ecaaf4423c1cfa584c4, init.f d8e2f9b353c0197e95909d677bd61173661da4dead206632345c9c4b916bf52c, tr2.f 85c0bddc8b03976c7714cf70119e5dd185eb7e6d9c56da0c807f65dc5d1c91e5",
+    "note": "The Netlib readme identifies DTLS as a primary routine and says sample driver programs are in documentation files. Follow dtls-doc sections 9.1–9.3; its program data and printed result are both shipped. This wake inspected source and documentation only and did not run code."
+  },
+  "field": "numerics (total least squares)",
+  "stack": "Fortran 77",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Netlib vanhuffel/dtls-doc, section 9.3 PROGRAM RESULTS, TLS SOLUTION, X(*, 1), first component (printed as 0.500254D+00); section 9.2 supplies the fixed input matrix.",
+    "reference": {
+      "file": "vanhuffel/dtls-doc, sections 9.2–9.3",
+      "sha256": "d43d44dedea6a1615f1f2308b05637578785684fa819f5e65f7ad49a250cb722",
+      "archive": "https://netlib.org/vanhuffel/dtls-doc, fetched 2026-12-05"
+    },
+    "metric": "First component of DTLS's computed TLS solution for the documented M=6, N=3, L=1 example.",
+    "paper_value": "Shipped result 0.500254D+00 in dtls-doc section 9.3.",
+    "values": [{"name": "DTLS example X(1,1)", "paper": 0.500254, "tol_abs": 5e-7}],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-7,
+      "basis": "Fixed before any run. The shipped driver prints this solution component to six places after the decimal point; half a unit in the last printed place is 5e-7."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes for the small 6-by-4 example after obtaining BLAS and LINPACK dependencies.",
+    "data_size": "No external data; the six-row input is embedded in dtls-doc section 9.2.",
+    "data_licence": "Public Netlib distribution; no separate code licence is stated in the files inspected."
+  },
+  "why": "The public Fortran 77 artifact includes a deterministic total-least-squares example whose documented output is computed by DTLS from a fixed nontrivial matrix.",
+  "registered": "2026-12-05T17:56:11Z"
+}

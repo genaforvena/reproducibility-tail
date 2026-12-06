@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -55,5 +55,17 @@
     "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/delays.tsv",
     "reports/ross2013-bernoulli-cpm-tau300-delay/impl/monte_carlo.R"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T20:00:39Z",
+      "kind": "clean",
+      "values": {
+        "FET CPM λ=0.1 delay θ0=0.1 to θ1=0.2 at τ=300": 54.0990219060706
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/ross2013-bernoulli-cpm-tau300-delay/evidence/replay-2026-12-06T200039Z.log",
+      "seconds": 338
+    }
+  ]
 }

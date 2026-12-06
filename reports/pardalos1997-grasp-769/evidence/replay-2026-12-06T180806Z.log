@@ -1,0 +1,27 @@
+== fetch: 769.gz (sha256 checked, gunzip); gfortran into /work/env if missing
+raw/769.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack: verbatim here-document bodies into the tree (no shell archive is executed)
+/work/tree/Doc/Makefile
+/work/tree/Doc/README
+/work/tree/Fortran77/Drivers/Sp/data
+/work/tree/Fortran77/Drivers/Sp/driver.f
+/work/tree/Fortran77/Drivers/Sp/res
+/work/tree/Fortran77/Src/Sp/src.f
+== G1 original attempt: the authors' Doc/Makefile as shipped (epcf90 and PGI flags), before any other step
+make_exit=2
+epcf90: not installed in the sandbox
+no gqaps binary produced
+== manifest pre (right after unpack, before any build step)
+== patch step: none to any source; the build below substitutes gfortran for epcf90 (build-only)
+== manifest mid (immediately before the build commands)
+== build pass: gfortran on the shipped driver and src (3 commands)
+build_exit=0
+== manifest post (after the build; the build tool rewrote nothing in the tree)
+== record the build-only patch (proves pre == mid and that the build commands are the recipe's)
+pardalos1997-grasp-769: patch kind build-only: compared 3; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+== run pass 1: fresh run directory, timeout 120, data on stdin
+== run pass 2: fresh run directory, same built binary, same seed
+OBSERVED pass1 cost 4490
+OBSERVED pass2 cost 4490
+VALUE best QAP cost (GRASP, seed 270001) 4490

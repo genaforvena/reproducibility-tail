@@ -1,0 +1,6 @@
+== fetch authors sources and pinned compiler in sandbox
+mp.f: OK
+test1.f: OK
+== apply documented machine-dependent character unpacking compatibility and build/run twice
+patching file mp.f
+VALUE sqrt(2) to 40 decimal places 1.4142135623730950488016887242096980785697

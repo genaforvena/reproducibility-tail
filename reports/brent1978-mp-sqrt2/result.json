@@ -42,9 +42,13 @@
     "archive_sha256": null,
     "compared": 2,
     "ours": {
-      "modified": ["mp.f"],
+      "modified": [
+        "mp.f"
+      ],
       "removed": [],
-      "added": ["istkpr.f"]
+      "added": [
+        "istkpr.f"
+      ]
     },
     "tool": {
       "modified": [],
@@ -74,7 +78,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "Two clean builds and full TEST runs at -O0 produced the exact registered sqrt(2) string; all 33 printed constants match the authors' expected-output comment."
   },
@@ -104,5 +108,17 @@
     "reports/brent1978-mp-sqrt2/impl/mpupw-charlen.patch",
     "reports/brent1978-mp-sqrt2/impl/istkpr.f"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T01:56:28Z",
+      "kind": "clean",
+      "values": {
+        "sqrt(2) to 40 decimal places": "1.4142135623730950488016887242096980785697"
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/brent1978-mp-sqrt2/evidence/replay-2026-12-06T015628Z.log",
+      "seconds": 63
+    }
+  ]
 }

@@ -70,6 +70,17 @@
       "why": "agrees with the record",
       "log": "reports/laurie1982-cubtri-584/evidence/replay-2026-11-27T124154Z.log",
       "seconds": 74
+    },
+    {
+      "utc": "2026-12-06T10:25:13Z",
+      "kind": "clean",
+      "values": {
+        "cubtri_int4_eps1e-3": 0.691810429096
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/laurie1982-cubtri-584/evidence/replay-2026-12-06T102513Z.log",
+      "seconds": 60
     }
   ]
 }

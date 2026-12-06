@@ -1,0 +1,18 @@
+== fetch: 584.gz (sha256 checked, gunzip); gfortran 16 into /work/env16 if missing
+/work/584.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== unpack: the single source file into the tree (verbatim copy; nothing is executed)
+456 /work/tree/584.f
+== manifest pre (right after unpack, before any patch)
+== G1 original attempt: the file as shipped, one gfortran compile and link, no change
+   80 |      * 5X, 9(1H-), 5X, 14(1H-), 4X, 14(1H-), 4X, 11(1H-)/)              MAN  770
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+gfortran exit=0
+== patch step: none
+tree identical to archive member
+== manifest mid (immediately before the run)
+== run pass 1: the shipped driver as built (original), timeout 300
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+1:run_exit=0
+== manifest post (after the run)
+VALUE cubtri_int4_eps1e-3 0.69181042909599999

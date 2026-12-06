@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "na",
     "G3": "pass",
-    "G5": "na",
+    "G5": "fail",
     "G6": "na",
     "cross_check": "pass"
   },
@@ -47,7 +47,29 @@
     "reports/robinson2014-broom-tidy-lm/evidence/source-inspection.txt",
     "reports/robinson2014-broom-tidy-lm/evidence/conda-lock.txt",
     "reports/robinson2014-broom-tidy-lm/impl/run.R",
-    "reports/robinson2014-broom-tidy-lm/evidence/recipe-attempt-01.txt"
+    "reports/robinson2014-broom-tidy-lm/evidence/recipe-attempt-01.txt",
+    "reports/robinson2014-broom-tidy-lm/evidence/replay-not-run-2026-12-06T193934Z.log",
+    "reports/robinson2014-broom-tidy-lm/evidence/replay-2026-12-06T194132Z.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T19:39:34Z",
+      "kind": "not-run",
+      "exit": 22,
+      "log": "reports/robinson2014-broom-tidy-lm/evidence/replay-not-run-2026-12-06T193934Z.log",
+      "why": "recipe exited 22 before printing any value",
+      "seconds": 68
+    },
+    {
+      "utc": "2026-12-06T19:41:32Z",
+      "kind": "clean",
+      "values": {
+        "wt_coefficient_estimate": -5.047981982843277
+      },
+      "ok": false,
+      "why": "recipe printed no VALUE line for ['wt coefficient estimate']",
+      "log": "reports/robinson2014-broom-tidy-lm/evidence/replay-2026-12-06T194132Z.log",
+      "seconds": 57
+    }
+  ]
 }

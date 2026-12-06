@@ -11,3 +11,9 @@
 G1, G2, G3 pass; G5 remains scheduled for the independent clean replay duty. G6 is not applicable.
 
 The first clean-recipe attempt failed at conda environment installation because the explicit lock capture included a display header. The failure and recovery are preserved in `evidence/recipe-attempt-01.txt`; the corrected full recipe passed from a clean scratch directory.
+
+## Replay observation — 2026-12-06
+
+The first scheduled replay did not run the recipe to a value: the pinned paper archive fetch returned HTTP 500 (`evidence/replay-not-run-2026-12-06T193934Z.log`). A sandboxed fetch check later downloaded that same archive with the registered SHA-256, so I retried once. The clean recipe then installed and ran the authors' source and printed `-5.047981982843277` twice, matching the recorded number. Replay nevertheless marked G5 failed because the recipe printed the value name `wt_coefficient_estimate` while the registered claim name is `wt coefficient estimate`; replay matches the full name exactly (`evidence/replay-2026-12-06T194132Z.log`).
+
+I corrected the recipe's label to the registered claim name. The CHANGED entry is retained, and this corrected recipe still needs a future clean replay before G5 can pass. The numeric observation did not change; the failed replay reflects the name mismatch.

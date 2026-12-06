@@ -1,0 +1,310 @@
+make: Compiling model source file
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Circular netcdf.inc <- netcdf.inc dependency dropped.
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+inptp.f:214:35:
+
+  157 |       CALL NCVGT1(CDFID,CASEID,DIMS,CASE,IRET)
+      |                                    2
+......
+  214 |       CALL NCVGT1(CDFID,ROTID,DIMS,ANGLE,IRET)
+      |                                   1
+Warning: Type mismatch between actual argument at (1) and actual argument at (2) (REAL(8)/INTEGER(4)).
+make: Compiling model source file
+input.f:146:0:
+
+  146 |      $          ' THAN NN AND MM IN FILE ''PARAMS.i'':',/,
+Warning: Legacy Extension: Missing comma in FORMAT string at (1)
+input.f:154:0:
+
+  154 |      $          ' EQUAL MM+NN IN FILE ''PARAMS.i'':',/,
+Warning: Legacy Extension: Missing comma in FORMAT string at (1)
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+outptp.f:123:48:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2
+......
+  123 |          TIMEID = NCVDEF(CDFID,'time',NCFLOAT,1,DIMS,IRET)
+      |                                                1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:131:53:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2  
+......
+  131 |          ZETAID = NCVDEF(CDFID,'vorticity',NCFLOAT,4,DIMS,IRET)
+      |                                                     1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:132:54:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2   
+......
+  132 |          DIVID  = NCVDEF(CDFID,'divergence',NCFLOAT,4,DIMS,IRET)
+      |                                                      1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:133:56:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2     
+......
+  133 |          PHIID  = NCVDEF(CDFID,'geopotential',NCFLOAT,4,DIMS,IRET)
+      |                                                        1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:184:38:
+
+  156 |          CALL NCVPT1(CDFID,CASEID,DIMS,ICOND,IRET)
+      |                                       2
+......
+  184 |          CALL NCVPT1(CDFID,ROTID,DIMS,ALPHA,IRET)
+      |                                      1
+Warning: Type mismatch between actual argument at (1) and actual argument at (2) (REAL(8)/INTEGER(4)).
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+velvct.f:491:72:
+
+  491 |       IF (NSET) 101,102,106
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+velvct.f:509:72:
+
+  509 |       IF (NX-NY) 103,105,104
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+velvct.f:546:72:
+
+  546 |             IF (ISP-2) 109,111,110
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+velvct.f:591:72:
+
+  591 |             IF (ISP-1) 121,119,120
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+velvct.f:592:72:
+
+  592 |   119       IF (UI-SPV1) 121,122,121
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling NAG integration replacement file
+../lib/adquad.f:253:72:
+
+  253 |      1    106,106,101
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+make: Compiling ECMWF FFT replacement file
+make: Compiling NetCDF Dummy Definitions
+make: Compiling NCAR Graphics Dummy Definitions
+make: Linking object modules and libraries

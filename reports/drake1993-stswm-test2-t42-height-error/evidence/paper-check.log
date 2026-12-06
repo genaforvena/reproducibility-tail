@@ -1,0 +1,101 @@
+8f05d5f16c6865a17ff703fb35f2dfc2444cfa442cbb170ac3d466c663d5d052  /work/shallow.tex
+45-\section{Comparison of Algorithms and Computing Platforms}
+46-
+47:Table 1 gives a comparison of methods by accuracy and computational
+48-performance.
+49-In Table 1, execution time is given in seconds and represents
+50-the best measurement of how long it takes to perform a 5 day
+51-integration on a dedicated machine.  Dedicated time is not
+52-always available and measurements of time are often peculiar to a given
+53-installation.  
+54:The accuracy reported is the normalized $l_2 (h)$ error as requested
+55-in \cite[eq. 83]{Williamson-Drake}.
+56-Gflops is an estimate of the number of floating point operations performed
+57-per second during the integration.  Hardware performance monitors are
+58-the preferred measurement method. 
+59-
+60-\begin{table}[htbp]
+61-\begin{tabular}{||rrrrrrrr||}  \hline
+62:Algorithm & Resol. & Machine & $P$ & Accuracy & Gflops & Execution & Notes \\
+63-& . & & & & & Time (sec) & \\
+64-\hline
+65:Spectral & T42 & Y-MP & 1 & $10^{-10}$ & 0.162 & 3.5 & 1 \\
+66:Spectral & T42 & Y-MP & 6 & $10^{-10}$ & 0.567 & 1.0 & 2 \\
+67-\hline
+68:Spectral & T213 & Y-MP & 1 & $10^{-10}$ & 0.215 & 690.0 & 2 \\
+69:Spectral & T213 & Y-MP & 6 & $10^{-10}$ & 1.210 & 130.0 & 2 \\
+70-\hline
+71:TIG Model & 2562 & C90 & 1 & $2.5 \times 10^{-4}$& 0.087 & 20.4 & 3 \\
+72-\hline
+73:A-L   & $72 \times 44$ & C90& 1 & $2.5 \times 10^{-4}$ & 0.351 & 3.9 & 4 \\
+74-\hline
+75:Icosohedral PIC & 10242 & Y-MP & 1 & $7.5 \times 10^{-4}$ & 0.103 & 26.0 & 5 \\
+76-\hline
+77-\end{tabular}
+78:\caption{Best CPU time - Accuracy for Test Case 2}
+79-\end{table}
+80-
+81-Table 2 compares the parallel performance of methods.   $P$ is the
+82-number of processors used in the computation and $S_P$ is the
+83-parallel speed up with $P$ processors over a single processor time.
+84-If $T_P$ denotes the execution time for $P$ processors, then
+85-$S_P = \frac{T_1}{T_P}$.  The parallel efficiency is given by
+86-$E_P = \frac{S_p}{P}$.
+87-\begin{table}[htbp]
+88-\begin{tabular}{||rrrrrrrr||}  \hline
+89-Algorithm & Resol. & Machine & $P$ & $S_P$ & $E_P$ &  Execution  &  Notes \\
+90-&  & & & & & Time (sec)  &   \\
+91-\hline
+92:Spectral & T42 & Y-MP & 6 & 3.5 & 0.58 & 1.0 & 2 \\
+93:Spectral & T213 & Y-MP & 6 & 5.4 & 0.90 & 130.0 & 2 \\
+94-\hline
+95-Spectral & T21 & iPSC/860 & 64 & 5.6 & 0.08 & 1.37 & 6 \\
+96-Spectral & T42 & iPSC/860 & 128 & 18.4 & 0.14 & 3.92 & 6 \\
+97-Spectral & T85 & iPSC/860 & 128 & 49.6 & 0.39 & 16.9 & 6 \\
+98-\hline
+99-\end{tabular}
+100-\caption{Parallel Performance on Test Case 2}
+101-\end{table}
+102-
+103-\section{Notes}
+104-
+105-\begin{enumerate}
+106-\item Results of STSWM \cite{Jakob-Hack}. Solution exactly representable
+107:in spectral expansion so accuracy not representative.  The Y-MP results
+108-were calculated in 64bit arithmetic.
+109-\item Rudy Jacob's results of multitasked STSWM reported at the Third CHAMMP
+110-Workshop on Numerical Solution of PDE's in Spherical Geometry.
+111-\item TIG is the twisted icosahedral grid method described in
+112-\cite{Heikes-Randall}.  Execution time estimated from 600 sec
+113-timesteps at 0.0284 sec/step on test case 5.
+114-\item Arakawa-Lamb as described in 
+115-\cite{Heikes-Randall}.  Execution time estimated from 600 sec
+116-timesteps at 0.0284 sec/step on test case 5.
+117-\item The PIC method is applied on an icosahedral grid of 10242
+118-points.  90 timesteps were taken for the 5 day simulation.
+119-Results presented by John Baumgardner at the Third CHAMMP
+120-Workshop on Numerical Solution of PDE's in Spherical Geometry.
+121:\item The Intel iPSC/860 results are 32bit arithmetic with accuracy
+122:$O(10^{-5})$.  The T21 case required 90 timesteps, T42  -- 180,
+123-and T85 -- 360, for the five day integration.
+124-\end{enumerate}
+125-
+126-\section{Literature}
+127-
+128-Seven test cases were proposed in \cite{Williamson-Drake}.  These
+129-cases collect several tests common in the literature but particularly
+130-follow work in \cite{Browning-Hack-Swarztrauber}.  A code to solve
+131-the shallow water equations using the spectral transform method (STSWM) is
+132-described in \cite{Hack-Jakob}.  High resolution test case solutions
+133-using the spectral code STSWM are given in \cite{Jakob-Hack}.
+134-
+135-The report \cite{Heikes-Randall} compares solutions using an icosahedral
+136-grid twisted to maintain grid symmetry between hemispheres.  
+137-Parallel algorithms for the spectral transform are discussed in
+138-\cite{Worley-PartI,Walker-PartII}.
+139-
+140-
+141-\bibliographystyle{plain}
+142-\bibliography{shallow}
+143-
+144-\end{document}             % End of document.

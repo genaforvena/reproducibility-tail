@@ -1,0 +1,474 @@
+/work/stswm.tgz: OK
+/work/micromamba.tar.bz2: OK
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.1 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+
+Transaction
+
+  Prefix: /work/gfortran-env
+
+  Updating specs:
+
+   - gfortran_linux-64=16.2.0=hf502a2e_4
+
+
+  Package                     Version  Build                 Channel           Size
+─────────────────────────────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                 4.5  20_gnu                conda-forge     Cached
+  + binutils_impl_linux-64     2.46.1  default_hfdba357_103  conda-forge     Cached
+  + binutils_linux-64          2.46.1  default_h4852527_103  conda-forge     Cached
+  + gcc_impl_linux-64          16.2.0  h9891192_7            conda-forge     Cached
+  + gcc_linux-64               16.2.0  h0ab548f_4            conda-forge     Cached
+  + gfortran_impl_linux-64     16.2.0  hf930d89_7            conda-forge     Cached
+  + gfortran_linux-64          16.2.0  hf502a2e_4            conda-forge     Cached
+  + kernel-headers_linux-64    6.12.0  he073ed8_6            conda-forge     Cached
+  + ld_impl_linux-64           2.46.1  default_hbd61a6d_103  conda-forge     Cached
+  + libgcc                     16.2.0  ha9f2e26_7            conda-forge     Cached
+  + libgcc-devel_linux-64      16.2.0  he3ce08f_107          conda-forge     Cached
+  + libgfortran5               16.2.0  h6b99dfc_7            conda-forge     Cached
+  + libgomp                    16.2.0  he0feb66_7            conda-forge     Cached
+  + libsanitizer               16.2.0  h3048135_7            conda-forge     Cached
+  + libstdcxx                  16.2.0  h934c35e_7            conda-forge     Cached
+  + libstdcxx-devel_linux-64   16.2.0  h86e191b_107          conda-forge     Cached
+  + libzlib                     1.3.2  hc0fcb76_4            conda-forge     Cached
+  + sysroot_linux-64             2.39  hc4b9eeb_6            conda-forge     Cached
+  + tzdata                      2026e  h5d301ff_0            conda-forge     Cached
+  + zstd                        1.5.7  hb78ec9c_7            conda-forge     Cached
+
+  Summary:
+
+  Install: 20 packages
+
+  Total download: 0 B
+
+─────────────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking kernel-headers_linux-64-6.12.0-he073ed8_6
+Linking libgcc-devel_linux-64-16.2.0-he3ce08f_107
+Linking libstdcxx-devel_linux-64-16.2.0-h86e191b_107
+Linking tzdata-2026e-h5d301ff_0
+Linking sysroot_linux-64-2.39-hc4b9eeb_6
+Linking libgomp-16.2.0-he0feb66_7
+Linking libzlib-1.3.2-hc0fcb76_4
+Linking _openmp_mutex-4.5-20_gnu
+Linking zstd-1.5.7-hb78ec9c_7
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking ld_impl_linux-64-2.46.1-default_hbd61a6d_103
+Linking libgfortran5-16.2.0-h6b99dfc_7
+Linking libstdcxx-16.2.0-h934c35e_7
+Linking binutils_impl_linux-64-2.46.1-default_hfdba357_103
+Linking libsanitizer-16.2.0-h3048135_7
+Linking binutils_linux-64-2.46.1-default_h4852527_103
+Linking gcc_impl_linux-64-16.2.0-h9891192_7
+Linking gfortran_impl_linux-64-16.2.0-hf930d89_7
+Linking gcc_linux-64-16.2.0-h0ab548f_4
+Linking gfortran_linux-64-16.2.0-hf502a2e_4
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate /work/gfortran-env
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /work/gfortran-env mycommand
+
+make: Compiling model source file
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+inptp.f:214:35:
+
+  157 |       CALL NCVGT1(CDFID,CASEID,DIMS,CASE,IRET)
+      |                                    2
+......
+  214 |       CALL NCVGT1(CDFID,ROTID,DIMS,ANGLE,IRET)
+      |                                   1
+Warning: Type mismatch between actual argument at (1) and actual argument at (2) (REAL(8)/INTEGER(4)).
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+outptp.f:123:48:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2
+......
+  123 |          TIMEID = NCVDEF(CDFID,'time',NCFLOAT,1,DIMS,IRET)
+      |                                                1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:131:53:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2  
+......
+  131 |          ZETAID = NCVDEF(CDFID,'vorticity',NCFLOAT,4,DIMS,IRET)
+      |                                                     1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:132:54:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2   
+......
+  132 |          DIVID  = NCVDEF(CDFID,'divergence',NCFLOAT,4,DIMS,IRET)
+      |                                                      1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:133:56:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2     
+......
+  133 |          PHIID  = NCVDEF(CDFID,'geopotential',NCFLOAT,4,DIMS,IRET)
+      |                                                        1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:184:38:
+
+  156 |          CALL NCVPT1(CDFID,CASEID,DIMS,ICOND,IRET)
+      |                                       2
+......
+  184 |          CALL NCVPT1(CDFID,ROTID,DIMS,ALPHA,IRET)
+      |                                      1
+Warning: Type mismatch between actual argument at (1) and actual argument at (2) (REAL(8)/INTEGER(4)).
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling NAG integration replacement file
+make: Compiling ECMWF FFT replacement file
+make: Compiling NetCDF Dummy Definitions
+make: Compiling NCAR Graphics Dummy Definitions
+make: Linking object modules and libraries
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+inptp.f:214:35:
+
+  157 |       CALL NCVGT1(CDFID,CASEID,DIMS,CASE,IRET)
+      |                                    2
+......
+  214 |       CALL NCVGT1(CDFID,ROTID,DIMS,ANGLE,IRET)
+      |                                   1
+Warning: Type mismatch between actual argument at (1) and actual argument at (2) (REAL(8)/INTEGER(4)).
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+outptp.f:123:48:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2
+......
+  123 |          TIMEID = NCVDEF(CDFID,'time',NCFLOAT,1,DIMS,IRET)
+      |                                                1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:131:53:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2  
+......
+  131 |          ZETAID = NCVDEF(CDFID,'vorticity',NCFLOAT,4,DIMS,IRET)
+      |                                                     1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:132:54:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2   
+......
+  132 |          DIVID  = NCVDEF(CDFID,'divergence',NCFLOAT,4,DIMS,IRET)
+      |                                                      1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:133:56:
+
+  120 |          CASEID = NCVDEF(CDFID,'testcase',NCLONG,0,0,IRET)
+      |                                                   2     
+......
+  133 |          PHIID  = NCVDEF(CDFID,'geopotential',NCFLOAT,4,DIMS,IRET)
+      |                                                        1
+Warning: Rank mismatch between actual argument at (1) and actual argument at (2) (scalar and rank-1)
+outptp.f:184:38:
+
+  156 |          CALL NCVPT1(CDFID,CASEID,DIMS,ICOND,IRET)
+      |                                       2
+......
+  184 |          CALL NCVPT1(CDFID,ROTID,DIMS,ALPHA,IRET)
+      |                                      1
+Warning: Type mismatch between actual argument at (1) and actual argument at (2) (REAL(8)/INTEGER(4)).
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling NAG integration replacement file
+make: Compiling ECMWF FFT replacement file
+make: Compiling NetCDF Dummy Definitions
+make: Compiling NCAR Graphics Dummy Definitions
+make: Linking object modules and libraries
+drake1993-stswm-test2-t42-height-error: patch kind build-only: compared 78; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+VALUE T42_case2_normalized_l2_height_error 1.281415471E-11
+VALUE T42_case2_normalized_l2_height_error 1.281415471E-11

@@ -1,0 +1,13 @@
+make: Circular netcdf.inc <- netcdf.inc dependency dropped.
+make: Compiling model source file
+netcdf.inc:10:52:
+
+   10 |       parameter(XDRDINF = 1.797693134862315900e+308)
+      |                                                    1
+Error: Real constant overflows its kind at (1)
+netcdf.inc:29:25:
+
+   29 |       parameter(FILDOUB = XDRDINF)
+      |                         1
+Error: Parameter 'xdrdinf' at (1) has not been declared or is a variable, which does not reduce to a constant expression
+make: *** [makefile:142: infld.o] Error 1

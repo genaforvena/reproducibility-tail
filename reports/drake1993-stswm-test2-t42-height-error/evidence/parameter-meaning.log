@@ -1,0 +1,112 @@
+/work/unpack/docu/description.txt-138-then an initial conservation analysis is done by NRGTCS,
+/work/unpack/docu/description.txt-139-followed by an initial error analysis by ERRANL. The spectral
+/work/unpack/docu/description.txt-140-coefficients of the initial state are computed by SHTRNS and ZD.
+/work/unpack/docu/description.txt:141:If the NAMELIST parameter TAUO is set less than or equal TAUE,
+/work/unpack/docu/description.txt-142-the initial spectral coefficients are written to a file by OUTPTP. 
+/work/unpack/docu/description.txt-143-Similarly, if the NAMELIST parameter SPCFRQ is set less than
+/work/unpack/docu/description.txt:144:or equal TAUE, a spectral analysis is done by SPCANL.
+/work/unpack/docu/description.txt-145-
+/work/unpack/docu/description.txt-146-The main loop of the program begins at label 500, where NSTEP
+/work/unpack/docu/description.txt-147-is incremented for each time step, and TAU contains the model
+--
+/work/unpack/docu/description.txt-160-between output of spectral coefficients in routine OUTSPC.
+/work/unpack/docu/description.txt-161-
+/work/unpack/docu/description.txt-162-This main loop is continued until the model time TAU is larger 
+/work/unpack/docu/description.txt:163:than the model duration (parameter TAUE) of 120 hours.
+/work/unpack/docu/description.txt-164-Finally, the time series of the conservation analysis and 
+/work/unpack/docu/description.txt-165-error analysis are plotted with calls to NRGTCS and ERRANL.
+/work/unpack/docu/description.txt-166-
+--
+/work/unpack/docu/description.txt-230-In file PARAMS.i:
+/work/unpack/docu/description.txt-231-
+/work/unpack/docu/description.txt-232-NGRPHS: maximum number of data points for conservation analysis plots 
+/work/unpack/docu/description.txt:233:        (quotient TAUE/EQYFRQ) and error analysis plots (quotient
+/work/unpack/docu/description.txt:234:        TAUE/ERRFRQ).  (Default: 1100)
+/work/unpack/docu/description.txt-235-
+/work/unpack/docu/description.txt-236-In file CPCNRC.f:
+/work/unpack/docu/description.txt-237-
+--
+/work/unpack/docu/description.txt-290-potential enstrophy. In addition a time series for a midlatitude
+/work/unpack/docu/description.txt-291-point is generated for gravity wave analysis. These are measured as 
+/work/unpack/docu/description.txt-292-defined by the test set paper. To disable this analysis, set higher 
+/work/unpack/docu/description.txt:293:than TAUE. (Default: 3.0 hours)
+/work/unpack/docu/description.txt-294-
+/work/unpack/docu/description.txt-295-   ERRFRQ is the time interval in hours between error analysis of the
+/work/unpack/docu/description.txt-296-model state. The L_{1}, L_{2} and L_{\infty} errors of height and 
+--
+/work/unpack/docu/description.txt-298-In addition, relative errors of height minimum, maximum, average and 
+/work/unpack/docu/description.txt-299-variance are computed. For the test cases for that no analytic solution 
+/work/unpack/docu/description.txt-300-is known, a reference solution is generated from spectral coefficients 
+/work/unpack/docu/description.txt:301:in a file. To disable this analysis, set higher than TAUE. 
+/work/unpack/docu/description.txt-302-(Default: 24.0 hours)
+/work/unpack/docu/description.txt-303-
+/work/unpack/docu/description.txt-304-   SPCFRQ is the time interval in hours between spectral analysis
+/work/unpack/docu/description.txt-305-of the kinetic energy and geopotential of the model state. To disable
+/work/unpack/docu/description.txt:306:this analysis, set higher than TAUE. (Default: 999.0 hours)
+/work/unpack/docu/description.txt-307-
+/work/unpack/docu/description.txt:308:   TAUE is the length in hours of the experiment. (Default: 120.0 hours)
+/work/unpack/docu/description.txt-309-
+/work/unpack/docu/description.txt-310-   TAUO is the time interval in hours between output of the model
+/work/unpack/docu/description.txt-311-state as spectral coefficients to a file, to be used as a reference
+/work/unpack/docu/description.txt:312:solution. To disable spectral output, set higher than TAUE.
+/work/unpack/docu/description.txt-313-(Default: 999.0 hours)
+/work/unpack/docu/description.txt-314-
+/work/unpack/docu/description.txt-315-   GPHFRQ is the time interval in hours between 2D plots of the
+/work/unpack/docu/description.txt-316-model state, analytic solution and error. To disable these 2D plots,
+/work/unpack/docu/description.txt:317:set higher than TAUE. (Default: 24.0 hours)
+/work/unpack/docu/description.txt-318-   
+/work/unpack/docu/description.txt-319-   AFC is the Asselin filter coefficient that can be used to prevent
+/work/unpack/docu/description.txt-320-modal splitting between even and odd time steps caused by the 
+--
+/work/unpack/docu/description.txt-427-including the initial model state, and the results are written 
+/work/unpack/docu/description.txt-428-to standard output.
+/work/unpack/docu/description.txt-429-To disable this output, set the NAMELIST parameters higher than the
+/work/unpack/docu/description.txt:430:model length parameter TAUE.
+/work/unpack/docu/description.txt-431-The output from these analysis routines should be self-descriptive
+/work/unpack/docu/description.txt-432-and can be used for postprocessing.
+/work/unpack/docu/description.txt-433-
+--
+/work/unpack/docu/description.txt-656- EGYFRQ =   3.0,      ; time interval (hour) of conservation analysis
+/work/unpack/docu/description.txt-657- ERRFRQ =   24.0,     ; time interval (hour) of L-error analysis
+/work/unpack/docu/description.txt-658- SPCFRQ =   999.0,    ; time interval (hour) of spectral analysis
+/work/unpack/docu/description.txt:659: TAUE   =   120.0,    ; model termination time (hour)
+/work/unpack/docu/description.txt-660- TAUO   =   999.0,    ; time interval (hour) of spectral output to file
+/work/unpack/docu/description.txt-661- GPHFRQ =   24.0,     ; time interval (hour) of plots
+/work/unpack/docu/description.txt-662- AFC    =   0.0,      ; Asselin filter coefficient
+--
+/work/unpack/src/input.f-66-C                                                                     *        
+/work/unpack/src/input.f-67-C----- Namelist Input Blocks -------------------------------------------
+/work/unpack/src/input.f-68-C                                                                               
+/work/unpack/src/input.f:69:      NAMELIST /EXPDEF/ DT, SITS, AFC, TAUE, TAUO, GPHFRQ, SPCFRQ,
+/work/unpack/src/input.f-70-     $                  FORCED, MOMENT, EGYFRQ, ERRFRQ, ICOND
+/work/unpack/src/input.f-71-C
+/work/unpack/src/input.f-72-      NAMELIST /PHYVAR/ A, OMEGA, GRAV, HDC, ALPHA
+--
+/work/unpack/src/input.f-95-C        AFC    => ASSELIN FILTER PARAMETER                                     
+/work/unpack/src/input.f-96-C        TAU    => CURRENT MODEL TIME (IN HOURS)                                
+/work/unpack/src/input.f-97-C        TAUO   => FREQUENCY OF PRINTED OUTPUT (IN HOURS)                       
+/work/unpack/src/input.f:98:C        TAUE   => END OF MODEL RUN (IN HOURS)                                  
+/work/unpack/src/input.f-99-C        SITS   => LOGICAL FLAG FOR SEMI-IMPLICIT TIME DIFFERENCING             
+/work/unpack/src/input.f-100-C        GPHFRQ => FREQUENCY OF DETAILED GRAPHICAL OUTPUT (IN HOURS)            
+/work/unpack/src/input.f-101-C        EPS    => MACHINE ACCURACY OF FLOATING POINT REPRESENTATION            
+--
+/work/unpack/src/input.f-113-      DT     = 2400.0
+/work/unpack/src/input.f-114-      AFC    = 0.000                                                            
+/work/unpack/src/input.f-115-      TAUO   = 999.0                                                           
+/work/unpack/src/input.f:116:      TAUE   = 120.0                                                           
+/work/unpack/src/input.f-117-      SITS   = .TRUE.                                                          
+/work/unpack/src/input.f-118-      GPHFRQ = 24.0                                                          
+/work/unpack/src/input.f-119-      FORCED = .FALSE.                                                          
+--
+34: ERRANL: ERROR ESTIMATES FOR NSTEP =    1, TAU =   0.25 HRS
+36: L1 =  7.446024512E-15, L2 =  6.758397111E-14 L(INF) =  1.170862398E-12
+38: L1 =  4.736221897E-13, L2 =  6.033570709E-13 L(INF) =  3.926824165E-12
+42: ERRANL: ERROR ESTIMATES FOR NSTEP =    2, TAU =   0.50 HRS
+44: L1 =  8.255453089E-15, L2 =  5.036574534E-14 L(INF) =  6.555706593E-13
+46: L1 =  5.038731372E-13, L2 =  8.049697449E-13 L(INF) =  6.788755867E-12
+50: ERRANL: ERROR ESTIMATES FOR NSTEP =    3, TAU =   0.75 HRS
+52: L1 =  1.541576447E-14, L2 =  9.951883924E-14 L(INF) =  1.304920188E-12
+54: L1 =  9.523361286E-13, L2 =  1.286983902E-12 L(INF) =  9.444936494E-12
+58: ERRANL: ERROR ESTIMATES FOR NSTEP =    4, TAU =   1.00 HRS
+60: L1 =  1.549660472E-14, L2 =  8.857922922E-14 L(INF) =  8.456944959E-13
+62: L1 =  9.956370787E-13, L2 =  1.526391909E-12 L(INF) =  1.263353459E-11

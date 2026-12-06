@@ -1,0 +1,3 @@
+make: Compiling model source file
+/bin/sh: 4: f77: not found
+make: *** [makefile:142: advect.o] Error 127

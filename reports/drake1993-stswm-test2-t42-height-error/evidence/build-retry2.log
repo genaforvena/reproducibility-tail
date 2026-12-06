@@ -1,0 +1,149 @@
+make: Compiling model source file
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+finit.i:22:24:
+
+   22 |       COMMON  / CONST2 / R
+      |                        1
+Warning: Padding of 4 bytes required before 'alfa' in COMMON 'const2' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+tdvars.i:21:23:
+
+   21 |       COMMON / TDVARS / LNM1, LN, LNP1, PHIBAR
+      |                       1
+Warning: Padding of 4 bytes required before 'phibar' in COMMON 'tdvars' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Compiling model source file
+trnsfm.i:25:24:
+
+   25 |       COMMON  / TRNSFM / IFAX, LDIAG
+      |                        1
+Warning: Padding of 4 bytes required before 'thta' in COMMON 'trnsfm' at (1); reorder elements or use '-fno-align-commons' [-Walign-commons]
+make: Compiling model source file
+make: Compiling model source file
+make: Circular netcdf.inc <- netcdf.inc dependency dropped.
+make: Compiling model source file
+netcdf.inc:10:52:
+
+   10 |       parameter(XDRDINF = 1.797693134862315900e+308)
+      |                                                    1
+Error: Real constant overflows its kind at (1)
+netcdf.inc:29:25:
+
+   29 |       parameter(FILDOUB = XDRDINF)
+      |                         1
+Error: Parameter 'xdrdinf' at (1) has not been declared or is a variable, which does not reduce to a constant expression
+make: *** [makefile:142: infld.o] Error 1

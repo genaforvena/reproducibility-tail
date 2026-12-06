@@ -1,0 +1,644 @@
+File: README
+
+
+SPECTRAL TRANSFORM SHALLOW WATER MODEL (Version 2.0)
+Copyright (C) 1992
+University Corporation for Atmospheric Research
+All Rights Reserved
+
+       Ruediger Jakob
+National Center for Atmospheric Research
+    Boulder, CO 80307-3000
+
+         August 1992
+
+
+Contents
+--------
+
+1. Software Distribution Conditions
+2. Description of Software
+3. Directory of Files
+4. Corrections and Changes
+
+
+1. Software Distribution Conditions
+-----------------------------------
+
+This spectral transform shallow water model (STSWM) is made available
+``as is'' without warranty, expressed or implied, as to its suitability
+for general purpose applications. The source code has been made available 
+for scientific research and educational purposes only, and should not
+be construed to be in the public domain. UCAR does not indemnify any 
+infringement of copyright, patent, or trademark through use or 
+modification of this software. NCAR/CGD Division support for the software 
+is limited to copies of the source code and the distribution of 
+a technical note (i.e. no consulting support will be provided).
+
+NCAR should be acknowledged as the source of the software used in any
+resulting research or publications. If users make substantial
+modifications to the model source code, any references in publications
+of simulation results should clearly indicate that it is a derivative
+of the NCAR STSWM. Users are requested to send reprints of their work 
+with this model when available to the NCAR CGD Division Office.
+
+
+2. Description of Software
+--------------------------
+
+This software is based on the NCAR Technical Note TN-343+STR
+``Description of a Global Shallow Water Model Based on the Spectral
+Transform Method'' by J.J. Hack and R. Jakob.
+A detailed "Description of Software for the Spectral
+Transform Shallow Water Model" can be found in the text file
+'description.txt' in directory 'docu'. Please read this document 
+carefully, as it explains how to compile and run the code, 
+and what input and output files are used by the model. 
+
+In addition to the source code, the following libraries and 
+subroutines are used: NCAR Graphics library, Fast Fourier Transform 
+and adaptive quadrature routines, and the NetCDF library for portable 
+storage of reference solutions. The following paragraphs explain how 
+to obtain these codes:
+
+Fast Fourier Transform 
+
+The model uses the Fast Fourier Transform routines SET99 and
+FFT991 from the European Center for Medium Range Weather
+Forecasting (ECMWF). A FORTRAN version of these routines can be
+obtained via anonymous FTP from the machine 'ftp.ucar.edu',
+file 'dsl/lib/ecmfft/fft99f.f'. A modified version of this
+code has been copied into directory 'lib'.
+
+Integration Routine
+
+The model uses an adaptive quadrature routine
+D01AHE from the Numerical Algorithms Group (NAG) library, Mark 14.
+A FORTRAN version with a similar functionality can be
+obtained via anonymous FTP from the machine 'ftp.ucar.edu',
+file 'dsl/lib/ncarm/adquad.f'. A modified version which has the 
+same name and interface as D01AHE has been copied into 
+directory 'lib'.
+
+NCAR Graphics Library
+
+For obtaining a copy of the NCAR graphics package, please contact
+the Scientific Computing Division at NCAR, phone: (303) 497-1201
+or send email to scdinfo@ncar.ucar.edu. This is the only library
+that is not available free of charge.
+
+NetCDF Library
+
+The NetCDF software is distributed via anonymous FTP by the Unidata
+Program Center. For UNIX systems, a compressed tar file can be
+accessed (in binary mode) from the file pub/netcdf.tar.Z in the
+anonymous FTP directory of the machine unidata.ucar.edu.
+VMS sites can get a backup saveset of the same software from the
+anonymous FTP directory of machine laurel.ucar.edu.
+
+
+3. Directory of Files
+---------------------
+
+This directory contains the following:
+
+README    - the document you are reading
+docu/     - subdirectory with descriptive documents
+lib/      - subdirectory with source code of FFT and integration routines
+netcdf/   - subdirectory with reference solutions in netCDF format
+src/      - subdirectory with shallow water model source code 
+test1/    - subdirectory for test case 1: Advection of Low
+test2/    - subdirectory for test case 2: Solid body rotation
+test3/    - subdirectory for test case 3: Mid-latitude Jet Stream
+test4/    - subdirectory for test case 4: Forced Low in Jet Stream
+test5/    - subdirectory for test case 5: Flow around mountain
+test6/    - subdirectory for test case 6: Rossby-Haurwitz Wave
+test7/    - subdirectory for test case 7: 500 mb height real data
+
+Except for NetCDF files with filename extension .cdf, all files are 
+plain text files. NetCDF files are in binary format: remember to
+put FTP into binary mode for accessing these files.
+
+4. Corrections and Changes
+--------------------------
+
+Software bugs, along with suggested fixes, should be reported 
+to the email address
+
+stswm@ncar.ucar.edu
+
+Messages to this address will be forwarded to the authors. After
+verification, any corrections or changes will be appended here.
+
+Feb 25, 1992 (Ruediger Jakob)
+Changes for Version 1.1:
+
+- semi-implicit time stepping is now done with spectral coefficients
+- vorticity/divergence forcing is no longer spectrally transformed
+- corrections to the conservation analysis routines
+- added experiment number on all plots
+- polar stereographic plots of north and south pole
+- cleaned up FFT and integration library replacement routines
+- added shading of negative contours and better font type
+
+Mar 10, 1992 (Ruediger Jakob)
+Changes for Version 1.2:
+
+- new code for out-of range error detection in graphics
+- changed shading for negative parts of plots
+- modified makefile to handle replacement files for FFT
+  and NAG integration routine auomatically
+- eliminated copying in plotting subroutine for non-vector plots
+- improved font type for time series plots
+- updated code description using R. Sato's suggestions
+
+Apr 10, 1992 (Ruediger Jakob)
+Changes for Version 1.3:
+
+- changed name of integration subroutine D01AHF to D01AHE for
+  new NAG library Mar 14 naming convention. Also changed name
+  of replacement routine adquad.
+
+May 22, 1992 (Ruediger Jakob)
+Changes for Version 1.4:
+
+- PHIBAR input variable is now computed automatically
+- wind speed and height have changed for test case 5 (flow over
+  mountain); the geopotential diffusion is now computed on the 
+  height of the free surface, to prevent spurios diffusion caused
+  by surface topography
+- Expanded makefile to also handle IBM RS 6000
+- Use new files netcdf.f and ncarg.f in /lib to solve problem
+  of unresolved externals when linking
+- Created subdirectory /netcdf for high resolution reference
+  solutions (test cases 5,6 & 7)
+
+Aug 18, 1992 (Ruediger Jakob)
+Changes for Version 2.0:
+
+- each subroutine is now in a separate file; filename is lower-case
+  of subroutine name to conform with UNIX conventions
+- a wrong parameter value for NLAT at T-42 in version 1.4 was corrected
+- the makefile for Sun was changed back to single precision
+- the Newton-iteration convergence test in GLATS was relaxed by a 
+   factor of 2.0 since it did not converge on the Suns
+- the argument list for the routines were reordered to have input
+  arguments before output arguments
+- the declarations for test case 4 were taken out of FINIT.i into
+  a separate include file case4.i
+- the routine HIRES was removed; the two calls to INPTP and EVAL
+  were moved to routine ANLYTC
+- the routine GSSLAT was removed; the copying for the symmetric other
+  hemisphere is now done in GLATS
+- a routine ORTHO was added to check the orthogonality and ortho-
+  normality of the associated Legendre functions. It is enabled with
+  the flag LORTHO in STSWM.
+- routine ANLYTC now computes the analytic solution for the entire 
+  grid, not only one latitude.
+- the number of transforms for the semi-implicit case and explicit
+  case was reduced using H. Ritchie's algorithm (see MWR 1988 paper)
+- To untangle the complex COMP1 routine, it now calls three subroutines
+  for the advection equation, and semi-implicit/explicit timestepping
+  of the full equations: ADVECT, FTRNEX, FTRNIM
+- A fatal error in SPCANL caused by kinetic/potential energy = 0.0
+  for any N in the logarithmic plots was fixed
+- High/Low labels in the contour plots can be enabled/disabled with the
+  flag PLABEL in CPCNRC
+- NetCDF files can now be read at any MULTIPLE of the time interval used 
+  when writing the file
+- the flag LDIFF in STSWM can be used for postprocessing of NetCDF
+  spectral coefficient files (this facility has been requested widely
+  but is still in the test phase). Use the NAMELIST parameters FNIN 
+  and DT to specify file name and time interval of analysis.
+
+Sep 22, 1992 (Ruediger Jakob)
+Correction to Version 2.0:
+
+- Added dummy routine definitions in /lib/netcdf.f and /lib/ncarg.f
+  (NCPOPT, NCDINQ, and VELDAT) to prevent 'unresolved external names'
+  when no NetCDF or NCAR graphics library is present.
+
+-------- end of document ----------------------------------------------
+SHELL=/bin/sh
+#
+# UNIX make file for the Spectral Transform Shallow Water Model
+# Version 2.0    August 1992
+# Ruediger Jakob
+#
+# The command 
+#
+# make
+#
+# will compile the Fortran modules indicated by SRCS into the object
+# modules indicated by OBJS and then use LDR to produce an executable
+# named COMMAND.
+#
+# Please choose appropriate machine type with following flags:
+#
+# sun  = SparcStation
+# cray = Cray Y-MP
+# ibm  = IBM RS 6000
+#
+MACHINE=   sun
+# MACHINE= cray
+# MACHINE= ibm
+#
+# Link with NCAR Graphics library/ Dummy definitions
+#
+GRAPHICS= -lncarg -lncarg_gks -lncarg_loc
+# GRAPHICS= ncarg.o
+#
+# Choose double precision version of graphics code (64 bit, for Sun)
+#
+# NCARG_PARAMETER_FILE= /local/isis/sun4/lib/ncarg_dp/ncarg.params
+#
+# Link with netCDF library/ Dummy definitions
+#
+NETCDF= -lnetcdf
+# NETCDF= netcdf.o
+#
+# NetCDF include file name
+#
+CDFINC= /usr/local/include/netcdf.inc
+#
+# Link with NAG library / Fortran replacement
+#
+# D01AHE= -lnag
+D01AHE= adquad.o
+#
+# Link with ECMWF FFT library / Fortran replacement
+#
+# FFT= -lecmfft
+FFT= fft99f.o
+#
+# The parameters SRCS and OBJS should not need to be changed.  If, however,
+# you need to add a new module add the name of the source module to the
+# SRCS parameter and add the name of the resulting object file to the OBJS
+# parameter.  The new modules are not limited to fortran, but may be C, YACC,
+# LEX, or CAL.  An explicit rule will need to be added for PASCAL modules.
+#
+
+SRCS=   advect.f     agpwrt.f     anlytc.f     bf2.f        bubfnc.f \
+	calp.f       ceps.f       comp1.f      cpcnrc.f     cpmpxy.f \
+	cpmvxy.f     dbubf.f      dcalp.f      dceps.f      dftfax.f \
+	dft991.f     drawcl.f     dtrns.f      duv.f        d2bubf.f \
+	epslon.f     erranl.f     eval.f       force.f      ftrnde.f \
+	ftrndi.f     ftrnex.f     ftrnim.f     ftrnpe.f     ftrnpi.f \
+	ftrnve.f     fu.f         func2.f      glat.f       glats.f  \
+	glon.f       infld.f      init.f       inptp.f      input.f  \
+	labtop.f     nrgtcs.f     ordleg.f     ortho.f      outptp.f \
+	plots.f      prnt.f       rotate.f     shader.f     shtrns.f \
+	spcanl.f     step.f       stswm.f      us.f         uv.f     \
+	velvct.f     weight.f     zd.f
+
+OBJS=   advect.o     agpwrt.o     anlytc.o     bf2.o        bubfnc.o \
+	calp.o       ceps.o       comp1.o      cpcnrc.o     cpmpxy.o \
+	cpmvxy.o     dbubf.o      dcalp.o      dceps.o      dftfax.o \
+	dft991.o     drawcl.o     dtrns.o      duv.o        d2bubf.o \
+	epslon.o     erranl.o     eval.o       force.o      ftrnde.o \
+	ftrndi.o     ftrnex.o     ftrnim.o     ftrnpe.o     ftrnpi.o \
+	ftrnve.o     fu.o         func2.o      glat.o       glats.o  \
+	glon.o       infld.o      init.o       inptp.o      input.o  \
+	labtop.o     nrgtcs.o     ordleg.o     ortho.o      outptp.o \
+	plots.o      prnt.o       rotate.o     shader.o     shtrns.o \
+	spcanl.o     step.o       stswm.o      us.o         uv.o     \
+	velvct.o     weight.o     zd.o
+
+#
+# Tunable parameters
+#
+# CF      	Name of the Cray Fortran compiler
+# SUNFC         Name of Sun Fortran compiler 
+# IBMFC         Name of IBM Fortran compiler
+# CRAYFFLAGS	Flags to the Cray Fortran compiler
+# SUNFFLAGS     Flags to the Sun Fortran compiler
+# IBMFFLAGS     Flags to the IBM Fortran compiler
+# CRAYLDR	Program to load the Cray objects into an executable
+# SUNLDR        Program to load the Sun objects into an executable
+# IBMLDR        Program to load the IBM objects into an executable
+# SUNLIBS	List of Sun libraries to use 
+# CRAYLIBS      List of Cray libraries to use
+# IBMLIBS       List of IBM libraries to use
+# COMMAND	Name of the executable
+#
+CF=		cf77
+SUNFC= 		f77 
+IBMFC=		xlf
+CRAYFFLAGS= 	-Wf"-eisz" -Zv \
+                -Wd"-Iglat,glon,weight -Sglat.f,glon.f,weight.f"
+SUNFFLAGS= 	-g 
+IBMFFLAGS=	
+CRAYLDR=	segldr -f indef 
+SUNLDR=         f77
+IBMLDR=         xlf
+SUNLIBS=        -L /lib,/usr/lib,/usr/local/lib \
+		$(D01AHE) $(FFT) $(NETCDF) $(GRAPHICS)
+CRAYLIBS= 	-L /lib,/usr/lib,/usr/local/lib \
+		$(D01AHE) $(FFT) $(NETCDF) $(GRAPHICS) 
+IBMLIBS=	-L /lib,/usr/lib,/usr/local/lib \
+		$(D01AHE) $(FFT) $(NETCDF) $(GRAPHICS)
+COMMAND=	stswm
+#
+# Lines from here on down should not need to be changed.  They are the
+# actual rules which make uses to build stswm.
+#
+$(COMMAND): 	$(OBJS) adquad.o fft99f.o netcdf.o ncarg.o
+	@echo "make: Linking object modules and libraries" ; \
+	 if test $(MACHINE) = sun ; \
+	 then \
+	    $(SUNLDR) $(SUNFFLAGS) -o $(COMMAND) $(OBJS) $(SUNLIBS) ; \
+	 elif test $(MACHINE) = cray ; \
+	 then \
+	    $(CRAYLDR) -o $(COMMAND) $(OBJS) $(CRAYLIBS) ; \
+	 elif test $(MACHINE) = ibm ; \
+	 then \
+	    $(IBMLDR) $(IBMFFLAGS) -o $(COMMAND) $(OBJS) $(IBMLIBS) ; \
+	 else \
+	    echo "make: undefined MACHINE choice" ; \
+	 fi
+#
+# Fortran Compiler only
+#
+.f.o:
+	@echo "make: Compiling model source file" ; \
+	 if test $(MACHINE) = sun ; \
+	 then \
+	    $(SUNFC) $(SUNFFLAGS) $(TARGET_ARCH) -c $< ; \
+	 elif test $(MACHINE) = cray ; \
+	 then \
+	    $(CF) $(CRAYFFLAGS) -c $< ; \
+	 elif test $(MACHINE) = ibm ; \
+	 then \
+	    $(IBMFC) $(IBMFFLAGS) -c $< ; \
+	 else \
+	    echo "make: undefined MACHINE choice" ; \
+	 fi
+#
+# Library replacements: NAG integration routine
+#
+adquad.o: ../lib/adquad.f
+	@if test $(D01AHE) = adquad.o ; \
+	 then \
+	   echo "make: Compiling NAG integration replacement file" ; \
+	   if test $(MACHINE) = sun ; \
+	   then \
+	     $(SUNFC) $(SUNFFLAGS) $(TARGET_ARCH) -c ../lib/adquad.f ; \
+	   elif test $(MACHINE) = cray ; \
+	   then \
+	     $(CF) $(CRAYFFLAGS) -c ../lib/adquad.f ; \
+	   elif test $(MACHINE) = ibm ; \
+	   then \
+	     $(IBMFC) $(IBMFFLAGS) -c ../lib/adquad.f ; \
+	   else \
+	     echo "make: undefined MACHINE choice" ; \
+	   fi \
+	 fi
+#
+# Library replacements: ECMWF FFT routine
+#
+fft99f.o: ../lib/fft99f.f
+	@if test $(FFT) = fft99f.o ; \
+	 then \
+	   echo "make: Compiling ECMWF FFT replacement file" ; \
+	   if test $(MACHINE) = sun ; \
+	   then \
+	     $(SUNFC) $(SUNFFLAGS) $(TARGET_ARCH) -c ../lib/fft99f.f ; \
+	   elif test $(MACHINE) = cray ; \
+	   then \
+	     $(CF) $(CRAYFFLAGS) -c ../lib/fft99f.f ; \
+	   elif test $(MACHINE) = ibm ; \
+	   then \
+	     $(IBMFC) $(IBMFFLAGS) -c ../lib/fft99f.f ; \
+	   else \
+	     echo "make: undefined MACHINE choice" ; \
+	   fi \
+	 fi
+#
+# NetCDF Library: Dummy routine definitions
+#
+netcdf.o: ../lib/netcdf.f
+	@if test $(NETCDF) = netcdf.o ; \
+	 then \
+	   echo "make: Compiling NetCDF Dummy Definitions" ; \
+	   if test $(MACHINE) = sun ; \
+	   then \
+	     $(SUNFC) $(SUNFFLAGS) $(TARGET_ARCH) -c ../lib/netcdf.f ; \
+	   elif test $(MACHINE) = cray ; \
+	   then \
+	     $(CF) $(CRAYFFLAGS) -c ../lib/netcdf.f ; \
+	   elif test $(MACHINE) = ibm ; \
+	   then \
+	     $(IBMFC) $(IBMFFLAGS) -c ../lib/netcdf.f ; \
+	   else \
+	     echo "make: undefined MACHINE choice" ; \
+	   fi \
+	 fi
+#
+# NetCDF Library declarations
+#
+netcdf.inc: $(CDFINC)
+	@cp $(CDFINC) .
+#
+# NCAR Graphics Library: Dummy routine definitions
+#
+ncarg.o: ../lib/ncarg.f
+	@if test '$(GRAPHICS)' = ncarg.o ; \
+	 then \
+	   echo "make: Compiling NCAR Graphics Dummy Definitions" ; \
+	   if test $(MACHINE) = sun ; \
+	   then \
+	     $(SUNFC) $(SUNFFLAGS) $(TARGET_ARCH) -c ../lib/ncarg.f ; \
+	   elif test $(MACHINE) = cray ; \
+	   then \
+	     $(CF) $(CRAYFFLAGS) -c ../lib/ncarg.f ; \
+	   elif test $(MACHINE) = ibm ; \
+	   then \
+	     $(IBMFC) $(IBMFFLAGS) -c ../lib/ncarg.f ; \
+	   else \
+	     echo "make: undefined MACHINE choice" ; \
+	   fi \
+	 fi
+#
+# Dependencies on include files
+#
+advect.o: params.i          trnsfm.i wrkspc.i         tdvars.i
+agpwrt.o:
+anlytc.o: params.i consts.i                   finit.i          complt.i
+bf2.o:
+bubfnc.o:                                     case4.i
+calp.o:   params.i
+ceps.o:   params.i
+comp1.o:  params.i consts.i trnsfm.i wrkspc.i finit.i tdvars.i
+cpcnrc.o:
+cpmpxy.o: params.i                                             complt.i
+cpmvxy.o: params.i                                             complt.i
+dbubf.o:                                      case4.i
+dcalp.o:  params.i
+dceps.o:
+dftfax.o:
+dft991.o:
+drawcl.o:
+dtrns.o:  params.i
+duv.o:    params.i
+d2bubf.o:                                     case4.i
+epslon.o: 
+erranl.o: params.i consts.i                   finit.i
+eval.o:   params.i
+force.o:  params.i consts.i          wrkspc.i finit.i
+ftrnde.o: params.i          trnsfm.i
+ftrndi.o: params.i          trnsfm.i
+ftrnex.o: params.i consts.i trnsfm.i wrkspc.i finit.i tdvars.i
+ftrnim.o: params.i consts.i trnsfm.i wrkspc.i finit.i tdvars.i
+ftrnpe.o: params.i          trnsfm.i
+ftrnpi.o: params.i          trnsfm.i
+ftrnve.o: params.i          trnsfm.i
+fu.o:              consts.i
+func2.o:           consts.i
+glat.o:   params.i          trnsfm.i
+glats.o:
+glon.o:   params.i
+infld.o:                    netcdf.inc
+init.o:   params.i consts.i                   finit.i
+inptp.o:           consts.i netcdf.inc
+input.o:  params.i consts.i trnsfm.i                           complt.i
+labtop.o:
+nrgtcs.o: params.i consts.i
+ordleg.o:
+ortho.o:  params.i          trnsfm.i wrkspc.i
+outptp.o: params.i consts.i netcdf.inc
+plots.o:  params.i consts.i                                    complt.i
+prnt.o:   params.i          netcdf.inc
+rotate.o: 
+shader.o:
+shtrns.o: params.i          trnsfm.i wrkspc.i
+spcanl.o: params.i consts.i trnsfm.i
+step.o:   params.i consts.i                           tdvars.i
+stswm.o:  params.i consts.i trnsfm.i wrkspc.i finit.i tdvars.i
+us.o:              consts.i
+uv.o:     params.i          trnsfm.i wrkspc.i
+velvct.o:
+weight.o: params.i          trnsfm.i
+zd.o:     params.i          trnsfm.i wrkspc.i
+
+unpack/test2/README
+unpack/test2/exp.0002
+unpack/test2/sun.sh
+unpack/test2/stderr.0002
+unpack/test2/stdout.0002
+unpack/test2/cray.sh
+==== unpack/test2/README
+Test Case 2 - Solid Body Rotation
+---------------------------------
+
+Experiment 2 tests the full equations with explicit time stepping.
+Contour plots of the height field have been enabled for polar
+stereographic projection.
+Coordinate axis and pole coincide (unrotated case).
+==== unpack/test2/exp.0002
+ $PHYVAR          
+ ALPHA  =  0.0,
+ A      =  ,        
+ OMEGA  =  ,       
+ GRAV   =  ,      
+ HDC    =  ,  
+ $END
+ $EXPDEF            
+ DT     =   900.0,  
+ EGYFRQ =   999.0,    
+ ERRFRQ =   0.25,  
+ SPCFRQ =   999.0, 
+ TAUE   =   1.0, 
+ TAUO   =   999.0,   
+ GPHFRQ =   1.0,   
+ AFC    =   ,   
+ SITS   =   .FALSE.,  
+ FORCED =   ,
+ MOMENT =   , 
+ ICOND  =   2,      
+ $END
+ $PLTDEF           
+ LGPHS  = .TRUE.,   
+ LCONT  = .FALSE.,  
+ LOP    = .FALSE.,
+ LCP    = .FALSE.,   
+ LPSP   = .TRUE.,   
+ LG     = .TRUE.,  
+ LU     = .FALSE.,
+ LV     = .FALSE.,   
+ LZ     = .FALSE.,  
+ LD     = .FALSE., 
+ LVV    = .FALSE.,  
+ LVVG   = .FALSE., 
+ POLAT  = ,   
+ POLNG  = , 
+ POROT  = ,     
+ $END
+ $FNAMES
+ FNIN   = , 
+ FNOUT  = ,
+ $END
+==== unpack/test2/stdout.0002
+
+ SPECTRAL TRANSFORM SHALLOW WATER MODEL, Version 2.0
+ Copyright (C) 1992
+ University Corporation for Atmospheric Research
+ All Rights Reserved
+
+
+ EXPERIMENT 0002
+
+ SPECTRAL TRUNCATION TYPE: TRIANGULAR
+ M = N = K =   42
+
+ NUMBER OF GRIDPOINTS IN MODEL
+ NORTH-SOUTH GAUSSIAN GRID: NLAT =   64
+ EAST-WEST EQUIDISTANT GRID: NLON =  128
+
+ MACHINE EPSILON (1.0 + EPS > 1.0) =  1.192092896E-07
+
+ READING NAMELIST PARAMETERS FROM STANDARD INPUT:
+
+
+ TEST CASE #2: STEADY STATE NONLINEAR GEOSTROPHIC FLOW
+ ROTATED BY AN ANGLE ALPHA = 0.000
+ MAX. WIND      =  3.859923553E+01
+ COURANT NUMBER = 0.9031
+
+ GLOBAL MEAN STEADY GEOPOTENTIAL =  2.317142969E+04
+
+ ERRANL: INITIAL VALUES FOR NORMALIZATION OF RELATIVE ERRORS
+ (SLIGHTLY GRID DEPENDENT!)
+ HEIGHT MIN./MAX. =  1.095480347E+03/ 2.996985840E+03
+ HEIGHT AVG./VAR. =  2.363036133E+03/ 3.226695938E+05
+
+ ERRANL: ERROR ESTIMATES FOR NSTEP =    1, TAU =   0.25 HRS
+ HEIGHT ERROR
+ L1 =  9.885467080E-06, L2 =  4.846242155E-05 L(INF) =  8.558810805E-04
+ VECTOR WIND ERROR
+ L1 =  1.518039207E-04, L2 =  3.814501688E-04 L(INF) =  4.160815850E-03
+ HEIGHT MIN./MAX.  =  1.098045410E+03/ 2.996979492E+03
+ HEIGHT AVG./VAR.  =  2.363036377E+03/ 3.226627188E+05
+
+ ERRANL: ERROR ESTIMATES FOR NSTEP =    2, TAU =   0.50 HRS
+ HEIGHT ERROR
+ L1 =  1.532246642E-05, L2 =  2.998475793E-05 L(INF) =  2.686211374E-04
+ VECTOR WIND ERROR
+ L1 =  2.362957748E-04, L2 =  6.716279895E-04 L(INF) =  7.585023530E-03
+ HEIGHT MIN./MAX.  =  1.096285400E+03/ 2.997004395E+03
+ HEIGHT AVG./VAR.  =  2.363022949E+03/ 3.226729375E+05
+
+ ERRANL: ERROR ESTIMATES FOR NSTEP =    3, TAU =   0.75 HRS
+ HEIGHT ERROR
+ L1 =  2.597391904E-05, L2 =  5.622917524E-05 L(INF) =  5.518646794E-04
+ VECTOR WIND ERROR
+ L1 =  2.562962763E-04, L2 =  7.833699929E-04 L(INF) =  8.385295980E-03
+ HEIGHT MIN./MAX.  =  1.097134277E+03/ 2.997015869E+03
+ HEIGHT AVG./VAR.  =  2.363040039E+03/ 3.226721250E+05
+
+ ERRANL: ERROR ESTIMATES FOR NSTEP =    4, TAU =   1.00 HRS
+ HEIGHT ERROR
+ L1 =  2.043844324E-05, L2 =  5.760486238E-05 L(INF) =  5.362239899E-04
+ VECTOR WIND ERROR
+ L1 =  2.998568525E-04, L2 =  1.037405571E-03 L(INF) =  1.105999481E-02
+ HEIGHT MIN./MAX.  =  1.095471191E+03/ 2.996986084E+03
+ HEIGHT AVG./VAR.  =  2.363090088E+03/ 3.226545312E+05

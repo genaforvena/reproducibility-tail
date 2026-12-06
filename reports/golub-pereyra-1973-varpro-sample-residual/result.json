@@ -1,0 +1,96 @@
+{
+  "paper": {
+    "short": "golub-pereyra-1973-varpro-sample-residual",
+    "title": "The Differentiation of Pseudo-Inverses and Nonlinear Least Squares Problems Whose Variables Separate",
+    "year": 1973,
+    "doi": "10.1137/0710036"
+  },
+  "field": "numerics (separable nonlinear least squares)",
+  "field_class": "numerics",
+  "stack": "Fortran (Netlib VARPRO and its sample driver)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Final weighted least-squares residual norm for the shipped 33-observation, one-independent-variable sample fit using VARPRO.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "VARPRO sample final residual norm",
+        "paper": 0.007392493,
+        "tol_abs": 5e-10,
+        "ours": 0.007392493
+      }
+    ],
+    "reference": {
+      "file": "reports/golub-pereyra-1973-varpro-sample-residual/evidence/reference/varpro-output",
+      "sha256": "929f5bf790a98a67c53bf79788a76bf032433868e758a82e09aba3afd7099e2b",
+      "archive": "Netlib opt sample files, fetched 2026-12-06; driver varpro-drv plus input varpro-input"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' source and driver compiled unchanged with GNU Fortran 16.2.0 but, with automatic local storage, stopped after an initial residual of 0.07012746 and reported that constant column 1 must be computed only when ISEL=1. The source requires static local storage with this compiler: adding only -fno-automatic let the unmodified files complete and print the registered residual. Two clean builds using the same flag produced the same value.",
+  "queue_commit": "a74deedfcb567a09546f3a0919372deb8e9681f4",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The unmodified source compiled and began the sample but stopped before completing the claim with a constant-column error under GNU Fortran 16.2.0's default automatic local storage. The full output and build log are retained.",
+    "log": "reports/golub-pereyra-1973-varpro-sample-residual/evidence/original-attempt.log"
+  },
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "929f5bf790a98a67c53bf79788a76bf032433868e758a82e09aba3afd7099e2b",
+    "compared": 2,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "x86_64-conda-linux-gnu-gfortran -O2 -std=legacy -fno-automatic -x f77 ../src/varpro.f ../src/varpro-drv.f -o varpro",
+      "x86_64-conda-linux-gnu-gfortran -O2 -std=legacy -fno-automatic -x f77 ../src/varpro.f ../src/varpro-drv.f -o varpro"
+    ],
+    "manifests": {
+      "pre": "reports/golub-pereyra-1973-varpro-sample-residual/evidence/manifest.pre",
+      "mid": "reports/golub-pereyra-1973-varpro-sample-residual/evidence/manifest.mid",
+      "post": "reports/golub-pereyra-1973-varpro-sample-residual/evidence/manifest.post"
+    }
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "environment": {
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "flags": "-O2 -std=legacy -fno-automatic",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "recipe": "reports/golub-pereyra-1973-varpro-sample-residual/recipe.sh",
+  "evidence": [
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/fetch.log",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/original-attempt.log",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/run-original.txt",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/manifest.pre",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/manifest.mid",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/manifest.post",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/run-pass1.txt",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/run-pass2.txt",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/reference/varpro-output",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/sensitivity-o0.log",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/sensitivity-fno-automatic.log",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/run-static.txt",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/source-record.log",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/values-run1.txt",
+    "reports/golub-pereyra-1973-varpro-sample-residual/evidence/values-run2.txt"
+  ],
+  "replayed": []
+}

@@ -1,0 +1,1 @@
+VALUE VARPRO sample final residual norm 0.007392493

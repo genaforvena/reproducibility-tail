@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-258 papers attempted.
+259 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 52 |
-| B | authors' code with build fixes | 111 |
+| B | authors' code with build fixes | 112 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 12 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 173, other 5, physics 28, statistics 45
-By stack: C/C++ 33, Fortran 156, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 24, 1980 24, 1990 63, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 174, other 5, physics 28, statistics 45
+By stack: C/C++ 33, Fortran 157, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 25, 1980 24, 1990 63, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-06T05:19:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-06T05:19:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-258 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+259 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1380 candidates considered from 4 of 4 frames: 256 attempted (19%), 211 unreachable, 913 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 147 (did not run), not-possible 33 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 59 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 147 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 59 (ran as documented).
 
 ## Results
 
@@ -451,6 +451,7 @@ Authors' original artifact, among all attempted papers: failed 147 (did not run)
 | [giordan2014-lm-skye-iterations](reports/giordan2014-lm-skye-iterations/result.md) | statistics · 2014 · R | Table 3, skye lavas row: number of LM iterations to converge on the Aitchison distribution fit. (skye_lavas_lm_iterations) | 14 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [goano1995-fermi-745](reports/goano1995-fermi-745/result.md) | numerics · 1995 · Fortran | The authors' FERTST driver computes FERMID(ORD=0.5, X=5.0) for the row registered in FERTST.IN (FERMID block, row 17); the value must equal the shipped reference 8.8442088952430 to relative tolerance 1e-10 (fixed in the queue entry; recorded here as the absolute tolerance 8.8442088952430e-10 at that value). (FERMID(0.5, 5.0)) [shipped reference output] | 8.84421 ± 8.84421e-10 | 8.84421 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [goldstein1973-chisqd-451](reports/goldstein1973-chisqd-451/result.md) | numerics · 1973 · Fortran | CHISQD(P, N) at P = 0.5, N = 10 (Chi-square quantile, single precision), as printed by the authors' driver. Registered tolerance: abs 1e-5. (CHISQD(0.5, 10)) [shipped reference output] | 9.34179 ± 1e-05 | 9.34179 | -1e-06 | 10% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
+| [golub-pereyra-1973-varpro-sample-residual](reports/golub-pereyra-1973-varpro-sample-residual/result.md) | numerics · 1973 · Fortran | Final weighted least-squares residual norm for the shipped 33-observation, one-independent-variable sample fit using VARPRO. (VARPRO sample final residual norm) [shipped reference output] | 0.00739249 ± 5e-10 | 0.00739249 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [greenberg1997-sleuth-775](reports/greenberg1997-sleuth-775/result.md) | numerics · 1997 · Fortran | ELAM value from the queue entry, tol 1e-3 absolute; provisional local reimplementation gives 4871.3813065256945 in both passes (not yet a verdict) (ELAM) | 4871.38 ± 0.001 | – | – | – | - | · · · · | - | blocked | never clean |
 | [griewank2000-revolve-799](reports/griewank2000-revolve-799/result.md) | numerics · 2000 · C/C++ | Shipped reference output C/Drivers/res: the revolve() action trace for STEPS=14, SNAPS=3, INFO=3 (data file), giving advances 27, takeshots 6, commands 47 and slowdown factor 1.9286; counts exact, slowdown factor absolute tolerance 5e-5 (printed to 4 decimals). (revolve steps=14 snaps=3 advances) [shipped reference output] | 27 ± 0 | 27 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [griewank2000-revolve-799](reports/griewank2000-revolve-799/result.md) | numerics · 2000 · C/C++ | Shipped reference output C/Drivers/res: the revolve() action trace for STEPS=14, SNAPS=3, INFO=3 (data file), giving advances 27, takeshots 6, commands 47 and slowdown factor 1.9286; counts exact, slowdown factor absolute tolerance 5e-5 (printed to 4 decimals). (revolve steps=14 snaps=3 takeshots) [shipped reference output] | 6 ± 0 | 6 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |

@@ -79,6 +79,19 @@
       "why": "agrees with the record",
       "log": "reports/lewis1982-gps-582/evidence/replay-2026-11-27T062056Z.log",
       "seconds": 65
+    },
+    {
+      "utc": "2026-12-06T10:42:52Z",
+      "kind": "clean",
+      "values": {
+        "BANDWIDTH": 6.0,
+        "PROFILE": 100.0,
+        "GPSKCA ERROR CODE": 0.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/lewis1982-gps-582/evidence/replay-2026-12-06T104252Z.log",
+      "seconds": 56
     }
   ],
   "patch": {

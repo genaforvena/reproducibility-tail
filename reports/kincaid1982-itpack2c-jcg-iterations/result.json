@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The printed solution vector (2,1,1,2) matches the paper in both clean runs; the registered claim is the exact iteration count."
   },
@@ -65,7 +65,19 @@
     "reports/kincaid1982-itpack2c-jcg-iterations/evidence/manifest.mid",
     "reports/kincaid1982-itpack2c-jcg-iterations/evidence/manifest.post"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-06T06:48:18Z",
+      "kind": "clean",
+      "values": {
+        "JCG iteration count": 2.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/kincaid1982-itpack2c-jcg-iterations/evidence/replay-2026-12-06T064818Z.log",
+      "seconds": 57
+    }
+  ],
   "patch": {
     "kind": "source",
     "archive_sha256": "3f8a174c2e2c58884e8c5f4e91277793dcfb15629949d85dc4ea3487247c2e92",

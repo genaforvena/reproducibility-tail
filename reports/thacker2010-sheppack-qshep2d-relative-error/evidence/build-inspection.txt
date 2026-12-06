@@ -1,0 +1,219 @@
+SHEPPACK
+This directory contains files for various Shepard algorithms for
+interpolation.  Also, there is a directory, "paper", that contains the 
+full paper describing SHEPPACK (in TeX).
+
+To use the package, please edit the Makefile first to choose the right
+Fortran 95 complier on your machine.  The required BLAS and LAPACK routines
+are included in this package for completeness; users can employ their own
+BLAS and/or LAPACK library by editing the Makefile.  However, LAPACK 
+version 3 or later must be used.
+
+There is a small issue with DGELSS in LAPACK.  There is a statement:
+CALL DLASET( 'F', MINMN, 1, ZERO, ZERO, S, 1 ) that needs to be:
+CALL DLASET( 'F', MINMN, 1, ZERO, ZERO, S, MINMN). This issue manifests 
+itself when compiled with subscript checking turned on.  The LAPACK
+file contained in this package has this change implemented.
+
+After that, run
+
+   make install
+
+to install the package.
+
+Use the commmad
+
+   make test_X
+
+to test the package "X", where "X" is chosen from: "cshep2d", "qshep2d",
+"qshep3d", "qshepmd", "lshep", or "all".  This will produce an executable
+file, test_X, that can be run after the make finishes.  You can check the 
+output by comparing your results with output_X (X cannot be "all").  These
+results were generated using a Dell Optiplex GX620 running Ubuntu.
+The linear_shepard test program uses randomly generated sample points, so 
+your results may not be exactly the same as the output_lshep file,
+but your results should be similar.
+
+Report any problems to  thackerw@winthrop.edu  .
+
+
+Detailed description of each file:
+
+cshep2d.f95 --- cubic Shepard method for 2-dimensional data.
+linear_shepard.f95 --- linear Shepard method for arbitrary dimension data,
+   also includes RIPPLE for piecewise linear approximation in arbitrary
+   dimension.
+qshep2d.f95 --- quadratic Shepard method for 2-dimensional data.
+qshep3d.f95 --- quadratic Shepard method for 3-dimensional data.
+qshepmd.f95 --- quadratic Shepard method for up to 5-dimensional data.
+
+cshep2d_test.f95 --- test program for cshep2d.
+linear_shepard_test.f95 --- test program for linear_shepard and RIPPLE.
+qshep2d_test.f95 --- test program for qshep2d.
+qshep3d_test.f95 --- test program for qshep3d.
+qshepmd_test.f95 --- test program for qshepmd.
+
+qshepmdata.f95 --- module containing the data structures created by the 
+   subroutine QSHEPM and used by the function QSMVAL.
+
+real_precision.f95 --- module defining the real precision (double
+   precision/64-bit by default).
+
+lapack.f --- all the LAPACK subroutines needed directly or
+   indirectly by linear_shepard.f95:
+   dbdsqr.f  dgeqr2.f  dlapy2.f  dlas2.f   dlasq6.f  dlazq4.f  dorm2r.f
+   dgebd2.f  dgeqrf.f  dlarfb.f  dlascl.f  dlasr.f   dorg2r.f  dormbr.f
+   dgebrd.f  dlabad.f  dlarf.f   dlaset.f  dlasrt.f  dorgbr.f  dorml2.f
+   dgelq2.f  dlabrd.f  dlarfg.f  dlasq1.f  dlassq.f  dorgl2.f  dormlq.f
+   dgelqf.f  dlacpy.f  dlarft.f  dlasq2.f  dlasv2.f  dorglq.f  dormqr.f
+   dgelss.f  dlange.f  dlartg.f  dlasq5.f  dlazq3.f  dorgqr.f  drscl.f
+
+blas.f --- all the BLAS subroutines used by lapack.f:
+   ddot.f   dger.f   drot.f    dtrmm.f  idamax.f lsame.f
+   daxpy.f  dgemm.f  dlamch.f  dscal.f  dtrmv.f  ieeeck.f  xerbla.f
+   dcopy.f  dgemv.f  dnrm2.f   dswap.f  dtrsm.f  ilaenv.f
+
+blas_shep.f95 --- contains the Givens rotation subroutines
+   used by cshep2d, qshep2d, qshep3d, and qshepmd.
+
+sheppack.f95 --- a module that contains the interfaces for all the
+   Shepard methods. 
+
+Makefile --- the makefile described above.
+
+paper --- a directory with the TeX files and figures for the full paper 
+   describing this package.
+
+--- MAKEFILE ---
+#Replace with your FORTRAN 95 compiler command.
+F77 = g95
+
+#Place any local compiler options here.
+FFLAGS = -std=f95 -pedantic -Wall -fbounds-check
+#Any special compiler flags required for fixed format Fortran source.
+F77FLAGS = 
+
+#By default, use the BLAS and/or LAPACK routines provided.
+BLAS = -L. blas.o
+LAPACK = -L. lapack.o
+BLASDP = blas.o
+LAPACKDP = lapack.o
+
+#Uncomment the following to use your local system BLAS and/or LAPACK.
+#BLAS = -lblas
+#LAPACK = -llapack
+#LAPACKDP = 
+#BLASDP = 
+
+#Most compilers produce lower case file names for the .mod files. 
+REALMOD = real_precision.mod
+LSMOD = linear_shepard_mod.mod
+CSMOD = cshep2d_mod.mod
+QS2MOD = qshep2d_mod.mod
+QS3MOD = qshep3d_mod.mod
+QSDATA = qshepmdata.mod
+QSMMOD = qshepmd_mod.mod
+SHMOD = sheppack.mod
+
+#The Absoft FORTRAN compiler produces module files with capital letters
+#in the file name whereas most other compilers use all lower case.
+#Uncomment the following if using the Absoft compiler.
+#REALMOD = REAL_PRECISION.mod
+#LSMOD = LINEAR_SHEPARD_MOD.mod
+#CSMOD = CSHEP2D_MOD.mod
+#QS2MOD = QSHEP2D_MOD.mod
+#QS3MOD = QSHEP3D_MOD.mod
+#QSDATA = QSHEPMDATA.mod
+#QSMMOD = QSHEPMD_MOD.mod
+#SHMOD = SHEPPACK.mod
+
+
+blas.o: blas.f
+	$(F77) $(FFLAGS) $(F77FLAGS) -c blas.f
+
+$(REALMOD): real_precision.f95
+	$(F77) $(FFLAGS) -c real_precision.f95
+
+blas_shep.o: blas_shep.f95
+	$(F77) $(FFLAGS) -c blas_shep.f95
+
+lapack.o: lapack.f
+	$(F77) $(FFLAGS) $(F77FLAGS) -c lapack.f
+
+$(LSMOD): linear_shepard.f95 $(REALMOD)
+	$(F77) $(FFLAGS) -c linear_shepard.f95 
+
+$(CSMOD): cshep2d.f95 $(REALMOD)
+	$(F77) $(FFLAGS) -c cshep2d.f95
+
+$(QS2MOD): qshep2d.f95 $(REALMOD)
+	$(F77) $(FFLAGS) -c qshep2d.f95
+
+$(QS3MOD): qshep3d.f95 $(REALMOD)
+	$(F77) $(FFLAGS) -c qshep3d.f95
+
+$(QSDATA): qshepmdata.f95 $(REALMOD)
+	$(F77) $(FFLAGS) -c qshepmdata.f95
+
+$(QSMMOD): qshepmd.f95 $(REALMOD) $(QSDATA)
+	$(F77) $(FFLAGS) -c qshepmd.f95 
+
+$(SHMOD): sheppack.f95 $(REALMOD) $(QSMMOD) \
+	$(QSDATA) $(QS3MOD) $(QS2MOD) $(CSMOD) \
+	$(LSMOD)
+	$(F77) $(FFLAGS) -c sheppack.f95
+
+install: $(SHMOD)
+
+
+test_cshep2d: cshep2d_test.f95 $(SHMOD) blas_shep.o
+	$(F77) $(FFLAGS) -o test_cshep2d cshep2d_test.f95 sheppack.o \
+	blas_shep.o cshep2d.o
+
+test_qshep2d: qshep2d_test.f95 $(SHMOD) blas_shep.o
+	$(F77) $(FFLAGS) -o test_qshep2d qshep2d_test.f95 sheppack.o \
+	blas_shep.o qshep2d.o
+
+test_qshep3d: qshep3d_test.f95 $(SHMOD) blas_shep.o
+	$(F77) $(FFLAGS) -o test_qshep3d qshep3d_test.f95 sheppack.o \
+	blas_shep.o qshep3d.o
+
+test_qshepmd: qshepmd_test.f95 $(SHMOD) blas_shep.o $(QSDATA)
+	$(F77) $(FFLAGS) -o test_qshepmd qshepmd_test.f95 sheppack.o \
+	blas_shep.o qshepmd.o qshepmdata.f95
+
+test_lshep: linear_shepard_test.f95 $(SHMOD) $(BLASDP) $(LAPACKDP)
+	$(F77) $(FFLAGS) -o test_lshep linear_shepard_test.f95 \
+	sheppack.o linear_shepard.o $(LAPACK) $(BLAS) 
+
+test_all: test_cshep2d test_qshep2d test_qshep3d test_qshepmd test_lshep
+	
+
+clean: 
+	rm -f test_lshep test_cshep2d test_qshep2d test_qshep3d \
+	test_qshepmd *.o *.mod
+
+
+--- FORTRAN SOURCE USES ---
+1:  MODULE REAL_PRECISION  ! module for 64-bit arithmetic
+1:  SUBROUTINE GIVENS (A, B, C, S)
+98:  SUBROUTINE ROTATE ( N, C, S, X, Y )
+1:   MODULE SHEPPACK
+2:     USE QSHEP2D_MOD
+3:     USE QSHEP3D_MOD
+4:     USE QSHEPMD_MOD
+5:     USE CSHEP2D_MOD
+6:     USE LINEAR_SHEPARD_MOD
+1:  MODULE QSHEP2D_MOD
+5:  SUBROUTINE QSHEP2 (N, X, Y, F, NQ, NW, NR, LCELL, LNEXT, XMIN, &
+214:    USE REAL_PRECISION
+519:  FUNCTION QS2VAL (PX, PY, N, X, Y, F, NR, LCELL, LNEXT, XMIN, &
+582:    USE REAL_PRECISION
+685:  SUBROUTINE QS2GRD (PX, PY, N, X, Y, F, NR, LCELL, LNEXT, XMIN, &
+757:    USE REAL_PRECISION
+904:  SUBROUTINE GETNP2 (PX, PY, X, Y, N, NR, LCELL, LNEXT, XMIN, YMIN, &
+986:    USE REAL_PRECISION
+1128:  SUBROUTINE SETUP2 (XK, YK, FK, XI, YI, FI, S1, S2, R, ROW)
+1172:    USE REAL_PRECISION
+1199:  SUBROUTINE STORE2 (N, X, Y, NR, LCELL, LNEXT, XMIN, YMIN, DX, DY, IER)
+1275:    USE REAL_PRECISION

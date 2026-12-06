@@ -1,0 +1,66 @@
+{
+  "paper": {
+    "short": "thacker2010-sheppack-qshep2d-relative-error",
+    "title": "{SHEPPACK}: Modified {Shepard} Algorithm for Interpolation of Scattered Multivariate Data",
+    "year": 2010,
+    "doi": null,
+    "venue": "ACM Transactions on Mathematical Software, 37(3), Article 34"
+  },
+  "field": "numerics (scattered data interpolation)",
+  "stack": "Fortran 95 (SHEPPACK CALGO 905, QSHEP2D test driver)",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The authors' deterministic QSHEP2D test driver computes its maximum interpolation error ratio RQ=EQ/EPS on 36 fixed grid nodes and a 10 by 10 query grid, matching the shipped reference output.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/reference-output.txt",
+      "sha256": "7a7b59e14520f0e2b34023eb7243cad984b9b8240b7af8e1903c59d01835f787",
+      "archive": "https://netlib.org/toms/905.zip; sha256 0e92625bfe0db42b932f6fee0a7ce4a6580f643e6fca3a778c008286388914a9; member 905/Fortran95/Drivers/output_qshep2d"
+    },
+    "values": [
+      {
+        "name": "QSHEP2 maximum interpolation error in machine epsilons",
+        "paper": 1.0,
+        "tol_abs": 0.01,
+        "ours": 1.5
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The original deterministic driver was built with the archive's documented make test_qshep2d target, after installing GNU Fortran 16.2.0 in the sandbox as the README directs users to select a Fortran 95 compiler. With the documented flags -std=f95 -pedantic -Wall -fbounds-check, it printed RQ=1.50; a fresh build with -O2 added also printed RQ=1.50. The shipped reference is RQ=1.00 (absolute difference 0.50, registered tolerance 0.01). Both runs ended normally. Could not reproduce under these conditions. Exact commands, toolchain details and output are in the evidence files listed below.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' make target ran successfully after the archive README's documented compiler selection was applied: GNU Fortran 16.2.0 was installed in the sandbox because the Makefile's default g95 was unavailable. The driver completed normally but printed RQ=1.50 rather than the shipped RQ=1.00.",
+    "log": "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/run-gnu-fortran-16.2.0.log"
+  },
+  "queue_commit": "4339bfe8fb8535c84eb49a56ca1ac8e070fba081",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "recipe": "reports/thacker2010-sheppack-qshep2d-relative-error/recipe.sh",
+  "evidence": [
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/fetch-and-inspect.log",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/artifact-inspection.txt",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/build-inspection.txt",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/layout-inspection.txt",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/make-layout-preflight.log",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/original-attempt-1.log",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/toolchain-fetch.log",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/toolchain-check.log",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/run-gnu-fortran-16.2.0.log",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/run-gnu-fortran-16.2.0-O2.log",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/reference-output.txt",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/recipe-run-1.log",
+    "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/recipe-run-2.log"
+  ],
+  "replayed": []
+}

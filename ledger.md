@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-264 papers attempted.
+265 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 114 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
-| X | not reproduced, cause diagnosed | 13 |
+| X | not reproduced, cause diagnosed | 14 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 179, other 5, physics 28, statistics 45
-By stack: C/C++ 34, Fortran 160, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 180, other 5, physics 28, statistics 45
+By stack: C/C++ 34, Fortran 161, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 82, 2020 1, unclassified 2
 
 Data as of 2026-12-06T08:07:21Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-06T08:07:21Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-264 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+265 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1404 candidates considered from 4 of 4 frames: 261 attempted (19%), 211 unreachable, 932 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 150 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 61 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 150 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 62 (ran as documented).
 
 ## Results
 
@@ -674,6 +674,7 @@ Authors' original artifact, among all attempted papers: failed 150 (did not run)
 | [SVDPACK LAS1 BELLADI sample](reports/svdpack-lans1-belladi-ritz1/result.md) | numerics · 1992 · Fortran | The first computed Ritz value in the shipped SVDPACK LAS1 BELLADI sample output. (belladi_las1_ritz1) [shipped reference output] | -20.7868 ± 5e-14 | -20.7868 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [tennyson1986-rotlev-d2h](reports/tennyson1986-rotlev-d2h/result.md) | physics · 1986 · Fortran | Test run output, pp. 269–270, section ROTATIONAL PART OF ROT-VIB CALCULATION: D2H+ E-parity, lowest of six ROTLEV eigenvalues, in cm^-1. (D2H+ E-parity lowest ROTLEV eigenvalue (cm^-1)) | -71427.7 ± 1e-06 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [teodorescu2013-eu-co2-regression-969](reports/teodorescu2013-eu-co2-regression-969/result.md) | statistics · 2013 · not-stated | Section 2, Table 1: R-squared for the paper's fitted quadratic model of transformed annual atmospheric CO2 against selected EU fuel predictors and second-order terms. The paper reports 0.9979; the registered rounding tolerance is 0.00005. (Quadratic model R-squared) | 0.9979 ± 5e-05 | – | – | – | reimplemented | ✓ · · · | - | blocked | never clean |
+| [thacker2010-sheppack-qshep2d-relative-error](reports/thacker2010-sheppack-qshep2d-relative-error/result.md) | numerics · 2010 · Fortran | The authors' deterministic QSHEP2D test driver computes its maximum interpolation error ratio RQ=EQ/EPS on 36 fixed grid nodes and a 10 by 10 query grid, matching the shipped reference output. (QSHEP2 maximum interpolation error in machine epsilons) [shipped reference output] | 1 ± 0.01 | 1.5 | 0.5 | 5000% ⚠ | original | ✓ · ✓ · | X | not-reproduced | never clean |
 | [thomas1978-imug-aaaj](reports/thomas1978-imug-aaaj/result.md) | numerics · 1978 · other | CPC Program Summary for catalogue AAAJ: gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2) is 5. (gamma(1,0,0,0,0,-1) in D(2,0,0,0,0,-2)) | 5 ± 0.5 | – | – | – | - | · · · · | - | blocked | never clean |
 | [thompson2013-incgamneg-926](reports/thompson2013-incgamneg-926/result.md) | numerics · 2013 · Fortran | Summary of in_gamma_test, menu choice 2 (compare with the shipped Maple data), summary mode 1: the count of evaluations with 53 correct binary digits is 30540 (tol +/-100), out of 51051 evaluations in total (exact). Registered by scout (queue entry); the value is the shipped reference RES, not a verified paper table (ACM refuses the article from this sandbox). (OCCURRENCES_53_DIGITS) [shipped reference output] | 30540 ± 100 | 30540 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [thompson2013-incgamneg-926](reports/thompson2013-incgamneg-926/result.md) | numerics · 2013 · Fortran | Summary of in_gamma_test, menu choice 2 (compare with the shipped Maple data), summary mode 1: the count of evaluations with 53 correct binary digits is 30540 (tol +/-100), out of 51051 evaluations in total (exact). Registered by scout (queue entry); the value is the shipped reference RES, not a verified paper table (ACM refuses the article from this sandbox). (TOTAL_EVALUATIONS) [shipped reference output] | 51051 ± 0 | 51051 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
@@ -720,7 +721,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-code | 1 |
 | missing-data | 1 |
 | unstated-parameter | 9 |
-| numerical-discrepancy | 12 |
+| numerical-discrepancy | 13 |
 | nondeterminism | 1 |
 | platform | 1 |
 | other | 8 |

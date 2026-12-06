@@ -1,0 +1,40 @@
+/work/unpacked/905/Doc/Makefile
+/work/unpacked/905/Fortran95
+/work/unpacked/905/Fortran95/Drivers
+/work/unpacked/905/Fortran95/Src
+/work/unpacked/905/905.head
+Archive:  /work/905.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2017-02-22 18:46   905/
+      327  2017-02-22 18:46   905/905.head
+        0  2013-06-03 18:16   905/Support/
+   288833  2009-07-31 17:16   905/Support/lapack.f
+   115272  2011-12-30 17:06   905/Support/blas.f
+        0  2013-06-18 16:21   905/Fortran95/
+        0  2013-06-03 18:18   905/Fortran95/Src/
+    23517  2013-06-03 18:18   905/Fortran95/Src/linear_shepard.f95
+    45735  2009-07-31 16:17   905/Fortran95/Src/qshepmd.f95
+    43416  2009-07-31 16:28   905/Fortran95/Src/qshep3d.f95
+      250  2009-03-18 18:46   905/Fortran95/Src/qshepmdata.f95
+      154  2009-03-18 19:22   905/Fortran95/Src/sheppack.f95
+    40339  2009-07-31 16:29   905/Fortran95/Src/qshep2d.f95
+     3336  2009-03-18 18:07   905/Fortran95/Src/blas_shep.f95
+      135  2009-03-18 18:07   905/Fortran95/Src/real_precision.f95
+    58411  2009-07-31 16:30   905/Fortran95/Src/cshep2d.f95
+        0  2013-06-03 18:16   905/Fortran95/Drivers/
+      288  2009-05-08 16:13   905/Fortran95/Drivers/output_qshep2d
+      197  2009-05-08 16:13   905/Fortran95/Drivers/output_qshepmd
+     6281  2009-07-31 16:36   905/Fortran95/Drivers/qshep3d_test.f95
+     5572  2009-07-31 16:33   905/Fortran95/Drivers/cshep2d_test.f95
+     4888  2009-07-31 16:34   905/Fortran95/Drivers/qshep2d_test.f95
+      355  2009-05-08 16:12   905/Fortran95/Drivers/output_cshep2d
+     3635  2009-05-11 15:46   905/Fortran95/Drivers/output_lshep
+      324  2009-05-08 16:13   905/Fortran95/Drivers/output_qshep3d
+     4100  2009-07-31 16:38   905/Fortran95/Drivers/qshepmd_test.f95
+     4282  2009-07-31 17:52   905/Fortran95/Drivers/linear_shepard_test.f95
+        0  2013-06-03 18:16   905/Doc/
+     3595  2009-08-10 17:49   905/Doc/README
+     2947  2013-05-31 20:44   905/Doc/Makefile
+---------                     -------
+   656189                     30 files

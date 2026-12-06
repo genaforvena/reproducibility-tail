@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Repository mirroring",
+    "authors": [
+      "Eric Grosse"
+    ],
+    "year": 1995,
+    "venue": "ACM Transactions on Mathematical Software 21(1), pp. 89-97",
+    "doi": "10.1145/200979.201000",
+    "url": "https://www.netlib.org/crc/mirror.ps"
+  },
+  "code": {
+    "url": "https://www.netlib.org/crc/crc.c",
+    "commit": "Netlib crc.c snapshot fetched 2026-12-06; sha256 ffe035490c2a1dc19e7c2d6f847316a31cf07785851e741546d8cc5d1a5b841d",
+    "note": "The file includes standalone mode and computes a POSIX.2 CRC plus byte length. It is the original utility cited in the paper. Its source header carries Berkeley BSD 4-clause terms."
+  },
+  "field": "numerics (file checksums and repository mirroring)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 2, the first checksum-file example line for the public data file a/beatson: 'a/beatson 495383361 21424 c2b189b1'. The rerun computes the CRC field for that file using the paper's crc.c utility. The current public file is 21,424 bytes and has the matching published modification timestamp 1985-09-12 14:29:21 UTC.",
+    "value": "CRC-32 c2b189b1 (unsigned decimal 3266415025)",
+    "metric": "POSIX draft CRC checksum of the exact byte stream at a/beatson, represented as an unsigned 32-bit integer",
+    "tolerance": {
+      "abs": 0,
+      "basis": "The checksum is an integer over a fixed public byte stream; the printed hexadecimal value encodes all 32 bits and has no rounding."
+    },
+    "values": [
+      {
+        "name": "CRC-32 of a/beatson",
+        "paper": 3266415025,
+        "tol_abs": 0
+      }
+    ]
+  },
+  "cost": {
+    "cpu_minutes_estimate": 1,
+    "data_size": "21,424-byte input file; single C source file and standard C compiler",
+    "data_licence": "Public Netlib file; no separate data license stated. crc.c is distributed with Berkeley BSD 4-clause terms in its source header."
+  },
+  "why": "The original C utility computes a deterministic checksum printed for a named public file in the paper, and that file remains available with the published size and timestamp.",
+  "registered": "2026-12-06T02:44:35Z"
+}

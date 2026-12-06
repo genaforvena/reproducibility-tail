@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "Newton-based maximum likelihood estimation in nonlinear state space models",
+    "authors": ["Manon Kok", "Johan Dahlin", "Thomas B. Schön", "Adrian Wills"],
+    "year": 2015,
+    "venue": "Proceedings of the 17th IFAC Symposium on System Identification",
+    "url": "https://arxiv.org/abs/1502.03655v2"
+  },
+  "code": {
+    "url": "https://github.com/compops/newton-sysid2015",
+    "commit": "2836e79757eb4ad85fef24a9851f3dddd3ec09d9",
+    "archive_sha256": "d5f9b2d6a40ec24df7c5d3a4839a51fd8116e68b6033243dca623628a58d0d56",
+    "note": "The published archive includes MATLAB linearization approximation code and 100 fixed datasets for model 1. The source README says it recreates a subset of the paper's illustration; the rerun may apply the included estimator to all 100 datasets to compute the registered table statistic."
+  },
+  "field": "statistics (state-space model parameter estimation)",
+  "stack": "MATLAB/Octave",
+  "claim": {
+    "source": "paper-text",
+    "location": "Table 1, Model 1, ALG2 row, MSE (theta1) column.",
+    "metric": "Mean squared error of the ALG2 estimate of theta1 over 100 simulated data sets of 1,000 observations each, for model (22) with true parameter theta1=0.5.",
+    "paper_value": "1 x 10^-4",
+    "determinism": "deterministic (uses the 100 fixed public datasets in the code archive and the deterministic linearization estimator)",
+    "values": [
+      {
+        "name": "model1_alg2_mse_theta1",
+        "paper": 0.0001,
+        "tol_abs": 0.00005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.00005,
+      "basis": "Table 1 displays this MSE in units of 10^-4 as an integer, so half of one displayed unit (0.5 x 10^-4) allows only the paper's rounding interval. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 30 minutes for the MATLAB-compatible estimator across 100 data sets of 1,000 samples, including setup.",
+    "data_size": "About 7.9 MB for all included model-1 datasets; no external data required.",
+    "data_licence": "Public paper artifact; code repository includes GPL-3.0 and data files."
+  },
+  "why": "The table's model-1 ALG2 MSE requires applying the paper's Newton estimator to each of 100 fixed simulated datasets and aggregating the errors; the paper and public artifact provide the model, estimator, and data. It is not derivable without running the method.",
+  "registered": "2026-12-06T08:29:00Z"
+}

@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "Multivariate Analysis of Mixed Data: The R Package PCAmixdata",
+    "authors": ["Marie Chavent", "Vanessa Kuentz-Simonet", "Amaury Labenne", "Jérôme Saracco"],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1411.4911v5"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/PCAmixdata_3.1.tar.gz",
+    "commit": "CRAN source archive PCAmixdata 3.1 (published 2017-10-23)",
+    "archive_sha256": "70d79c479ce86e6541c8c17e5d8cd0f8129beef4788f376b336072c896d5993a",
+    "note": "The archive includes PCAmixdata R sources, the gironde dataset, and the package vignette with the paper's Section 3.5 example."
+  },
+  "field": "statistics (multivariate analysis of mixed data)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 3.5, printed output of res.pcamix$eig for gironde$housing, dim 2, Cumulative column.",
+    "metric": "Cumulative proportion of total inertia in the first two PCAmix dimensions, in percent.",
+    "paper_value": "71.92309%",
+    "determinism": "deterministic (the paper's code uses the fixed gironde dataset bundled with the package; PCAmix is deterministic)",
+    "values": [
+      {
+        "name": "housing_cumulative_inertia_dim2_percent",
+        "paper": 71.92309,
+        "tol_abs": 0.000005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.000005,
+      "basis": "The printed cumulative percentage has five decimal places; half of the last displayed unit defines the rounding allowance. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 CPU minutes for one PCA of 542 rows and 5 mixed variables.",
+    "data_size": "The full package source archive is 1.7 MB and includes the required gironde dataset.",
+    "data_licence": "GPL (>= 2.0) package source; the dataset is bundled in the public package."
+  },
+  "why": "Section 3.5 publishes an output of the PCAmix algorithm on a bundled real dataset, and the CRAN archive includes the matching R implementation, data, and example code; the cumulative inertia must be computed by running the method.",
+  "registered": "2026-12-06T09:12:00Z"
+}

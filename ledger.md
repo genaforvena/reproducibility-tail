@@ -5,36 +5,36 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-262 papers attempted.
+263 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 53 |
+| A | authors' code, run clean | 54 |
 | B | authors' code with build fixes | 113 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 13 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 177, other 5, physics 28, statistics 45
-By stack: C/C++ 34, Fortran 158, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 25, 1980 25, 1990 65, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 178, other 5, physics 28, statistics 45
+By stack: C/C++ 34, Fortran 159, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 25, 1980 26, 1990 65, 2000 55, 2010 81, 2020 1, unclassified 2
 
-Data as of 2026-12-06T06:58:44Z (the newest replay or funnel entry).
+Data as of 2026-12-06T07:42:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-262 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+263 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1394 candidates considered from 4 of 4 frames: 260 attempted (19%), 211 unreachable, 923 rejected.**
+**1401 candidates considered from 4 of 4 frames: 260 attempted (19%), 211 unreachable, 930 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
+| cpc-library | 2767 | 400 | 380 | 95% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 21 | 1 | 138 |
-| stat-co-2010-2015 | 1872 | 320 | 289 | 90% | 50 | 0 | 239 |
+| stat-co-2010-2015 | 1872 | 320 | 291 | 91% | 50 | 0 | 241 |
 | toms-calgo-index | 570 | 570 | 570 | 100% | 157 | 0 | 413 |
 
 | why a candidate was not attempted | candidates |
@@ -42,9 +42,9 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | paywalled | 217 |
 | figure-only | 30 |
 | no-numeric-claim | 175 |
-| claim-not-located | 189 |
+| claim-not-located | 194 |
 | no-method-description | 2 |
-| stochastic-no-seed | 167 |
+| stochastic-no-seed | 169 |
 | no-code | 13 |
 | runtime | 9 |
 | machine-dependent | 87 |
@@ -62,10 +62,10 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | Fortran | 644 (46%) | 161 (62%) |
 | Java | 5 (0%) | 2 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
-| MATLAB/Octave | 81 (6%) | 20 (8%) |
+| MATLAB/Octave | 82 (6%) | 20 (8%) |
 | Python | 13 (1%) | 2 (1%) |
-| R | 66 (5%) | 24 (9%) |
-| not-stated | 416 (30%) | 11 (4%) |
+| R | 67 (5%) | 24 (9%) |
+| not-stated | 421 (30%) | 11 (4%) |
 | other | 39 (3%) | 6 (2%) |
 
 ### Unreachable
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 149 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 60 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 149 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 61 (ran as documented).
 
 ## Results
 
@@ -295,6 +295,7 @@ Authors' original artifact, among all attempted papers: failed 149 (did not run)
 | [aaka1969-sockittome-eigenvalue](reports/aaka1969-sockittome-eigenvalue/result.md) | physics · 1969 · Fortran | Printed p. 134, TEST RUN OUTPUT: first listed eigenvalue of the paper's 7x7 matrix is -0.45337250664946; absolute tolerance 5e-10 fixed in the queue before the rerun. (largest_eigenvalue) | -0.453373 ± 5e-10 | -0.333353 | 0.120019 | 24003842491% ⚠ | reimplemented | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [abernathy1993-finv-724](reports/abernathy1993-finv-724/result.md) | numerics · 1993 · Fortran | FINV(M=10, N=10, P=0.9), the cell in row N = 10, column M = 10 of the P = 0.90 table in the archive's printed TEST driver output: 0.23226039E+001. Registered by scout from the artifact's own printed output, not a paper table. Tolerance 2e-7 absolute, fixed before any run. (FINV_M10_N10_P090) [shipped reference output] | 2.3226 ± 2e-07 | 2.3226 | 0 | 0% | patched | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [ackland2011-moldy-aeju](reports/ackland2011-moldy-aeju/result.md) | physics · 2011 · Fortran | Section 6.2 and Table 3, p. 23: molecular-statics vacancy formation energy for α-iron, E_f^v = 1.72 eV. (α-iron vacancy formation energy E_f^v) | 1.72 ± 0.005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
+| [adams1980-fishpack-hw3crt-error](reports/adams1980-fishpack-hw3crt-error/result.md) | numerics · 1980 · Fortran | Maximum absolute discretization error in the authors' HW3CRT example on the stated 10×40×15 grid, checked against its shipped CDC 7600 reference. (HW3CRT example maximum discretization error) [shipped reference output] | 0.00964802 ± 5e-08 | 0.009648 | -2e-08 | 40% | original | ✓ · ✓ · | A | reproduced | never clean |
 | [akima1991-uvip3p-697](reports/akima1991-uvip3p-697/result.md) | numerics · 1991 · Fortran | The one-call result YI2 of UVIP3P, for the 31 abscissas of the shipped driver TTUVIP, agrees with the driver's expected values YIE(31,2) within 0.0005 absolute, for NP = 3 and NP = 6 (artifact-reference: the shipped expected values are the oracle, not a value printed in the paper). (YI2 vs YIE, NP=3, all 31 points) [shipped reference output] | 0 ± 0.0005 | 0 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [akima1991-uvip3p-697](reports/akima1991-uvip3p-697/result.md) | numerics · 1991 · Fortran | The one-call result YI2 of UVIP3P, for the 31 abscissas of the shipped driver TTUVIP, agrees with the driver's expected values YIE(31,2) within 0.0005 absolute, for NP = 3 and NP = 6 (artifact-reference: the shipped expected values are the oracle, not a value printed in the paper). (YI2 vs YIE, NP=6, all 31 points) [shipped reference output] | 0 ± 0.0005 | 0 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [akima1996-rgbi3p-760](reports/akima1996-rgbi3p-760/result.md) | numerics · 1996 · Fortran | ZI(XI=3.50, YI=5.00), the RGBI3P interpolated value at an off-grid point, as printed in the RGBI3P 'Calculated ZI Values' block of the shipped reference output RES. Registered tolerance: abs 0.01. (ZI(3.5, 5.0) (RGBI3P)) [shipped reference output] | 1.7 ± 0.01 | 1.7 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |

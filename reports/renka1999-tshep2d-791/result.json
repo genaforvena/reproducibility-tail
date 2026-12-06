@@ -67,6 +67,17 @@
       "why": "agrees with the record",
       "log": "reports/renka1999-tshep2d-791/evidence/replay-2026-11-27T030855Z.log",
       "seconds": 73
+    },
+    {
+      "utc": "2026-12-06T18:42:26Z",
+      "kind": "clean",
+      "values": {
+        "TSHEP2D driver1, node set 1, NC 17, NW 30, NR 6: average SSE/SSM": 0.006063
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/renka1999-tshep2d-791/evidence/replay-2026-12-06T184226Z.log",
+      "seconds": 59
     }
   ],
   "patch": {

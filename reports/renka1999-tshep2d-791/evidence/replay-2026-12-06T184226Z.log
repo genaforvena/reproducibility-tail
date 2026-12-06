@@ -1,0 +1,33 @@
+== fetch: 791.gz (sha256 checked), unpacked text to /work/dl/791.txt; toolchain (gfortran) into /work/env if missing
+791.gz: OK
+== unpack: the shell archive run with /bin/sh (no patch: this is the authors' own unpacking)
+unpack_exit=0
+./Doc/PackingList
+./Fortran77/Drivers/Sp/data1
+./Fortran77/Drivers/Sp/driver1.f
+./Fortran77/Drivers/Sp/driver2.f
+./Fortran77/Drivers/Sp/res1
+./Fortran77/Drivers/Sp/res1_2
+./Fortran77/Drivers/Sp/res2
+./Fortran77/Drivers/Sp/src_792.f
+./Fortran77/Src/Sp/src.f
+4
+== pass 1: copy of the unpacked tree, manifest (mid), then the build
+4
+build_exit=0
+== manifest (post): after the build
+4
+== pass 1 run: the driver with data1 on stdin
+run_exit=0
+res1_2_written=yes
+== pass 2: clean copy of the unpacked tree, rebuilt with the same command, run
+rc=0
+res1_2_written=yes
+== values: average SSE/SSM of the first case (node set 1, NC 17, NW 30, NR 6), both passes
+pass1 average SSE/SSM 0.006063
+pass2 average SSE/SSM 0.006063
+agree True
+== manifests into the record (exit 0 means build-only)
+record_exit=0
+renka1999-tshep2d-791: patch kind build-only: compared 4; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+VALUE TSHEP2D driver1, node set 1, NC 17, NW 30, NR 6: average SSE/SSM 0.006063

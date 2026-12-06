@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Optimization techniques for multivariate least trimmed absolute deviation estimation",
+    "authors": [
+      "G. Zioutas",
+      "C. Chatzinakos",
+      "T. D. Nguyen",
+      "L. Pitsoulis"
+    ],
+    "year": 2015,
+    "doi": "10.1007/s10878-017-0109-1",
+    "url": "https://arxiv.org/abs/1511.04220v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1511.04220v1",
+    "commit": "Official arXiv v1 source archive; no executable implementation identified. Reimplement LP-LTAD from Sections 2–5; the paper reports FortMP/QMIP as its Fortran solver.",
+    "archive": "No executable code archive identified; the official paper source archive resolves and supplies the method specification."
+  },
+  "field": "statistics (robust multivariate location estimation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 6.2, Table 2, row LP-LTAD, column Assets.",
+    "metric": "LP-LTAD robust location estimate for the Assets variable, in millions, on the 79-company Forbes 500 1986 dataset.",
+    "paper_value": 2677.21,
+    "determinism": "deterministic: fixed published dataset, fixed estimator, and no random sampling in this real-data case; the paper identifies FortMP/QMIP as its Fortran solver.",
+    "values": [
+      {
+        "name": "lp_ltad_assets_location_millions",
+        "paper": 2677.21,
+        "tol_abs": 0.01
+      }
+    ],
+    "tolerance": {
+      "abs": 0.01,
+      "basis": "Table 2 reports two decimal places. The 0.01 absolute tolerance allows one displayed unit for solver and implementation rounding while remaining far below a 0.1% change in the estimate; fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 CPU minutes for a six-variable, 79-row location estimate using the paper's LP-LTAD procedure.",
+    "data_size": "79 rows and six numeric variables; the public DASL text dataset is small (well under 1 MB).",
+    "data_licence": "Publicly downloadable from DASL; no explicit licence statement found on the dataset page."
+  },
+  "why": "Section 6.2 reports a deterministic optimizer output on a fixed public dataset, and Sections 2–5 describe the LP-LTAD method sufficiently for a bounded reimplementation despite the absence of an executable author archive.",
+  "registered": "2026-12-06T12:26:32Z"
+}

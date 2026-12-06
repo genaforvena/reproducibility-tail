@@ -1,0 +1,93 @@
+{
+  "paper": {
+    "short": "lustig1989-netlib-afiro-optimal-objective",
+    "title": "An analysis of an available set of linear programming test problems",
+    "year": 1989,
+    "doi": "10.1016/0305-0548(89)90018-X"
+  },
+  "field": "numerics (linear programming)",
+  "field_class": "numerics",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "AFIRO minimum objective value from the Netlib LP/data PROBLEM SUMMARY TABLE, reported for MINOS 5.3.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "AFIRO minimum objective value",
+        "paper": -464.75314286,
+        "tol_abs": 5e-09,
+        "ours": -464.753142857
+      }
+    ],
+    "reference": {
+      "file": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/reference-readme.txt",
+      "sha256": "3e88f372892982e84ab41a65e005ecf1b4fbf19f3e8ada9fcb59a5ae87dd003c",
+      "archive": "https://netlib.org/lp/data/readme; PROBLEM SUMMARY TABLE, AFIRO row, source sha256 registered in queue"
+    }
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The Netlib AFIRO input is compressed MPS, so the first HiGHS read failed because the filename had no MPS extension. Saving the same hash-verified input as .mps still failed because AFIRO uses Netlib's compressed MPS encoding. The published Netlib emps.f decoder, compiled with GNU Fortran 13.2 and -fallow-argument-mismatch, expanded it. Pinned HiGHS 1.10.0 then solved the unchanged model and returned -464.753142857, within the registered 5e-9 absolute tolerance of -464.75314286.",
+  "queue_commit": "6d2a2797711b4986908e7da294d0cad6f532dfde",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The public artifact contains the AFIRO input and an MPS decoder but no MINOS solver source. No authors' solver code exists in the registered artifact to run.",
+    "log": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/original-attempt.log"
+  },
+  "environment": {
+    "sandbox": "tools/sandbox.sh; read-only root, no network during decoder and solver run",
+    "python": "3.12.3",
+    "micromamba": "2.10.0, archive sha256 9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b",
+    "gfortran": "conda-forge gfortran_linux-64 13.2.0; -ffixed-form -fallow-argument-mismatch",
+    "highspy": "1.10.0",
+    "numpy": "2.2.3",
+    "artifact": "AFIRO sha256 964d9df9579e2d16a025693b64057910ba99f1ec6bafe40ef0098319e40b28ba; emps.f sha256 cf167e9f957f5e39cc31851eb857d806678749f926a5869e2733fb52cf775038"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/lustig1989-netlib-afiro-optimal-objective/recipe.sh",
+  "evidence": {
+    "original_attempt": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/original-attempt.log",
+    "first_fetch_failure": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/fetch-environment.log",
+    "downloaded_pins": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/fetch-pinned-run.log",
+    "decoder_and_solver": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/decode-and-solve.log",
+    "model_read_diagnosis": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/debug-model-read.log",
+    "reference_line": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/reference-readme.txt",
+    "reference_readme": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/reference-readme.txt",
+    "reference_excerpt": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/reference-line.txt",
+    "clean_replay": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/replay-2026-12-06T030037Z.log"
+  },
+  "replayed": [
+    {
+      "utc": "2026-12-06T02:58:57Z",
+      "kind": "clean",
+      "values": {
+        "AFIRO minimum objective value": -464.753142857
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/replay-2026-12-06T025857Z.log",
+      "seconds": 55
+    },
+    {
+      "utc": "2026-12-06T03:00:37Z",
+      "kind": "clean",
+      "values": {
+        "AFIRO minimum objective value": -464.753142857
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/lustig1989-netlib-afiro-optimal-objective/evidence/replay-2026-12-06T030037Z.log",
+      "seconds": 55
+    }
+  ]
+}

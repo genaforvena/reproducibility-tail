@@ -1,0 +1,12 @@
+73-80BAU3B    2263   9799    29063     298952  B     9.8723216072E+05
+74-ADLITTLE     57     97      465       3690        2.2549496316E+05
+75:AFIRO        28     32       88        794       -4.6475314286E+02
+76-AGG         489    163     2541      21865       -3.5991767287E+07
+77-AGG2        517    302     4515      32552       -2.0239252356E+07
+78-AGG3        517    302     4531      32570        1.0312115935E+07
+--
+222-HEARTY THANKS go to the people who supplied the above problems.
+223-Michael Saunders provided 13 problems from the Systems Optimization
+224:Laboratory at Stanford University:  ADLITTLE, AFIRO, BANDM, BEACONFD,
+225-BRANDY, CAPRI, E226, ETAMACRO, ISRAEL, PILOT, SHARE1B, SHARE2B, STAIR.
+226-Four problems are from a tape that John Reid sent me (David Gay) several

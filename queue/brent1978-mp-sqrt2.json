@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "Algorithm 524: MP, a Fortran multiple-precision arithmetic package",
+    "authors": ["Richard P. Brent"],
+    "year": 1978,
+    "venue": "ACM Transactions on Mathematical Software 4, pp. 71-81; citation recorded in the MP User's Guide, fourth edition",
+    "doi": null,
+    "url": "https://www.netlib.org/bmp/guide"
+  },
+  "code": {
+    "url": "https://www.netlib.org/bmp/",
+    "commit": "Netlib BMP directory snapshot fetched 2026-12-06",
+    "archive": "Netlib BMP package: mp.f plus test1.f; mp.f sha256 c03a74dcc47c7bee086dc5b359bb28111c3f882969e0cba5552c014b53477232; test1.f sha256 8454bd69ccb2b20f0ca42eb2a64822acb4ce7eaf5e7e6b5650b2a17a2b99e6ef",
+    "note": "The MP User's Guide identifies the package as Richard P. Brent's Algorithm 524. test1.f sets 40 decimal places and computes the constants from Knuth, The Art of Computer Programming, volume 3, Appendix A. No code was run by scout."
+  },
+  "field": "numerics (multiple-precision arithmetic)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "test1.f comment block headed 'correct output (excluding headings) is as follows', first computed constant (sqrt(2)); program lines below set places=40 and call MPQPWR to compute square roots.",
+    "reference": {
+      "file": "test1.f (Netlib BMP directory), expected-output comment, first value",
+      "sha256": "8454bd69ccb2b20f0ca42eb2a64822acb4ce7eaf5e7e6b5650b2a17a2b99e6ef",
+      "archive": "https://www.netlib.org/bmp/test1.f"
+    },
+    "metric": "The first multiple-precision constant printed by TEST, sqrt(2), normalized by removing the source's grouping spaces.",
+    "paper_value": "1.4142135623730950488016887242096980785697",
+    "values": [
+      {
+        "name": "sqrt(2) to 40 decimal places",
+        "paper": "1.4142135623730950488016887242096980785697",
+        "tol_abs": 5e-41
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-41,
+      "basis": "The shipped reference gives 40 decimal places, so half a unit in the last printed decimal is 5e-41. Fixed before any run; not to be loosened after a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute to compile the package and run TEST.",
+    "data_size": "None.",
+    "data_licence": "No external data; public Netlib code."
+  },
+  "why": "Computing sqrt(2) to 40 decimal places exercises the package's multiple-precision power routine beyond hardware floating-point precision, and the shipped test provides a fixed reference string.",
+  "registered": "2026-12-06T00:33:19Z"
+}

@@ -5,36 +5,36 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-266 papers attempted.
+267 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 55 |
-| B | authors' code with build fixes | 114 |
+| B | authors' code with build fixes | 115 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 14 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 180, other 5, physics 28, statistics 46
-By stack: C/C++ 34, Fortran 161, Java 2, MATLAB/Octave 21, Python 2, R 29, not-stated 13, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 83, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 180, other 5, physics 28, statistics 47
+By stack: C/C++ 34, Fortran 161, Java 2, MATLAB/Octave 22, Python 2, R 29, not-stated 13, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 84, 2020 1, unclassified 2
 
-Data as of 2026-12-06T12:32:57Z (the newest replay or funnel entry).
+Data as of 2026-12-06T15:59:20Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-266 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+267 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1430 candidates considered from 4 of 4 frames: 264 attempted (18%), 211 unreachable, 955 rejected.**
+**1437 candidates considered from 4 of 4 frames: 265 attempted (18%), 211 unreachable, 961 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 380 | 95% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 21 | 1 | 138 |
-| stat-co-2010-2015 | 1872 | 320 | 320 | 100% | 54 | 0 | 266 |
+| stat-co-2010-2015 | 1872 | 360 | 327 | 91% | 55 | 0 | 272 |
 | toms-calgo-index | 570 | 570 | 570 | 100% | 157 | 0 | 413 |
 
 | why a candidate was not attempted | candidates |
@@ -44,11 +44,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | no-numeric-claim | 177 |
 | claim-not-located | 194 |
 | no-method-description | 2 |
-| stochastic-no-seed | 189 |
+| stochastic-no-seed | 194 |
 | no-code | 13 |
 | runtime | 9 |
 | machine-dependent | 87 |
-| restricted-data | 2 |
+| restricted-data | 3 |
 | gpu | 5 |
 | other | 30 |
 | unreachable-code | 211 |
@@ -58,14 +58,14 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 
 | stack | considered | attempted |
 |---|---|---|
-| C/C++ | 132 (9%) | 34 (13%) |
+| C/C++ | 133 (9%) | 34 (13%) |
 | Fortran | 645 (45%) | 162 (61%) |
 | Java | 5 (0%) | 2 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
 | MATLAB/Octave | 87 (6%) | 21 (8%) |
 | Python | 13 (1%) | 2 (1%) |
-| R | 72 (5%) | 25 (9%) |
-| not-stated | 436 (30%) | 12 (5%) |
+| R | 74 (5%) | 26 (10%) |
+| not-stated | 440 (31%) | 12 (5%) |
 | other | 39 (3%) | 6 (2%) |
 
 ### Unreachable
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 150 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 63 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 151 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 63 (ran as documented).
 
 ## Results
 
@@ -541,6 +541,7 @@ Authors' original artifact, among all attempted papers: failed 150 (did not run)
 | [knoble1979-purdy-536](reports/knoble1979-purdy-536/result.md) | numerics · 1979 · Fortran | For each of the ten input rows X (18 hex digits, 72 bits) in the printed table, the program's output FX, written by the C32 build's format 3, equals the printed FX string exactly. Claim: all ten rows agree. (X=555555555555555555) [shipped reference output] | 1.67222e+21 ± 0 | – | – | – | ? | · · · · | - | blocked | never clean |
 | [knop1973-dipole-441](reports/knop1973-dipole-441/result.md) | numerics · 1973 · Fortran | TEST01-style driver test 2 (A = B = 0.353553), Sample mean of 1000 DIPOLE deviates generated with seed 123456789 set in driver.f, is 0.110592 in the shipped res file. Registered by scout from the artifact's own reference output. Tolerance 5e-5 absolute, fixed before any run. (DIPOLE_MEAN_A0353553_N1000) [shipped reference output] | 0.110592 ± 5e-05 | 0.110592 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [kodama2008-cylindrical-functions-877](reports/kodama2008-cylindrical-functions-877/result.md) | numerics · 2008 · Fortran | Shipped reference output: maximum Wronskian error for equation (1) in Test 1 of the bundled double-precision test program, 2.36E-13. (TEST1_EQ1_WRONSKIAN_ERR_MAX) [shipped reference output] | 2.36e-13 ± 5e-14 | 2.05e-13 | -3.1e-14 | 62% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-01 ok |
+| [kok2015-newton-mle-model1-alg2-mse-theta1](reports/kok2015-newton-mle-model1-alg2-mse-theta1/result.md) | statistics · 2015 · MATLAB/Octave | Table 1, Model 1, ALG2 row, MSE (theta1): mean squared error over the 100 fixed datasets of 1,000 observations each, with true theta1=0.5. (model1_alg2_mse_theta1) | 0.0001 ± 5e-05 | 0.000103898 | 3.89758e-06 | 8% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [kong2013-sbs-ffcm-mean-f100](reports/kong2013-sbs-ffcm-mean-f100/result.md) | biology · 2013 · C/C++ | Figure 2, complete nucleotide incorporation, fixed flow cycle f=100: the mean sequence length, using Figure 1 base-composition probabilities. (mean_read_length_f100) | 296.645 ± 5e-05 | 296.645 | 7e-06 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [kong2014-pyrosequencing-frlm-u9](reports/kong2014-pyrosequencing-frlm-u9/result.md) | biology · 2014 · C/C++ | Section 2.3 displayed expansion of G(1,y): FRLM normalization coefficient u(9) for pa=1/3, pb=1/11, pc=100/231, pd=1/7 (FRLM normalization coefficient u(9)) | 1.48662 ± 5e-10 | 1.48662 | -4.7e-10 | 94% ⚠ | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-06 ok |
 | [kosiorowski-zawadzki2014-depthproc-un-mortality-l2median](reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/result.md) | statistics · 2014 · R | Section 5, empirical example, MED(1990): first coordinate of the reported L2 median for (Y1,Y2,Y3) is 73.7. (1990_under5_mortality_L2_median) | 73.7 ± 0.05 | 73.7 | 0 | 0% | original | ✓ ✓ ✓ ✓ | A | reproduced | 2026-12-05 ok |

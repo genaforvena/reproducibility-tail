@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "clustvarsel: A Package Implementing Variable Selection for Model-based Clustering in R",
+    "authors": ["Luca Scrucca", "Adrian E. Raftery"],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1411.0606v1"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/clustvarsel/clustvarsel_2.0.tar.gz",
+    "commit": "CRAN source archive clustvarsel 2.0, published 2013-10-25",
+    "archive_sha256": "35f0e5d2cc3b5c298195b8212aa40ac74c2ae2e5c8b48e885dd571ac44468962",
+    "note": "The archive's DESCRIPTION identifies version 2.0; static inspection confirmed the R implementation and the paper's default samp=FALSE setting."
+  },
+  "field": "statistics (model-based clustering and variable selection)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 4.2, printed output of clustvarsel(X, G = 1:5), step 5 after accepting BD; BIC column.",
+    "metric": "BIC for the selected four-feature Gaussian mixture on all 200 MASS::crabs specimens, using the features CW, RW, FL and BD.",
+    "paper_value": -2609.777,
+    "determinism": "deterministic: the paper uses the fixed MASS::crabs dataset and the default clustvarsel call, which sets samp=FALSE; its random subsample branch is inactive. Mclust uses model-based hierarchical initialization, and 200 observations are below its 2,000-row random-subset threshold.",
+    "values": [
+      {
+        "name": "crabs_four_feature_clustering_bic",
+        "paper": -2609.777,
+        "tol_abs": 0.01
+      }
+    ],
+    "tolerance": {
+      "abs": 0.01,
+      "basis": "The printed BIC is rounded to three decimal places. The 0.01 absolute tolerance allows for small numerical differences in mixture fitting while remaining well below a 0.001% change in the reported BIC; fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 CPU minutes for variable selection and mixture fitting on 200 rows and five measurements.",
+    "data_size": "MASS::crabs has 200 rows and five morphological measurements used by the paper; it is bundled with the MASS R package and is well under 1 MB.",
+    "data_licence": "MASS package is GPL-2 or GPL-3; the clustvarsel archive is GPL (>= 2)."
+  },
+  "why": "Section 4.2 prints a BIC computed by the archived R package on a fixed, bundled public dataset, and the package source archive remains available from CRAN.",
+  "registered": "2026-12-06T14:12:03Z"
+}

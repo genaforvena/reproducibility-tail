@@ -41,7 +41,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -63,7 +63,19 @@
     "reports/benner1995-carex16-x11/evidence/manifest.post",
     "reports/benner1995-carex16-x11/evidence/reference-output.txt"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-06T04:15:14Z",
+      "kind": "clean",
+      "values": {
+        "CARE example 16 X(1,1)": 0.3793
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benner1995-carex16-x11/evidence/replay-2026-12-06T041514Z.log",
+      "seconds": 37
+    }
+  ],
   "patch": {
     "kind": "build-only",
     "archive_sha256": "df5738c41dadd173fbf28dd3323bada65824cb783eaa4baae38ec864f7532e44",

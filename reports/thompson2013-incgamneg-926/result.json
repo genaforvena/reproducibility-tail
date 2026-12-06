@@ -84,6 +84,18 @@
       "why": "agrees with the record",
       "log": "reports/thompson2013-incgamneg-926/evidence/replay-2026-11-27T141657Z.log",
       "seconds": 69
+    },
+    {
+      "utc": "2026-12-06T23:12:46Z",
+      "kind": "clean",
+      "values": {
+        "OCCURRENCES_53_DIGITS": 30540.0,
+        "TOTAL_EVALUATIONS": 51051.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/thompson2013-incgamneg-926/evidence/replay-2026-12-06T231246Z.log",
+      "seconds": 55
     }
   ]
 }

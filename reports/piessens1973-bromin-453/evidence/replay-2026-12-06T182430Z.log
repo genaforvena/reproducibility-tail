@@ -1,0 +1,83 @@
+== fetch: 453.gz (sha256 checked), gunzipped; gfortran into /work/env if missing
+/work/453.gz: OK
+== unpack: the authors' shell archive run inside /work/tree (manifest pre taken after unpack, before any change)
+./Fortran/Sp/Drivers/Makefile
+./Fortran/Sp/Drivers/driver.f
+./Fortran/Sp/Drivers/res
+./Fortran/Sp/Src/src.f
+195c3ecd34503798d460d990c195db61234578fcf2044dab97945beb4a634c37  Fortran/Sp/Drivers/Makefile
+165ba1ea1acc59c2734039248f1fc20edc8e813acfd31287a6bed002937a7d6d  Fortran/Sp/Drivers/driver.f
+92f4edda22c651fb966c8ebbebcfedf1b49cf2af77054fa09a962e046b82dbd2  Fortran/Sp/Drivers/res
+e23a1be48cd5e283ad67690a763cc4f289d0a01358a4b16a5dfb1854d00abf41  Fortran/Sp/Src/src.f
+3
+== original run (G1): driver.f and src.f as shipped, gfortran -O0, then -O2 (cross-check); stdout vs shipped res
+src.f:58:72:
+
+   58 |       IF ( N - N1 - N1 ) 30, 20, 20
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+src.f:104:72:
+
+  104 |         IF ( CR*CR + CI*CI - E*E * ( YR*YR + YI*YI ) ) 40, 40, 70
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+src.f:106:72:
+
+  106 | 70      IF ( NUM - 10 ) 50, 50, 80
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+src.f:110:72:
+
+  110 |         IF ( NUP - 5 ) 50, 50, 90
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+src.f:124:72:
+
+  124 |         IF ( K + 1 - N1 ) 130, 120, 150
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+run_O0_exit=0
+src.f:58:72:
+
+   58 |       IF ( N - N1 - N1 ) 30, 20, 20
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+src.f:104:72:
+
+  104 |         IF ( CR*CR + CI*CI - E*E * ( YR*YR + YI*YI ) ) 40, 40, 70
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+src.f:106:72:
+
+  106 | 70      IF ( NUM - 10 ) 50, 50, 80
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+src.f:110:72:
+
+  110 |         IF ( NUP - 5 ) 50, 50, 90
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+src.f:124:72:
+
+  124 |         IF ( K + 1 - N1 ) 130, 120, 150
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+run_O2_exit=0
+O0_identical_to_res
+O2_identical_to_res
+== values: the first TEST01 block (N = 6, S = 0) of each pass against the registered claim (host parse of text)
+run-O0.txt: all 12 values within tol_abs 1e-3 of the registered claim: True; max |diff| 0
+run-O2.txt: all 12 values within tol_abs 1e-3 of the registered claim: True; max |diff| 0
+VALUE TEST01 N=6 S=0 row 1 XR 6.48253
+VALUE TEST01 N=6 S=0 row 1 XI 1.49931
+VALUE TEST01 N=6 S=0 row 1 WR -27.8412
+VALUE TEST01 N=6 S=0 row 1 WI 315.065
+VALUE TEST01 N=6 S=0 row 2 XR 5.46926
+VALUE TEST01 N=6 S=0 row 2 XI 4.51993
+VALUE TEST01 N=6 S=0 row 2 WR 37.157
+VALUE TEST01 N=6 S=0 row 2 WI -124.634
+VALUE TEST01 N=6 S=0 row 3 XR 3.04821
+VALUE TEST01 N=6 S=0 row 3 XI 7.65179
+VALUE TEST01 N=6 S=0 row 3 WR -9.31577
+VALUE TEST01 N=6 S=0 row 3 WI 13.1079
+== done; scratch kept at /mnt/mishe-scratch/reproducibility-tail/piessens1973-bromin-453 (delete after the record is committed)

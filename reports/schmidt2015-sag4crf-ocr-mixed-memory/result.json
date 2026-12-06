@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -48,5 +48,17 @@
     "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/recipe-run-01.txt",
     "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/recipe-run-02.txt"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T21:15:29Z",
+      "kind": "clean",
+      "values": {
+        "OCR Mixed-to-naive-SAG memory ratio": 0.214040657953
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/schmidt2015-sag4crf-ocr-mixed-memory/evidence/replay-2026-12-06T211529Z.log",
+      "seconds": 107
+    }
+  ]
 }

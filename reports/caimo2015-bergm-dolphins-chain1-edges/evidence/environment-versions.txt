@@ -1,0 +1,6 @@
+Bergm 3.0.1 
+ergm 3.5.1 
+network 1.20.0 
+coda 0.19.4.1 
+mvtnorm 1.4.2 
+lpSolve 5.6.23 

@@ -1,0 +1,16 @@
+== fetch pinned artifacts and install the locked R environment (network enabled)
+Bergm_3.0.1.tar.gz: OK
+ergm_3.5.1.tar.gz: OK
+newman-dolphins.zip: OK
+== convert the pinned data and run the registered code (network disabled)
+Evaluating log-likelihood at the estimate. Warning messages:
+1: In .Deprecate_once("list_rhs.formula") :
+  'term.list.formula' is deprecated.
+See help("Deprecated")
+2: In ‘control.san’: Autodetection of acceptable control parameter generators and of the calling function name has been deprecated and will be removed in a future version. They must be set explicitly. 
+3: In ‘control.logLik.ergm’: Autodetection of acceptable control parameter generators and of the calling function name has been deprecated and will be removed in a future version. They must be set explicitly. 
+4: In ‘control.ergm’: Autodetection of acceptable control parameter generators and of the calling function name has been deprecated and will be removed in a future version. They must be set explicitly. 
+5: In ‘ergm’: Autodetection of acceptable control parameter generators and of the calling function name has been deprecated and will be removed in a future version. They must be set explicitly. 
+6: In ‘logLik.ergm’: Autodetection of acceptable control parameter generators and of the calling function name has been deprecated and will be removed in a future version. They must be set explicitly. 
+VALUE dolphins_chain1_edges_mean_seed_1 -2.2896716395740588 
+== registered claim output is in full-run.log above

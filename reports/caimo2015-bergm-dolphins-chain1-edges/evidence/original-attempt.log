@@ -1,0 +1,27 @@
+Loading required package: ergm
+Loading required package: network
+
+‘network’ 1.20.0 (2026-02-06), part of the Statnet Project
+* ‘news(package="network")’ for changes since last version
+* ‘citation("network")’ for citation information
+* ‘https://statnet.org’ for help, support, and other information
+
+
+‘ergm’ 4.12.0 (2026-02-17), part of the Statnet Project
+* ‘news(package="ergm")’ for changes since last version
+* ‘citation("ergm")’ for citation information
+* ‘https://statnet.org’ for help, support, and other information
+
+‘ergm’ 4 is a major update that introduces some backwards-incompatible
+changes. Please type ‘news(package="ergm")’ for a list of major
+changes.
+
+Loading required package: coda
+Loading required package: mvtnorm
+Error in file(file, "rt") : 
+  cannot open the connection to 'http://moreno.ss.uci.edu/dolphins.dat'
+Calls: read.table -> file
+In addition: Warning message:
+In file(file, "rt") :
+  URL 'http://moreno.ss.uci.edu/dolphins.dat': Timeout of 10 seconds was reached
+Execution halted

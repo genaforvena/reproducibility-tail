@@ -1,0 +1,61 @@
+{
+  "paper": {
+    "short": "caimo2015-bergm-dolphins-chain1-edges",
+    "title": "Bayesian computational algorithms for social network analysis",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "statistics (Bayesian social network analysis)",
+  "stack": "R (Bergm 3.0.1)",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 1.5.1: Chain 1 posterior mean for the edges coefficient in the Dolphin network ERGM y ~ edges + gwnsp(.6, fixed=TRUE) + gwesp(.6, fixed=TRUE), using Bergm 3.0.1, 1200 main iterations, 3000 auxiliary iterations and nine chains.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "dolphins_chain1_edges_mean_seed_1",
+        "paper": -2.3512134,
+        "tol_abs": 0.1,
+        "ours": -2.2896716395740588
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The original Section 1.5.1 run failed when its UCI data URL timed out. The unchanged Bergm 3.0.1 and archived ergm 3.5.1 were run with the Newman canonical Dolphin graph converted to the paper's edge-list input. Two clean full recipe runs, each using seed 1 and the registered iteration counts, produced -2.2896716395740588, within the registered tolerance. The exact UCI adjacency bytes remain unavailable for comparison.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "the authors' documented data URL timed out inside the sandbox before the registered computation could run",
+    "log": "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/original-attempt.log"
+  },
+  "queue_commit": "cdd1e9f5e3d53bc629c110a4caea1ba2cf0c7b0d",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/caimo2015-bergm-dolphins-chain1-edges/recipe.sh",
+  "evidence": [
+    "reports/caimo2015-bergm-dolphins-chain1-edges/result.md",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/preparation.md",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/original-attempt.log",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/pass1-full-run.log",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/full-run.log",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/pass1-recipe-run.log",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/recipe-run.log",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/environment-explicit.txt",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/resolved-explicit.txt",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/environment-versions.txt",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/archive-sha256.txt",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/dolphins-edges.tsv",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/diagnostic-networked-pass1.log",
+    "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/diagnostic-networked-pass2.log"
+  ],
+  "replayed": []
+}

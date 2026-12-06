@@ -1,0 +1,71 @@
+{
+  "paper": {
+    "short": "moshier1989-cephes-asin-consistency",
+    "title": "Methods and Programs for Mathematical Functions",
+    "year": 1989,
+    "doi": null,
+    "note": "The registered claim is the authors' shipped mtst.c reference output, not a value from the book."
+  },
+  "field": "numerics (elementary functions)",
+  "field_class": "numerics",
+  "stack": "C (Cephes Math Library Release 2.8 archive)",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "Maximum relative error for x = sin(asin(x)) over the authors’ 10000 pseudorandom arguments.",
+    "source": "artifact-reference",
+    "location": "cmath.tgz/mtst.c comment: typical IEEE double precision results with NTRIALS=10000.",
+    "reference": {
+      "file": "reports/moshier1989-cephes-asin-consistency/evidence/reference-output.txt",
+      "sha256": "424e9db1b979b7772a972178f7ec1e2049ce82d04c3f41641c2cb6afeba3a975",
+      "archive": "https://netlib.org/cephes/cmath.tgz, SHA-256 edd158659ecf529ccc5d5eb22c1ef2792ad9204cd1e6823bf082b3c05b3be421"
+    },
+    "values": [
+      {
+        "name": "max relative error sin(asin(x))",
+        "paper": 2.13e-16,
+        "tol_abs": 5e-19,
+        "ours": 2.9901596823127377e-16
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "Could not reproduce under these conditions. The registered archive was fetched in the sandbox and its SHA-256 matched. The authors' unix.mak build was tried first and failed because the archive lacks airy.c, which the makefile requires. A focused probe then used the archived asin.c, sin.c, drand.c and setprec.c, preserving the mtst.c loop and the 20,000 preceding draws before the target test. A small isfinite compatibility wrapper was needed for the archived sin.c on this system. GNU C 13.3.0 with -O2 produced 2.9901596823127377e-16; an independent -O0 build produced the same value. Both differ from the shipped 2.13e-16 by about 8.60e-17, outside tol_abs 5e-19. The reason the archive's stated typical IEEE result differs from this platform's output is not isolated.",
+  "queue_commit": "5247111ba4fc83ccdd9dbc9301a7e2a09ae4744c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The archive's own unix.mak names airy.o, but cmath.tgz contains no airy.c; `make -f unix.mak mtst` stops before linking. The failed attempt is preserved.",
+    "log": "reports/moshier1989-cephes-asin-consistency/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "The focused driver follows the target entry and random-stream position in mtst.c. The O2 and O0 runs agree but both miss the registered artifact value; the cause of the platform-dependent difference remains unknown."
+  },
+  "recipe": "reports/moshier1989-cephes-asin-consistency/recipe.sh",
+  "evidence": [
+    "reports/moshier1989-cephes-asin-consistency/evidence/cmath.tgz",
+    "reports/moshier1989-cephes-asin-consistency/evidence/reference-output.txt",
+    "reports/moshier1989-cephes-asin-consistency/evidence/original-attempt.log",
+    "reports/moshier1989-cephes-asin-consistency/evidence/pass1.txt",
+    "reports/moshier1989-cephes-asin-consistency/evidence/pass1-repeat.txt",
+    "reports/moshier1989-cephes-asin-consistency/evidence/pass2.txt",
+    "reports/moshier1989-cephes-asin-consistency/evidence/gcc-version.txt",
+    "reports/moshier1989-cephes-asin-consistency/evidence/platform.txt",
+    "reports/moshier1989-cephes-asin-consistency/impl/asin_probe.c",
+    "reports/moshier1989-cephes-asin-consistency/impl/compat.c"
+  ],
+  "environment": {
+    "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "platform": "Linux x86_64",
+    "primary_flags": "-O2 -Wall -fno-builtin -Disfinite=cephes_isfinite",
+    "confirmation_flags": "-O0 -Wall -fno-builtin -Disfinite=cephes_isfinite",
+    "sandbox": "tools/sandbox.sh; bwrap, no network after archive fetch"
+  },
+  "replayed": []
+}

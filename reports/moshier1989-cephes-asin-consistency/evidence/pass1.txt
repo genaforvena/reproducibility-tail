@@ -1,0 +1,1 @@
+VALUE max relative error sin(asin(x)) 2.9901596823127377e-16

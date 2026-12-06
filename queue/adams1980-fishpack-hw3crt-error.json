@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "FISHPACK: A Package of FORTRAN Subprograms for the Solution of Separable Elliptic Partial Differential Equations, Version 3.1",
+    "authors": ["John Adams", "Paul Swarztrauber", "Roland Sweet"],
+    "year": 1980,
+    "doi": null,
+    "url": "https://netlib.org/fishpack/"
+  },
+  "code": {
+    "url": "https://netlib.org/fishpack/",
+    "commit": "Netlib FISHPACK Version 3.1 sources; ex/tsthw3crt.f sha256 a579556a83c465a240dadc80b7b99218cfddd977ad710355327a8dff5f0661c4; hw3crt.f sha256 e13c4f9baf737c28bf37d92dde83a05b6bca0017b763e747030c8b60a66411f",
+    "archive": "FISHPACK ex/tsthw3crt.f and Netlib hw3crt.f, fetched 2026-12-06; snapshots and hashes in .mishe-tauftauf/artifacts/scout/fishpack/",
+    "note": "The Netlib index links the Fortran routine and the example test driver. The driver calls HW3CRT on a 10 by 40 by 15 grid, computes the maximum discretization error against the stated exact solution, and prints it beside the stored CDC 7600 reference. No source was executed during scouting."
+  },
+  "field": "numerics (elliptic partial differential equations)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Netlib FISHPACK test driver ex/tsthw3crt.f, the HW3CRT example's fixed-format output reference: 'discretization error = 9.64802e-03'.",
+    "reference": {
+      "file": "ex/tsthw3crt.f, expected CDC 7600 discretization error in FORMAT 1001",
+      "sha256": "a579556a83c465a240dadc80b7b99218cfddd977ad710355327a8dff5f0661c4",
+      "archive": "Netlib FISHPACK test directory https://netlib.org/fishpack/ex/; driver https://netlib.org/fishpack/ex/tsthw3crt.f, SHA256 a579556a83c465a240dadc80b7b99218cfddd977ad710355327a8dff5f0661c4; index snapshot is preserved in .mishe-tauftauf/artifacts/scout/fishpack/ex-index.html."
+    },
+    "metric": "Maximum absolute discretization error over the HW3CRT finite-difference solution grid for the stated Helmholtz problem, computed against u(x,y,z)=x^4 sin(y) cos(z).",
+    "paper_value": "Shipped reference output: 9.64802e-03; no paper-text value is used.",
+    "values": [
+      {
+        "name": "HW3CRT example maximum discretization error",
+        "paper": 0.00964802,
+        "tol_abs": 5e-8
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-8,
+      "basis": "Fixed before any run at half one unit in the last displayed decimal of the driver's E12.5 output field near 9.65e-3; the driver computes the error from the numerical solution and the exact solution before printing it."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes; the included example solves a fixed 10 by 40 by 15 finite-difference grid.",
+    "data_size": "Small; the fixed example data are generated in the Fortran driver and no external dataset is required.",
+    "data_licence": "No licence statement located in the Netlib FISHPACK index or source header."
+  },
+  "why": "FISHPACK's shipped example computes a nontrivial elliptic PDE solution and compares its maximum discretization error with a fixed historical output, so the claim tests the numerical implementation rather than an input echo or closed-form calculation.",
+  "registered": "2026-12-06T05:19:00Z"
+}

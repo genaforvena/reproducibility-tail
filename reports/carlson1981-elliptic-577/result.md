@@ -34,9 +34,13 @@ The scheduled clean replay did not produce a value, so it does not challenge the
 
 The cause is that the fetch shell lacked fail-fast behavior: after micromamba download failed, the recipe continued through build and run steps and converted missing-toolchain errors into an empty value observation. The replay only establishes a fetch/toolchain failure on this date; it does not establish a change in the algorithm's output. The recipe now starts its fetch shell with `set -eu`, so a failed download, checksum, extraction, or environment creation stops setup before downstream commands run. The failed replay remains preserved in its separate log, and its tracked toolchain/output files are the prior successful evidence.
 
+## Clean replay on 2026-12-06
+
+After the recipe repair, `python3 tools/replay.py --repo . --id carlson1981-elliptic-577` completed from a clean scratch directory in 55 seconds. It emitted `rj_2345 = 0.1429757966715675`, agreeing with the recorded value; log: `evidence/replay-2026-12-06T084733Z.log`. This confirms that the 2026-12-04 CHANGED observation was a failed fetch/toolchain setup, not a numerical output change. The historical failed replay remains in `replayed`; the fresh clean result passes G5 and Carlson no longer appears on `checks/replay-due.py`.
+
 ## Gates and grade
 
-G1 pass (original attempt logged). G2 pass (build-only; no paper check needed for the patch). G5 fail after the 2026-12-04 replay failed before producing a value. Grade by the ledger rules: basis `patched`, verdict `reproduced`.
+G1 pass (original attempt logged). G2 pass (build-only; no paper check needed for the patch). G5 pass: the 2026-12-06 clean replay agrees with the recorded value; the failed 2026-12-04 replay remains preserved. Grade by the ledger rules: basis `patched`, verdict `reproduced`.
 
 ## Not established
 

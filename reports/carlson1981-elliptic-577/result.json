@@ -79,7 +79,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "fail",
+    "G5": "pass",
     "G6": "pass",
     "cross_check": "na"
   },
@@ -114,6 +114,17 @@
       "why": "recipe printed no VALUE line for ['rj_2345']",
       "log": "reports/carlson1981-elliptic-577/evidence/replay-2026-12-04T125123Z.log",
       "seconds": 67
+    },
+    {
+      "utc": "2026-12-06T08:47:33Z",
+      "kind": "clean",
+      "values": {
+        "rj_2345": 0.1429757966715675
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/carlson1981-elliptic-577/evidence/replay-2026-12-06T084733Z.log",
+      "seconds": 55
     }
   ]
 }

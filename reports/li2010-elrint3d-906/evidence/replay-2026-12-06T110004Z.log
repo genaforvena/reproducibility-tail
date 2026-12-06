@@ -1,0 +1,17 @@
+== fetch: 906.zip (sha256 checked) and unzip into the sandbox scratch
+906.zip: OK
+== shipped reference output (Drivers/res1), copied into the report
+41ff42ae9c5a4931bb981537f0040a56cc3ad03179705ca00f883e56074f287a  /home/mesh-home/reproducibility-tail/reports/li2010-elrint3d-906/evidence/reference/res1
+== pass 1: build the authors' sources with the Doc Makefile's flags (no source edit) and run
+build_exit=0
+run_exit=0
+== pass 2: clean directory, no optimisation flag, run
+build_exit=0
+run_exit=0
+== values (VALUE lines) from pass 1 and pass 2
+VALUE Gaussian cubature over unit cube (test01) 0.88505988548101766
+VALUE Gaussian cubature over unit cube (test01) 0.88505988548101766
+pass 1 and pass 2 values identical
+== comparison with the shipped reference output (res1), whole file
+pass 1 output identical to res1
+pass 2 output identical to res1

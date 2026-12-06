@@ -68,6 +68,17 @@
       "why": "agrees with the record",
       "log": "reports/li2010-elrint3d-906/evidence/replay-2026-11-27T111642Z.log",
       "seconds": 11
+    },
+    {
+      "utc": "2026-12-06T11:00:04Z",
+      "kind": "clean",
+      "values": {
+        "Gaussian cubature over unit cube (test01)": 0.8850598854810177
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/li2010-elrint3d-906/evidence/replay-2026-12-06T110004Z.log",
+      "seconds": 6
     }
   ]
 }

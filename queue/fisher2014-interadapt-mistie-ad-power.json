@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "interAdapt -- An Interactive Tool for Designing and Evaluating Randomized Trials with Adaptive Enrollment Criteria",
+    "authors": [
+      "Aaron Fisher",
+      "Harris Jaffee",
+      "Michael Rosenblum"
+    ],
+    "year": 2014,
+    "url": "https://arxiv.org/abs/1404.0734v2"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/interAdapt/interAdapt_0.1.tar.gz",
+    "commit": "CRAN source archive interAdapt 0.1, published 2014-08-03; SHA256 45cc4fb683c945177ca29b1365d16f08917cd533ca2453174dcde61aa819711a",
+    "archive": "interAdapt_0.1.tar.gz",
+    "archive_sha256": "45cc4fb683c945177ca29b1365d16f08917cd533ca2453174dcde61aa819711a",
+    "note": "Fetched and statically inspected; no paper code was run."
+  },
+  "field": "statistics (clinical trial design)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 5, MISTIE Phase III planning example; scenario (a), where the treatment effect is 12.5% in both subpopulations",
+    "metric": "Monte Carlo power of adaptive design AD to reject the combined-population null hypothesis H0C, using the paper’s MISTIE parameters",
+    "paper_value": 0.8,
+    "determinism": "stochastic",
+    "seed": 20261206,
+    "seed_note": "The paper does not report a random seed. Scout fixes seed 20261206 before any run; this is a pre-registered random stream, not a seed claimed by the authors.",
+    "values": [
+      {
+        "name": "MISTIE adaptive design H0C power at 12.5% treatment effect in both subpopulations",
+        "paper": 0.8,
+        "tol_abs": 0.02
+      }
+    ],
+    "tolerance": {
+      "abs": 0.02,
+      "basis": "Fixed before any run. The public package defaults to 10,000 simulated trials; at power 0.8 the Monte Carlo standard error is sqrt(0.8×0.2/10000)=0.004, so 0.02 is five Monte Carlo standard errors and allows simulation variation while still checking the reported 80% target."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 5,
+    "basis": "One 10,000-iteration power simulation for one treatment-effect scenario; the paper reports 7–15 seconds for 10,000 iterations on a commercial laptop, with margin for setup and clean replay.",
+    "data_size": "Synthetic simulated trial outcomes only; no external dataset.",
+    "data_licence": "No external data licence applies; the interAdapt 0.1 source archive is GPL-2."
+  },
+  "why": "The paper reports a computed power value for a fully specified MISTIE trial design, and the public R archive contains the simulation routine needed to compute it.",
+  "registered": "2026-12-06T18:19:51Z"
+}

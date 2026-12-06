@@ -20,7 +20,7 @@ By field: astronomy 1, biology 5, ecology 1, numerics 180, other 5, physics 28, 
 By stack: C/C++ 34, Fortran 161, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
 By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 82, 2020 1, unclassified 2
 
-Data as of 2026-12-06T09:16:58Z (the newest replay or funnel entry).
+Data as of 2026-12-06T09:33:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -543,7 +543,7 @@ Authors' original artifact, among all attempted papers: failed 150 (did not run)
 | [kong2013-sbs-ffcm-mean-f100](reports/kong2013-sbs-ffcm-mean-f100/result.md) | biology · 2013 · C/C++ | Figure 2, complete nucleotide incorporation, fixed flow cycle f=100: the mean sequence length, using Figure 1 base-composition probabilities. (mean_read_length_f100) | 296.645 ± 5e-05 | 296.645 | 7e-06 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [kong2014-pyrosequencing-frlm-u9](reports/kong2014-pyrosequencing-frlm-u9/result.md) | biology · 2014 · C/C++ | Section 2.3 displayed expansion of G(1,y): FRLM normalization coefficient u(9) for pa=1/3, pb=1/11, pc=100/231, pd=1/7 (FRLM normalization coefficient u(9)) | 1.48662 ± 5e-10 | 1.48662 | -4.7e-10 | 94% ⚠ | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-06 ok |
 | [kosiorowski-zawadzki2014-depthproc-un-mortality-l2median](reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/result.md) | statistics · 2014 · R | Section 5, empirical example, MED(1990): first coordinate of the reported L2 median for (Y1,Y2,Y3) is 73.7. (1990_under5_mortality_L2_median) | 73.7 ± 0.05 | 73.7 | 0 | 0% | original | ✓ ✓ ✓ ✓ | A | reproduced | 2026-12-05 ok |
-| [kraft1994-tomp-733](reports/kraft1994-tomp-733/result.md) | numerics · 1994 · Fortran | Final cost of the constrained brachistochrone test driver, iteration 27, 1.7952392, tol_abs 1e-5 (shipped TOMP.OUT block, 733.f lines 77-109) (value) | 1.79524 ± 1e-05 | 1.79524 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [kraft1994-tomp-733](reports/kraft1994-tomp-733/result.md) | numerics · 1994 · Fortran | Final cost of the constrained brachistochrone test driver, iteration 27, 1.7952392, tol_abs 1e-5 (shipped TOMP.OUT block, 733.f lines 77-109) (value) | 1.79524 ± 1e-05 | 1.79524 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [Kravanja et al. ZEBEC](reports/kravanja1998-zebec-adio/result.md) | numerics · 1998 · Fortran | Section 5, Test Run Output 1, p. 233: reproduce the imaginary component of the final approximate zero for J_{-1.4}(z). (test run 1 imaginary zero) | 1.11878 ± 1e-10 | 1.11878 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [krogh2014-fortran-message-processor-936](reports/krogh2014-fortran-message-processor-936/result.md) | numerics · 2014 · Fortran | The message processor formats the third real argument, fixed input 17.123456789_rk, as 17.123457 in the shipped tmessy.out reference. (formatted r3) [shipped reference output] | 17.1235 ± 1e-06 | 17.1235 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [kuki1972-cgamma-421](reports/kuki1972-cgamma-421/result.md) | numerics · 1972 · Fortran | Five loggamma entries in the shipped reference output Drivers/res, each real and imaginary part, absolute tolerance 1e-6 (one print unit of the 8-digit E format). (loggamma(1,5) real) [shipped reference output] | -6.13032 ± 1e-06 | -6.13032 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-27 ok |

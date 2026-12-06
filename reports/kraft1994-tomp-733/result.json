@@ -61,6 +61,17 @@
       "why": "agrees with the record",
       "log": "reports/kraft1994-tomp-733/evidence/replay-2026-11-27T025548Z.log",
       "seconds": 64
+    },
+    {
+      "utc": "2026-12-06T09:33:00Z",
+      "kind": "clean",
+      "values": {
+        "value": 1.7952392
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/kraft1994-tomp-733/evidence/replay-2026-12-06T093300Z.log",
+      "seconds": 63
     }
   ],
   "stack_class": "Fortran",

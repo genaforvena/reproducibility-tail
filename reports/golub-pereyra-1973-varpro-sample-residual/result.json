@@ -65,7 +65,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "pass",
     "cross_check": "na"
   },
@@ -92,5 +92,17 @@
     "reports/golub-pereyra-1973-varpro-sample-residual/evidence/values-run1.txt",
     "reports/golub-pereyra-1973-varpro-sample-residual/evidence/values-run2.txt"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T08:02:19Z",
+      "kind": "clean",
+      "values": {
+        "VARPRO sample final residual norm": 0.007392493
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/golub-pereyra-1973-varpro-sample-residual/evidence/replay-2026-12-06T080219Z.log",
+      "seconds": 75
+    }
+  ]
 }

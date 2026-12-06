@@ -1,0 +1,31 @@
+== fetch: 965.zip (sha256 checked), unzipped to /work/pre
+sha256 a05c08deacd16436d180e8fe7e29557732b852a089785692eac07594158560c5 expected a05c08deacd16436d180e8fe7e29557732b852a089785692eac07594158560c5
+/work/965.zip: OK
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+GNU Make 4.3
+== G1 original: the authors' configure, make and make check, in a copy
+configure_exit=0
+make_exit=0
+check_exit=0
+make[4]: Leaving directory '/work/orig-run/965/examples/implicit'
+============================================================================
+Testsuite summary for libridc 0.2
+============================================================================
+# TOTAL: 1
+# PASS:  1
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[3]: Leaving directory '/work/orig-run/965/examples/implicit'
+make[2]: Leaving directory '/work/orig-run/965/examples/implicit'
+make[1]: Leaving directory '/work/orig-run/965/examples/implicit'
+:test-result: PASS
+diff_log_end
+== run: ./explicit 4 10 from the authors' build (the n1 case), output compared with ref/n1.ref
+run_exit=0
+identical_to_n1_ref
+== values
+VALUE SOL0_RIDC4_NT10 0.606521722539

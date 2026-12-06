@@ -66,6 +66,17 @@
       "why": "agrees with the record",
       "log": "reports/ong2016-ridc-965/evidence/replay-2026-11-27T144418Z.log",
       "seconds": 52
+    },
+    {
+      "utc": "2026-12-06T11:34:27Z",
+      "kind": "clean",
+      "values": {
+        "SOL0_RIDC4_NT10": 0.606521722539
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/ong2016-ridc-965/evidence/replay-2026-12-06T113427Z.log",
+      "seconds": 10
     }
   ]
 }

@@ -28,12 +28,12 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 253 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1353 candidates considered from 4 of 4 frames: 249 attempted (18%), 211 unreachable, 893 rejected.**
+**1354 candidates considered from 4 of 4 frames: 249 attempted (18%), 211 unreachable, 894 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 375 | 94% | 32 | 210 | 133 |
-| netlib-liblist | 160 | 160 | 128 | 80% | 13 | 1 | 114 |
+| netlib-liblist | 160 | 160 | 129 | 81% | 13 | 1 | 115 |
 | stat-co-2010-2015 | 1872 | 320 | 289 | 90% | 50 | 0 | 239 |
 | toms-calgo-index | 570 | 570 | 561 | 98% | 154 | 0 | 407 |
 
@@ -41,7 +41,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 |---|---|
 | paywalled | 212 |
 | figure-only | 30 |
-| no-numeric-claim | 162 |
+| no-numeric-claim | 163 |
 | claim-not-located | 187 |
 | no-method-description | 2 |
 | stochastic-no-seed | 167 |
@@ -58,7 +58,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 
 | stack | considered | attempted |
 |---|---|---|
-| C/C++ | 121 (9%) | 33 (13%) |
+| C/C++ | 122 (9%) | 33 (13%) |
 | Fortran | 617 (46%) | 153 (61%) |
 | Java | 4 (0%) | 2 (1%) |
 | Julia | 1 (0%) | 0 (0%) |

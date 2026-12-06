@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Variable Selection for Latent Class Analysis with Application to Low Back Pain Diagnosis",
+    "authors": ["Michael Fop", "Keith M. Smart", "Thomas Brendan Murphy"],
+    "year": 2017,
+    "doi": "10.1214/17-AOAS1061",
+    "url": "https://arxiv.org/abs/1512.03350v2"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/LCAvarsel/LCAvarsel_1.1.tar.gz",
+    "commit": "LCAvarsel 1.1 archive SHA256 61e548a79a70521c4496ce6da948eb56e314845f55554a7bd2c62296574e0c2b",
+    "archive": "LCAvarsel_1.1.tar.gz; archived R package implementing Fop et al. (2017), plus publisher supplement DOI 10.1214/17-AOAS1061SUPP for the paper's R code and data"
+  },
+  "field": "statistics (latent class analysis)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The article says latent class models use multiple random starting values. Fix R's RNG with set.seed(1) before running the authors' supplementary R analysis; the recorded table value remains fixed in advance.",
+    "location": "Table 1, proposed Swap-stepwise variable selection row, BIC for the three-class model on the 11 selected criteria: -3946.31.",
+    "metric": "Bayesian information criterion for the three-class latent class model fit to the 11 clinical criteria selected by the proposed swap-stepwise algorithm on the low back pain data.",
+    "paper_value": -3946.31,
+    "values": [
+      {
+        "name": "swap_stepwise_3class_bic_seed_1",
+        "paper": -3946.31,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "Fixed before any run at half a unit in the last decimal printed in Table 1."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 45,
+    "basis": "The method compares latent class models over at most seven class counts while selecting among 36 clinical criteria; the authors' R code and data are identified in the supplement.",
+    "data_size": "The publisher supplementary archive is expected to be under 5 MB; the paper reports 425 complete patient records and 36 binary criteria.",
+    "data_licence": "Public publisher supplement DOI 10.1214/17-AOAS1061SUPP; no separate data licence is stated."
+  },
+  "why": "The paper reports a numeric BIC for a computational variable-selection analysis, and its archived R implementation and publisher supplement identify the method, code and data needed to attempt the result.",
+  "registered": "2026-12-06T23:06:12Z"
+}

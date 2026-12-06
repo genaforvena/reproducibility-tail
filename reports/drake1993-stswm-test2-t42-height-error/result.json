@@ -1,0 +1,84 @@
+{
+  "paper": {
+    "short": "drake1993-stswm-test2-t42-height-error",
+    "title": "Numerical Performance Results from the Shallow Water Equation Test Suite",
+    "year": 1993,
+    "doi": null
+  },
+  "field": "numerics (shallow water equations)",
+  "stack": "Fortran (NCAR STSWM v2.0)",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Table 1, Spectral, T42, Y-MP, one processor: normalized l2(h) accuracy 10^-10 after the five-day integration.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "T42_case2_normalized_l2_height_error",
+        "paper": 1e-10,
+        "tol_abs": 5e-11,
+        "ours": 1.281415471e-11
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The authors' model completed the documented 120-hour integration after build-only compiler and dummy-library configuration. Two successful builds using the same pinned GNU Fortran 16.2.0 compiler, one with -O2 and one with -O2 -fno-align-commons, both reported normalized height L2 error 1.281415471e-11 at step 480. The absolute difference from the registered 1e-10 is 8.718584529e-11, greater than the fixed 5e-11 tolerance. An earlier -O0 attempt stopped after step 10 at 2.5 hours with implausible workspace diagnostics; it is retained as a failed attempt and is not used as the confirming pass.",
+  "queue_commit": "b5c1d0d456e08a091d0fa3fe343f94162e5c70e9",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' make route selected f77, which is absent before the compiler workaround; make stopped while compiling advect.f.",
+    "log": "reports/drake1993-stswm-test2-t42-height-error/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "recipe": "reports/drake1993-stswm-test2-t42-height-error/recipe.sh",
+  "evidence": [
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/paper-check.log",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/original-attempt.log",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/toolchain-install.log",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/micromamba-2.10.0.tar.bz2",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/build-o2.log",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/run-5day-diagnosis.log",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/pass2-fno-align.build.log",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/pass2-fno-align.stdout",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/pass2-fno-align.stderr",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/pass-o0-incomplete.build.log",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/pass-o0-incomplete.stdout",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/pass-o0-incomplete.stderr",
+    "reports/drake1993-stswm-test2-t42-height-error/evidence/recipe-replay.log"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "385b001d0b116f86026e8df9f8c27f7749ed0533231c8b42541b1b8e2af2d9f1",
+    "compared": 78,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "make MACHINE=sun SUNFC=/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran SUNLDR=/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran SUNFFLAGS=\"-O2 -fdefault-real-8 -fno-range-check -std=legacy -ffixed-line-length-none -fallow-argument-mismatch\" GRAPHICS=ncarg.o NETCDF=netcdf.o CDFINC=/work/build/src/netcdf.inc D01AHE=adquad.o FFT=fft99f.o",
+      "make MACHINE=sun SUNFC=/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran SUNLDR=/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran SUNFFLAGS=\"-O2 -fno-align-commons -fdefault-real-8 -fno-range-check -std=legacy -ffixed-line-length-none -fallow-argument-mismatch\" GRAPHICS=ncarg.o NETCDF=netcdf.o CDFINC=/work/build/src/netcdf.inc D01AHE=adquad.o FFT=fft99f.o"
+    ],
+    "manifests": {
+      "pre": "reports/drake1993-stswm-test2-t42-height-error/evidence/manifest.pre",
+      "mid": "reports/drake1993-stswm-test2-t42-height-error/evidence/manifest.mid",
+      "post": "reports/drake1993-stswm-test2-t42-height-error/evidence/manifest.post"
+    }
+  }
+}

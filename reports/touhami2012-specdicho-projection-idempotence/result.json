@@ -1,0 +1,59 @@
+{
+  "paper": {
+    "short": "Touhami spectral dichotomy projection idempotence",
+    "title": "A MATLAB Program for the Spectral Dichotomy of Regular Matrix Pencils",
+    "year": 2012,
+    "doi": null
+  },
+  "field": "numerics (spectral dichotomy of matrix pencils)",
+  "field_class": "numerics",
+  "stack": "MATLAB/Octave",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "source": "artifact-reference",
+    "text": "The first default matrix example in the shipped CALGO 918 driver output: matrix 2-norm of P^2-P for A=gallery('frank',6) and default specdicho(A) options.",
+    "reference": {
+      "file": "reports/touhami2012-specdicho-projection-idempotence/evidence/reference/res.txt",
+      "sha256": "4294b4aa9b8651f15feb218cc6d22b2668d3d3c3d3662ecec1b2dda61bb580d7",
+      "archive": "https://netlib.org/toms/918.zip; sha256 2305cdd39cd87561618e5556a4a570c6be00a68be6231d83a130648775019596"
+    },
+    "values": [
+      {
+        "name": "Frank matrix spectral projection idempotence error",
+        "paper": 2.3961e-15,
+        "tol_abs": 5e-20,
+        "ours": 1.6569e-15
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "bash reports/touhami2012-specdicho-projection-idempotence/recipe.sh",
+  "queue_commit": "b617c918387a2c4a877bfe7d91cf5957670a4ac6",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "After installing GNU Octave 10.3.0 in the sandbox, the unmodified CALGO source and full interactive driver ran with the source directory on Octave's path. The default Frank 6x6 example completed and printed norm(P^2-P)=1.6569e-15. Earlier startup and source-path invocation errors were corrected before this successful run.",
+    "log": "reports/touhami2012-specdicho-projection-idempotence/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "pass",
+    "cross_check": "The authors' driver gave 1.6569e-15 in two clean runs and again with OPENBLAS_NUM_THREADS=1; full-precision diagnostics in both environments returned 1.6569104574655304e-15, outside the registered tolerance from the shipped 2.3961e-15 reference."
+  },
+  "recipe": "reports/touhami2012-specdicho-projection-idempotence/recipe.sh",
+  "evidence": [
+    "reports/touhami2012-specdicho-projection-idempotence/evidence/reference/918.zip",
+    "reports/touhami2012-specdicho-projection-idempotence/evidence/reference/res.txt",
+    "reports/touhami2012-specdicho-projection-idempotence/evidence/original-attempt.log",
+    "reports/touhami2012-specdicho-projection-idempotence/evidence/alternate-thread-environment.log",
+    "reports/touhami2012-specdicho-projection-idempotence/evidence/full-precision-diagnostic.log",
+    "reports/touhami2012-specdicho-projection-idempotence/evidence/full-precision-diagnostic-thread1.log",
+    "reports/touhami2012-specdicho-projection-idempotence/impl/octave-explicit.txt"
+  ],
+  "replayed": []
+}

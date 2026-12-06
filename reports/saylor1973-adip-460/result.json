@@ -63,6 +63,17 @@
       "why": "agrees with the record",
       "log": "reports/saylor1973-adip-460/evidence/replay-2026-11-27T185849Z.log",
       "seconds": 64
+    },
+    {
+      "utc": "2026-12-06T20:22:43Z",
+      "kind": "clean",
+      "values": {
+        "DMU_ITNS1": 0.0775958
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/saylor1973-adip-460/evidence/replay-2026-12-06T202243Z.log",
+      "seconds": 64
     }
   ],
   "evidence": [

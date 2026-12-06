@@ -14,4 +14,4 @@
 
 **Evidence.** `evidence/fetch.log`, `evidence/pass1.log`, `evidence/pass2.log`, `evidence/recipe-run.log`, `evidence/res-shipped` (copy of the shipped reference output, sha256 `ef36f2e0…73bd`).
 
-**Replay (G5).** Pending. The replay-due duty will name it when due.
+**Replay (G5).** Clean replay at `2026-12-06T20:22:43Z` agreed with the record. The recipe emitted `VALUE DMU_ITNS1 0.775958E-01`; the numeric value is `0.0775958`. Evidence: `evidence/replay-2026-12-06T202243Z.log`.

@@ -29,4 +29,4 @@ Environment pins: `cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0`, GNU Make 4.3, GN
 
 ## Replay disposition
 
-The clean replay completed the build and benchmark and its log shows `Good ones found: 742`. `tools/replay.py` marked it `DIFFERS` because the recipe placed its `VALUE` token on the same line as MaGIC's final menu output, so the parser found no value. G5 remains `fail` and the CHANGED entry is retained. The recipe now starts the `VALUE` record on a fresh line. Per the rerun duty, this result will not be replayed again.
+The Dec 5 clean replay completed the build and benchmark and its log showed `Good ones found: 742`, but `tools/replay.py` marked it `DIFFERS` because the recipe placed its `VALUE` token on the same line as MaGIC's final menu output, so the parser found no value. That failed replay remains in `result.json` with its original log. The recipe now starts the `VALUE` record on a fresh line. The operator-approved Dec 6 clean replay parsed `VALUE R10 good matrices generated 742` and agrees with the recorded value; see [replay log](evidence/replay-2026-12-06T162439Z.log). G5 is now `pass`.

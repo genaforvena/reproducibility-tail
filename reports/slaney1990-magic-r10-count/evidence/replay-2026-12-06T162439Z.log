@@ -1,0 +1,435 @@
+echo '# DO NOT DELETE THIS LINE, MAKE DEPEND NEEDS IT' > dependencies
+for i in MaGIC.m4 MaGIC.U; \
+do \
+   /lib/cpp -M $i >> dependencies; \
+done
+sed 's/^MaGIC.o4*:/MaGIC.c:/' dependencies > dependencies.2
+for i in MaGIC1.c; \
+do \
+   /lib/cpp -M $i >> dependencies.2; \
+done
+sed '/^\# DO NOT DELETE/,$d' Makefile > Makefile.tmp
+cat Makefile.tmp dependencies.2 > Makefile
+rm Makefile.tmp dependencies dependencies.2
+cc -O  -w -DDATA_DIR=\"/work/magic/mstuff/\"   -c -o MaGIC1.o MaGIC1.c
+cc -o smagic MaGIC1.o 
+/usr/bin/ld: MaGIC1.o: in function `readin':
+MaGIC1.c:(.text+0x4f19): warning: the `gets' function is dangerous and should not be used.
+
+ This is MaGIC 1.1, finding matrices for your favourite logic.
+ Matrices come in all sizes up to 16x16.
+
+
+ What is your favourite logic?  
+ Logic:        R
+
+ Fragment:     ->, &, v, ~, o, t, f, T, F
+
+ TTY output:   pretty
+ File output:  none
+
+ Search concludes when size 14 finished.
+
+
+    A)xiom    B)adguy    C)onnective   D)elete
+    E)xit     F)ragment  G)enerate     H)elp
+    I)O       J)ump      K)ill         L)ogic      
+
+
+ Tty:   P)retty  U)gly  S)ummary  N)one  H)elp    
+ File:  P)retty  U)gly  S)ummary  N)one  H)elp    
+ Logic:        R
+
+ Fragment:     ->, &, v, ~, o, t, f, T, F
+
+ TTY output:   summary
+ File output:  none
+
+ Search concludes when size 14 finished.
+
+
+    A)xiom    B)adguy    C)onnective   D)elete
+    E)xit     F)ragment  G)enerate     H)elp
+    I)O       J)ump      K)ill         L)ogic      
+ Shall I stop when: (a) I'm exhausted?
+                    (b) time's up?
+                    (c) I've found enough matrices?
+                    (d) the matrices get too big?
+                    (e) a combination of the above?        
+ How big is big enough?  
+ Logic:        R
+
+ Fragment:     ->, &, v, ~, o, t, f, T, F
+
+ TTY output:   summary
+ File output:  none
+
+ Search concludes when size 10 finished.
+
+
+    A)xiom    B)adguy    C)onnective   D)elete
+    E)xit     F)ragment  G)enerate     H)elp
+    I)O       J)ump      K)ill         L)ogic      
+ Searching.....
+
+
+
+ Size: 2
+
+    Negation #1
+
+       Order #1
+
+          t = 1     1 matrix
+
+
+ Size: 3
+
+    Negation #1
+
+       Order #1
+
+          t = 1     1 matrix
+
+
+ Size: 4
+
+    Negation #1
+
+       Order #1
+
+          t = 1     1 matrix
+
+          t = 3     1 matrix
+
+       Order #2
+
+          t = 1     1 matrix
+
+          t = 2     1 matrix
+
+
+ Size: 5
+
+    Negation #1
+
+       Order #1
+
+          t = 1     2 matrices
+
+          t = 2     1 matrix
+
+
+ Size: 6
+
+    Negation #1
+
+       Order #1
+
+          t = 1     2 matrices
+
+          t = 2     2 matrices
+
+          t = 3     1 matrix
+
+       Order #2
+
+          t = 1     1 matrix
+
+          t = 2     2 matrices
+
+          t = 4     1 matrix
+
+       Order #3
+
+          t = 1     3 matrices
+
+          t = 2     2 matrices
+
+          t = 3     1 matrix
+
+    Negation #2
+
+       Order #1
+
+          t = 1     3 matrices
+
+
+ Size: 7
+
+    Negation #1
+
+       Order #1
+
+          t = 1     3 matrices
+
+       Order #2
+
+          t = 1     7 matrices
+
+          t = 2     4 matrices
+
+          t = 3     1 matrix
+
+
+ Size: 8
+
+    Negation #1
+
+       Order #1
+
+          t = 2     3 matrices
+
+       Order #2
+
+          t = 1     2 matrices
+
+          t = 4     1 matrix
+
+          t = 7     1 matrix
+
+       Order #3
+
+          t = 1     5 matrices
+
+       Order #4
+
+          t = 1     4 matrices
+
+          t = 2     3 matrices
+
+          t = 3     2 matrices
+
+          t = 4     1 matrix
+
+          t = 5     1 matrix
+
+       Order #5
+
+          t = 1     4 matrices
+
+          t = 2     4 matrices
+
+          t = 3     3 matrices
+
+          t = 4     1 matrix
+
+       Order #6
+
+          t = 1     5 matrices
+
+          t = 2     2 matrices
+
+          t = 3     3 matrices
+
+          t = 5     1 matrix
+
+       Order #7
+
+          t = 1     12 matrices
+
+          t = 2     8 matrices
+
+          t = 3     3 matrices
+
+          t = 4     1 matrix
+
+    Negation #2
+
+       Order #1
+
+          t = 2     6 matrices
+
+       Order #2
+
+          t = 1     10 matrices
+
+          t = 2     6 matrices
+
+
+ Size: 9
+
+    Negation #1
+
+       Order #1
+
+          t = 1     12 matrices
+
+       Order #2
+
+          t = 1     9 matrices
+
+          t = 4     1 matrix
+
+       Order #3
+
+          t = 1     13 matrices
+
+          t = 2     5 matrices
+
+       Order #4
+
+          t = 1     31 matrices
+
+          t = 2     17 matrices
+
+          t = 3     6 matrices
+
+          t = 4     1 matrix
+
+
+ Size: 10
+
+    Negation #1
+
+       Order #1
+
+          t = 1     8 matrices
+
+          t = 2     9 matrices
+
+          t = 3     2 matrices
+
+          t = 4     2 matrices
+
+          t = 6     1 matrix
+
+       Order #2
+
+          t = 1     8 matrices
+
+          t = 2     9 matrices
+
+          t = 3     3 matrices
+
+       Order #3
+
+          t = 1     10 matrices
+
+       Order #4
+
+          t = 1     21 matrices
+
+       Order #5
+
+          t = 1     10 matrices
+
+          t = 3     6 matrices
+
+       Order #6
+
+          t = 1     2 matrices
+
+          t = 2     4 matrices
+
+          t = 5     2 matrices
+
+          t = 8     1 matrix
+
+       Order #7
+
+          t = 1     20 matrices
+
+          t = 2     12 matrices
+
+          t = 4     1 matrix
+
+       Order #8
+
+          t = 1     9 matrices
+
+          t = 2     10 matrices
+
+          t = 3     5 matrices
+
+          t = 4     3 matrices
+
+          t = 5     2 matrices
+
+          t = 6     1 matrix
+
+       Order #9
+
+          t = 1     22 matrices
+
+          t = 2     8 matrices
+
+          t = 3     6 matrices
+
+          t = 4     4 matrices
+
+          t = 5     1 matrix
+
+       Order #10
+
+          t = 1     25 matrices
+
+          t = 2     13 matrices
+
+          t = 3     3 matrices
+
+          t = 4     4 matrices
+
+          t = 6     1 matrix
+
+       Order #11
+
+          t = 1     59 matrices
+
+          t = 2     38 matrices
+
+          t = 3     15 matrices
+
+          t = 4     4 matrices
+
+          t = 5     1 matrix
+
+    Negation #2
+
+       Order #1
+
+          t = 1     19 matrices
+
+       Order #2
+
+          t = 1     42 matrices
+
+          t = 3     10 matrices
+
+       Order #3
+
+          t = 1     44 matrices
+
+          t = 2     24 matrices
+
+          t = 3     9 matrices
+
+
+
+
+ Matrices generated by MaGIC:  Sun Dec  6 16:24:53 UTC 2026
+
+
+ Good ones found:   742
+ Bad ones tested:   7766
+ Isomorphs omitted: 108
+ Time (wall clock): 0.02 seconds
+
+
+
+
+ Now type RETURN to continue.........
+ Logic:        R
+
+ Fragment:     ->, &, v, ~, o, t, f, T, F
+
+ TTY output:   summary
+ File output:  none
+
+ Search concludes when size 10 finished.
+
+
+    A)xiom    B)adguy    C)onnective   D)elete
+    E)xit     F)ragment  G)enerate     H)elp
+    I)O       J)ump      K)ill         L)ogic      
+VALUE R10 good matrices generated 742

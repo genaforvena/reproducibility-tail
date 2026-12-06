@@ -33,7 +33,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "pass"
   },
@@ -46,7 +46,19 @@
     "reports/kong2014-pyrosequencing-frlm-u9/note-to-scout.md",
     "reports/kong2014-pyrosequencing-frlm-u9/result.md"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-06T04:31:46Z",
+      "kind": "clean",
+      "values": {
+        "FRLM normalization coefficient u(9)": 1.48661723153
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/kong2014-pyrosequencing-frlm-u9/evidence/replay-2026-12-06T043146Z.log",
+      "seconds": 0
+    }
+  ],
   "stack_class": "C/C++",
   "field_class": "biology"
 }

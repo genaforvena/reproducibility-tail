@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "na",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "Two clean recipe runs match each other and the exact CRC, timestamp and byte count printed in the paper."
   },
@@ -61,5 +61,17 @@
     "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass2-run.log",
     "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass2-values.txt"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T09:16:58Z",
+      "kind": "clean",
+      "values": {
+        "CRC-32 of a/beatson": 3266415025.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/grosse1995-repository-mirroring-beatson-crc/evidence/replay-2026-12-06T091658Z.log",
+      "seconds": 4
+    }
+  ]
 }

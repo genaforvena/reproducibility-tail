@@ -1,0 +1,129 @@
+../src/varpro.f:463:19:
+
+  463 |   200 FORMAT (9H     NU =, E15.7)                                        455.
+      |                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:464:63:
+
+  464 |   203 FORMAT (12H0  ITERATION, I4, 24H    NONLINEAR PARAMETERS)          456.
+      |                                                               1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:465:21:
+
+  465 |   206 FORMAT (25H     STEP RETRACTED, NU =, E15.7)                       457.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:466:39:
+
+  466 |   207 FORMAT (1H0, I5, 20H  NORM OF RESIDUAL =, E15.7)                   458.
+      |                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:467:21:
+
+  467 |   208 FORMAT (34H     NORM(DELTA-ALF) / NORM(ALF) =, E12.3)              459.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:468:19:
+
+  468 |   216 FORMAT (1H0, 7E15.7)                                               460.
+      |                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:808:21:
+
+  808 |   210 FORMAT (33H0  NUMBER OF CONSTANT FUNCTIONS =, I4 /)                800.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:898:35:
+
+  898 |   209 FORMAT (1H0, 50(1H'))                                              890.
+      |                                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:899:21:
+
+  899 |   210 FORMAT (20H0  LINEAR PARAMETERS // (7E15.7))                       891.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:900:21:
+
+  900 |   211 FORMAT (23H0  NONLINEAR PARAMETERS // (7E15.7))                    892.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:902:115:
+
+  902 |      XERVATIONS =, E15.7, / 39H   ESTIMATED VARIANCE OF OBSERVATIONS =,  894.
+      |                                                                                                                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:904:21:
+
+  904 |   215 FORMAT (95H  WARNING -- EXPECTED ERROR OF OBSERVATIONS IS NOT ZERO 896.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:979:21:
+
+  979 |   101 FORMAT (46H0  PROBLEM TERMINATED FOR EXCESSIVE ITERATIONS //)      971.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:980:21:
+
+  980 |   102 FORMAT (49H0  PROBLEM TERMINATED BECAUSE OF ILL-CONDITIONING //)   972.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:981:25:
+
+  981 |   104 FORMAT (/ 50H INPUT ERROR IN PARAMETER L, NL, N, LPP2, OR NMAX. /) 973.
+      |                         1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:982:21:
+
+  982 |   105 FORMAT (68H0  ERROR -- INC MATRIX IMPROPERLY SPECIFIED, OR DISAGRE 974.
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:984:77:
+
+  984 |   106 FORMAT (19H0  ERROR -- WEIGHT(, I4, 14H) IS NEGATIVE. /)           976.
+      |                                                                             1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:985:95:
+
+  985 |   107 FORMAT (28H0  ERROR -- CONSTANT COLUMN , I3, 37H MUST BE COMPUTED  977.
+      |                                                                                               1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro.f:987:107:
+
+  987 |   108 FORMAT (33H0  CATASTROPHIC FAILURE -- COLUMN , I4, 28H IS ZERO, SE 979.
+      |                                                                                                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro-drv.f:77:0:
+
+   77 |      5 33H    I        T(I)            Y(I) //)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro-drv.f:79:21:
+
+   79 |   103 FORMAT (30H0 INITIAL NONLINEAR PARAMETERS //(4E20.7))
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro-drv.f:80:35:
+
+   80 |   104 FORMAT (1H0, 50(1H*))
+      |                                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro-drv.f:82:25:
+
+   82 |   106 FORMAT (/ 24H       COVARIANCE MATRIX  /)
+      |                         1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro-drv.f:84:21:
+
+   84 |   108 FORMAT (47H0    STANDARD DEVIATIONS OF PARAMETER ESTIMATES /)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro-drv.f:85:25:
+
+   85 |   109 FORMAT (/ 25H       CORRELATION MATRIX  /)
+      |                         1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/varpro-drv.f:86:23:
+
+   86 |   212 FORMAT (/89H   I         W(I)            T(I)            Y(I)
+      |                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature

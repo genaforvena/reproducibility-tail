@@ -1,0 +1,28 @@
+== fetch: 964.zip (sha256 checked), unzipped; gfortran into /work/env if missing
+/work/964.zip: OK
+== unpack: the archive is already extracted by the fetch step; the source tree is /mnt/mishe-scratch/reproducibility-tail/lozanoduran2016-genus-964/pre/964/964
+== original attempt (G1): make genus as documented, no nagfor or ifort in the sandbox
+/bin/sh: 1: nagfor: not found
+make: *** [Makefile:31: genusMod.o] Error 127
+make_exit=2
+== patch (build-only): compiler named on the make command line; no file in the tree is edited
+== build the authors' makefile target with gfortran (sandbox; no editing in this step)
+Linking...
+genus built, congratulations.
+build_exit=0
+== record the build-only proof (host, text only)
+lozanoduran2016-genus-964: patch kind build-only: compared 7; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+== run the program on the shipped dataset (sandbox, no network)
+!----------------------------------!
+!       WELCOME TO GENUSLAND!      !
+!----------------------------------!
+  reading: ../../data/random.128.dat
+  nx = 128 ny = 128 nz = 128
+  Faces:       2744830
+  Edges:       5489660
+  Vertices:    2570182
+  Genus:         87325
+run_exit=0
+== values (host, text only)
+VALUE genus, Random2 87325
+== done; scratch kept at /mnt/mishe-scratch/reproducibility-tail/lozanoduran2016-genus-964

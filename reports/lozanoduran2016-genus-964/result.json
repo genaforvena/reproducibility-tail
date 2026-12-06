@@ -67,6 +67,17 @@
       "why": "agrees with the record",
       "log": "reports/lozanoduran2016-genus-964/evidence/replay-2026-11-27T063628Z.log",
       "seconds": 64
+    },
+    {
+      "utc": "2026-12-06T11:16:38Z",
+      "kind": "clean",
+      "values": {
+        "genus, Random2": 87325.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/lozanoduran2016-genus-964/evidence/replay-2026-12-06T111638Z.log",
+      "seconds": 57
     }
   ],
   "patch": {

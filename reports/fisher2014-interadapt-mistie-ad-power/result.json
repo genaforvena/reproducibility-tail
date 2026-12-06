@@ -1,0 +1,67 @@
+{
+  "paper": {
+    "short": "fisher2014-interadapt-mistie-ad-power",
+    "title": "interAdapt -- An Interactive Tool for Designing and Evaluating Randomized Trials with Adaptive Enrollment Criteria",
+    "year": 2014,
+    "doi": "10.48550/arXiv.1404.0734"
+  },
+  "field": "statistics (clinical trial design)",
+  "field_class": "statistics",
+  "stack": "R 4.5.3 (sandbox, conda-forge), authors' interAdapt 0.1 source archive",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 5, MISTIE Phase III planning example; scenario (a), where the treatment effect is 12.5% in both subpopulations",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "MISTIE adaptive design H0C power at 12.5% treatment effect in both subpopulations",
+        "paper": 0.8,
+        "tol_abs": 0.02,
+        "ours": 0.8049
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors' unchanged interAdapt 0.1 package installed in the sandbox. Its documented compute_design_performance function returned 80.49% adaptive H0C power at a 12.5% effect in both subpopulations, using the registered seed and default 10,000 iterations.",
+  "queue_commit": "9a15e5a8bde459a6659dddff4349750ca792c64d",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "After an initial namespace-only call failed because path.package requires an attached package, library(interAdapt) and the documented function call succeeded with the authors' unchanged source.",
+    "log": "reports/fisher2014-interadapt-mistie-ad-power/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/fisher2014-interadapt-mistie-ad-power/recipe.sh",
+  "evidence": [
+    "reports/fisher2014-interadapt-mistie-ad-power/evidence/original-attempt.log",
+    "reports/fisher2014-interadapt-mistie-ad-power/evidence/recipe-attempt-01.log",
+    "reports/fisher2014-interadapt-mistie-ad-power/evidence/recipe-run-01.log",
+    "reports/fisher2014-interadapt-mistie-ad-power/evidence/recipe-run-02.log",
+    "reports/fisher2014-interadapt-mistie-ad-power/evidence/replay-2026-12-06T213222Z.log",
+    "reports/fisher2014-interadapt-mistie-ad-power/evidence/source-inspection.txt",
+    "reports/fisher2014-interadapt-mistie-ad-power/evidence/environment.yml",
+    "reports/fisher2014-interadapt-mistie-ad-power/evidence/conda-lock.txt"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-06T21:32:22Z",
+      "kind": "clean",
+      "values": {
+        "MISTIE adaptive design H0C power at 12.5% treatment effect in both subpopulations": 0.8049
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fisher2014-interadapt-mistie-ad-power/evidence/replay-2026-12-06T213222Z.log",
+      "seconds": 81
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Original artifact attempt, all code execution through tools/sandbox.sh.
+
+Archive: https://cran.r-project.org/src/contrib/Archive/interAdapt/interAdapt_0.1.tar.gz
+SHA-256: 45cc4fb683c945177ca29b1365d16f08917cd533ca2453174dcde61aa819711a (verified)
+Environment: x86_64 Linux, conda-forge, R 4.5.3 (2026-03-11), interAdapt 0.1, mvtnorm 1.4.2; full pins in conda-lock.txt and environment.yml.
+
+Install command inside sandbox: /work/env/bin/R CMD INSTALL /work/interAdapt
+Outcome: * DONE (interAdapt). No source edits.
+
+First invocation (failed before computation):
+rtk tools/sandbox.sh fisher2014-interadapt-mistie-ad-power -- /work/env/bin/Rscript -e 'set.seed(20261206); x<-interAdapt::compute_design_performance(lower_bound_treatment_effect_subpop_2=0.125, upper_bound_treatment_effect_subpop_2=0.125); print(x$performance_comparison)'
+Output: Error in path.package("interAdapt") : none of the packages are loaded
+This call used namespace-only access; the documented function call requires the package to be attached because its function uses path.package().
+
+Documented attached-package invocation:
+rtk tools/sandbox.sh fisher2014-interadapt-mistie-ad-power -- /work/env/bin/Rscript -e 'library(interAdapt); set.seed(20261206); x<-compute_design_performance(lower_bound_treatment_effect_subpop_2=0.125, upper_bound_treatment_effect_subpop_2=0.125); print(x$performance_comparison)'
+The original function returned a performance table. It warned that the requested lower bound 0.125 was outside its allowed range and set it to 0. The output included Subpop.2 Tx. Effect 0.125 with AD:Power H0C 80.49 percent, i.e. 0.8049. No source code or design parameter was changed.
+
+Clean recipe uses the valid evaluation interval [0, 0.125], fixed seed 20261206, 10,000 iterations (the package default), and the unchanged authors' function. It prints the registered value as `VALUE MISTIE adaptive design H0C power at 12.5% treatment effect in both subpopulations 0.8049`.

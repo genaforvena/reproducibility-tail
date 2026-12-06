@@ -1,0 +1,28 @@
+/work/interAdapt_0.1.tar.gz: OK
+/work/micromamba.tar.bz2: OK
+* installing to library ‘/work/env/lib/R/library’
+* installing *source* package ‘interAdapt’ ...
+** this is package ‘interAdapt’ version ‘0.1’
+** package ‘interAdapt’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+Warning: Your system is mis-configured: ‘/var/db/timezone/localtime’ is not a symlink
+Warning: ‘/var/db/timezone/localtime’ is not identical to any known timezone file
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: Your system is mis-configured: ‘/var/db/timezone/localtime’ is not a symlink
+Warning: ‘/var/db/timezone/localtime’ is not identical to any known timezone file
+** testing if installed package can be loaded from final location
+Warning: Your system is mis-configured: ‘/var/db/timezone/localtime’ is not a symlink
+Warning: ‘/var/db/timezone/localtime’ is not identical to any known timezone file
+** testing if installed package keeps a record of temporary installation path
+* DONE (interAdapt)
+Warning: Your system is mis-configured: ‘/var/db/timezone/localtime’ is not a symlink
+Warning: ‘/var/db/timezone/localtime’ is not identical to any known timezone file
+VALUE MISTIE adaptive design H0C power at 12.5% treatment effect in both subpopulations 0.8049

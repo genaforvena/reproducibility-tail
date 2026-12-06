@@ -50,7 +50,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "Three clean recipe executions from empty scratch produced the same first DLSODES solution component, 0.668730 at t=1; each reports zero demonstration errors."
   },
@@ -76,7 +76,19 @@
     "reports/hindmarsh1983-odepack-lsodes-demo/evidence/run.log",
     "reports/hindmarsh1983-odepack-lsodes-demo/evidence/output.txt"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2026-12-06T01:14:46Z",
+      "kind": "clean",
+      "values": {
+        "DLSODES demo y(1) at t=1": 0.66873
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/hindmarsh1983-odepack-lsodes-demo/evidence/replay-2026-12-06T011446Z.log",
+      "seconds": 82
+    }
+  ],
   "patch": {
     "kind": "extraction",
     "archive_sha256": "e545f949188bf3a3693acecad3f62a7e8c5476557315b6309113ef815299042a",

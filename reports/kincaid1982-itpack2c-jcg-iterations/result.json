@@ -1,0 +1,95 @@
+{
+  "paper": {
+    "short": "kincaid1982-itpack2c-jcg-iterations",
+    "title": "Algorithm 586: ITPACK 2C: A FORTRAN Package for Solving Large Sparse Linear Systems by Adaptive Accelerated Iterative Methods",
+    "year": 1982,
+    "doi": "10.1145/356004.356009"
+  },
+  "field": "numerics (sparse iterative linear systems)",
+  "field_class": "numerics",
+  "stack": "Fortran (Netlib ITPACK 2C source and paper example)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Number of JCG iterations required for the printed four-variable symmetric sparse system, zero initial guess, and stated defaults.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "JCG iteration count",
+        "paper": 2,
+        "tol_abs": 0,
+        "ours": 2
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The untouched authors' src2c.f plus tst2c.f test driver failed under GNU Fortran 16.2.0 because the legacy IRAND calls conflict with a modern intrinsic; an initial compile also exposed GNU PERROR intrinsic-name resolution. The missing paper example driver was transcribed from Section Examples without changing its matrix, storage, defaults, or call. The authors' TIMER is explicitly marked nonportable and calls UNIX ETIME; a small CPU_TIME-backed ETIME shim supplied that platform service. With GNU Fortran 16.2.0 and -std=f95 -fallow-argument-mismatch, two clean sandbox builds both printed JCG convergence in exactly 2 iterations and the paper's solution vector (2,1,1,2).",
+  "queue_commit": "345df1e063d0435e54f1862b4b8268518e1556d9",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The untouched Netlib source and authors' tst2c.f driver did not compile with GNU Fortran 16.2.0: IRAND calls have too many arguments after intrinsic resolution, and PERROR calls collide with GNU's one-argument intrinsic. The full compiler diagnostic is retained.",
+    "log": "reports/kincaid1982-itpack2c-jcg-iterations/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The printed solution vector (2,1,1,2) matches the paper in both clean runs; the registered claim is the exact iteration count."
+  },
+  "environment": {
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "compiler_packages": "reports/kincaid1982-itpack2c-jcg-iterations/evidence/environment.explicit.txt",
+    "flags": "-std=f95 -fallow-argument-mismatch",
+    "source": "Netlib src2c.f sha256 3f8a174c2e2c58884e8c5f4e91277793dcfb15629949d85dc4ea3487247c2e92; tst2c.f sha256 cded578e1fba94340ccd09152b43fb7a85985b12abe1be20decdee8638051323",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "recipe": "reports/kincaid1982-itpack2c-jcg-iterations/recipe.sh",
+  "evidence": [
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/fetch.log",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/environment.explicit.txt",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/original-attempt.log",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/compile-perror-collision.log",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/pass1.log",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/pass1.txt",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/pass2.txt",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/values.txt",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/recipe-fetch.log",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/recipe-original-attempt.log",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/recipe-run.log",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/source-record.log",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/manifest.pre",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/manifest.mid",
+    "reports/kincaid1982-itpack2c-jcg-iterations/evidence/manifest.post"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "source",
+    "archive_sha256": "3f8a174c2e2c58884e8c5f4e91277793dcfb15629949d85dc4ea3487247c2e92",
+    "compared": 2,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "etime.f",
+        "jcg-example.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -fallow-argument-mismatch ../src/src2c.f ../src/jcg-example.f ../src/etime.f -o jcg"
+    ],
+    "manifests": {
+      "pre": "reports/kincaid1982-itpack2c-jcg-iterations/evidence/manifest.pre",
+      "mid": "reports/kincaid1982-itpack2c-jcg-iterations/evidence/manifest.mid",
+      "post": "reports/kincaid1982-itpack2c-jcg-iterations/evidence/manifest.post"
+    }
+  }
+}

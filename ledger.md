@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-259 papers attempted.
+260 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 52 |
-| B | authors' code with build fixes | 112 |
+| B | authors' code with build fixes | 113 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 12 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 174, other 5, physics 28, statistics 45
-By stack: C/C++ 33, Fortran 157, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 25, 1980 24, 1990 63, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 175, other 5, physics 28, statistics 45
+By stack: C/C++ 33, Fortran 158, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 25, 1980 25, 1990 63, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-06T05:42:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-06T05:42:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-259 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+260 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1382 candidates considered from 4 of 4 frames: 257 attempted (19%), 211 unreachable, 914 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 147 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 59 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 148 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 59 (ran as documented).
 
 ## Results
 
@@ -524,6 +524,7 @@ Authors' original artifact, among all attempted papers: failed 147 (did not run)
 | [kaufmann1990-serrg2-685](reports/kaufmann1990-serrg2-685/result.md) | numerics · 1990 · Fortran | Example 1, order 2, mesh 33, uniform maximum solution error, fixed input row (2,5,1) from the shipped TOMS EXAMPLE.DAT; reference .150E-02. (Example1_order2_mesh33_uniform_max_error) [shipped reference output] | 0.0015 ± 5e-06 | – | – | – | patched | ✓ ✗ ✓ · | - | blocked | never clean |
 | [kearfott1990-intbis-681](reports/kearfott1990-intbis-681/result.md) | numerics · 1990 · Fortran | Number of roots found by ROOTS for test problem no. 1 (cubic-parabola), as printed by the shipped GENBIS sample output. Registered tolerance: abs 0. (test problem 1 cubic-parabola, number of roots found) [shipped reference output] | 3 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [kim2012-sfsdp-920](reports/kim2012-sfsdp-920/result.md) | numerics · 2012 · MATLAB/Octave | SFSDPplus, 3 sensors and 4 anchors, with the inputs printed in the manual (distanceMatrix0, xMatrix0, eps 1e-7, minDegree 4, objSW 1, free 0): the SDP-stage rmsd is 6.21e-02 (manual transcript, Doc/SFSDPmanual/UserManual.tex, section SFSDPplus.m). tol_abs 5e-4, fixed in the queue entry. (sdp_rmsd_printed) | 0.0621 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
+| [kincaid1982-itpack2c-jcg-iterations](reports/kincaid1982-itpack2c-jcg-iterations/result.md) | numerics · 1982 · Fortran | Number of JCG iterations required for the printed four-variable symmetric sparse system, zero initial guess, and stated defaults. (JCG iteration count) | 2 ± 0 | 2 | 0 | exact | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [klimke2005-spinterp-847](reports/klimke2005-spinterp-847/result.md) | numerics · 2005 · MATLAB/Octave | In the authors' shipped Doc/spexamples_v2.1.pdf, section 'spdemo.m' (page 2), the transcript of '>> spdemo' prints 'estRelError: 0.0090' in the displayed sparse-grid struct, after 'maxLevel: 8' and before 'fevalRange: [0.0049 0.9975]'. (estRelError (spdemo.m, shipped spexamples_v2.1.pdf)) [shipped reference output] | 0.009 ± 5e-05 | 0.00898587 | -1.41287e-05 | 28% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [knoble1979-purdy-536](reports/knoble1979-purdy-536/result.md) | numerics · 1979 · Fortran | For each of the ten input rows X (18 hex digits, 72 bits) in the printed table, the program's output FX, written by the C32 build's format 3, equals the printed FX string exactly. Claim: all ten rows agree. (X=000000000000000000) [shipped reference output] | 4.72237e+21 ± 0 | – | – | – | ? | · · · · | - | blocked | never clean |
 | [knoble1979-purdy-536](reports/knoble1979-purdy-536/result.md) | numerics · 1979 · Fortran | For each of the ten input rows X (18 hex digits, 72 bits) in the printed table, the program's output FX, written by the C32 build's format 3, equals the printed FX string exactly. Claim: all ten rows agree. (X=000000000000000001) [shipped reference output] | 4.72237e+21 ± 0 | – | – | – | ? | · · · · | - | blocked | never clean |

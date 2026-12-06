@@ -1,0 +1,22 @@
+0
+
+
+ BEGINNING OF ITPACK SOLUTION MODULE  JCG
+0*** W A R N I N G ************
+0    IN ITPACK ROUTINE JCG
+     RPARM(1) = 0.500E-05 (ZETA)
+     A VALUE THIS SMALL MAY HINDER CONVERGENCE 
+     SINCE MACHINE PRECISION SRELPR = 0.119E-06
+     ZETA RESET TO  0.596E-04
+
+ JCG  HAS CONVERGED IN     2 ITERATIONS
+
+      APPROX. NO. OF DIGITS (EST. REL. ERROR) =  7.3  (DIGIT1)
+   APPROX. NO. OF DIGITS (EST. REL. RESIDUAL) =  6.9  (DIGIT2)
+
+
+     SOLUTION VECTOR
+                        1              2              3              4
+          ------------------------------------------------------------------------------------------------------------------------
+
+        0+      0.20000E+01    0.10000E+01    0.10000E+01    0.20000E+01

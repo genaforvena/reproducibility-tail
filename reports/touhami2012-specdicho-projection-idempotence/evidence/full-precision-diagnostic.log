@@ -1,0 +1,29 @@
+warning: Matlab-style short-circuit operation performed for operator &
+warning: called from
+    specdicho at line 218 column 5
+    /work/measure.m at line 3 column 2
+
+warning: Matlab-style short-circuit operation performed for operator &
+warning: called from
+    specdicho at line 218 column 5
+    /work/measure.m at line 3 column 2
+
+warning: Matlab-style short-circuit operation performed for operator &
+warning: called from
+    specdicho at line 267 column 7
+    /work/measure.m at line 3 column 2
+
+warning: Matlab-style short-circuit operation performed for operator &
+warning: called from
+    specdicho at line 267 column 7
+    /work/measure.m at line 3 column 2
+
+warning: Matlab-style short-circuit operation performed for operator &
+warning: called from
+    specdicho at line 267 column 7
+    /work/measure.m at line 3 column 2
+
+ Circle of center c = (0,0) and radius r = 1
+ At iteration 7
+ convergence to the desired tolerance tol = 1e-10
+VALUE projection_idempotence_error 1.6569104574655304e-15

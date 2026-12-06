@@ -20,7 +20,7 @@ By field: astronomy 1, biology 5, ecology 1, numerics 180, other 5, physics 28, 
 By stack: C/C++ 34, Fortran 161, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
 By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 82, 2020 1, unclassified 2
 
-Data as of 2026-12-06T08:07:21Z (the newest replay or funnel entry).
+Data as of 2026-12-06T08:45:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,29 +28,29 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 265 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1404 candidates considered from 4 of 4 frames: 261 attempted (19%), 211 unreachable, 932 rejected.**
+**1428 candidates considered from 4 of 4 frames: 262 attempted (18%), 211 unreachable, 955 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 380 | 95% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 21 | 1 | 138 |
-| stat-co-2010-2015 | 1872 | 320 | 294 | 92% | 51 | 0 | 243 |
+| stat-co-2010-2015 | 1872 | 320 | 318 | 99% | 52 | 0 | 266 |
 | toms-calgo-index | 570 | 570 | 570 | 100% | 157 | 0 | 413 |
 
 | why a candidate was not attempted | candidates |
 |---|---|
 | paywalled | 217 |
 | figure-only | 30 |
-| no-numeric-claim | 175 |
+| no-numeric-claim | 177 |
 | claim-not-located | 194 |
 | no-method-description | 2 |
-| stochastic-no-seed | 171 |
+| stochastic-no-seed | 189 |
 | no-code | 13 |
 | runtime | 9 |
 | machine-dependent | 87 |
 | restricted-data | 2 |
-| gpu | 4 |
-| other | 28 |
+| gpu | 5 |
+| other | 30 |
 | unreachable-code | 211 |
 | unreachable-data | 0 |
 
@@ -58,14 +58,14 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 
 | stack | considered | attempted |
 |---|---|---|
-| C/C++ | 129 (9%) | 34 (13%) |
-| Fortran | 644 (46%) | 161 (62%) |
+| C/C++ | 132 (9%) | 34 (13%) |
+| Fortran | 644 (45%) | 161 (61%) |
 | Java | 5 (0%) | 2 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
-| MATLAB/Octave | 84 (6%) | 20 (8%) |
+| MATLAB/Octave | 87 (6%) | 21 (8%) |
 | Python | 13 (1%) | 2 (1%) |
-| R | 67 (5%) | 24 (9%) |
-| not-stated | 422 (30%) | 12 (5%) |
+| R | 71 (5%) | 24 (9%) |
+| not-stated | 436 (31%) | 12 (5%) |
 | other | 39 (3%) | 6 (2%) |
 
 ### Unreachable

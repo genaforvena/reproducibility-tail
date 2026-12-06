@@ -26,7 +26,7 @@ tests match too.
 **Environment pins.** gfortran 16.2.0 (conda-forge gcc 16.2.0-7, micromamba, `gfortran_linux-64`), installed in the
 sandbox during the fetch step. Run through `tools/sandbox.sh` (read-only root, no network after fetch, 3G memory, 3600 s wall).
 
-**Replay (G5).** A clean replay from an empty scratch directory agreed with the record (`evidence/replay-2026-11-27T145135Z.log`).
+**Replay (G5).** Clean replays from empty scratch directories agreed with the record on 2026-11-27 and 2026-12-06. The latest replay emitted `VALUE DIPOLE_MEAN_A0353553_N1000 0.110592` and is recorded as `ok: true` (`evidence/replay-2026-12-06T021648Z.log`).
 
 **Command.** `reports/knop1973-dipole-441/recipe.sh` rebuilds and reruns everything from a clean scratch directory.
 

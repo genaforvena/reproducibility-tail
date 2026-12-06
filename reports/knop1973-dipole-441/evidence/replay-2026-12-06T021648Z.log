@@ -1,0 +1,32 @@
+== fetch: 441.gz (sha256 checked), shell archive unpacked to /work/pre; gfortran (conda-forge) if missing
+sha256 bb261e7a11c7b173d6cc63e70961dff7611249b99bd1eee5bffa9ada77200fb0 expected bb261e7a11c7b173d6cc63e70961dff7611249b99bd1eee5bffa9ada77200fb0
+/work/441.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+/work/pre/Fortran/Sp/Drivers/Makefile
+/work/pre/Fortran/Sp/Drivers/driver.f
+/work/pre/Fortran/Sp/Drivers/res
+/work/pre/Fortran/Sp/Src/src.f
+== manifest pre (right after unpack, before any build step)
+195c3ecd34503798d460d990c195db61234578fcf2044dab97945beb4a634c37  Fortran/Sp/Drivers/Makefile
+faf64cf15410a64e7a8925376ea3fcdf303ccc504886fecfdae7e8b313b7d375  Fortran/Sp/Drivers/driver.f
+28d9057beb528de547c3a4ee8abb90567d4c6db24b258f5df6f0974a697fab45  Fortran/Sp/Src/src.f
+== G1 original attempt: the authors' Makefile in the shipped layout, run in a copy
+gfortran  -c driver.f
+make: *** No rule to make target 'src.f', needed by 'src.o'.  Stop.
+make_exit=2
+== manifest mid (no patch step touches a source file; immediately before the build)
+== build (the Makefile's rules, with src.f taken from ../Src) and run
+../Src/src.f:7:72:
+
+    7 |       IF ( 1.0 - X * X - Y * Y ) 10, 10, 20
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+run_exit=0
+== manifest post (after the build)
+== evidence: Res against the shipped res
+diff_exit=0 (0 = identical to the shipped res)
+== values
+VALUE DIPOLE_MEAN_A0353553_N1000 0.110592
+== manifests into the record (exit 0 means build-only; exit 2 means a source file was changed before the build)
+record_exit=0
+knop1973-dipole-441: patch kind build-only: compared 3; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0

@@ -1,0 +1,106 @@
+{
+  "paper": {
+    "short": "underwood1975-block-lanczos-converged-count",
+    "title": "An Iterative Block Lanczos Method for the Solution of Large Sparse Symmetric Eigenproblems",
+    "year": 1975,
+    "doi": null
+  },
+  "field": "numerics (sparse symmetric eigenvalue problems)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The Netlib sample driver converges M=4 requested least eigenpairs and reports IECODE=0 for its deterministic N=300 diagonal problem.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/underwood1975-block-lanczos-converged-count/evidence/reference-underwood-out.txt",
+      "sha256": "602f77c309ea358700bf9d68497fdcc585459149661c883078cd5093e3968ce2",
+      "archive": "https://netlib.org/go/underwood-out; source https://netlib.org/go/underwood.f, sha256 ebf87949ae1f51529f2a70bb6008cbdef238dd9fddad6605122e6cef797a862c"
+    },
+    "values": [
+      {
+        "name": "MINVAL converged eigenpair count M",
+        "paper": 4,
+        "tol_abs": 0.5,
+        "ours": 4
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The untouched authors' source compiled but did not link because its EIGEN routine calls TRED2 and TQL2, which are absent from the single-file Netlib download. After installing the pinned compiler and supplying the matching public EISPACK routines as external build inputs, the unchanged sample produced M=4 and IECODE=0. The recipe verifies the source-only build as a build-only patch and repeats at -O0 and -O2.",
+  "queue_commit": "eea6d0c537d740e7f8174fb22e28c085c135a1d0",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The original single-file source failed to link after the missing gfortran compiler was installed in the sandbox; the linker reported unresolved tred2_ and tql2_. No authors' source file was edited. The source was retried with the missing public EISPACK routines supplied as link inputs.",
+    "log": "reports/underwood1975-block-lanczos-converged-count/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The shipped reference and two fresh executions of the unchanged Underwood driver linked with hash-pinned EISPACK TRED2/TQL2/PYTHAG return M=4, IECODE=0."
+  },
+  "recipe": "reports/underwood1975-block-lanczos-converged-count/recipe.sh",
+  "evidence": [
+    "reports/underwood1975-block-lanczos-converged-count/evidence/reference-underwood-out.txt",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/underwood.f",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/dependencies/tred2.f",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/dependencies/tql2.f",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/dependencies/pythag.f",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/environment.explicit.txt",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/fetch.log",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/compiler-version.txt",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/micromamba-version.txt",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/original-attempt.log",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/original-failed-link.log",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/initial-patched-run.log",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/manifest.pre",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/manifest.mid",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/manifest.post",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/pass1.log",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/pass2.log",
+    "reports/underwood1975-block-lanczos-converged-count/evidence/replay-2026-12-06T080003Z.log",
+    "reports/underwood1975-block-lanczos-converged-count/result.md"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-06T08:00:03Z",
+      "kind": "clean",
+      "values": {
+        "MINVAL converged eigenpair count M": 4.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/underwood1975-block-lanczos-converged-count/evidence/replay-2026-12-06T080003Z.log",
+      "seconds": 31
+    }
+  ],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "602f77c309ea358700bf9d68497fdcc585459149661c883078cd5093e3968ce2",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "tools/sandbox.sh underwood1975-block-lanczos-converged-count -- bash -c 'set -euo pipefail; mkdir -p /work/pass1 /work/pass2; /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 /work/source/underwood.f /work/deps/tred2.f /work/deps/tql2.f /work/deps/pythag.f -o /work/pass1/underwood; (cd /work/pass1 && ./underwood > run.log 2>&1); /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O2 /work/source/underwood.f /work/deps/tred2.f /work/deps/tql2.f /work/deps/pythag.f -o /work/pass2/underwood; (cd /work/pass2 && ./underwood > run.log 2>&1); cp /work/pass1/run.log /work/pass1.log; cp /work/pass2/run.log /work/pass2.log'"
+    ],
+    "manifests": {
+      "pre": "reports/underwood1975-block-lanczos-converged-count/evidence/manifest.pre",
+      "mid": "reports/underwood1975-block-lanczos-converged-count/evidence/manifest.mid",
+      "post": "reports/underwood1975-block-lanczos-converged-count/evidence/manifest.post"
+    }
+  }
+}

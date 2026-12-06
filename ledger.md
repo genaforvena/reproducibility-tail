@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-263 papers attempted.
+264 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 54 |
-| B | authors' code with build fixes | 113 |
+| B | authors' code with build fixes | 114 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 13 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 178, other 5, physics 28, statistics 45
-By stack: C/C++ 34, Fortran 159, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 25, 1980 26, 1990 65, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 179, other 5, physics 28, statistics 45
+By stack: C/C++ 34, Fortran 160, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 81, 2020 1, unclassified 2
 
-Data as of 2026-12-06T07:42:51Z (the newest replay or funnel entry).
+Data as of 2026-12-06T08:00:03Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-263 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+264 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1403 candidates considered from 4 of 4 frames: 261 attempted (19%), 211 unreachable, 931 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 149 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 61 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 150 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 61 (ran as documented).
 
 ## Results
 
@@ -679,6 +679,7 @@ Authors' original artifact, among all attempted papers: failed 149 (did not run)
 | [thompson2013-incgamneg-926](reports/thompson2013-incgamneg-926/result.md) | numerics · 2013 · Fortran | Summary of in_gamma_test, menu choice 2 (compare with the shipped Maple data), summary mode 1: the count of evaluations with 53 correct binary digits is 30540 (tol +/-100), out of 51051 evaluations in total (exact). Registered by scout (queue entry); the value is the shipped reference RES, not a verified paper table (ACM refuses the article from this sandbox). (TOTAL_EVALUATIONS) [shipped reference output] | 51051 ± 0 | 51051 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 | [toms1991-colvi2-689](reports/toms1991-colvi2-689/result.md) | numerics · 1991 · Fortran | PASS 1 of the shipped test program (DEFOPT=21, REQTOL=1e-3, fixed step 1.0 on the 50-step problem): GLOB.ERR. for the first component at t = 50, as printed by the driver: -.1165398569E-06. Tolerance 1e-9 absolute, fixed before any run (queue entry). Claim is the GLOB.ERR. value only; the count fields are not claimed. (GLOB_ERR_PASS1) [shipped reference output] | -1.1654e-07 ± 1e-09 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [torres2010-kalman-900](reports/torres2010-kalman-900/result.md) | numerics · 2010 · Fortran | The Example0d extended Kalman filter estimate at t=4.4 from the authors' shipped deterministic reference output. (Example0d EKF state at t=4.4) [shipped reference output] | 1.14536 ± 1e-10 | 1.14536 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [underwood1975-block-lanczos-converged-count](reports/underwood1975-block-lanczos-converged-count/result.md) | numerics · 1975 · Fortran | The Netlib sample driver converges M=4 requested least eigenpairs and reports IECODE=0 for its deterministic N=300 diagonal problem. (MINVAL converged eigenpair count M) [shipped reference output] | 4 ± 0.5 | 4 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [van-deun2006-besselint-858](reports/van-deun2006-besselint-858/result.md) | numerics · 2006 · MATLAB/Octave | besselint(sqrt([2 3 5 7 11]), 0, 1) returns I = 6.106434990872165e-02 (Example 5.1 of the shipped driver, experiments.m; printed in the shipped experiments.out) (I_Ex5_1) [shipped reference output] | 0.0610643 ± 1e-10 | 0.0610643 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [vanhuffel1987-dtls-example](reports/vanhuffel1987-dtls-example/result.md) | numerics · 1987 · Fortran | First component X(1,1) of the TLS solution for the documented M=6, N=3, L=1 example in Netlib dtls-doc sections 9.2–9.3. (DTLS example X(1,1)) [shipped reference output] | 0.500254 ± 5e-07 | 0.500254 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [varadhan2009-bb-hdp-multistart](reports/varadhan2009-bb-hdp-multistart/result.md) | numerics · 2009 · R | sum(ans$conv) for multiStart(par = p0, fn = hdp, action = "solve"), 300 starts, seed 1234, JSS p. 11 (converged runs) | 284 ± 3 | 287 | 3 | 100% ⚠ | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |

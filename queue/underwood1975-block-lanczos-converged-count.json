@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "title": "An Iterative Block Lanczos Method for the Solution of Large Sparse Symmetric Eigenproblems",
+    "authors": ["Richard Ray Underwood"],
+    "year": 1975,
+    "venue": "Stanford Computer Science Technical Report STAN-CS-75-496",
+    "doi": null,
+    "url": "https://ftpmirror.your.org/pub/misc/bitsavers/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1975/CS-TR-75-496.pdf"
+  },
+  "code": {
+    "url": "https://netlib.org/go/underwood.f",
+    "commit": "Netlib source fetched 2026-12-06; sha256 ebf87949ae1f51529f2a70bb6008cbdef238dd9fddad6605122e6cef797a862c",
+    "archive": "Single-file Fortran source; matching sample output underwood-out, sha256 602f77c309ea358700bf9d68497fdcc585459149661c883078cd5093e3968ce2",
+    "note": "The Netlib index says the program computes sparse symmetric eigenproblems. The sample main program uses N=300, Q=12, PINIT=4, R=4, MMAX=5000, EPS=1e-3, and a deterministic diagonal operator. The shipped output file contains the program's final M and IECODE fields. No code was run while scouting."
+  },
+  "field": "numerics (sparse symmetric eigenvalue problems)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "The shipped sample output underwood-out, final line: '=>M,IECODE=   4    0'.",
+    "reference": {
+      "file": "Netlib go/underwood-out (sample output for the Fortran block Lanczos program)",
+      "sha256": "602f77c309ea358700bf9d68497fdcc585459149661c883078cd5093e3968ce2",
+      "archive": "https://netlib.org/go/underwood-out; source https://netlib.org/go/underwood.f, sha256 ebf87949ae1f51529f2a70bb6008cbdef238dd9fddad6605122e6cef797a862c"
+    },
+    "metric": "M, the number of requested least eigenpairs converged by MINVAL for the sample N=300 diagonal problem with R=4 and EPS=1e-3.",
+    "paper_value": "Shipped reference output: M=4; no paper-text value is used.",
+    "values": [
+      {
+        "name": "MINVAL converged eigenpair count M",
+        "paper": 4,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.5,
+      "basis": "Fixed before any run at half one unit for the integer count printed by the sample output. The claim is the iterative solver's convergence count, not the diagonal matrix's closed-form eigenvalues; it checks the block Lanczos stopping and convergence path."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes; the shipped sample uses N=300 and limits the run to 5000 matrix-vector products.",
+    "data_size": "Small; the sample problem is generated in the Fortran source and needs no external data.",
+    "data_licence": "No licence statement located in the Netlib index or source header."
+  },
+  "why": "The public Fortran source implements Underwood's block Lanczos method and ships a sample output for a deterministic sparse symmetric eigenproblem; the registered integer measures solver convergence rather than an analytically supplied eigenvalue.",
+  "registered": "2026-12-06T05:42:00Z"
+}

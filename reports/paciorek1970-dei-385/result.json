@@ -69,6 +69,17 @@
       "why": "agrees with the record",
       "log": "reports/paciorek1970-dei-385/evidence/replay-2026-11-27T154353Z.log",
       "seconds": 70
+    },
+    {
+      "utc": "2026-12-06T11:52:21Z",
+      "kind": "clean",
+      "values": {
+        "DEI_TEST01_X2": 4.9542344
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/paciorek1970-dei-385/evidence/replay-2026-12-06T115221Z.log",
+      "seconds": 63
     }
   ],
   "patch": {

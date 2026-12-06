@@ -1,0 +1,1 @@
+hindmarsh1983-odepack-lsodes-demo: patch kind extraction: compared 6309; ours modified 0, removed 0, added 1; build tool modified 0, added 0, removed 0

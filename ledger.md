@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-250 papers attempted.
+251 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 51 |
-| B | authors' code with build fixes | 108 |
+| B | authors' code with build fixes | 109 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 14 |
 | X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 165, other 5, physics 28, statistics 45
-By stack: C/C++ 32, Fortran 149, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 22, 1980 20, 1990 61, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 166, other 5, physics 28, statistics 45
+By stack: C/C++ 32, Fortran 150, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 22, 1980 21, 1990 61, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-05T23:54:47Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-05T23:54:47Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-250 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+251 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1339 candidates considered from 4 of 4 frames: 248 attempted (19%), 211 unreachable, 880 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 142 (did not run), not-possible 32 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 143 (did not run), not-possible 32 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
 
 ## Results
 
@@ -462,6 +462,7 @@ Authors' original artifact, among all attempted papers: failed 142 (did not run)
 | [harman2014-resource-block-design-count](reports/harman2014-resource-block-design-count/result.md) | statistics · 2014 · MATLAB/Octave | Section 3.1, block model with limits on treatment replications: number of blocks in the best feasible exact design returned by Algorithm 1 for v=16 treatments, replication limits (4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,56), and a 120-second search limit. (block_count) | 65 ± 0.5 | 65 | 0 | 0% | original | ✓ ✓ ✓ ✓ | A | reproduced | 2026-12-05 ok |
 | [hauenstein2012-alphacertified-921](reports/hauenstein2012-alphacertified-921/result.md) | numerics · 2012 · C/C++ | The bundled Conics/Conic2 example certifies four distinct real solutions from its four fixed approximate solutions, as reported in the shipped output file. The registered absolute tolerance is 0.5 because the value is an integer count. (Conic2_certified_real_distinct_solutions) [shipped reference output] | 4 ± 0.5 | 4 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [he2009-vtdirect95-897](reports/he2009-vtdirect95-897/result.md) | numerics · 2009 · Fortran | The QU section of the shipped Fortran/Serial/serial/results.txt prints 'the number of iterations is     103' for the 3-dimensional quartic with directQU.nml (N=3, LB=-2, UB=3, eval_lim=1150, c_switch=1). The registered claim is the integer count 103, tolerance 1 iteration absolute; it exists only after DIRECT subdivides boxes and cannot be read off the objective or the namelist. Shipped reference output, not a number printed in the paper. (qu_direct_iterations) [shipped reference output] | 103 ± 1 | 98 | -5 | 500% ⚠ | original | ✓ · ✓ · | X | not-reproduced | never clean |
+| [Hindmarsh ODEPACK](reports/hindmarsh1983-odepack-lsodes-demo/result.md) | numerics · 1983 · Fortran | DLSODES shipped nine-equation sparse linear ODE demonstration, mf=10, first solution component at t=1 (DLSODES demo y(1) at t=1) [shipped reference output] | 0.66873 ± 5e-07 | 0.66873 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [hong2003-snied-823](reports/hong2003-snied-823/result.md) | numerics · 2003 · Fortran | EI = SUM/I at I = 4096 printed by TSNIED (Snied, IFLAG=1, DIMEN=2), the last EI line of the shipped reference Drivers/res1. Paper value 0.9999468969847435 (artifact-reference), absolute tolerance 1e-9 (fixed in the queue entry before any run). (EI at I=4096, Snied IFLAG=1, DIMEN=2) [shipped reference output] | 0.999947 ± 1e-09 | – | – | – | original | ✓ · ✓ · | - | blocked | never clean |
 | [houili2003-moled-adsg](reports/houili2003-moled-adsg/result.md) | physics · 2003 · Fortran | Section 6, Test run, pp. 119–121: converged total current j for the default MOLED test case at 20 V, in the program's printed units. (MOLED default test current j at 20 V) | 4.57749 ± 5e-06 | 4.57721 | -0.00028 | 5600% ⚠ | original | ✓ · · · | X | not-reproduced | never clean |
 | [houstis1972-product-438](reports/houstis1972-product-438/result.md) | numerics · 1972 · Fortran | TEST01 of the shipped driver: VINT returned by P2PGS for N = 10 on the integral of F(X)*G(X) with F = 1, G = 1/(1+x**2), is 2.65082 in the shipped res file. Registered by scout from the artifact's own reference output. Tolerance 2e-5 absolute, fixed before any run. (VINT_TEST01_N10) [shipped reference output] | 2.65082 ± 2e-05 | 2.65082 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |

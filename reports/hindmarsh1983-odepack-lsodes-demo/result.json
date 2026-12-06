@@ -1,0 +1,113 @@
+{
+  "paper": {
+    "short": "Hindmarsh ODEPACK",
+    "title": "ODEPACK, A Systematized Collection of ODE Solvers",
+    "year": 1983,
+    "doi": null
+  },
+  "field": "numerics (ordinary differential equations)",
+  "field_class": "numerics",
+  "stack": "Fortran 77",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "DLSODES shipped nine-equation sparse linear ODE demonstration, mf=10, first solution component at t=1",
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "values": [
+      {
+        "name": "DLSODES demo y(1) at t=1",
+        "paper": 0.66873,
+        "tol_abs": 5e-07,
+        "ours": 0.66873
+      }
+    ],
+    "reference": {
+      "file": "reports/hindmarsh1983-odepack-lsodes-demo/evidence/opkddemos",
+      "sha256": "e545f949188bf3a3693acecad3f62a7e8c5476557315b6309113ef815299042a",
+      "archive": "https://netlib.org/odepack/opkddemos; fetched 2026-12-06"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The complete ODEPACK sources were first compiled using gfortran 16.2.0 defaults; compilation failed on legacy mixed argument types. The DLSODES demonstration source was then extracted verbatim from lines 614–856 of the authors’ combined source/output file, and built with -std=legacy. Three clean recipe runs produced 0.668730 at t=1, matching the registered shipped reference within 5e-7.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The initial default-mode build of the authors’ ODEPACK sources failed on legacy mixed argument types; the failed attempt is retained before the verbatim extraction and compatibility build.",
+    "log": "reports/hindmarsh1983-odepack-lsodes-demo/evidence/original-attempt.log"
+  },
+  "queue_commit": "85a8f78b85984341486ec14cae37a7c1ae3f35e1",
+  "recipe": "reports/hindmarsh1983-odepack-lsodes-demo/recipe.sh",
+  "environment": {
+    "micromamba": "2.10.0",
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "compiler_package": "gfortran_linux-64 16.2.0",
+    "flags": "-ffixed-line-length-none -std=legacy -O2",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Three clean recipe executions from empty scratch produced the same first DLSODES solution component, 0.668730 at t=1; each reports zero demonstration errors."
+  },
+  "evidence": [
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/opkddemos",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/opkdmain.f",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/opkda1.f",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/opkda2.f",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/sources.sha256",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/environment.txt",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/compiler.txt",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/original-attempt.log",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/original-attempt.status",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/source-range.f",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/manifest.pre",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/manifest.mid",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/manifest.post",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/patch-record.txt",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/run-pass1.log",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/output-pass1.txt",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/run-pass2.log",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/output-pass2.txt",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/run.log",
+    "reports/hindmarsh1983-odepack-lsodes-demo/evidence/output.txt"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "extraction",
+    "archive_sha256": "e545f949188bf3a3693acecad3f62a7e8c5476557315b6309113ef815299042a",
+    "compared": 6309,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "dlsodes-demo.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "/work/fortran/bin/x86_64-conda-linux-gnu-gfortran -ffixed-line-length-none -std=legacy -O2 dlsodes-demo.f opkdmain.f opkda1.f opkda2.f -o dlsodes-demo"
+    ],
+    "manifests": {
+      "pre": "reports/hindmarsh1983-odepack-lsodes-demo/evidence/manifest.pre",
+      "mid": "reports/hindmarsh1983-odepack-lsodes-demo/evidence/manifest.mid",
+      "post": "reports/hindmarsh1983-odepack-lsodes-demo/evidence/manifest.post"
+    },
+    "extraction": {
+      "file_sha256": "e545f949188bf3a3693acecad3f62a7e8c5476557315b6309113ef815299042a",
+      "file": "opkddemos",
+      "start": 614,
+      "end": 856,
+      "extracted": "dlsodes-demo.f",
+      "range_sha256": "da7cf03bdd0241685abe25bb0ccc36bdd75e77631d91a8c942a0a477903b1fc8"
+    }
+  }
+}

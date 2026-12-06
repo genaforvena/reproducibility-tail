@@ -1,0 +1,65 @@
+{
+  "paper": {
+    "short": "grosse1995-repository-mirroring-beatson-crc",
+    "title": "Repository mirroring",
+    "year": 1995,
+    "doi": "10.1145/200979.201000"
+  },
+  "field": "numerics (file checksums and repository mirroring)",
+  "field_class": "numerics",
+  "stack": "C (Netlib crc.c)",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "POSIX draft CRC checksum for the exact byte stream at a/beatson, as printed in Section 2's first checksum-file example.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "CRC-32 of a/beatson",
+        "paper": 3266415025,
+        "tol_abs": 0,
+        "ours": 3266415025
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The first recipe invocation compiled the authors' code but used a working directory that did not contain the relative path a/beatson; this runner error is retained in evidence/attempt-1.txt. After changing to /work/data, the untouched Netlib crc.c source was compiled with its documented STANDALONE mode and run twice in clean network-disabled sandbox steps. Both outputs matched the paper's full example line, including timestamp 495383361, byte count 21424 and CRC c2b189b1 (unsigned decimal 3266415025).",
+  "queue_commit": "62b58b1125917015ae6c6750838a19f024b78490",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The registered original Netlib crc.c source compiled with its STANDALONE driver and computed the registered value from the fetched public input without source changes.",
+    "log": "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass1-run.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Two clean recipe runs match each other and the exact CRC, timestamp and byte count printed in the paper."
+  },
+  "environment": {
+    "compiler": "cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "compiler_flags": "-DSTANDALONE -std=gnu89 -O2",
+    "source_url": "https://www.netlib.org/crc/crc.c",
+    "source_sha256": "ffe035490c2a1dc19e7c2d6f847316a31cf07785851e741546d8cc5d1a5b841d",
+    "data_url": "https://www.netlib.org/a/beatson",
+    "data_sha256": "a7ad87654d74bfac6b4f49040b039dd13e847cc6fb26f848ed3110ff66a6542a",
+    "data_bytes": 21424,
+    "data_last_modified": "1985-09-12T14:29:21Z",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "recipe": "reports/grosse1995-repository-mirroring-beatson-crc/recipe.sh",
+  "evidence": [
+    "reports/grosse1995-repository-mirroring-beatson-crc/evidence/attempt-1.txt",
+    "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass1-fetch.log",
+    "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass1-run.log",
+    "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass1-values.txt",
+    "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass2-fetch.log",
+    "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass2-run.log",
+    "reports/grosse1995-repository-mirroring-beatson-crc/evidence/pass2-values.txt"
+  ],
+  "replayed": []
+}

@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-260 papers attempted.
+261 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 52 |
+| A | authors' code, run clean | 53 |
 | B | authors' code with build fixes | 113 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 12 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 175, other 5, physics 28, statistics 45
-By stack: C/C++ 33, Fortran 158, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 25, 1980 25, 1990 63, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 176, other 5, physics 28, statistics 45
+By stack: C/C++ 34, Fortran 158, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 25, 1980 25, 1990 64, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-06T06:15:11Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-06T06:15:11Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-260 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+261 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1391 candidates considered from 4 of 4 frames: 258 attempted (19%), 211 unreachable, 922 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 148 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 59 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 148 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 60 (ran as documented).
 
 ## Results
 
@@ -457,6 +457,7 @@ Authors' original artifact, among all attempted papers: failed 148 (did not run)
 | [griewank2000-revolve-799](reports/griewank2000-revolve-799/result.md) | numerics · 2000 · C/C++ | Shipped reference output C/Drivers/res: the revolve() action trace for STEPS=14, SNAPS=3, INFO=3 (data file), giving advances 27, takeshots 6, commands 47 and slowdown factor 1.9286; counts exact, slowdown factor absolute tolerance 5e-5 (printed to 4 decimals). (revolve steps=14 snaps=3 takeshots) [shipped reference output] | 6 ± 0 | 6 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [griewank2000-revolve-799](reports/griewank2000-revolve-799/result.md) | numerics · 2000 · C/C++ | Shipped reference output C/Drivers/res: the revolve() action trace for STEPS=14, SNAPS=3, INFO=3 (data file), giving advances 27, takeshots 6, commands 47 and slowdown factor 1.9286; counts exact, slowdown factor absolute tolerance 5e-5 (printed to 4 decimals). (revolve steps=14 snaps=3 commands) [shipped reference output] | 47 ± 0 | 47 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [griewank2000-revolve-799](reports/griewank2000-revolve-799/result.md) | numerics · 2000 · C/C++ | Shipped reference output C/Drivers/res: the revolve() action trace for STEPS=14, SNAPS=3, INFO=3 (data file), giving advances 27, takeshots 6, commands 47 and slowdown factor 1.9286; counts exact, slowdown factor absolute tolerance 5e-5 (printed to 4 decimals). (revolve steps=14 snaps=3 slowdown factor) [shipped reference output] | 1.9286 ± 5e-05 | 1.9286 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
+| [grosse1995-repository-mirroring-beatson-crc](reports/grosse1995-repository-mirroring-beatson-crc/result.md) | numerics · 1995 · C/C++ | POSIX draft CRC checksum for the exact byte stream at a/beatson, as printed in Section 2's first checksum-file example. (CRC-32 of a/beatson) | 3.26642e+09 ± 0 | 3.26642e+09 | 0 | exact | original | ✓ · ✓ · | A | reproduced | never clean |
 | [grun2012-gasoline-loglik](reports/grun2012-gasoline-loglik/result.md) | statistics · 2012 · R | betareg(yield ~ batch + temp, data = GasolineYield, type = "ML") logLik, JSS p. 23 (logLik ML) | 84.7976 ± 0.001 | 84.7976 | -2.04e-06 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 cg iterations) [shipped reference output] | 32 ± 0 | 32 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [hager2006-cg-descent-851](reports/hager2006-cg-descent-851/result.md) | numerics · 2006 · Fortran | driver1 (User's Guide example: n = 100, x = 1, grad_tol 1e-8, default cg.parm) prints cg iterations 32, function evaluations 55, gradient evaluations 45, as in the shipped res1; exact match (tolerance 0). (driver1 function evaluations) [shipped reference output] | 55 ± 0 | 55 | 0 | exact | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |

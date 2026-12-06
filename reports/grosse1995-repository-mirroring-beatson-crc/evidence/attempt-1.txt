@@ -1,0 +1,7 @@
+Attempt 1 (2026-12-06T06:24:13Z):
+
+Command: `rtk bash reports/grosse1995-repository-mirroring-beatson-crc/recipe.sh`
+
+The fetch step succeeded. It verified `crc.c` SHA-256 `ffe035490c2a1dc19e7c2d6f847316a31cf07785851e741546d8cc5d1a5b841d`; fetched `a/beatson` SHA-256 `a7ad87654d74bfac6b4f49040b039dd13e847cc6fb26f848ed3110ff66a6542a`, 21,424 bytes; and observed HTTP `Last-Modified: Thu, 12 Sep 1985 14:29:21 GMT`.
+
+The authors' source compiled with `cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0` and `-DSTANDALONE -std=gnu89 -O2`. Its driver then printed `a/beatson: No such file or directory` because the recipe invoked the relative filename from `/work`, not `/work/data`. No CRC value was produced. The recipe now changes to `/work/data` and invokes `../crc`; this corrects the working directory without changing source or data.

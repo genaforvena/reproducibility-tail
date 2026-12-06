@@ -16,7 +16,7 @@
       {
         "name": "housing_cumulative_inertia_dim2_percent",
         "paper": 71.92309,
-        "tol_abs": 0.000005,
+        "tol_abs": 5e-06,
         "ours": 71.92309
       }
     ]
@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "na",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The authors' shipped vignette printed 71.92309; the recipe runs it twice in independent Rscript processes and checks exact equality before printing VALUE."
   },
@@ -48,5 +48,17 @@
     "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/evidence/conda-explicit.txt",
     "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/result.md"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T12:32:57Z",
+      "kind": "clean",
+      "values": {
+        "housing_cumulative_inertia_dim2_percent": 71.92309
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/evidence/replay-2026-12-06T123257Z.log",
+      "seconds": 89
+    }
+  ]
 }

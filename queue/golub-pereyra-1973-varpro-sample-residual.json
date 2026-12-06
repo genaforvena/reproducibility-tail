@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "The Differentiation of Pseudo-Inverses and Nonlinear Least Squares Problems Whose Variables Separate",
+    "authors": [
+      "Gene H. Golub",
+      "Victor Pereyra"
+    ],
+    "year": 1973,
+    "doi": "10.1137/0710036",
+    "url": "https://doi.org/10.1137/0710036",
+    "venue": "SIAM Journal on Numerical Analysis 10(2), 413–432"
+  },
+  "code": {
+    "url": "https://www.netlib.org/opt/varpro",
+    "commit": "Netlib variable-projection Fortran source fetched 2026-12-06; VARPRO source sha256 54bb4219ddbb43e6a418533c118700a0e790de7a24878b8b8bd5d17f54cb4313; sample driver sha256 07137f2148010e5ea2307700c29c4022a8e3b709a63e678175b1ece18bd21b66",
+    "archive": "Separate public files: varpro, varpro-drv, varpro-input, varpro-output at https://www.netlib.org/opt/; reference output sha256 929f5bf790a98a67c53bf79788a76bf032433868e758a82e09aba3afd7099e2b",
+    "note": "The 33-observation sample fits two nonlinear parameters and three linear parameters. It uses public LINPACK/BLAS dependencies. The sample driver states the solution and the Netlib directory supplies its full output. No code was run."
+  },
+  "field": "numerics (separable nonlinear least squares)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic: fixed 33 observations, model functions, weights and initial nonlinear parameters; no random input",
+    "location": "Netlib opt/varpro-output, final “NORM OF RESIDUAL” for the sample problem driven by varpro-drv with varpro-input: 0.7392493e-02.",
+    "reference": {
+      "file": "https://www.netlib.org/opt/varpro-output",
+      "sha256": "929f5bf790a98a67c53bf79788a76bf032433868e758a82e09aba3afd7099e2b",
+      "archive": "Netlib opt sample files, fetched 2026-12-06; driver varpro-drv plus input varpro-input"
+    },
+    "metric": "Final weighted least-squares residual norm for the shipped 33-observation, one-independent-variable sample fit using VARPRO.",
+    "paper_value": "Shipped sample result 0.7392493e-02.",
+    "values": [
+      {
+        "name": "VARPRO sample final residual norm",
+        "paper": 0.007392493,
+        "tol_abs": 5e-10
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-10,
+      "basis": "Fixed before any run. The shipped output prints 0.7392493e-02 to seven significant digits; half a unit in the last printed place is 5e-10 absolute."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes for the 33-observation, two-nonlinear-parameter fit; the sample driver is a small standalone problem plus public LINPACK/BLAS dependencies.",
+    "data_size": "Under 100 kB for the source, driver, input and reference output; no external dataset.",
+    "data_licence": "Public Netlib files; no separate code or data licence is stated in the files inspected."
+  },
+  "why": "The paper introduces separable nonlinear least squares and Netlib provides the VARPRO Fortran implementation, fixed sample input and a numerical reference output that the algorithm computes.",
+  "registered": "2026-12-06T01:34:00Z"
+}

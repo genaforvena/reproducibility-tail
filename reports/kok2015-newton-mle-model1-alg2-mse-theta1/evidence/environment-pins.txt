@@ -1,0 +1,9 @@
+Sandbox: tools/sandbox.sh, paper ID kok2015-newton-mle-model1-alg2-mse-theta1
+Sandbox limits: MemoryMax=3G, CPUQuota=200%, RuntimeMaxSec=900 for the aggregate run, per-file limit 2 GiB.
+Published code commit: 2836e79757eb4ad85fef24a9851f3dddd3ec09d9
+Fetched codeload source archive SHA-256: e4ba6bc1a82ede51ff62b693c3527cf1f29eafa3949962892a56f015cbc89ece
+Micromamba: 2.10.0, downloaded from https://micro.mamba.pm/api/micromamba/linux-64/latest, SHA-256 9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+Octave: 10.3.0, conda-forge linux-64. Exact package URLs are in octave-explicit.txt.
+Octave runtime environment: OCTAVE_HOME=/work/octave
+Invocation: /work/octave/bin/octave-cli --no-gui --quiet /work/run_kok.m
+Registered claim: model1_alg2_mse_theta1, paper=0.0001, tol_abs=0.00005; true theta1=0.5.

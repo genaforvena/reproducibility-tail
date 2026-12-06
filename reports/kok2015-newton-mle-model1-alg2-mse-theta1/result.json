@@ -1,0 +1,135 @@
+{
+  "paper": {
+    "short": "kok2015-newton-mle-model1-alg2-mse-theta1",
+    "title": "Newton-based maximum likelihood estimation in nonlinear state space models",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "statistics (state-space model parameter estimation)",
+  "field_class": "statistics",
+  "stack": "MATLAB/Octave (authors’ MATLAB 2014b code, run under pinned Octave 10.3.0)",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Table 1, Model 1, ALG2 row, MSE (theta1): mean squared error over the 100 fixed datasets of 1,000 observations each, with true theta1=0.5.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "model1_alg2_mse_theta1",
+        "paper": 0.0001,
+        "tol_abs": 5e-05,
+        "ours": 0.00010389758437492696
+      }
+    ],
+    "determinism": "deterministic (100 fixed public datasets and deterministic estimator)"
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors’ documented RUNME_example1(0,1) reaches the unchanged estimator but exits with an error in the optional empty-trace plot in Octave. The patched driver preserves the artifact’s model fields and initialization, calls its unchanged newtonOpt estimator for each archived dataset, and skips only that failing plot. Two complete numerical passes produced identical 100-row TSVs and the same aggregate. After earlier recipe failures and timeout evidence were retained, the official clean replay at 2026-12-06T15:59:20Z completed all 100 datasets in 1067 seconds and printed 0.00010389758437492696, agreeing with the recorded value. The recipe runs the two independent dataset halves concurrently in separate sandbox scopes and verifies ordered complete output before aggregation.",
+  "queue_commit": "74374a2257a3d7728656eef2aa37720b23a5faa5",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors’ entry point reaches ALG2 but fails in its optional plot because the NUM trace is empty in headless Octave; see the retained log.",
+    "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/original-attempt-octave.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/recipe.sh",
+  "evidence": [
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/claimed",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/original-attempt-octave.log",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/implementation-debug.md",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/environment-pins.txt",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/octave-explicit.txt",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/archive-fetch.md",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/full-dataset-estimates-pass1.tsv",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/pass1-observation.md",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/full-dataset-estimates-pass2.tsv",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/pass2-observation.md",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/pass2-complete.log",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/partial-replay-through-42.tsv",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/partial-replay-pass-1.log",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/partial-replay-pass-2.log",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/partial-replay-observation.md",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/recipe-dataset-estimates.tsv",
+    "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/replay-2026-12-06T155920Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-06T14:01:08Z",
+      "kind": "clean-pass",
+      "values": {
+        "model1_alg2_mse_theta1": 0.00010389758437492696
+      },
+      "ok": true,
+      "why": "all 100 dataset rows exactly matched pass one",
+      "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/pass2-complete.log"
+    },
+    {
+      "utc": "2026-12-06T14:46:16Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/replay-not-run-2026-12-06T144616Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 38
+    },
+    {
+      "utc": "2026-12-06T14:47:18Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/replay-not-run-2026-12-06T144718Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 43
+    },
+    {
+      "utc": "2026-12-06T14:48:20Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/replay-not-run-2026-12-06T144820Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 44
+    },
+    {
+      "utc": "2026-12-06T14:50:07Z",
+      "kind": "not-run",
+      "exit": 127,
+      "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/replay-not-run-2026-12-06T145007Z.log",
+      "why": "recipe exited 127 before printing any value",
+      "seconds": 76
+    },
+    {
+      "utc": "2026-12-06T14:51:44Z",
+      "kind": "not-run",
+      "exit": -15,
+      "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/replay-not-run-2026-12-06T145144Z.log",
+      "why": "recipe exited -15 before printing any value",
+      "seconds": 866
+    },
+    {
+      "utc": "2026-12-06T15:25:00Z",
+      "kind": "not-run",
+      "exit": 124,
+      "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/replay-not-run-2026-12-06T152500Z.log",
+      "why": "recipe exited 124 before printing any value",
+      "seconds": 1502
+    },
+    {
+      "utc": "2026-12-06T15:59:20Z",
+      "kind": "clean",
+      "values": {
+        "model1_alg2_mse_theta1": 0.00010389758437492696
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/kok2015-newton-mle-model1-alg2-mse-theta1/evidence/replay-2026-12-06T155920Z.log",
+      "seconds": 1067
+    }
+  ]
+}

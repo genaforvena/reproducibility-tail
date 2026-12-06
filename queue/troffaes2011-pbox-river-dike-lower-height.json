@@ -1,0 +1,42 @@
+{
+  "paper": {
+    "title": "Probability boxes on totally preordered spaces for multivariate modelling",
+    "authors": ["Matthias C. M. Troffaes", "Sébastien Destercke"],
+    "year": 2011,
+    "venue": "International Journal of Approximate Reasoning 52(6), 767–791",
+    "doi": "10.1016/j.ijar.2011.02.001",
+    "url": "https://arxiv.org/abs/1103.1805v2"
+  },
+  "code": {
+    "url": "https://arxiv.org/pdf/1103.1805v2",
+    "commit": "No implementation or code archive is cited in the paper. Rerun should reimplement the Section 7–8 p-box inference and river dike calculations from the paper text.",
+    "note": "Public paper text supplies the model, distributions, dependence assumption, inference formulas and numerical result. No language is named. This is a reimplementation candidate, not an authors' artifact claim."
+  },
+  "field": "statistics (imprecise probability and river dike risk)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 8.2, River Dike Height Estimation, after the lower expectation integral under unknown dependence: ‘lower E(h) = integral ... = 1.515’.",
+    "metric": "Lower expected minimum required overflow height, in metres, for the paper's river dike model under its specified marginal distributions and unknown dependence model.",
+    "paper_value": "1.515",
+    "determinism": "deterministic (fixed model parameters and p-box formulas; no random input)",
+    "values": [
+      {
+        "name": "river_dike_lower_expected_overflow_height_m",
+        "paper": 1.515,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "The paper reports 1.515 to three decimal places. Half a unit in the last displayed decimal accounts for rounding while still requiring the stated lower expectation to reproduce within 0.5 mm. Fixed before any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes for the one-dimensional inverse and integration in the river dike example, including a clean reimplementation.",
+    "data_size": "None; the model parameters and marginal distributions are stated in Section 8.2.",
+    "data_licence": "No external dataset; all inputs are specified in the public paper."
+  },
+  "why": "The reported 1.515 m lower expected overflow height requires applying the paper's multivariate p-box inference and evaluating its inverse-function integral for the stated river model; it is not an input echo or a closed-form value printed directly from the model. The paper describes enough detail to reimplement the calculation even though no code is linked.",
+  "registered": "2026-12-06T07:32:00Z"
+}

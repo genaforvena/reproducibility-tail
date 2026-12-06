@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Numerical Performance Results from the Shallow Water Equation Test Suite",
+    "authors": [
+      "John B. Drake (editor)"
+    ],
+    "year": 1993,
+    "doi": null,
+    "url": "https://www.netlib.org/chammp/shallow.tex",
+    "venue": "Oak Ridge National Laboratory report, updated 3 May 1993 (as identified in the Netlib source)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/chammp/stswm.tgz",
+    "commit": "NCAR STSWM Version 2.0; Netlib archive fetched 2026-12-06",
+    "archive": "SHA-256: 385b001d0b116f86026e8df9f8c27f7749ed0533231c8b42541b1b8e2af2d9f1",
+    "note": "The archive contains test2/exp.0002 and test2/stdout.0002 for Test Case 2 at T42, along with Fortran source. No code was run."
+  },
+  "field": "numerics (shallow water equations)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: fixed STSWM version, test case 2, T42, one processor and five-day integration; no random input",
+    "location": "Table 1, row “Spectral | T42 | Y-MP | 1”: Accuracy = 10^-10 for Test Case 2. The report defines accuracy as normalized l2(h) error. Its note 1 says the spectral solution is exactly representable and the Y-MP result used 64-bit arithmetic.",
+    "metric": "Normalized l2 height error for the STSWM spectral method on Test Case 2 (solid body rotation / steady-state nonlinear geostrophic flow), triangular truncation T42, one processor, after the five-day integration.",
+    "paper_value": "1 × 10^-10",
+    "values": [
+      {
+        "name": "T42 case-2 normalized l2 height error",
+        "paper": 1e-10,
+        "tol_abs": 5e-11
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-11,
+      "basis": "Fixed before any run. Table 1 prints the accuracy to one significant digit as 10^-10, so half a unit in the last printed place is 5×10^-11."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes estimated for T42 and a five-day integration; the archive includes a T42 Test Case 2 run and the paper reports a 3.5-second five-day T42 integration on one Y-MP processor.",
+    "data_size": "130 kB compressed source archive; no external dataset needed for Test Case 2.",
+    "data_licence": "Public Netlib archive. Its README says the software is supplied for scientific research and educational purposes and is not public domain."
+  },
+  "why": "The public STSWM archive contains the Fortran model and a fixed Test Case 2 setup at T42, while the report gives a numeric normalized-height-error claim that the model must compute.",
+  "registered": "2026-12-06T01:25:00Z"
+}

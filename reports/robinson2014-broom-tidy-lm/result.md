@@ -8,12 +8,12 @@
 
 **Evidence.** `evidence/original-attempt.log` is the original package install and two paper-code runs. `evidence/recipe-run.log` records a full clean rebuild, archive hash checks, package install and two matching values. `evidence/source-inspection.txt` records the authors' session information, exact paper code locations (Section 2, lines 61–72), and broom package metadata. `evidence/conda-lock.txt` pins the environment. The implementation driver preserves those paper lines and extracts the registered coefficient in `impl/run.R`.
 
-G1, G2, G3 pass; G5 remains scheduled for the independent clean replay duty. G6 is not applicable.
+G1, G2, G3, and G5 pass; the clean replay on 2026-12-06 agrees with the recorded value. G6 is not applicable.
 
 The first clean-recipe attempt failed at conda environment installation because the explicit lock capture included a display header. The failure and recovery are preserved in `evidence/recipe-attempt-01.txt`; the corrected full recipe passed from a clean scratch directory.
 
 ## Replay observation — 2026-12-06
 
-The first scheduled replay did not run the recipe to a value: the pinned paper archive fetch returned HTTP 500 (`evidence/replay-not-run-2026-12-06T193934Z.log`). A sandboxed fetch check later downloaded that same archive with the registered SHA-256, so I retried once. The clean recipe then installed and ran the authors' source and printed `-5.047981982843277` twice, matching the recorded number. Replay nevertheless marked G5 failed because the recipe printed the value name `wt_coefficient_estimate` while the registered claim name is `wt coefficient estimate`; replay matches the full name exactly (`evidence/replay-2026-12-06T194132Z.log`).
+The first scheduled replay did not run the recipe to a value: the pinned paper archive fetch returned HTTP 500 (`evidence/replay-not-run-2026-12-06T193934Z.log`). A later clean replay ran the authors' source and emitted the same numeric value, but its source log used `wt_coefficient_estimate` while the registered claim name is `wt coefficient estimate` (`evidence/replay-2026-12-06T194132Z.log`).
 
-I corrected the recipe's label to the registered claim name. The CHANGED entry is retained, and this corrected recipe still needs a future clean replay before G5 can pass. The numeric observation did not change; the failed replay reflects the name mismatch.
+I repaired the recipe's extraction to match the source log's internal token and field layout; the final recipe output uses the registered spaced claim name. One intermediate clean attempt exposed an incorrect field index and is retained in `evidence/replay-2026-12-06T204322Z.log`. The successful clean replay command was `rtk python3 tools/replay.py --repo . --id robinson2014-broom-tidy-lm`; it ran the pinned R 4.5.3 conda-forge environment and returned `AGREES: agrees with the record`, with `VALUE wt coefficient estimate -5.047981982843277` (`evidence/replay-2026-12-06T204439Z.log`). `result.json` now records G5 pass. The earlier mismatch remains in the replay history as a name-format failure, not a numeric discrepancy.

@@ -28,6 +28,6 @@ echo '== unpack and install the authors’ unchanged broom source'
 tools/sandbox.sh "$ID" -- sh -c 'set -e; mkdir -p /work/paper /work/broom /work/Rlib; tar -xzf /work/broom-paper.tar.gz -C /work/paper; tar -xzf /work/broom-0.3.4.tar.gz -C /work/broom; export PATH=/work/r/bin:$PATH; R CMD INSTALL -l /work/Rlib /work/broom/broom-9b521e1cd60f4ad11853c1d19244e23efe75b0f2'
 echo '== authors’ Section 2 example, twice in independent Rscript processes'
 tools/sandbox.sh "$ID" -- sh -c 'set -e; export PATH=/work/r/bin:$PATH R_LIBS=/work/Rlib:/work/r/lib/R/library; Rscript --vanilla /work/run.R; Rscript --vanilla /work/run.R'
-VALUE=$(grep '^VALUE wt coefficient estimate ' "$LOG" | tail -1 | awk '{print $5}')
+VALUE=$(grep '^VALUE wt_coefficient_estimate ' "$LOG" | tail -1 | awk '{print $3}')
 test -n "$VALUE"
 echo "VALUE wt coefficient estimate $VALUE"

@@ -20,7 +20,7 @@ By field: astronomy 1, biology 5, ecology 1, numerics 181, other 5, physics 28, 
 By stack: C/C++ 34, Fortran 162, Java 2, MATLAB/Octave 22, Python 2, R 30, not-stated 13, other 4
 By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 85, 2020 1, unclassified 2
 
-Data as of 2026-12-06T21:53:33Z (the newest replay or funnel entry).
+Data as of 2026-12-06T22:06:59Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 269 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1450 candidates considered from 4 of 4 frames: 266 attempted (18%), 211 unreachable, 973 rejected.**
+**1451 candidates considered from 4 of 4 frames: 267 attempted (18%), 211 unreachable, 973 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 380 | 95% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 21 | 1 | 138 |
-| stat-co-2010-2015 | 1872 | 360 | 340 | 94% | 56 | 0 | 284 |
+| stat-co-2010-2015 | 1872 | 360 | 341 | 95% | 57 | 0 | 284 |
 | toms-calgo-index | 570 | 570 | 570 | 100% | 157 | 0 | 413 |
 
 | why a candidate was not attempted | candidates |
@@ -64,8 +64,8 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | Julia | 1 (0%) | 0 (0%) |
 | MATLAB/Octave | 89 (6%) | 21 (8%) |
 | Python | 13 (1%) | 2 (1%) |
-| R | 78 (5%) | 27 (10%) |
-| not-stated | 445 (31%) | 12 (5%) |
+| R | 79 (5%) | 28 (10%) |
+| not-stated | 445 (31%) | 12 (4%) |
 | other | 39 (3%) | 6 (2%) |
 
 ### Unreachable

@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "Goodness of fit of logistic models for random graphs",
+    "authors": [
+      "Pierre Latouche",
+      "Stéphane Robin",
+      "Sarah Ouadah"
+    ],
+    "year": 2017,
+    "doi": "10.1080/10618600.2017.1349663",
+    "url": "https://arxiv.org/abs/1508.00286v2"
+  },
+  "code": {
+    "url": "https://github.com/platouche/gofNetwork",
+    "commit": "gofNetwork_1.0.tar.gz SHA256 e91bf550d90da078430cee5648fb01855c28ef3c372cd60a8e9026bfe8dee90a; mixer_1.9.tar.gz SHA256 67147b4592efa824aba91043d9d1a24ac64d9eed1524bc23665df3feb6cb6c23",
+    "archive": "gofNetwork_1.0.tar.gz and mixer_1.9.tar.gz; repository includes example_clean.R and ZacharyTernary.Rdata"
+  },
+  "field": "statistics (network model goodness-of-fit)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The article does not state its seed. Before any run, fix seed 1 using mixer::setSeed(1), whose shipped manual says it fixes the internal C srand initializer so repeated mixer starts are identical.",
+    "location": "Section 5.2, Table 2, Karate network row: estimated posterior probability p(H0|Y) = 3.38e-2.",
+    "metric": "The GOFNetwork estimate of the posterior probability that the logistic regression model H0 fits the Zachary karate network, with the paper's eight covariates, K=1..16 and 20 initializations per K, selecting the largest lower bound.",
+    "paper_value": 0.0338,
+    "values": [
+      {
+        "name": "karate_posterior_H0_seed_1",
+        "paper": 0.0338,
+        "tol_abs": 0.00005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.00005,
+      "basis": "Fixed before any run. The table prints 3.38e-2 to three significant digits, so half a unit in the last displayed place permits only rounding; the paper does not disclose its original random seed."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 20,
+    "basis": "The paper reports sub-minute fitting for n=100 at a comparable covariate dimension; this claim uses n=34, K=1..16 and 20 initializations per K, with allowance for older R package setup.",
+    "data_size": "The ZacharyTernary.Rdata network is included in the public author repository; no external dataset download is needed.",
+    "data_licence": "The code repository is GPL-3.0; the included public Zachary karate network is used as the paper's example data."
+  },
+  "why": "The paper reports a numeric fit statistic for a fixed real network, and the linked R source archive includes the method and dataset plus a documented seed setter for its randomized initialization.",
+  "registered": "2026-12-06T22:07:00Z"
+}

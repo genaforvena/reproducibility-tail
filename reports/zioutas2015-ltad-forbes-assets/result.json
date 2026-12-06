@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "zioutas2015-ltad-forbes-assets",
+    "title": "Optimization techniques for multivariate least trimmed absolute deviation estimation",
+    "year": 2017,
+    "doi": "10.1007/s10878-017-0109-1"
+  },
+  "field": "statistics (robust multivariate location estimation)",
+  "field_class": "statistics",
+  "stack": "Fortran (FortMP/QMIP named by the paper; no executable solver archive identified)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 6.2, Table 2, row LP-LTAD, column Assets: 2677.21 million for the Forbes data.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "lp_ltad_assets_location_millions",
+        "paper": 2677.21,
+        "tol_abs": 0.01,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "unstated-parameter",
+  "attempt": "The original solver and executable are absent from the official paper source archive. A sandboxed diagnostic implementation of the LP relaxation on the raw 79-row DASL data with h=40 returned a final selected-subset Assets median of 1192.5, but the paper does not specify preprocessing or the numerical accuracy settings used for the real-data result; this is not treated as a claim value.",
+  "queue_commit": "5fced141eaa3e7d98c1d9e89b04ea0c17d62a11b",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The official arXiv v1 source archive was fetched and contains only the manuscript and journal class. No executable implementation was identified in the registered entry or archive; the cited FortMP/QMIP solver is not included.",
+    "log": "reports/zioutas2015-ltad-forbes-assets/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "specification",
+    "missing": "The real-data preprocessing / rescaling and numerical accuracy settings used for Table 2. Section 2 mentions rescaling but gives no transformation, and Algorithm 4.1 does not give a numeric accuracy value. Resolver: scout. Bounded action: locate the authors' exact preprocessing and run settings, or register a claim that is fully specified by the paper. Disposition: remain blocked until the registration is clarified in a new queue commit.",
+    "trigger": "scout clarifies or re-registers the real-data claim with its preprocessing and LP settings"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/zioutas2015-ltad-forbes-assets/claimed",
+    "reports/zioutas2015-ltad-forbes-assets/impl/lp_ltad.py",
+    "reports/zioutas2015-ltad-forbes-assets/evidence/companies.txt",
+    "reports/zioutas2015-ltad-forbes-assets/evidence/environment-lock.json",
+    "reports/zioutas2015-ltad-forbes-assets/evidence/original-archive-members.txt",
+    "reports/zioutas2015-ltad-forbes-assets/evidence/original-attempt.log",
+    "reports/zioutas2015-ltad-forbes-assets/evidence/paper-excerpt.md",
+    "reports/zioutas2015-ltad-forbes-assets/evidence/probe-command.txt",
+    "reports/zioutas2015-ltad-forbes-assets/evidence/pass1.log",
+    "reports/zioutas2015-ltad-forbes-assets/evidence/pass1-corrected.log",
+    "reports/zioutas2015-ltad-forbes-assets/note-to-scout.md",
+    "reports/zioutas2015-ltad-forbes-assets/result.md"
+  ],
+  "replayed": []
+}

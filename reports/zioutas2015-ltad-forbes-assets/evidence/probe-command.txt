@@ -1,0 +1,11 @@
+Exact paper-code invocation (with source and dataset bytes copied into arguments by the recipe-style shell):
+
+python_code=$(cat reports/zioutas2015-ltad-forbes-assets/impl/lp_ltad.py)
+dataset=$(cat reports/zioutas2015-ltad-forbes-assets/evidence/companies.txt)
+tools/sandbox.sh zioutas2015-ltad-forbes-assets -- /work/env/bin/python -c "$python_code" "$dataset"
+
+Environment creation in fetch-enabled sandbox:
+
+/work/bin/micromamba create -y -p /work/env -c conda-forge python=3.12.3 scipy=1.15.2
+
+The resolved package versions and builds are recorded in environment-lock.json. The paper code ran only inside tools/sandbox.sh.

@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-269 papers attempted.
+270 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 14 |
-| - | blocked or not yet run | 62 |
+| - | blocked or not yet run | 63 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 181, other 5, physics 28, statistics 48
-By stack: C/C++ 34, Fortran 162, Java 2, MATLAB/Octave 22, Python 2, R 30, not-stated 13, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 85, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 181, other 5, physics 28, statistics 49
+By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 22, Python 2, R 30, not-stated 13, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 86, 2020 1, unclassified 2
 
 Data as of 2026-12-06T22:06:59Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-06T22:06:59Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-269 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+270 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1451 candidates considered from 4 of 4 frames: 267 attempted (18%), 211 unreachable, 973 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 152 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 64 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 152 (did not run), not-possible 34 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 64 (ran as documented).
 
 ## Results
 
@@ -711,6 +711,7 @@ Authors' original artifact, among all attempted papers: failed 152 (did not run)
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (root_3) [shipped reference output] | 3 ± 1e-09 | 3 | 1.11022e-14 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (root_2) [shipped reference output] | 2 ± 1e-09 | 2 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (root_1) [shipped reference output] | 1 ± 1e-09 | 1 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-27 ok |
+| [zioutas2015-ltad-forbes-assets](reports/zioutas2015-ltad-forbes-assets/result.md) | statistics · 2017 · Fortran | Section 6.2, Table 2, row LP-LTAD, column Assets: 2677.21 million for the Forbes data. (lp_ltad_assets_location_millions) | 2677.21 ± 0.01 | – | – | – | - | · · · · | - | blocked | never clean |
 | [zwolak2007-odrpack95-869](reports/zwolak2007-odrpack95-869/result.md) | numerics · 2007 · Fortran | BETA(1) of the explicit ODR fit in F95/Drivers/simple_example.f90, as printed in the shipped reference output F95/Drivers/simple_example.out (section 'Estimated BETA(J)', row J = 1), against the registered value 1.63337057 (BETA(1) (ODR, simple example)) [shipped reference output] | 1.63337 ± 1e-06 | 1.63337 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
 
 Margin is |our value − paper value| as a share of the tolerance registered before the run; ⚠ marks 80% or more, a result that a different environment could flip.
@@ -724,7 +725,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | dependency-rot | 1 |
 | missing-code | 1 |
 | missing-data | 1 |
-| unstated-parameter | 9 |
+| unstated-parameter | 10 |
 | numerical-discrepancy | 13 |
 | nondeterminism | 1 |
 | platform | 1 |

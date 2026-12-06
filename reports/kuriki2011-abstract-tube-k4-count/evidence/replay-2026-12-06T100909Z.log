@@ -1,0 +1,7 @@
+paper=Kuriki et al. (2011), Sections 2–4; Section 4 Table 4, k=4 equal variances
+basis=reimplemented; arXiv source archive has manuscript/figures but no executable R prototype
+environment pins: Python 3.12.3
+sandbox=tools/sandbox.sh; CPU=200%; memory=3G; wall=3600s; no network during runs
+checked=98 feasible=62
+VALUE abstract_tube_terms_k4 62
+VALUE abstract_tube_terms_k4 62

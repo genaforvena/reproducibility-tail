@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The result is an exact integer count and matches the paper’s Section 4, Table 4 value. The final implementation uses rational arithmetic and exact lexicographic polynomial signs; no floating-point epsilon or fitted parameter is used."
   },
@@ -49,5 +49,17 @@
     "reports/kuriki2011-abstract-tube-k4-count/evidence/pass2.log",
     "reports/kuriki2011-abstract-tube-k4-count/impl/abstract_tube.py"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T10:09:09Z",
+      "kind": "clean",
+      "values": {
+        "abstract_tube_terms_k4": 62.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/kuriki2011-abstract-tube-k4-count/evidence/replay-2026-12-06T100909Z.log",
+      "seconds": 1
+    }
+  ]
 }

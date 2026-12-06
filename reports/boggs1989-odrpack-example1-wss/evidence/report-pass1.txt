@@ -1,0 +1,1841 @@
+1
+ EXAMPLE  1
+
+ TEST SIMPLE ODR PROBLEM
+ WITH ANALYTIC DERIVATIVES USING DODR.
+ DATA SET REFERENCE:  DRAPER AND SMITH, 1981, EXERCISE I, PAGE 521-522                               
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+
+ *** DERIVATIVE CHECKING REPORT FOR FIT BY METHOD OF ODR ***
+
+
+     FOR RESPONSE  1 OF OBSERVATION     1
+
+                               USER                               
+                           SUPPLIED     RELATIVE    DERIVATIVE 
+        DERIVATIVE WRT        VALUE   DIFFERENCE    ASSESSMENT 
+
+             BETA(  1)    -3.18D+01     4.71D-08    VERIFIED
+             BETA(  2)     1.98D-05     1.70D-07    VERIFIED
+          DELTA( 1, 1)    -3.37D-03     8.58D-08    VERIFIED
+          DELTA( 1, 2)    -5.11D-03     1.19D-08    VERIFIED
+
+     NUMBER OF RELIABLE DIGITS IN FUNCTION RESULTS          16
+        (ESTIMATED BY ODRPACK)
+
+     NUMBER OF DIGITS OF AGREEMENT REQUIRED BETWEEN      
+     USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVE FOR  
+     USER SUPPLIED DERIVATIVE TO BE CONSIDERED VERIFIED      4
+
+     ROW NUMBER AT WHICH DERIVATIVES WERE CHECKED            1
+
+       -VALUES OF THE EXPLANATORY VARIABLES AT THIS ROW
+
+          X( 1, 1)   1.09000000D+02
+          X( 1, 2)   6.00000000D+02
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- PROBLEM SIZE:
+            N =     8          (NUMBER WITH NONZERO WEIGHT =     8)
+           NQ =     1
+            M =     2
+           NP =     2          (NUMBER UNFIXED =     2)
+
+ --- CONTROL VALUES:
+          JOB = 00020
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=0 ==> DELTAS ARE INITIALIZED TO ZERO.
+                       C=0 ==> COVARIANCE MATRIX WILL BE COMPUTED USING
+                               DERIVATIVES RE-EVALUATED AT THE SOLUTION.
+                       D=2 ==> DERIVATIVES ARE SUPPLIED BY USER.
+                               DERIVATIVES WERE CHECKED.
+                               RESULTS APPEAR CORRECT.
+                       E=0 ==> METHOD IS EXPLICIT ODR.
+       NDIGIT =    16          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    6.76620105D-01
+         SUM OF SQUARED WEIGHTED DELTAS     =   0.00000000D+00
+         SUM OF SQUARED WEIGHTED EPSILONS   =   6.76620105D-01
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE              
+                                                                   
+         (K)                  (IFIXB)          (SCLB)              
+
+           1  1.15500000D-02       NO  8.65800866D+01              
+           2  5.00000000D+03       NO  2.00000000D-04              
+
+ --- EXPLANATORY VARIABLE AND DELTA WEIGHT SUMMARY:
+
+       INDEX      X(I,J)  DELTA(I,J)    FIXED     SCALE    WEIGHT              
+                                                                               
+       (I,J)                          (IFIXX)    (SCLD)      (WD)              
+
+         1,1   1.090D+02   0.000D+00       NO  9.17D-03  1.00D+00              
+         N,1   6.800D+01   0.000D+00       NO  1.47D-02  1.00D+00              
+ 
+         1,2   6.000D+02   0.000D+00       NO  1.56D-03  1.00D+00              
+         N,2   6.400D+02   0.000D+00       NO  1.56D-03  1.00D+00              
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1   9.120D-01   1.000D+00
+         N,1   3.760D-01   1.000D+00
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF ODR ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP
+ ----  ------  -----------  -----------  -----------  ---------  ----
+
+    1      18  1.96944D-01   7.0893D-01   4.1620D-01  1.510D+00   YES
+    2      19  1.86553D-03   9.9053D-01   9.9572D-01  6.711D-01   YES
+    3      20  7.53265D-04   5.9622D-01   5.9632D-01  4.625D-02   YES
+    4      21  7.53264D-04   7.5670D-07   7.5713D-07  2.259D-05   YES
+    5      22  7.53264D-04   3.2863D-13   3.3214D-13  1.810D-08   YES
+    6      26  7.53264D-04   1.3145D-13   1.2741D-19  7.035D-13    NO
+    7      29  7.53264D-04   6.2172D-15   4.0936D-20  1.246D-12    NO
+    8      36  7.53264D-04   2.8866D-15   7.5136D-24  2.547D-16    NO
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 60000
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =     9          (NUMBER OF ITERATIONS)
+         NFEV =   137          (NUMBER OF FUNCTION EVALUATIONS)
+         NJEV =     9          (NUMBER OF JACOBIAN EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =     8.70D-02   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     7.53263957D-04
+         SUM OF SQUARED WEIGHTED DELTAS   =    5.82361418D-07
+         SUM OF SQUARED WEIGHTED EPSILONS =    7.52681595D-04
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+     N.B. THE STANDARD ERRORS OF THE ESTIMATED BETAS WERE NOT COMPUTED.
+          (SEE INFO ABOVE.)
+
+           INDEX           VALUE -------------->
+
+       1 TO    2  3.65797302D-03  2.76273320D+04
+
+     N.B. NO PARAMETERS WERE FIXED BY THE USER OR DROPPED AT THE LAST
+          ITERATION BECAUSE THEY CAUSED THE MODEL TO BE RANK DEFICIENT.
+
+ --- ESTIMATED EPSILON(I) AND DELTA(I,*), I = 1, ..., N:
+
+         I    EPSILON(I,1)      DELTA(I,1)      DELTA(I,2)
+
+         1  1.67519647D-03  1.26771983D-06  1.06044028D-05
+         2  2.04207811D-03  1.15465196D-05  5.06224848D-05
+         3 -2.06741955D-02 -6.44374753D-06 -5.83522775D-04
+         4  2.42895060D-03  1.35332858D-05  6.02457192D-05
+         5  7.27227475D-03  2.10381027D-06  2.05043705D-04
+         6  4.07668338D-03  2.17324634D-05  1.01143283D-04
+         7  1.30331782D-02  3.89740068D-06  3.67888390D-04
+         8 -8.54482325D-03 -4.62274242D-05 -2.12025257D-04
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 2.762733195780256937723606824875D+04 7.532639569022918889229512018346D-04     1
+
+  NEW TEST RESULT      = 
+ 2.762733195764421543572098016739D+04 7.532639569022325830641162447421D-04 60000
+
+  DIFFERENCE           =  1.58354D-07                          5.93059D-17
+
+  RELATIVE ERROR       =  5.73179D-12                          7.87318D-14
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE  2
+
+ TEST SIMPLE OLS PROBLEM
+ WITH FINITE DIFFERENCE DERIVATIVES USING DODR.
+ DATA SET REFERENCE:  DRAPER AND SMITH, 1981, EXERCISE I, PAGE 521-522                               
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF OLS ***
+
+ --- PROBLEM SIZE:
+            N =     8          (NUMBER WITH NONZERO WEIGHT =     8)
+           NQ =     1
+            M =     2
+           NP =     2          (NUMBER UNFIXED =     2)
+
+ --- CONTROL VALUES:
+          JOB = 00002
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=0 ==> DELTAS ARE FIXED AT ZERO SINCE E=2.
+                       C=0 ==> COVARIANCE MATRIX WILL BE COMPUTED USING
+                               DERIVATIVES RE-EVALUATED AT THE SOLUTION.
+                       D=0 ==> DERIVATIVES ARE ESTIMATED BY FORWARD DIFFERENCES.
+                       E=2 ==> METHOD IS EXPLICIT OLS.
+       NDIGIT =    16          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    6.76620105D-01
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE    DERIVATIVE
+                                                          STEP SIZE
+         (K)                  (IFIXB)          (SCLB)        (STPB)
+
+           1  1.15500000D-02       NO  8.65800866D+01   1.00000D-10
+           2  5.00000000D+03       NO  2.00000000D-04   1.00000D-10
+
+ --- EXPLANATORY VARIABLE SUMMARY:
+
+       INDEX      X(I,J)
+       (I,J)            
+
+         1,1   1.090D+02
+         N,1   6.800D+01
+ 
+         1,2   6.000D+02
+         N,2   6.400D+02
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1   9.120D-01   1.000D+00
+         N,1   3.760D-01   1.000D+00
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF OLS ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP
+ ----  ------  -----------  -----------  -----------  ---------  ----
+
+    1       8  1.96948D-01   7.0892D-01   4.1620D-01  1.510D+00   YES
+    2      11  1.86608D-03   9.9053D-01   9.9572D-01  6.711D-01   YES
+    3      14  7.53847D-04   5.9603D-01   5.9612D-01  4.625D-02   YES
+    4      17  7.53847D-04   3.6647D-07   3.6665D-07  2.239D-05   YES
+    5      35  7.53847D-04   2.2204D-16   8.7763D-19  9.966D-16    NO
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF OLS ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 60000
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =     6          (NUMBER OF ITERATIONS)
+         NFEV =   138          (NUMBER OF FUNCTION EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =     8.70D-02   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     7.53846772D-04
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+     N.B. THE STANDARD ERRORS OF THE ESTIMATED BETAS WERE NOT COMPUTED.
+          (SEE INFO ABOVE.)
+
+           INDEX           VALUE -------------->
+
+       1 TO    2  3.65797268D-03  2.76273264D+04
+
+     N.B. NO PARAMETERS WERE FIXED BY THE USER OR DROPPED AT THE LAST
+          ITERATION BECAUSE THEY CAUSED THE MODEL TO BE RANK DEFICIENT.
+
+ --- ESTIMATED EPSILON(I,  1), I = 1, ..., N:
+
+           INDEX           VALUE -------------->
+
+       1 TO    4  1.67524768D-03  2.04353421D-03 -2.06907425D-02  2.43065626D-03
+       5 TO    8  7.27798146D-03  4.07944462D-03  1.30434886D-02 -8.55019836D-03
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 2.762732630143672940903343260288D+04 7.538467722687131359823875520476D-04     1
+
+  NEW TEST RESULT      = 
+ 2.762732644408435226068831980228D+04 7.538467722687907648579375141651D-04 60000
+
+  DIFFERENCE           =  1.42648D-04                          7.76289D-17
+
+  RELATIVE ERROR       =  5.16328D-09                          1.02977D-13
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE  3
+
+ TEST PARAMETER FIXING CAPABILITIES FOR POORLY SCALED OLS PROBLEM
+ WITH ANALYTIC DERIVATIVES USING DODRC.
+ DATA SET REFERENCE:  BOGGS, BYRD AND SCHNABEL, 1985, EXAMPLE 3                                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF OLS ***
+
+ --- PROBLEM SIZE:
+            N =    44          (NUMBER WITH NONZERO WEIGHT =    44)
+           NQ =     1
+            M =     1
+           NP =     9          (NUMBER UNFIXED =     4)
+
+ --- CONTROL VALUES:
+          JOB = 00042
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=0 ==> DELTAS ARE FIXED AT ZERO SINCE E=2.
+                       C=0 ==> COVARIANCE MATRIX WILL BE COMPUTED USING
+                               DERIVATIVES RE-EVALUATED AT THE SOLUTION.
+                       D=4 ==> DERIVATIVES ARE SUPPLIED BY USER.
+                               DERIVATIVES WERE NOT CHECKED.
+                       E=2 ==> METHOD IS EXPLICIT OLS.
+       NDIGIT = *****          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    7.28536065D+16
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE              
+                                                                   
+         (K)                  (IFIXB)          (SCLB)              
+
+           1  2.81887509D-06       NO  3.54751440D+05              
+           2 -2.31290549D-03       NO  4.32356620D+02              
+           3  5.83035556D+00       NO  1.71516126D-01              
+           4  0.00000000D+00      YES  3.54751440D+06              
+           5  4.06910776D+07       NO  2.45754121D-08              
+           6  1.38001105D-03      YES  7.24631878D+02              
+           7  5.96038513D-02      YES  1.67774393D+01              
+           8  6.70582099D+00      YES  1.49124172D-01              
+           9  1.06994410D+09      YES  9.34628267D-10              
+
+ --- EXPLANATORY VARIABLE SUMMARY:
+
+       INDEX      X(I,J)
+       (I,J)            
+
+         1,1   2.500D-09
+         N,1   1.000D+00
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1   9.882D-01   1.000D+00
+         N,1   9.473D-01   1.000D+00
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF OLS ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP
+ ----  ------  -----------  -----------  -----------  ---------  ----
+
+    1       6  1.21281D-05   1.0000D+00   1.0000D+00  1.492D+00   YES
+    2       7  1.21281D-05   9.5556D-11   9.5522D-11  5.559D-06   YES
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF OLS ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 60000
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =     3          (NUMBER OF ITERATIONS)
+         NFEV =   108          (NUMBER OF FUNCTION EVALUATIONS)
+         NJEV =     3          (NUMBER OF JACOBIAN EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =     1.29D-11   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     1.21280859D-05
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+     N.B. THE STANDARD ERRORS OF THE ESTIMATED BETAS WERE NOT COMPUTED.
+          (SEE INFO ABOVE.)
+
+                     BETA         STATUS
+       1   2.38645545D-06      ESTIMATED
+       2  -2.20450067D-03      ESTIMATED
+       3   3.82273198D+00      ESTIMATED
+       4   0.00000000D+00          FIXED
+       5   4.53364001D-01      ESTIMATED
+       6   1.38001105D-03          FIXED
+       7   5.96038513D-02          FIXED
+       8   6.70582099D+00          FIXED
+       9   1.06994410D+09          FIXED
+
+ --- ESTIMATED EPSILON(I,  1), I = 1, ..., N:
+
+           INDEX           VALUE -------------->
+
+       1 TO    4 -5.85324109D-05 -9.89224867D-05 -1.71864030D-04 -2.11456078D-04
+       5 TO    8 -1.06612999D-04 -1.60370107D-04 -1.43278823D-04 -1.34968263D-04
+       9 TO   12 -1.60812918D-04 -1.51389652D-04 -1.19183078D-04 -2.93209254D-05
+      13 TO   16  1.08239237D-06  7.94004452D-05  1.18795055D-04  3.21769268D-04
+      17 TO   20  4.09322682D-04  4.95327906D-04  6.44709193D-04  7.10211016D-04
+      21 TO   24  6.96631790D-04  6.54863075D-04  4.84585766D-04  2.18339263D-04
+      25 TO   28  1.85543339D-05 -5.72168484D-06 -6.98195693D-05 -5.27688631D-05
+      29 TO   32 -3.09355634D-04 -6.82422839D-04 -1.05015195D-03 -1.24256230D-03
+      33 TO   36 -1.18147768D-03 -9.69898761D-04 -3.02918582D-04  5.21338703D-04
+      37 TO   40  9.05536868D-04  1.11473330D-03  7.90515099D-04  3.26581432D-04
+      41 TO   44 -3.27114252D-04 -2.76556749D-04 -5.87219618D-04  9.24026601D-05
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 1.069944100000000000000000000000D+09 1.212808593256056320566077522116D-05     3
+
+  NEW TEST RESULT      = 
+ 1.069944100000000000000000000000D+09 1.212808593255948069755418422533D-05 60000
+
+  DIFFERENCE           =  0.00000D+00                          1.08251D-18
+
+  RELATIVE ERROR       =  0.00000D+00                          8.92563D-14
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE  4
+
+ TEST WEIGHTING CAPABILITIES FOR ODR PROBLEM
+ WITH ANALYTIC DERIVATIVES USING DODRC. 
+ ALSO SHOWS SOLUTION OF POORLY SCALED ODR PROBLEM.
+ (DERIVATIVE CHECKING TURNED OFF.)
+ DATA SET REFERENCE:  BOGGS, BYRD AND SCHNABEL, 1985, EXAMPLE 3                                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- PROBLEM SIZE:
+            N =    44          (NUMBER WITH NONZERO WEIGHT =    43)
+           NQ =     1
+            M =     1
+           NP =     9          (NUMBER UNFIXED =     6)
+
+ --- CONTROL VALUES:
+          JOB = 00030
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=0 ==> DELTAS ARE INITIALIZED TO ZERO.
+                       C=0 ==> COVARIANCE MATRIX WILL BE COMPUTED USING
+                               DERIVATIVES RE-EVALUATED AT THE SOLUTION.
+                       D=3 ==> DERIVATIVES ARE SUPPLIED BY USER.
+                               DERIVATIVES WERE NOT CHECKED.
+                       E=0 ==> METHOD IS EXPLICIT ODR.
+       NDIGIT = *****          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    1.21253014D-05
+         SUM OF SQUARED WEIGHTED DELTAS     =   0.00000000D+00
+         SUM OF SQUARED WEIGHTED EPSILONS   =   1.21253014D-05
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE              
+                                                                   
+         (K)                  (IFIXB)          (SCLB)              
+
+           1  2.38645545D-06       NO  4.19031498D+05              
+           2 -2.20450067D-03       NO  4.53617462D+02              
+           3  3.82273198D+00       NO  2.61593019D-01              
+           4  0.00000000D+00      YES  4.19031498D+06              
+           5  4.53364001D-01       NO  2.20573314D+00              
+           6  1.38001105D-03       NO  7.24631878D+02              
+           7  5.96038513D-02       NO  1.67774393D+01              
+           8  6.70582099D+00      YES  1.49124172D-01              
+           9  1.06994410D+09      YES  9.34628267D-10              
+
+ --- EXPLANATORY VARIABLE AND DELTA WEIGHT SUMMARY:
+
+       INDEX      X(I,J)  DELTA(I,J)    FIXED     SCALE    WEIGHT              
+                                                                               
+       (I,J)                          (IFIXX)    (SCLD)      (WD)              
+
+         1,1   2.500D-09   0.000D+00       NO  4.00D+08  1.60D+13              
+         N,1   1.000D+00   0.000D+00       NO  1.00D+00  1.00D-04              
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1   9.882D-01   1.000D+00
+         N,1   9.473D-01   1.000D+00
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF ODR ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N      BETA -------------->
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP     INDEX           VALUE
+ ----  ------  -----------  -----------  -----------  ---------  ----     -----           -----
+
+    1       8  5.61552D-06   5.3688D-01   6.0227D-01  1.254D-01    NO   1 TO  3  2.61670550D-06 -1.84847540D-03  3.81743723D+00
+                                                                        4 TO  6  0.00000000D+00  4.52780748D-01  1.17294940D-03
+                                                                        7 TO  9  5.14825868D-02  6.70582099D+00  1.06994410D+09
+    4      14  1.20726D-06   3.8806D-01   4.3619D-01  1.718D-01    NO   1 TO  3  4.42164742D-06 -1.27576009D-03  3.52384009D+00
+                                                                        4 TO  6  0.00000000D+00  4.92690445D-01  1.19191347D-03
+                                                                        7 TO  9  3.79861567D-02  6.70582099D+00  1.06994410D+09
+    7      20  7.87180D-07   9.9505D-02   1.1349D-01  1.097D-01    NO   1 TO  3  7.45301071D-06 -1.19673931D-03  3.48901832D+00
+                                                                        4 TO  6  0.00000000D+00  4.97376025D-01  1.65051648D-03
+                                                                        7 TO  9  3.53474898D-02  6.70582099D+00  1.06994410D+09
+   10      25  6.28791D-07   8.1375D-02   1.1318D-01  1.295D-01    NO   1 TO  3  1.15483151D-05 -1.13356151D-03  3.45980744D+00
+                                                                        4 TO  6  0.00000000D+00  5.01308411D-01  2.15310228D-03
+                                                                        7 TO  9  3.30381120D-02  6.70582099D+00  1.06994410D+09
+   13      28  5.58511D-07   2.2830D-02   3.5267D-02  9.439D-02    NO   1 TO  3  1.64242675D-05 -1.08860021D-03  3.43773581D+00
+                                                                        4 TO  6  0.00000000D+00  5.04280654D-01  2.62714475D-03
+                                                                        7 TO  9  3.12106008D-02  6.70582099D+00  1.06994410D+09
+   16      31  5.45208D-07   4.9324D-03   4.9324D-03  4.697D-03   YES   1 TO  3  1.95894709D-05 -1.06852377D-03  3.42732564D+00
+                                                                        4 TO  6  0.00000000D+00  5.05682583D-01  2.88788569D-03
+                                                                        7 TO  9  3.03155365D-02  6.70582099D+00  1.06994410D+09
+   19      40  5.45208D-07   8.4377D-15   6.9476D-15  3.726D-08    NO   1 TO  3  1.95896484D-05 -1.06852154D-03  3.42732425D+00
+                                                                        4 TO  6  0.00000000D+00  5.05682773D-01  2.88789667D-03
+                                                                        7 TO  9  3.03154600D-02  6.70582099D+00  1.06994410D+09
+   22      46  5.45208D-07   4.2633D-14   1.4830D-15  1.210D-07   YES   1 TO  3  1.95896441D-05 -1.06852156D-03  3.42732426D+00
+                                                                        4 TO  6  0.00000000D+00  5.05682771D-01  2.88789633D-03
+                                                                        7 TO  9  3.03154611D-02  6.70582099D+00  1.06994410D+09
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 60000
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =    25          (NUMBER OF ITERATIONS)
+         NFEV =   153          (NUMBER OF FUNCTION EVALUATIONS)
+         NJEV =    25          (NUMBER OF JACOBIAN EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =     1.47D-05   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     5.45208463D-07
+         SUM OF SQUARED WEIGHTED DELTAS   =    3.42359082D-07
+         SUM OF SQUARED WEIGHTED EPSILONS =    2.02849381D-07
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+     N.B. THE STANDARD ERRORS OF THE ESTIMATED BETAS WERE NOT COMPUTED.
+          (SEE INFO ABOVE.)
+
+                     BETA         STATUS
+       1   1.95896441D-05      ESTIMATED
+       2  -1.06852156D-03      ESTIMATED
+       3   3.42732426D+00      ESTIMATED
+       4   0.00000000D+00          FIXED
+       5   5.05682771D-01      ESTIMATED
+       6   2.88789633D-03      ESTIMATED
+       7   3.03154611D-02      ESTIMATED
+       8   6.70582099D+00          FIXED
+       9   1.06994410D+09          FIXED
+
+ --- ESTIMATED EPSILON(I) AND DELTA(I,*), I = 1, ..., N:
+
+         I    EPSILON(I,1)      DELTA(I,1)
+
+         1  8.85704766D-05  6.98843615D-18
+         2  4.81782759D-05  2.49126614D-17
+         3 -2.47652287D-05 -3.12643459D-17
+         4 -6.44008660D-05 -6.58477699D-15
+         5  3.99462718D-05  5.03680714D-13
+         6 -1.54472146D-05 -3.10490971D-12
+         7 -1.08793393D-06 -1.10026605D-12
+         8  3.38841005D-06  1.07375867D-11
+         9 -3.34647766D-05 -5.23790820D-10
+        10 -3.95633451D-05 -1.89047776D-09
+        11 -2.74448480D-05 -3.06142639D-09
+        12  3.77539099D-05  8.26372522D-09
+        13  2.28560487D-05  1.10179023D-08
+        14  5.82188733D-06  7.03986106D-09
+        15 -6.81553261D-05 -1.45785911D-07
+        16  1.37311784D-05  3.83595367D-08
+        17 -1.58688387D-05 -3.81395770D-08
+        18 -3.32724311D-05  1.85735342D-10
+        19  3.37523273D-05 -1.85166993D-07
+        20  4.22264364D-05 -6.36459260D-07
+        21 -3.75573448D-06  1.88578988D-07
+        22  2.00621595D-05 -2.22759690D-06
+        23 -5.50622685D-06  1.10400529D-06
+        24 -6.88013303D-05  2.19196598D-05
+        25 -5.04978967D-05  2.33881259D-05
+        26  2.10761832D-05 -1.14828656D-05
+        27  5.74011457D-05 -3.62530690D-05
+        28  0.00000000D+00  0.00000000D+00
+        29  1.74166022D-04 -1.77161479D-04
+        30  1.98064383D-05 -2.39431670D-05
+        31 -7.90410296D-05  1.24670888D-04
+        32 -1.47683425D-04  2.76450849D-04
+        33 -1.12277326D-04  2.31472416D-04
+        34 -4.79553748D-05  9.93158262D-05
+        35  1.40511383D-04 -1.42580529D-04
+        36  1.62614190D-04  7.17272328D-04
+        37  1.08724514D-04  1.23259816D-03
+        38 -1.15956100D-05 -4.16815496D-04
+        39 -6.38721480D-05 -4.42575699D-03
+        40 -1.03209186D-04 -9.45381805D-03
+        41 -9.34250351D-05 -1.39895138D-02
+        42 -1.23336623D-05 -3.09254858D-03
+        43  1.69666440D-05  6.57970988D-03
+        44  6.58708921D-05  3.70510303D-02
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 1.069944100000000000000000000000D+09 5.452084633790605642698293836768D-07     1
+
+  NEW TEST RESULT      = 
+ 1.069944100000000000000000000000D+09 5.452084633789663318544473427640D-07 60000
+
+  DIFFERENCE           =  0.00000D+00                          9.42324D-20
+
+  RELATIVE ERROR       =  0.00000D+00                          1.72837D-13
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE  5
+
+ TEST DELTA INITIALIZATION CAPABILITIES
+ AND USE OF ISTOP TO RESTRICT PARAMETER VALUES FOR ODR PROBLEM
+ WITH ANALYTIC DERIVATIVES USING DODRC.
+ DATA SET REFERENCE:  BOGGS, BYRD AND SCHNABEL, 1985, EXAMPLE 1                                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+
+ *** DERIVATIVE CHECKING REPORT FOR FIT BY METHOD OF ODR ***
+
+
+     FOR RESPONSE  1 OF OBSERVATION     1
+
+                               USER                               
+                           SUPPLIED     RELATIVE    DERIVATIVE 
+        DERIVATIVE WRT        VALUE   DIFFERENCE    ASSESSMENT 
+
+             BETA(  1)    -9.79D-01     5.23D-08    VERIFIED
+             BETA(  2)     9.59D-01     1.13D-08    VERIFIED
+          DELTA( 1, 1)    -9.59D-01     2.05D-06    VERIFIED
+
+     NUMBER OF RELIABLE DIGITS IN FUNCTION RESULTS          16
+        (ESTIMATED BY ODRPACK)
+
+     NUMBER OF DIGITS OF AGREEMENT REQUIRED BETWEEN      
+     USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVE FOR  
+     USER SUPPLIED DERIVATIVE TO BE CONSIDERED VERIFIED      4
+
+     ROW NUMBER AT WHICH DERIVATIVES WERE CHECKED            1
+
+       -VALUES OF THE EXPLANATORY VARIABLES AT THIS ROW
+
+          X( 1, 1)  -2.13701920D-02
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- PROBLEM SIZE:
+            N =    40          (NUMBER WITH NONZERO WEIGHT =    40)
+           NQ =     1
+            M =     1
+           NP =     2          (NUMBER UNFIXED =     2)
+
+ --- CONTROL VALUES:
+          JOB = 01020
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=1 ==> DELTAS ARE INITIALIZED BY USER.
+                       C=0 ==> COVARIANCE MATRIX WILL BE COMPUTED USING
+                               DERIVATIVES RE-EVALUATED AT THE SOLUTION.
+                       D=2 ==> DERIVATIVES ARE SUPPLIED BY USER.
+                               DERIVATIVES WERE CHECKED.
+                               RESULTS APPEAR CORRECT.
+                       E=0 ==> METHOD IS EXPLICIT ODR.
+       NDIGIT =    16          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    2.13003002D+02
+         SUM OF SQUARED WEIGHTED DELTAS     =   2.22998645D-03
+         SUM OF SQUARED WEIGHTED EPSILONS   =   2.13000772D+02
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE              
+                                                                   
+         (K)                  (IFIXB)          (SCLB)              
+
+           1  1.00000000D+00       NO  2.00000000D-01              
+           2  1.00000000D+00       NO  1.00000000D+00              
+
+ --- EXPLANATORY VARIABLE AND DELTA WEIGHT SUMMARY:
+
+       INDEX      X(I,J)  DELTA(I,J)    FIXED     SCALE    WEIGHT              
+                                                                               
+       (I,J)                          (IFIXX)    (SCLD)      (WD)              
+
+         1,1  -2.137D-02   0.000D+00       NO  2.00D+00  1.00D+00              
+         N,1   1.993D+00   0.000D+00       NO  2.00D+00  1.00D+00              
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1  -1.196D+00   1.000D+00
+         N,1   1.262D+00   1.000D+00
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF ODR ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP
+ ----  ------  -----------  -----------  -----------  ---------  ----
+
+    1      15  2.61860D+01   8.7706D-01   9.9181D-01  7.180D-02    NO
+    2      19  2.69487D+00   8.9709D-01   9.5185D-01  5.373D-02    NO
+    3      22  1.14955D+00   5.7343D-01   5.8129D-01  2.076D-02    NO
+    4      24  1.09672D+00   4.5960D-02   4.6016D-02  4.042D-03    NO
+    5      26  1.08906D+00   6.9802D-03   6.9780D-03  8.578D-04    NO
+    6      29  1.08621D+00   2.6219D-03   2.6215D-03  3.355D-04    NO
+    7      32  1.08509D+00   1.0280D-03   1.0280D-03  1.332D-04    NO
+    8      34  1.08487D+00   2.0456D-04   2.0456D-04  2.659D-05    NO
+    9      37  1.08478D+00   8.1706D-05   8.1705D-05  1.063D-05    NO
+   10      40  1.08475D+00   3.2663D-05   3.2663D-05  4.252D-06    NO
+   11      43  1.08473D+00   1.3062D-05   1.3062D-05  1.700D-06    NO
+   12      44  1.08473D+00   1.3062D-06   1.3062D-06  1.700D-07    NO
+   13      48  1.08473D+00   1.0449D-06   1.0449D-06  1.360D-07    NO
+   14      49  1.08473D+00   1.0449D-07   1.0449D-07  1.360D-08    NO
+   15      52  1.08473D+00   4.1797D-08   4.1797D-08  5.441D-09    NO
+   16      55  1.08473D+00   1.6719D-09   1.6719D-09  2.177D-10    NO
+   17      56  1.08473D+00   1.6719D-10   1.6719D-10  2.177D-11    NO
+   18      60  1.08473D+00   1.3375D-10   1.3375D-10  1.741D-11    NO
+   19      61  1.08473D+00   1.3374D-11   1.3375D-11  1.741D-12    NO
+   20      64  1.08473D+00   5.3508D-12   5.3500D-12  6.965D-13    NO
+   21      66  1.08473D+00   1.0703D-12   1.0700D-12  1.393D-13    NO
+   22      70  1.08473D+00   8.5620D-13   8.5599D-13  1.114D-13    NO
+   23      71  1.08473D+00   8.5265D-14   8.5599D-14  1.114D-14    NO
+   24      73  1.08473D+00   1.6209D-14   1.7120D-14  2.229D-15    NO
+   25      74  1.08473D+00   8.8818D-16   1.7120D-15  2.229D-16    NO
+   26      77  1.08473D+00   7.7716D-15   6.8479D-15  8.915D-16    NO
+   27      80  1.08473D+00   5.1070D-15   2.7392D-15  3.566D-16    NO
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 60000
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =    28          (NUMBER OF ITERATIONS)
+         NFEV =   180          (NUMBER OF FUNCTION EVALUATIONS)
+         NJEV =    28          (NUMBER OF JACOBIAN EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =     4.55D-01   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     1.08472869D+00
+         SUM OF SQUARED WEIGHTED DELTAS   =    8.40017240D-03
+         SUM OF SQUARED WEIGHTED EPSILONS =    1.07632851D+00
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+     N.B. THE STANDARD ERRORS OF THE ESTIMATED BETAS WERE NOT COMPUTED.
+          (SEE INFO ABOVE.)
+
+           INDEX           VALUE -------------->
+
+       1 TO    2  1.01000000D+00  1.00806508D+00
+
+     N.B. NO PARAMETERS WERE FIXED BY THE USER OR DROPPED AT THE LAST
+          ITERATION BECAUSE THEY CAUSED THE MODEL TO BE RANK DEFICIENT.
+
+ --- ESTIMATED EPSILON(I) AND DELTA(I,*), I = 1, ..., N:
+
+         I    EPSILON(I,1)      DELTA(I,1)
+
+         1  2.13840659D-01  7.72546758D-04
+         2  2.25560304D-01  9.41129555D-04
+         3  1.04497486D-01  5.45425660D-04
+         4 -1.50874326D-01 -6.68930741D-04
+         5 -2.53059717D-01 -1.47995790D-03
+         6  1.00819860D-01  7.61395327D-04
+         7 -2.08153575D-01 -1.47827218D-03
+         8 -2.07020852D-02 -6.56435114D-05
+         9  8.29941688D-02  9.01373709D-04
+        10  8.32053214D-02  1.31278063D-03
+        11 -2.74508127D-02 -1.60088981D-04
+        12 -2.31693881D-02 -9.77002254D-05
+        13  2.80662023D-01  6.40983340D-03
+        14 -2.33380568D-01 -8.18107399D-03
+        15  2.90886301D-01  1.07469430D-02
+        16  5.51249876D-04  2.30850838D-03
+        17 -8.54153808D-03  2.87442762D-03
+        18 -3.14043265D-02 -2.69146898D-02
+        19 -2.33002799D-02 -4.35952599D-02
+        20 -1.25678380D-03  5.32820350D-02
+        21 -1.97974576D-05  2.03929764D-02
+        22  1.61303536D-03 -3.27077555D-03
+        23  2.03791616D-02  4.03459319D-02
+        24  3.79059604D-02  2.89275632D-03
+        25  1.15361308D-01  1.53906991D-02
+        26 -1.59261060D-01 -1.09534749D-02
+        27 -4.08298032D-01 -1.48581628D-02
+        28  1.32135752D-01  3.24792549D-03
+        29  1.05612345D-01  2.07767148D-03
+        30  9.18128553D-02  1.14522968D-03
+        31 -5.70692649D-02 -1.03708418D-03
+        32  3.58111933D-01  4.54918829D-03
+        33  1.95909122D-01  2.02871320D-03
+        34 -1.92950972D-01 -1.76449168D-03
+        35 -1.71485463D-02 -2.84782109D-04
+        36 -1.37149959D-01 -9.97503592D-04
+        37 -2.06598358D-01 -1.25925942D-03
+        38  3.24011771D-02  1.01793800D-04
+        39  1.54243454D-01  5.78989069D-04
+        40 -2.35594637D-01 -9.23080830D-04
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 1.426988156377258620821635304310D+00 1.084728687127432200654197913536D+00     1
+
+  NEW TEST RESULT      = 
+ 1.426988156377258620821635304310D+00 1.084728687127446633553518040571D+00 60000
+
+  DIFFERENCE           =  0.00000D+00                          1.44329D-14
+
+  RELATIVE ERROR       =  0.00000D+00                          1.33055D-14
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE  6
+
+ TEST STIFF STOPPING CONDITIONS FOR UNSCALED ODR PROBLEM
+ WITH ANALYTIC DERIVATIVES USING DODRC.
+ DATA SET REFERENCE:  HIMMELBLAU, 1970, EXAMPLE 6.2-4, PAGE 188                                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+
+ *** DERIVATIVE CHECKING REPORT FOR FIT BY METHOD OF ODR ***
+
+
+     FOR RESPONSE  1 OF OBSERVATION     6
+
+                               USER                               
+                           SUPPLIED     RELATIVE    DERIVATIVE 
+        DERIVATIVE WRT        VALUE   DIFFERENCE    ASSESSMENT 
+
+             BETA(  1)     1.00D+00     0.00D+00    VERIFIED
+             BETA(  2)     6.07D-01     1.00D+19   *QUESTIONABLE (SEE NOTE 7)
+             BETA(  3)     1.82D+00          NaN    QUESTIONABLE (SEE NOTE 3)
+          DELTA( 6, 1)     3.00D+00     0.00D+00    VERIFIED
+          DELTA( 6, 2)    -9.10D-01          NaN    QUESTIONABLE (SEE NOTE 3)
+
+     NOTES:
+
+      (3) USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVES DISAGREE, BUT
+          RESULTS ARE QUESTIONABLE BECAUSE ONE IS IDENTICALLY ZERO
+          AND THE OTHER IS NOT.
+
+      (7) USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVES DISAGREE, AND
+          HAVE FEWER THAN 2 DIGITS IN COMMON.  DERIVATIVE CHECKING MUST
+          BE TURNED OFF IN ORDER TO PROCEED.
+
+     NUMBER OF RELIABLE DIGITS IN FUNCTION RESULTS       *****
+        (ESTIMATED BY ODRPACK)
+
+     NUMBER OF DIGITS OF AGREEMENT REQUIRED BETWEEN      
+     USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVE FOR  
+     USER SUPPLIED DERIVATIVE TO BE CONSIDERED VERIFIED  *****
+
+     ROW NUMBER AT WHICH DERIVATIVES WERE CHECKED            6
+
+       -VALUES OF THE EXPLANATORY VARIABLES AT THIS ROW
+
+          X( 6, 1)   1.00000000D+00
+          X( 6, 2)   1.00000000D+00
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 4.261321829513978975967347651022D+00 1.477967210398420730421698010559D-02     4
+
+  NEW TEST RESULT      = 
+ 4.272001872658765186940854619024D+00 1.793050831739869677150522875309D-01 41000
+
+  DIFFERENCE           =  1.06800D-02                          1.64525D-01
+
+  RELATIVE ERROR       =  2.50627D-03                          1.11319D+01
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE  7
+
+ TEST RESTART FOR UNSCALED ODR PROBLEM
+ WITH ANALYTIC DERIVATIVES USING DODRC.
+ DATA SET REFERENCE:  HIMMELBLAU, 1970, EXAMPLE 6.2-4, PAGE 188                                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- PROBLEM SIZE:
+            N =    13          (NUMBER WITH NONZERO WEIGHT =    13)
+           NQ =     1
+            M =     2
+           NP =     3          (NUMBER UNFIXED =     3)
+
+ --- CONTROL VALUES:
+          JOB = 20220
+              = ABCDE, WHERE
+                       A=2 ==> FIT IS A RESTART.
+                       B=0 ==> DELTAS ARE INITIALIZED TO ZERO.
+                       C=2 ==> COVARIANCE MATRIX WILL NOT BE COMPUTED.
+                       D=2 ==> DERIVATIVES ARE SUPPLIED BY USER.
+                               DERIVATIVES WERE CHECKED.
+                               RESULTS APPEAR QUESTIONABLE.
+                       E=0 ==> METHOD IS EXPLICIT ODR.
+       NDIGIT = *****          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    1.79305083D-01
+         SUM OF SQUARED WEIGHTED DELTAS     =   0.00000000D+00
+         SUM OF SQUARED WEIGHTED EPSILONS   =   1.79305083D-01
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE    DERIVATIVE
+                                                         ASSESSMENT
+         (K)                  (IFIXB)          (SCLB)              
+
+           1  3.00000000D+00       NO  3.33333333D-01      VERIFIED
+           2  3.00000000D+00       NO  3.33333333D-01  QUESTIONABLE
+           3 -5.00000000D-01       NO  3.33333333D-01  QUESTIONABLE
+
+ --- EXPLANATORY VARIABLE AND DELTA WEIGHT SUMMARY:
+
+       INDEX      X(I,J)  DELTA(I,J)    FIXED     SCALE    WEIGHT    DERIVATIVE
+                                                                     ASSESSMENT
+       (I,J)                          (IFIXX)    (SCLD)      (WD)              
+
+         1,1   0.000D+00   0.000D+00       NO  1.00D+01  1.00D+00      VERIFIED
+         N,1   2.900D+00   0.000D+00       NO  3.45D-01  1.00D+00              
+ 
+         1,2   0.000D+00   0.000D+00       NO  1.00D+01  1.00D+00  QUESTIONABLE
+         N,2   1.800D+00   0.000D+00       NO  3.33D-01  1.00D+00              
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1   2.930D+00   1.000D+00
+         N,1   9.810D+00   1.000D+00
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF ODR ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP
+ ----  ------  -----------  -----------  -----------  ---------  ----
+
+    1      65  1.48223D-02   9.1733D-01   9.1674D-01  1.050D+00   YES
+    2      66  1.47797D-02   2.8741D-03   2.8968D-03  2.693D-02   YES
+    3      67  1.47797D-02   7.3362D-07   7.4861D-07  8.411D-04   YES
+    4      68  1.47797D-02   4.5525D-10   4.6927D-10  2.427D-05   YES
+    5      69  1.47797D-02   4.3632D-13   4.5367D-13  7.007D-07   YES
+    6      70  1.47797D-02   1.7764D-15   4.7183D-16  2.313D-08   YES
+    7      71  1.47797D-02   6.6613D-16   5.0722D-19  7.195D-10   YES
+    8      75  1.47797D-02   8.8818D-16   2.1556D-22  1.215D-12    NO
+    9      78  1.47797D-02   6.6613D-16   8.1361D-24  1.216D-13    NO
+   10      84  1.47797D-02   2.2204D-16   4.0873D-27  6.114D-17    NO
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 61000
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =    11          (NUMBER OF ITERATIONS)
+         NFEV =   185          (NUMBER OF FUNCTION EVALUATIONS)
+         NJEV =    11          (NUMBER OF JACOBIAN EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =     2.28D-01   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     1.47796613D-02
+         SUM OF SQUARED WEIGHTED DELTAS   =    1.33923007D-02
+         SUM OF SQUARED WEIGHTED EPSILONS =    1.38736056D-03
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+           INDEX           VALUE -------------->
+
+       1 TO    3  3.02122470D+00  2.95882000D+00 -5.25382883D-01
+
+     N.B. NO PARAMETERS WERE FIXED BY THE USER OR DROPPED AT THE LAST
+          ITERATION BECAUSE THEY CAUSED THE MODEL TO BE RANK DEFICIENT.
+
+ --- ESTIMATED EPSILON(I) AND DELTA(I,*), I = 1, ..., N:
+
+         I    EPSILON(I,1)      DELTA(I,1)      DELTA(I,2)
+
+         1  2.29869910D-03 -6.94488650D-03  3.56666879D-03
+         2 -1.82412535D-02  5.51109257D-02 -1.69175847D-02
+         3  2.15545172D-02 -6.51210396D-02  1.16448520D-02
+         4  3.10769668D-03 -9.38904997D-03  9.98372544D-04
+         5  6.39050599D-03 -1.93071545D-02  9.88268089D-03
+         6  2.81290078D-03 -8.49840531D-03  2.58219366D-03
+         7 -1.19105692D-02  3.59845058D-02 -6.49632104D-03
+         8  5.59803317D-04 -1.69129161D-03  3.04241701D-04
+         9 -2.28908821D-03  6.91584984D-03 -3.56508956D-03
+        10 -5.27648150D-03  1.59414362D-02 -4.86270054D-03
+        11 -1.37112916D-02  4.14248928D-02 -7.48235509D-03
+        12  8.41203973D-03 -2.54146622D-02  4.56155790D-03
+        13  9.60776220D-03 -2.90272085D-02  5.78348338D-03
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 4.261272307142888848829898051918D+00 1.477966125465374376546368040408D-02     1
+
+  NEW TEST RESULT      = 
+ 4.261272307141730664170609088615D+00 1.477966125465365876401335754053D-02 61000
+
+  DIFFERENCE           =  1.15818D-12                          8.50015D-17
+
+  RELATIVE ERROR       =  2.71793D-13                          5.75124D-15
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE  8
+
+ TEST USE OF TAUFAC TO RESTRICT FIRST STEP FOR ODR PROBLEM
+ WITH FINITE DIFFERENCE DERIVATIVES USING DODRC.
+ DATA SET REFERENCE:  POWELL AND MACDONALD, 1972, TABLES 7 AND 8, PAGES 153-154                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- PROBLEM SIZE:
+            N =    14          (NUMBER WITH NONZERO WEIGHT =    14)
+           NQ =     1
+            M =     1
+           NP =     3          (NUMBER UNFIXED =     3)
+
+ --- CONTROL VALUES:
+          JOB = 00210
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=0 ==> DELTAS ARE INITIALIZED TO ZERO.
+                       C=2 ==> COVARIANCE MATRIX WILL NOT BE COMPUTED.
+                       D=1 ==> DERIVATIVES ARE ESTIMATED BY CENTRAL DIFFERENCES.
+                       E=0 ==> METHOD IS EXPLICIT ODR.
+       NDIGIT =    16          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D-02
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    6.65183875D+01
+         SUM OF SQUARED WEIGHTED DELTAS     =   0.00000000D+00
+         SUM OF SQUARED WEIGHTED EPSILONS   =   6.65183875D+01
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE    DERIVATIVE
+                                                          STEP SIZE
+         (K)                  (IFIXB)          (SCLB)        (STPB)
+
+           1  2.50000000D+01       NO  3.33333333D-02   4.64159D-06
+           2  3.00000000D+01       NO  3.33333333D-02   4.64159D-06
+           3  6.00000000D+00       NO  3.33333333D-02   4.64159D-06
+
+ --- EXPLANATORY VARIABLE AND DELTA WEIGHT SUMMARY:
+
+       INDEX      X(I,J)  DELTA(I,J)    FIXED     SCALE    WEIGHT    DERIVATIVE
+                                                                      STEP SIZE
+       (I,J)                          (IFIXX)    (SCLD)      (WD)        (STPD)
+
+         1,1   1.000D+00   0.000D+00       NO  1.00D+00  1.00D+00   4.64159D-06
+         N,1   1.400D+01   0.000D+00       NO  7.14D-02  1.00D+00   4.64159D-06
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1   2.638D+01   1.000D+00
+         N,1   2.222D+01   1.000D+00
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF ODR ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP
+ ----  ------  -----------  -----------  -----------  ---------  ----
+
+    1      21  1.65304D-03   9.9998D-01   9.9998D-01  1.906D-01   YES
+    2      30  1.14442D-03   3.0769D-01   3.0772D-01  5.736D-03   YES
+    3      39  1.14442D-03   2.8528D-06   2.8589D-06  4.489D-05   YES
+    4      48  1.14442D-03   9.2323D-11   9.3873D-11  7.581D-07   YES
+    5      57  1.14442D-03   9.5479D-14   1.9751D-14  1.063D-08   YES
+    6      70  1.14442D-03   1.1191D-13   1.1059D-18  1.172D-11    NO
+    7      83  1.14442D-03   3.1530D-14   9.6102D-22  1.203D-14    NO
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 60000
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =     8          (NUMBER OF ITERATIONS)
+         NFEV =   192          (NUMBER OF FUNCTION EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =     5.38D-03   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     1.14441947D-03
+         SUM OF SQUARED WEIGHTED DELTAS   =    1.25033080D-04
+         SUM OF SQUARED WEIGHTED EPSILONS =    1.01938639D-03
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+           INDEX           VALUE -------------->
+
+       1 TO    3  2.71167487D+01  3.36427040D+01  6.62121914D+00
+
+     N.B. NO PARAMETERS WERE FIXED BY THE USER OR DROPPED AT THE LAST
+          ITERATION BECAUSE THEY CAUSED THE MODEL TO BE RANK DEFICIENT.
+
+ --- ESTIMATED EPSILON(I) AND DELTA(I,*), I = 1, ..., N:
+
+         I    EPSILON(I,1)      DELTA(I,1)
+
+         1  7.59801396D-03  4.97540765D-03
+         2  7.39165327D-04  4.06579242D-04
+         3 -6.94196717D-03 -3.28158104D-03
+         4 -1.71319420D-02 -7.08391783D-03
+         5 -7.84792366D-03 -2.87575778D-03
+         6  3.89544230D-03  1.27960295D-03
+         7  1.08567672D-02  3.22813849D-03
+         8  7.23311412D-03  1.96282378D-03
+         9  7.22700984D-03  1.80177861D-03
+        10  7.62288333D-03  1.75618835D-03
+        11  5.74541469D-03  1.22941703D-03
+        12 -6.34167322D-04 -1.26609546D-04
+        13 -3.71790766D-03 -6.95241698D-04
+        14 -1.46591725D-02 -2.57682820D-03
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 4.371487317909745229371765162796D+01 1.144419474408286127933842557525D-03     1
+
+  NEW TEST RESULT      = 
+ 4.371487317782987958025842090137D+01 1.144419474408104632490168484082D-03 60000
+
+  DIFFERENCE           =  1.26757D-09                          1.81495D-16
+
+  RELATIVE ERROR       =  2.89964D-11                          1.58592D-13
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE  9
+
+ TEST IMPLICIT MODEL FOR OLS PROBLEM
+ USING DODRC.
+ DATA SET REFERENCE:  FULLER, 1987, TABLE 3.2.10, PAGES 244-245                                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- PROBLEM SIZE:
+            N =    20          (NUMBER WITH NONZERO WEIGHT =    20)
+           NQ =     1
+            M =     2
+           NP =     5          (NUMBER UNFIXED =     5)
+
+ --- CONTROL VALUES:
+          JOB = 00001
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=0 ==> DELTAS ARE INITIALIZED TO ZERO.
+                       C=0 ==> COVARIANCE MATRIX WILL BE COMPUTED USING
+                               DERIVATIVES RE-EVALUATED AT THE SOLUTION.
+                       D=0 ==> DERIVATIVES ARE ESTIMATED BY FORWARD DIFFERENCES.
+                       E=1 ==> METHOD IS IMPLICIT ODR.
+       NDIGIT = *****          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =   100          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL SUM OF SQUARED WEIGHTED DELTAS =                    0.00000000D+00
+         INITIAL PENALTY FUNCTION VALUE     =   8.39823392D-01
+                 PENALTY TERM               =   8.39823392D-01
+                 PENALTY PARAMETER          =   1.0D+01
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE    DERIVATIVE
+                                                          STEP SIZE
+         (K)                  (IFIXB)          (SCLB)        (STPB)
+
+           1 -1.00000000D+00       NO  1.00000000D+00      Infinity
+           2 -3.00000000D+00       NO  3.33333333D-01      Infinity
+           3  9.00000000D-02       NO  1.11111111D+01      Infinity
+           4  2.00000000D-02       NO  5.00000000D+01      Infinity
+           5  8.00000000D-02       NO  1.25000000D+01      Infinity
+
+ --- EXPLANATORY VARIABLE AND DELTA WEIGHT SUMMARY:
+
+       INDEX      X(I,J)  DELTA(I,J)    FIXED     SCALE    WEIGHT    DERIVATIVE
+                                                                      STEP SIZE
+       (I,J)                          (IFIXX)    (SCLD)      (WD)        (STPD)
+
+         1,1   5.000D-01   0.000D+00       NO  2.00D+00  1.00D+00      Infinity
+         N,1  -3.440D+00   0.000D+00       NO  2.91D-01  1.00D+00      Infinity
+ 
+         1,2  -1.200D-01   0.000D+00       NO  8.33D+00  1.00D+00      Infinity
+         N,2  -4.860D+00   0.000D+00       NO  2.06D-01  1.00D+00      Infinity
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 60004
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =   100          (NUMBER OF ITERATIONS)
+         NFEV = 10812          (NUMBER OF FUNCTION EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =          NaN   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL SUM OF SQUARED WEIGHTED DELTAS =                     0.00000000D+00
+         FINAL PENALTY FUNCTION VALUE     =               NaN
+               PENALTY TERM               =               NaN
+               PENALTY PARAMETER          =    1.0+100
+
+ --- RESIDUAL STANDARD DEVIATION          =                     0.00000000D+00
+         DEGREES OF FREEDOM               =   15
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+                     BETA      S.D. BETA    ---- 95%  CONFIDENCE INTERVAL ----
+
+       1  -1.00000000D+00            NaN                NaN TO             NaN
+       2  -3.00000000D+00            NaN                NaN TO             NaN
+       3   9.00000000D-02            NaN                NaN TO             NaN
+       4   2.00000000D-02            NaN                NaN TO             NaN
+       5   8.00000000D-02            NaN                NaN TO             NaN
+
+ --- ESTIMATED DELTA(I,*), I = 1, ..., N:
+
+         I      DELTA(I,1)      DELTA(I,2)
+
+         1  0.00000000D+00  0.00000000D+00
+         2  0.00000000D+00  0.00000000D+00
+         3  0.00000000D+00  0.00000000D+00
+         4  0.00000000D+00  0.00000000D+00
+         5  0.00000000D+00  0.00000000D+00
+         6  0.00000000D+00  0.00000000D+00
+         7  0.00000000D+00  0.00000000D+00
+         8  0.00000000D+00  0.00000000D+00
+         9  0.00000000D+00  0.00000000D+00
+        10  0.00000000D+00  0.00000000D+00
+        11  0.00000000D+00  0.00000000D+00
+        12  0.00000000D+00  0.00000000D+00
+        13  0.00000000D+00  0.00000000D+00
+        14  0.00000000D+00  0.00000000D+00
+        15  0.00000000D+00  0.00000000D+00
+        16  0.00000000D+00  0.00000000D+00
+        17  0.00000000D+00  0.00000000D+00
+        18  0.00000000D+00  0.00000000D+00
+        19  0.00000000D+00  0.00000000D+00
+        20  0.00000000D+00  0.00000000D+00
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 3.099048849376848657755090243882D+00 8.824708863783850554263210597128D-02     2
+
+  NEW TEST RESULT      = 
+ 3.164632680106808315656508057145D+00                                  NaN 60004
+
+  DIFFERENCE           =  6.55838D-02                                  NaN
+
+  RELATIVE ERROR       =  2.11626D-02                                  NaN
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE 10
+
+ TEST MULTIRESPONSE MODEL FOR ODR PROBLEM
+ WITH FINITE DIFFERENCE DERIVATIVES USING DODRC.
+ DATA SET REFERENCE:  BATES AND WATTS, 1988, TABLE A1.13, PAGES 280-281                              
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- PROBLEM SIZE:
+            N =    23          (NUMBER WITH NONZERO WEIGHT =    21)
+           NQ =     2
+            M =     1
+           NP =     5          (NUMBER UNFIXED =     5)
+
+ --- CONTROL VALUES:
+          JOB = 00210
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=0 ==> DELTAS ARE INITIALIZED TO ZERO.
+                       C=2 ==> COVARIANCE MATRIX WILL NOT BE COMPUTED.
+                       D=1 ==> DERIVATIVES ARE ESTIMATED BY CENTRAL DIFFERENCES.
+                       E=0 ==> METHOD IS EXPLICIT ODR.
+       NDIGIT =    16          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    1.61756061D+03
+         SUM OF SQUARED WEIGHTED DELTAS     =   0.00000000D+00
+         SUM OF SQUARED WEIGHTED EPSILONS   =   1.61756061D+03
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE    DERIVATIVE
+                                                          STEP SIZE
+         (K)                  (IFIXB)          (SCLB)        (STPB)
+
+           1  4.00000000D+00       NO  2.50000000D-01   4.64159D-06
+           2  2.00000000D+00       NO  5.00000000D-01   4.64159D-06
+           3  7.00000000D+00       NO  1.42857143D-01   4.64159D-06
+           4  4.00000000D-01       NO  2.50000000D+00   4.64159D-06
+           5  5.00000000D-01       NO  2.00000000D+00   4.64159D-06
+
+ --- EXPLANATORY VARIABLE AND DELTA WEIGHT SUMMARY:
+
+       INDEX      X(I,J)  DELTA(I,J)    FIXED     SCALE    WEIGHT    DERIVATIVE
+                                                                      STEP SIZE
+       (I,J)                          (IFIXX)    (SCLD)      (WD)        (STPD)
+
+         1,1   3.000D+01   0.000D+00      YES  3.33D-02  1.11D-07   4.64159D-06
+         N,1   1.500D+05   0.000D+00       NO  6.67D-06  4.44D-15   4.64159D-06
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1   4.220D+00   5.596D+02
+         N,1   2.759D+00   5.596D+02
+ 
+         1,2   1.360D-01   8.397D+03
+         N,2   1.390D-01   8.397D+03
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF ODR ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP
+ ----  ------  -----------  -----------  -----------  ---------  ----
+
+    1      18  2.81264D+02   8.2612D-01   9.9950D-01  1.204D+00   YES
+    2      31  8.75783D+00   9.6886D-01   9.9813D-01  2.200D-01   YES
+    3      44  2.48574D+00   7.1617D-01   9.5244D-01  1.597D-01   YES
+    4      57  4.24412D-01   8.2926D-01   8.3031D-01  2.241D-02   YES
+    5      70  4.20540D-01   9.1238D-03   9.0876D-03  4.429D-03   YES
+    6      83  4.20539D-01   2.8954D-06   2.7128D-06  3.930D-04   YES
+    7      96  4.20539D-01   1.4230D-08   1.3313D-08  2.690D-05   YES
+    8     109  4.20539D-01   7.0638D-11   6.6074D-11  2.009D-06   YES
+    9     122  4.20539D-01   3.4550D-13   3.2851D-13  1.359D-07   YES
+   10     135  4.20539D-01   3.1752D-14   1.6509D-15  9.915D-09   YES
+   11     154  4.20539D-01   2.4425D-15   1.7438D-20  3.264D-14    NO
+   12     168  4.20539D-01   4.8850D-15   1.5601D-20  3.101D-14    NO
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF ODR ***
+
+ --- STOPPING CONDITIONS:
+         INFO = 60000
+              = ABCDE, WHERE A NONZERO VALUE FOR A GIVEN DIGIT INDICATES AN
+                       ABNORMAL STOPPING CONDITION.
+                       A=6 ==> NUMERICAL INSTABILITIES HAVE BEEN DETECTED,
+                               POSSIBLY INDICATING A DISCONTINUITY IN THE
+                               DERIVATIVES OR A POOR POOR CHOICE OF PROBLEM
+                               SCALE OR WEIGHTS.
+        NITER =    13          (NUMBER OF ITERATIONS)
+         NFEV =   281          (NUMBER OF FUNCTION EVALUATIONS)
+        IRANK =     0          (RANK DEFICIENCY)
+        RCOND =     8.15D-03   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     1.93451345D+03
+         SUM OF SQUARED WEIGHTED DELTAS   =    5.54021829D-04
+         SUM OF SQUARED WEIGHTED EPSILONS =    1.93451290D+03
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+           INDEX           VALUE -------------->
+
+       1 TO    4  4.37998803D+00  2.43330577D+00  8.00288461D+00  5.10114718D-01
+               5  5.17390239D-01
+
+     N.B. NO PARAMETERS WERE FIXED BY THE USER OR DROPPED AT THE LAST
+          ITERATION BECAUSE THEY CAUSED THE MODEL TO BE RANK DEFICIENT.
+
+ --- ESTIMATED EPSILON(I) AND DELTA(I,*), I = 1, ..., N:
+
+         I    EPSILON(I,1)    EPSILON(I,2)      DELTA(I,1)
+
+         1 -2.61703444D-01  7.58339134D-02  0.00000000D+00
+         2  5.98704776D-02 -7.39715796D-02  0.00000000D+00
+         3  8.39825684D-02 -1.29068674D-01  0.00000000D+00
+         4  0.00000000D+00  0.00000000D+00  0.00000000D+00
+         5  0.00000000D+00  0.00000000D+00  0.00000000D+00
+         6  9.78855075D-03  2.32003514D-02  3.03694384D+01
+         7  2.66637943D-02  7.17271203D-02  3.78986717D+01
+         8  2.13106857D-02  7.44078895D-02  6.22630409D+01
+         9 -3.64275615D-03 -1.75745489D-02  1.11186967D+02
+        10  2.42370875D-02  1.97073319D-01  1.15709852D+02
+        11 -4.09980533D-03  1.46612137D-01  2.41436545D+02
+        12 -2.78694325D-04  1.05926936D-03  9.61344458D+02
+        13  7.84568140D-02 -1.46266214D-01  1.33029834D+03
+        14  1.04340845D-01 -1.02439511D-01  2.07511547D+03
+        15  2.03800686D-01 -1.34714251D-01  2.90289493D+03
+        16 -3.27101468D-01  1.30342200D-01  5.21816007D+03
+        17 -5.11236260D-02  1.22456824D-02  7.54564611D+03
+        18 -1.59124855D-02  1.63825249D-03  1.74201013D+04
+        19  2.74332506D-03 -1.45796132D-05  2.42745457D+04
+        20  5.87854520D-03  3.12222481D-04  3.78492022D+04
+        21 -8.29497866D-03 -6.26012700D-04  5.53493231D+04
+        22 -7.09645873D-03 -7.59550585D-04  8.75791345D+04
+        23  5.81803382D-02  8.50233054D-03  1.29496284D+05
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 9.469917836739933036938055010978D+00 4.205389215588104523391166367219D-01     1
+
+  NEW TEST RESULT      = 
+ 9.469917836836689417623347253539D+00 1.934513451914581537494086660445D+03 60000
+
+  DIFFERENCE           =  9.67564D-11                          1.93409D+03
+
+  RELATIVE ERROR       =  1.02172D-11                          4.59908D+03
+
+
+ *** WARNING *** STOPPING CONDITIONS DO NOT AGREE. ***
+
+
+1
+ EXAMPLE 11
+
+ TEST DETECTION OF QUESTIONABLE ANALYTIC DERIVATIVES FOR OLS PROBLEM
+ USING DODRC.
+ DATA SET REFERENCE:  POWELL AND MACDONALD, 1972, TABLES 7 AND 8, PAGES 153-154                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+
+ *** DERIVATIVE CHECKING REPORT FOR FIT BY METHOD OF OLS ***
+
+
+     FOR RESPONSE  1 OF OBSERVATION     1
+
+                               USER                               
+                           SUPPLIED     RELATIVE    DERIVATIVE 
+        DERIVATIVE WRT        VALUE   DIFFERENCE    ASSESSMENT 
+
+             BETA(  1)     0.00D+00     9.70D-01    QUESTIONABLE (SEE NOTE 3)
+             BETA(  2)     0.00D+00     2.25D-02    QUESTIONABLE (SEE NOTE 3)
+             BETA(  3)     0.00D+00     1.05D-02    QUESTIONABLE (SEE NOTE 3)
+
+     NOTES:
+
+      (3) USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVES DISAGREE, BUT
+          RESULTS ARE QUESTIONABLE BECAUSE ONE IS IDENTICALLY ZERO
+          AND THE OTHER IS NOT.
+
+     NUMBER OF RELIABLE DIGITS IN FUNCTION RESULTS          16
+        (ESTIMATED BY ODRPACK)
+
+     NUMBER OF DIGITS OF AGREEMENT REQUIRED BETWEEN      
+     USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVE FOR  
+     USER SUPPLIED DERIVATIVE TO BE CONSIDERED VERIFIED      4
+
+     ROW NUMBER AT WHICH DERIVATIVES WERE CHECKED            1
+
+       -VALUES OF THE EXPLANATORY VARIABLES AT THIS ROW
+
+          X( 1, 1)   1.00000000D+00
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+ *** INITIAL SUMMARY FOR FIT BY METHOD OF OLS ***
+
+ --- PROBLEM SIZE:
+            N =    14          (NUMBER WITH NONZERO WEIGHT =    14)
+           NQ =     1
+            M =     1
+           NP =     3          (NUMBER UNFIXED =     3)
+
+ --- CONTROL VALUES:
+          JOB = 00022
+              = ABCDE, WHERE
+                       A=0 ==> FIT IS NOT A RESTART.
+                       B=0 ==> DELTAS ARE FIXED AT ZERO SINCE E=2.
+                       C=0 ==> COVARIANCE MATRIX WILL BE COMPUTED USING
+                               DERIVATIVES RE-EVALUATED AT THE SOLUTION.
+                       D=2 ==> DERIVATIVES ARE SUPPLIED BY USER.
+                               DERIVATIVES WERE CHECKED.
+                               RESULTS APPEAR QUESTIONABLE.
+                       E=2 ==> METHOD IS EXPLICIT OLS.
+       NDIGIT =    16          (ESTIMATED BY ODRPACK)
+       TAUFAC =     1.00D+00
+
+ --- STOPPING CRITERIA:
+        SSTOL =     0.00D+00   (SUM OF SQUARES STOPPING TOLERANCE)
+       PARTOL =     0.00D+00   (PARAMETER STOPPING TOLERANCE)
+        MAXIT =    50          (MAXIMUM NUMBER OF ITERATIONS)
+
+ --- INITIAL WEIGHTED SUM OF SQUARES        =                    6.65183875D+01
+
+ --- FUNCTION PARAMETER SUMMARY:
+
+       INDEX         BETA(K)    FIXED           SCALE    DERIVATIVE
+                                                         ASSESSMENT
+         (K)                  (IFIXB)          (SCLB)              
+
+           1  2.50000000D+01       NO  3.33333333D-02  QUESTIONABLE
+           2  3.00000000D+01       NO  3.33333333D-02  QUESTIONABLE
+           3  6.00000000D+00       NO  3.33333333D-02  QUESTIONABLE
+
+ --- EXPLANATORY VARIABLE SUMMARY:
+
+       INDEX      X(I,J)
+       (I,J)            
+
+         1,1   1.000D+00
+         N,1   1.400D+01
+
+ --- RESPONSE VARIABLE AND EPSILON ERROR WEIGHT SUMMARY:
+
+       INDEX      Y(I,L)      WEIGHT
+       (I,L)                    (WE)
+
+         1,1   2.638D+01   1.000D+00
+         N,1   2.222D+01   1.000D+00
+
+ *** ITERATION REPORTS FOR FIT BY METHOD OF OLS ***
+
+
+         CUM.                 ACT. REL.   PRED. REL.
+  IT.  NO. FN     WEIGHTED   SUM-OF-SQS   SUM-OF-SQS              G-N
+ NUM.   EVALS   SUM-OF-SQS    REDUCTION    REDUCTION  TAU/PNORM  STEP
+ ----  ------  -----------  -----------  -----------  ---------  ----
+
+    1      24  6.65184D+01   0.0000D+00   0.0000D+00  0.000D+00   YES
+
+ *** FINAL SUMMARY FOR FIT BY METHOD OF OLS ***
+
+ --- STOPPING CONDITIONS:
+         INFO =  1023
+              =  ABCD, WHERE A NONZERO VALUE FOR DIGIT A, B, OR C INDICATES WHY
+                       THE RESULTS MIGHT BE QUESTIONABLE, AND DIGIT D INDICATES
+                       THE ACTUAL STOPPING CONDITION.
+                       A=1 ==> DERIVATIVES ARE QUESTIONABLE.
+                       C=2 ==> DERIVATIVES ARE ZERO RANK AT THE SOLUTION.
+                       D=3 ==> SUM OF SQUARES CONVERGENCE AND PARAMETER CONVERGENCE.
+        NITER =     1          (NUMBER OF ITERATIONS)
+         NFEV =    24          (NUMBER OF FUNCTION EVALUATIONS)
+         NJEV =     2          (NUMBER OF JACOBIAN EVALUATIONS)
+        IRANK =     3          (RANK DEFICIENCY)
+        RCOND =     0.00D+00   (INVERSE CONDITION NUMBER)
+        ISTOP =     0          (RETURNED BY USER FROM SUBROUTINE FCN)
+
+ --- FINAL WEIGHTED SUMS OF SQUARES       =                     6.65183875D+01
+
+ --- RESIDUAL STANDARD DEVIATION          =                     8.15588055D+00
+         DEGREES OF FREEDOM               =    0
+
+ --- ESTIMATED BETA(J), J = 1, ..., NP:
+
+                     BETA      S.D. BETA    ---- 95%  CONFIDENCE INTERVAL ----
+
+       1   2.50000000D+01        DROPPED
+       2   3.00000000D+01        DROPPED
+       3   6.00000000D+00        DROPPED
+
+ --- ESTIMATED EPSILON(I,  1), I = 1, ..., N:
+
+           INDEX           VALUE -------------->
+
+       1 TO    4 -2.12824711D+00 -2.15338202D+00 -2.17361007D+00 -2.19297148D+00
+       5 TO    8 -2.18753205D+00 -2.17853564D+00 -2.17414444D+00 -2.18046225D+00
+       9 TO   12 -2.18216734D+00 -2.18292056D+00 -2.18563784D+00 -2.19267768D+00
+      13 TO   14 -2.19597334D+00 -2.20712839D+00
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 3.950949253027682317451763083227D+01 6.651838750834910740650229854509D+01  1023
+
+  NEW TEST RESULT      = 
+ 3.950949253027682317451763083227D+01 6.651838750834905056308343773708D+01  1023
+
+  DIFFERENCE           =  0.00000D+00                          5.68434D-14
+
+  RELATIVE ERROR       =  0.00000D+00                          8.54552D-16
+
+
+ *** RESULTS AGREE TO WITHIN STOPPING TOLERANCE. ***
+
+
+1
+ EXAMPLE 12
+
+ TEST DETECTION OF INCORRECT ANALYTIC DERIVATIVES FOR ODR PROBLEM
+ WITH ANALYTIC DERIVATIVES USING DODRC.
+ DATA SET REFERENCE:  POWELL AND MACDONALD, 1972, TABLES 7 AND 8, PAGES 153-154                      
+ ******************************************************* 
+ * ODRPACK VERSION 2.01 OF 06-19-92 (DOUBLE PRECISION) * 
+ ******************************************************* 
+
+
+
+ *** DERIVATIVE CHECKING REPORT FOR FIT BY METHOD OF ODR ***
+
+
+     FOR RESPONSE  1 OF OBSERVATION     1
+
+                               USER                               
+                           SUPPLIED     RELATIVE    DERIVATIVE 
+        DERIVATIVE WRT        VALUE   DIFFERENCE    ASSESSMENT 
+
+             BETA(  1)     0.00D+00     9.70D-01    QUESTIONABLE (SEE NOTE 3)
+             BETA(  2)     0.00D+00     2.25D-02    QUESTIONABLE (SEE NOTE 3)
+             BETA(  3)     0.00D+00     1.05D-02    QUESTIONABLE (SEE NOTE 3)
+          DELTA( 1, 1)     1.00D+00     1.67D+00   *QUESTIONABLE (SEE NOTE 7)
+
+     NOTES:
+
+      (3) USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVES DISAGREE, BUT
+          RESULTS ARE QUESTIONABLE BECAUSE ONE IS IDENTICALLY ZERO
+          AND THE OTHER IS NOT.
+
+      (7) USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVES DISAGREE, AND
+          HAVE FEWER THAN 2 DIGITS IN COMMON.  DERIVATIVE CHECKING MUST
+          BE TURNED OFF IN ORDER TO PROCEED.
+
+     NUMBER OF RELIABLE DIGITS IN FUNCTION RESULTS          16
+        (ESTIMATED BY ODRPACK)
+
+     NUMBER OF DIGITS OF AGREEMENT REQUIRED BETWEEN      
+     USER SUPPLIED AND FINITE DIFFERENCE DERIVATIVE FOR  
+     USER SUPPLIED DERIVATIVE TO BE CONSIDERED VERIFIED      4
+
+     ROW NUMBER AT WHICH DERIVATIVES WERE CHECKED            1
+
+       -VALUES OF THE EXPLANATORY VARIABLES AT THIS ROW
+
+          X( 1, 1)   1.00000000D+00
+
+ COMPARISON OF NEW RESULTS WITH DOUBLE PRECISION CRAY YMP RESULT:
+
+                         NORM OF BETA        SUM OF SQUARED WTD OBS ERRORS  INFO
+
+       CRAY YMP RESULT = 
+ 3.950949253027682317451763083227D+01 6.651838750834910740650229854509D+01 40100
+
+  NEW TEST RESULT      = 
+ 3.950949253027682317451763083227D+01 6.651838750834905056308343773708D+01 40100
+
+  DIFFERENCE           =  0.00000D+00                          5.68434D-14
+
+  RELATIVE ERROR       =  0.00000D+00                          8.54552D-16
+
+ *** STOPPING CONDITIONS SHOW CONVERGENCE NOT ATTAINED. ***
+        NO FURTHER COMPARISONS MADE BETWEEN RESULTS.
+
+
+1
+
+
+
+ *** SUMMARY: ONE OR MORE TESTS DO NOT AGREE WITH EXPECTED RESULTS. ***

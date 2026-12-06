@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-251 papers attempted.
+252 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 51 |
+| A | authors' code, run clean | 52 |
 | B | authors' code with build fixes | 109 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 14 |
 | X | not reproduced, cause diagnosed | 9 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 166, other 5, physics 28, statistics 45
-By stack: C/C++ 32, Fortran 150, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 22, 1980 21, 1990 61, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 167, other 5, physics 28, statistics 45
+By stack: C/C++ 32, Fortran 151, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 22, 1980 22, 1990 61, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-06T00:33:19Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-06T00:33:19Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-251 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+252 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1349 candidates considered from 4 of 4 frames: 249 attempted (18%), 211 unreachable, 889 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 143 (did not run), not-possible 32 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 57 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 143 (did not run), not-possible 32 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 58 (ran as documented).
 
 ## Results
 
@@ -358,6 +358,7 @@ Authors' original artifact, among all attempted papers: failed 143 (did not run)
 | [berry1999-modified-shepard-798](reports/berry1999-modified-shepard-798/result.md) | numerics · 1999 · C/C++ | var1 at zero-based linear index 421 (1-based grid point 2,2,2) of the shipped C++/Test12.nc.uu, decoded from the 798.gz shar: float32 -0.000600692699663341. It is the interpolated value produced by QSHEPM/QSMVAL from the 4000 shipped nodes for test function 1; the closed-form true value at the same point is +1.0596e-5, so a constant or the input value cannot satisfy the claim. Registered tolerance 2e-6 absolute. Shipped reference output, not a number printed in the paper. (modified_shepard_var1_2_2_2) [shipped reference output] | -0.000600693 ± 2e-06 | -0.000600693 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [beu1983-prswfn-acey](reports/beu1983-prswfn-acey/result.md) | physics · 1983 · Fortran | Appendix test-run output row M=0, L=0, C=1; R1(1.005), the first-kind prolate radial spheroidal function at xi=1.005. (R1(m=0,l=0,c=1,xi=1.005)) | 0.94675 ± 5e-06 | 0.94675 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [blom1996-vlugr3-759](reports/blom1996-vlugr3-759/result.md) | numerics · 1996 · Fortran | The shipped EXMPL_28 final-time maximum solution error at T=1.0 on level 4. (max error at T=1 level 4) [shipped reference output] | 0.047 ± 5e-05 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
+| [ODRPACK](reports/boggs1989-odrpack-example1-wss/result.md) | numerics · 1989 · Fortran | Netlib ODRPACK 2.01 test driver, Example 1, final weighted sum of squares (Example 1 final weighted sum of squares) [shipped reference output] | 0.000753264 ± 5e-13 | 0.000753264 | 0 | 0% | original | ✓ ✓ ✓ · | A | reproduced | never clean |
 | [boland1972-gauss-simpson-439](reports/boland1972-gauss-simpson-439/result.md) | numerics · 1972 · Fortran | TEST01 (integral of F(X)*G(X) from -1 to 1, F=1, G=1/(1+x**2)), table row N = 10, VINT = 2.65082, as printed by the shipped reference output Fortran/Dp/Drivers/res. Registered by scout from the artifact's own output. Tolerance 1e-5 absolute, fixed before any run. (TEST01_VINT_N10) [shipped reference output] | 2.65082 ± 1e-05 | 2.65082 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [boland1972-product-trapezoidal-436](reports/boland1972-product-trapezoidal-436/result.md) | numerics · 1972 · Fortran | TEST01 N=10 VINT printed as 2.65114 in the authors' shipped res member of Netlib 436.gz by their driver.f calling PTRAP(-4, 4, 10, fn00=1, gn00=1/(1+x*x)) with the fixed weight matrix AM(1,1)=AM(2,2)=2, AM(1,2)=AM(2,1)=1; absolute tolerance 5e-6 (TEST01 N=10 VINT (shipped res)) [shipped reference output] | 2.65114 ± 5e-06 | 2.65114 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [boland1972-simpson-437](reports/boland1972-simpson-437/result.md) | numerics · 1972 · Fortran | VINT for TEST02 at N = 10 printed by Fortran/Dp/Drivers/driver.f (product Simpson, integral of exp(-x)*cos(x) from 0 to pi), against the shipped reference output Drivers/res (0.521610), tolerance abs 1e-6 (TEST02 product Simpson, N=10) [shipped reference output] | 0.52161 ± 1e-06 | 0.52161 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |

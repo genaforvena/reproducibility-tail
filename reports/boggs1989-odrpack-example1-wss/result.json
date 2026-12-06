@@ -1,0 +1,74 @@
+{
+  "paper": {
+    "short": "ODRPACK",
+    "title": "ODRPACK: Software for Weighted Orthogonal Distance Regression",
+    "year": 1989,
+    "doi": null
+  },
+  "field": "numerics (orthogonal distance regression)",
+  "field_class": "numerics",
+  "stack": "Fortran 77",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Netlib ODRPACK 2.01 test driver, Example 1, final weighted sum of squares",
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "values": [
+      {
+        "name": "Example 1 final weighted sum of squares",
+        "paper": 0.000753263957,
+        "tol_abs": 5e-13,
+        "ours": 0.000753263957
+      }
+    ],
+    "reference": {
+      "file": "reports/boggs1989-odrpack-example1-wss/evidence/test.txt",
+      "sha256": "28daba09b698293e3cff2cbf82f7286acd183696cc6dffcf203335761115a5e3",
+      "archive": "https://netlib.org/odrpack/test.txt; fetched 2026-12-06"
+    }
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The authors\u2019 unmodified ODRPACK 2.01 TEST driver compiled with GNU Fortran 16.2.0 and produced the registered Example 1 final weighted sum of squares. Two clean runs produced 7.53263957E-04.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The first sandbox compile could not start because gfortran was absent (exit 127). After installing gfortran 16.2.0 inside the sandbox, the authors\u2019 sources compiled and the unmodified TEST driver completed; no source workaround was needed.",
+    "log": "reports/boggs1989-odrpack-example1-wss/evidence/original-attempt.log"
+  },
+  "queue_commit": "5247111ba4fc83ccdd9dbc9301a7e2a09ae4744c",
+  "recipe": "reports/boggs1989-odrpack-example1-wss/recipe.sh",
+  "environment": {
+    "micromamba": "2.10.0",
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "compiler_package": "gfortran_linux-64 16.2.0",
+    "flags": "-ffixed-line-length-none -std=legacy -O2",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Two clean recipe passes produced the registered weighted sum 7.53263957E-04."
+  },
+  "evidence": [
+    "reports/boggs1989-odrpack-example1-wss/evidence/test.txt",
+    "reports/boggs1989-odrpack-example1-wss/evidence/sources.sha256",
+    "reports/boggs1989-odrpack-example1-wss/evidence/d_test.f",
+    "reports/boggs1989-odrpack-example1-wss/evidence/d_odr.f",
+    "reports/boggs1989-odrpack-example1-wss/evidence/d_lpkbls.f",
+    "reports/boggs1989-odrpack-example1-wss/evidence/d_mprec0.f",
+    "reports/boggs1989-odrpack-example1-wss/evidence/environment.txt",
+    "reports/boggs1989-odrpack-example1-wss/evidence/compiler.txt",
+    "reports/boggs1989-odrpack-example1-wss/evidence/original-attempt.log",
+    "reports/boggs1989-odrpack-example1-wss/evidence/original-attempt.exit",
+    "reports/boggs1989-odrpack-example1-wss/evidence/report-pass1.txt",
+    "reports/boggs1989-odrpack-example1-wss/evidence/report-pass2.txt",
+    "reports/boggs1989-odrpack-example1-wss/evidence/pass1.log",
+    "reports/boggs1989-odrpack-example1-wss/evidence/pass2.log"
+  ],
+  "replayed": []
+}

@@ -1,0 +1,23 @@
+/work/env/bin/x86_64-conda-linux-gnu-ld:/work/raw/712: file format not recognized; treating as linker script
+/work/env/bin/x86_64-conda-linux-gnu-ld:/work/raw/712:1: syntax error
+collect2: error: ld returned 1 exit status
+build_exit=1
+/work/raw/712:28:72:
+
+   28 |  20     R(I) = RANDN()
+      |                                                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+/work/raw/712:32:72:
+
+   32 |  40     R0(I) = RANDN0()
+      |                                                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+/work/raw/712:210:6:
+
+   60 |         FUNCTION RANDN()
+      |             2
+......
+  210 |         FUNCTION RANDN()
+      |             1
+Error: Global name 'randn' at (1) is already being used as a FUNCTION at (2)
+build_exit=1

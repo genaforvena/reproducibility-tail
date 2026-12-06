@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-267 papers attempted.
+268 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 55 |
-| B | authors' code with build fixes | 115 |
+| B | authors' code with build fixes | 116 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 14 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 180, other 5, physics 28, statistics 47
-By stack: C/C++ 34, Fortran 161, Java 2, MATLAB/Octave 22, Python 2, R 29, not-stated 13, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 84, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 181, other 5, physics 28, statistics 47
+By stack: C/C++ 34, Fortran 162, Java 2, MATLAB/Octave 22, Python 2, R 29, not-stated 13, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 84, 2020 1, unclassified 2
 
-Data as of 2026-12-06T16:24:39Z (the newest replay or funnel entry).
+Data as of 2026-12-06T16:42:07Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-267 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+268 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1437 candidates considered from 4 of 4 frames: 265 attempted (18%), 211 unreachable, 961 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 151 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 63 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 152 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 63 (ran as documented).
 
 ## Results
 
@@ -564,6 +564,7 @@ Authors' original artifact, among all attempted papers: failed 151 (did not run)
 | [lawrence2012-wrightomega-917](reports/lawrence2012-wrightomega-917/result.md) | numerics · 2012 · C/C++ | The first row of the authors' shipped C/Drivers/results.dat in Netlib 917.zip is '-2.000000 6.283185 -3.689001 3.962752' (columns: Re z, Im z, Re omega(z), Im omega(z)). test_boundary.c generates that row at z = nextafter(-2.0,1.0) + i*nextafter(2*pi,-1.0), region 1 boundary, i=0, by calling wrightomega_ext; the claimed values are the computed Re and Im columns, compared componentwise with an absolute tolerance of 1e-5 fixed by the scout at 2026-11-27T19:05:12Z. Deterministic: no random numbers and the inputs are hard-coded. The ACM article was not fetched; this is a shipped-reference (artifact match) claim. (Im omega(z) first boundary row (shipped C/Drivers/results.dat)) [shipped reference output] | 3.96275 ± 1e-05 | 3.96275 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [le-hastie2014-sqda-usps-test-error](reports/le-hastie2014-sqda-usps-test-error/result.md) | statistics · 2014 · R | Section 2, Table 1, row Test error, column SQDA; USPS handwritten 3-versus-8 classification after 2x2 pixel averaging, with tuning selected by five-fold training cross-validation. (SQDA USPS test error) | 0.042 ± 0.0005 | – | – | – | reimplemented | ✓ ✓ · · | - | blocked | never clean |
 | [leis1988-odessa-658](reports/leis1988-odessa-658/result.md) | numerics · 1988 · Fortran | Y(1) at T = 4.0 of the demo's first output block (METH 1, MITER 0) is 0.905516, as printed in the source comments. Absolute tolerance 1e-5. (chemical kinetics demo, Y(1) at T=4.0, METH 1 MITER 0) [shipped reference output] | 0.905516 ± 1e-05 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
+| [leva1992-randn-identical-712](reports/leva1992-randn-identical-712/result.md) | numerics · 1992 · Fortran | Archive source 712.gz, program RTEST: number of unequal pairs among 100 normal deviates produced by RANDN and RANDN0 from the same fixed RANDU table; RTEST expects zero. (unequal output pairs) [shipped reference output] | 0 ± 0 | 0 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [levine1969-student-t-344](reports/levine1969-student-t-344/result.md) | statistics · 1969 · Fortran | The computed CDF printed by TOMS344_PRB for DF=1, X=0.3250 (row 1, computed column) is 0.7999537587165833, as in the shipped reference output res. Absolute tolerance 1e-6. (TTEST, DF=1, X=0.3250, two-tailed CDF transform (computed column)) [shipped reference output] | 0.799954 ± 1e-06 | 0.799954 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [lewis1982-gps-582](reports/lewis1982-gps-582/result.md) | numerics · 1982 · Fortran | GPSKCA on the BCSPWR01 power-network matrix (order 39): BANDWIDTH 6, PROFILE 100, GPSKCA ERROR CODE 0, from the shipped sample output (artifact-reference). Integers, exact tolerance. (BANDWIDTH) [shipped reference output] | 6 ± 0 | 6 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [lewis1982-gps-582](reports/lewis1982-gps-582/result.md) | numerics · 1982 · Fortran | GPSKCA on the BCSPWR01 power-network matrix (order 39): BANDWIDTH 6, PROFILE 100, GPSKCA ERROR CODE 0, from the shipped sample output (artifact-reference). Integers, exact tolerance. (PROFILE) [shipped reference output] | 100 ± 0 | 100 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |

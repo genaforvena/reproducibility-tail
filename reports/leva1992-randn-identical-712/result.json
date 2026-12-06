@@ -1,0 +1,180 @@
+{
+  "paper": {
+    "short": "leva1992-randn-identical-712",
+    "title": "Algorithm 712: A Normal Random Number Generator",
+    "year": 1992,
+    "doi": "10.1145/138351.138367"
+  },
+  "field": "numerics (normal random number generation)",
+  "stack": "Fortran (ACM TOMS Algorithm 712 RTEST)",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "text": "Archive source 712.gz, program RTEST: number of unequal pairs among 100 normal deviates produced by RANDN and RANDN0 from the same fixed RANDU table; RTEST expects zero.",
+    "reference": {
+      "file": "reports/leva1992-randn-identical-712/evidence/source-range.f",
+      "sha256": "811d84141c35280bd5f4eb47307f39a2d01ec475d75c745f2608583aa6c12d51",
+      "archive": "https://www.netlib.org/toms/712.gz; archive sha256 fd8c8d1ddd497330ac1729a438f2f6aa04a85eec49a64b1349a23d4e2f2a4f3c"
+    },
+    "values": [
+      {
+        "name": "unequal output pairs",
+        "paper": 0,
+        "tol_abs": 0,
+        "ours": 0
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The Netlib archive contains the complete RTEST driver and RANDN, RANDN0, and RANDU routines, followed by a duplicate RANDN definition. The source as shipped does not compile because the duplicate global function name is rejected by gfortran. After preserving that failed original attempt, I extracted the contiguous first 197 lines, which contain the complete driver and all three routines, byte-for-byte from the archive. RTEST compared the 100 values and printed its expected identical-results branch; the parsed unequal-pair count is 0.",
+  "queue_commit": "6ce1c3478e62220072de752e6d1bcef39268df33",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The unchanged archive source contains a duplicate FUNCTION RANDN at lines 60 and 210. gfortran -x f77 rejects the duplicate global definition; the failure is preserved in the original-attempt log.",
+    "log": "reports/leva1992-randn-identical-712/evidence/original-attempt.log"
+  },
+  "patch": {
+    "kind": "extraction",
+    "archive_sha256": "fd8c8d1ddd497330ac1729a438f2f6aa04a85eec49a64b1349a23d4e2f2a4f3c",
+    "compared": 0,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": [
+        "712.f"
+      ]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "gfortran -o rtest 712.f"
+    ],
+    "manifests": {
+      "pre": "reports/leva1992-randn-identical-712/evidence/manifest.pre",
+      "mid": "reports/leva1992-randn-identical-712/evidence/manifest.mid",
+      "post": "reports/leva1992-randn-identical-712/evidence/manifest.post"
+    },
+    "extraction": {
+      "file_sha256": "5ff87cef6cbe917826843ee0f2bbbc9462d99a36fea15b9c2da2b599ee477857",
+      "file": "712",
+      "start": 1,
+      "end": 197,
+      "extracted": "712.f",
+      "range_sha256": "811d84141c35280bd5f4eb47307f39a2d01ec475d75c745f2608583aa6c12d51"
+    }
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/leva1992-randn-identical-712/recipe.sh",
+  "evidence": [
+    "reports/leva1992-randn-identical-712/evidence/fetch.log",
+    "reports/leva1992-randn-identical-712/evidence/original-attempt.log",
+    "reports/leva1992-randn-identical-712/evidence/run.log",
+    "reports/leva1992-randn-identical-712/evidence/record.log",
+    "reports/leva1992-randn-identical-712/evidence/manifest.pre",
+    "reports/leva1992-randn-identical-712/evidence/manifest.mid",
+    "reports/leva1992-randn-identical-712/evidence/manifest.post",
+    "reports/leva1992-randn-identical-712/evidence/source-range.f",
+    "reports/leva1992-randn-identical-712/evidence/replay-2026-12-06T164051Z.log",
+    "reports/leva1992-randn-identical-712/evidence/replay-2026-12-06T164207Z.log",
+    "reports/leva1992-randn-identical-712/evidence/replay-not-run-2026-12-06T163827Z.log",
+    "reports/leva1992-randn-identical-712/evidence/replay-not-run-2026-12-06T163952Z.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-06T16:32:14Z",
+      "kind": "clean",
+      "values": {
+        "unequal output pairs": 0.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/leva1992-randn-identical-712/evidence/replay-2026-12-06T163214Z.log",
+      "seconds": 62
+    },
+    {
+      "utc": "2026-12-06T16:33:22Z",
+      "kind": "clean",
+      "values": {
+        "unequal output pairs": 0.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/leva1992-randn-identical-712/evidence/replay-2026-12-06T163322Z.log",
+      "seconds": 68
+    },
+    {
+      "utc": "2026-12-06T16:35:43Z",
+      "kind": "clean",
+      "values": {
+        "unequal output pairs": 0.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/leva1992-randn-identical-712/evidence/replay-2026-12-06T163543Z.log",
+      "seconds": 64
+    },
+    {
+      "utc": "2026-12-06T16:36:52Z",
+      "kind": "clean",
+      "values": {
+        "unequal output pairs": 0.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/leva1992-randn-identical-712/evidence/replay-2026-12-06T163652Z.log",
+      "seconds": 63
+    },
+    {
+      "utc": "2026-12-06T16:38:27Z",
+      "kind": "not-run",
+      "exit": 2,
+      "log": "reports/leva1992-randn-identical-712/evidence/replay-not-run-2026-12-06T163827Z.log",
+      "why": "recipe exited 2 before printing any value",
+      "seconds": 5
+    },
+    {
+      "utc": "2026-12-06T16:39:52Z",
+      "kind": "not-run",
+      "exit": 2,
+      "log": "reports/leva1992-randn-identical-712/evidence/replay-not-run-2026-12-06T163952Z.log",
+      "why": "recipe exited 2 before printing any value",
+      "seconds": 0
+    },
+    {
+      "utc": "2026-12-06T16:40:51Z",
+      "kind": "clean",
+      "values": {
+        "unequal output pairs": 0.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/leva1992-randn-identical-712/evidence/replay-2026-12-06T164051Z.log",
+      "seconds": 63
+    },
+    {
+      "utc": "2026-12-06T16:42:07Z",
+      "kind": "clean",
+      "values": {
+        "unequal output pairs": 0.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/leva1992-randn-identical-712/evidence/replay-2026-12-06T164207Z.log",
+      "seconds": 61
+    }
+  ]
+}

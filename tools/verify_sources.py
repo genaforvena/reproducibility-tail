@@ -157,7 +157,11 @@ def archive_sha(queue_entry: dict, file_name: str | None = None) -> str:
                 return m.group(1).lower() if m else ""
     m = re.search(r"sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", archive, re.IGNORECASE)
     if not m:
-        m = re.search(r"\.(?:gz|zip)\b[^;]*?sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", str(code.get("commit", "")), re.IGNORECASE)
+        commit = str(code.get("commit", ""))
+        if re.search(r"\.(?:tgz|tar\.gz|gz|zip)(?:$|[?#])", str(code.get("url", "")), re.IGNORECASE):
+            m = re.search(r"sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", commit, re.IGNORECASE)
+        if not m:
+            m = re.search(r"\.(?:gz|zip)\b[^;]*?sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", commit, re.IGNORECASE)
     if not m:
         # an explicit registered field, as scout writes it for entries whose archive text says "sha256 of NAME: HASH"
         m = re.fullmatch(r"([0-9a-f]{64})", str(code.get("archive_sha256", "")))

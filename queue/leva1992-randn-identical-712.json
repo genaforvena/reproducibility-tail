@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "Algorithm 712: A Normal Random Number Generator",
+    "authors": ["Joseph L. Leva"],
+    "year": 1992,
+    "venue": "ACM Transactions on Mathematical Software, 18(4), December 1992, pp. 454-455",
+    "doi": "10.1145/138351.138367",
+    "url": "https://doi.org/10.1145/138351.138367"
+  },
+  "code": {
+    "url": "https://www.netlib.org/toms/712.gz",
+    "commit": "Netlib CALGO 712.gz fetched 2026-12-06; sha256 fd8c8d1ddd497330ac1729a438f2f6aa04a85eec49a64b1349a23d4e2f2a4f3c",
+    "archive": "Single gzipped Fortran source containing RTEST, RANDN, RANDN0, and table-backed RANDU. The driver resets INDX before each algorithm and the DATA U table fixes the input sequence."
+  },
+  "field": "numerics (normal random number generation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Archive source 712.gz, program RTEST. It resets the shared uniform table index and compares 100 outputs from RANDN and RANDN0; the reference behavior is the zero-difference branch, which prints ‘As expected, the routines generated identical results.’",
+    "reference": {
+      "file": "Netlib TOMS 712.gz, decompressed Fortran source member 712 (RTEST and its fixed RANDU data table)",
+      "sha256": "archive sha256 fd8c8d1ddd497330ac1729a438f2f6aa04a85eec49a64b1349a23d4e2f2a4f3c",
+      "archive": "https://www.netlib.org/toms/712.gz; sha256 fd8c8d1ddd497330ac1729a438f2f6aa04a85eec49a64b1349a23d4e2f2a4f3c"
+    },
+    "metric": "Number of unequal pairs among 100 normal deviates produced by RANDN and RANDN0 from the same fixed RANDU table; the archived driver computes ICOUNT and expects zero.",
+    "paper_value": "Artifact reference encoded by RTEST: ICOUNT=0; the driver prints that the routines generated identical results.",
+    "values": [
+      {
+        "name": "unequal output pairs",
+        "paper": 0,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0,
+      "basis": "Fixed before any run. The metric is an integer mismatch count, and the archived test expects exact equality for this fixed input table, so only an exact zero is a pass."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute; 100 variates from two short routines.",
+    "data_size": "Small; the fixed uniform table is embedded in the archive.",
+    "data_licence": "No licence statement located in the Netlib archive."
+  },
+  "why": "The public Fortran archive supplies a fixed uniform input table and a deterministic driver that compares two implementations over 100 computed normal deviates, with an explicit zero-mismatch expected outcome.",
+  "registered": "2026-12-06T06:58:44Z"
+}

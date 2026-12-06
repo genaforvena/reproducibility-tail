@@ -1,0 +1,57 @@
++ curl -fsSL https://netlib.org/fishpack/pois3d.f -o pois3d.f
++ sha256sum pois3d.f pimach.f
+0f0c5673d4b3078952e640fdf6c05f2fb88c963a484c823d8487268a46ee3ee9  pois3d.f
+8e0ed67d0206a8490c06b2ee402c7f79a49028914fe2e45a7d588df51c2126ae  pimach.f
++ grep -in '^[ ]*call ' pois3d.f
++ tail -50
+313:      CALL POS3D1 (LP,L,MP,M,N,A,B,C,LDIMF,MDIMF,F,W,W(IWYRT),W(IWT),
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 tsthw3crt.f hw3crt.f pimach.f pois3d.f -o hw3crt-example
+tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+hw3crt.f:494:18:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                  1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+hw3crt.f:494:29:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                             1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+hw3crt.f:563:25:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:38:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:51:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:68:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+/work/env/bin/x86_64-conda-linux-gnu-ld: /tmp/cc14Hhl7.o: in function `pois3d_':
+pois3d.f:(.text+0x8f9): undefined reference to `pos3d1_'
+collect2: error: ld returned 1 exit status

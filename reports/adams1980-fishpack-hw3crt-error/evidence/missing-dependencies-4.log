@@ -1,0 +1,21 @@
++ F=/work/env/bin/x86_64-conda-linux-gnu-gfortran
++ for src in fftpack/rffti.f fftpack/radbg.f fftpack/sint.f
+++ basename fftpack/rffti
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/rffti.f -o rffti.o
++ for src in fftpack/rffti.f fftpack/radbg.f fftpack/sint.f
+++ basename fftpack/radbg
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radbg.f -o radbg.o
++ for src in fftpack/rffti.f fftpack/radbg.f fftpack/sint.f
+++ basename fftpack/sint
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/sint.f -o sint.o
++ /work/env/bin/x86_64-conda-linux-gnu-ar rcs libfishpack-all.a cfftb.o cfftf.o cfftf1.o cffti.o cffti1.o cosqb.o cosqb1.o cosqf.o cosqf1.o cosqi.o cost.o costi.o ezfft1.o ezfftb.o ezfftf.o ezffti.o hw3crt.o passb.o passb2.o passb3.o passb4.o passb5.o passf.o passf2.o passf3.o passf4.o passf5.o pimach.o pois3d.o pos3d1.o radb2.o radb3.o radb4.o radb5.o radbg.o radf2.o radf3.o radf4.o radf5.o radfg.o rfftb.o rfftb1.o rfftf.o rfftf1.o rffti.o rffti1.o sinqb.o sinqf.o sinqi.o sint.o sinti.o trid.o tsthw3crt.o
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 tsthw3crt.f -L. -lfishpack-all -o hw3crt-example
+tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/env/bin/x86_64-conda-linux-gnu-ld: ./libfishpack-all.a(sint.o): in function `sint_':
+sint.f:(.text+0xac): undefined reference to `sint1_'
+collect2: error: ld returned 1 exit status
++ ./hw3crt-example
+bash: line 1: ./hw3crt-example: No such file or directory

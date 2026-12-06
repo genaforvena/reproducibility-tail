@@ -1,0 +1,7 @@
+Failed recipe fetch observation (first recipe attempt):
+
+Command: MAMBA_ROOT_PREFIX=/work/mamba ./bin/micromamba create -y -p /work/env -f /work/environment.explicit.txt
+Exit: 1
+Micromamba reported: error libmamba Could not solve for environment specs; the package "/work/env" =* * does not exist.
+
+Cause: environment.explicit.txt is a conda explicit export whose first line is an un-commented human-readable header, `List of packages in environment: "/work/env"`. Micromamba interpreted that header as a package spec. The recipe now writes a scratch-only explicit file with an @EXPLICIT header followed by the pinned package URLs. The original pin file is retained unchanged.

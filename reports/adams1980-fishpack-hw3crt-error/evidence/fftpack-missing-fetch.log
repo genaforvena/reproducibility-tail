@@ -1,0 +1,10 @@
++ for f in rffti radbg sint
++ curl -fsSL https://netlib.org/fftpack/rffti.f -o fftpack/rffti.f
++ for f in rffti radbg sint
++ curl -fsSL https://netlib.org/fftpack/radbg.f -o fftpack/radbg.f
++ for f in rffti radbg sint
++ curl -fsSL https://netlib.org/fftpack/sint.f -o fftpack/sint.f
++ sha256sum fftpack/rffti.f fftpack/radbg.f fftpack/sint.f
+a4e0e67e2e8c567cb7c140bcf59339034bd0bc8ec899d08f62fabae795f2acf6  fftpack/rffti.f
+1cb4097c35e38ec9596e62130426df1672ce4cbb20178afb6a80babb3672f5c7  fftpack/radbg.f
+4a46f81d9d0166581291826d2539c10417bb8a53d80d5625a842535278726149  fftpack/sint.f

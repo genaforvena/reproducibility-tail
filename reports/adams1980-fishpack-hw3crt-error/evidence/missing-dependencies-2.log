@@ -1,0 +1,129 @@
++ curl -fsSL https://netlib.org/fishpack/pos3d1.f -o pos3d1.f
++ sha256sum pos3d1.f
+bc8c4269e0f373ac56e91019e1fea368cc896876b8c45fb13aa1272ce44fdf3b  pos3d1.f
++ grep -in '^[ ]*call ' pos3d1.f
+39:      CALL RFFTI (LR,WX)
+70:      CALL RFFTI (MR,WY)
+158:            CALL TRID (NR,A,BB,C,T,D)
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 tsthw3crt.f hw3crt.f pimach.f pois3d.f pos3d1.f -o hw3crt-example
+tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+hw3crt.f:494:18:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                  1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+hw3crt.f:494:29:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                             1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+hw3crt.f:563:25:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:38:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:51:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:68:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+pos3d1.f:36:13:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+      |             1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+pos3d1.f:37:13:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+   37 |          XRT(I) = XRT(I-1)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+pos3d1.f:37:22:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+   37 |          XRT(I) = XRT(I-1)
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+pos3d1.f:67:13:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+      |             1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+pos3d1.f:68:13:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+   68 |          YRT(J) = YRT(J-1)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+pos3d1.f:68:22:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+   68 |          YRT(J) = YRT(J-1)
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+/work/env/bin/x86_64-conda-linux-gnu-ld: /tmp/ccnjEVfy.o: in function `pos3d1_':
+pos3d1.f:(.text+0x27f): undefined reference to `sinti_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x298): undefined reference to `costi_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x3a9): undefined reference to `rffti_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x3bf): undefined reference to `sinqi_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x3d4): undefined reference to `cosqi_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x59a): undefined reference to `sinti_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x5b6): undefined reference to `costi_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x6d0): undefined reference to `rffti_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x6e9): undefined reference to `sinqi_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x701): undefined reference to `cosqi_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x810): undefined reference to `rfftf_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x82c): undefined reference to `rfftb_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x849): undefined reference to `sint_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x875): undefined reference to `sinqf_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x88e): undefined reference to `sinqb_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x8a8): undefined reference to `cost_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x8d0): undefined reference to `cosqf_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x8e9): undefined reference to `cosqb_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xa6c): undefined reference to `rfftf_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xa8b): undefined reference to `rfftb_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xaab): undefined reference to `sint_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xada): undefined reference to `sinqf_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xaf6): undefined reference to `sinqb_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xb13): undefined reference to `cost_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xb3e): undefined reference to `cosqf_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xb5a): undefined reference to `cosqb_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xcfd): undefined reference to `trid_'
+collect2: error: ld returned 1 exit status

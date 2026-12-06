@@ -1,0 +1,1453 @@
++ F=/work/env/bin/x86_64-conda-linux-gnu-gfortran
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename hw3crt
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c hw3crt.f -o hw3crt.o
+hw3crt.f:494:18:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                  1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+hw3crt.f:494:29:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                             1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+hw3crt.f:563:25:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:38:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:51:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:68:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename pimach
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c pimach.f -o pimach.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename pois3d
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c pois3d.f -o pois3d.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename pos3d1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c pos3d1.f -o pos3d1.o
+pos3d1.f:36:13:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+      |             1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+pos3d1.f:37:13:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+   37 |          XRT(I) = XRT(I-1)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+pos3d1.f:37:22:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+   37 |          XRT(I) = XRT(I-1)
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+pos3d1.f:67:13:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+      |             1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+pos3d1.f:68:13:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+   68 |          YRT(J) = YRT(J-1)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+pos3d1.f:68:22:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+   68 |          YRT(J) = YRT(J-1)
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename trid
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c trid.f -o trid.o
+trid.f:10:19:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+trid.f:10:24:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+      |                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+trid.f:11:11:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+   11 |          D(I) = C(I)*Z
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+trid.f:11:18:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+   11 |          D(I) = C(I)*Z
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+trid.f:12:11:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+trid.f:12:19:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+trid.f:12:24:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cfftb
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cfftb.f -o cfftb.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cfftf
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cfftf.f -o cfftf.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cfftf1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cfftf1.f -o cfftf1.o
+fftpack/cfftf1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cfftf1.f:8:19:
+
+    7 |       DO 116 K1=1,NF
+      |                                                                        2
+    8 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cffti
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cffti.f -o cffti.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cffti1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cffti1.f -o cffti1.o
+fftpack/cffti1.f:24:11:
+
+   24 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+fftpack/cffti1.f:27:11:
+
+   27 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cffti1.f:33:19:
+
+   32 |       DO 110 K1=1,NF
+      |                                                                        2
+   33 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cosqb
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cosqb.f -o cosqb.o
+fftpack/cosqb.f:7:22:
+
+    7 |   102 X1 = 4.*(X(1)+X(2))
+      |                      1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cosqb.f:8:8:
+
+    8 |       X(2) = TSQRT2*(X(1)-X(2))
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cosqb.f:8:28:
+
+    8 |       X(2) = TSQRT2*(X(1)-X(2))
+      |                            1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cosqb1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cosqb1.f -o cosqb1.o
+fftpack/cosqb1.f:6:18:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:6:25:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:7:11:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:7:18:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |                  1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:7:23:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |                       1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:8:11:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+......
+    8 |          X(I-1) = XIM1
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:16:12:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+   15 |          KC = NP2-K
+   16 |          XH(K) = W(K-1)*X(KC)+W(KC-1)*X(K)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:16:40:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+   15 |          KC = NP2-K
+   16 |          XH(K) = W(K-1)*X(KC)+W(KC-1)*X(K)
+      |                                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:17:27:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+......
+   17 |          XH(KC) = W(K-1)*X(K)-W(KC-1)*X(KC)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:22:11:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP2-K
+   22 |          X(K) = XH(K)+XH(KC)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:22:19:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP2-K
+   22 |          X(K) = XH(K)+XH(KC)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqb1.f:23:20:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+......
+   23 |          X(KC) = XH(K)-XH(KC)
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cosqf
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cosqf.f -o cosqf.o
+fftpack/cosqf.f:5:21:
+
+    5 |   101 TSQX = SQRT2*X(2)
+      |                     1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cosqf.f:6:8:
+
+    6 |       X(2) = X(1)-TSQX
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cosqf1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cosqf1.f -o cosqf1.o
+fftpack/cosqf1.f:7:12:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+    6 |          KC = NP2-K
+    7 |          XH(K) = X(K)+X(KC)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:7:19:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+    6 |          KC = NP2-K
+    7 |          XH(K) = X(K)+X(KC)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:8:20:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+......
+    8 |          XH(KC) = X(K)-X(KC)
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:14:11:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+   13 |          KC = NP2-K
+   14 |          X(K) = W(K-1)*XH(KC)+W(KC-1)*XH(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:14:41:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+   13 |          KC = NP2-K
+   14 |          X(K) = W(K-1)*XH(KC)+W(KC-1)*XH(K)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:15:27:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+......
+   15 |          X(KC) = W(K-1)*XH(K)-W(KC-1)*XH(KC)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:20:18:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:20:25:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:21:11:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:21:18:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:21:25:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/cosqf1.f:22:11:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+......
+   22 |          X(I-1) = XIM1
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cosqi
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cosqi.f -o cosqi.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/cost
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/cost.f -o cost.o
+fftpack/cost.f:7:19:
+
+    7 |   101 X1H = X(1)+X(2)
+      |                   1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cost.f:8:8:
+
+    8 |       X(2) = X(1)-X(2)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cost.f:8:20:
+
+    8 |       X(2) = X(1)-X(2)
+      |                    1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cost.f:12:20:
+
+   12 |       X1P3 = X(1)+X(3)
+      |                    1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+fftpack/cost.f:13:19:
+
+   13 |       TX2 = X(2)+X(2)
+      |                   1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cost.f:13:14:
+
+   13 |       TX2 = X(2)+X(2)
+      |              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cost.f:14:8:
+
+   14 |       X(2) = X(1)-X(3)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cost.f:14:20:
+
+   14 |       X(2) = X(1)-X(3)
+      |                    1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+fftpack/cost.f:16:8:
+
+   16 |       X(3) = X1P3-TX2
+      |        1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+fftpack/cost.f:32:15:
+
+   32 |       XIM2 = X(2)
+      |               1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cost.f:33:8:
+
+   33 |       X(2) = C1
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/cost.f:22:16:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP1-K
+   22 |          T1 = X(K)+X(KC)
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cost.f:23:16:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   23 |          T2 = X(K)-X(KC)
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cost.f:25:20:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   25 |          T2 = WSAVE(K)*T2
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cost.f:26:11:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   26 |          X(K) = T1-T2
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cost.f:35:16:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+      |                1
+Warning: Array reference at (1) out of bounds (4 > 1) in loop beginning at (2)
+fftpack/cost.f:36:11:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |           1
+Warning: Array reference at (1) out of bounds (4 > 1) in loop beginning at (2)
+fftpack/cost.f:36:18:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/cost.f:36:25:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/cost.f:37:11:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+......
+   37 |          X(I-1) = XIM2
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/costi
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/costi.f -o costi.o
+fftpack/costi.f:13:15:
+
+   10 |       DO 101 K=2,NS2
+      |                                                                        2
+......
+   13 |          WSAVE(K) = 2.*SIN(FK*DT)
+      |               1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/ezfft1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/ezfft1.f -o ezfft1.o
+fftpack/ezfft1.f:25:11:
+
+   25 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+fftpack/ezfft1.f:28:11:
+
+   28 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/ezfft1.f:35:19:
+
+   34 |       DO 111 K1=1,NFM1
+      |                                                                        2
+   35 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/ezfftb
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/ezfftb.f -o ezfftb.o
+fftpack/ezfftb.f:7:8:
+
+    7 |       R(2) = AZERO-A(1)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/ezfftb.f:11:11:
+
+   10 |       DO 104 I=1,NS2
+      |                                                                        2
+   11 |          R(2*I) = .5*A(I)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/ezfftb.f:12:11:
+
+   10 |       DO 104 I=1,NS2
+      |                                                                        2
+   11 |          R(2*I) = .5*A(I)
+   12 |          R(2*I+1) = -.5*B(I)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/ezfftf
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/ezfftf.f -o ezfftf.o
+fftpack/ezfftf.f:9:25:
+
+    9 |   102 AZERO = .5*(R(1)+R(2))
+      |                         1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/ezfftf.f:10:24:
+
+   10 |       A(1) = .5*(R(1)-R(2))
+      |                        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/ezfftf.f:22:25:
+
+   21 |       DO 105 I=1,NS2M
+      |                                                                        2
+   22 |          A(I) = CF*WSAVE(2*I)
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/ezfftf.f:23:26:
+
+   21 |       DO 105 I=1,NS2M
+      |                                                                        2
+   22 |          A(I) = CF*WSAVE(2*I)
+   23 |          B(I) = CFM*WSAVE(2*I+1)
+      |                          1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/ezffti
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/ezffti.f -o ezffti.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passb
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passb.f -o passb.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passb2
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passb2.f -o passb2.o
+fftpack/passb2.f:18:41:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-1)*TI2+WA1(I)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb2.f:19:43:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   19 |             CH(I-1,K,2) = WA1(I-1)*TR2-WA1(I)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passb3
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passb3.f -o passb3.o
+fftpack/passb3.f:35:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   35 |             CH(I,K,2) = WA1(I-1)*DI2+WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb3.f:36:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-1)*DR2-WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb3.f:37:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,3) = WA2(I-1)*DI3+WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb3.f:38:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-1)*DR3-WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passb4
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passb4.f -o passb4.o
+fftpack/passb4.f:42:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   42 |             CH(I-1,K,2) = WA1(I-1)*CR2-WA1(I)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb4.f:43:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   43 |             CH(I,K,2) = WA1(I-1)*CI2+WA1(I)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb4.f:44:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   44 |             CH(I-1,K,3) = WA2(I-1)*CR3-WA2(I)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb4.f:45:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   45 |             CH(I,K,3) = WA2(I-1)*CI3+WA2(I)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb4.f:46:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   46 |             CH(I-1,K,4) = WA3(I-1)*CR4-WA3(I)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb4.f:47:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   47 |             CH(I,K,4) = WA3(I-1)*CI4+WA3(I)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passb5
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passb5.f -o passb5.o
+fftpack/passb5.f:64:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   64 |             CH(I-1,K,2) = WA1(I-1)*DR2-WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb5.f:65:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   65 |             CH(I,K,2) = WA1(I-1)*DI2+WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb5.f:66:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   66 |             CH(I-1,K,3) = WA2(I-1)*DR3-WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb5.f:67:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   67 |             CH(I,K,3) = WA2(I-1)*DI3+WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb5.f:68:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   68 |             CH(I-1,K,4) = WA3(I-1)*DR4-WA3(I)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb5.f:69:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   69 |             CH(I,K,4) = WA3(I-1)*DI4+WA3(I)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb5.f:70:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   70 |             CH(I-1,K,5) = WA4(I-1)*DR5-WA4(I)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passb5.f:71:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   71 |             CH(I,K,5) = WA4(I-1)*DI5+WA4(I)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passf
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passf.f -o passf.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passf2
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passf2.f -o passf2.o
+fftpack/passf2.f:18:41:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-1)*TI2-WA1(I)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf2.f:19:43:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   19 |             CH(I-1,K,2) = WA1(I-1)*TR2+WA1(I)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passf3
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passf3.f -o passf3.o
+fftpack/passf3.f:35:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   35 |             CH(I,K,2) = WA1(I-1)*DI2-WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf3.f:36:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-1)*DR2+WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf3.f:37:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,3) = WA2(I-1)*DI3-WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf3.f:38:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-1)*DR3+WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passf4
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passf4.f -o passf4.o
+fftpack/passf4.f:42:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   42 |             CH(I-1,K,2) = WA1(I-1)*CR2+WA1(I)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf4.f:43:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   43 |             CH(I,K,2) = WA1(I-1)*CI2-WA1(I)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf4.f:44:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   44 |             CH(I-1,K,3) = WA2(I-1)*CR3+WA2(I)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf4.f:45:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   45 |             CH(I,K,3) = WA2(I-1)*CI3-WA2(I)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf4.f:46:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   46 |             CH(I-1,K,4) = WA3(I-1)*CR4+WA3(I)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf4.f:47:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   47 |             CH(I,K,4) = WA3(I-1)*CI4-WA3(I)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/passf5
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/passf5.f -o passf5.o
+fftpack/passf5.f:64:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   64 |             CH(I-1,K,2) = WA1(I-1)*DR2+WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf5.f:65:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   65 |             CH(I,K,2) = WA1(I-1)*DI2-WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf5.f:66:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   66 |             CH(I-1,K,3) = WA2(I-1)*DR3+WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf5.f:67:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   67 |             CH(I,K,3) = WA2(I-1)*DI3-WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf5.f:68:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   68 |             CH(I-1,K,4) = WA3(I-1)*DR4+WA3(I)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf5.f:69:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   69 |             CH(I,K,4) = WA3(I-1)*DI4-WA3(I)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf5.f:70:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   70 |             CH(I-1,K,5) = WA4(I-1)*DR5+WA4(I)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/passf5.f:71:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   71 |             CH(I,K,5) = WA4(I-1)*DI5-WA4(I)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radb2
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radb2.f -o radb2.o
+fftpack/radb2.f:17:43:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   17 |             CH(I-1,K,2) = WA1(I-2)*TR2-WA1(I-1)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb2.f:18:41:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-2)*TI2+WA1(I-1)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radb3
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radb3.f -o radb3.o
+fftpack/radb3.f:30:43:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   30 |             CH(I-1,K,2) = WA1(I-2)*DR2-WA1(I-1)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb3.f:31:41:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   31 |             CH(I,K,2) = WA1(I-2)*DI2+WA1(I-1)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb3.f:32:43:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   32 |             CH(I-1,K,3) = WA2(I-2)*DR3-WA2(I-1)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb3.f:33:41:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   33 |             CH(I,K,3) = WA2(I-2)*DI3+WA2(I-1)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radb4
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radb4.f -o radb4.o
+fftpack/radb4.f:36:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-2)*CR2-WA1(I-1)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb4.f:37:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,2) = WA1(I-2)*CI2+WA1(I-1)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb4.f:38:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-2)*CR3-WA2(I-1)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb4.f:39:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   39 |             CH(I,K,3) = WA2(I-2)*CI3+WA2(I-1)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb4.f:40:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   40 |             CH(I-1,K,4) = WA3(I-2)*CR4-WA3(I-1)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb4.f:41:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   41 |             CH(I,K,4) = WA3(I-2)*CI4+WA3(I-1)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radb5
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radb5.f -o radb5.o
+fftpack/radb5.f:52:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   52 |             CH(I-1,K,2) = WA1(I-2)*DR2-WA1(I-1)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb5.f:53:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   53 |             CH(I,K,2) = WA1(I-2)*DI2+WA1(I-1)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb5.f:54:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   54 |             CH(I-1,K,3) = WA2(I-2)*DR3-WA2(I-1)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb5.f:55:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   55 |             CH(I,K,3) = WA2(I-2)*DI3+WA2(I-1)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb5.f:56:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   56 |             CH(I-1,K,4) = WA3(I-2)*DR4-WA3(I-1)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb5.f:57:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   57 |             CH(I,K,4) = WA3(I-2)*DI4+WA3(I-1)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb5.f:58:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   58 |             CH(I-1,K,5) = WA4(I-2)*DR5-WA4(I-1)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radb5.f:59:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   59 |             CH(I,K,5) = WA4(I-2)*DI5+WA4(I-1)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radf2
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radf2.f -o radf2.o
+fftpack/radf2.f:13:43:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+   12 |             IC = IDP2-I
+   13 |             TR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf2.f:14:41:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   14 |             TI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radf3
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radf3.f -o radf3.o
+fftpack/radf3.f:16:43:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+   15 |             IC = IDP2-I
+   16 |             DR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf3.f:17:41:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   17 |             DI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf3.f:18:43:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   18 |             DR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf3.f:19:41:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   19 |             DI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radf4
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radf4.f -o radf4.o
+fftpack/radf4.f:18:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+   17 |             IC = IDP2-I
+   18 |             CR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf4.f:19:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   19 |             CI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf4.f:20:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   20 |             CR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf4.f:21:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   21 |             CI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf4.f:22:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   22 |             CR4 = WA3(I-2)*CC(I-1,K,4)+WA3(I-1)*CC(I,K,4)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf4.f:23:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   23 |             CI4 = WA3(I-2)*CC(I,K,4)-WA3(I-1)*CC(I-1,K,4)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radf5
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radf5.f -o radf5.o
+fftpack/radf5.f:22:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+   21 |             IC = IDP2-I
+   22 |             DR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf5.f:23:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   23 |             DI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf5.f:24:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   24 |             DR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf5.f:25:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   25 |             DI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf5.f:26:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   26 |             DR4 = WA3(I-2)*CC(I-1,K,4)+WA3(I-1)*CC(I,K,4)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf5.f:27:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   27 |             DI4 = WA3(I-2)*CC(I,K,4)-WA3(I-1)*CC(I-1,K,4)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf5.f:28:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   28 |             DR5 = WA4(I-2)*CC(I-1,K,5)+WA4(I-1)*CC(I,K,5)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/radf5.f:29:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   29 |             DI5 = WA4(I-2)*CC(I,K,5)-WA4(I-1)*CC(I-1,K,5)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/radfg
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/radfg.f -o radfg.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/rfftb
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/rfftb.f -o rfftb.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/rfftb1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/rfftb1.f -o rfftb1.o
+fftpack/rfftb1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/rfftb1.f:8:19:
+
+    7 |       DO 116 K1=1,NF
+      |                                                                        2
+    8 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/rfftf
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/rfftf.f -o rfftf.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/rfftf1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/rfftf1.f -o rfftf1.o
+fftpack/rfftf1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/rffti1
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/rffti1.f -o rffti1.o
+fftpack/rffti1.f:24:11:
+
+   24 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+fftpack/rffti1.f:27:11:
+
+   27 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/rffti1.f:35:19:
+
+   34 |       DO 110 K1=1,NFM1
+      |                                                                        2
+   35 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/sinqb
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/sinqb.f -o sinqb.o
+fftpack/sinqb.f:8:11:
+
+    7 |       DO 102 K=2,N,2
+      |                                                                        2
+    8 |          X(K) = -X(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/sinqb.f:8:19:
+
+    7 |       DO 102 K=2,N,2
+      |                                                                        2
+    8 |          X(K) = -X(K)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/sinqf
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/sinqf.f -o sinqf.o
+fftpack/sinqf.f:13:11:
+
+   12 |       DO 102 K=2,N,2
+      |                                                                        2
+   13 |          X(K) = -X(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/sinqf.f:13:19:
+
+   12 |       DO 102 K=2,N,2
+      |                                                                        2
+   13 |          X(K) = -X(K)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/sinqi
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/sinqi.f -o sinqi.o
++ for src in hw3crt.f pimach.f pois3d.f pos3d1.f trid.f fftpack/*.f
+++ basename fftpack/sinti
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/sinti.f -o sinti.o
++ /work/env/bin/x86_64-conda-linux-gnu-ar rcs libfishpack-all.a cfftb.o cfftf.o cfftf1.o cffti.o cffti1.o cosqb.o cosqb1.o cosqf.o cosqf1.o cosqi.o cost.o costi.o ezfft1.o ezfftb.o ezfftf.o ezffti.o hw3crt.o passb.o passb2.o passb3.o passb4.o passb5.o passf.o passf2.o passf3.o passf4.o passf5.o pimach.o pois3d.o pos3d1.o radb2.o radb3.o radb4.o radb5.o radf2.o radf3.o radf4.o radf5.o radfg.o rfftb.o rfftb1.o rfftf.o rfftf1.o rffti1.o sinqb.o sinqf.o sinqi.o sinti.o trid.o tsthw3crt.o
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 tsthw3crt.f -L. -lfishpack-all -o hw3crt-example
+tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/env/bin/x86_64-conda-linux-gnu-ld: ./libfishpack-all.a(pos3d1.o): in function `pos3d1_':
+pos3d1.f:(.text+0x3a9): undefined reference to `rffti_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x6d0): undefined reference to `rffti_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0x849): undefined reference to `sint_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: pos3d1.f:(.text+0xaab): undefined reference to `sint_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: ./libfishpack-all.a(rfftb1.o): in function `rfftb1_':
+rfftb1.f:(.text+0x4a4): undefined reference to `radbg_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: rfftb1.f:(.text+0x4ee): undefined reference to `radbg_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: ./libfishpack-all.a(sinti.o): in function `sinti_':
+sinti.f:(.text+0xcf): undefined reference to `rffti_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: ./libfishpack-all.a(cosqi.o): in function `cosqi_':
+cosqi.f:(.text+0xc8): undefined reference to `rffti_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: ./libfishpack-all.a(costi.o): in function `costi_':
+costi.f:(.text+0x136): undefined reference to `rffti_'
+collect2: error: ld returned 1 exit status
++ ./hw3crt-example
+bash: line 1: ./hw3crt-example: No such file or directory

@@ -1,0 +1,60 @@
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran --version
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 tsthw3crt.f hw3crt.f -o hw3crt-example
+tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+hw3crt.f:494:18:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                  1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+hw3crt.f:494:29:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                             1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+hw3crt.f:563:25:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:38:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:51:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+hw3crt.f:563:68:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+/work/env/bin/x86_64-conda-linux-gnu-ld: /tmp/ccIBV478.o: in function `MAIN__':
+tsthw3crt.f:(.text+0x5d): undefined reference to `pimach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: /tmp/ccHhvdHW.o: in function `hw3crt_':
+hw3crt.f:(.text+0x2038): undefined reference to `pois3d_'
+collect2: error: ld returned 1 exit status
++ ./hw3crt-example
+bash: line 1: ./hw3crt-example: No such file or directory

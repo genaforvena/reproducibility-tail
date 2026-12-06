@@ -1,15 +1,86 @@
 {
-  "paper": {"short":"adams1980-fishpack-hw3crt-error","title":"FISHPACK: A Package of FORTRAN Subprograms for the Solution of Separable Elliptic Partial Differential Equations, Version 3.1","year":1980,"doi":null},
-  "field":"numerics (elliptic partial differential equations)","field_class":"numerics",
-  "stack":"Fortran (Netlib FISHPACK 3.1 and FFTPACK routines)","stack_class":"Fortran",
-  "claim":{"text":"Maximum absolute discretization error in the authors' HW3CRT example on the stated 10×40×15 grid, checked against its shipped CDC 7600 reference.","source":"artifact-reference","reference":{"file":"reports/adams1980-fishpack-hw3crt-error/evidence/reference-output.txt","sha256":"c9412edcd49922f8a2e880a300e2bf10fac947d9b1dd37bb05271c13145ad1fc","archive":"Netlib FISHPACK test driver https://netlib.org/fishpack/ex/tsthw3crt.f, SHA256 a579556a83c465a240dadc80b7b99218cfddd977ad710355327a8dff5f0661c4; the file keeps the CDC 7600 expected-output block printed by the driver's FORMAT 1001."},"values":[{"name":"HW3CRT example maximum discretization error","paper":0.00964802,"tol_abs":5e-8,"ours":0.00964800}]},
-  "basis":"original","verdict":"reproduced","cause":null,
-  "attempt":"The untouched Netlib driver and HW3CRT routine initially did not link because the scout's two-file snapshot omitted FISHPACK dependencies. I fetched the authors' published PIMACH, POIS3D, POS3D1, TRID and FFTPACK routines, without modifying source, and reran the original driver. It returned IERROR=0 and 0.96480E-02, within the registered 5e-8 tolerance of 9.64802e-03. The final recipe rebuilds twice from the pinned source snapshot.",
-  "queue_commit":"bc43d27",
-  "original_attempt":{"tried":true,"outcome":"succeeded","reason":"The first two-file compile failed at link time for missing PIMACH and POIS3D; the complete original Netlib dependency set compiled and the untouched driver completed with IERROR=0.","log":"reports/adams1980-fishpack-hw3crt-error/evidence/original-attempt.log"},
-  "gates":{"G1":"pass","G2":"na","G3":"pass","G5":"na","G6":"na","cross_check":"The driver printed IERROR=0 and its computed maximum error to five significant digits; difference from registered reference is 2e-8, below tol_abs=5e-8."},
-  "environment":{"compiler":"GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0","compiler_packages":"reports/adams1980-fishpack-hw3crt-error/evidence/environment.explicit.txt","flags":"-std=legacy -O0","source":"Netlib tsthw3crt.f SHA256 a579556a83c465a240dadc80b7b99218cfddd977ad710355327a8dff5f0661c4; hw3crt.f SHA256 e13c4f9baf737c28bf37d92dde83a05b6bca0017b763e747030c8b60a66411f; remaining original sources pinned in evidence/netlib-sources.tar.gz (SHA256 869ab2adebcb4b69aad5da2827e4c67f74dab4a248f8feb7999cfe4e7f631f75).","sandbox":"tools/sandbox.sh"},
-  "recipe":"reports/adams1980-fishpack-hw3crt-error/recipe.sh",
-  "evidence":["reports/adams1980-fishpack-hw3crt-error/evidence/reference-output.txt","reports/adams1980-fishpack-hw3crt-error/evidence/netlib-sources.tar.gz","reports/adams1980-fishpack-hw3crt-error/evidence/environment.explicit.txt","reports/adams1980-fishpack-hw3crt-error/evidence/original-attempt.log","reports/adams1980-fishpack-hw3crt-error/evidence/original-success.log","reports/adams1980-fishpack-hw3crt-error/evidence/missing-dependencies-1.log","reports/adams1980-fishpack-hw3crt-error/evidence/missing-dependencies-2.log","reports/adams1980-fishpack-hw3crt-error/evidence/missing-dependencies-3.log","reports/adams1980-fishpack-hw3crt-error/evidence/missing-dependencies-4.log","reports/adams1980-fishpack-hw3crt-error/evidence/initial-toolchain.log","reports/adams1980-fishpack-hw3crt-error/evidence/fftpack-sha256.txt","reports/adams1980-fishpack-hw3crt-error/evidence/recipe-fetch-failure.log","reports/adams1980-fishpack-hw3crt-error/evidence/recipe-fetch.log","reports/adams1980-fishpack-hw3crt-error/evidence/recipe-run.log","reports/adams1980-fishpack-hw3crt-error/evidence/values.txt"],
-  "replayed":[]
+  "paper": {
+    "short": "adams1980-fishpack-hw3crt-error",
+    "title": "FISHPACK: A Package of FORTRAN Subprograms for the Solution of Separable Elliptic Partial Differential Equations, Version 3.1",
+    "year": 1980,
+    "doi": null
+  },
+  "field": "numerics (elliptic partial differential equations)",
+  "field_class": "numerics",
+  "stack": "Fortran (Netlib FISHPACK 3.1 and FFTPACK routines)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Maximum absolute discretization error in the authors' HW3CRT example on the stated 10×40×15 grid, checked against its shipped CDC 7600 reference.",
+    "source": "artifact-reference",
+    "reference": {
+      "file": "reports/adams1980-fishpack-hw3crt-error/evidence/reference-output.txt",
+      "sha256": "c9412edcd49922f8a2e880a300e2bf10fac947d9b1dd37bb05271c13145ad1fc",
+      "archive": "Netlib FISHPACK test driver https://netlib.org/fishpack/ex/tsthw3crt.f, SHA256 a579556a83c465a240dadc80b7b99218cfddd977ad710355327a8dff5f0661c4; the file keeps the CDC 7600 expected-output block printed by the driver's FORMAT 1001."
+    },
+    "values": [
+      {
+        "name": "HW3CRT example maximum discretization error",
+        "paper": 0.00964802,
+        "tol_abs": 5e-08,
+        "ours": 0.009648
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The untouched Netlib driver and HW3CRT routine initially did not link because the scout's two-file snapshot omitted FISHPACK dependencies. I fetched the authors' published PIMACH, POIS3D, POS3D1, TRID and FFTPACK routines, without modifying source, and reran the original driver. It returned IERROR=0 and 0.96480E-02, within the registered 5e-8 tolerance of 9.64802e-03. The final recipe rebuilds twice from the pinned source snapshot.",
+  "queue_commit": "bc43d27",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The first two-file compile failed at link time for missing PIMACH and POIS3D; the complete original Netlib dependency set compiled and the untouched driver completed with IERROR=0.",
+    "log": "reports/adams1980-fishpack-hw3crt-error/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "The driver printed IERROR=0 and its computed maximum error to five significant digits; difference from registered reference is 2e-8, below tol_abs=5e-8."
+  },
+  "environment": {
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "compiler_packages": "reports/adams1980-fishpack-hw3crt-error/evidence/environment.explicit.txt",
+    "flags": "-std=legacy -O0",
+    "source": "Netlib tsthw3crt.f SHA256 a579556a83c465a240dadc80b7b99218cfddd977ad710355327a8dff5f0661c4; hw3crt.f SHA256 e13c4f9baf737c28bf37d92dde83a05b6bca0017b763e747030c8b60a66411f; remaining original sources pinned in evidence/netlib-sources.tar.gz (SHA256 869ab2adebcb4b69aad5da2827e4c67f74dab4a248f8feb7999cfe4e7f631f75).",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "recipe": "reports/adams1980-fishpack-hw3crt-error/recipe.sh",
+  "evidence": [
+    "reports/adams1980-fishpack-hw3crt-error/evidence/reference-output.txt",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/netlib-sources.tar.gz",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/environment.explicit.txt",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/original-attempt.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/original-success.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/missing-dependencies-1.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/missing-dependencies-2.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/missing-dependencies-3.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/missing-dependencies-4.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/initial-toolchain.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/fftpack-sha256.txt",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/recipe-fetch-failure.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/recipe-fetch.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/recipe-run.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/values.txt"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-06T07:42:51Z",
+      "kind": "clean",
+      "values": {
+        "HW3CRT example maximum discretization error": 0.009648
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-2026-12-06T074251Z.log",
+      "seconds": 32
+    }
+  ]
 }

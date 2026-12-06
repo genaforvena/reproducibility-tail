@@ -1,0 +1,74 @@
++ F=/work/env/bin/x86_64-conda-linux-gnu-gfortran
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 -c fftpack/sint1.f -o sint1.o
+fftpack/sint1.f:11:30:
+
+   11 |   102 XHOLD = SQRT3*(XH(1)+XH(2))
+      |                              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/sint1.f:12:9:
+
+   12 |       XH(2) = SQRT3*(XH(1)-XH(2))
+      |         1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/sint1.f:12:30:
+
+   12 |       XH(2) = SQRT3*(XH(1)-XH(2))
+      |                              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+fftpack/sint1.f:22:11:
+
+   18 |       DO 104 K=1,NS2
+      |                                                                        2
+......
+   22 |          X(K+1) = T1+T2
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/sint1.f:30:12:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+fftpack/sint1.f:30:22:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+      |                      1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/sint1.f:31:12:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+   31 |          XH(I) = XH(I-2)+X(I-1)
+      |            1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+fftpack/sint1.f:31:27:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+   31 |          XH(I) = XH(I-2)+X(I-1)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
++ /work/env/bin/x86_64-conda-linux-gnu-ar rcs libfishpack-all.a cfftb.o cfftf.o cfftf1.o cffti.o cffti1.o cosqb.o cosqb1.o cosqf.o cosqf1.o cosqi.o cost.o costi.o ezfft1.o ezfftb.o ezfftf.o ezffti.o hw3crt.o passb.o passb2.o passb3.o passb4.o passb5.o passf.o passf2.o passf3.o passf4.o passf5.o pimach.o pois3d.o pos3d1.o radb2.o radb3.o radb4.o radb5.o radbg.o radf2.o radf3.o radf4.o radf5.o radfg.o rfftb.o rfftb1.o rfftf.o rfftf1.o rffti.o rffti1.o sinqb.o sinqf.o sinqi.o sint.o sint1.o sinti.o trid.o tsthw3crt.o
++ /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -O0 tsthw3crt.f -L. -lfishpack-all -o hw3crt-example
+tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
++ ./hw3crt-example
+1                    subroutine hw3crt example
+
+
+          the output from the ncar control data 7600 was
+
+                                ierror = 0
+                  discretization error = 9.64802e-03
+
+          the output from your computer is
+
+                                ierror = 0
+                  discretization error = 0.96480E-02

@@ -1,0 +1,2687 @@
+../src/hw3crt.f:494:18:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                  1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+../src/hw3crt.f:494:29:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                             1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+../src/hw3crt.f:563:25:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/hw3crt.f:563:38:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/hw3crt.f:563:51:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/hw3crt.f:563:68:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/pos3d1.f:36:13:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+      |             1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/pos3d1.f:37:13:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+   37 |          XRT(I) = XRT(I-1)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/pos3d1.f:37:22:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+   37 |          XRT(I) = XRT(I-1)
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/pos3d1.f:67:13:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+      |             1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/pos3d1.f:68:13:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+   68 |          YRT(J) = YRT(J-1)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/pos3d1.f:68:22:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+   68 |          YRT(J) = YRT(J-1)
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:10:19:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:10:24:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+      |                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:11:11:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+   11 |          D(I) = C(I)*Z
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:11:18:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+   11 |          D(I) = C(I)*Z
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:12:11:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:12:19:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:12:24:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/fftpack/cfftf1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cfftf1.f:8:19:
+
+    7 |       DO 116 K1=1,NF
+      |                                                                        2
+    8 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cffti1.f:24:11:
+
+   24 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/cffti1.f:27:11:
+
+   27 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cffti1.f:33:19:
+
+   32 |       DO 110 K1=1,NF
+      |                                                                        2
+   33 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqb.f:7:22:
+
+    7 |   102 X1 = 4.*(X(1)+X(2))
+      |                      1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqb.f:8:8:
+
+    8 |       X(2) = TSQRT2*(X(1)-X(2))
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqb.f:8:28:
+
+    8 |       X(2) = TSQRT2*(X(1)-X(2))
+      |                            1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqb1.f:6:18:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:6:25:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:7:11:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:7:18:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |                  1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:7:23:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |                       1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:8:11:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+......
+    8 |          X(I-1) = XIM1
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:16:12:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+   15 |          KC = NP2-K
+   16 |          XH(K) = W(K-1)*X(KC)+W(KC-1)*X(K)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:16:40:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+   15 |          KC = NP2-K
+   16 |          XH(K) = W(K-1)*X(KC)+W(KC-1)*X(K)
+      |                                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:17:27:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+......
+   17 |          XH(KC) = W(K-1)*X(K)-W(KC-1)*X(KC)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:22:11:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP2-K
+   22 |          X(K) = XH(K)+XH(KC)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:22:19:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP2-K
+   22 |          X(K) = XH(K)+XH(KC)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:23:20:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+......
+   23 |          X(KC) = XH(K)-XH(KC)
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf.f:5:21:
+
+    5 |   101 TSQX = SQRT2*X(2)
+      |                     1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqf.f:6:8:
+
+    6 |       X(2) = X(1)-TSQX
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqf1.f:7:12:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+    6 |          KC = NP2-K
+    7 |          XH(K) = X(K)+X(KC)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:7:19:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+    6 |          KC = NP2-K
+    7 |          XH(K) = X(K)+X(KC)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:8:20:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+......
+    8 |          XH(KC) = X(K)-X(KC)
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:14:11:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+   13 |          KC = NP2-K
+   14 |          X(K) = W(K-1)*XH(KC)+W(KC-1)*XH(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:14:41:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+   13 |          KC = NP2-K
+   14 |          X(K) = W(K-1)*XH(KC)+W(KC-1)*XH(K)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:15:27:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+......
+   15 |          X(KC) = W(K-1)*XH(K)-W(KC-1)*XH(KC)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:20:18:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:20:25:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:21:11:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:21:18:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:21:25:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:22:11:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+......
+   22 |          X(I-1) = XIM1
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:7:19:
+
+    7 |   101 X1H = X(1)+X(2)
+      |                   1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:8:8:
+
+    8 |       X(2) = X(1)-X(2)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:8:20:
+
+    8 |       X(2) = X(1)-X(2)
+      |                    1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:12:20:
+
+   12 |       X1P3 = X(1)+X(3)
+      |                    1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/cost.f:13:19:
+
+   13 |       TX2 = X(2)+X(2)
+      |                   1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:13:14:
+
+   13 |       TX2 = X(2)+X(2)
+      |              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:14:8:
+
+   14 |       X(2) = X(1)-X(3)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:14:20:
+
+   14 |       X(2) = X(1)-X(3)
+      |                    1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/cost.f:16:8:
+
+   16 |       X(3) = X1P3-TX2
+      |        1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/cost.f:32:15:
+
+   32 |       XIM2 = X(2)
+      |               1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:33:8:
+
+   33 |       X(2) = C1
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:22:16:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP1-K
+   22 |          T1 = X(K)+X(KC)
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:23:16:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   23 |          T2 = X(K)-X(KC)
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:25:20:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   25 |          T2 = WSAVE(K)*T2
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:26:11:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   26 |          X(K) = T1-T2
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:35:16:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+      |                1
+Warning: Array reference at (1) out of bounds (4 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:36:11:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |           1
+Warning: Array reference at (1) out of bounds (4 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:36:18:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:36:25:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:37:11:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+......
+   37 |          X(I-1) = XIM2
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/costi.f:13:15:
+
+   10 |       DO 101 K=2,NS2
+      |                                                                        2
+......
+   13 |          WSAVE(K) = 2.*SIN(FK*DT)
+      |               1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/ezfft1.f:25:11:
+
+   25 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/ezfft1.f:28:11:
+
+   28 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/ezfft1.f:35:19:
+
+   34 |       DO 111 K1=1,NFM1
+      |                                                                        2
+   35 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/ezfftb.f:7:8:
+
+    7 |       R(2) = AZERO-A(1)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/ezfftb.f:11:11:
+
+   10 |       DO 104 I=1,NS2
+      |                                                                        2
+   11 |          R(2*I) = .5*A(I)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/ezfftb.f:12:11:
+
+   10 |       DO 104 I=1,NS2
+      |                                                                        2
+   11 |          R(2*I) = .5*A(I)
+   12 |          R(2*I+1) = -.5*B(I)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/ezfftf.f:9:25:
+
+    9 |   102 AZERO = .5*(R(1)+R(2))
+      |                         1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/ezfftf.f:10:24:
+
+   10 |       A(1) = .5*(R(1)-R(2))
+      |                        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/ezfftf.f:22:25:
+
+   21 |       DO 105 I=1,NS2M
+      |                                                                        2
+   22 |          A(I) = CF*WSAVE(2*I)
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/ezfftf.f:23:26:
+
+   21 |       DO 105 I=1,NS2M
+      |                                                                        2
+   22 |          A(I) = CF*WSAVE(2*I)
+   23 |          B(I) = CFM*WSAVE(2*I+1)
+      |                          1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/passb2.f:18:41:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-1)*TI2+WA1(I)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb2.f:19:43:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   19 |             CH(I-1,K,2) = WA1(I-1)*TR2-WA1(I)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb3.f:35:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   35 |             CH(I,K,2) = WA1(I-1)*DI2+WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb3.f:36:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-1)*DR2-WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb3.f:37:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,3) = WA2(I-1)*DI3+WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb3.f:38:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-1)*DR3-WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:42:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   42 |             CH(I-1,K,2) = WA1(I-1)*CR2-WA1(I)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:43:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   43 |             CH(I,K,2) = WA1(I-1)*CI2+WA1(I)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:44:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   44 |             CH(I-1,K,3) = WA2(I-1)*CR3-WA2(I)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:45:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   45 |             CH(I,K,3) = WA2(I-1)*CI3+WA2(I)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:46:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   46 |             CH(I-1,K,4) = WA3(I-1)*CR4-WA3(I)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:47:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   47 |             CH(I,K,4) = WA3(I-1)*CI4+WA3(I)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:64:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   64 |             CH(I-1,K,2) = WA1(I-1)*DR2-WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:65:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   65 |             CH(I,K,2) = WA1(I-1)*DI2+WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:66:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   66 |             CH(I-1,K,3) = WA2(I-1)*DR3-WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:67:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   67 |             CH(I,K,3) = WA2(I-1)*DI3+WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:68:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   68 |             CH(I-1,K,4) = WA3(I-1)*DR4-WA3(I)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:69:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   69 |             CH(I,K,4) = WA3(I-1)*DI4+WA3(I)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:70:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   70 |             CH(I-1,K,5) = WA4(I-1)*DR5-WA4(I)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:71:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   71 |             CH(I,K,5) = WA4(I-1)*DI5+WA4(I)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf2.f:18:41:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-1)*TI2-WA1(I)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf2.f:19:43:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   19 |             CH(I-1,K,2) = WA1(I-1)*TR2+WA1(I)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf3.f:35:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   35 |             CH(I,K,2) = WA1(I-1)*DI2-WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf3.f:36:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-1)*DR2+WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf3.f:37:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,3) = WA2(I-1)*DI3-WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf3.f:38:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-1)*DR3+WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:42:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   42 |             CH(I-1,K,2) = WA1(I-1)*CR2+WA1(I)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:43:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   43 |             CH(I,K,2) = WA1(I-1)*CI2-WA1(I)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:44:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   44 |             CH(I-1,K,3) = WA2(I-1)*CR3+WA2(I)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:45:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   45 |             CH(I,K,3) = WA2(I-1)*CI3-WA2(I)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:46:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   46 |             CH(I-1,K,4) = WA3(I-1)*CR4+WA3(I)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:47:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   47 |             CH(I,K,4) = WA3(I-1)*CI4-WA3(I)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:64:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   64 |             CH(I-1,K,2) = WA1(I-1)*DR2+WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:65:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   65 |             CH(I,K,2) = WA1(I-1)*DI2-WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:66:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   66 |             CH(I-1,K,3) = WA2(I-1)*DR3+WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:67:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   67 |             CH(I,K,3) = WA2(I-1)*DI3-WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:68:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   68 |             CH(I-1,K,4) = WA3(I-1)*DR4+WA3(I)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:69:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   69 |             CH(I,K,4) = WA3(I-1)*DI4-WA3(I)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:70:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   70 |             CH(I-1,K,5) = WA4(I-1)*DR5+WA4(I)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:71:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   71 |             CH(I,K,5) = WA4(I-1)*DI5-WA4(I)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb2.f:17:43:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   17 |             CH(I-1,K,2) = WA1(I-2)*TR2-WA1(I-1)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb2.f:18:41:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-2)*TI2+WA1(I-1)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb3.f:30:43:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   30 |             CH(I-1,K,2) = WA1(I-2)*DR2-WA1(I-1)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb3.f:31:41:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   31 |             CH(I,K,2) = WA1(I-2)*DI2+WA1(I-1)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb3.f:32:43:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   32 |             CH(I-1,K,3) = WA2(I-2)*DR3-WA2(I-1)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb3.f:33:41:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   33 |             CH(I,K,3) = WA2(I-2)*DI3+WA2(I-1)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:36:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-2)*CR2-WA1(I-1)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:37:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,2) = WA1(I-2)*CI2+WA1(I-1)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:38:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-2)*CR3-WA2(I-1)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:39:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   39 |             CH(I,K,3) = WA2(I-2)*CI3+WA2(I-1)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:40:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   40 |             CH(I-1,K,4) = WA3(I-2)*CR4-WA3(I-1)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:41:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   41 |             CH(I,K,4) = WA3(I-2)*CI4+WA3(I-1)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:52:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   52 |             CH(I-1,K,2) = WA1(I-2)*DR2-WA1(I-1)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:53:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   53 |             CH(I,K,2) = WA1(I-2)*DI2+WA1(I-1)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:54:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   54 |             CH(I-1,K,3) = WA2(I-2)*DR3-WA2(I-1)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:55:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   55 |             CH(I,K,3) = WA2(I-2)*DI3+WA2(I-1)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:56:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   56 |             CH(I-1,K,4) = WA3(I-2)*DR4-WA3(I-1)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:57:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   57 |             CH(I,K,4) = WA3(I-2)*DI4+WA3(I-1)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:58:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   58 |             CH(I-1,K,5) = WA4(I-2)*DR5-WA4(I-1)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:59:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   59 |             CH(I,K,5) = WA4(I-2)*DI5+WA4(I-1)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf2.f:13:43:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+   12 |             IC = IDP2-I
+   13 |             TR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf2.f:14:41:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   14 |             TI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf3.f:16:43:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+   15 |             IC = IDP2-I
+   16 |             DR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf3.f:17:41:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   17 |             DI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf3.f:18:43:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   18 |             DR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf3.f:19:41:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   19 |             DI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:18:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+   17 |             IC = IDP2-I
+   18 |             CR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:19:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   19 |             CI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:20:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   20 |             CR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:21:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   21 |             CI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:22:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   22 |             CR4 = WA3(I-2)*CC(I-1,K,4)+WA3(I-1)*CC(I,K,4)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:23:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   23 |             CI4 = WA3(I-2)*CC(I,K,4)-WA3(I-1)*CC(I-1,K,4)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:22:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+   21 |             IC = IDP2-I
+   22 |             DR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:23:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   23 |             DI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:24:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   24 |             DR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:25:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   25 |             DI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:26:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   26 |             DR4 = WA3(I-2)*CC(I-1,K,4)+WA3(I-1)*CC(I,K,4)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:27:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   27 |             DI4 = WA3(I-2)*CC(I,K,4)-WA3(I-1)*CC(I-1,K,4)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:28:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   28 |             DR5 = WA4(I-2)*CC(I-1,K,5)+WA4(I-1)*CC(I,K,5)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:29:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   29 |             DI5 = WA4(I-2)*CC(I,K,5)-WA4(I-1)*CC(I-1,K,5)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/rfftb1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/rfftb1.f:8:19:
+
+    7 |       DO 116 K1=1,NF
+      |                                                                        2
+    8 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/rfftf1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/rffti1.f:24:11:
+
+   24 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/rffti1.f:27:11:
+
+   27 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/rffti1.f:35:19:
+
+   34 |       DO 110 K1=1,NFM1
+      |                                                                        2
+   35 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/sinqb.f:8:11:
+
+    7 |       DO 102 K=2,N,2
+      |                                                                        2
+    8 |          X(K) = -X(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sinqb.f:8:19:
+
+    7 |       DO 102 K=2,N,2
+      |                                                                        2
+    8 |          X(K) = -X(K)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sinqf.f:13:11:
+
+   12 |       DO 102 K=2,N,2
+      |                                                                        2
+   13 |          X(K) = -X(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sinqf.f:13:19:
+
+   12 |       DO 102 K=2,N,2
+      |                                                                        2
+   13 |          X(K) = -X(K)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:11:30:
+
+   11 |   102 XHOLD = SQRT3*(XH(1)+XH(2))
+      |                              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/sint1.f:12:9:
+
+   12 |       XH(2) = SQRT3*(XH(1)-XH(2))
+      |         1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/sint1.f:12:30:
+
+   12 |       XH(2) = SQRT3*(XH(1)-XH(2))
+      |                              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/sint1.f:22:11:
+
+   18 |       DO 104 K=1,NS2
+      |                                                                        2
+......
+   22 |          X(K+1) = T1+T2
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:30:12:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:30:22:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+      |                      1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:31:12:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+   31 |          XH(I) = XH(I-2)+X(I-1)
+      |            1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:31:27:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+   31 |          XH(I) = XH(I-2)+X(I-1)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/hw3crt.f:494:18:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                  1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+../src/hw3crt.f:494:29:
+
+  494 |             F(I,J,2) = F(I,J,2)-C3*F(I,J,1)
+      |                             1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 3
+../src/hw3crt.f:563:25:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/hw3crt.f:563:38:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/hw3crt.f:563:51:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/hw3crt.f:563:68:
+
+  552 |       DO 164 K=2,NSTPM1
+      |                                                                        2
+......
+  563 |          S2 = (S2+(F(1,1,K)+F(1,MSTOP,K)+F(LSTOP,1,K)+F(LSTOP,MSTOP,K))/
+      |                                                                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/pos3d1.f:36:13:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+      |             1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/pos3d1.f:37:13:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+   37 |          XRT(I) = XRT(I-1)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/pos3d1.f:37:22:
+
+   35 |       DO 109 I=3,LR,2
+      |                                                                        2
+   36 |          XRT(I-1) = -4.*C1*(SIN(FLOAT((I-1))*DX))**2
+   37 |          XRT(I) = XRT(I-1)
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/pos3d1.f:67:13:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+      |             1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/pos3d1.f:68:13:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+   68 |          YRT(J) = YRT(J-1)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/pos3d1.f:68:22:
+
+   66 |       DO 121 J=3,MR,2
+      |                                                                        2
+   67 |          YRT(J-1) = -4.*C2*(SIN(FLOAT((J-1))*DY))**2
+   68 |          YRT(J) = YRT(J-1)
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:10:19:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:10:24:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+      |                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:11:11:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+   11 |          D(I) = C(I)*Z
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:11:18:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+   10 |          Z = 1./(B(I)-A(I)*D(I-1))
+   11 |          D(I) = C(I)*Z
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:12:11:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:12:19:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/trid.f:12:24:
+
+    9 |       DO 101 I=2,MM1
+      |                                                                        2
+......
+   12 |          Y(I) = (Y(I)-A(I)*Y(I-1))*Z
+      |                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/fftpack/cfftf1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cfftf1.f:8:19:
+
+    7 |       DO 116 K1=1,NF
+      |                                                                        2
+    8 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cffti1.f:24:11:
+
+   24 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/cffti1.f:27:11:
+
+   27 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cffti1.f:33:19:
+
+   32 |       DO 110 K1=1,NF
+      |                                                                        2
+   33 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqb.f:7:22:
+
+    7 |   102 X1 = 4.*(X(1)+X(2))
+      |                      1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqb.f:8:8:
+
+    8 |       X(2) = TSQRT2*(X(1)-X(2))
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqb.f:8:28:
+
+    8 |       X(2) = TSQRT2*(X(1)-X(2))
+      |                            1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqb1.f:6:18:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:6:25:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:7:11:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:7:18:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |                  1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:7:23:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+    6 |          XIM1 = X(I-1)+X(I)
+    7 |          X(I) = X(I)-X(I-1)
+      |                       1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:8:11:
+
+    5 |       DO 101 I=3,N,2
+      |                                                                        2
+......
+    8 |          X(I-1) = XIM1
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:16:12:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+   15 |          KC = NP2-K
+   16 |          XH(K) = W(K-1)*X(KC)+W(KC-1)*X(K)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:16:40:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+   15 |          KC = NP2-K
+   16 |          XH(K) = W(K-1)*X(KC)+W(KC-1)*X(K)
+      |                                        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:17:27:
+
+   14 |       DO 102 K=2,NS2
+      |                                                                        2
+......
+   17 |          XH(KC) = W(K-1)*X(K)-W(KC-1)*X(KC)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:22:11:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP2-K
+   22 |          X(K) = XH(K)+XH(KC)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:22:19:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP2-K
+   22 |          X(K) = XH(K)+XH(KC)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqb1.f:23:20:
+
+   20 |       DO 103 K=2,NS2
+      |                                                                        2
+......
+   23 |          X(KC) = XH(K)-XH(KC)
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf.f:5:21:
+
+    5 |   101 TSQX = SQRT2*X(2)
+      |                     1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqf.f:6:8:
+
+    6 |       X(2) = X(1)-TSQX
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cosqf1.f:7:12:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+    6 |          KC = NP2-K
+    7 |          XH(K) = X(K)+X(KC)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:7:19:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+    6 |          KC = NP2-K
+    7 |          XH(K) = X(K)+X(KC)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:8:20:
+
+    5 |       DO 101 K=2,NS2
+      |                                                                        2
+......
+    8 |          XH(KC) = X(K)-X(KC)
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:14:11:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+   13 |          KC = NP2-K
+   14 |          X(K) = W(K-1)*XH(KC)+W(KC-1)*XH(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:14:41:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+   13 |          KC = NP2-K
+   14 |          X(K) = W(K-1)*XH(KC)+W(KC-1)*XH(K)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:15:27:
+
+   12 |       DO 102 K=2,NS2
+      |                                                                        2
+......
+   15 |          X(KC) = W(K-1)*XH(K)-W(KC-1)*XH(KC)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:20:18:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:20:25:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:21:11:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:21:18:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:21:25:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+   20 |          XIM1 = X(I-1)-X(I)
+   21 |          X(I) = X(I-1)+X(I)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cosqf1.f:22:11:
+
+   19 |       DO 103 I=3,N,2
+      |                                                                        2
+......
+   22 |          X(I-1) = XIM1
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:7:19:
+
+    7 |   101 X1H = X(1)+X(2)
+      |                   1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:8:8:
+
+    8 |       X(2) = X(1)-X(2)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:8:20:
+
+    8 |       X(2) = X(1)-X(2)
+      |                    1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:12:20:
+
+   12 |       X1P3 = X(1)+X(3)
+      |                    1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/cost.f:13:19:
+
+   13 |       TX2 = X(2)+X(2)
+      |                   1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:13:14:
+
+   13 |       TX2 = X(2)+X(2)
+      |              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:14:8:
+
+   14 |       X(2) = X(1)-X(3)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:14:20:
+
+   14 |       X(2) = X(1)-X(3)
+      |                    1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/cost.f:16:8:
+
+   16 |       X(3) = X1P3-TX2
+      |        1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/cost.f:32:15:
+
+   32 |       XIM2 = X(2)
+      |               1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:33:8:
+
+   33 |       X(2) = C1
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/cost.f:22:16:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+   21 |          KC = NP1-K
+   22 |          T1 = X(K)+X(KC)
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:23:16:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   23 |          T2 = X(K)-X(KC)
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:25:20:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   25 |          T2 = WSAVE(K)*T2
+      |                    1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:26:11:
+
+   20 |       DO 104 K=2,NS2
+      |                                                                        2
+......
+   26 |          X(K) = T1-T2
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:35:16:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+      |                1
+Warning: Array reference at (1) out of bounds (4 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:36:11:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |           1
+Warning: Array reference at (1) out of bounds (4 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:36:18:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |                  1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:36:25:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+   35 |          XI = X(I)
+   36 |          X(I) = X(I-2)-X(I-1)
+      |                         1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/cost.f:37:11:
+
+   34 |       DO 105 I=4,N,2
+      |                                                                        2
+......
+   37 |          X(I-1) = XIM2
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/costi.f:13:15:
+
+   10 |       DO 101 K=2,NS2
+      |                                                                        2
+......
+   13 |          WSAVE(K) = 2.*SIN(FK*DT)
+      |               1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/ezfft1.f:25:11:
+
+   25 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/ezfft1.f:28:11:
+
+   28 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/ezfft1.f:35:19:
+
+   34 |       DO 111 K1=1,NFM1
+      |                                                                        2
+   35 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/ezfftb.f:7:8:
+
+    7 |       R(2) = AZERO-A(1)
+      |        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/ezfftb.f:11:11:
+
+   10 |       DO 104 I=1,NS2
+      |                                                                        2
+   11 |          R(2*I) = .5*A(I)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/ezfftb.f:12:11:
+
+   10 |       DO 104 I=1,NS2
+      |                                                                        2
+   11 |          R(2*I) = .5*A(I)
+   12 |          R(2*I+1) = -.5*B(I)
+      |           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/ezfftf.f:9:25:
+
+    9 |   102 AZERO = .5*(R(1)+R(2))
+      |                         1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/ezfftf.f:10:24:
+
+   10 |       A(1) = .5*(R(1)-R(2))
+      |                        1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/ezfftf.f:22:25:
+
+   21 |       DO 105 I=1,NS2M
+      |                                                                        2
+   22 |          A(I) = CF*WSAVE(2*I)
+      |                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/ezfftf.f:23:26:
+
+   21 |       DO 105 I=1,NS2M
+      |                                                                        2
+   22 |          A(I) = CF*WSAVE(2*I)
+   23 |          B(I) = CFM*WSAVE(2*I+1)
+      |                          1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/passb2.f:18:41:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-1)*TI2+WA1(I)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb2.f:19:43:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   19 |             CH(I-1,K,2) = WA1(I-1)*TR2-WA1(I)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb3.f:35:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   35 |             CH(I,K,2) = WA1(I-1)*DI2+WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb3.f:36:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-1)*DR2-WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb3.f:37:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,3) = WA2(I-1)*DI3+WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb3.f:38:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-1)*DR3-WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:42:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   42 |             CH(I-1,K,2) = WA1(I-1)*CR2-WA1(I)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:43:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   43 |             CH(I,K,2) = WA1(I-1)*CI2+WA1(I)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:44:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   44 |             CH(I-1,K,3) = WA2(I-1)*CR3-WA2(I)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:45:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   45 |             CH(I,K,3) = WA2(I-1)*CI3+WA2(I)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:46:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   46 |             CH(I-1,K,4) = WA3(I-1)*CR4-WA3(I)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb4.f:47:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   47 |             CH(I,K,4) = WA3(I-1)*CI4+WA3(I)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:64:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   64 |             CH(I-1,K,2) = WA1(I-1)*DR2-WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:65:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   65 |             CH(I,K,2) = WA1(I-1)*DI2+WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:66:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   66 |             CH(I-1,K,3) = WA2(I-1)*DR3-WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:67:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   67 |             CH(I,K,3) = WA2(I-1)*DI3+WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:68:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   68 |             CH(I-1,K,4) = WA3(I-1)*DR4-WA3(I)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:69:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   69 |             CH(I,K,4) = WA3(I-1)*DI4+WA3(I)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:70:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   70 |             CH(I-1,K,5) = WA4(I-1)*DR5-WA4(I)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passb5.f:71:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   71 |             CH(I,K,5) = WA4(I-1)*DI5+WA4(I)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf2.f:18:41:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-1)*TI2-WA1(I)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf2.f:19:43:
+
+   13 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   19 |             CH(I-1,K,2) = WA1(I-1)*TR2+WA1(I)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf3.f:35:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   35 |             CH(I,K,2) = WA1(I-1)*DI2-WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf3.f:36:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-1)*DR2+WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf3.f:37:41:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,3) = WA2(I-1)*DI3-WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf3.f:38:43:
+
+   22 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-1)*DR3+WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:42:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   42 |             CH(I-1,K,2) = WA1(I-1)*CR2+WA1(I)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:43:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   43 |             CH(I,K,2) = WA1(I-1)*CI2-WA1(I)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:44:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   44 |             CH(I-1,K,3) = WA2(I-1)*CR3+WA2(I)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:45:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   45 |             CH(I,K,3) = WA2(I-1)*CI3-WA2(I)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:46:43:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   46 |             CH(I-1,K,4) = WA3(I-1)*CR4+WA3(I)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf4.f:47:41:
+
+   25 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   47 |             CH(I,K,4) = WA3(I-1)*CI4-WA3(I)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:64:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   64 |             CH(I-1,K,2) = WA1(I-1)*DR2+WA1(I)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:65:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   65 |             CH(I,K,2) = WA1(I-1)*DI2-WA1(I)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:66:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   66 |             CH(I-1,K,3) = WA2(I-1)*DR3+WA2(I)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:67:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   67 |             CH(I,K,3) = WA2(I-1)*DI3-WA2(I)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:68:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   68 |             CH(I-1,K,4) = WA3(I-1)*DR4+WA3(I)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:69:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   69 |             CH(I,K,4) = WA3(I-1)*DI4-WA3(I)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:70:43:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   70 |             CH(I-1,K,5) = WA4(I-1)*DR5+WA4(I)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/passf5.f:71:41:
+
+   37 |          DO 103 I=2,IDO,2
+      |                                                                        2
+......
+   71 |             CH(I,K,5) = WA4(I-1)*DI5-WA4(I)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb2.f:17:43:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   17 |             CH(I-1,K,2) = WA1(I-2)*TR2-WA1(I-1)*TI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb2.f:18:41:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   18 |             CH(I,K,2) = WA1(I-2)*TI2+WA1(I-1)*TR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb3.f:30:43:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   30 |             CH(I-1,K,2) = WA1(I-2)*DR2-WA1(I-1)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb3.f:31:41:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   31 |             CH(I,K,2) = WA1(I-2)*DI2+WA1(I-1)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb3.f:32:43:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   32 |             CH(I-1,K,3) = WA2(I-2)*DR3-WA2(I-1)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb3.f:33:41:
+
+   16 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   33 |             CH(I,K,3) = WA2(I-2)*DI3+WA2(I-1)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:36:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   36 |             CH(I-1,K,2) = WA1(I-2)*CR2-WA1(I-1)*CI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:37:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   37 |             CH(I,K,2) = WA1(I-2)*CI2+WA1(I-1)*CR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:38:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   38 |             CH(I-1,K,3) = WA2(I-2)*CR3-WA2(I-1)*CI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:39:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   39 |             CH(I,K,3) = WA2(I-2)*CI3+WA2(I-1)*CR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:40:43:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   40 |             CH(I-1,K,4) = WA3(I-2)*CR4-WA3(I-1)*CI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb4.f:41:41:
+
+   18 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   41 |             CH(I,K,4) = WA3(I-2)*CI4+WA3(I-1)*CR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:52:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   52 |             CH(I-1,K,2) = WA1(I-2)*DR2-WA1(I-1)*DI2
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:53:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   53 |             CH(I,K,2) = WA1(I-2)*DI2+WA1(I-1)*DR2
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:54:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   54 |             CH(I-1,K,3) = WA2(I-2)*DR3-WA2(I-1)*DI3
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:55:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   55 |             CH(I,K,3) = WA2(I-2)*DI3+WA2(I-1)*DR3
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:56:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   56 |             CH(I-1,K,4) = WA3(I-2)*DR4-WA3(I-1)*DI4
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:57:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   57 |             CH(I,K,4) = WA3(I-2)*DI4+WA3(I-1)*DR4
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:58:43:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   58 |             CH(I-1,K,5) = WA4(I-2)*DR5-WA4(I-1)*DI5
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radb5.f:59:41:
+
+   24 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   59 |             CH(I,K,5) = WA4(I-2)*DI5+WA4(I-1)*DR5
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf2.f:13:43:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+   12 |             IC = IDP2-I
+   13 |             TR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf2.f:14:41:
+
+   11 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   14 |             TI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf3.f:16:43:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+   15 |             IC = IDP2-I
+   16 |             DR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf3.f:17:41:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   17 |             DI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf3.f:18:43:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   18 |             DR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf3.f:19:41:
+
+   14 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   19 |             DI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:18:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+   17 |             IC = IDP2-I
+   18 |             CR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:19:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   19 |             CI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:20:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   20 |             CR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:21:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   21 |             CI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:22:43:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   22 |             CR4 = WA3(I-2)*CC(I-1,K,4)+WA3(I-1)*CC(I,K,4)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf4.f:23:41:
+
+   16 |          DO 103 I=3,IDO,2
+      |                                                                        2
+......
+   23 |             CI4 = WA3(I-2)*CC(I,K,4)-WA3(I-1)*CC(I-1,K,4)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:22:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+   21 |             IC = IDP2-I
+   22 |             DR2 = WA1(I-2)*CC(I-1,K,2)+WA1(I-1)*CC(I,K,2)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:23:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   23 |             DI2 = WA1(I-2)*CC(I,K,2)-WA1(I-1)*CC(I-1,K,2)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:24:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   24 |             DR3 = WA2(I-2)*CC(I-1,K,3)+WA2(I-1)*CC(I,K,3)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:25:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   25 |             DI3 = WA2(I-2)*CC(I,K,3)-WA2(I-1)*CC(I-1,K,3)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:26:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   26 |             DR4 = WA3(I-2)*CC(I-1,K,4)+WA3(I-1)*CC(I,K,4)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:27:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   27 |             DI4 = WA3(I-2)*CC(I,K,4)-WA3(I-1)*CC(I-1,K,4)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:28:43:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   28 |             DR5 = WA4(I-2)*CC(I-1,K,5)+WA4(I-1)*CC(I,K,5)
+      |                                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/radf5.f:29:41:
+
+   20 |          DO 102 I=3,IDO,2
+      |                                                                        2
+......
+   29 |             DI5 = WA4(I-2)*CC(I,K,5)-WA4(I-1)*CC(I-1,K,5)
+      |                                         1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/rfftb1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/rfftb1.f:8:19:
+
+    7 |       DO 116 K1=1,NF
+      |                                                                        2
+    8 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/rfftf1.f:3:16:
+
+    3 |       NF = IFAC(2)
+      |                1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/rffti1.f:24:11:
+
+   24 |       IFAC(3) = 2
+      |           1
+Warning: Array reference at (1) is out of bounds (3 > 1) in dimension 1
+../src/fftpack/rffti1.f:27:11:
+
+   27 |       IFAC(2) = NF
+      |           1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/rffti1.f:35:19:
+
+   34 |       DO 110 K1=1,NFM1
+      |                                                                        2
+   35 |          IP = IFAC(K1+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/sinqb.f:8:11:
+
+    7 |       DO 102 K=2,N,2
+      |                                                                        2
+    8 |          X(K) = -X(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sinqb.f:8:19:
+
+    7 |       DO 102 K=2,N,2
+      |                                                                        2
+    8 |          X(K) = -X(K)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sinqf.f:13:11:
+
+   12 |       DO 102 K=2,N,2
+      |                                                                        2
+   13 |          X(K) = -X(K)
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sinqf.f:13:19:
+
+   12 |       DO 102 K=2,N,2
+      |                                                                        2
+   13 |          X(K) = -X(K)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:11:30:
+
+   11 |   102 XHOLD = SQRT3*(XH(1)+XH(2))
+      |                              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/sint1.f:12:9:
+
+   12 |       XH(2) = SQRT3*(XH(1)-XH(2))
+      |         1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/sint1.f:12:30:
+
+   12 |       XH(2) = SQRT3*(XH(1)-XH(2))
+      |                              1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+../src/fftpack/sint1.f:22:11:
+
+   18 |       DO 104 K=1,NS2
+      |                                                                        2
+......
+   22 |          X(K+1) = T1+T2
+      |           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:30:12:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:30:22:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+      |                      1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:31:12:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+   31 |          XH(I) = XH(I-2)+X(I-1)
+      |            1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/fftpack/sint1.f:31:27:
+
+   29 |       DO 105 I=3,N,2
+      |                                                                        2
+   30 |          XH(I-1) = -X(I)
+   31 |          XH(I) = XH(I-2)+X(I-1)
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/tsthw3crt.f:168:0:
+
+  168 |      5        32x,8hierror =,i2/18x,22hdiscretization error =,e12.5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+VALUE HW3CRT example maximum discretization error 0.00964800

@@ -1,0 +1,3 @@
++ curl -fsSL https://netlib.org/fftpack/sint1.f -o fftpack/sint1.f
++ sha256sum fftpack/sint1.f
+45945dd92eaacc7d95823bf41ddacceeca3c5d642d55452e2404659c67a851e8  fftpack/sint1.f

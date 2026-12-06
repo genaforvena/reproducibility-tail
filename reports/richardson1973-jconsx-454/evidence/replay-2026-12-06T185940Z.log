@@ -1,0 +1,32 @@
+== fetch: 454.gz (sha256 checked), gunzipped; gfortran into /work/env if missing
+/work/454.gz: OK
+== unpack the authors' shell archive (sandbox)
+unpack_exit=0
+== original attempt (G1): make Res as documented, f77 not present in the sandbox
+make: f77: No such file or directory
+make: *** [Makefile:7: driver1.o] Error 127
+make_exit=2
+== patch (build-only): VPATH to Src and the f77 shim outside the source tree
+GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+== build the authors' makefile target (sandbox; no editing in this step)
+f77  -c src.f
+f77  -o driver1 driver1.o src.o 
+build_exit=0
+== run driver1 (sandbox, no network), output to Res1 as the Makefile does
+    0.9997      0.9998      0.9998      0.9999
+  CENTROID COORDINATES    2.9999    1.7319
+ 
+
+ ITERATION       21
+ 
+  The exact solution is:
+ 
+    F(3.0000,1.7321) = 1.0000
+ 
+TOMS454_PRB1
+  Normal end of execution.
+== values (host, text only)
+VALUE x1 at ITERATION 20 3.0
+VALUE x2 at ITERATION 20 1.732
+VALUE ITERATION count 21
+== done; scratch kept at /mnt/mishe-scratch/reproducibility-tail/richardson1973-jconsx-454

@@ -95,6 +95,19 @@
       "why": "agrees with the record",
       "log": "reports/richardson1973-jconsx-454/evidence/replay-2026-11-27T062445Z.log",
       "seconds": 56
+    },
+    {
+      "utc": "2026-12-06T18:59:40Z",
+      "kind": "clean",
+      "values": {
+        "x1 at ITERATION 20": 3.0,
+        "x2 at ITERATION 20": 1.732,
+        "ITERATION count": 21.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/richardson1973-jconsx-454/evidence/replay-2026-12-06T185940Z.log",
+      "seconds": 59
     }
   ],
   "patch": {

@@ -1,0 +1,108 @@
+{
+  "paper": {
+    "short": "MP",
+    "title": "Algorithm 524: MP, a Fortran multiple-precision arithmetic package",
+    "year": 1978,
+    "doi": null
+  },
+  "field": "numerics (multiple-precision arithmetic)",
+  "field_class": "numerics",
+  "stack": "Fortran",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The first multiple-precision constant printed by the authors' TEST driver, sqrt(2) to 40 decimal places, with grouping spaces removed.",
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "values": [
+      {
+        "name": "sqrt(2) to 40 decimal places",
+        "paper": "1.4142135623730950488016887242096980785697",
+        "tol_abs": 5e-41,
+        "ours": "1.4142135623730950488016887242096980785697"
+      }
+    ],
+    "reference": {
+      "file": "reports/brent1978-mp-sqrt2/evidence/test1.f",
+      "sha256": "8454bd69ccb2b20f0ca42eb2a64822acb4ce7eaf5e7e6b5650b2a17a2b99e6ef",
+      "archive": "https://www.netlib.org/bmp/test1.f; sha256 8454bd69ccb2b20f0ca42eb2a64822acb4ce7eaf5e7e6b5650b2a17a2b99e6ef"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The unmodified authors' sources did not compile with the pinned compiler because MPUPW indexes beyond its one-character dummy. After the documented machine-dependent compatibility patch and a diagnostic-only ISTKPR stub, the authors' TEST driver completed at -O0. Two clean builds and runs produced the exact registered sqrt(2) string.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The base sandbox had no gfortran (exit 127). After installing GNU Fortran 16.2.0, the authors' unmodified mp.f and test1.f still failed to compile: mp.f's MPUPW declares CHARACTER W and indexes W(2:4), which the compiler rejects. Both attempts are retained.",
+    "log": "reports/brent1978-mp-sqrt2/evidence/original-pinned-attempt.log"
+  },
+  "patch": {
+    "kind": "source",
+    "archive_sha256": null,
+    "compared": 2,
+    "ours": {
+      "modified": ["mp.f"],
+      "removed": [],
+      "added": ["istkpr.f"]
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "LD_LIBRARY_PATH=/work/fortran/lib /work/fortran/bin/x86_64-conda-linux-gnu-gfortran -ffixed-line-length-none -std=legacy -fallow-argument-mismatch -O0 mp.f test1.f istkpr.f -o mp-test"
+    ],
+    "manifests": {
+      "compatibility_patch": "reports/brent1978-mp-sqrt2/impl/mpupw-charlen.patch",
+      "diagnostic_stub": "reports/brent1978-mp-sqrt2/impl/istkpr.f",
+      "registered_source_hashes": "reports/brent1978-mp-sqrt2/evidence/sources.sha256"
+    }
+  },
+  "queue_commit": "3577377d4a663076da6a53a9e4d6f11d10a2f802",
+  "recipe": "reports/brent1978-mp-sqrt2/recipe.sh",
+  "environment": {
+    "micromamba": "2.10.0",
+    "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+    "compiler_package": "gfortran_linux-64 16.2.0",
+    "flags": "-ffixed-line-length-none -std=legacy -fallow-argument-mismatch -O0",
+    "runtime_environment": "LD_LIBRARY_PATH=/work/fortran/lib; GFORTRAN_UNBUFFERED_ALL=1",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Two clean builds and full TEST runs at -O0 produced the exact registered sqrt(2) string; all 33 printed constants match the authors' expected-output comment."
+  },
+  "evidence": [
+    "reports/brent1978-mp-sqrt2/evidence/mp.f",
+    "reports/brent1978-mp-sqrt2/evidence/test1.f",
+    "reports/brent1978-mp-sqrt2/evidence/sources.sha256",
+    "reports/brent1978-mp-sqrt2/evidence/original-attempt.log",
+    "reports/brent1978-mp-sqrt2/evidence/original-attempt.exit",
+    "reports/brent1978-mp-sqrt2/evidence/original-pinned-attempt.log",
+    "reports/brent1978-mp-sqrt2/evidence/original-pinned-attempt.exit",
+    "reports/brent1978-mp-sqrt2/evidence/pass1.log",
+    "reports/brent1978-mp-sqrt2/evidence/pass1-flags.log",
+    "reports/brent1978-mp-sqrt2/evidence/mp-user-guide.txt",
+    "reports/brent1978-mp-sqrt2/evidence/guide.sha256",
+    "reports/brent1978-mp-sqrt2/evidence/environment.txt",
+    "reports/brent1978-mp-sqrt2/evidence/compiler.txt",
+    "reports/brent1978-mp-sqrt2/evidence/micromamba.txt",
+    "reports/brent1978-mp-sqrt2/evidence/build-pass1.log",
+    "reports/brent1978-mp-sqrt2/evidence/build-pass2.log",
+    "reports/brent1978-mp-sqrt2/evidence/run-pass1.txt",
+    "reports/brent1978-mp-sqrt2/evidence/run-pass2.txt",
+    "reports/brent1978-mp-sqrt2/evidence/optimized-diagnostic.log",
+    "reports/brent1978-mp-sqrt2/evidence/optimized-diagnostic.exit",
+    "reports/brent1978-mp-sqrt2/evidence/build-o2.log",
+    "reports/brent1978-mp-sqrt2/evidence/run-o2.txt",
+    "reports/brent1978-mp-sqrt2/impl/mpupw-charlen.patch",
+    "reports/brent1978-mp-sqrt2/impl/istkpr.f"
+  ],
+  "replayed": []
+}

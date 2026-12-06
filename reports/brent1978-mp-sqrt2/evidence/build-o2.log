@@ -1,0 +1,725 @@
+mp.f:1098:61:
+
+ 1098 |    10 format (10h *** lun =, i10, 29h illegal in call to mpchk ***)
+      |                                                             1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:1104:55:
+
+ 1104 |    30 format (8h *** b =, i10, 29h illegal in call to mpchk ***)
+      |                                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:1110:55:
+
+ 1110 |    50 format (8h *** t =, i10, 29h illegal in call to mpchk ***)
+      |                                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:1117:21:
+
+ 1117 |    70 format (36h *** m .le. 4*t in call to mpchk ***)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:1124:21:
+
+ 1124 |    90 format (37h *** b too large in call to mpchk ***)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:1140:0:
+
+ 1140 |      $ 10h *** mxr =, i6, 24h, but should be at least, i6, 5h  ***)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:1149:71:
+
+ 1149 |      $        21h in call to mpchk ***)
+      |                                                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:1158:72:
+
+ 1158 |      $        21h in call to mpchk ***)
+      |                                                                        1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:2890:0:
+
+ 2890 |      $        28h *** expch, chword, onescp =, 11x, a1, 2i4//)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:3350:21:
+
+ 3350 |    80 format (26h *** overflow in mpgam ***)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6087:21:
+
+ 6087 |    10 format (44h *** illegal n or stpr on call to mpres2 ***)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6432:61:
+
+ 6432 |    10 format (10h *** lun =, i10, 30h illegal in call to mpset2 ***)
+      |                                                             1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6438:21:
+
+ 6438 |    30 format (35h *** replace mpis and/or mplarg ***)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6455:21:
+
+ 6455 |    60 format (39h *** decpl .le. 0 in call to mpset2 ***)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6465:0:
+
+ 6465 |      $  12h to at least, i6, 4h ***)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6484:21:
+
+ 6484 |   130 format (22h *** replace mpupw ***)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6618:21:
+
+ 6618 |    10 format (42h *** mpstov called but not implemented ***)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6813:47:
+
+ 6813 |    10 format (4h ***, i10, 32h mp underflows have occurred ***)
+      |                                               1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+mp.f:6645:8:
+
+ 6644 |       do 20 i = 2, t2
+      |                     2
+ 6645 |    20 y(i) = x(i)
+      |        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+mp.f:6645:15:
+
+ 6644 |       do 20 i = 2, t2
+      |                     2
+ 6645 |    20 y(i) = x(i)
+      |               1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+mp.f:4746:8:
+
+ 4745 |       do 10 i = 1, t
+      |                    2
+ 4746 |    10 x(i+2) = it
+      |        1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:5327:8:
+
+ 5326 |       do 170 i = 1, t
+      |                     2
+ 5327 |   170 z(i+2) = a(i)
+      |        1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:1185:8:
+
+ 1184 |       do 10 i = 2, t
+      |                    2
+ 1185 |    10 z(i+1) = 0
+      |        1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:2165:8:
+
+ 2162 |       do 30 k = 2, kh
+      |                     2
+......
+ 2165 |       a(k) = c/j
+      |        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+mp.f:2166:21:
+
+ 2162 |       do 30 k = 2, kh
+      |                     2
+......
+ 2166 |    30 c = b*(c - j*a(k))
+      |                     1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+mp.f:4956:13:
+
+ 4955 |       do 40 i = 1, t
+      |                    2
+ 4956 |       xi = x(i+2)
+      |             1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:81:12:
+
+   80 |       do 70 j = 1, t
+      |                    2
+   81 |       if (x(j+2) - y(j+2)) 100, 70, 140
+      |            1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:81:21:
+
+   80 |       do 70 j = 1, t
+      |                    2 
+   81 |       if (x(j+2) - y(j+2)) 100, 70, 140
+      |                     1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:1546:12:
+
+ 1545 |       do 50 i = 2, t2
+      |                     2
+ 1546 |       if (x(i) - y(i)) 60, 50, 70
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+mp.f:1546:19:
+
+ 1545 |       do 50 i = 2, t2
+      |                     2
+ 1546 |       if (x(i) - y(i)) 60, 50, 70
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+mp.f:1463:8:
+
+ 1462 |    10 do 20 i = 1, y2
+      |                     2
+ 1463 |    20 y(i+2) = 0
+      |        1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:5617:8:
+
+ 5616 |       do 20 i = 1, j
+      |                    2
+ 5617 |    20 y(i+1) = b*x(2*i+1) + x(2*i+2)
+      |        1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+mp.f:5617:19:
+
+ 5616 |       do 20 i = 1, j
+      |                    2
+ 5617 |    20 y(i+1) = b*x(2*i+1) + x(2*i+2)
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:5617:30:
+
+ 5616 |       do 20 i = 1, j
+      |                    2          
+ 5617 |    20 y(i+1) = b*x(2*i+1) + x(2*i+2)
+      |                              1
+Warning: Array reference at (1) out of bounds (4 > 1) in loop beginning at (2)
+mp.f:1316:32:
+
+ 1315 |       do 10 i = 1, t
+      |                    2            
+ 1316 |       dz = db*dz + dble(float(x(i+2)))
+      |                                1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:1690:27:
+
+ 1689 |       do 10 i = 1, t
+      |                    2       
+ 1690 |       rz = rb*rz + float(x(i+2))
+      |                           1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+mp.f:70:19:
+
+   70 |       call mperrm (38hsign not 0, +1 or -1 in call to mpadd$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5104:8:
+
+ 5104 |      $  37hattempted division by zero in mpmulq$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1836:19:
+
+ 1836 |    10 call mperrm (23hj = 0 in call to mpcqm$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:2914:18:
+
+ 2914 |       call mpupk (5h *** , r(i2), 5, j)
+      |                  1
+Warning: Rank mismatch in argument 'source' at (1) (rank-1 and scalar)
+mp.f:2916:18:
+
+ 2916 |       call mpupk (4h ***, r(i+5), 4, j)
+      |                  1
+Warning: Rank mismatch in argument 'source' at (1) (rank-1 and scalar)
+mp.f:2918:36:
+
+ 2918 |       call mpio (r(i2), len+9, lun, 6h(80a1), err)
+      |                                    1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:6495:8:
+
+ 6495 |      $  35hillegal argument in call to mpsetr$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:2305:19:
+
+ 2305 |    10 call mperrm (45hattempted division by zero in call to mpdivi$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6307:34:
+
+ 6307 |       if (base.le.0) call mperrm (31hillegal base in call to mpscal$)
+      |                                  1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1176:8:
+
+ 1176 |      $  29ht too small in call to mpcim$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4991:19:
+
+ 4991 |    70 call mperrm (39hinteger overflow in mpmul, b too large$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4992:19:
+
+ 4992 |    80 call mperrm (38hillegal base b digit in call to mpmul$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:534:9:
+
+  534 |      $   30hp too small in call to mpbern$)
+      |         1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1055:21:
+
+ 1055 |      $  call mperrm (36hillegal arguments in call to mpchgb$)
+      |                     1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1080:8:
+
+ 1080 |      $  30hn too large in call to mpchgb$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:2096:8:
+
+ 2096 |      $  44hattempted division by zero in call to mpdiv$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:3068:8:
+
+ 3068 |      $  41habs(x) not less than 1 in call to mpexp1$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5081:19:
+
+ 5081 |   100 call mperrm (25herror occurred in mpmuli$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1627:19:
+
+ 1627 |    10 call mperrm (24hj = 0 in call to mpcmpq$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6064:8:
+
+ 6064 |      $  44hattempted division by zero in call to mprec$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6473:33:
+
+ 6473 |       call mpupw (tab(i), c, chw)
+      |                                 1
+Warning: Type mismatch in argument 'w' at (1); passed INTEGER(4) to CHARACTER(4)
+mp.f:6473:33:
+
+ 6473 |       call mpupw (tab(i), c, chw)
+      |                                 1
+Warning: Type mismatch in argument 'c' at (1); passed INTEGER(4) to CHARACTER(4)
+mp.f:6594:19:
+
+ 6594 |    10 call mperrm (36hnegative argument in call to mpsqrt$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5736:19:
+
+ 5736 |    20 call mperrm (43hillegal hollerith string in call to mpparm$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5650:8:
+
+ 5650 |      $  28hillegal n in call to mpparc$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6914:39:
+
+ 6914 |       call mpupw (source (i), r(i2), n)
+      |                                       1
+Warning: Type mismatch in argument 'w' at (1); passed INTEGER(4) to CHARACTER(4)
+mp.f:6914:39:
+
+ 6914 |       call mpupw (source (i), r(i2), n)
+      |                                       1
+Warning: Type mismatch in argument 'c' at (1); passed INTEGER(4) to CHARACTER(4)
+mp.f:5380:21:
+
+ 5380 |      $  call mperrm (36hn and/or p illegal in call to mpout$)
+      |                     1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:2357:8:
+
+ 2357 |      $  35hdivision by zero in call to mpdivl$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4556:19:
+
+ 4556 |    10 call mperrm (32hn not positive in call to mplni$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4606:19:
+
+ 4606 |    80 call mperrm (29hn too large in call to mplni$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4676:8:
+
+ 4676 |      $  33habs(x) .ge. 1/b in call to mplns$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4708:21:
+
+ 4708 |      $  call mperrm (41hnewton iteration not converging in mplns$)
+      |                     1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:2438:34:
+
+ 2438 |       if (xs .eq. 0) call mperrm (23hx zero in call to mpei$)
+      |                                  1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4345:8:
+
+ 4345 |      $  30hx nonpositive in call to mpln$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4242:19:
+
+ 4242 |       call mpsuba (2h10, 2h00, mxint)
+      |                   1
+Warning: Rank mismatch in argument 'x' at (1) (rank-1 and scalar)
+mp.f:4242:25:
+
+ 4242 |       call mpsuba (2h10, 2h00, mxint)
+      |                         1
+Warning: Rank mismatch in argument 'y' at (1) (rank-1 and scalar)
+mp.f:4243:19:
+
+ 4243 |       call mpsuba (2h01, 2h00, mx)
+      |                   1
+Warning: Rank mismatch in argument 'x' at (1) (rank-1 and scalar)
+mp.f:4243:25:
+
+ 4243 |       call mpsuba (2h01, 2h00, mx)
+      |                         1
+Warning: Rank mismatch in argument 'y' at (1) (rank-1 and scalar)
+mp.f:3517:21:
+
+ 3517 |      $  call mperrm (37hx or y non-integer in call to mpgcda$)
+      |                     1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:3528:8:
+
+ 3528 |      $  35hx or y too large in call to mpgcda$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5590:19:
+
+ 5590 |       call mperrm (37hcall to mpovfl, mp overflow occurred$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4415:8:
+
+ 4415 |      $  27hx .le. 0 in call to mplngm$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:3385:33:
+
+ 3385 |       if (j .eq. 0) call mperrm (24hj = 0 in call to mpgamq$)
+      |                                 1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:3399:8:
+
+ 3399 |      $  39hi/j zero or negative in call to mpgamq$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:3449:19:
+
+ 3449 |    70 call mperrm (30hj too large in call to mpgamq$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5887:8:
+
+ 5887 |      $  38hx = 0 and n negative in call to mppwr$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6171:33:
+
+ 6171 |    10 if (n .eq. 0) call mperrm (24hn = 0 in call to mproot$)
+      |                                 1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6174:31:
+
+ 6174 |       if (n.lt.0) call mperrm (37hx = 0 and n .lt. 0 in call to mproot$)
+      |                               1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6177:8:
+
+ 6177 |      $  38hx .lt. 0 and n even in call to mproot$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6273:19:
+
+ 6273 |   120 call mperrm (35hiteration not converging in mproot$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1710:8:
+
+ 1710 |      $  39hfloating-point over/underflow in mpcmr$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1391:8:
+
+ 1391 |      $  33hillegal outbas on call to mpcmef$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1416:8:
+
+ 1416 |      $  42herror in mpcmef, maybe exponent too large$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5255:8:
+
+ 5255 |      $  38hsign not 0, +1 or -1 in call to mpnzr$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1337:8:
+
+ 1337 |      $  39hfloating-point over/underflow in mpcmd$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:618:19:
+
+  618 |    10 call mperrm (34hnu or x illegal in call to mpbes2$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6019:19:
+
+ 6019 |    20 call mperrm (33hj = 0 or l = 0 in call to mpqpwr$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6030:8:
+
+ 6030 |      $  56hi=0 and k/l.lt.0, or j=0 and k/l.gt.0 in call to mpqpwr$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:267:33:
+
+  267 |       if (n .le. 1) call mperrm (27hn .le. 1 in call to mpart1$)
+      |                                 1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:3263:43:
+
+ 3263 |    40 call mpio (r(i2), fwidth, mpparn(4), 9h(1x,70a1), err)
+      |                                           1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:3265:8:
+
+ 3265 |      $  43herror return from mpio, called from mpfout$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5526:33:
+
+ 5526 |       if (p .lt. 4) call mperrm (27hp .lt. 4 in call to mpoute$)
+      |                                 1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:2266:19:
+
+ 2266 |       call mperrm (36hinteger overflow occurred in mpdiv3$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5916:19:
+
+ 5916 |    10 call mperrm (29hx negative in call to mppwr2$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5919:8:
+
+ 5919 |      $  43hx zero and y nonpositive in call to mppwr2$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4169:21:
+
+ 4169 |      $  call mperrm (37hi, j or k too large in call to mplni$)
+      |                     1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:2217:19:
+
+ 2217 |   150 call mperrm (40hinteger overflow in mpdiv2, b too large$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:16:8:
+
+   16 |      $  37h(8x,13a1,4(1x,10a1)/(10x,5(1x,10a1))), err)
+      |        1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:17:28:
+
+   17 |       if (err) call mperrm (32herror return from mpio in mp40d$)
+      |                            1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:333:19:
+
+  333 |    10 call mperrm (32habs(x) .gt. 1 in call to mpasin$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:721:8:
+
+  721 |      $  35habs(x) too large in call to mpbesj$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:784:8:
+
+  784 |      $  36habs(nu) too large in call to mpbesj$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:858:8:
+
+  858 |      $  45herror in hollerith constant in call to mpcam$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:978:8:
+
+  978 |      $  36hillegal arguments on call to mpcheb$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1013:8:
+
+ 1013 |      $  36hillegal arguments on call to mpchev$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1995:8:
+
+ 1995 |      $  40hdigit position illegal in call to mpdgb$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:1997:16:
+
+ 1997 |      $  mperrm (37hdigit value illegal in call to mpdgb$)
+      |                1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:2393:28:
+
+ 2393 |       call mpio (x, 1, lun, 7h(1x,i2), err)
+      |                            1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:2402:8:
+
+ 2402 |      $  30h(1x,i2,i12,4x,50i1/(19x,50i1)), err)
+      |        1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:2404:8:
+
+ 2404 |      $  30h(1x,i2,i12,4x,25i2/(19x,25i2)), err)
+      |        1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:2406:8:
+
+ 2406 |      $  30h(1x,i2,i12,4x,17i3/(19x,17i3)), err)
+      |        1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:2408:8:
+
+ 2408 |      $  30h(1x,i2,i15,4x,12i4/(22x,12i4)), err)
+      |        1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:2410:8:
+
+ 2410 |      $  30h(1x,i2,i23,4x,4i10/(30x,4i10)), err)
+      |        1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:2411:28:
+
+ 2411 |       if (err) call mperrm (33herror return from mpio in mpdump$)
+      |                            1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:3178:42:
+
+ 3178 |       call mpio (r(i2), inrecl, (-lunit), 6h(80a1), err)
+      |                                          1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:3182:8:
+
+ 3182 |      $  42herror return from mpin, called from mpfin$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:3333:19:
+
+ 3333 |    50 call mperrm (44hx zero or negative integer in call to mpgam$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4303:19:
+
+ 4303 |    10 call mperrm (25hx .lt. 0 in call to mpli$)
+      |                   1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4309:8:
+
+ 4309 |      $  25hx .eq. 1 in call to mpli$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4488:8:
+
+ 4488 |      $  27hx .le. 0 in call to mplngs$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:4527:21:
+
+ 4527 |      $  call mperrm (39hiteration failed to converge in mplngs$)
+      |                     1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:5853:8:
+
+ 5853 |      $  27hn .le. 0 in call to mppoly$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6708:8:
+
+ 6708 |      $  34htan(x) too large in call to mptan$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6825:47:
+
+ 6825 |       call mpio (r(i2), (r(sv)+3)/2, (-lunit), 1hu, err)
+      |                                               1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:6826:28:
+
+ 6826 |       if (err) call mperrm (33herror return from mpio in mpunfr$)
+      |                            1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6842:44:
+
+ 6842 |       call mpio (r(i2), (r(sv)+3)/2, lunit, 1hu, err)
+      |                                            1
+Warning: Rank mismatch in argument 'iform' at (1) (rank-1 and scalar)
+mp.f:6843:28:
+
+ 6843 |       if (err) call mperrm (33herror return from mpio in mpunfw$)
+      |                            1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:6987:8:
+
+ 6987 |      $  35hillegal argument in call to mpzeta$)
+      |        1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+mp.f:7071:21:
+
+ 7071 |      $  call mperrm (43herror occurred in mpzeta, result incorrect$)
+      |                     1
+Warning: Rank mismatch in argument 'a' at (1) (rank-1 and scalar)
+test1.f:69:66:
+
+   69 |      $        11h,  digits =, i3 ///)
+      |                                                                  1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+test1.f:155:61:
+
+  155 |      $          23h words of working space //)
+      |                                                             1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature

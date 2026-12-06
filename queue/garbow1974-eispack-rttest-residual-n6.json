@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "EISPACK — A package of matrix eigensystem routines",
+    "authors": ["Burton S. Garbow"],
+    "year": 1974,
+    "doi": "10.1016/0010-4655(74)90086-1",
+    "url": "https://doi.org/10.1016/0010-4655(74)90086-1"
+  },
+  "code": {
+    "url": "https://netlib.org/eispack/",
+    "commit": "Netlib directory sources fetched 2026-12-06; EISPACK test driver ex/rttest.f sha256 89b4ff75445580778db395c6598577de4a4e9e1ec87b77ec824a88fe6c49ec09; shipped ex/rt.d reference sha256 ad651c9e7486ad73200f4c2e7b5d77b91d3ab1ff203af9297c079cbf07b9c602",
+    "note": "The Netlib index links the EISPACK Fortran source collection and ex test directory. The rttest.f driver computes the TQL2 residual statistic and prints its three-decimal value. No source was executed during scouting."
+  },
+  "field": "numerics (matrix eigensystems)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Netlib EISPACK test directory, ex/rt.d, first order-6 real-tridiagonal test row; the TQL2 performance column is explained in ex/rt.l as a residual-based measure.",
+    "reference": {
+      "file": "ex/rt.d (Netlib EISPACK test output)",
+      "sha256": "ad651c9e7486ad73200f4c2e7b5d77b91d3ab1ff203af9297c079cbf07b9c602",
+      "archive": "https://netlib.org/eispack/ex/ (Netlib EISPACK test-directory listing; reference member https://netlib.org/eispack/ex/rt.d, SHA256 ad651c9e7486ad73200f4c2e7b5d77b91d3ab1ff203af9297c079cbf07b9c602; listing snapshot is preserved in .mishe-tauftauf/artifacts/scout/eispack/ex.index)."
+    },
+    "metric": "TQL2 normalized residual performance statistic for the first order-6 real tridiagonal matrix, as printed to three decimal places by the EISPACK test driver.",
+    "paper_value": "Shipped reference output: 0.086; no paper-text value is used.",
+    "values": [
+      {
+        "name": "EISPACK TQL2 residual statistic, order 6",
+        "paper": 0.086,
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.0005,
+      "basis": "Fixed before any run at half one unit in the last printed decimal of the shipped three-decimal reference. The driver computes the statistic as the residual divided by EPSLON(10*N); the printed value is compared at its stated precision."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes; the included EISPACK eigenvalue/eigenvector test driver uses matrices of order at most 20.",
+    "data_size": "Small; the Netlib test directory contains source, fixed test inputs and expected output; no external dataset is required.",
+    "data_licence": "No licence statement located in the Netlib EISPACK index or readme."
+  },
+  "why": "The 1974 paper describes the EISPACK Fortran eigensystem package, and Netlib preserves its test driver and printed reference output; the selected residual statistic requires running the numerical path and is not an input echo or closed-form value.",
+  "registered": "2026-12-06T04:20:00Z"
+}

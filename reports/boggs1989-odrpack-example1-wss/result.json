@@ -30,11 +30,11 @@
   "basis": "original",
   "verdict": "reproduced",
   "cause": null,
-  "attempt": "The authors\u2019 unmodified ODRPACK 2.01 TEST driver compiled with GNU Fortran 16.2.0 and produced the registered Example 1 final weighted sum of squares. Two clean runs produced 7.53263957E-04.",
+  "attempt": "The authors’ unmodified ODRPACK 2.01 TEST driver compiled with GNU Fortran 16.2.0 and produced the registered Example 1 final weighted sum of squares. Two clean runs produced 7.53263957E-04.",
   "original_attempt": {
     "tried": true,
     "outcome": "succeeded",
-    "reason": "The first sandbox compile could not start because gfortran was absent (exit 127). After installing gfortran 16.2.0 inside the sandbox, the authors\u2019 sources compiled and the unmodified TEST driver completed; no source workaround was needed.",
+    "reason": "The first sandbox compile could not start because gfortran was absent (exit 127). After installing gfortran 16.2.0 inside the sandbox, the authors’ sources compiled and the unmodified TEST driver completed; no source workaround was needed.",
     "log": "reports/boggs1989-odrpack-example1-wss/evidence/original-attempt.log"
   },
   "queue_commit": "5247111ba4fc83ccdd9dbc9301a7e2a09ae4744c",
@@ -50,7 +50,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "Two clean recipe passes produced the registered weighted sum 7.53263957E-04."
   },
@@ -70,5 +70,17 @@
     "reports/boggs1989-odrpack-example1-wss/evidence/pass1.log",
     "reports/boggs1989-odrpack-example1-wss/evidence/pass2.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T01:38:09Z",
+      "kind": "clean",
+      "values": {
+        "Example 1 final weighted sum of squares": 0.000753263957
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/boggs1989-odrpack-example1-wss/evidence/replay-2026-12-06T013809Z.log",
+      "seconds": 72
+    }
+  ]
 }

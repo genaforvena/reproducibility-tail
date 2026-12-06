@@ -1,0 +1,71 @@
+{
+  "paper": {
+    "short": "penzl1999-lyapack-lrcf-adi-residual",
+    "title": "LYAPACK: A MATLAB Toolbox for Large Lyapunov and Riccati Equations, Model Reduction Problems, and Linear–Quadratic Optimal Control Problems: Users’ Guide (Version 1.0)",
+    "year": 1999,
+    "doi": null
+  },
+  "field": "numerics (large sparse Lyapunov equations)",
+  "field_class": "numerics",
+  "stack": "MATLAB/Octave (LYAPACK 1.0 authors' code)",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Appendix C.2.2 reports an approximately 1.4e-15 normalized residual after 43 LRCF-ADI steps for demo_l1's generated 400-dimensional finite-difference problem.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Normalized Lyapunov residual norm in demo_l1",
+        "paper": 1.4e-15,
+        "tol_abs": 5e-16,
+        "ours": 7.3956977918319252e-7
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The exact recipe ran the authors' demo in clean sandbox environments. GNU Octave 10.3.0 produced 2.609518e-7 after 28 steps; GNU Octave 8.4.0 produced 7.3956977918319252e-7 after 26 steps. Both differ from the registered 1.4e-15 by far more than 5e-16. The untouched demo first failed at its obsolete flops diagnostic; impl/flops.m supplies a zero-valued compatibility shim for that diagnostic only. The numerical source path is otherwise unchanged. The specific cause within the numerical path is not isolated.",
+  "queue_commit": "fc8a28f584bdb29499e9fabee1702e8630a51e03",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "In GNU Octave 10.3.0 the unmodified authors' demo stops at line 48 because the historical flops diagnostic is undefined. Toolchain installation was attempted in the sandbox before patching; the failure is preserved.",
+    "log": "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "Two clean invocations of the pinned Octave 8.4.0 recipe matched exactly. An independent Octave 10.3.0 run also fell outside the registered tolerance, confirming the non-reproduction in a second environment."
+  },
+  "environment": {
+    "sandbox": "tools/sandbox.sh",
+    "source_url": "https://www.netlib.org/lyapack/lyapack.tar.gz",
+    "archive_sha256": "ecedbb81fadfc68475659df9a4b18c64f8635d11d6fb0f56a288d49aef44eca4",
+    "recipe_octave": "GNU Octave 8.4.0",
+    "confirmation_octave": "GNU Octave 10.3.0",
+    "micromamba_version": "2.10.0",
+    "micromamba_sha256": "701f39c06f8e6a670a0e186c8479b9e5c0502a2f0cda6cef65d83bdd2875e8bd",
+    "recipe_package_lock": "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/environment-octave84.explicit",
+    "patch": "reports/penzl1999-lyapack-lrcf-adi-residual/impl/flops.m"
+  },
+  "recipe": "reports/penzl1999-lyapack-lrcf-adi-residual/recipe.sh",
+  "evidence": [
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/fetch.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/source-inspection.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/original-attempt.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/flops-uses.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/guide-claim-context.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/patched-run-1.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/patched-run-2.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/toolchain-install.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/toolchain-alt-install.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/environment-octave84.txt",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/environment-octave84.explicit",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/recipe-pass1.log",
+    "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/recipe-pass2.log"
+  ],
+  "replayed": []
+}

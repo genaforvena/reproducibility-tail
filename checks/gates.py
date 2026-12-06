@@ -156,7 +156,7 @@ def extraction_problems(repo: Path, rid: str, r: dict, qrel) -> list[str]:
             bad.append(f"{rid}: the build step of recipe.sh edits files in place ({hit}): not build-only")
     want = ""
     if qrel is not None:
-        want = verify_sources.archive_sha(json.loads((repo / qrel).read_text(encoding="utf-8")))
+        want = verify_sources.archive_sha(json.loads((repo / qrel).read_text(encoding="utf-8")), x.get("file"))
     if not want or p.get("archive_sha256") != want:
         bad.append(f"{rid}: patch.archive_sha256 must equal the sha256 registered in the queue entry's code.archive")
     return bad

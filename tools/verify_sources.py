@@ -144,10 +144,18 @@ def classify_extraction(ours: dict, mid: dict, extracted: str, range_sha: str, c
     return "extraction" if all(norm(c) in norm(region) for c in commands) else "source"
 
 
-def archive_sha(queue_entry: dict) -> str:
-    """The sha256 the queue entry registers for the archive: code.archive, else the .gz hash named in code.commit."""
+def archive_sha(queue_entry: dict, file_name: str | None = None) -> str:
+    """The sha256 registered for a code archive or named file in code.archive."""
     code = queue_entry.get("code") or {}
-    m = re.search(r"sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", str(code.get("archive", "")), re.IGNORECASE)
+    archive = str(code.get("archive", ""))
+    if file_name and re.search(r"\bno packed archive\b", archive, re.IGNORECASE):
+        # Some registrations pin several standalone files in one archive field
+        # without an enclosing archive hash. Bind extraction to its named file.
+        for part in re.split(r"[;,]", archive):
+            if re.search(rf"(?<![\w.-]){re.escape(file_name)}(?![\w.-])", part):
+                m = re.search(r"([0-9a-f]{64})", part, re.IGNORECASE)
+                return m.group(1).lower() if m else ""
+    m = re.search(r"sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", archive, re.IGNORECASE)
     if not m:
         m = re.search(r"\.(?:gz|zip)\b[^;]*?sha[- ]?256\s*[:=]?\s*([0-9a-f]{64})", str(code.get("commit", "")), re.IGNORECASE)
     if not m:
@@ -180,7 +188,9 @@ def record(repo: Path, rid: str, pre_p: Path, mid_p: Path, post_p: Path, command
     qp = repo / "queue" / f"{rid}.json"
     qp = qp if qp.exists() else repo / "queue" / "withdrawn" / f"{rid}.json"
     kind = classify(ours, commands, region)
-    patch = {"kind": kind, "archive_sha256": archive_sha(json.loads(qp.read_text(encoding="utf-8"))),
+    patch = {"kind": kind, "archive_sha256": archive_sha(
+                 json.loads(qp.read_text(encoding="utf-8")),
+                 extraction["archive_file"].name if extraction is not None else None),
              "compared": ours["compared"], "ours": {k: ours[k] for k in ("modified", "removed", "added")},
              "tool": tool_changes(mid, post), "build_commands": commands,
              "manifests": {n: f"reports/{rid}/evidence/manifest.{n}" for n in ("pre", "mid", "post")}}

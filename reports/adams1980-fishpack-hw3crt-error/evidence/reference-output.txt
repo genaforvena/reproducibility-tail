@@ -1,0 +1,4 @@
+the output from the ncar control data 7600 was
+
+                                ierror = 0
+                  discretization error = 9.64802e-03

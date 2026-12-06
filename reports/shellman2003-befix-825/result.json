@@ -62,6 +62,17 @@
       "why": "agrees with the record",
       "log": "reports/shellman2003-befix-825/evidence/replay-2026-11-27T184056Z.log",
       "seconds": 109
+    },
+    {
+      "utc": "2026-12-06T21:53:33Z",
+      "kind": "clean",
+      "values": {
+        "BEFIX_AVG_EVALS_EPS1E-4_Q1": 20.417255
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/shellman2003-befix-825/evidence/replay-2026-12-06T215333Z.log",
+      "seconds": 101
     }
   ],
   "evidence": [

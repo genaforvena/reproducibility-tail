@@ -1,0 +1,74 @@
+== fetch: 825.gz (sha256 checked), shar unpacked with /bin/sh into /work/pre
+825.gz: OK
+unpack_exit=0
+/work/pre/C/Drivers/bigtest.res
+/work/pre/C/Drivers/driver.c
+/work/pre/C/Drivers/smalltest.res
+/work/pre/C/Src/src.c
+/work/pre/Doc/readme
+== manifest pre (right after unpack, before any patch or build)
+2
+== G1 original attempt: the readme's documented command, unchanged, in a copy of C/Drivers (no fp.c in the archive)
+gcc_exit=1
+cc1: fatal error: fp.c: No such file or directory
+compilation terminated.
+ls: cannot access 'fp': No such file or directory
+== manifest mid (immediately before the build; the archive is used as shipped)
+== build pass 1: the readme's compile on the archive's own files, -O2; pass 2: -O0 in a second build directory
+build_exit=0
+/work/pre/C/Drivers/driver.c: In function ‘f’:
+/work/pre/C/Drivers/driver.c:331:7: warning: implicit declaration of function ‘exit’ [-Wimplicit-function-declaration]
+  331 |       exit(-1);
+      |       ^~~~
+/work/pre/C/Drivers/driver.c:4:1: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+    3 | #include <limits.h>
+  +++ |+#include <stdlib.h>
+    4 | 
+/work/pre/C/Drivers/driver.c:331:7: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  331 |       exit(-1);
+      |       ^~~~
+/work/pre/C/Drivers/driver.c:331:7: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+/work/pre/C/Drivers/driver.c: In function ‘report_test’:
+/work/pre/C/Drivers/driver.c:383:58: warning: format ‘%d’ expects argument of type ‘int’, but argument 2 has type ‘ulong’ {aka ‘long long unsigned int’} [-Wformat=]
+  383 |       if (output) printf("total number of evaluations = %d\n", total);
+      |                                                         ~^     ~~~~~
+      |                                                          |     |
+      |                                                          int   ulong {aka long long unsigned int}
+      |                                                         %lld
+/work/pre/C/Drivers/driver.c: In function ‘main’:
+/work/pre/C/Drivers/driver.c:544:11: warning: ignoring return value of ‘scanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  544 |           scanf("%c", &answer);
+      |           ^~~~~~~~~~~~~~~~~~~~
+/work/pre/C/Drivers/driver.c: In function ‘f’:
+/work/pre/C/Drivers/driver.c:331:7: warning: implicit declaration of function ‘exit’ [-Wimplicit-function-declaration]
+  331 |       exit(-1);
+      |       ^~~~
+/work/pre/C/Drivers/driver.c:4:1: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+    3 | #include <limits.h>
+  +++ |+#include <stdlib.h>
+    4 | 
+/work/pre/C/Drivers/driver.c:331:7: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  331 |       exit(-1);
+      |       ^~~~
+/work/pre/C/Drivers/driver.c:331:7: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+/work/pre/C/Drivers/driver.c: In function ‘report_test’:
+/work/pre/C/Drivers/driver.c:383:58: warning: format ‘%d’ expects argument of type ‘int’, but argument 2 has type ‘ulong’ {aka ‘long long unsigned int’} [-Wformat=]
+  383 |       if (output) printf("total number of evaluations = %d\n", total);
+      |                                                         ~^     ~~~~~
+      |                                                          |     |
+      |                                                          int   ulong {aka long long unsigned int}
+      |                                                         %lld
+-rwx------ 1 mesh-home mesh-home 24840 Dec  6 21:53 /work/build/driver
+-rwx------ 1 mesh-home mesh-home 29248 Dec  6 21:53 /work/build2/driver
+== manifest post (after the build)
+== record the patch as build-only (exit 0 = no source changed before the build)
+shellman2003-befix-825: patch kind build-only: compared 2; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+record_exit=0
+== run: the large test (argument 1, no prompt), each pass in its own directory; the shipped input is none
+driver_exit_build=0
+driver_exit_build2=0
+== values: the first BEFix block (epsilon 0.0001, q 1, residual) in each pass and in the shipped reference
+bigtest.shipped.txt: avg=20.417255 header_line=5
+out.build.txt: avg=20.417255 header_line=4
+out.build2.txt: avg=20.417255 header_line=4
+VALUE BEFIX_AVG_EVALS_EPS1E-4_Q1 20.417255

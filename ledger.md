@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-265 papers attempted.
+266 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 54 |
+| A | authors' code, run clean | 55 |
 | B | authors' code with build fixes | 114 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 14 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 180, other 5, physics 28, statistics 45
-By stack: C/C++ 34, Fortran 161, Java 2, MATLAB/Octave 21, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 82, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 180, other 5, physics 28, statistics 46
+By stack: C/C++ 34, Fortran 161, Java 2, MATLAB/Octave 21, Python 2, R 29, not-stated 13, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 65, 2000 55, 2010 83, 2020 1, unclassified 2
 
 Data as of 2026-12-06T11:52:21Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-06T11:52:21Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-265 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+266 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1429 candidates considered from 4 of 4 frames: 263 attempted (18%), 211 unreachable, 955 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 150 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 62 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 150 (did not run), not-possible 33 (no code exists to run), partial 20 (ran only through a workaround or for part of the claim), succeeded 63 (ran as documented).
 
 ## Results
 
@@ -385,6 +385,7 @@ Authors' original artifact, among all attempted papers: failed 150 (did not run)
 | [castruccio-huser-genton2015-reich-shaby-rre-alpha-q2](reports/castruccio-huser-genton2015-reich-shaby-rre-alpha-q2/result.md) | statistics · 2015 · MATLAB/Octave | Section 4.2, Table 1, Reich–Shaby model, tau=0.1, alpha=0.3, q=2; registered seed 1. (Root relative efficiency, alpha-hat, tau=0.1, alpha=0.3, q=2) | 76 ± 5 | – | – | – | not-applicable | · · · · | - | blocked | never clean |
 | [celledoni2010-frb-903](reports/celledoni2010-frb-903/result.md) | numerics · 2010 · Fortran | Line 14 of the shipped reference output Fortran77/Drivers/out_example0.dat (inside 903.zip): the first component of the output angular momentum PIOUT(1) after one exact step (Np = 0) of length h = 0.1 for the free rigid body, from init_example0.dat. Registered value -0.7088447919224319, absolute tolerance 1e-10, fixed before any run. The claim is the code's own printed output, not a table value from the paper. (PIOUT1_h0p1) [shipped reference output] | -0.708845 ± 1e-10 | -0.708845 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [chase1969-filon-quadrature-353-corrected](reports/chase1969-filon-quadrature-353-corrected/result.md) | numerics · 1969 · Fortran | The FSER1 approximate value for the driver’s first integral case, F(X)=1 and M=1, taken from the shipped output reference. (FSER1 approximate integral, F(X)=1, M=1) [shipped reference output] | -4.28771e-08 ± 5e-14 | -4.28771e-08 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [chavent2014-pcamixdata-housing-cum-inertia-dim2](reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/result.md) | statistics · 2014 · R | Section 3.5, printed output of res.pcamix$eig for gironde$housing, dim 2, Cumulative column. (housing_cumulative_inertia_dim2_percent) | 71.9231 ± 5e-06 | 71.9231 | 0 | 0% | original | ✓ · ✓ · | A | reproduced | never clean |
 | [chen1998-pad3-o-ni-90-0](reports/chen1998-pad3-o-ni-90-0/result.md) | physics · 1998 · Fortran | Test run output, p. 99, pattern.dat first row: O-1s intensity at theta=90 degrees and phi=0 degrees for 60 eV photoemission from O/Ni(001)-p(2x2). (PAD3 O-1s intensity (theta=90, phi=0)) | 0.11 ± 0.0005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [cintra-de-oliveira-tavora-campello2015-ffht-8-complexity](reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/result.md) | numerics · 2015 · not-stated | Section 3.3, Table 2, Proposed algorithm, 8-point FFHT: total finite-field multiplications plus additions M(8)+A(8). (Total arithmetic operations for proposed 8-point FFHT) | 24 ± 0 | 24 | 0 | exact | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-04 ok |
 | [clemm1969-mathieu-352](reports/clemm1969-mathieu-352/result.md) | numerics · 1969 · Fortran | a_5(5), the even Mathieu characteristic value at R = 5, Q = 5, as printed in the Computed column of TEST05 in the shipped reference output res. Registered tolerance: abs 1e-5. (a_5(5) (even)) [shipped reference output] | 25.55 ± 1e-05 | 25.55 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |

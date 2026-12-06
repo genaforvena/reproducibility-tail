@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "chavent2014-pcamixdata-housing-cum-inertia-dim2",
+    "title": "Multivariate Analysis of Mixed Data: The R Package PCAmixdata",
+    "year": 2014,
+    "doi": null
+  },
+  "field": "statistics (multivariate analysis of mixed data)",
+  "stack": "R 4.4.3 (conda-forge explicit lock), authors' PCAmixdata 3.1 source archive",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 3.5, printed output of res.pcamix$eig for gironde$housing, dim 2, Cumulative column.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "housing_cumulative_inertia_dim2_percent",
+        "paper": 71.92309,
+        "tol_abs": 0.000005,
+        "ours": 71.92309
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Fetched the queue-pinned PCAmixdata 3.1 source archive inside tools/sandbox.sh --fetch and verified SHA-256 70d79c479ce86e6541c8c17e5d8cd0f8129beef4788f376b336072c896d5993a. Installed the unmodified package with R 4.4.3 from the saved conda-forge explicit lock, then ran the authors' shipped inst/doc/PCAmixdata.R vignette in two fresh Rscript processes. Both produced cumulative inertia 71.92309 for dimension 2, equal to the registered paper value. No patch or reimplementation was used.",
+  "queue_commit": "74374a2257a3d7728656eef2aa37720b23a5faa5",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors' unchanged PCAmixdata 3.1 source installed successfully and its shipped vignette completed in the sandbox, printing the registered cumulative inertia. The first shell setup errors stopped before package code ran and are documented separately.",
+    "log": "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "The authors' shipped vignette printed 71.92309; the recipe runs it twice in independent Rscript processes and checks exact equality before printing VALUE."
+  },
+  "recipe": "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/recipe.sh",
+  "evidence": [
+    "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/evidence/original-attempt.log",
+    "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/evidence/setup-attempts.md",
+    "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/evidence/recipe-run.log",
+    "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/evidence/conda-explicit.txt",
+    "reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/result.md"
+  ],
+  "replayed": []
+}

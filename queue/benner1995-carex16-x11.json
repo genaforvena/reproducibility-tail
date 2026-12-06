@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "A Collection of Benchmark Examples for the Numerical Solution of Algebraic Riccati Equations I: Continuous-Time Case",
+    "authors": [
+      "Peter Benner",
+      "Alan J. Laub",
+      "Volker Mehrmann"
+    ],
+    "year": 1995,
+    "venue": "Technical Report SPC 95_22, TU Chemnitz-Zwickau (FRG), 1995",
+    "doi": null,
+    "url": "ftp://ftp.tu-chemnitz.de/pub/Local/mathematik/Benner/blm1.ps.Z (preprint URL cited in Netlib archive README)"
+  },
+  "code": {
+    "url": "https://www.netlib.org/control/carex_f.tgz",
+    "commit": "Netlib CAREX Fortran 77 archive fetched 2026-12-06; sha256 df5738c41dadd173fbf28dd3323bada65824cb783eaa4baae38ec864f7532e44",
+    "note": "The archive includes SOURCE/carex.f, EXAMPLES/example.f, fixed sample inputs carex16.d and the author's sample reference output carex16.r. CAREX example 16 computes X using cosine, square-root and dot-product operations. The README does not state a code licence."
+  },
+  "field": "numerics (continuous-time algebraic Riccati equation benchmark generation)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "The shipped example input carex16.d selects example 16 with N=6. In the corresponding carex16.r sample reference output, the first diagonal entry of the generated solution matrix X is printed as 0.3793.",
+    "reference": {
+      "file": "carex_f/EXAMPLES/carex16.r (member of the Netlib carex_f.tgz archive)",
+      "sha256": "97e9cf849466a9901de2a80b96051eccfef6c031b0aac8c9a3419e227843ae39",
+      "archive": "https://www.netlib.org/control/carex_f.tgz; sha256 df5738c41dadd173fbf28dd3323bada65824cb783eaa4baae38ec864f7532e44"
+    },
+    "metric": "X(1,1), the first diagonal entry of the generated CARE solution matrix for Laub 1979 example 5 (circulant matrices), N=6.",
+    "paper_value": "Shipped reference output: 0.3793; no paper-text value is used.",
+    "values": [
+      {
+        "name": "CARE example 16 X(1,1)",
+        "paper": 0.3793,
+        "tol_abs": 0.00005
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.00005,
+      "basis": "Fixed before any run at half one unit in the last printed decimal of the four-decimal reference. The claim exercises CAREX's trigonometric, square-root and dot-product path for the circulant solution generator; those floating-point operations and their build/runtime path are the subject of this artifact match. Do not loosen after a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute; example size N=6 and no external dataset",
+    "data_size": "The complete source archive is about 1 MB; case-16 input is shipped inside it.",
+    "data_licence": "No external data. The archive README does not state a source-code licence."
+  },
+  "why": "The 1995 paper introduces a reusable benchmark collection and the public Fortran 77 archive computes its continuous-time CARE examples; case 16 uses a trigonometric spectral construction for a circulant solution and ships a deterministic reference output. The claim checks that computed path against the authors' preserved output, rather than testing a closed-form answer by itself.",
+  "registered": "2026-12-06T03:57:00Z"
+}

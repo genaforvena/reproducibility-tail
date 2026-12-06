@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Bayesian computational algorithms for social network analysis",
+    "authors": ["Alberto Caimo", "Isabella Gollini"],
+    "year": 2015,
+    "doi": "",
+    "url": "https://arxiv.org/abs/1504.03152v1"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/Bergm/Bergm_3.0.1.tar.gz",
+    "commit": "Bergm 3.0.1 archive SHA256 82c279e7395d3e4213874e8c9752fbf707b7ba476f09541bb75623f7d4c5fdd9",
+    "archive": "Bergm_3.0.1.tar.gz; the paper identifies package version 3.0.1 and includes the R call and bergm.output command in Section 1.5.1"
+  },
+  "field": "statistics (Bayesian social network analysis)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 1,
+    "seed_note": "The chapter does not state its original seed. Fix R's RNG with set.seed(1) immediately before the printed Bergm 3.0.1 example; static inspection confirms this implementation uses R runif() and sample().",
+    "location": "Section 1.5.1, Bergm example output, posterior mean table, Chain 1, theta1 (edges): -2.3512134.",
+    "metric": "Chain 1 posterior mean for the edges coefficient in the Dolphin network ERGM y ~ edges + gwnsp(.6, fixed=TRUE) + gwesp(.6, fixed=TRUE), using Bergm 3.0.1, 1200 main iterations, 3000 auxiliary iterations and the chapter's supplied code.",
+    "paper_value": -2.3512134,
+    "values": [
+      {
+        "name": "dolphins_chain1_edges_mean_seed_1",
+        "paper": -2.3512134,
+        "tol_abs": 0.1
+      }
+    ],
+    "tolerance": {
+      "abs": 0.1,
+      "basis": "Fixed before any run. The article does not publish its RNG seed; 0.1 allows for a different fixed MCMC stream while remaining below one third of the reported chain posterior standard deviation (0.33244522)."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 30,
+    "basis": "The chapter reports nine chains of 1200 iterations and auxiliary simulations of 3000; allow setup time for the archived R package and its dependencies.",
+    "data_size": "The Dolphin edge list is publicly downloaded from the UCI Network Data Repository by the paper's code; under 1 MB.",
+    "data_licence": "Publicly accessible UCI Network Data Repository dataset; no data archive is redistributed by this entry."
+  },
+  "why": "The chapter supplies runnable R code for a real network and a numerical posterior estimate, and identifies the archived package version used to produce it.",
+  "registered": "2026-12-06T22:29:00Z"
+}

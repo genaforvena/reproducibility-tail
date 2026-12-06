@@ -42,11 +42,17 @@
     "archive_sha256": "de86d9db55e39052f34b304c2d0d8f9724652626e083c44f702162a2082cde8c",
     "compared": 1,
     "ours": {
-      "modified": ["TIMER=ETIME(TMP(1)) to TIMER=ETIME(TMP)"],
+      "modified": [
+        "TIMER=ETIME(TMP(1)) to TIMER=ETIME(TMP)"
+      ],
       "removed": [],
       "added": []
     },
-    "tool": {"modified": [], "removed": [], "added": []},
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
     "build_commands": [
       "sed 's/TIMER=ETIME(TMP(1))/TIMER=ETIME(TMP)/' /work/las1 > /work/las1-patched.f",
       "/work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -ffixed-line-length-none -o /work/las1.exe /work/las1-patched.f"
@@ -57,7 +63,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "The recipe's two fresh program runs agree exactly and match the registered value; the compatibility edit is confined to the source's elapsed-time helper."
   },
@@ -77,5 +83,17 @@
     "reports/svdpack-lans1-belladi-ritz1/evidence/timer-compatibility.patch",
     "reports/svdpack-lans1-belladi-ritz1/impl/conda-explicit.txt"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-06T22:32:37Z",
+      "kind": "clean",
+      "values": {
+        "belladi_las1_ritz1": -20.7867600616909
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/svdpack-lans1-belladi-ritz1/evidence/replay-2026-12-06T223237Z.log",
+      "seconds": 56
+    }
+  ]
 }

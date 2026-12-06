@@ -1,0 +1,26 @@
+rttest.f:47:0:
+
+   47 |      X95H UNDER EACH OF 'IMTQLV', 'TSTURM', 'BISECT', AND 'TRIDIB' ARE T
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+rttest.f:68:0:
+
+   68 |      X ,8H-BAKVEC.)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+rttest.f:76:0:
+
+   76 |      X ,8H-BAKVEC. /)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+rttest.f:78:26:
+
+   78 |    15 FORMAT(1X,21HD.P. VERSION 04/15/83 )
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+rttest.f:84:0:
+
+   84 |      X    40HIMTQLV   TSTURM   BISECT  M1 NO  TRIDIB )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+rttest.f:392:118:
+
+  392 |    80 FORMAT(46H0END OF DATA FOR SUBROUTINE  RMATIN(RTREADI). /1H1)
+      |                                                                                                                      1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature

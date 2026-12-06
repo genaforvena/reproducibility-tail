@@ -1,0 +1,69 @@
+{
+  "paper": {
+    "short": "garbow1974-eispack-rttest-residual-n6",
+    "title": "EISPACK — A package of matrix eigensystem routines",
+    "year": 1974,
+    "doi": "10.1016/0010-4655(74)90086-1"
+  },
+  "field": "numerics (matrix eigensystems)",
+  "field_class": "numerics",
+  "stack": "Fortran (Netlib EISPACK sources and the authors' EISPDRV4 real-tridiagonal test driver)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The first order-6 real-tridiagonal test row's TQL2 normalized residual performance statistic, printed by the Netlib EISPACK test driver. The oracle is the authors' shipped ex/rt.d reference, not a paper-text value. The registered value and tolerance are unchanged.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "EISPACK TQL2 residual statistic, order 6",
+        "paper": 0.086,
+        "tol_abs": 0.0005,
+        "ours": 0.041
+      }
+    ],
+    "reference": {
+      "file": "reports/garbow1974-eispack-rttest-residual-n6/evidence/rt.d",
+      "sha256": "ad651c9e7486ad73200f4c2e7b5d77b91d3ab1ff203af9297c079cbf07b9c602",
+      "archive": "https://netlib.org/eispack/ex/ (Netlib EISPACK test-directory listing; reference member https://netlib.org/eispack/ex/rt.d, SHA256 ad651c9e7486ad73200f4c2e7b5d77b91d3ab1ff203af9297c079cbf07b9c602; listing snapshot preserved in .mishe-tauftauf/artifacts/scout/eispack/ex.index)"
+    }
+  },
+  "basis": "original",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The authors' Netlib driver and unmodified EISPACK routines compiled and ran in the sandbox after installing GNU Fortran 16.2.0 during --fetch and fetching the four Netlib helper routines. The order-6 row reported TQL2 error flag 0 and residual statistic 0.041, versus the registered 0.086 (absolute difference 0.045; registered tolerance 0.0005). Two clean recipe builds reproduced 0.041 with identical full output hashes. An additional -O0 build matched the -O2 output. The cause of the numerical discrepancy is not established; no source, input, seed or claim value was changed.",
+  "queue_commit": "954bc97470dcb1385b6a632ef891c9da3b46c11c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "After installing the missing GNU Fortran toolchain inside the sandbox and fetching the published helper routines omitted from the direct library index, the authors' original test driver and routines compiled and ran without source edits. The successful run and earlier setup failures are preserved in the attempt log.",
+    "log": "reports/garbow1974-eispack-rttest-residual-n6/evidence/original-attempt-01.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "recipe": "reports/garbow1974-eispack-rttest-residual-n6/recipe.sh",
+  "evidence": [
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/original-attempt-01.log",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/build.log",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/run.log",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/run-o0.log",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/build-clean.log",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/run-clean.log",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/recipe-run-1.log",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/recipe-run-2.log",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/toolchain-pins.txt",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/environment.txt",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/source-sha256.txt",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/recipe-source-sha256.txt",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/rttest.f",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/rt.d",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/rt.l",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/FILE39",
+    "reports/garbow1974-eispack-rttest-residual-n6/evidence/FILE40"
+  ],
+  "replayed": []
+}

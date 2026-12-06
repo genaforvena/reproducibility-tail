@@ -1,0 +1,13 @@
+Original artifact attempts (UTC 2026-12-06)
+
+1. Fetch phase: the first source-index parser selected dependency CGI links and stopped before compiling; a corrected fetch retrieved 71 direct Netlib EISPACK Fortran sources, the authors' rttest.f driver, FILE39/FILE40 inputs, rt.d reference and rt.l instructions. The driver/reference SHA-256 values match the scout registration. The first attempt to fetch tape.ascii from the package root returned 404; the correct ex/tape.ascii was then fetched (the file is a tape manifest).
+
+2. Build attempt with network disabled: `gfortran --version; gfortran -std=legacy -fallow-argument-mismatch -fno-automatic -O2 *.f -o rttest`. It exited 127 before compilation because gfortran was missing. Log: the shell returned `gfortran: command not found`.
+
+3. After installing micromamba 2.10.0 and conda-forge GNU Fortran 16.2.0 in the paper scratch during --fetch, the first link attempt with only the package's direct sources failed on EISPACK auxiliary routines cdiv, csroot, epslon and pythag. The complete linker output is `build.log`.
+
+4. Fetched those four published Netlib helper routines and rebuilt, with network disabled: `x86_64-conda-linux-gnu-gfortran -std=legacy -fallow-argument-mismatch -fno-automatic -O2 *.f -o rttest; ./rttest`. This completed. The order-6 row printed error flag 0 and TQL2 residual statistic 0.041. The complete output is `run.log`; run SHA-256: 19276965d5f0bf62348db86ce048e360f93a385e9fe8c863ae3331e1170b5edb.
+
+5. Second compiler-settings pass, network disabled: same source and input with `-O0` instead of `-O2`, output `run-o0.log`. It printed the same order-6 row and had the same complete output SHA-256, 19276965d5f0bf62348db86ce048e360f93a385e9fe8c863ae3331e1170b5edb. Thus the original driver ran; the value differs from registered 0.086 by 0.045, exceeding the registered 0.0005 tolerance. No authors' source file was modified.
+
+Environment: gfortran_linux-64 16.2.0 hf502a2e_4 from conda-forge; explicit package URLs are in environment-explicit.txt; GNU Fortran version is in environment.txt. The full fetched source hash manifest is source-sha256.txt. The driver, reference and inputs are retained alongside these logs.

@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-257 papers attempted.
+258 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 111 |
 | C | reimplemented, with an independent cross-check | 6 |
 | D | reimplemented only | 15 |
-| X | not reproduced, cause diagnosed | 11 |
+| X | not reproduced, cause diagnosed | 12 |
 | - | blocked or not yet run | 62 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 172, other 5, physics 28, statistics 45
-By stack: C/C++ 33, Fortran 155, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
-By decade: 1960 8, 1970 23, 1980 24, 1990 63, 2000 55, 2010 81, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 173, other 5, physics 28, statistics 45
+By stack: C/C++ 33, Fortran 156, Java 2, MATLAB/Octave 20, Python 2, R 28, not-stated 13, other 4
+By decade: 1960 8, 1970 24, 1980 24, 1990 63, 2000 55, 2010 81, 2020 1, unclassified 2
 
 Data as of 2026-12-06T04:31:46Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-06T04:31:46Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-257 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+258 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1379 candidates considered from 4 of 4 frames: 255 attempted (18%), 211 unreachable, 913 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 147 (did not run), not-possible 33 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 58 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 147 (did not run), not-possible 33 (no code exists to run), partial 19 (ran only through a workaround or for part of the claim), succeeded 59 (ran as documented).
 
 ## Results
 
@@ -432,6 +432,7 @@ Authors' original artifact, among all attempted papers: failed 147 (did not run)
 | [fullerton1986-aadu-fd](reports/fullerton1986-aadu-fd/result.md) | physics · 1986 · Fortran | Published test-run output, first output page labeled FD, p. 183: XNU=0.5 and ALPHA=100 prints 0.66674892047782E+03. Registered before the run; absolute tolerance 1e-9. (FD(0.5, 100) test-run output) | 666.749 ± 1e-09 | 666.749 | -2.00089e-11 | 2% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [gagunashvili2012-chicom-stat-test1](reports/gagunashvili2012-chicom-stat-test1/result.md) | physics · 2012 · Fortran | Section 3, Test 1 reports STAT = 4.7391 for the fixed five-bin MODE 1 inputs. The absolute tolerance 0.00005 is fixed in the queue entry. (Test 1 STAT) | 4.7391 ± 5e-05 | 4.73901 | -9.28031e-05 | 186% ⚠ | reimplemented | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [gao2005-mixedvol-846](reports/gao2005-mixedvol-846/result.md) | numerics · 2005 · C/C++ | The manual's worked three-polynomial system (Doc/userman.tex, 'Call Sequence and Output'), typed into a file MyPolynomials outside the archive and run as 'mixedvol -p MyPolynomials', prints a mixed volume of 119. Integer, tolerance 0, fixed in the queue entry before any run; the paper was not read, so the claim rests on the shipped manual's stated number. (mixed volume of the manual's 3-polynomial system (manual: 119)) [shipped reference output] | 119 ± 0 | 119 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
+| [garbow1974-eispack-rttest-residual-n6](reports/garbow1974-eispack-rttest-residual-n6/result.md) | numerics · 1974 · Fortran | The first order-6 real-tridiagonal test row's TQL2 normalized residual performance statistic, printed by the Netlib EISPACK test driver. The oracle is the authors' shipped ex/rt.d reference, not a paper-text value. The registered value and tolerance are unchanged. (EISPACK TQL2 residual statistic, order 6) [shipped reference output] | 0.086 ± 0.0005 | 0.041 | -0.045 | 9000% ⚠ | original | ✓ · ✓ · | X | not-reproduced | never clean |
 | [gautschi1994-orthpol-726](reports/gautschi1994-orthpol-726/result.md) | numerics · 1994 · Fortran | test1 driver, first block (modmom=.true., om2 = 0.100): DBETA(1), the K=1 row, = 0.5065840806382684475158495727 as printed in the shipped reference test1.out (Fortran D format). Registered by scout from the artifact's own output. Tolerance 1e-12 absolute, fixed before any run. (DBETA1_OM2_0p1) [shipped reference output] | 0.506584 ± 1e-12 | 0.506584 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [gautschi1999-gqrat-793](reports/gautschi1999-gqrat-793/result.md) | numerics · 1999 · Fortran | The integral column of row n=1, m=2 in the shipped Fortran77/Drivers/Dp/res1: 0.33489746814958D+01 = 3.3489746814958. DPTEST1 hard-codes OM=1.1, N=1..10, M=2*N, forms modified Chebyshev moments with DABMOD, computes the rational Gauss rule with DGQRAT and prints SUM = sum WG(K)*F(ZG(K),OM); the value is computed, not an echo of the hard-coded EXACT = 4.467773646387766D0. (rational_gauss_integral_n1_m2) [shipped reference output] | 3.34897 ± 1e-12 | 3.34897 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [gaviano2003-gkls-829](reports/gaviano2003-gkls-829/result.md) | numerics · 2003 · C/C++ | Shipped reference test001.txt: global minimizer of D-type function number 1, dimension 2, f = -1, at (-0.136, 0.824), tol 1e-3 absolute (D-type function 1, dim 2, global minimizer x1) | -0.136 ± 0.001 | -0.136 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
@@ -713,7 +714,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-code | 1 |
 | missing-data | 1 |
 | unstated-parameter | 9 |
-| numerical-discrepancy | 10 |
+| numerical-discrepancy | 11 |
 | nondeterminism | 1 |
 | platform | 1 |
 | other | 8 |

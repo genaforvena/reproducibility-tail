@@ -85,6 +85,17 @@
       "why": "agrees with the record",
       "log": "reports/wieder1999-hankel-794/evidence/replay-2026-11-27T082334Z.log",
       "seconds": 58
+    },
+    {
+      "utc": "2026-12-07T03:34:51Z",
+      "kind": "clean",
+      "values": {
+        "HT_XI5_NU1": 0.0208245531
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/wieder1999-hankel-794/evidence/replay-2026-12-07T033451Z.log",
+      "seconds": 60
     }
   ]
 }

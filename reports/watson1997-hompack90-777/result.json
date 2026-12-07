@@ -95,6 +95,17 @@
       "why": "agrees with the record",
       "log": "reports/watson1997-hompack90-777/evidence/replay-2026-11-27T024208Z.log",
       "seconds": 56
+    },
+    {
+      "utc": "2026-12-07T03:17:28Z",
+      "kind": "clean",
+      "values": {
+        "FIXPQS storage mode 1, solution component Y(1) at lambda=1": 0.400864019
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/watson1997-hompack90-777/evidence/replay-2026-12-07T031728Z.log",
+      "seconds": 59
     }
   ]
 }

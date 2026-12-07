@@ -1,0 +1,12 @@
+Original artifact assessment (2026-12-07 UTC)
+
+The registered source is the public arXiv paper, which cites no software archive or implementation. To check the published source artifact, fetched https://arxiv.org/e-print/1103.1805v2 inside the paper sandbox using:
+
+tools/sandbox.sh --fetch troffaes2011-pbox-river-dike-lower-height -- bash -lc 'set -euo pipefail; curl -fL --retry 2 -o /work/arxiv-source.tar https://arxiv.org/e-print/1103.1805v2; sha256sum /work/arxiv-source.tar; file /work/arxiv-source.tar; tar -tf /work/arxiv-source.tar | head -40'
+
+Observed SHA-256: 989fa58d1897ca7955efd3b8a17ea3a0bd5982b9848f7f422b3167301f73de44.
+`file` identified a gzip-compressed tar archive. Its complete member listing was only:
+  pboxes.bbl
+  pboxes.tex
+
+This is the manuscript and bibliography, with no executable or authors' implementation. The registered code field also says no code archive is cited. Original outcome: not-possible. The paper-text reimplementation is recorded separately under impl/.

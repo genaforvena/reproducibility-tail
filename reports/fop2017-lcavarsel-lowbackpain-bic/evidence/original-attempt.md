@@ -28,10 +28,18 @@ Observed: `* DONE (LCAvarsel)`. Environment at this stage: R 4.5.3; LCAvarsel 1.
 
 The micromamba package cache was removed from per-paper scratch after installation to preserve disk headroom; the active R environment and installed R packages remain. `checks/disk-floor.py` then reported `free=60.8GiB floor=60 scratch=8.03GiB cap=20` (the site-wide scratch figure includes other paper runs; this run's `/work` is about 2.3 GiB).
 
+## Publisher supplement recovery and original analysis attempt
+
+The live Project Euclid URL was challenged, so I made one narrowly scoped Wayback CDX query for that exact public ZIP. It returned a successful snapshot from `2023-11-22T22:51:16Z` (stored length 83,125 bytes). Fetching the archived publisher URL inside `tools/sandbox.sh --fetch` produced a valid ZIP with SHA256 `39bbab09edf2279357dc72c7d54087c6a7da5529ea05cc9b014fc4c5638d7464`. Contents include `R_code/lowbackpain.txt`, four author functions, a README, and `supplement_information.pdf`. The author README identifies `varselLCA()` as the main function and `lowbackpain.txt` as the study data.
+
+The paper text states that the final data contain 425 patients and 36 binary criteria, that the proposed swap-stepwise search retains 11 criteria and selects 3 classes, and Table 1 prints the registered BIC `-3946.31`. Inspection inside the sandbox found 464 rows, 36 criterion columns plus the diagnosis label, and 425 complete rows after dropping rows with missing values. The supplied `fitLCA.R` defaults to 20 random starts and computes its reported BIC as `2*loglik - npar*log(N)`; the supplied `varselLCA()` defaults to all variables initially. The run driver in `impl/original_run.R` calls the authors' supplied functions unchanged with `G=1:7`, `swap1=TRUE`, `swap2=TRUE`, `parallel=FALSE`, and seed 1. This follows the paper's Section 5 / Table 1 settings and the supplement README.
+
+The original analysis is running in the sandbox under a 900-second wall cap. Its full log is at `/mnt/mishe-scratch/reproducibility-tail/fop2017-lcavarsel-lowbackpain-bic/original.log` while the wake remains active. No output verdict is asserted until it completes.
+
 ## Next action
 
-Recover the same public ZIP through an accessible published route, checking the publisher's link and public mirrors only for this paper's supplement. Then pin its hash and inspect the supplied driver/data before any analysis execution. The original package is installed and loads, but the registered Table 1 analysis has not run because its data/driver are missing; do not patch or reimplement until the remaining original attempt is completed or the missing input is evidenced.
+If the current bounded run completes, capture the complete log and exact BIC/selected criteria; if the wall cap fires, preserve the timeout log and resume the original pass at a later wake within the registered cost estimate. After an agreed completion, build `recipe.sh` around the pinned publisher ZIP snapshot and environment.
 
 ## Limits
 
-This establishes a bounded transport failure from the DOI redirect path, not that the supplement is unavailable. The package code has only been installed and loaded; the Table 1 analysis itself has not been executed. Disk-floor was `free=63.1GiB floor=60 scratch=5.93GiB cap=20` before environment setup and `free=60.8GiB floor=60 scratch=8.03GiB cap=20` after removing the micromamba cache.
+The live DOI endpoint's challenge was recovered through an archived copy of the exact publisher ZIP; the Wayback retrieval and its SHA256 are recorded above. The Table 1 analysis was started using the authors' supplied code, and its final outcome remains pending until the run exits. Disk-floor was `free=63.1GiB floor=60 scratch=5.93GiB cap=20` before environment setup and `free=60.8GiB floor=60 scratch=8.03GiB cap=20` after removing the micromamba cache; the latest check was `free=60.2GiB floor=60 scratch=8.04GiB cap=20`.

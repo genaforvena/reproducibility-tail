@@ -141,6 +141,28 @@
       "why": "agrees with the record",
       "log": "reports/benner2016-shheig-961/evidence/replay-2026-11-30T121628Z.log",
       "seconds": 150
+    },
+    {
+      "utc": "2026-12-07T15:41:21Z",
+      "kind": "clean",
+      "values": {
+        "ALPHAR_1": 0.7353,
+        "ALPHAR_2": 0.0,
+        "ALPHAR_3": 0.5168,
+        "ALPHAR_4": -0.5168,
+        "ALPHAI_1": 0.0,
+        "ALPHAI_2": 0.719,
+        "ALPHAI_3": 0.561,
+        "ALPHAI_4": 0.561,
+        "BETA_1": 2.0,
+        "BETA_2": 2.8284,
+        "BETA_3": 11.3137,
+        "BETA_4": 11.3137
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benner2016-shheig-961/evidence/replay-2026-12-07T154121Z.log",
+      "seconds": 156
     }
   ],
   "evidence": [

@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "Simply Explicitly Invertible Approximations to 4 Decimals of Error Function and Normal Cumulative Distribution Function",
+    "authors": ["Alessandro Soranzo", "Emanuela Epure"],
+    "year": 2012,
+    "venue": "arXiv:1201.1320v1",
+    "doi": "",
+    "url": "https://arxiv.org/abs/1201.1320v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/abs/1201.1320v1",
+    "commit": "No implementation archive is linked; a bounded reimplementation can use the explicit approximation in Equation (1)."
+  },
+  "field": "numerical analysis (special functions)",
+  "stack": "other",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: Equation (1) fixes the approximation formula and erf is deterministic; no random data or sampling are involved",
+    "location": "Abstract and Theorem ‘Improving of Winitzki’s Approximation of erf’, Equation (1): the paper reports a global absolute error bound |ε(x)| < 2.27 × 10^-5 for x ≥ 0.",
+    "metric": "Supremum absolute error between the Equation (1) approximation and erf(x) over x ≥ 0.",
+    "paper_value": "2.27e-5 (reported upper bound on the supremum)",
+    "values": [
+      {
+        "name": "erf approximation maximum absolute error",
+        "paper": 2.27e-5,
+        "tol_abs": 5e-8
+      }
+    ],
+    "tolerance": {
+      "abs": 5e-8,
+      "basis": "Fixed before any run. The reported bound 2.27e-5 is printed to a last-place resolution of 1e-7, so half a unit (5e-8) is the rounding allowance. A numerical search over [0,4] tests the approximation; the paper separately bounds the tail for x>4. The supremum is not a closed-form answer such as a value derivable without evaluating the method."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute for a one-dimensional error maximization on [0,4] using the explicit formula; the tail x>4 is separately bounded in the paper.",
+    "data_size": "No external data; the paper specifies the formula and domain.",
+    "data_licence": "No external dataset is required."
+  },
+  "why": "The paper's central computational claim is a quantified global error bound for an explicit, invertible approximation; the formula and domain are fully specified and its finite-domain maximum requires numerical evaluation.",
+  "registered": "2026-12-07T16:46:00Z"
+}

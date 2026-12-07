@@ -61,7 +61,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "Two clean runs of the recorded recipe both print VALUE DTLS example X(1,1) 0.500254; full outputs report IERR=0, IWARN=0, rank 3 and vector (0.500254, 0.800251, 0.299492)."
   },
@@ -80,5 +80,17 @@
     "reports/vanhuffel1987-dtls-example/evidence/run-pass-recipe-1.txt",
     "reports/vanhuffel1987-dtls-example/evidence/run-pass-recipe-2.txt"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-07T00:15:16Z",
+      "kind": "clean",
+      "values": {
+        "DTLS example X(1,1)": 0.500254
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/vanhuffel1987-dtls-example/evidence/replay-2026-12-07T001516Z.log",
+      "seconds": 80
+    }
+  ]
 }

@@ -1,0 +1,39 @@
+* installing to library ‘/work/r-env/lib/R/library’
+* installing *source* package ‘clustvarsel’ ...
+** package ‘clustvarsel’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (clustvarsel)
+Loading required package: mclust
+Package 'mclust' version 6.1.1
+Type 'citation("mclust")' for citing this R package in publications.
+Loading required package: BMA
+Loading required package: survival
+Loading required package: leaps
+Loading required package: robustbase
+
+Attaching package: ‘robustbase’
+
+The following object is masked from ‘package:survival’:
+
+    heart
+
+Loading required package: inline
+Loading required package: rrcov
+Scalable Robust Estimators with High Breakdown Point (version 1.7-7)
+
+Loading required package: foreach
+Loading required package: iterators
+Error in if (search == "greedy" & direction == "forward") { : 
+  the condition has length > 1
+Calls: clustvarsel
+Execution halted

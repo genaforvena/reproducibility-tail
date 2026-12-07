@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Statistically efficient thinning of a Markov chain sampler",
+    "authors": [
+      "Art B. Owen"
+    ],
+    "year": 2017,
+    "doi": "10.1080/10618600.2017.1336446",
+    "url": "https://arxiv.org/abs/1510.07727v7",
+    "venue": "Journal of Computational and Graphical Statistics, 26(3), 738–744"
+  },
+  "code": {
+    "url": "https://arxiv.org/html/1510.07727v7",
+    "commit": "arXiv:1510.07727v7, Appendix R code; published 2017",
+    "archive": "The public arXiv v7 paper contains the authors’ R implementation in Appendix, functions effk, getkmax, kopt and kok; no separate code archive is linked or required."
+  },
+  "field": "statistics (Markov chain Monte Carlo)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Table 1, row θ=1, column ρ=0.99: optimal thinning factor k=39 for the AR(1) efficiency formula.",
+    "metric": "Integer k returned by the appendix R optimizer maximizing the paper’s asymptotic efficiency over thinning factors for θ=1 and ρ=0.99.",
+    "paper_value": 39,
+    "values": [
+      {
+        "name": "optimal thinning factor at theta 1 rho 0.99",
+        "paper": 39,
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.5,
+      "basis": "Fixed before any run. Table 1 prints the integer-valued optimum; half a unit in the last printed place covers its integer presentation while rejecting any adjacent integer result."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute; the appendix optimizer evaluates a short integer search for θ=1 and ρ=0.99.",
+    "data_size": "None; parameters are fixed in the claim and no external dataset is used.",
+    "data_licence": "No separate licence statement was found for the R code embedded in the arXiv manuscript."
+  },
+  "why": "The paper publishes a deterministic R optimizer and a numeric table of its computed optimal thinning factors, making a single low-cost output directly checkable.",
+  "registered": "2026-12-07T05:58:21Z"
+}

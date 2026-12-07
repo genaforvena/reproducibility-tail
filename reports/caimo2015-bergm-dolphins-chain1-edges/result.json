@@ -17,7 +17,7 @@
         "name": "dolphins_chain1_edges_mean_seed_1",
         "paper": -2.3512134,
         "tol_abs": 0.1,
-        "ours": -2.2896716395740588
+        "ours": -2.289671639574059
       }
     ]
   },
@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -57,5 +57,17 @@
     "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/diagnostic-networked-pass1.log",
     "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/diagnostic-networked-pass2.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-07T00:01:07Z",
+      "kind": "clean",
+      "values": {
+        "dolphins_chain1_edges_mean_seed_1": -2.289671639574059
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/caimo2015-bergm-dolphins-chain1-edges/evidence/replay-2026-12-07T000107Z.log",
+      "seconds": 209
+    }
+  ]
 }

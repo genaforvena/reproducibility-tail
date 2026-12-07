@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "short": "scrucca2014-clustvarsel-crabs-bic",
+    "title": "clustvarsel: A Package Implementing Variable Selection for Model-based Clustering in R",
+    "year": 2014,
+    "doi": null
+  },
+  "field": "statistics (model-based clustering and variable selection)",
+  "field_class": "statistics",
+  "stack": "R (authors' clustvarsel 2.0 package)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 4.2 printed BIC at step 5 after accepting BD for the four-feature Gaussian mixture on all MASS::crabs specimens.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "crabs_four_feature_clustering_bic",
+        "paper": -2609.777,
+        "tol_abs": 0.01,
+        "ours": -2661.0676677379702
+      }
+    ],
+    "determinism": "deterministic on the fixed MASS::crabs data and explicit documented forward search; no random subsample is used"
+  },
+  "basis": "patched",
+  "verdict": "not-reproduced",
+  "cause": "numerical-discrepancy",
+  "attempt": "The first environment lacked BMA, foreach and iterators, so the authors' package could not install. After pinning those dependencies, the exact paper call failed because clustvarsel 2.0 compares its two-element default direction vector as a scalar. Adding the documented default direction=\"forward\" allowed the original package to run. Two passes, with R 4.4.3 and R 4.4.2 respectively, both returned -2661.0676677379702 for the accepted BD addition, 51.2906677379702 outside the registered 0.01 tolerance. This confirms a discrepancy under these conditions; it does not identify which historical dependency version produced the paper's value.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "After dependencies were installed, the paper's exact call stopped in the authors' clustvarsel 2.0 source with 'the condition has length > 1' because direction defaults to a two-option vector and is used in a scalar if condition.",
+    "log": "reports/scrucca2014-clustvarsel-crabs-bic/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "na",
+    "G5": "pass",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "recipe": "reports/scrucca2014-clustvarsel-crabs-bic/recipe.sh",
+  "queue_commit": "4ce5764938d51b96885bed0ffc74eb5d10ebd1b3",
+  "evidence": [
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/environment-install-1.log",
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/original-attempt-1.log",
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/environment-install.log",
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/original-attempt.log",
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/patched-attempt.log",
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/environment-install-alt.log",
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/alternative-attempt.log",
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/recipe-value-filter-error.log",
+    "reports/scrucca2014-clustvarsel-crabs-bic/evidence/mclust-4.3.1-fetch-failure.txt"
+  ],
+  "replayed": []
+}

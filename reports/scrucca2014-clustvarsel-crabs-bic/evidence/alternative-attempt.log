@@ -1,0 +1,99 @@
+* installing to library ‘/work/r-env/lib/R/library’
+* installing *source* package ‘clustvarsel’ ...
+** package ‘clustvarsel’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+Warning messages:
+1: package ‘mclust’ was built under R version 4.4.3 
+2: package ‘BMA’ was built under R version 4.4.3 
+3: package ‘survival’ was built under R version 4.4.3 
+4: package ‘leaps’ was built under R version 4.4.3 
+5: package ‘robustbase’ was built under R version 4.4.3 
+6: package ‘inline’ was built under R version 4.4.3 
+7: package ‘rrcov’ was built under R version 4.4.3 
+8: package ‘foreach’ was built under R version 4.4.3 
+9: package ‘iterators’ was built under R version 4.4.3 
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+Warning: package ‘mclust’ was built under R version 4.4.3
+Warning: package ‘BMA’ was built under R version 4.4.3
+Warning: package ‘survival’ was built under R version 4.4.3
+Warning: package ‘leaps’ was built under R version 4.4.3
+Warning: package ‘robustbase’ was built under R version 4.4.3
+Warning: package ‘inline’ was built under R version 4.4.3
+Warning: package ‘rrcov’ was built under R version 4.4.3
+Warning: package ‘foreach’ was built under R version 4.4.3
+Warning: package ‘iterators’ was built under R version 4.4.3
+** testing if installed package can be loaded from final location
+Warning: package ‘mclust’ was built under R version 4.4.3
+Warning: package ‘BMA’ was built under R version 4.4.3
+Warning: package ‘survival’ was built under R version 4.4.3
+Warning: package ‘leaps’ was built under R version 4.4.3
+Warning: package ‘robustbase’ was built under R version 4.4.3
+Warning: package ‘inline’ was built under R version 4.4.3
+Warning: package ‘rrcov’ was built under R version 4.4.3
+Warning: package ‘foreach’ was built under R version 4.4.3
+Warning: package ‘iterators’ was built under R version 4.4.3
+** testing if installed package keeps a record of temporary installation path
+* DONE (clustvarsel)
+Loading required package: mclust
+Package 'mclust' version 6.1.1
+Type 'citation("mclust")' for citing this R package in publications.
+Loading required package: BMA
+Loading required package: survival
+Loading required package: leaps
+Loading required package: robustbase
+
+Attaching package: ‘robustbase’
+
+The following object is masked from ‘package:survival’:
+
+    heart
+
+Loading required package: inline
+Loading required package: rrcov
+Scalable Robust Estimators with High Breakdown Point (version 1.7-7)
+
+Loading required package: foreach
+Loading required package: iterators
+Warning messages:
+1: package ‘mclust’ was built under R version 4.4.3 
+2: package ‘BMA’ was built under R version 4.4.3 
+3: package ‘survival’ was built under R version 4.4.3 
+4: package ‘leaps’ was built under R version 4.4.3 
+5: package ‘robustbase’ was built under R version 4.4.3 
+6: package ‘inline’ was built under R version 4.4.3 
+7: package ‘rrcov’ was built under R version 4.4.3 
+8: package ‘foreach’ was built under R version 4.4.3 
+9: package ‘iterators’ was built under R version 4.4.3 
+$variables
+[1] "CW" "RW" "FL" "BD"
+
+$subset
+CW RW FL BD 
+ 1  2  3  4 
+
+$steps.info
+  Variable proposed       BIC BIC difference Type of step Decision
+1                CW -1408.710       -6.21775          Add Accepted
+2                RW -1908.961      127.38861          Add Accepted
+3                FL -2357.172       81.32285          Add Accepted
+4                FL -2357.172       81.32285       Remove Rejected
+5                BD -2661.068        4.71117          Add Accepted
+6                BD -2661.068        4.71117       Remove Rejected
+7                BD -2661.068        4.71117       Remove Rejected
+
+$search
+[1] "greedy"
+
+$direction
+[1] "forward"
+
+attr(,"class")
+[1] "clustvarsel"
+VERSIONS R version 4.4.2 (2024-10-31) 6.1.1 7.3.64 2.0 

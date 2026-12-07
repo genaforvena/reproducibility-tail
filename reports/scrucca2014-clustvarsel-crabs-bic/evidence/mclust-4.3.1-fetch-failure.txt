@@ -1,0 +1,4 @@
+Attempted the guessed public CRAN archive URL
+https://cran.r-project.org/src/contrib/Archive/mclust/mclust_4.3.1.tar.gz
+from the sandbox dependency-fetch step. curl returned HTTP 404 before any package code ran.
+This URL guess was not treated as evidence about the paper's result.

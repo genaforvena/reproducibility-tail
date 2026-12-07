@@ -1,0 +1,143 @@
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.2 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.4 sec)
+
+Transaction
+
+  Prefix: /work/r-env
+
+  Updating specs:
+
+   - r-base=4.4.2
+
+
+  Package           Version  Build            Channel           Size
+──────────────────────────────────────────────────────────────────────
+  Install:
+──────────────────────────────────────────────────────────────────────
+
+  + freetype         2.15.0  ha770c72_0       conda-forge      175kB
+  + harfbuzz         11.0.0  h76408a6_0       conda-forge        2MB
+  + libgcc-ng        16.2.0  h69a702a_7       conda-forge       29kB
+  + libgfortran-ng   16.2.0  h69a702a_7       conda-forge       29kB
+  + libstdcxx-ng     16.2.0  hdf11a46_7       conda-forge       29kB
+  + pango            1.56.3  h9ac818e_1       conda-forge      453kB
+
+  Remove:
+──────────────────────────────────────────────────────────────────────
+
+  - libharfbuzz      15.2.0  h3ca84f1_0       conda-forge     Cached
+  - libpango         1.58.2  hce4e988_3       conda-forge     Cached
+
+  Change:
+──────────────────────────────────────────────────────────────────────
+
+  - curl             8.23.0  h7d1792d_1       conda-forge     Cached
+  + curl             8.23.0  ha042cf0_0       conda-forge      198kB
+  - krb5             1.22.3  hb05ad87_1       conda-forge     Cached
+  + krb5             1.22.3  hcdfc7bb_1       conda-forge        1MB
+  - libcurl          8.23.0  h7d1792d_1       conda-forge     Cached
+  + libcurl          8.23.0  ha042cf0_0       conda-forge      506kB
+  - libnghttp2       1.71.0  he03f0d0_1       conda-forge     Cached
+  + libnghttp2       1.71.0  hc5e5977_1       conda-forge      823kB
+  - libpsl           0.23.1  h7fe8442_2       conda-forge     Cached
+  + libpsl           0.23.1  hb13e988_3       conda-forge       73kB
+  - libssh2          1.11.1  h2c64611_3       conda-forge     Cached
+  + libssh2          1.11.1  h1814cea_3       conda-forge      312kB
+  - libtiff           4.7.2  h57b6509_4       conda-forge     Cached
+  + libtiff           4.7.2  hcc2c06a_1       conda-forge      460kB
+
+  Downgrade:
+──────────────────────────────────────────────────────────────────────
+
+  - cairo            1.18.6  h9f5ca07_2       conda-forge     Cached
+  + cairo            1.18.4  h3394656_0       conda-forge      978kB
+  - gsl                 2.8  h3cd6761_2       conda-forge     Cached
+  + gsl                 2.7  he838d99_0       conda-forge        3MB
+  - icu                79.1  py314hb486520_0  conda-forge     Cached
+  + icu                75.1  he02047a_0       conda-forge       12MB
+  - libdeflate         1.27  h3e2fecd_0       conda-forge     Cached
+  + libdeflate         1.25  hd45a770_1       conda-forge       74kB
+  - libglib          2.90.2  hb382ddc_0       conda-forge     Cached
+  + libglib          2.84.0  h2ff4ddf_0       conda-forge        4MB
+  - openssl           4.1.1  h781a0a9_0       conda-forge     Cached
+  + openssl           3.6.5  h781a0a9_0       conda-forge        3MB
+  - pcre2             10.49  h8b3dc9c_0       conda-forge     Cached
+  + pcre2             10.44  hc749103_2       conda-forge      956kB
+  - r-base            4.4.3  h06db8f6_16      conda-forge     Cached
+  + r-base            4.4.2  hc737e89_2       conda-forge       27MB
+  - zstd              1.6.0  h5c3369b_0       conda-forge     Cached
+  + zstd              1.5.7  hb78ec9c_7       conda-forge      601kB
+
+  Summary:
+
+  Install: 6 packages
+  Remove: 2 packages
+  Change: 7 packages
+  Downgrade: 9 packages
+
+  Total download: 59MB
+
+──────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Unlinking pcre2-10.49-h8b3dc9c_0
+Unlinking openssl-4.1.1-h781a0a9_0
+Unlinking zstd-1.6.0-h5c3369b_0
+Unlinking libdeflate-1.27-h3e2fecd_0
+Unlinking gsl-2.8-h3cd6761_2
+Unlinking libssh2-1.11.1-h2c64611_3
+Unlinking libnghttp2-1.71.0-he03f0d0_1
+Unlinking krb5-1.22.3-hb05ad87_1
+Unlinking libtiff-4.7.2-h57b6509_4
+Unlinking libpango-1.58.2-hce4e988_3
+Unlinking libharfbuzz-15.2.0-h3ca84f1_0
+Unlinking libglib-2.90.2-hb382ddc_0
+Unlinking icu-79.1-py314hb486520_0
+Unlinking libpsl-0.23.1-h7fe8442_2
+Unlinking cairo-1.18.6-h9f5ca07_2
+Unlinking libcurl-8.23.0-h7d1792d_1
+Unlinking curl-8.23.0-h7d1792d_1
+Unlinking r-base-4.4.3-h06db8f6_16
+Linking libgfortran-ng-16.2.0-h69a702a_7
+Linking libgcc-ng-16.2.0-h69a702a_7
+Linking libstdcxx-ng-16.2.0-hdf11a46_7
+Linking pcre2-10.44-hc749103_2
+Linking freetype-2.15.0-ha770c72_0
+Linking openssl-3.6.5-h781a0a9_0
+Linking zstd-1.5.7-hb78ec9c_7
+Linking libdeflate-1.25-hd45a770_1
+Linking gsl-2.7-he838d99_0
+Linking libssh2-1.11.1-h1814cea_3
+Linking libnghttp2-1.71.0-hc5e5977_1
+Linking krb5-1.22.3-hcdfc7bb_1
+Linking libtiff-4.7.2-hcc2c06a_1
+Linking libglib-2.84.0-h2ff4ddf_0
+Linking icu-75.1-he02047a_0
+Linking libpsl-0.23.1-hb13e988_3
+Linking cairo-1.18.4-h3394656_0
+Linking libcurl-8.23.0-ha042cf0_0
+Linking harfbuzz-11.0.0-h76408a6_0
+Linking curl-8.23.0-ha042cf0_0
+Linking pango-1.56.3-h9ac818e_1
+Linking r-base-4.4.2-hc737e89_2
+
+Transaction finished
+
+R version 4.4.2 (2024-10-31) -- "Pile of Leaves"
+Copyright (C) 2024 The R Foundation for Statistical Computing
+Platform: x86_64-conda-linux-gnu
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under the terms of the
+GNU General Public License versions 2 or 3.
+For more information about these matters see
+https://www.gnu.org/licenses/.
+

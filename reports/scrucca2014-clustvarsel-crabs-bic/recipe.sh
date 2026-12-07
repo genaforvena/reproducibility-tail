@@ -22,4 +22,5 @@ tools/sandbox.sh --fetch "$ID" -- bash -lc "set -euo pipefail
 " > "$E/environment-install.log" 2>&1
 
 # Install and invoke the unmodified authors' package; preserve its complete output.
-tools/sandbox.sh "$ID" -- bash -lc '/work/bin/micromamba run -p /work/r-env R CMD INSTALL /work/clustvarsel_2.0.tar.gz && /work/bin/micromamba run -p /work/r-env Rscript -e '\''library(MASS); library(clustvarsel); data(crabs); X <- crabs[, c("CW", "RW", "FL", "BD")]; fit <- clustvarsel(X, G=1:5); print(fit); cat("PACKAGE_VERSION", as.character(packageVersion("clustvarsel")), "\\n")'\''' > "$E/original-attempt.log" 2>&1
+tools/sandbox.sh "$ID" -- bash -lc '/work/bin/micromamba run -p /work/r-env R CMD INSTALL /work/clustvarsel_2.0.tar.gz && /work/bin/micromamba run -p /work/r-env Rscript -e '\''library(MASS); library(clustvarsel); data(crabs); X <- crabs[, c("CW", "RW", "FL", "BD")]; fit <- clustvarsel(X, G=1:5, direction="forward"); print(fit); cat("VALUE crabs_four_feature_clustering_bic", format(fit$steps.info$BIC[5], digits=17, scientific=FALSE), "\\n"); cat("PACKAGE_VERSION", as.character(packageVersion("clustvarsel")), "\\n")'\''' > "$E/patched-attempt.log" 2>&1
+grep '^VALUE ' "$E/patched-attempt.log"

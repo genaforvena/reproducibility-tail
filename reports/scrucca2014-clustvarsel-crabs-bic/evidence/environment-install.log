@@ -2,7 +2,7 @@
 Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
 Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
 Fetching and Parsing Packages' Shards                                                           ⧖ Starting
-Fetching and Parsing Packages' Shards                                                     ✔ Done (6.4 sec)
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.3 sec)
 
 Resolving Environment                                                                           ⧖ Starting
 Resolving Environment                                                                     ✔ Done (0.5 sec)
@@ -99,22 +99,22 @@ Transaction
   + pixman                           0.46.4  h54a6638_3            conda-forge     Cached
   + pthread-stubs                       0.4  h7cc23a3_1004         conda-forge     Cached
   + r-base                            4.4.3  h06db8f6_16           conda-forge     Cached
-  + r-bma                           3.18.20  r44heaba542_1         conda-forge      420kB
-  + r-codetools                      0.2_20  r44hc72bb7e_2         conda-forge      109kB
-  + r-deoptimr                        1.2_1  r44hacb3a79_0         conda-forge      125kB
-  + r-foreach                         1.5.2  r44hc72bb7e_4         conda-forge      141kB
-  + r-inline                         0.3.21  r44hc72bb7e_1         conda-forge      140kB
-  + r-iterators                      1.0.14  r44hc72bb7e_4         conda-forge      350kB
-  + r-lattice                        0.23_1  r44hddc5280_0         conda-forge        1MB
-  + r-leaps                             3.2  r44heaba542_2         conda-forge       99kB
+  + r-bma                           3.18.20  r44heaba542_1         conda-forge     Cached
+  + r-codetools                      0.2_20  r44hc72bb7e_2         conda-forge     Cached
+  + r-deoptimr                        1.2_1  r44hacb3a79_0         conda-forge     Cached
+  + r-foreach                         1.5.2  r44hc72bb7e_4         conda-forge     Cached
+  + r-inline                         0.3.21  r44hc72bb7e_1         conda-forge     Cached
+  + r-iterators                      1.0.14  r44hc72bb7e_4         conda-forge     Cached
+  + r-lattice                        0.23_1  r44hddc5280_0         conda-forge     Cached
+  + r-leaps                             3.2  r44heaba542_2         conda-forge     Cached
   + r-mass                           7.3_64  r44h2b5f3a1_0         conda-forge     Cached
-  + r-matrix                          1.7_6  r44h0e4624f_0         conda-forge        4MB
+  + r-matrix                          1.7_6  r44h0e4624f_0         conda-forge     Cached
   + r-mclust                          6.1.1  r44h11cdb10_1         conda-forge     Cached
-  + r-mvtnorm                         1.4_2  r44h11cdb10_0         conda-forge        1MB
-  + r-pcapp                           2.0_5  r44h3704496_2         conda-forge      395kB
-  + r-robustbase                     0.99_7  r44h11cdb10_0         conda-forge        3MB
-  + r-rrcov                           1.7_7  r44h11cdb10_1         conda-forge        2MB
-  + r-survival                       3.8_12  r44hddc5280_0         conda-forge        8MB
+  + r-mvtnorm                         1.4_2  r44h11cdb10_0         conda-forge     Cached
+  + r-pcapp                           2.0_5  r44h3704496_2         conda-forge     Cached
+  + r-robustbase                     0.99_7  r44h11cdb10_0         conda-forge     Cached
+  + r-rrcov                           1.7_7  r44h11cdb10_1         conda-forge     Cached
+  + r-survival                       3.8_12  r44hddc5280_0         conda-forge     Cached
   + readline                            8.3  hd6e31c0_1            conda-forge     Cached
   + sed                                4.10  h529d415_1            conda-forge     Cached
   + sysroot_linux-64                   2.39  hc4b9eeb_6            conda-forge     Cached
@@ -135,7 +135,7 @@ Transaction
 
   Install: 104 packages
 
-  Total download: 22MB
+  Total download: 0 B
 
 ───────────────────────────────────────────────────────────────────────────────────────────
 

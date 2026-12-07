@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-274 papers attempted.
+275 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 117 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 15 |
-| X | not reproduced, cause diagnosed | 15 |
+| X | not reproduced, cause diagnosed | 16 |
 | - | blocked or not yet run | 64 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 182, other 5, physics 28, statistics 52
-By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 32, not-stated 14, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 90, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 182, other 5, physics 28, statistics 53
+By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 33, not-stated 14, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 91, 2020 1, unclassified 2
 
 Data as of 2026-12-07T16:12:28Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-07T16:12:28Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-274 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+275 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1473 candidates considered from 4 of 4 frames: 272 attempted (18%), 211 unreachable, 990 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 153 (did not run), not-possible 35 (no code exists to run), partial 21 (ran only through a workaround or for part of the claim), succeeded 65 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 154 (did not run), not-possible 35 (no code exists to run), partial 21 (ran only through a workaround or for part of the claim), succeeded 65 (ran as documented).
 
 ## Results
 
@@ -669,6 +669,7 @@ Authors' original artifact, among all attempted papers: failed 153 (did not run)
 | [saylor1973-adip-460](reports/saylor1973-adip-460/result.md) | numerics · 1973 · Fortran | The DMU printed by the shipped driver for ITNS = 1 agrees with the shipped reference output value 0.0775958 within absolute tolerance 1e-7 (registered before any run; the claim is the code's own printed output, not a value read from the paper). (DMU_ITNS1) [shipped reference output] | 0.0775958 ± 1e-07 | 0.0775958 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [schmidt2015-sag4crf-ocr-mixed-memory](reports/schmidt2015-sag4crf-ocr-mixed-memory/result.md) | statistics · 2015 · MATLAB/Octave | Section 6, Table 1, OCR row, Mixed column: Mixed-to-naive-SAG memory ratio (OCR Mixed-to-naive-SAG memory ratio) | 0.21 ± 0.005 | 0.214041 | 0.00404066 | 81% ⚠ | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-06 ok |
 | [schrauf1988-gbsol-664](reports/schrauf1988-gbsol-664/result.md) | numerics · 1988 · Fortran | Third bundled test's GBSOL error status JERR for M=21, NA=7, N=1000; shipped sample output reports 1, absolute tolerance 0.5. (GBSOL JERR, test 3) [shipped reference output] | 1 ± 0.5 | 1 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [scrucca2014-clustvarsel-crabs-bic](reports/scrucca2014-clustvarsel-crabs-bic/result.md) | statistics · 2014 · R | Section 4.2 printed BIC at step 5 after accepting BD for the four-feature Gaussian mixture on all MASS::crabs specimens. (crabs_four_feature_clustering_bic) | -2609.78 ± 0.01 | -2661.07 | -51.2907 | 512907% ⚠ | patched | ✓ ✓ · ✓ | X | not-reproduced | never clean |
 | [seshadri2016-densitymatching-simple-optimum](reports/seshadri2016-densitymatching-simple-optimum/result.md) | numerics · 2016 · MATLAB/Octave | Section 5.1, Table 1, row for 10,000 quadrature points: optimal s for f(s,omega)=s*omega+3.5 against the uniform target density on [3,4]. (simple_response_optimal_s_10000) | 0.3467 ± 5e-05 | 0.346734 | 3.4173e-05 | 68% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-05 ok |
 | [shellman2003-befix-825](reports/shellman2003-befix-825/result.md) | numerics · 2003 · C/C++ | The 'average number of evaluations' printed for the first BEFix block of the large test (65025 cases, epsilon = 0.0001, q = 1, residual criterion) by the shipped driver, as in line 42 of the shipped reference C/Drivers/bigtest.res (inside 825.gz). Registered value 20.417255, absolute tolerance 1e-6, fixed before any run. The claim is the code's own printed output, not a table value from the paper. (BEFIX_AVG_EVALS_EPS1E-4_Q1) [shipped reference output] | 20.4173 ± 1e-06 | 20.4173 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [slaney1990-magic-r10-count](reports/slaney1990-magic-r10-count/result.md) | numerics · 1990 · C/C++ | Section 6.2, R10 benchmark: number of good R matrices generated for all sizes up to and including 10, with summary TTY output and no file output. (R10 good matrices generated) | 742 ± 0 | 742 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
@@ -730,7 +731,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-code | 1 |
 | missing-data | 1 |
 | unstated-parameter | 10 |
-| numerical-discrepancy | 14 |
+| numerical-discrepancy | 15 |
 | nondeterminism | 1 |
 | platform | 1 |
 | other | 9 |

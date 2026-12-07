@@ -1,0 +1,14 @@
+== fetch: 835.gz (sha256 checked, gunzip); micromamba + octave into /work/octave if missing
+/work/835.gz: OK
+== unpack: verbatim here-document bodies into the archive's directory tree (no shell archive is executed)
+135
+== run: authors' multroot on the readme worked example (Octave, sandboxed, timeout 900)
+run_exit=0
+VALUE mult_root_4 5
+VALUE root_4 3.99999999999999
+VALUE mult_root_3 10
+VALUE root_3 3.00000000000001
+VALUE mult_root_2 20
+VALUE root_2 2
+VALUE mult_root_1 20
+VALUE root_1 1

@@ -122,6 +122,24 @@
       "why": "agrees with the record",
       "log": "reports/zeng2004-multroot-835/evidence/replay-2026-11-27T090242Z.log",
       "seconds": 102
+    },
+    {
+      "utc": "2026-12-07T15:17:11Z",
+      "kind": "clean",
+      "values": {
+        "mult_root_4": 5.0,
+        "root_4": 3.99999999999999,
+        "mult_root_3": 10.0,
+        "root_3": 3.00000000000001,
+        "mult_root_2": 20.0,
+        "root_2": 2.0,
+        "mult_root_1": 20.0,
+        "root_1": 1.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/zeng2004-multroot-835/evidence/replay-2026-12-07T151711Z.log",
+      "seconds": 100
     }
   ]
 }

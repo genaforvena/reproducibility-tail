@@ -31,7 +31,7 @@ The readme's structure-preserving condition number, 73.6821, also reproduced (no
 
 ## Determinism
 
-- Multiplicities are the same in all three passes.
+- Multiplicities are the same in all four passes.
 - Roots differ between passes by up to about 4e-14. The cause is the authors' code: `Matlab/Src/uminsv.m` and `zminsv.m` draw an unseeded `rand()` start vector. The recipe does not seed it; seeding would be a choice the paper does not state. The 1e-9 tolerance is far above the spread.
 - Values: `evidence/values-pass2.txt` (post-split recipe pass), `evidence/values-pass3.txt` (recipe pass today); the pre-split pass is in `evidence/probe-run2.log`.
 
@@ -47,7 +47,7 @@ The readme's structure-preserving condition number, 73.6821, also reproduced (no
 
 ## Replay and recurrence
 
-Not replayed yet (G5 na). The next replay is scheduled by the ledger's replay-due duty; `python3 tools/replay.py --repo . --id zeng2004-multroot-835` reruns it from an empty scratch directory.
+The 2026-12-07 clean replay ran with `rtk python3 tools/replay.py --repo . --id zeng2004-multroot-835`. It agreed with the record; `evidence/replay-2026-12-07T151711Z.log` contains the exact values, which remain within the registered tolerances despite the small unseeded root variation. The replay entry is recorded in `result.json` and G5 is pass.
 
 ## Limits
 

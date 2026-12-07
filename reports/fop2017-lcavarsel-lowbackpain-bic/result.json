@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "short": "fop2017-lcavarsel-lowbackpain-bic",
+    "title": "Variable Selection for Latent Class Analysis with Application to Low Back Pain Diagnosis",
+    "year": 2017,
+    "doi": "10.1214/17-AOAS1061"
+  },
+  "field": "statistics (latent class analysis)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 1, proposed Swap-stepwise variable selection row: BIC for the three-class model on the 11 selected criteria",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "swap_stepwise_3class_bic_seed_1",
+        "paper": -3946.31,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": "other",
+  "attempt": "The original authors' analysis started under registered seed 1 and reached its first variable-removal step, but was interrupted when the spare-drive free-space floor fell below 60 GiB. It produced no final model or BIC. A fresh check reads 57.2 GiB free, so retrying is unsafe. This is an infrastructure block and does not establish whether the claim reproduces.",
+  "queue_commit": "a2ee370f69aed18d5e49de179ca87e5d31401f7e",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "the authors' analysis reached one variable-removal step but was interrupted by the RED spare-drive floor before producing the claimed BIC",
+    "log": "reports/fop2017-lcavarsel-lowbackpain-bic/evidence/original.log"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/fop2017-lcavarsel-lowbackpain-bic/result.md",
+    "reports/fop2017-lcavarsel-lowbackpain-bic/evidence/original.log",
+    "reports/fop2017-lcavarsel-lowbackpain-bic/evidence/original-attempt.md"
+  ],
+  "replayed": []
+}

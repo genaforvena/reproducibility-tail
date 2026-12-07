@@ -1,0 +1,66 @@
+{
+  "paper": {
+    "short": "troffaes2011-pbox-river-dike-lower-height",
+    "title": "Probability boxes on totally preordered spaces for multivariate modelling",
+    "year": 2011,
+    "doi": "10.1016/j.ijar.2011.02.001"
+  },
+  "field": "statistics (imprecise probability and river dike risk)",
+  "field_class": "statistics",
+  "stack": "The article specifies the method mathematically and supplies no software implementation; rerun uses Python 3 standard library.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 8.2, River Dike Height Estimation: lower expected overflow height lower E(h)=1.515 m.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "river_dike_lower_expected_overflow_height_m",
+        "paper": 1.515,
+        "tol_abs": 0.0005,
+        "ours": 1.515079315788
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The public arXiv source archive contains only pboxes.tex and pboxes.bbl, with no authors' executable (original outcome not-possible). Reimplemented Section 8.2 from the paper: Eq. (18), its displayed o(z), the four marginal p-boxes and the Frechet lower bound. The primary calculation evaluated the stated lower-expectation integral by inverse-function bisection and composite Simpson quadrature, giving 1.515079315788 m. An independent derivative-form integral with endpoint regularization gave 1.515079277724 m. Both differ from 1.515 by less than the registered 0.0005 m tolerance.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The queue identifies no software repository or implementation link. The fetched public arXiv source archive's only members are pboxes.tex and pboxes.bbl; it contains the manuscript and bibliography but no authors' implementation to execute.",
+    "log": "reports/troffaes2011-pbox-river-dike-lower-height/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "pass"
+  },
+  "recipe": "reports/troffaes2011-pbox-river-dike-lower-height/recipe.sh",
+  "queue_commit": "0857c28a78418168fbd6d00a8afa722d4e87f0b1",
+  "evidence": [
+    "reports/troffaes2011-pbox-river-dike-lower-height/claimed",
+    "reports/troffaes2011-pbox-river-dike-lower-height/impl/calc.py",
+    "reports/troffaes2011-pbox-river-dike-lower-height/impl/crosscheck.py",
+    "reports/troffaes2011-pbox-river-dike-lower-height/evidence/original-attempt.log",
+    "reports/troffaes2011-pbox-river-dike-lower-height/evidence/environment-pins.txt",
+    "reports/troffaes2011-pbox-river-dike-lower-height/evidence/recipe-run.log",
+    "reports/troffaes2011-pbox-river-dike-lower-height/evidence/recipe-run-second.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-07T15:36:55Z",
+      "kind": "clean",
+      "values": {
+        "river_dike_lower_expected_overflow_height_m": 1.515079315788
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/troffaes2011-pbox-river-dike-lower-height/evidence/replay-2026-12-07T153655Z.log",
+      "seconds": 0
+    }
+  ]
+}

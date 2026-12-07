@@ -1,0 +1,5 @@
+Source paper: https://arxiv.org/abs/1103.1805v2 (HTML source https://arxiv.org/html/1103.1805v2)
+Paper source archive SHA-256: 989fa58d1897ca7955efd3b8a17ea3a0bd5982b9848f7f422b3167301f73de44
+Implementation: Python 3 standard library only; no third-party packages or data.
+Execution: tools/sandbox.sh, read-only root, no network for calculation, 3 GiB memory cap, 2 CPU quota, 3600 second wall cap.
+Claim inputs from Section 8.2: mu=1335, beta=716, width=300, length=6400; k center 30 and range [15,45]; u center 55 and range [54,56]; d center 50 and range [49,51].

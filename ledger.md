@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-273 papers attempted.
+274 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 56 |
 | B | authors' code with build fixes | 117 |
-| C | reimplemented, with an independent cross-check | 6 |
+| C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 64 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 182, other 5, physics 28, statistics 51
-By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 32, not-stated 13, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 89, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 182, other 5, physics 28, statistics 52
+By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 32, not-stated 14, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 90, 2020 1, unclassified 2
 
-Data as of 2026-12-07T15:28:26Z (the newest replay or funnel entry).
+Data as of 2026-12-07T15:36:55Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-273 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+274 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1463 candidates considered from 4 of 4 frames: 271 attempted (19%), 211 unreachable, 981 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 153 (did not run), not-possible 34 (no code exists to run), partial 21 (ran only through a workaround or for part of the claim), succeeded 65 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 153 (did not run), not-possible 35 (no code exists to run), partial 21 (ran only through a workaround or for part of the claim), succeeded 65 (ran as documented).
 
 ## Results
 
@@ -687,6 +687,7 @@ Authors' original artifact, among all attempted papers: failed 153 (did not run)
 | [toms1991-colvi2-689](reports/toms1991-colvi2-689/result.md) | numerics · 1991 · Fortran | PASS 1 of the shipped test program (DEFOPT=21, REQTOL=1e-3, fixed step 1.0 on the 50-step problem): GLOB.ERR. for the first component at t = 50, as printed by the driver: -.1165398569E-06. Tolerance 1e-9 absolute, fixed before any run (queue entry). Claim is the GLOB.ERR. value only; the count fields are not claimed. (GLOB_ERR_PASS1) [shipped reference output] | -1.1654e-07 ± 1e-09 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [torres2010-kalman-900](reports/torres2010-kalman-900/result.md) | numerics · 2010 · Fortran | The Example0d extended Kalman filter estimate at t=4.4 from the authors' shipped deterministic reference output. (Example0d EKF state at t=4.4) [shipped reference output] | 1.14536 ± 1e-10 | 1.14536 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [Touhami spectral dichotomy projection idempotence](reports/touhami2012-specdicho-projection-idempotence/result.md) | numerics · 2012 · MATLAB/Octave | The first default matrix example in the shipped CALGO 918 driver output: matrix 2-norm of P^2-P for A=gallery('frank',6) and default specdicho(A) options. (Frank matrix spectral projection idempotence error) [shipped reference output] | 2.3961e-15 ± 5e-20 | 1.6569e-15 | -7.392e-16 | 1478400% ⚠ | original | ✓ · ✓ ✓ | X | not-reproduced | never clean |
+| [troffaes2011-pbox-river-dike-lower-height](reports/troffaes2011-pbox-river-dike-lower-height/result.md) | statistics · 2011 · not-stated | Section 8.2, River Dike Height Estimation: lower expected overflow height lower E(h)=1.515 m. (river_dike_lower_expected_overflow_height_m) | 1.515 ± 0.0005 | 1.51508 | 7.93158e-05 | 16% | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-07 ok |
 | [underwood1975-block-lanczos-converged-count](reports/underwood1975-block-lanczos-converged-count/result.md) | numerics · 1975 · Fortran | The Netlib sample driver converges M=4 requested least eigenpairs and reports IECODE=0 for its deterministic N=300 diagonal problem. (MINVAL converged eigenpair count M) [shipped reference output] | 4 ± 0.5 | 4 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [van-deun2006-besselint-858](reports/van-deun2006-besselint-858/result.md) | numerics · 2006 · MATLAB/Octave | besselint(sqrt([2 3 5 7 11]), 0, 1) returns I = 6.106434990872165e-02 (Example 5.1 of the shipped driver, experiments.m; printed in the shipped experiments.out) (I_Ex5_1) [shipped reference output] | 0.0610643 ± 1e-10 | 0.0610643 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [vanhuffel1987-dtls-example](reports/vanhuffel1987-dtls-example/result.md) | numerics · 1987 · Fortran | First component X(1,1) of the TLS solution for the documented M=6, N=3, L=1 example in Netlib dtls-doc sections 9.2–9.3. (DTLS example X(1,1)) [shipped reference output] | 0.500254 ± 5e-07 | 0.500254 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-07 ok |

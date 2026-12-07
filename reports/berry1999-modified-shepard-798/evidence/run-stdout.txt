@@ -33,41 +33,41 @@ Axis: 3
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
 
                 FUNCTION NO. 1
-  PREPROCESSING (LEAST SQUARES)  Time = 1.18287
+  PREPROCESSING (LEAST SQUARES)  Time = 1.15853
 Interpolation:
 ERMAX = 0.000611289
 ERMEAN =  6.34179e-07
 RMSER = 1.35942e-05
-Interpolation Time:  0.017712
+Interpolation Time:  0.02205
 
                 FUNCTION NO. 2
-  PREPROCESSING (LEAST SQUARES)  Time = 1.19259
+  PREPROCESSING (LEAST SQUARES)  Time = 1.16493
 Interpolation:
 ERMAX = 0.152463
 ERMEAN =  0.00202232
 RMSER = 0.00853575
-Interpolation Time:  0.023471
+Interpolation Time:  0.017188
 
                 FUNCTION NO. 3
-  PREPROCESSING (LEAST SQUARES)  Time = 1.18741
+  PREPROCESSING (LEAST SQUARES)  Time = 1.16852
 Interpolation:
 ERMAX = 0.0156315
 ERMEAN =  9.71913e-05
 RMSER = 0.000535661
-Interpolation Time:  0.020537
+Interpolation Time:  0.019304
 
                 FUNCTION NO. 4
-  PREPROCESSING (LEAST SQUARES)  Time = 1.17869
+  PREPROCESSING (LEAST SQUARES)  Time = 1.16236
 Interpolation:
 ERMAX = 0.00121099
 ERMEAN =  6.4989e-07
 RMSER = 1.78584e-05
-Interpolation Time:  0.01745
+Interpolation Time:  0.020412
 
                 FUNCTION NO. 5
-  PREPROCESSING (LEAST SQUARES)  Time = 1.17871
+  PREPROCESSING (LEAST SQUARES)  Time = 1.1627
 Interpolation:
 ERMAX = 1.36876e-08
 ERMEAN =  7.34496e-12
 RMSER = 2.0184e-10
-Interpolation Time:  0.025185
+Interpolation Time:  0.017098

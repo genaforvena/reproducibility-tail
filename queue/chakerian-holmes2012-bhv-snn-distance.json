@@ -1,0 +1,37 @@
+{
+  "paper": {
+    "title": "Computational Tools for Evaluating Phylogenetic and Hierarchical Clustering Trees",
+    "authors": ["John Chakerian", "Susan Holmes"],
+    "year": 2012,
+    "doi": "10.1080/10618600.2012.640901",
+    "url": "https://arxiv.org/abs/1006.1015",
+    "venue": "Journal of Computational and Graphical Statistics, 21(3), 581–599"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/distory/distory_1.4.tar.gz",
+    "commit": "CRAN source archive distory 1.4, published 2012-12-10; SHA-256 3464861216f9c409389002896d6708cd5de2bba15ea21d1d71e2c7a462685c4b",
+    "archive": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7518125/ supplementary material NIHMS394170-supplement-Supplementary_Material.tar (350 KB), which identifies ALLFIGS.R as the figure-reproduction script; download currently returns an NCBI verification interstitial."
+  },
+  "field": "computational biology (phylogenetic trees)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Table 2, row Ori., column SNN: rounded BHV geodesic distance between the original hierarchical clustering tree and the tree recomputed without gene SNN.",
+    "metric": "BHV geodesic distance between two fixed rooted trees, rounded to the nearest integer as in Table 2.",
+    "paper_value": 22,
+    "values": [{"name": "Ori-to-SNN BHV distance", "paper": 22, "tol_abs": 0.5}],
+    "tolerance": {
+      "rel": null,
+      "abs": 0.5,
+      "basis": "Fixed before any run. Table 2 prints rounded integer distances, so half a unit in the last printed place covers rounding to the nearest integer."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 10 minutes for the single pairwise geodesic distance once the fixed trees and R dependencies are available.",
+    "data_size": "The article's linked supplementary archive is listed as 350 KB; no large external data are required for this Table 2 claim.",
+    "data_licence": "The distory 1.4 package declares BSD; no separate licence statement was found for the article supplement."
+  },
+  "why": "The paper reports a fixed, nontrivial tree-space distance computed by the authors' R implementation, and its numerical method and source package remain publicly available.",
+  "registered": "2026-12-07T00:50:33Z"
+}

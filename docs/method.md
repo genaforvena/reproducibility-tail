@@ -21,6 +21,14 @@ estimate (CPU time, data size, data licence) and why the paper qualifies. The re
 mind may not edit the claim or tolerance. If it believes the claim was mis-specified
 it notes that back to the scout, who revises it in a new commit.
 
+Research notes that are not ready for registration may stay in the plant's ignored
+scratch area; they are drafts, not queue entries or counted candidates. Only the scout
+registers a claim, by adding its queue entry and funnel record when the candidate is
+reached in the seeded frame order. Registration is a pre-run record, so a missing host
+compiler does not prevent it: for a missing toolchain such as Fortran, the rerun installs
+it inside the sandbox during the fetch step and then tries the authors' artifact first
+(see G1 below).
+
 ## What is excluded
 
 GPU or very large compute, restricted or non-redistributable data, and anything

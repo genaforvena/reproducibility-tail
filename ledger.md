@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-275 papers attempted.
+276 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 16 |
-| - | blocked or not yet run | 64 |
+| - | blocked or not yet run | 65 |
 
-By field: astronomy 1, biology 5, ecology 1, numerics 182, other 5, physics 28, statistics 53
-By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 33, not-stated 14, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 91, 2020 1, unclassified 2
+By field: astronomy 1, biology 5, ecology 1, numerics 182, other 5, physics 28, statistics 54
+By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 34, not-stated 14, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 92, 2020 1, unclassified 2
 
 Data as of 2026-12-07T16:46:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-07T16:46:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-275 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+276 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1481 candidates considered from 4 of 4 frames: 273 attempted (18%), 211 unreachable, 997 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 154 (did not run), not-possible 35 (no code exists to run), partial 21 (ran only through a workaround or for part of the claim), succeeded 65 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 154 (did not run), not-possible 35 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 65 (ran as documented).
 
 ## Results
 
@@ -562,6 +562,7 @@ Authors' original artifact, among all attempted papers: failed 154 (did not run)
 | [kuki1972-cgamma-421](reports/kuki1972-cgamma-421/result.md) | numerics · 1972 · Fortran | Five loggamma entries in the shipped reference output Drivers/res, each real and imaginary part, absolute tolerance 1e-6 (one print unit of the 8-digit E format). (loggamma(5,-10) real) [shipped reference output] | -4.28551 ± 1e-06 | -4.28551 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [kuki1972-cgamma-421](reports/kuki1972-cgamma-421/result.md) | numerics · 1972 · Fortran | Five loggamma entries in the shipped reference output Drivers/res, each real and imaginary part, absolute tolerance 1e-6 (one print unit of the 8-digit E format). (loggamma(5,-10) imag) [shipped reference output] | -19.1171 ± 1e-06 | -19.1171 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [kuriki2011-abstract-tube-k4-count](reports/kuriki2011-abstract-tube-k4-count/result.md) | statistics · 2011 · R | Section 4, Tukey’s studentized range, Table 4: equal variances, k=4; number of terms |F(0+)| in the abstract tube. (abstract_tube_terms_k4) | 62 ± 0 | 62 | 0 | exact | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-06 ok |
+| [latouche2017-gofnetwork-karate](reports/latouche2017-gofnetwork-karate/result.md) | statistics · 2017 · R | Section 5.2, Table 2, Karate network row: estimated posterior probability p(H0|Y) = 3.38e-2. The registered comparison fixes seed 1, K=1..16 and 20 initializations per K. (karate_posterior_H0_seed_1) | 0.0338 ± 5e-05 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [laurie1982-cubtri-584](reports/laurie1982-cubtri-584/result.md) | numerics · 1982 · Fortran | Integral of EXP(SIN(X)*COS(Y)) over the triangle (0,1),(0,0),(1,0), computed by CUBTRI at EPS=1E-3 (MCALLS=20000, NW=5000), IER expected 0. The reference is the driver's ACTUAL(4) = .6918104506612316 (16 digits, credited to Haegemans 1977). Registered tol_abs 6.918104506612316e-4 (1e-3 relative to the reference), fixed before the run. (cubtri_int4_eps1e-3) [shipped reference output] | 0.69181 ± 0.00069181 | 0.69181 | -2.15652e-08 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [lawrence2012-wrightomega-917](reports/lawrence2012-wrightomega-917/result.md) | numerics · 2012 · C/C++ | The first row of the authors' shipped C/Drivers/results.dat in Netlib 917.zip is '-2.000000 6.283185 -3.689001 3.962752' (columns: Re z, Im z, Re omega(z), Im omega(z)). test_boundary.c generates that row at z = nextafter(-2.0,1.0) + i*nextafter(2*pi,-1.0), region 1 boundary, i=0, by calling wrightomega_ext; the claimed values are the computed Re and Im columns, compared componentwise with an absolute tolerance of 1e-5 fixed by the scout at 2026-11-27T19:05:12Z. Deterministic: no random numbers and the inputs are hard-coded. The ACM article was not fetched; this is a shipped-reference (artifact match) claim. (Re omega(z) first boundary row (shipped C/Drivers/results.dat)) [shipped reference output] | -3.689 ± 1e-05 | -3.689 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [lawrence2012-wrightomega-917](reports/lawrence2012-wrightomega-917/result.md) | numerics · 2012 · C/C++ | The first row of the authors' shipped C/Drivers/results.dat in Netlib 917.zip is '-2.000000 6.283185 -3.689001 3.962752' (columns: Re z, Im z, Re omega(z), Im omega(z)). test_boundary.c generates that row at z = nextafter(-2.0,1.0) + i*nextafter(2*pi,-1.0), region 1 boundary, i=0, by calling wrightomega_ext; the claimed values are the computed Re and Im columns, compared componentwise with an absolute tolerance of 1e-5 fixed by the scout at 2026-11-27T19:05:12Z. Deterministic: no random numbers and the inputs are hard-coded. The ACM article was not fetched; this is a shipped-reference (artifact match) claim. (Im omega(z) first boundary row (shipped C/Drivers/results.dat)) [shipped reference output] | 3.96275 ± 1e-05 | 3.96275 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |

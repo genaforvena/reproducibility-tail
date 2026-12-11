@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "latouche2017-gofnetwork-karate",
+    "title": "Goodness of fit of logistic models for random graphs",
+    "year": 2017,
+    "doi": "10.1080/10618600.2017.1349663"
+  },
+  "field": "statistics (network model goodness-of-fit)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 5.2, Table 2, Karate network row: estimated posterior probability p(H0|Y) = 3.38e-2. The registered comparison fixes seed 1, K=1..16 and 20 initializations per K.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "karate_posterior_H0_seed_1",
+        "paper": 0.0338,
+        "tol_abs": 5e-05,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "No claim value was recorded because the paper does not specify the random seed behind its Table 2 value. The original source archives were fetched and hash-checked. The documented mixer build failed on a gfortran rank mismatch; a compiler compatibility flag and the missing lattice dependency allowed package installation. The authors example then stopped at plot(res) before computing the reported posterior probability and uses different K/repeat settings from the registration. The seed 1 registration cannot establish which seed produced the paper value.",
+  "queue_commit": "75fa5dd1d7004efec6e1b0fa05b4fa14817f4bfc",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The authors packages required a compiler compatibility flag and an undeclared lattice dependency to install. Once installed, the supplied example began its fit but stopped at plot(res) before emitting the claim value. The example settings also differ from the preregistered K range and repeat count.",
+    "log": "reports/latouche2017-gofnetwork-karate/evidence/original-example.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/latouche2017-gofnetwork-karate/claimed",
+    "reports/latouche2017-gofnetwork-karate/evidence/original-mixer-build.log",
+    "reports/latouche2017-gofnetwork-karate/evidence/compiler-compatibility-build.log",
+    "reports/latouche2017-gofnetwork-karate/evidence/gofnetwork-build.log",
+    "reports/latouche2017-gofnetwork-karate/evidence/original-example.log"
+  ],
+  "replayed": []
+}

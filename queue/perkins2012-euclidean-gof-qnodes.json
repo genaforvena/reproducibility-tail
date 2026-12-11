@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "Computing the asymptotic power of a Euclidean-distance test for goodness-of-fit",
+    "authors": ["William Perkins", "Gérard Simon", "Maxim Tygert"],
+    "year": 2012,
+    "venue": "arXiv:1206.6378v1",
+    "doi": "",
+    "url": "https://arxiv.org/abs/1206.6378v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/pdf/1206.6378v1",
+    "commit": "No implementation archive is linked. The paper specifies the deterministic asymptotic-power algorithm, adaptive Gaussian quadrature, and Fortran 77 implementation details in Sections 2-6."
+  },
+  "field": "statistics (goodness-of-fit testing)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the first example fixes p0, a, the 10,000-point x grid, and the asymptotic integral evaluations; no random samples enter q0",
+    "location": "Section 6.1 and Table 1: for Example 1, q0 is the maximum number of adaptive Gaussian quadrature nodes required over the 10,000 evaluations of F0 plotted in Figure 1; the reported value is 230.",
+    "metric": "Maximum number of quadrature nodes used to evaluate F0(x) over the paper's fixed 10,000-point grid for Example 1.",
+    "paper_value": "230 nodes",
+    "values": [
+      {
+        "name": "example1_max_q0_nodes",
+        "paper": 230,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "abs": 0,
+      "basis": "The target is an integer algorithmic count on the fixed paper-specified model and grid; exact agreement is required. This is not a machine-timing claim."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 2 CPU minutes; the paper reports 0.006 seconds per x point for both F0 and Fa in Example 1, or about one minute for its 10,000-point grid on the original CPU.",
+    "data_size": "No external data; the model probabilities and alternative are specified in Section 6.1.",
+    "data_licence": "No external dataset is required."
+  },
+  "why": "The paper reports a fixed integer output from its Fortran numerical method on fully specified inputs, making the result suitable for a deterministic CPU rerun.",
+  "registered": "2026-12-11T11:26:00Z"
+}

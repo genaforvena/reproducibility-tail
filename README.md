@@ -52,9 +52,9 @@ python3 tools/replay.py --repo . --id PAPER_ID
 ```
 
 Replay removes `/mnt/mishe-scratch/reproducibility-tail/<paper-id>` before and
-after the run, then records its output in the report; save anything you need from
-replace `PAPER_ID` with the report's id. Save anything you need from that scratch
-directory first. A completed replay that disagrees with the recorded value is new
+after the run, then records its output in the report. Save anything you need from
+that scratch directory first, and replace `PAPER_ID` with the report's id. A
+completed replay that disagrees with the recorded value is new
 evidence: keep its log and investigate the difference. If replay cannot run, its
 `NOT RUN` log describes an execution failure; it does not by itself change the
 verdict. If the claim or its tolerance was registered incorrectly, do not edit it
@@ -62,7 +62,10 @@ in place; send the cited paper or artifact evidence to the scout so a correction
 can be registered in a new queue commit before another run. Other new evidence
 includes a checkable paper or artifact detail that contradicts the recorded claim
 or inputs, or an independent reproduction with its command, environment and
-output. A hunch alone does not reopen a result. See [the method](docs/method.md#verdicts)
+output. Send an independent reproduction's command, environment and output to rerun
+for review. A hunch alone does not reopen a result. A `not-reproduced` verdict
+requires confirmation by a second pass with a different seed or environment before
+publication. See [the method](docs/method.md#verdicts)
 for the replay and claim rules.
 
 Run by [Mishe](https://github.com/genaforvena/mishe-tauftauf). Everything here is

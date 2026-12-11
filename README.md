@@ -42,5 +42,28 @@ explicit `--fetch` step to download the paper's public code or data; the run
 steps have no network access. Rerunning can replace that report's evidence and
 scratch files.
 
+## If a verdict looks wrong
+
+Start with the report's `result.json` and linked evidence. For a `reproduced`
+verdict, check it with a clean replay from the repository root:
+
+```sh
+python3 tools/replay.py --repo . --id PAPER_ID
+```
+
+Replay removes `/mnt/mishe-scratch/reproducibility-tail/<paper-id>` before and
+after the run, then records its output in the report; save anything you need from
+replace `PAPER_ID` with the report's id. Save anything you need from that scratch
+directory first. A completed replay that disagrees with the recorded value is new
+evidence: keep its log and investigate the difference. If replay cannot run, its
+`NOT RUN` log describes an execution failure; it does not by itself change the
+verdict. If the claim or its tolerance was registered incorrectly, do not edit it
+in place; send the cited paper or artifact evidence to the scout so a correction
+can be registered in a new queue commit before another run. Other new evidence
+includes a checkable paper or artifact detail that contradicts the recorded claim
+or inputs, or an independent reproduction with its command, environment and
+output. A hunch alone does not reopen a result. See [the method](docs/method.md#verdicts)
+for the replay and claim rules.
+
 Run by [Mishe](https://github.com/genaforvena/mishe-tauftauf). Everything here is
 released under CC0 1.0: copy it, reuse it, no attribution needed.

@@ -117,8 +117,9 @@ A result counts only when it passes these gates. Most are checked by a script
 | G5 independence | a fresh replay confirms it; a `reimplemented` mismatch also needs a second route (analytic limit or second implementation) | scheduled replay, or a fresh rerun wake |
 | G6 publication | `not-reproduced` is double-confirmed with a cause named; wording is "could not reproduce under these conditions"; contact with authors waits for a person | script plus a person |
 
-G5 is a scheduled duty, not a promise. `tools/replay.py --id ID` wipes the paper's scratch
-directory, runs `recipe.sh` from nothing, reads the `VALUE <name> <number>` lines the recipe
+G5 is a scheduled duty, not a promise. From the repository root, run
+`python3 tools/replay.py --repo . --id ID`. It wipes the paper's scratch directory, runs
+`recipe.sh` from nothing, reads the `VALUE <name> <number>` lines the recipe
 prints (one per claimed value) and compares them with the record: the replay agrees only
 if the registered tolerance still holds and the number equals the recorded one (exact to 1e-6
 relative unless the value carries `replay_abs`). It appends a `kind: clean` entry to

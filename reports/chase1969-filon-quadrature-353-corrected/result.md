@@ -12,7 +12,7 @@ The driver printed `-0.428771E-07` in two clean recipe runs and a clean replay. 
 
 ## Basis and original attempts
 
-The authors' Makefile was tried first inside the sandbox. Its default `f77` command was absent. Following G1, the recipe installed GNU Fortran 13.2.0 and `make` in scratch using micromamba. The Makefile retry compiled `driver.f` and then failed because it expects `src.f` beside the driver, while the archive stores that file in `../Src/`.
+The authors' Makefile was tried first inside the sandbox. Its default `f77` command was absent. The preserved first-attempt log and toolchain record show GNU Fortran 16.2.0 was present without the `f77` alias. Following G1, the recipe installed GNU Fortran 13.2.0 and `make` in scratch using micromamba. The Makefile retry compiled `driver.f` and then failed because it expects `src.f` beside the driver, while the archive stores that file in `../Src/`.
 
 The source-preserving fallback compiled the authors' unchanged files with:
 
@@ -34,4 +34,4 @@ The recipe fetches and verifies `353.gz` (SHA-256 `a69ff94a77bb13dcf27a63f3b5a82
 
 ## Evidence
 
-`evidence/` contains the fetched archive, shipped reference, failed Makefile attempts, recipe output, package lock, tool versions, source manifests, and clean replay log. The replay log is `evidence/replay-2026-12-01T171408Z.log`.
+`evidence/` contains the fetched archive, shipped reference, failed Makefile attempts (including the recovered first-attempt trace and compiler version), recipe output, package lock, tool versions, source manifests, and clean replay log. The replay log is `evidence/replay-2026-12-01T171408Z.log`; the supplementary traces are `archive-inspection.log`, `direct-build-run.log`, `original-attempt-1.log`, `toolchain-fetch-and-original-attempt.log`, and `toolchain.txt`.

@@ -1,0 +1,10 @@
++ gzip -dc /work/353.gz
++ sed '1,/^#! \/bin\/sh$/d'
++ cd /work
++ sh extract.sh
++ cd /work/Fortran/Sp/Drivers
++ make
+f77  -c driver.f
+make: f77: No such file or directory
+make: *** [Makefile:7: driver.o] Error 127
+exit=2

@@ -59,7 +59,12 @@
     "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.pre",
     "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.mid",
     "reports/chase1969-filon-quadrature-353-corrected/evidence/manifest.post",
-    "reports/chase1969-filon-quadrature-353-corrected/evidence/replay-2026-12-01T171408Z.log"
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/replay-2026-12-01T171408Z.log",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/archive-inspection.log",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/direct-build-run.log",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/original-attempt-1.log",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/toolchain-fetch-and-original-attempt.log",
+    "reports/chase1969-filon-quadrature-353-corrected/evidence/toolchain.txt"
   ],
   "replayed": [
     {

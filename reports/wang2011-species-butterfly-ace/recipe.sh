@@ -11,6 +11,7 @@ here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 # Log: evidence/recipe-run.log by default (replay: LOG=...). The G1 original attempt is evidence/original-attempt.log, never overwritten.
 LOG="${LOG:-$root/reports/$ID/evidence/recipe-run.log}"
+mkdir -p "$(dirname "$LOG")"
 exec > >(tee "$LOG") 2>&1
 W=/mnt/mishe-scratch/reproducibility-tail/$ID
 mkdir -p "$W"

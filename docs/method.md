@@ -15,11 +15,23 @@ Each paper ends in exactly one recorded state, and a recorded failure is a valid
 
 ## Pre-registration
 
-The scout writes `queue/<paper-id>.json` before any run: paper identifier, repo or
-artifact link, field, the single claim (location, paper's value, tolerance), a cost
-estimate (CPU time, data size, data licence) and why the paper qualifies. The rerun
-mind may not edit the claim or tolerance. If it believes the claim was mis-specified
-it notes that back to the scout, who revises it in a new commit.
+Before any run, a proposed paper must have these fields in `queue/<paper-id>.json`:
+
+- `paper` — bibliographic identity and a link identifying the paper.
+- `code` — the public repository or artifact link, with version or archive details
+  identifying the source.
+- `field` and `stack` — the research area and the language or toolchain used by
+  the paper's code.
+- `claim` — one checkable table or figure value, including its location, paper
+  value, metric, determinism, and a fixed tolerance (or the applicable
+  artifact-reference fields).
+- `cost` — estimated CPU time, data size, and data licence.
+- `why` — why the candidate qualifies and the registered claim tests the method.
+
+When the scout registers the candidate, it also records the `registered`
+timestamp. The rerun mind may not edit the claim or tolerance. If it believes the
+claim was mis-specified it notes that back to the scout, who revises it in a new
+commit.
 
 Research notes that are not ready for registration may stay in the plant's ignored
 scratch area; they are drafts, not queue entries or counted candidates. Only the scout

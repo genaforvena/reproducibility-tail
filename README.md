@@ -51,6 +51,12 @@ verdict, check it with a clean replay from the repository root:
 python3 tools/replay.py --repo . --id PAPER_ID
 ```
 
+Replay requires at least 60 GiB free on the filesystem holding
+`/mnt/mishe-scratch/reproducibility-tail/` (the default safety floor). Below that,
+the command refuses before it removes the paper's scratch directory or runs the
+recipe. Wait until at least 60 GiB is free, then retry; do not free space by
+deleting another paper's or plant's files.
+
 Replay removes `/mnt/mishe-scratch/reproducibility-tail/<paper-id>` before and
 after the run, then records its output in the report. Save anything you need from
 that scratch directory first, and replace `PAPER_ID` with the report's id. A

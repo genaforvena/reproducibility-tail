@@ -1,0 +1,41 @@
+{
+ "paper": {
+  "title": "Maximum likelihood estimation of nonnegative trigonometric sum models using a Newton-like algorithm on manifolds",
+  "authors": ["Juan José Fernández-Durán", "María Mercedes Gregorio-Domínguez"],
+  "year": 2010,
+  "venue": "Electronic Journal of Statistics 4 (2010), 1402-1410",
+  "doi": "10.1214/10-EJS587",
+  "url": "https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-4/issue-none/Maximum-likelihood-estimation-of-nonnegative-trigonometric-sum-models-using-a/10.1214/10-EJS587"
+ },
+ "code": {
+  "url": "https://cran.r-project.org/src/contrib/Archive/CircNNTSR/CircNNTSR_1.0-1.tar.gz",
+  "commit": "CircNNTSR 1.0-1 archive, SHA-256 f3da37b111232d4b3941921cfa69d1dbc6a12cf11e92cf1198b5430828ad0679"
+ },
+ "field": "statistics (circular statistics)",
+ "stack": "R",
+ "claim": {
+  "source": "paper-text",
+  "determinism": "deterministic: the archived R implementation initializes from data-derived Fourier coefficients and uses a fixed Newton iteration; it does not draw random values",
+  "location": "Table 1, Turtle data, NNTS model M=2: log-likelihood l_M = -107.97",
+  "metric": "Maximized NNTS log-likelihood for the bundled 76-observation Turtle direction dataset using the paper algorithm with M=2.",
+  "paper_value": "-107.97",
+  "values": [
+   {
+    "name": "turtles_m2_loglik",
+    "paper": -107.97,
+    "tol_abs": 0.005
+   }
+  ],
+  "tolerance": {
+   "abs": 0.005,
+   "basis": "Fixed before any run. Table 1 rounds log-likelihoods to two decimal places, so half a unit in the last printed decimal is the rounding tolerance."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 1 CPU minute.",
+  "data_size": "76 observations, bundled in the source archive as Turtles_radians.rda.",
+  "data_licence": "Bundled with the GPL (>= 2) CircNNTSR package; the paper attributes the data to Stephens (1969) and Fisher (1993)."
+ },
+ "why": "The archived author package contains the paper algorithm and Turtle data, and the reported M=2 log-likelihood requires running the fixed numerical optimizer.",
+ "registered": "2026-12-13T07:15:00Z"
+}

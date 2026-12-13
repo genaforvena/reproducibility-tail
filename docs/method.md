@@ -33,6 +33,9 @@ timestamp. The rerun mind may not edit the claim or tolerance. If it believes th
 claim was mis-specified it notes that back to the scout, who revises it in a new
 commit.
 
+Before registration, a proposed entry may be kept in the scout's clone as
+`drafts/<paper-id>.json`; it uses the queue-entry fields above except `registered`,
+which the scout adds when registering the claim.
 Research notes that are not ready for registration may stay in the plant's ignored
 scratch area; they are drafts, not queue entries or counted candidates. Only the scout
 registers a claim, by adding its queue entry and funnel record when the candidate is

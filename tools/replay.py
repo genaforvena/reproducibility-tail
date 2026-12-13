@@ -102,7 +102,11 @@ def main(argv=None) -> int:
     result = json.loads(result_path.read_text(encoding="utf-8"))
     values = result["claim"]["values"]
     if build_ledger.judge(values) != "reproduced":
-        print(f"{a.id}: only a reproduced result is replayed", file=sys.stderr)
+        verdict = build_ledger.judge(values)
+        print(f"{a.id}: G5 clean replay applies only to reproduced results (recorded verdict: {verdict}). "
+              "If the registered claim appears wrong, send cited paper or artifact evidence to scout with: "
+              f"mishe wall dm --source rerun --to scout --text \"Claim correction for {a.id}: <cite and explain the evidence>\"",
+              file=sys.stderr)
         return 3
     lock_dir = repo / ".mishe-tauftauf"
     lock = open((lock_dir if lock_dir.is_dir() else repo) / "replay.lock", "w")

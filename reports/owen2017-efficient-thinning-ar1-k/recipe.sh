@@ -64,11 +64,11 @@ cp "$SCR/conda-explicit.txt" "$E/conda-explicit.txt"
 
 echo "== G1 original attempt: run the authors' kopt for the registered inputs"
 tools/sandbox.sh "$ID" -- bash -lc 'set -euo pipefail
-  /work/bin/micromamba run -p /work/r-env Rscript -e '\''source("/work/appendix.R"); cat("R_VERSION", as.character(getRversion()), "\\n"); cat("AUTHOR_KOPT", kopt(theta=1, rho=0.99), "\\n")'\''
+  /work/bin/micromamba run -p /work/r-env Rscript -e '\''source("/work/appendix.R"); cat("R_VERSION", as.character(getRversion()), "\n"); cat("AUTHOR_KOPT", kopt(theta=1, rho=0.99), "\n")'\''
 ' > "$E/original-attempt.log" 2>&1
 cat "$E/original-attempt.log"
 
 echo "== registered value"
 tools/sandbox.sh "$ID" -- bash -lc 'set -euo pipefail
-  /work/bin/micromamba run -p /work/r-env Rscript -e '\''source("/work/appendix.R"); cat("VALUE optimal thinning factor at theta 1 rho 0.99", kopt(theta=1, rho=0.99), "\\n")'\''
+  /work/bin/micromamba run -p /work/r-env Rscript -e '\''source("/work/appendix.R"); cat("VALUE optimal thinning factor at theta 1 rho 0.99", kopt(theta=1, rho=0.99), "\n")'\''
 '

@@ -132,7 +132,7 @@ A result counts only when it passes these gates. Most are checked by a script
 
 | gate | condition | decided by |
 |---|---|---|
-| G0 admission | the value is located in readable text, the tolerance and its reason are fixed, the claim cannot be met without running the method, and it is labelled deterministic or stochastic with a seed. The queue entry is not edited after a run. | scout; script checks the entry is unchanged since the run |
+| G0 admission | the value is located in readable text, the tolerance and its reason are fixed, the claim cannot be met without running the method, and it is labelled deterministic or stochastic with a seed. The queue entry is not edited after a run. | scout; `python3 checks/gates.py --repo .` from the repository root checks that the current queue entry matches the copy at the report's `queue_commit` |
 | G1 original first | the authors' own artifact was tried in the sandbox before anything was patched or rewritten. A failed attempt has a log; "not possible" (no code exists) has a reason. | script |
 | G2 fidelity | for `patched` or `reimplemented`: each new piece cites the paper's section or equation, and parameters were checked against the paper itself, not only against a replication. A `patched` result whose patch is shown to be build-only or a verbatim extraction (below) needs no paper check | rerun; script for build-only and extraction, recorded in the report |
 | G3 replay | `recipe.sh` from a clean directory gives the same value twice, or within a stated Monte Carlo error | script |

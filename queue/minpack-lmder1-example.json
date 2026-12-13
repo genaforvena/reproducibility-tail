@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Documentation for MINPACK subroutine LMDER1 (double precision version)",
+    "authors": ["Burton S. Garbow", "Kenneth E. Hillstrom", "Jorge J. More"],
+    "year": 1980,
+    "doi": null,
+    "url": "https://netlib.org/minpack/ex/file06"
+  },
+  "code": {
+    "url": "https://netlib.org/minpack/",
+    "commit": "Netlib MINPACK double-precision sources fetched 2026-12-13; no upstream revision tag is published. Source SHA-256: lmder1.f bd9bec43c803c20ab523410cd55476833bec63c96b10088c0d87c2a7c1df6ec4; lmder.f bcb863d4e71751e9c2e8bc163f3606823b206d4ded525645704238694d4b2cca; lmpar.f 01495a05ec1c0ba4ec3ace1f8f5e0db0eb5a2b8cc38991213792083005d73b3a; qrfac.f 8183b99d4550d2f20b1ffc7456d0afa756e9d0ac3d8976148628416632b3aa42; qrsolv.f 768eb92e2d4d257f81202b8de83d30e390ca92a0763e96b59175aee02bf45e7f; rwupdt.f d5a5c0a934368be75905c0620898d6061970f4553f4045f8f19be25e492043c3; fdjac2.f 30ca8685efeab6f47bb40fb7c6f20f84d8467f39308bf10a54c9dac41c061391; enorm.f c8ec66eeb809e5a1a8c896037597c73bd8966511a3b028fcc1f8be0e47310dd7; dpmpar.f 5c56b40119ddb0d00f60730a2f6ad8ceaac70422172b51af8dbde3944b324e7e",
+    "archive": "Netlib MINPACK manual ex/file06 (SHA-256 659f7a584aaaf446bb708b322abd5cc077a6fde1a0d6a45e7be01a4e049e3fb1) contains the LMDER1 section 9 driver and expected output; source files are separately linked from https://netlib.org/minpack/. The local scout snapshots and their hashes are under .mishe-tauftauf/artifacts/scout/minpack/."
+  },
+  "field": "numerics (nonlinear least squares)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "Netlib MINPACK double-precision manual ex/file06, documentation for LMDER1, section 9 example. Its fixed expected output states: FINAL L2 NORM OF THE RESIDUALS 0.9063596D-01.",
+    "reference": {
+      "file": "ex/file06, LMDER1 section 9 example expected output",
+      "sha256": "659f7a584aaaf446bb708b322abd5cc077a6fde1a0d6a45e7be01a4e049e3fb1",
+      "archive": "https://netlib.org/minpack/ex/file06; linked by https://netlib.org/minpack/ex/ (index SHA-256 4017be52f5fb992dad5fb56b45b683459e66feaad855273d971a8233a7c3cb3a)"
+    },
+    "metric": "Euclidean L2 norm of the 15 residuals at the LMDER1 solution for the manual's fixed three-parameter rational least-squares example, computed by ENORM after LMDER1 returns.",
+    "paper_value": "Shipped reference output: 0.9063596D-01 = 0.09063596; no paper-text value is used.",
+    "values": [
+      {
+        "name": "LMDER1 example final L2 residual norm",
+        "paper": 0.09063596,
+        "tol_abs": 5e-9
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 5e-9,
+      "basis": "Fixed before any run at half one unit in the last displayed decimal of the manual's D15.7 expected value (0.9063596D-01, equivalent to 0.09063596). The manual cautions that results may vary slightly across compilers or machines; a discrepancy outside this print-rounding interval remains a finding."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute; the example fits 15 observations with three parameters using the small included MINPACK routines.",
+    "data_size": "None; the 15 observations and model are embedded in the manual's example driver.",
+    "data_licence": "No external data. Netlib's MINPACK index links its copyright disclaimer; the distribution contains no separate data files for this example."
+  },
+  "why": "The LMDER1 example computes a nonlinear least-squares fit and a residual norm from fixed observations, so the shipped numeric reference tests the solver and its analytic-Jacobian path rather than echoing an input.",
+  "registered": "2026-12-13T14:07:58Z"
+}

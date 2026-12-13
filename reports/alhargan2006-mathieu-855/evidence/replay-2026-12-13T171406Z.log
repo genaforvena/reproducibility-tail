@@ -1,0 +1,14 @@
+== fetch: 855.zip (sha256 checked), unzipped into /work/pre
+855.zip: OK
+== shipped reference: Res, copied unedited
+  1.50 & 128.651417 & 130.971685 & 131.316300 & 2.3203 & 0.3446 \\ 
+make: *** No rule to make target 'makefile.inc'.  Stop.
+make_exit=2
+== build: the authors' driver.cpp, mcnf.cpp, mcnr.cpp compiled with g++ -O0 out of tree
+build_exit=0
+alhargan2006-mathieu-855: patch kind build-only: compared 4; ours modified 0, removed 0, added 0; build tool modified 0, added 0, removed 0
+BUILD-ONLY: exit 0
+  14  & 5.6821351767E-11  $-i$1.6731295564E-11 & 1.29E-26 \\   \hline
+  14  & 5.6821351767E-11  $-i$1.6731295564E-11 & 1.29E-26 \\   \hline
+VALUE Table 2, nu=10.5, t=1.50, c 130.971685
+PASS2 VALUE Table 2, nu=10.5, t=1.50, c 130.971685

@@ -81,6 +81,17 @@
       "why": "agrees with the record",
       "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-2026-12-06T074251Z.log",
       "seconds": 32
+    },
+    {
+      "utc": "2026-12-13T10:28:30Z",
+      "kind": "clean",
+      "values": {
+        "HW3CRT example maximum discretization error": 0.009648
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-2026-12-13T102830Z.log",
+      "seconds": 34
     }
   ]
 }

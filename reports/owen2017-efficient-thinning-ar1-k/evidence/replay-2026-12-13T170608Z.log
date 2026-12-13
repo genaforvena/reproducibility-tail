@@ -1,0 +1,12 @@
+== fetch paper and pinned runtime installer; install R 4.4.3 (sandbox, network enabled)
+/work/paper.html: OK
+R version 4.4.3 (2025-02-28) -- "Trophy Case"
+Copyright (C) 2025 The R Foundation for Statistical Computing
+== extract the authors' Appendix R code from the version-pinned HTML
+extracted 94 lines; sha256 follows
+f0fd683df516a9cc9c591f0257bc8f343789dff1b60a8213f793a17e67908025  /mnt/mishe-scratch/reproducibility-tail/owen2017-efficient-thinning-ar1-k/appendix.R
+== G1 original attempt: run the authors' kopt for the registered inputs
+R_VERSION 4.4.3 
+AUTHOR_KOPT 39 
+== registered value
+VALUE optimal thinning factor at theta 1 rho 0.99 39 

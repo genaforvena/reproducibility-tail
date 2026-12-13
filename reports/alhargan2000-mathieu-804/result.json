@@ -96,6 +96,17 @@
       "why": "agrees with the record",
       "log": "reports/alhargan2000-mathieu-804/evidence/replay-2026-12-04T223137Z.log",
       "seconds": 5
+    },
+    {
+      "utc": "2026-12-13T17:02:25Z",
+      "kind": "clean",
+      "values": {
+        "col4_x19790": 2.750024
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/alhargan2000-mathieu-804/evidence/replay-2026-12-13T170225Z.log",
+      "seconds": 4
     }
   ],
   "patch": {

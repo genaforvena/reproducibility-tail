@@ -1,3 +1,2 @@
-R_VERSION Error in cat("R_VERSION", getRversion(), "\n") : 
-  argument 2 (type 'list') cannot be handled by 'cat'
-Execution halted
+R_VERSION 4.4.3 
+AUTHOR_KOPT 39 

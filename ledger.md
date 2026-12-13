@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-277 papers attempted.
+278 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 56 |
+| A | authors' code, run clean | 57 |
 | B | authors' code with build fixes | 117 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 16 |
 | - | blocked or not yet run | 66 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 182, other 5, physics 28, statistics 54
-By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 35, not-stated 14, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 93, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 182, other 5, physics 28, statistics 55
+By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 36, not-stated 14, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 94, 2020 1, unclassified 2
 
-Data as of 2026-12-13T13:18:22Z (the newest replay or funnel entry).
+Data as of 2026-12-13T17:06:08Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-277 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+278 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1494 candidates considered from 4 of 4 frames: 276 attempted (18%), 211 unreachable, 1007 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 155 (did not run), not-possible 35 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 65 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 155 (did not run), not-possible 35 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -305,8 +305,8 @@ Authors' original artifact, among all attempted papers: failed 155 (did not run)
 | [akima1996-sdbi3p-761](reports/akima1996-sdbi3p-761/result.md) | numerics · 1996 · Fortran | ZI1(XI,YI) printed by the authors' driver for six registered grid points of the 'Calculation by points' table in the shipped result file res (SDBI3P, 30 data points), against the values printed in the same file (ZI1(XI=20, YI=15)) [shipped reference output] | 6.95 ± 0.011 | 6.95 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-13 ok |
 | [akima1996-sdbi3p-761](reports/akima1996-sdbi3p-761/result.md) | numerics · 1996 · Fortran | ZI1(XI,YI) printed by the authors' driver for six registered grid points of the 'Calculation by points' table in the shipped result file res (SDBI3P, 30 data points), against the values printed in the same file (ZI1(XI=10, YI=15)) [shipped reference output] | 22.34 ± 0.011 | 22.34 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-13 ok |
 | [akima1996-sdbi3p-761](reports/akima1996-sdbi3p-761/result.md) | numerics · 1996 · Fortran | ZI1(XI,YI) printed by the authors' driver for six registered grid points of the 'Calculation by points' table in the shipped result file res (SDBI3P, 30 data points), against the values printed in the same file (ZI1(XI=15, YI=5)) [shipped reference output] | 20.17 ± 0.011 | 20.17 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-13 ok |
-| [alefeld1995-enclofx-748](reports/alefeld1995-enclofx-748/result.md) | numerics · 1995 · Fortran | ROOT printed by the authors' driver.f for NPROB=1, N=1 (first line of testdata), against the shipped testout value 1.8954942670340 (NPROB=1, N=1, ROOT) [shipped reference output] | 1.89549 ± 1e-08 | 1.89549 | -1.90958e-14 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
-| [alhargan2000-mathieu-804](reports/alhargan2000-mathieu-804/result.md) | numerics · 2000 · C/C++ | Shipped driver output, file CPP/Dp/Drivers/res1 (inside 804.gz), row x = 19.790, column 4 (h = 9, even circumferential first-kind standard Mathieu function Sn of order 3), value +2.750024 (6 decimals). Registered by scout from the artifact's own reference output. The claim is the code's printed value, not the paper's table. (col4_x19790) [shipped reference output] | 2.75002 ± 1e-06 | 2.75002 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
+| [alefeld1995-enclofx-748](reports/alefeld1995-enclofx-748/result.md) | numerics · 1995 · Fortran | ROOT printed by the authors' driver.f for NPROB=1, N=1 (first line of testdata), against the shipped testout value 1.8954942670340 (NPROB=1, N=1, ROOT) [shipped reference output] | 1.89549 ± 1e-08 | 1.89549 | -1.90958e-14 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-13 ok |
+| [alhargan2000-mathieu-804](reports/alhargan2000-mathieu-804/result.md) | numerics · 2000 · C/C++ | Shipped driver output, file CPP/Dp/Drivers/res1 (inside 804.gz), row x = 19.790, column 4 (h = 9, even circumferential first-kind standard Mathieu function Sn of order 3), value +2.750024 (6 decimals). Registered by scout from the artifact's own reference output. The claim is the code's printed value, not the paper's table. (col4_x19790) [shipped reference output] | 2.75002 ± 1e-06 | 2.75002 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-13 ok |
 | [alhargan2006-mathieu-855](reports/alhargan2006-mathieu-855/result.md) | numerics · 2006 · C/C++ | Table 2 (nu = 10.5), row t = 1.50, column c = Compute_c(10.5, 0, h = 15.75), printed as 130.971685 in the shipped reference output, absolute tolerance 1e-6. (Table 2, nu=10.5, t=1.50, c) [shipped reference output] | 130.972 ± 1e-06 | 130.972 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [allanach2002-softsusy-adpm](reports/allanach2002-softsusy-adpm/result.md) | physics · 2002 · C/C++ | Section 4.1, Table 1, p. 12: SOFTSUSY reports the lightest CP-even Higgs mass mh0 = 118 GeV at LHC SUGRA point II. (SUGRA point II mh0) | 118 ± 3 | – | – | – | patched | ✓ ✗ · · | - | blocked | never clean |
 | [alvarez2016-vbf-s7-959](reports/alvarez2016-vbf-s7-959/result.md) | other · 2016 · C/C++ | ./ex.exe S7 7 measures and the cycle count in S7.cy for the 7-bit S-box shipped in CPP/Drivers/Res/S7 (Nonlinearity) | 56 ± 0 | 56 | 0 | exact | patched (build-only; the build tool rewrote 8 files) | ✓ ? ✓ ✓ | B | reproduced | 2026-12-03 ok |
@@ -615,6 +615,7 @@ Authors' original artifact, among all attempted papers: failed 155 (did not run)
 | [nicholson2020-hlag-elementwise-gdp-fyff-lags](reports/nicholson2020-hlag-elementwise-gdp-fyff-lags/result.md) | statistics · 2020 · R | Section 6.1.2, paragraph before Figure 14: fitted elementwise HLag^E_40 model for the Medium-Large VAR; the paper states that two FYFF lagged components are included in the GDP251 forecasting equation. (gdp251_fyff_lag_count) | 2 ± 0 | – | – | – | patched | ✓ · · · | - | blocked | never clean |
 | [ong2016-ridc-965](reports/ong2016-ridc-965/result.md) | numerics · 2016 · C/C++ | First component sol[0] printed by ./explicit 4 10 (RIDC forward Euler, order 4, nt = 10, u_i' = -(i+1) t u_i on [0,1], u_i(0) = 1), as in the shipped reference n1.ref line 1. Registered by scout (queue entry); the value is the artifact's own reference output, not a verified paper table (DOI not verified by scout). (SOL0_RIDC4_NT10) [shipped reference output] | 0.606522 ± 1e-11 | 0.606522 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [ottaviani2014-sla-critical-count](reports/ottaviani2014-sla-critical-count/result.md) | numerics · 2014 · not-stated | Section 1, Example 2: count of real critical points of the weighted rank-one approximation objective for the displayed 3x3 U and Lambda matrices. (Real critical points in Example 2) | 19 ± 0 | – | – | – | - | ✓ · · · | - | blocked | never clean |
+| [owen2017-efficient-thinning-ar1-k](reports/owen2017-efficient-thinning-ar1-k/result.md) | statistics · 2017 · R | Table 1, row θ=1, column ρ=0.99: optimal thinning factor k=39 for the AR(1) efficiency formula. (optimal thinning factor at theta 1 rho 0.99) | 39 ± 0.5 | 39 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-13 ok |
 | [paciorek1970-dei-385](reports/paciorek1970-dei-385/result.md) | numerics · 1970 · Fortran | TEST01 of the shipped driver: DEI(2.0), the exponential integral, as printed in the Computed column of the shipped res file (row X = 2.0000), is 4.9542344. Registered by scout from the artifact's own reference output. Tolerance 2e-7 absolute, fixed before any run. (DEI_TEST01_X2) [shipped reference output] | 4.95423 ± 2e-07 | 4.95423 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [pardalos1997-grasp-769](reports/pardalos1997-grasp-769/result.md) | numerics · 1997 · Fortran | Cost of the best permutation found by GRASP for the 6-by-6 QAP test instance, seed 270001, 1000 iterations, alpha 0.25, beta 0.50, look4 -1, as printed in the shipped reference output RES. Registered tolerance: abs 0.5 (integer cost, exact match). (best QAP cost (GRASP, seed 270001)) [shipped reference output] | 4490 ± 0.5 | 4490 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [pashov2000-ipa-adlv](reports/pashov2000-ipa-adlv/result.md) | physics · 2000 · Fortran | The first computed-energy record for v=0, J=10 in the authors' shipped Energout.tst is 54.09668, with an absolute tolerance of 5e-6. (EOUT_V0_J10) [shipped reference output] | 54.0967 ± 5e-06 | 54.0967 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |

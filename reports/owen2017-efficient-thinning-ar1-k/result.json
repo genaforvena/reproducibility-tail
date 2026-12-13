@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "owen2017-efficient-thinning-ar1-k",
+    "title": "Statistically efficient thinning of a Markov chain sampler",
+    "year": 2017,
+    "doi": "10.1080/10618600.2017.1336446"
+  },
+  "field": "statistics (Markov chain Monte Carlo)",
+  "stack": "R 4.4.3 (micromamba 2.10.0, conda-forge; authors’ Appendix R from arXiv v7)",
+  "claim": {
+    "text": "Table 1, row θ=1, column ρ=0.99: optimal thinning factor k=39 for the AR(1) efficiency formula.",
+    "values": [
+      {
+        "name": "optimal thinning factor at theta 1 rho 0.99",
+        "paper": 39,
+        "tol_abs": 0.5,
+        "ours": 39
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "bash reports/owen2017-efficient-thinning-ar1-k/recipe.sh; recipe fetched arXiv:1510.07727v7, verified its registered SHA-256, installed R 4.4.3 in the sandbox, extracted the authors’ Appendix R, and ran kopt(theta=1, rho=0.99).",
+  "queue_commit": "47d944f69a24b21acb69b8f5be052b589483f6e6",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The authors’ Appendix R function kopt ran in the pinned sandbox environment and returned 39 for the registered inputs.",
+    "log": "reports/owen2017-efficient-thinning-ar1-k/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/owen2017-efficient-thinning-ar1-k/recipe.sh",
+  "evidence": [
+    "reports/owen2017-efficient-thinning-ar1-k/evidence/fetch-and-env.log",
+    "reports/owen2017-efficient-thinning-ar1-k/evidence/appendix.sha256",
+    "reports/owen2017-efficient-thinning-ar1-k/evidence/appendix.R",
+    "reports/owen2017-efficient-thinning-ar1-k/evidence/conda-explicit.txt",
+    "reports/owen2017-efficient-thinning-ar1-k/evidence/original-attempt.log",
+    "reports/owen2017-efficient-thinning-ar1-k/evidence/original-attempt-invocation-error.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-13T17:06:08Z",
+      "kind": "clean",
+      "values": {
+        "optimal thinning factor at theta 1 rho 0.99": 39.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/owen2017-efficient-thinning-ar1-k/evidence/replay-2026-12-13T170608Z.log",
+      "seconds": 68
+    }
+  ],
+  "stack_class": "R",
+  "field_class": "statistics"
+}

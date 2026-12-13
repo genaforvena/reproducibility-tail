@@ -80,6 +80,17 @@
       "why": "agrees with the record",
       "log": "reports/alefeld1995-enclofx-748/evidence/replay-2026-12-03T183814Z.log",
       "seconds": 63
+    },
+    {
+      "utc": "2026-12-13T14:47:31Z",
+      "kind": "clean",
+      "values": {
+        "NPROB=1, N=1, ROOT": 1.895494267033981
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/alefeld1995-enclofx-748/evidence/replay-2026-12-13T144731Z.log",
+      "seconds": 57
     }
   ]
 }

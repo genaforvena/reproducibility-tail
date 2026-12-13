@@ -275,7 +275,28 @@ def main(argv=None) -> int:
         print(f"cannot check gates: {exc}", file=sys.stderr)
         return 3
     if bad:
-        print("\n".join(bad))
+        reports = a.repo / "reports"
+        records = sum(1 for d in reports.iterdir() if d.is_dir() and (d / "result.json").is_file())
+        gates = ("G0", "G0b", "G1", "G2", "G3", "G4", "G5", "G6")
+        grouped = {gate: [] for gate in gates}
+        other = []
+        for finding in bad:
+            gate = next((g for g in gates if f": {g} " in finding), None)
+            (grouped[gate] if gate else other).append(finding)
+
+        print(f"Gate summary ({records} result records present):")
+        for gate in gates:
+            print(f"  {gate}: {len(grouped[gate])} finding(s)")
+        if other:
+            print(f"  Other checks: {len(other)} finding(s)")
+
+        for gate in gates:
+            if grouped[gate]:
+                print(f"\n{gate} findings:")
+                print("\n".join(grouped[gate]))
+        if other:
+            print("\nOther findings:")
+            print("\n".join(other))
         return 2
     print("all reports pass the gates")
     return 0

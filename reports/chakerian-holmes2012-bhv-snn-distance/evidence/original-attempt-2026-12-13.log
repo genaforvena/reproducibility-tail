@@ -1,0 +1,21 @@
+Original-artifact attempt, 2026-12-13 (commands run through tools/sandbox.sh)
+
+Registered archive: https://cran.r-project.org/src/contrib/Archive/distory/distory_1.4.tar.gz
+Fetch command: curl -fL --retry 2 -o /work/distory_1.4.tar.gz <registered CRAN URL>; sha256sum /work/distory_1.4.tar.gz; tar -tzf /work/distory_1.4.tar.gz
+Observed SHA-256: 3464861216f9c409389002896d6708cd5de2bba15ea21d1d71e2c7a462685c4b (matches queue registration).
+Static package inspection: DESCRIPTION says distory 1.4, Depends ape (>= 2.3), R (>= 2.6.0); dist.multiPhylo.R calls the package's C++ geodesic implementation. No fixed tree inputs or claim driver are in this archive.
+
+Input recovery attempts, both using sandbox --fetch:
+1. GET https://pmc.ncbi.nlm.nih.gov/articles/PMC7518125/bin/nihms394170-supplement-Supplementary_Material.tar returned 21,491 bytes of HTML; `file` identified HTML and `tar -tf` reported it was not a tar archive (NCBI verification interstitial).
+2. GET https://europepmc.org/articles/PMC7518125/bin/nihms394170-supplement-Supplementary_Material.tar returned HTTP 403 (curl exit 22).
+
+Toolchain attempt: host R was absent. In sandbox --fetch, micromamba was downloaded from https://micro.mamba.pm/api/micromamba/linux-64/latest and conda-forge environment creation succeeded for requested r-base=4.2 and r-ape. Transaction output identified R 4.2.3 build h2d83a99_19, ape 5.8 build r42h08d816e_0, gcc/g++ 16.2.0 (conda-forge). The explicit environment list was generated in scratch but removed during owned-scratch cleanup; full transitive pins are therefore unavailable in this report.
+
+Original package build command (inside sandbox, after archive unpack):
+R_LIBS_USER=/work/r-lib /work/r-env/bin/R CMD INSTALL --library=/work/r-lib /work/unpacked/distory
+Observed output: package source unpacked and MD5 sums checked; compilation invoked x86_64-conda-linux-gnu-c++; `/bin/sh: 1: x86_64-conda-linux-gnu-c++: not found`; `ERROR: compilation failed for package ‘distory’`.
+
+Causal limit: conda-forge compiler packages were installed, but the environment's bin directory was not placed on PATH for R CMD INSTALL. This is an environment invocation failure, not evidence that the paper's method or value fails. A corrected retry needs more disk headroom: the floor was 60.9 GiB before environment creation, 59.5 GiB during it, and returned to 60.9 GiB after deleting only this wake's scratch (8.88 GiB total plant scratch). No paper claim value was produced.
+
+Third official data-route check, sandbox --fetch:
+GET https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC7518125 returned HTTP 404 (curl exit 22); no OA-package metadata or tarball was received.

@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "short": "chakerian-holmes2012-bhv-snn-distance",
+    "title": "Computational Tools for Evaluating Phylogenetic and Hierarchical Clustering Trees",
+    "year": 2012,
+    "doi": "10.1080/10618600.2012.640901"
+  },
+  "field": "computational biology (phylogenetic trees)",
+  "stack": "R",
+  "field_class": "biology",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 2, row Ori., column SNN: rounded BHV geodesic distance between the original hierarchical clustering tree and the tree recomputed without gene SNN.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "Ori-to-SNN BHV distance",
+        "paper": 22,
+        "tol_abs": 0.5,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The registered distory 1.4 source archive was fetched and hash-checked in the sandbox. Its R package build was attempted after installing R 4.2.3 and ape 5.8 in a sandbox environment, but failed because the conda C++ compiler alias was not on PATH. The claim-specific trees were not present in the package archive; the named public supplement returned an NCBI verification page and Europe PMC returned HTTP 403. No claim value was produced. A third specific route, the NCBI PMC open-access package endpoint, returned HTTP 404.",
+  "queue_commit": "75fa5dd1d7004efec6e1b0fa05b4fa14817f4bfc",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The source package was present, but its sandbox installation failed at C++ compilation because x86_64-conda-linux-gnu-c++ was not on PATH. The package install did not compute the claim; the registered tree inputs were also unavailable. A specific NCBI OA-package lookup also returned HTTP 404; the input recovery routes did not provide the trees.",
+    "log": "reports/chakerian-holmes2012-bhv-snn-distance/evidence/original-attempt-2026-12-13.log"
+  },
+  "gates": {
+    "G1": "fail",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/chakerian-holmes2012-bhv-snn-distance/claimed",
+    "reports/chakerian-holmes2012-bhv-snn-distance/evidence/original-attempt-2026-12-13.log"
+  ],
+  "replayed": []
+}

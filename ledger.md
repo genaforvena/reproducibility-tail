@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-279 papers attempted.
+280 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
 | B | authors' code with build fixes | 117 |
 | C | reimplemented, with an independent cross-check | 7 |
-| D | reimplemented only | 16 |
+| D | reimplemented only | 17 |
 | X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 66 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 182, other 5, physics 28, statistics 56
-By stack: C/C++ 34, Fortran 163, Java 3, MATLAB/Octave 23, Python 2, R 36, not-stated 14, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 95, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 183, other 5, physics 28, statistics 56
+By stack: C/C++ 34, Fortran 163, Java 3, MATLAB/Octave 23, Python 2, R 36, not-stated 15, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 96, 2020 1, unclassified 2
 
-Data as of 2026-12-14T13:01:06Z (the newest replay or funnel entry).
+Data as of 2026-12-14T13:09:31Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-279 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+280 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1497 candidates considered from 4 of 4 frames: 277 attempted (19%), 211 unreachable, 1009 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 156 (did not run), not-possible 35 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 156 (did not run), not-possible 36 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -681,6 +681,7 @@ Authors' original artifact, among all attempted papers: failed 156 (did not run)
 | [smith2001-fm-814](reports/smith2001-fm-814/result.md) | numerics · 2001 · Fortran | SampleFM (sample 3, Zeta(3) by Gosper's series at 60 digits in the FM package) prints Zeta(3) = 1.202056903159594285...; the value rounded to double, 1.2020569031595942, must agree within absolute tolerance 1e-15 (fixed in the queue entry). (Zeta(3) sample 3) [shipped reference output] | 1.20206 ± 1e-15 | 1.20206 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [smith2010-fm-911](reports/smith2010-fm-911/result.md) | numerics · 2010 · Fortran | SampleFM (author's sample driver) sample 2 prints the real root of x**5-3x**4+x**3-4x**2+x-6 to 500 decimal places; its double rounding 3.1206562153267265 agrees with the registered value to 1e-15 absolute. (real root of x**5-3x**4+x**3-4x**2+x-6 (SampleFM.out sample 2, 500-digit value rounded to double; the first 16 significant digits are 3.120656215326726)) [shipped reference output] | 3.12066 ± 1e-15 | 3.12066 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [snyder1993-fresnel-723](reports/snyder1993-fresnel-723/result.md) | numerics · 1993 · Fortran | C(x), Fresnel cosine integral, double precision, at x = 1.0, as printed by the authors' double-precision driver DRDFRENL. Registered tolerance: abs 1e-6. (C(1.0)) [shipped reference output] | 0.779893 ± 1e-06 | 0.779893 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
+| [soranzo2012-erf-absolute-error](reports/soranzo2012-erf-absolute-error/result.md) | numerics · 2012 · not-stated | Abstract and Theorem ‘Improving of Winitzki’s Approximation of erf’, Equation (1): maximum absolute error of the approximation to erf(x) for x >= 0, with the paper's separate tail bound for x > 4. (erf approximation maximum absolute error) | 2.27e-05 ± 5e-08 | 2.26606e-05 | -3.9362e-08 | 79% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-14 ok |
 | [surzhykov2005-dirac-radial-integral-aduq](reports/surzhykov2005-dirac-radial-integral-aduq/result.md) | physics · 2005 · other | Section 4.3, pp. 154–155: Dirac_IJ_radial(IL0, 0.01877198124, 1, 1, -1, 2.072432345, -1, free) = -0.23633058961153083452 × 10^-5 atomic units. (I^0_(L=1)(q;a,b), analytic DIRAC integral) | -2.36331e-06 ± 1e-14 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [SVDPACK LAS1 BELLADI sample](reports/svdpack-lans1-belladi-ritz1/result.md) | numerics · 1992 · Fortran | The first computed Ritz value in the shipped SVDPACK LAS1 BELLADI sample output. (belladi_las1_ritz1) [shipped reference output] | -20.7868 ± 5e-14 | -20.7868 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [tennyson1986-rotlev-d2h](reports/tennyson1986-rotlev-d2h/result.md) | physics · 1986 · Fortran | Test run output, pp. 269–270, section ROTATIONAL PART OF ROT-VIB CALCULATION: D2H+ E-parity, lowest of six ROTLEV eigenvalues, in cm^-1. (D2H+ E-parity lowest ROTLEV eigenvalue (cm^-1)) | -71427.7 ± 1e-06 | – | – | – | - | ✓ · · · | - | blocked | never clean |

@@ -1,0 +1,7 @@
+Python 3.12.3
+f4f5209c7a3fadc8a7cbe9b48f8a19e5887347ca20726ffa0d6c95585b2fcf5b  /work/run.py
+interval=[0,4] samples=40001 refined_peaks=4
+max_x=0.800847906840279
+max_abs_error_on_0_4=2.2660637995497446e-05
+paper_tail_bound_for_x_gt_4=1e-5
+VALUE erf approximation maximum absolute error 2.2660637995497446e-05

@@ -1,0 +1,65 @@
+{
+  "paper": {
+    "short": "soranzo2012-erf-absolute-error",
+    "title": "Simply Explicitly Invertible Approximations to 4 Decimals of Error Function and Normal Cumulative Distribution Function",
+    "year": 2012,
+    "doi": null
+  },
+  "field": "numerical analysis (special functions)",
+  "field_class": "numerics",
+  "stack": "The published arXiv source contains a TeX manuscript and a Winitzki reference PDF, but no author program; this rerun implements Equation (1) in Python.",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Abstract and Theorem ‘Improving of Winitzki’s Approximation of erf’, Equation (1): maximum absolute error of the approximation to erf(x) for x >= 0, with the paper's separate tail bound for x > 4.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "erf approximation maximum absolute error",
+        "paper": 2.27e-05,
+        "tol_abs": 5e-08,
+        "ours": 2.2660637995497446e-05
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "The official arXiv v1 source archive (SHA-256 20c07edf5f0fab49cb0d6aaf2f68a39929016f48a733bbffae19d0a97b452db8) contains WiniXArc4.tex and WinitzkiP.pdf, but no executable author implementation. I reimplemented Equation (1) from the theorem using its printed coefficients and searched absolute error on [0,4] with 40,001 uniformly spaced samples and golden-section refinement of each sampled local peak. The paper bounds the x>4 tail by <1e-5. The maximum on [0,4] was 2.2660637995497446e-5 at x=0.800847906840279, differing from the registered 2.27e-5 by 3.9362004502554e-8, within the fixed 5e-8 tolerance. The initial recipe run and one repeated recipe run produced identical output.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered arXiv v1 source archive was fetched and inspected in the sandbox before reimplementation. Its only members are the TeX manuscript and a Winitzki reference PDF; no executable implementation by Soranzo and Epure is published to run.",
+    "log": "reports/soranzo2012-erf-absolute-error/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "queue_commit": "a2d01d8e3393ce373edb433aab985ea5c9e3a1a7",
+  "recipe": "reports/soranzo2012-erf-absolute-error/recipe.sh",
+  "evidence": [
+    "reports/soranzo2012-erf-absolute-error/claimed",
+    "reports/soranzo2012-erf-absolute-error/impl/run.py",
+    "reports/soranzo2012-erf-absolute-error/evidence/original-attempt.log",
+    "reports/soranzo2012-erf-absolute-error/evidence/environment-pins.txt",
+    "reports/soranzo2012-erf-absolute-error/evidence/recipe-run.log",
+    "reports/soranzo2012-erf-absolute-error/evidence/replay-run-1.log"
+  ],
+  "replayed": [
+    {
+      "utc": "2026-12-14T13:09:31Z",
+      "kind": "clean",
+      "values": {
+        "erf approximation maximum absolute error": 2.2660637995497446e-05
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/soranzo2012-erf-absolute-error/evidence/replay-2026-12-14T130931Z.log",
+      "seconds": 0
+    }
+  ]
+}

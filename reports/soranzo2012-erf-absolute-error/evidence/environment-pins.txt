@@ -1,0 +1,4 @@
+Sandbox command: tools/sandbox.sh soranzo2012-erf-absolute-error -- bash -lc 'python3 --version; sha256sum /work/run.py; python3 /work/run.py'
+Python 3.12.3
+Implementation SHA-256: f4f5209c7a3fadc8a7cbe9b48f8a19e5887347ca20726ffa0d6c95585b2fcf5b
+Dependencies: Python standard library only (math.erf, math.expm1); no external data.

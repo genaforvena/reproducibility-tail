@@ -30,6 +30,8 @@
     "tried": true,
     "outcome": "not-possible",
     "reason": "The registered code URL is the arXiv paper and says no implementation archive is linked. The fetched v1 source archive contains only all.ps, arxiv.tex, arxiv.bbl, imsart.cls, and imsart.sty; it contains no Fortran source or executable.",
+    "command": "tools/sandbox.sh --fetch perkins2012-euclidean-gof-qnodes -- bash -lc 'set -e; curl -fL --retry 2 https://arxiv.org/src/1206.6378v1 -o /work/source.tar.gz; sha256sum /work/source.tar.gz; tar -tzf /work/source.tar.gz; mkdir -p /work/source; tar -xzf /work/source.tar.gz -C /work/source'",
+    "environment": "tools/sandbox.sh fetch phase; host toolchain was not used to run research code; arXiv source archive SHA-256 9a75c0c417c1d040cfbc312b79f133646826883f56f8b1b9527d742e95ccd6b9",
     "log": "reports/perkins2012-euclidean-gof-qnodes/evidence/original-attempt.log"
   },
   "gates": {

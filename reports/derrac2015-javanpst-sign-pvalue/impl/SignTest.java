@@ -2,7 +2,7 @@
 /*
  * Reimplementation from Derrac et al., arXiv:1501.04222v1, Section 4.1,
  * Table 2 (PDF pp. 12-13). The paper's example constructs SignTest from
- * the 43 printed DROP3 and CHC values and requests getExactDoublePValue().
+ * the 50 printed DROP3 and CHC values and requests getExactDoublePValue().
  */
 public final class SignTest {
     private static final double[][] PAIRS = {

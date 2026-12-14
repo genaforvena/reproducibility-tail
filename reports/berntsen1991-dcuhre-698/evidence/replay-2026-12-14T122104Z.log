@@ -1,0 +1,37 @@
+== fetch: 698.gz (sha256 checked), gunzipped; gfortran into /work/env if missing
+/work/698.gz: OK
+== unpack the authors' shell archive (sandbox)
+x - extracting sfshre.f (text)
+unpack_exit=0
+== original attempt (G1): make dtest1 as documented, f77 not present in the sandbox
+make: f77: No such file or directory
+make: *** [makefile:14: dtest1.o] Error 127
+make_exit=2
+== patch (build-only): f77 shim outside the source tree, gfortran -std=legacy
+GNU Fortran (conda-forge gcc 16.2.0-8) 16.2.0
+== build the authors' makefile target (sandbox; no editing in this step)
+        d113re.o d132re.o \
+        dadhre.o dchhre.o dfshre.o dinhre.o drlhre.o dtrhre.o
+build_exit=0
+== run DTEST1 (sandbox, no network)
+        DCUHRE TEST RESULTS
+
+     FTEST CALLS = 3549, IFAIL =  0
+    N   ESTIMATED ERROR   INTEGRAL
+    1     0.00000010     0.13850818
+    2     0.00000013     0.06369469
+    3     0.00000874     0.05861748
+    4     0.00000021     0.05407034
+    5     0.00000019     0.05005614
+    6     0.00000009     0.04654608
+run_exit=0
+== values (host, text only)
+VALUE FTEST CALLS 3549
+VALUE IFAIL 0
+VALUE integral 1 0.13850818
+VALUE integral 2 0.06369469
+VALUE integral 3 0.05861748
+VALUE integral 4 0.05407034
+VALUE integral 5 0.05005614
+VALUE integral 6 0.04654608
+== done; scratch kept at /mnt/mishe-scratch/reproducibility-tail/berntsen1991-dcuhre-698

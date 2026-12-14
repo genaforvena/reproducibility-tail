@@ -135,6 +135,24 @@
       "why": "agrees with the record",
       "log": "reports/berntsen1991-dcuhre-698/evidence/replay-2026-12-04T064611Z.log",
       "seconds": 66
+    },
+    {
+      "utc": "2026-12-14T12:21:04Z",
+      "kind": "clean",
+      "values": {
+        "FTEST CALLS": 3549.0,
+        "IFAIL": 0.0,
+        "integral 1": 0.13850818,
+        "integral 2": 0.06369469,
+        "integral 3": 0.05861748,
+        "integral 4": 0.05407034,
+        "integral 5": 0.05005614,
+        "integral 6": 0.04654608
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/berntsen1991-dcuhre-698/evidence/replay-2026-12-14T122104Z.log",
+      "seconds": 46
     }
   ],
   "patch": {

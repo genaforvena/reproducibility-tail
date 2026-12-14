@@ -10,33 +10,33 @@
   "stack": "Java",
   "stack_class": "Java",
   "claim": {
-    "text": "Section 4.1, pp. 12-13: the JavaNPST example runs SignTest on the 43 dataset pairs in Table 2 and prints Sign test (double tail exact p-value): 0.0066.",
+    "text": "Section 4.1, pp. 12-13: the JavaNPST example runs SignTest on the 50 dataset pairs in Table 2 and prints Sign test (double tail exact p-value): 0.0066.",
     "source": "paper-text",
-    "determinism": "deterministic: the registered claim says the two-sided exact Sign test is computed from paired DROP3 and CHC values printed in Table 2; no random sampling is involved",
+    "determinism": "deterministic: the two-sided exact Sign test is computed from all 50 paired DROP3 and CHC values printed in Table 2; no random sampling is involved",
     "values": [
       {
         "name": "javanpst_sign_exact_double_p_value",
         "paper": 0.0066,
-        "tol_abs": 0.00005,
-        "ours": null
+        "tol_abs": 5e-05,
+        "ours": 0.006600448
       }
     ]
   },
   "basis": "reimplemented",
-  "verdict": "blocked",
+  "verdict": "reproduced",
   "cause": null,
-  "attempt": "The registered claim cannot be evaluated as written: Table 2 contains 50 pairs, not the 43 claimed, and the paper does not specify a 43-pair subset. A diagnostic reimplementation over all 50 printed pairs returned 0.0066004480, matching the printed value after rounding, but this is not recorded as ours for the registered claim.",
+  "attempt": "The cited author page could not be fetched in the sandbox; the paper supplies the complete 50 paired values in Table 2 and documents the exact two-sided SignTest call in Section 4.1. The reimplementation ran the registered 50-pair claim twice in separate sandbox recipe invocations. Both returned 0.0066004480 (15 positive, 35 negative, 0 ties), within the registered absolute tolerance 0.00005 of 0.0066.",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
     "reason": "A fresh network-enabled sandbox fetch of the cited JavaNPST author page timed out after 5 seconds with zero bytes; no archive was obtained. The queue also records a prior HTTP 404 on 2026-12-07.",
     "log": "reports/derrac2015-javanpst-sign-pvalue/evidence/original-attempt.log"
   },
-  "queue_commit": "321f2c2e8fe5be939cdc281a5b9031661a4c5b11",
+  "queue_commit": "287f92eb6fe51cd8d2740dc9ef1298e6cc32b8f1",
   "gates": {
     "G1": "pass",
-    "G2": "na",
-    "G3": "na",
+    "G2": "pass",
+    "G3": "pass",
     "G5": "na",
     "G6": "na",
     "cross_check": "na"
@@ -51,8 +51,8 @@
     "reports/derrac2015-javanpst-sign-pvalue/evidence/original-attempt.log",
     "reports/derrac2015-javanpst-sign-pvalue/evidence/source-and-environment.md",
     "reports/derrac2015-javanpst-sign-pvalue/evidence/environment-pins.txt",
-    "reports/derrac2015-javanpst-sign-pvalue/evidence/recipe-run.log",
-    "reports/derrac2015-javanpst-sign-pvalue/evidence/recipe-repeat.log"
+    "reports/derrac2015-javanpst-sign-pvalue/evidence/current-registration-pass-1.log",
+    "reports/derrac2015-javanpst-sign-pvalue/evidence/current-registration-pass-2.log"
   ],
   "replayed": []
 }

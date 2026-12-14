@@ -1,0 +1,24 @@
+== fetch: 837.zip, unpacked in the sandbox scratch
+archive sha256 observed: d15f725ac0a540a4830972fd4b503669121ae9bd26fb0539c94cc4860f72d96a
+== shipped reference: Demo/amd_demo.out, checked against the registered sha256
+63a791ae537cb1126fad775dbc9a629a8787568812f8cc47f1a3bf660c9702f0  /home/mesh-home/reproducibility-tail/reports/amestoy2004-amd-837/evidence/reference/amd_demo.out
+reference sha256 matches the registration
+== G1 original attempt: the authors' Makefiles as documented, in a copy (always rebuilt into /work/g1, the sandbox scratch is not kept between runs)
+    and is provided to you free of charge.
+
+Availability:
+
+    http://www.cise.ufl.edu/research/sparse/amd
+lib_exit=0
+make: 'amd_demo' is up to date.
+demo_exit=0
+== runs, twice (G3): each pass in its own clean directory, the demo binary from the original build
+run1_exit=0
+run1 vs shipped amd_demo.out (full text):
+run1: whole output identical to the shipped reference
+run2_exit=0
+run2 vs shipped amd_demo.out (full text):
+run2: whole output identical to the shipped reference
+== claimed value per pass
+647	647
+VALUE LDL' flop count for real A, can_24 demo (amd_demo.out) 647

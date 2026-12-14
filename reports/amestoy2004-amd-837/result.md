@@ -31,4 +31,4 @@
 - Archive hash: resolved. The queue registration (df2dac8) and the served archive now both read `d15f725a...`.
 - Recipe fix: the recipe now rebuilds the original attempt on every run (a rerun had skipped the build, so the
   sandbox runs found no binary). The first log is kept; the rebuild log is `evidence/original-attempt-rebuild.log`.
-- G5 replay not yet run; the ledger shows it as due after the first clean replay.
+- G5 replay: the clean replay on 2026-12-14 returned 647 and agreed with the record. Its command output is preserved in `evidence/replay-2026-12-14T061438Z.log`.

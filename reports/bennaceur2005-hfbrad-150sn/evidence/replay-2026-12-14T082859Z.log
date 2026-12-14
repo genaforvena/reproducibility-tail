@@ -1,0 +1,8 @@
+== fetch and verify the CPC artifact and pinned compiler environment
+artifact-wrapper.zip: OK
+advm_v1_0.tar.gz: OK
+/work/mm.tar.bz2: OK
+GNU Fortran (conda-forge gcc 9.5.0-19) 9.5.0
+== compare both original-code runs with the registered paper value
+VALUE 150Sn Dirichlet total binding energy (MeV) -1131.8630723000
+== complete; both passes used the authors' source and bundled input

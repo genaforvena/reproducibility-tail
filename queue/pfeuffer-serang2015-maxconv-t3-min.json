@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "A Bounded p-norm Approximation of Max-Convolution for Sub-Quadratic Bayesian Inference on Additive Factors",
+    "authors": [
+      "Julianus Pfeuffer",
+      "Oliver Serang"
+    ],
+    "year": 2015,
+    "doi": "",
+    "url": "https://arxiv.org/abs/1505.07519v2"
+  },
+  "code": {
+    "url": "https://bitbucket.org/orserang/fast-numerical-max-convolution",
+    "commit": "master archive SHA-256 2883c7f646df079f6ce2d0222dca8b5e2dd0e520dd886bce5fa1a59e4d3bd3e1",
+    "archive": "fast-numerical-max-convolution master.tar.gz; contains MaxConvolution.py"
+  },
+  "field": "statistics (numerical algorithms for Bayesian inference)",
+  "stack": "Python",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Table 1, row Minimum, k_m=3; text states this value is the numerical minimum of t(k_m) found with Mathematica NMinimize.",
+    "metric": "Minimum value of the projection error ratio t(3), with v_1 fixed at 1, the other two vector entries in [0,1], and the denominator nonzero; compute the closed-form objective from Eqs. preceding Table 1 and numerically minimize it.",
+    "paper_value": 0.935537,
+    "values": [
+      {
+        "name": "t3_minimum",
+        "paper": 0.935537,
+        "tol_abs": 1e-05
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-05,
+      "basis": "Fixed before any run; the paper prints six decimal places, so this allows about half of the last reported unit while accommodating numerical optimization and floating-point differences."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "basis": "The claim is a two-variable bounded numerical minimization of the closed-form t(3) objective; no large data or training is required.",
+    "data_size": "No external data required.",
+    "data_licence": "Not applicable."
+  },
+  "why": "The paper reports a deterministic numerical optimization result for a fully specified short-vector objective, and the linked Python artifact supplies the authors’ max-convolution implementation; the claim can be checked by a bounded reimplementation of the stated minimization.",
+  "registered": "2026-12-14T14:02:01Z"
+}

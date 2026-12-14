@@ -20,7 +20,7 @@ By field: astronomy 1, biology 6, ecology 1, numerics 183, other 5, physics 28, 
 By stack: C/C++ 34, Fortran 164, Java 3, MATLAB/Octave 23, Python 2, R 36, not-stated 15, other 4
 By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 97, 2020 1, unclassified 2
 
-Data as of 2026-12-14T13:54:59Z (the newest replay or funnel entry).
+Data as of 2026-12-14T14:02:01Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 281 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1505 candidates considered from 4 of 4 frames: 277 attempted (18%), 211 unreachable, 1017 rejected.**
+**1506 candidates considered from 4 of 4 frames: 278 attempted (18%), 211 unreachable, 1017 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 380 | 95% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 22 | 1 | 137 |
-| stat-co-2010-2015 | 1872 | 400 | 395 | 99% | 66 | 0 | 329 |
+| stat-co-2010-2015 | 1872 | 400 | 396 | 99% | 67 | 0 | 329 |
 | toms-calgo-index | 570 | 570 | 570 | 100% | 157 | 0 | 413 |
 
 | why a candidate was not attempted | candidates |
@@ -63,7 +63,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | Java | 7 (0%) | 3 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
 | MATLAB/Octave | 95 (6%) | 21 (8%) |
-| Python | 14 (1%) | 2 (1%) |
+| Python | 15 (1%) | 3 (1%) |
 | R | 94 (6%) | 34 (12%) |
 | not-stated | 468 (31%) | 12 (4%) |
 | other | 40 (3%) | 7 (3%) |

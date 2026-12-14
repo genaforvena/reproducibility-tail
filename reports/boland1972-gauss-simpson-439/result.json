@@ -88,6 +88,17 @@
       "why": "agrees with the record",
       "log": "reports/boland1972-gauss-simpson-439/evidence/replay-2026-12-05T011908Z.log",
       "seconds": 63
+    },
+    {
+      "utc": "2026-12-14T14:31:47Z",
+      "kind": "clean",
+      "values": {
+        "TEST01_VINT_N10": 2.65082
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/boland1972-gauss-simpson-439/evidence/replay-2026-12-14T143147Z.log",
+      "seconds": 88
     }
   ],
   "patch": {

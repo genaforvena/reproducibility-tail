@@ -14,15 +14,15 @@
   "code": {
     "url": "http://sci2s.ugr.es/software/javanpst/",
     "commit": "Unavailable; the paper's cited author page returned HTTP 404 on 2026-12-07. Section 4.1 documents the JavaNPST SignTest invocation; rerun must reimplement if the source cannot be recovered.",
-    "archive": "No source archive currently available at the cited page. The 43 paired inputs, Java invocation, and printed output are in arXiv:1501.04222v1, Section 4.1, pp. 12-13."
+    "archive": "No source archive currently available at the cited page. The 50 paired inputs, Java invocation, and printed output are in arXiv:1501.04222v1, Section 4.1, pp. 12-13."
   },
   "field": "statistics (nonparametric inference)",
   "stack": "Java",
   "claim": {
     "source": "paper-text",
-    "determinism": "deterministic: the two-sided exact Sign test is computed from the 43 paired DROP3 and CHC values printed in Table 2; ties are handled by the test and no random sampling is involved",
-    "location": "Section 4.1, pp. 12-13: the JavaNPST example runs SignTest on the 43 dataset pairs in Table 2 and prints `Sign test (double tail exact p-value): 0.0066`.",
-    "metric": "Two-sided exact Sign test p-value for the paired storage-requirement improvements of DROP3 versus CHC across the 43 data sets in Table 2.",
+    "determinism": "deterministic: the two-sided exact Sign test is computed from all 50 paired DROP3 and CHC values printed in Table 2 (25 rows in each displayed column); no random sampling is involved",
+    "location": "Section 4.1, pp. 12-13: Table 2 prints 50 paired datasets (25 in each displayed column); the JavaNPST example runs SignTest on drop3VSchc.xml and prints `Sign test (double tail exact p-value): 0.0066`.",
+    "metric": "Two-sided exact Sign test p-value for the paired storage-requirement improvements of DROP3 versus CHC across all 50 data sets in Table 2.",
     "paper_value": "0.0066",
     "values": [
       {
@@ -37,10 +37,10 @@
     }
   },
   "cost": {
-    "cpu_minutes_estimate": "Under 1 CPU minute for a two-sided exact Sign test on 43 paired values; the rerun may need to implement the documented test because the cited source page is unavailable.",
-    "data_size": "The 43 paired values are printed in Table 2 of the paper; no external data download is required.",
+    "cpu_minutes_estimate": "Under 1 CPU minute for a two-sided exact Sign test on 50 paired values; the rerun may need to implement the documented test because the cited source page is unavailable.",
+    "data_size": "The 50 paired values are printed in Table 2 of the paper; no external data download is required.",
     "data_licence": "Inputs are the summary values published in the arXiv paper; no separate data licence is stated and no external dataset is used."
   },
   "why": "The paper prints the complete fixed input table, a JavaNPST SignTest call, and its exact two-sided p-value; the code link is currently unavailable, but the operation and claim are fully specified for a bounded reimplementation.",
-  "registered": "2026-12-07T15:57:41Z"
+  "registered": "2026-12-14T09:27:30Z"
 }

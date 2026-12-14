@@ -17,6 +17,8 @@ evidence; it is never an accusation. Fields: computational biology, epidemiology
 ecology, physics, astronomy and numerics. CPU only, public data only.
 
 - `queue/` — pre-registered claims waiting to be run.
+- To propose a paper, the scout can keep `drafts/<paper-id>.json` in its clone using
+  the fields in [the pre-registration method](docs/method.md#pre-registration).
 - `reports/<paper-id>/` — recipe (one command) and result sheet per paper.
 - `ledger.md` — the public scoreboard.
 - [docs/method.md](docs/method.md) — what counts as reproduction and how verdicts are worded.

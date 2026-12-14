@@ -37,7 +37,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -54,5 +54,17 @@
     "reports/derrac2015-javanpst-sign-pvalue/evidence/current-registration-pass-1.log",
     "reports/derrac2015-javanpst-sign-pvalue/evidence/current-registration-pass-2.log"
   ],
-  "replayed": []
+  "replayed": [
+    {
+      "utc": "2026-12-14T12:28:35Z",
+      "kind": "clean",
+      "values": {
+        "javanpst_sign_exact_double_p_value": 0.006600448
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/derrac2015-javanpst-sign-pvalue/evidence/replay-2026-12-14T122835Z.log",
+      "seconds": 1
+    }
+  ]
 }

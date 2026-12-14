@@ -9,18 +9,18 @@ Method and gates: [docs/method.md](docs/method.md).
 
 | grade | meaning | papers |
 |---|---|---|
-| A | authors' code, run clean | 57 |
+| A | authors' code, run clean | 58 |
 | B | authors' code with build fixes | 117 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 15 |
-| X | not reproduced, cause diagnosed | 16 |
+| X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 66 |
 
 By field: astronomy 1, biology 6, ecology 1, numerics 182, other 5, physics 28, statistics 55
 By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 36, not-stated 14, other 4
 By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 94, 2020 1, unclassified 2
 
-Data as of 2026-12-14T08:47:10Z (the newest replay or funnel entry).
+Data as of 2026-12-14T08:56:27Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -477,7 +477,7 @@ Authors' original artifact, among all attempted papers: failed 155 (did not run)
 | [he2009-vtdirect95-897](reports/he2009-vtdirect95-897/result.md) | numerics · 2009 · Fortran | The QU section of the shipped Fortran/Serial/serial/results.txt prints 'the number of iterations is     103' for the 3-dimensional quartic with directQU.nml (N=3, LB=-2, UB=3, eval_lim=1150, c_switch=1). The registered claim is the integer count 103, tolerance 1 iteration absolute; it exists only after DIRECT subdivides boxes and cannot be read off the objective or the namelist. Shipped reference output, not a number printed in the paper. (qu_direct_iterations) [shipped reference output] | 103 ± 1 | 98 | -5 | 500% ⚠ | original | ✓ · ✓ · | X | not-reproduced | never clean |
 | [Hindmarsh ODEPACK](reports/hindmarsh1983-odepack-lsodes-demo/result.md) | numerics · 1983 · Fortran | DLSODES shipped nine-equation sparse linear ODE demonstration, mf=10, first solution component at t=1 (DLSODES demo y(1) at t=1) [shipped reference output] | 0.66873 ± 5e-07 | 0.66873 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [hong2003-snied-823](reports/hong2003-snied-823/result.md) | numerics · 2003 · Fortran | EI = SUM/I at I = 4096 printed by TSNIED (Snied, IFLAG=1, DIMEN=2), the last EI line of the shipped reference Drivers/res1. Paper value 0.9999468969847435 (artifact-reference), absolute tolerance 1e-9 (fixed in the queue entry before any run). (EI at I=4096, Snied IFLAG=1, DIMEN=2) [shipped reference output] | 0.999947 ± 1e-09 | – | – | – | original | ✓ · ✓ · | - | blocked | never clean |
-| [houili2003-moled-adsg](reports/houili2003-moled-adsg/result.md) | physics · 2003 · Fortran | Section 6, Test run, pp. 119–121: converged total current j for the default MOLED test case at 20 V, in the program's printed units. (MOLED default test current j at 20 V) | 4.57749 ± 5e-06 | 4.57721 | -0.00028 | 5600% ⚠ | original | ✓ · · · | X | not-reproduced | never clean |
+| [houili2003-moled-adsg](reports/houili2003-moled-adsg/result.md) | physics · 2003 · Fortran | Section 6, Test run, pp. 119–121: converged total current j for the default MOLED test case at 20 V, in the program's printed units. (MOLED default test current j at 20 V) | 4.57749 ± 5e-06 | 4.57749 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-14 ok |
 | [houstis1972-product-438](reports/houstis1972-product-438/result.md) | numerics · 1972 · Fortran | TEST01 of the shipped driver: VINT returned by P2PGS for N = 10 on the integral of F(X)*G(X) with F = 1, G = 1/(1+x**2), is 2.65082 in the shipped res file. Registered by scout from the artifact's own reference output. Tolerance 2e-5 absolute, fixed before any run. (VINT_TEST01_N10) [shipped reference output] | 2.65082 ± 2e-05 | 2.65082 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [hu1998-schwarzchristoffel-785](reports/hu1998-schwarzchristoffel-785/result.md) | numerics · 1998 · Fortran | Registered as example 1 (problem 1, square-symmetric region, NPTQ=7, M=4, N=4, TOL=0.1E-09) of the shipped RES transcript (scout 73030b9): U = 0.4559381277686, C = (1.8134230823216, -1.8134230823303), absolute tolerance 1e-7. (ex1 U) [shipped reference output] | 0.455938 ± 1e-07 | 0.455938 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [hu1998-schwarzchristoffel-785](reports/hu1998-schwarzchristoffel-785/result.md) | numerics · 1998 · Fortran | Registered as example 1 (problem 1, square-symmetric region, NPTQ=7, M=4, N=4, TOL=0.1E-09) of the shipped RES transcript (scout 73030b9): U = 0.4559381277686, C = (1.8134230823216, -1.8134230823303), absolute tolerance 1e-7. (ex1 Re C) [shipped reference output] | 1.81342 ± 1e-07 | 1.81342 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
@@ -735,6 +735,6 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-data | 1 |
 | unstated-parameter | 10 |
 | numerical-discrepancy | 15 |
-| nondeterminism | 1 |
+| nondeterminism | 0 |
 | platform | 1 |
 | other | 9 |

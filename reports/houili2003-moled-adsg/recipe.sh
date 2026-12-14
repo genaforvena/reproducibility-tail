@@ -29,5 +29,5 @@ gfortran -O4 -o moled.exe moled_modules.f90 moled.f90
 timeout 180s ./moled.exe < default_nlist > /work/run.stdout 2> /work/run.stderr
 cat /work/run.stdout
 cat /work/run.stderr >&2
-awk '$1 == "(t-t0)/tunit," && $NF == 60000 { getline; getline; print "VALUE current_20V " $4; exit }' /work/run.stdout
+awk '$1 == "(t-t0)/tunit," && $NF == 60000 { getline; if ($1 == "j," && $2 == "d") { print "VALUE MOLED default test current j at 20 V " $4; exit } }' /work/run.stdout
 RUN

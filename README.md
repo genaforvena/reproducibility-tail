@@ -59,6 +59,14 @@ the command refuses before it removes the paper's scratch directory or runs the
 recipe. Wait until at least 60 GiB is free, then retry; do not free space by
 deleting another paper's or plant's files.
 
+The `--min-free-gib` option can override this preflight for a manually managed
+run. Lowering it replaces the 60 GiB refusal check; it does not change this
+plant's 60 GiB `disk-floor` eligibility rule. Only lower it when the peak space
+needed by that specific recipe is known and the filesystem still has explicit
+headroom for other work and system use. A successful replay at a lower value
+shows only that the particular run fit; it does not establish a generally safe
+lower floor. If the peak requirement or headroom is unknown, keep the default.
+
 Replay removes `/mnt/mishe-scratch/reproducibility-tail/<paper-id>` before and
 after the run, then records its output in the report. Save anything you need from
 that scratch directory first, and replace `PAPER_ID` with the report's id. A

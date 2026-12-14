@@ -73,6 +73,17 @@
       "why": "agrees with the record",
       "log": "reports/belson2014-modred-945/evidence/replay-2026-12-01T095108Z.log",
       "seconds": 53
+    },
+    {
+      "utc": "2026-12-14T07:51:10Z",
+      "kind": "clean",
+      "values": {
+        "SISO second OKID Markov parameter": 0.6601476490963953
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/belson2014-modred-945/evidence/replay-2026-12-14T075110Z.log",
+      "seconds": 51
     }
   ]
 }

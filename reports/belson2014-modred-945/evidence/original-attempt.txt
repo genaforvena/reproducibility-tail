@@ -245,7 +245,7 @@ Traceback (most recent call last):
 ValueError: vectors have different lengths
 
 ----------------------------------------------------------------------
-Ran 54 tests in 8.831s
+Ran 54 tests in 9.261s
 
 FAILED (errors=4, skipped=2)
 Warning: without mpi4py module, only serial behavior is tested

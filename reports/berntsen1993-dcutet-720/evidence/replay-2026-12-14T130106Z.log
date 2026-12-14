@@ -1,0 +1,29 @@
+== fetch: 720.gz (sha256 checked), gunzipped to /work/pre/720.shar; gfortran (conda-forge) if missing
+/work/720.gz: OK
+== original attempt (G1): the archive as shipped, one file
+build_exit=1
+== unpack: split the single-file archive into dcutet.f and dtest1.f by line ranges (Fortran lines unchanged; the 71-line Makefile/comment header is left out)
+ 2262 dcutet.f
+   41 dtest1.f
+ 2303 total
+2
+== reference: the shipped sample output block (comment lines 1317-1321 of 720.shar), copied unedited
+C   Output produced on a SUN 3/50
+C
+C       RESULT=   0.22779999698986
+C       ERROR =    1.9752829160298D-06
+C       NEVAL =  43
+== pass 1: copy the unpacked units to the build directory (no edit), then manifest (mid)
+copied
+== pass 1 build (gfortran -O0, the two units)
+build_exit=0
+== manifest (post): after the build
+2
+== pass 1 run: dtest1
+run_exit=0
+== pass 2 (clean copy, gfortran -O2)
+build_exit=0
+run_exit=0
+== values: RESULT from each pass
+VALUE DTEST1 RESULT (integral of exp(x^2+y^2+z^2) over the reference tetrahedron) 0.22779999698985759
+PASS2 VALUE DTEST1 RESULT (integral of exp(x^2+y^2+z^2) over the reference tetrahedron) 0.22779999698985759

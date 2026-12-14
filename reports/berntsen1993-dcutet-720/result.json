@@ -84,6 +84,17 @@
       "why": "agrees with the record",
       "log": "reports/berntsen1993-dcutet-720/evidence/replay-2026-12-03T231314Z.log",
       "seconds": 60
+    },
+    {
+      "utc": "2026-12-14T13:01:06Z",
+      "kind": "clean",
+      "values": {
+        "DTEST1 RESULT (integral of exp(x^2+y^2+z^2) over the reference tetrahedron)": 0.2277999969898576
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/berntsen1993-dcutet-720/evidence/replay-2026-12-14T130106Z.log",
+      "seconds": 57
     }
   ],
   "patch": {

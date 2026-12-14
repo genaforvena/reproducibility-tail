@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "short": "perkins2012-euclidean-gof-qnodes",
+    "title": "Computing the asymptotic power of a Euclidean-distance test for goodness-of-fit",
+    "year": 2012,
+    "doi": ""
+  },
+  "field": "statistics (goodness-of-fit testing)",
+  "field_class": "statistics",
+  "stack": "Fortran 77 (authors' implementation; no source is linked)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Section 6.1 and Table 1: Example 1 q0, the maximum quadrature-node count in the 10,000 F0 evaluations, is 230.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "example1_max_q0_nodes",
+        "paper": 230,
+        "tol_abs": 0,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The arXiv v1 source was fetched inside tools/sandbox.sh. Its archive contains the paper source and style files, but no implementation. The paper does not specify enough of its adaptive Gaussian quadrature policy to identify the registered maximum node count in a new implementation: it gives candidate lowest orders 10 and 21 but no error target or subdivision/termination rule. No claim value was produced.",
+  "queue_commit": "60c8f6587c080046942257f2f996c3ea939a68aa",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The registered code URL is the arXiv paper and says no implementation archive is linked. The fetched v1 source archive contains only all.ps, arxiv.tex, arxiv.bbl, imsart.cls, and imsart.sty; it contains no Fortran source or executable.",
+    "log": "reports/perkins2012-euclidean-gof-qnodes/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "specification",
+    "missing": "An identifiable adaptive quadrature policy for the exact node-count claim: error target, interval/subdivision and termination rules, or the authors' Fortran source. The paper only says to use adaptive Gaussian quadratures and that lowest orders 10 and 21 are good choices for double precision (arxiv.tex lines 417-421). Resolver: scout. Bounded action: register a replacement claim whose value is defined by the paper independently of an unspecified implementation policy, or supply an identifiable implementation and its source/version. Disposition: keep this claim unmeasured pending that registration or source.",
+    "trigger": "a replacement registration defines the node-count policy or an identifiable author implementation is available"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/perkins2012-euclidean-gof-qnodes/claimed",
+    "reports/perkins2012-euclidean-gof-qnodes/evidence/original-attempt.log",
+    "reports/perkins2012-euclidean-gof-qnodes/evidence/paper-method-extract.log",
+    "reports/perkins2012-euclidean-gof-qnodes/evidence/paper-method-extract2.log",
+    "reports/perkins2012-euclidean-gof-qnodes/evidence/claim-spec-check.log"
+  ],
+  "replayed": []
+}

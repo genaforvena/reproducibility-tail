@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-280 papers attempted.
+281 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 17 |
 | X | not reproduced, cause diagnosed | 15 |
-| - | blocked or not yet run | 66 |
+| - | blocked or not yet run | 67 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 183, other 5, physics 28, statistics 56
-By stack: C/C++ 34, Fortran 163, Java 3, MATLAB/Octave 23, Python 2, R 36, not-stated 15, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 96, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 183, other 5, physics 28, statistics 57
+By stack: C/C++ 34, Fortran 164, Java 3, MATLAB/Octave 23, Python 2, R 36, not-stated 15, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 97, 2020 1, unclassified 2
 
 Data as of 2026-12-14T13:09:31Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-14T13:09:31Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-280 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+281 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1497 candidates considered from 4 of 4 frames: 277 attempted (19%), 211 unreachable, 1009 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 156 (did not run), not-possible 36 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 156 (did not run), not-possible 37 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -626,6 +626,7 @@ Authors' original artifact, among all attempted papers: failed 156 (did not run)
 | [patterson1973-quad-468](reports/patterson1973-quad-468/result.md) | numerics · 1973 · Fortran | QUAD results printed by TEST01 for f07, f08, f12, f13 (EPSIL 0.001), against the registered values (QUAD integral of f13 on [0, 1]) [shipped reference output] | 0.0134925 ± 1.34925e-05 | 0.0135495 | 5.70144e-05 | 423% ⚠ | patched | ✓ · ✓ · | X | partial | never clean |
 | [penzl1999-lyapack-lrcf-adi-residual](reports/penzl1999-lyapack-lrcf-adi-residual/result.md) | numerics · 1999 · MATLAB/Octave | Appendix C.2.2 reports an approximately 1.4e-15 normalized residual after 43 LRCF-ADI steps for demo_l1's generated 400-dimensional finite-difference problem. (Normalized Lyapunov residual norm in demo_l1) | 1.4e-15 ± 5e-16 | 7.3957e-07 | 7.3957e-07 | 147913955557% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [perez2017-jmarkov-972](reports/perez2017-jmarkov-972/result.md) | other · 2017 · Java | The first entry of the average measures of performance of the Kanban model (examples.jmarkov.Kanban, default parameters), getMOPsAvg()[0], equals 0.7003166576899312 as in the shipped KanbanTest.testGetMOPsAvg; absolute tolerance 1e-4, fixed in the queue entry before any run. Deterministic steady-state solve. (Kanban MOPs avg [0]) [shipped reference output] | 0.700317 ± 0.0001 | 0.700317 | -1.10171e-09 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |
+| [perkins2012-euclidean-gof-qnodes](reports/perkins2012-euclidean-gof-qnodes/result.md) | statistics · 2012 · Fortran | Section 6.1 and Table 1: Example 1 q0, the maximum quadrature-node count in the 10,000 F0 evaluations, is 230. (example1_max_q0_nodes) | 230 ± 0 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [persing2013-rstiefel-svd-mse](reports/persing2013-rstiefel-svd-mse/result.md) | statistics · 2013 · R | Section 2.2, mean squared error for posterior expectation estimate M.b1 after the 2,500-iteration Gibbs sampler, generated with R seed 1. (posterior_mean_matrix_mse) | 0.13159 ± 0.001 | 0.131053 | -0.000536986 | 54% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-04 ok |
 | [peters1998-pcp2nurb-783](reports/peters1998-pcp2nurb-783/result.md) | numerics · 1998 · C/C++ | The first control point of the first NurbsSurface printed by driver1 with blend ratio 0.5 is (0.493056, 1.868056, 0.972222), as in the shipped reference output RES1 (first Coordinate3 block, point 1). Absolute tolerance 1e-5 per component. (driver1 0.5, first patch control point 1 x) [shipped reference output] | 0.493056 ± 1e-05 | 0.493056 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [peters1998-pcp2nurb-783](reports/peters1998-pcp2nurb-783/result.md) | numerics · 1998 · C/C++ | The first control point of the first NurbsSurface printed by driver1 with blend ratio 0.5 is (0.493056, 1.868056, 0.972222), as in the shipped reference output RES1 (first Coordinate3 block, point 1). Absolute tolerance 1e-5 per component. (driver1 0.5, first patch control point 1 y) [shipped reference output] | 1.86806 ± 1e-05 | 1.86806 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |

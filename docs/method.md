@@ -15,6 +15,24 @@ Each paper ends in exactly one recorded state, and a recorded failure is a valid
 
 ## Pre-registration
 
+### Locating a claim
+
+Read the paper's results, tables, figure captions and relevant supplement before
+proposing a claim. A value may be printed in prose as well as in a table or figure.
+Record enough location to find it again: page and section, plus the table or figure
+and row, column, panel or caption when applicable. State what the value measures and
+the conditions it describes. A search result or abstract alone is not a located claim.
+
+If the paper prints no usable numeric result, check whether the authors' shipped code
+includes a test driver and expected output that the method has to compute. That can be
+registered as an `artifact-reference` claim under [Where a claim's value may come
+from](#where-a-claims-value-may-come-from). If neither the paper nor a suitable
+shipped reference contains a checkable result, reject it as `no-numeric-claim`. If a
+candidate result appears to exist but its value or location cannot be verified in the
+available paper and supplement, use `claim-not-located` and record what was checked.
+A located value that cannot support a fixed claim for another reason, such as an
+unseeded stochastic result, should use the applicable rejection reason instead.
+
 Before any run, a proposed paper must have these fields in `queue/<paper-id>.json`:
 
 - `paper` — bibliographic identity and a link identifying the paper.

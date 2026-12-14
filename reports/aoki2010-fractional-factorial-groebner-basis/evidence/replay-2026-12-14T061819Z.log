@@ -1,0 +1,22 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100   219  100   219    0     0    484      0 --:--:-- --:--:-- --:--:--   484
+
+100 15165  100 15165    0     0  24954      0 --:--:-- --:--:-- --:--:-- 24954
+/work/arxiv-source.gz: OK
+         compressed        uncompressed  ratio uncompressed_name
+              15165               50633  70.2% /work/arxiv-source
+Python 3.12.3
+x1 + x6 x7
+x2 + x5 x7
+x3 + x5 x6
+x4 - x5 x6 x7
+x5^2 - 1
+x6^2 - 1
+x7^2 - 1
+VALUE basis_polynomials 7
+paper basis vanishes on all 8 generated design rows
+design rows are distinct; paper basis quotient dimension is 8

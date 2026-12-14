@@ -7,3 +7,5 @@ The arXiv source archive is a single compressed TeX manuscript, with no executab
 An independent check evaluates the paper's seven displayed polynomials on all eight design rows generated from the printed relations and checks the quotient dimension: the leading monomials give 8 standard monomials, matching the eight distinct design points. Both the computation and cross-check run inside the sandbox.
 
 Exact command: `bash reports/aoki2010-fractional-factorial-groebner-basis/recipe.sh`. Environment pins and source hash are in `evidence/environment-pins.txt`; original artifact evidence is in `evidence/original-attempt.log`; run output is in `evidence/recipe-run.log`. The clean replay is recorded in `result.json` when complete.
+
+- G5 replay: the clean replay on 2026-12-14 returned 7 and agreed with the record. Its command output is preserved in `evidence/replay-2026-12-14T061819Z.log`.

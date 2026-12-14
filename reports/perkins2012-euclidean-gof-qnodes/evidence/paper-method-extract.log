@@ -1,0 +1,285 @@
+418:is to employ adaptive Gaussian quadratures;
+420:Good choices for the lowest orders of the quadratures used in the adaptive
+791:      using adaptive Gaussian quadratures as described
+796:      using adaptive Gaussian quadratures as described
+805:\subsection{Uniform model}
+825:\subsection{Nonuniform model}
+849:\subsection{Poisson model}
+874:\subsection{Poisson model with a different alternative}
+916:We used Fortran~77 and ran all examples on one core
+\section{Numerical examples}
+\label{examples}
+
+
+This section illustrates the algorithms of the present paper
+via several numerical examples.
+As detailed in the subsections below,
+we consider three examples for the model $p_0$
+(as always, $p_0$ is a probability distribution over $m$ bins, that is,
+a vector whose entries are all positive
+and satisfy $\sum_{k=1}^m (p_0)_k = 1$),
+taking $n$ i.i.d.\ draws from the alternative probability distribution
+%
+\begin{equation}
+\label{alternative}
+p_a = p_0 + a/\sqrt{n},
+\end{equation}
+%
+where $a$ is a vector whose $m$ entries satisfy $\sum_{k=1}^m a_k = 0$
+(the subsections below detail several examples for $a$).
+Figure~\ref{fig} plots the cdf $\pi$
+of the P-values for $n$ i.i.d.\ draws taken
+from the alternative distribution $p_a$, when $n$ is large;
+$\pi$ is also the statistical power function of the hypothesis test based
+on the Euclidean distance (as a function of the significance level).
+For each of the examples, Figure~\ref{fig} plots
+the cdf $\pi$ both for $n =$ 1,000,000 draws
+(computed via Monte-Carlo simulations) and in the limit that $n$ is large
+(computed via the algorithms of the present paper); not surprisingly,
+there is little difference between the plots
+for $n =$ 1,000,000 and for the limit that $n$ is large.
+The lines in Figure~\ref{fig} corresponding to $n =$ 1,000,000 draws
+are colored green; the lines corresponding to the limit of large $n$ are black.
+
+
+\begin{remark}
+For each example, we computed the cdf $\pi$
+for $n =$ 1,000,000 draws via 40,000 Monte-Carlo simulations.
+A straightforward argument based on the binomial distribution,
+detailed in Remark~3.4 of~\cite{perkins-tygert-ward3},
+shows that the standard errors of the resulting estimates of the P-values $P$
+are equal to $\sqrt{P(1-P)/40000} \le 0.0025$,
+ensuring that the standard errors of the plotted abscissae $\alpha$
+for the green points in Figure~\ref{fig} are approximately
+$\sqrt{\alpha(1-\alpha)/40000} \le 0.0025$
+(roughly the size of the radii of the plotted points).
+\end{remark}
+
+
+\begin{remark}
+For each example, we plotted the cdf $\pi$
+in the limit of a large number $n$ of draws
+via the scheme of Section~\ref{scheme}.
+Figure~\ref{fig} displays the points
+$(\alpha,\pi(\alpha)) = (1-F_0(x),1-F_a(x))$
+for the 10000 values $x = 1/2000$,~$2/2000$, \dots, $10000/2000$,
+in the limit that the number $n$ of draws is large,
+where $F_0(x)$ and $F_a(x)$ are defined in Section~\ref{scheme} and
+computed to at least 6-digit accuracy via the method of Section~\ref{method}.
+\end{remark}
+
+Table~\ref{costs} summarizes computational costs
+of the procedure described in Section~\ref{method}.
+The headings of Table~\ref{costs} have the following meanings:
+%
+\begin{itemize}
+\item $m$ is the number of bins in the probability distributions
+      $p_0$ and $p_a$.
+\item $q_0$ is the maximum number of quadrature nodes required
+      in any of the 10000 evaluations of $F_0$ plotted in Figure~\ref{fig}
+      (Section~\ref{scheme} defines $F_0$),
+      using adaptive Gaussian quadratures as described
+      in Remark~\ref{quadratures}.
+\item $q_a$ is the maximum number of quadrature nodes required
+      in any of the 10000 evaluations of $F_a$ plotted in Figure~\ref{fig}
+      (Section~\ref{scheme} defines $F_a$),
+      using adaptive Gaussian quadratures as described
+      in Remark~\ref{quadratures}.
+\item $t$ is the time in seconds required to perform the quadratures
+      for both $F_0(x)$ and $F_a(x)$ at a single value of $x$,
+      amortized over the 10000 pairs $(1-F_0(x),1-F_a(x))$ plotted
+      in Figure~\ref{fig} (Section~\ref{scheme} defines $F_0$ and $F_a$).
+\end{itemize}
+
+
+\subsection{Uniform model}
+\label{uniform}
+
+For our first example, we take
+%
+\begin{equation}
+(p_0)_k = 1/10
+\end{equation}
+%
+for $k = 1$,~$2$, \dots, $10$, and take
+%
+\begin{equation}
+a_k = (-1)^k/5
+\end{equation}
+%
+for $k = 1$,~$2$, \dots, $10$.
+The Euclidean distance is equivalent to the canonical $\chi^2$ statistic
+for this example, since $p_0$ is a uniform distribution.
+
+
+\subsection{Nonuniform model}
+\label{nonuniform}
+
+For our second example, we take
+%
+\begin{equation}
+(p_0)_k = \left\{ \begin{array}{rl}
+                  1/2, & k = 1 \\
+                  1/198, & k = 2, 3, \dots, 100
+                  \end{array} \right.
+\end{equation}
+%
+for $k = 1$,~$2$, \dots, $100$, and take
+%
+\begin{equation}
+a_k = \left\{ \begin{array}{rl}
+              2/3, & k = 1 \\
+              -2/297, & k = 2, 3, \dots, 100
+              \end{array} \right.
+\end{equation}
+%
+for $k = 1$,~$2$, \dots, $100$.
+
+
+\subsection{Poisson model}
+\label{Poisson}
+
+For our third example, we take
+%
+\begin{equation}
+(p_0)_k = e^{-3} \, 3^{k-1}/(k-1)!
+\end{equation}
+%
+for $k = 1$,~$2$,~$3$, \dots, and take
+%
+\begin{equation}
+a_k = \left\{ \begin{array}{rl}
+              (-1)^k/4, & k = 1, 2, 3, 4 \\
+              (-1)^k/2, & k = 5, 6 \\
+              0, & k = 7, 8, 9, \dots
+              \end{array} \right.
+\end{equation}
+%
+for $k = 1$,~$2$,~$3$, \dots.
+For all numerical computations associated with this example,
+we can truncate to the first 20 bins,
+since $\sum_{k=21}^\infty (p_0)_k < 10^{-10}$.
+
+
+\subsection{Poisson model with a different alternative}
+\label{Poissona}
+
+For our fourth example, we again take
+%
+\begin{equation}
+(p_0)_k = e^{-3} \, 3^{k-1}/(k-1)!
+\end{equation}
+%
+for $k = 1$,~$2$,~$3$, \dots, but now take
+%
+\begin{equation}
+a_k = \left\{ \begin{array}{rl}
+              1, & k = 1 \\
+              -1/11, & k = 2, 3, \dots, 12 \\
+              0, & k = 13, 14, 15, \dots
+              \end{array} \right.
+\end{equation}
+%
+for $k = 1$,~$2$,~$3$, \dots.
+For all numerical computations associated with this example,
+we can truncate to the first 20 bins,
+since $\sum_{k=21}^\infty (p_0)_k < 10^{-10}$.
+
+
+\begin{remark}
+The right-hand side of~(\ref{stability}) is
+8.233 for Subsection~\ref{uniform},
+2.443 for Subsection~\ref{nonuniform}, and
+24.05 for Subsection~\ref{Poisson}.
+As discussed in Remark~\ref{stabrem},
+roundoff errors in the numerical evaluation of~(\ref{contoured})
+are therefore guaranteed to be negligible
+for the standard floating-point arithmetic
+(the mantissa in the standard, double-precision arithmetic has a dynamic range
+of about $5 \cdot 10^{15} \gg 24.05$).
+The right-hand side of~(\ref{stability}) is
+$1.478 \cdot 10^{16}$ for Subsection~\ref{Poissona},
+so we used~(\ref{nocontour}) rather than~(\ref{contoured})
+for the last example (Remark~\ref{auxiliary} explains why).
+\end{remark}
+
+We used Fortran~77 and ran all examples on one core
+of a 2.2~GHz Intel Core~2 Duo microprocessor with 2~MB of L2 cache.
+Our code is compliant with the IEEE double-precision standard
+(so that the mantissas of variables have approximately one bit of precision
+less than 16 digits, yielding a relative precision
+of about $2 \cdot 10^{-16}$).
+We diagonalized the matrix $B$ defined in~(\ref{diagonalizer})
+using the Jacobi algorithm
+(see, for example, Chapter~8 of~\cite{golub-van_loan}),
+not taking advantage of Remark~\ref{faster};
+explicitly forming the entries of the matrix $B$
+defined in~(\ref{diagonalizer}) can incur a numerical error
+of at most the machine precision (about $2 \cdot 10^{-16}$)
+times $\max_{1 \le k \le m} (p_0)_k / \min_{1 \le k \le m} (p_0)_k$,
+yielding 6-digit accuracy or better for all our examples.
+A future article will exploit the interlacing properties of eigenvalues,
+following~\cite{gu-eisenstat94}, to obtain higher precision.
+Of course, even 4-digit precision would suffice
+for most statistical applications;
+however, modern computers can produce high accuracy very fast,
+as the examples in this section illustrate.
+
+
+\begin{figure}
+\begin{center}
+%
+%
+\rotatebox{-90}{\scalebox{.6666666666}{\includegraphics{all}}}
+%
+%
+\vspace{.1in}
+%
+%
+\caption{Cumulative distribution functions of the P-values $P$
+         for draws from the alternative distributions
+         defined in Subsections~\ref{uniform}--\ref{Poissona}}
+\label{fig}
+%
+%
+\end{center}
+\end{figure}
+
+
+\begin{table}
+%
+\caption{Computational costs}
+\label{costs}
+%
+\begin{center}
+\begin{tabular}{c|cccc}
+          & $m$ & $q_0$ & $q_a$ &   $t$ \\\hline
+example 1 &  10 &   230 &   230 & 0.006 \\
+example 2 & 100 &   530 &   550 & 0.090 \\
+example 3 &  20 &   250 &   330 & 0.013 \\
+example 4 &  20 &   350 &   350 & 0.010
+\end{tabular}
+\end{center}
+%
+\end{table}
+
+
+
+\section*{Acknowledgements}
+
+We would like to thank Jim Berger, Tony Cai, Jianqing Fan, Andrew Gelman,
+Peter W. Jones, Ron Peled, Vladimir Rokhlin, and Rachel Ward
+for many helpful discussions.
+
+
+
+\newpage
+
+
+
+\bibliographystyle{imsart-nameyear.bst}
+\bibliography{stat}
+
+
+
+\end{document}

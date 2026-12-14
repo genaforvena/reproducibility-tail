@@ -1,0 +1,95 @@
+   408	%
+   409	and $F(x) = 0$ for any nonpositive real number $x$.
+   410	The square roots in~(\ref{contoured}) denote the principal branch,
+   411	and $\,\im$ takes the imaginary part.
+   412	\end{theorem}
+   413	
+   414	
+   415	\begin{remark}
+   416	\label{quadratures}
+   417	An efficient means of evaluating~(\ref{contoured}) numerically
+   418	is to employ adaptive Gaussian quadratures;
+   419	see, for example, Section~4.7 of~\cite{press-teukolsky-vetterling-flannery}.
+   420	Good choices for the lowest orders of the quadratures used in the adaptive
+   421	Gaussian quadratures are 10 and 21, for double-precision accuracy.
+   422	\end{remark}
+   423	
+   424	
+   425	The remainder of the present section (particularly Remark~\ref{stabrem})
+   426	discusses the numerical stability of the method of Remark~\ref{quadratures}
+   790	      (Section~\ref{scheme} defines $F_0$),
+   791	      using adaptive Gaussian quadratures as described
+   792	      in Remark~\ref{quadratures}.
+   793	\item $q_a$ is the maximum number of quadrature nodes required
+   794	      in any of the 10000 evaluations of $F_a$ plotted in Figure~\ref{fig}
+   795	      (Section~\ref{scheme} defines $F_a$),
+   796	      using adaptive Gaussian quadratures as described
+   797	      in Remark~\ref{quadratures}.
+   798	\item $t$ is the time in seconds required to perform the quadratures
+   799	      for both $F_0(x)$ and $F_a(x)$ at a single value of $x$,
+   800	      amortized over the 10000 pairs $(1-F_0(x),1-F_a(x))$ plotted
+   801	      in Figure~\ref{fig} (Section~\ref{scheme} defines $F_0$ and $F_a$).
+   802	\end{itemize}
+   803	
+   804	
+   805	\subsection{Uniform model}
+   806	\label{uniform}
+   807	
+   808	For our first example, we take
+   809	%
+   810	\begin{equation}
+   914	\end{remark}
+   915	
+   916	We used Fortran~77 and ran all examples on one core
+   917	of a 2.2~GHz Intel Core~2 Duo microprocessor with 2~MB of L2 cache.
+   918	Our code is compliant with the IEEE double-precision standard
+   919	(so that the mantissas of variables have approximately one bit of precision
+   920	less than 16 digits, yielding a relative precision
+   921	of about $2 \cdot 10^{-16}$).
+   922	We diagonalized the matrix $B$ defined in~(\ref{diagonalizer})
+   923	using the Jacobi algorithm
+   924	(see, for example, Chapter~8 of~\cite{golub-van_loan}),
+   925	not taking advantage of Remark~\ref{faster};
+   926	explicitly forming the entries of the matrix $B$
+   927	defined in~(\ref{diagonalizer}) can incur a numerical error
+   928	of at most the machine precision (about $2 \cdot 10^{-16}$)
+   929	times $\max_{1 \le k \le m} (p_0)_k / \min_{1 \le k \le m} (p_0)_k$,
+   930	yielding 6-digit accuracy or better for all our examples.
+   931	A future article will exploit the interlacing properties of eigenvalues,
+   932	following~\cite{gu-eisenstat94}, to obtain higher precision.
+   933	Of course, even 4-digit precision would suffice
+   934	for most statistical applications;
+   935	however, modern computers can produce high accuracy very fast,
+   936	as the examples in this section illustrate.
+   937	
+   938	
+   939	\begin{figure}
+   940	\begin{center}
+   941	%
+   942	%
+   943	\rotatebox{-90}{\scalebox{.6666666666}{\includegraphics{all}}}
+   944	%
+   945	%
+   946	\vspace{.1in}
+   947	%
+   948	%
+   949	\caption{Cumulative distribution functions of the P-values $P$
+   950	         for draws from the alternative distributions
+   951	         defined in Subsections~\ref{uniform}--\ref{Poissona}}
+   952	\label{fig}
+   953	%
+   954	%
+   955	\end{center}
+   956	\end{figure}
+   957	
+   958	
+
+Archive members:
+all.ps
+arxiv.bbl
+arxiv.tex
+imsart.cls
+imsart.sty
+
+Digest:
+9a75c0c417c1d040cfbc312b79f133646826883f56f8b1b9527d742e95ccd6b9  /work/source.tar.gz

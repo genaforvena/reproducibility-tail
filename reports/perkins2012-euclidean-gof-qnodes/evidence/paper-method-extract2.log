@@ -1,0 +1,371 @@
+and computing the result of applying $Q^{\top}$ from~(\ref{eigendecomposition})
+to an arbitrary vector require only
+either $\bigoh(m^2)$ or $\bigoh(m \log(m))$ floating-point operations.
+The $\bigoh(m^2)$ methods of~\cite{gu-eisenstat94,gu-eisenstat95} are usually
+more efficient than the $\bigoh(m \log(m))$ method of~\cite{gu-eisenstat95},
+unless $m$ is impractically large.
+\end{remark}
+
+
+
+\section{Integral representations}
+\label{representation}
+
+
+This section describes efficient algorithms for evaluating
+the cdf of the sum~(\ref{limiting}) of the squares
+of independent Gaussian random variables.
+The bibliography of~\cite{duchesne-micheaux} gives references
+to possible alternatives to the methods of the present section.
+Our principal tool is the following theorem,
+representing the cdf as an integral suitable for evaluation via quadratures
+(see, for example, Remark~\ref{quadratures} below);
+the theorem expresses formula~7 of~\cite{rice}
+in the same form as formula~8 of~\cite{perkins-tygert-ward}.
+
+\begin{theorem}
+Suppose that $\ell$ is a positive integer,
+$Z_1$,~$Z_2$, \dots, $Z_{\ell}$ are i.i.d.\ Gaussian random variables
+of zero mean and unit variance,
+and $\sigma_1$,~$\sigma_2$, \dots, $\sigma_{\ell}$
+and $\zeta_1$,~$\zeta_2$, \dots, $\zeta_{\ell}$
+are real numbers.
+Suppose in addition that $X$ is the random variable
+%
+\begin{equation}
+\label{summed}
+X = \sum_{k=1}^{\ell} \sigma_k^2 \, (Z_k+\zeta_k)^2.
+\end{equation}
+
+Then, the cdf $F$ of $X$ is
+%
+\begin{equation}
+\label{contoured}
+F(x) = \int_0^\infty \im\left(
+       \frac{e^{1-y} \, e^{iy\sqrt{\ell}} \,
+        \prod_{k=1}^{\ell} e^{\zeta_k^2 (1-w_k(y))/(2w_k(y))}}
+       {\pi \, \bigl( y - \frac{1}{1-i\sqrt{\ell}} \bigr)
+        \prod_{k=1}^{\ell} \sqrt{w_k(y)}}
+       \right) \, dy
+\end{equation}
+%
+for any positive real number $x$,
+where
+%
+\begin{equation}
+\label{specfun}
+w_k(y) = 1-2(y-1)\sigma_k^2/x+2iy\sigma_k^2\sqrt{\ell}/x,
+\end{equation}
+%
+and $F(x) = 0$ for any nonpositive real number $x$.
+The square roots in~(\ref{contoured}) denote the principal branch,
+and $\,\im$ takes the imaginary part.
+\end{theorem}
+
+
+\begin{remark}
+\label{quadratures}
+An efficient means of evaluating~(\ref{contoured}) numerically
+is to employ adaptive Gaussian quadratures;
+see, for example, Section~4.7 of~\cite{press-teukolsky-vetterling-flannery}.
+Good choices for the lowest orders of the quadratures used in the adaptive
+Gaussian quadratures are 10 and 21, for double-precision accuracy.
+\end{remark}
+
+
+The remainder of the present section (particularly Remark~\ref{stabrem})
+discusses the numerical stability of the method of Remark~\ref{quadratures}
+and recalls an alternative integral representation suitable for use
+when the method of Remark~\ref{quadratures} is not guaranteed
+to be numerically stable.
+The following lemma, proven in Remark~3.2 of~\cite{perkins-tygert-ward},
+ensures that the denominator in~(\ref{contoured}) is not too small.
+
+\begin{lemma}
+Suppose that $\ell$ is a positive integer,
+and $r_1$,~$r_2$, \dots, $r_{\ell}$ and $y$ are positive real numbers.
+Suppose further that (in parallel with formula~(\ref{specfun}) above)
+%
+\begin{equation}
+\label{newspecfun}
+w_k = 1-r_k(y-1)+r_kiy\sqrt{\ell}
+\end{equation}
+%
+for $k = 1$,~$2$, \dots, $\ell$.
+
+Then,
+%
+\begin{equation}
+\label{denom}
+\left|\prod_{k=1}^{\ell} \sqrt{w_k}\right| > e^{-1/4}.
+\end{equation}
+%
+\end{lemma}
+
+
+The following lemma ensures that the numerator in~(\ref{contoured})
+is not too large, provided that $e^{\zeta_k^2/2}$ is not large.
+
+\begin{lemma}
+Suppose that $r$, $y$, and $\ell$ are positive real numbers and
+(in parallel with formulae~(\ref{specfun}) and~(\ref{newspecfun}) above)
+%
+\begin{equation}
+\label{contour}
+w = 1-r(y-1)+riy\sqrt{\ell}.
+\end{equation}
+
+Then,
+%
+\begin{equation}
+\label{bound}
+\left|\frac{1-w}{w}\right| \le \sqrt{1 + \frac{1}{\ell}}.
+\end{equation}
+%
+\end{lemma}
+
+\begin{proof}
+%
+Defining
+%
+\begin{equation}
+\label{defz}
+z = \frac{1}{y}
+\end{equation}
+%
+and
+%
+\begin{equation}
+\label{defc}
+c = 1 + \frac{1}{r},
+\end{equation}
+%
+we obtain that
+%
+\begin{equation}
+\label{identity}
+\frac{1-w}{w} = -\frac{1-z-i\sqrt{\ell}}{1-cz-i\sqrt{\ell}}.
+\end{equation}
+%
+It follows from~(\ref{identity}) that
+%
+\begin{equation}
+\label{initbound}
+\left|\frac{1-w}{w}\right|^2 = \frac{(1-z)^2 + \ell}{(1-cz)^2 + \ell}.
+\end{equation}
+
+It follows from~(\ref{defz}) that $z \ge 0$
+and from~(\ref{defc}) that $c \ge 1$, and hence
+%
+\begin{equation}
+\label{inequal}
+cz-1 \ge z-1.
+\end{equation}
+%
+If $z \ge 1$, then~(\ref{inequal}) yields that
+%
+\begin{equation}
+(cz-1)^2 \ge (z-1)^2,
+\end{equation}
+%
+which in turn yields that
+%
+\begin{equation}
+\label{case1}
+\frac{(1-z)^2 + \ell}{(1-cz)^2 + \ell}
+\le \frac{(1-z)^2 + \ell}{(1-z)^2 + \ell} = 1.
+\end{equation}
+
+If $z \le 1$, then (recalling that $z \ge 0$, too)
+%
+\begin{equation}
+\label{case2}
+\frac{(1-z)^2 + \ell}{(1-cz)^2 + \ell} \le \frac{(1-z)^2 + \ell}{\ell}
+\le \frac{1+\ell}{\ell}.
+\end{equation}
+
+We see from~(\ref{case1}) and~(\ref{case2}) that, in all cases,
+%
+\begin{equation}
+\label{cases}
+\frac{(1-z)^2 + \ell}{(1-cz)^2 + \ell} \le 1 + \frac{1}{\ell}.
+\end{equation}
+%
+Combining~(\ref{initbound}) and~(\ref{cases}) yields~(\ref{bound}).
+%
+\end{proof}
+
+
+\begin{remark}
+\label{stabrem}
+The bound~(\ref{denom}) shows that the integrand in~(\ref{contoured})
+is not too large for any nonnegative $y$,
+provided that the numerator of~(\ref{contoured}) is not too large.
+An upper bound on the numerator follows immediately from~(\ref{bound}):
+%
+\begin{equation}
+\label{stability}
+\left| \prod_{k=1}^{\ell} e^{\zeta_k^2 (1-w_k(y))/(2w_k(y))} \right|
+\le \prod_{k=1}^{\ell} e^{\zeta_k^2 \sqrt{1+1/\ell}/2}.
+\end{equation}
+%
+For any particular application,
+we can check that the right-hand side of~(\ref{stability})
+is not too many orders of magnitude in size,
+guaranteeing that applying quadratures to the integral in~(\ref{contoured})
+cannot lead to catastrophic cancellation in floating-point arithmetic.
+Naturally, it is also possible to check on the magnitude of the integrand
+in~(\ref{contoured}) during its numerical evaluation,
+indicating even better numerical stability than guaranteed
+by our {\it a priori} estimates.
+See Theorem~\ref{altthm} and Remark~\ref{auxiliary} below
+for an alternative integral representation
+suitable for use when the right-hand side of~(\ref{stability}) is large.
+\end{remark}
+
+
+\begin{remark}
+The bound in~(\ref{stability}) is quite pessimistic. In fact,
+the real part of $(1-w_k(y))/(2w_k(y))$ is often nonpositive,
+so that
+%
+\begin{equation}
+\left|e^{\zeta_k^2 (1-w_k(y))/(2w_k(y))}\right| \le 1.
+\end{equation}
+%
+\end{remark}
+
+
+If the right-hand side of~(\ref{stability}) is large,
+then we can use the method of~\cite{imhof}, \cite{davies}, and others,
+applying numerical quadratures to the integral in the following theorem.
+Please note that the integrand in the following theorem decays reasonably fast
+when the right-hand side of~(\ref{stability}) is large. 
+
+\begin{theorem}
+\label{altthm}
+Suppose that $\ell$ is a positive integer,
+$Z_1$,~$Z_2$, \dots, $Z_{\ell}$ are i.i.d.\ Gaussian random variables
+of zero mean and unit variance,
+and $\sigma_1$,~$\sigma_2$, \dots, $\sigma_{\ell}$
+and $\zeta_1$,~$\zeta_2$, \dots, $\zeta_{\ell}$
+are real numbers.
+Suppose in addition that $X$ is the random variable
+%
+\begin{equation}
+\label{summed2}
+X = \sum_{k=1}^{\ell} \sigma_k^2 \, (Z_k+\zeta_k)^2.
+\end{equation}
+
+Then, the cdf $F$ of $X$ is
+%
+\begin{equation}
+\label{nocontour}
+F(x) = \frac{1}{2}
+     - \int_0^\infty \im\left(
+       \frac{e^{-iy} \prod_{k=1}^{\ell} e^{\zeta_k^2 (1-v_k(y))/(2v_k(y))}}
+            {\pi y \prod_{k=1}^{\ell} \sqrt{v_k(y)}}
+       \right) \, dy
+\end{equation}
+%
+for any positive real number $x$,
+where
+%
+\begin{equation}
+v_k(y) = 1-2iy\sigma_k^2/x,
+\end{equation}
+%
+and $F(x) = 0$ for any nonpositive real number $x$.
+The square roots in~(\ref{nocontour}) denote the principal branch,
+and $\,\im$ takes the imaginary part.
+\end{theorem}
+
+
+\begin{remark}
+\label{auxiliary}
+The integrand in~(\ref{nocontour}) is not too large
+(except for values of $y$ that are closer to 0
+than are typical quadrature nodes),
+since the real part of $(1-v_k(y))/(2v_k(y))$ is always nonpositive, so that
+%
+\begin{equation}
+\left|e^{\zeta_k^2 (1-v_k(y))/(2v_k(y))}\right| \le 1.
+\end{equation}
+%
+Moreover, the numerator in~(\ref{nocontour}) decays reasonably fast
+(it is sub-Gaussian) when the right-hand side of~(\ref{stability}) is large. 
+\end{remark}
+
+
+
+\section{Numerical method}
+\label{method}
+
+Combining Sections~\ref{linalg} and~\ref{representation} yields
+an efficient method for calculating the cdf $F$
+of $n$ times the square of the Euclidean distance
+between the model and empirical distributions,
+in the limit that $n$ is large,
+when the $n$ observed draws are taken i.i.d.\ from an alternative distribution
+$p_a = p_0 + a/\sqrt{n}$
+(as always, $p_0$ is the model --- a probability distribution over $m$ bins ---
+and $a$ is a vector whose $m$ entries satisfy $\sum_{k=1}^m a_k = 0$).
+Indeed, Theorem~\ref{ms} shows that the desired $F$ is the same as that
+in~(\ref{contoured}) and~(\ref{nocontour}),
+with the real numbers $\sigma_1$,~$\sigma_2$, \dots, $\sigma_{\ell}$
+and $\zeta_1$,~$\zeta_2$, \dots, $\zeta_{\ell}$
+calculated as detailed in Section~\ref{linalg} (identifying $\ell = m-1$).
+Remark~\ref{quadratures} describes an efficient means
+of evaluating $F(x)$ in~(\ref{contoured})
+that is numerically stable when the right-hand side
+of~(\ref{stability}) is not too many orders of magnitude in size.
+When the right-hand side of~(\ref{stability}) is many orders of magnitude
+in size, we can apply quadratures to the representation
+of $F(x)$ in~(\ref{nocontour}) instead (see Remark~\ref{auxiliary}).
+
+
+
+\section{Plotting the asymptotic statistical power}
+\label{scheme}
+
+Let us denote by $\pi$ the cdf of the P-values
+for the Euclidean distance (or, equivalently, for any positive multiple
+of the square of the Euclidean distance);
+$\pi$ is also the statistical power function of the hypothesis test based
+on the Euclidean distance (as a function of the significance level).
+The method of Section~\ref{method} is sufficient for plotting $\pi$
+in the limit that the number of draws is large.
+Indeed, suppose that $X$ denotes $n$ times the square of the Euclidean distance
+between the model and empirical distributions,
+$F_0$ denotes the cdf for $X$
+when taking $n$ draws i.i.d.\ from the model probability distribution $p_0$,
+and $F_a$ denotes the cdf for $X$
+when taking $n$ draws i.i.d.\ from $p_a = p_0 + a/\sqrt{n}$,
+where $a$ is a vector whose $m$ entries satisfy $\sum_{k=1}^m a_k = 0$.
+The P-value $P$ equals $1-F_0(X)$, in the limit that $n$ is large,
+and then the cdf $\pi$ of the P-values for draws from $p_a$ is
+%
+\begin{multline}
+\pi(1-F_0(x)) = \Prob\{P \le 1-F_0(x)\} = \Prob\{1-F_0(X) \le 1-F_0(x)\} \\
+= \Prob\{X \ge x\} = 1-F_a(x)
+\end{multline}
+%
+for any nonnegative real number $x$;
+thus, the graph of all points $(\alpha,\pi(\alpha))$
+with $\alpha$ ranging from $0$ to $1$
+is the same as the graph of all points $(1-F_0(x),1-F_a(x))$
+with $x$ ranging from $0$ to $\infty$,
+in the limit that $n$ is large.
+Section~\ref{method} describes how to evaluate $F_0(x)$ and $F_a(x)$
+for any real number $x$, in the limit that the number $n$ of draws is large;
+note that $F_0(x) = F_a(x)$ when the entries of $a$ are all zeros,
+so the procedure of Section~\ref{method} can evaluate $F_0(x)$
+as well as $F_a(x)$.
+When the entries of $a$ are all zeros,
+$\zeta_1 = \zeta_2 = \dots = \zeta_{\ell} = 0$
+in the method of Section~\ref{method},
+and then the right-hand side of~(\ref{stability}) is exactly 1.
+
+
+
+\section{Numerical examples}

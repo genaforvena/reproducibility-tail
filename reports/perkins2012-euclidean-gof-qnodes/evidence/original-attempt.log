@@ -1,0 +1,275 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0100  162k  100  162k    0     0  30466      0  0:00:05  0:00:05 --:--:-- 38387
+9a75c0c417c1d040cfbc312b79f133646826883f56f8b1b9527d742e95ccd6b9  /work/source.tar.gz
+all.ps
+arxiv.bbl
+arxiv.tex
+imsart.cls
+imsart.sty
+all.ps
+arxiv.bbl
+arxiv.tex
+imsart.cls
+imsart.sty
+--- /work/source/arxiv.tex
+\documentclass[dvips,generic,twoside,noinfoline]{imsart}
+
+\usepackage[OT1]{fontenc}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{subfig}
+\usepackage{natbib}
+
+\newcommand{\bigoh}{\mathcal{O}}
+\newcommand{\im}{\mathop{\rm Im}}
+\newcommand{\Prob}{\mathop{\rm Prob}}
+\newtheorem{observe}{Observation}
+\newenvironment{observation}{\begin{observe} \rm}{\end{observe}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark1}[theorem]{Remark}
+
+\newenvironment{remark}{\begin{remark1} \rm}{\end{remark1}}
+
+\startlocaldefs
+\def\phi{\varphi}
+\def\epsilon{\varepsilon}
+\endlocaldefs
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Computing the asymptotic power of a Euclidean-distance test
+       for goodness-of-fit\thanksref{tt}}
+\runtitle{Computing the asymptotic power of a Euclidean-distance test
+          for goodness-of-fit}
+
+\author{\fnms{William} \snm{Perkins}\ead[label=e1]{perkins@math.gatech.edu}}
+\address{School of Mathematics\\Georgia Institute of Technology\\
+         686 Cherry St.\\Atlanta, GA 30332-0160\\\printead{e1}}
+
+\author{\fnms{Gary} \snm{Simon}\ead[label=e4]{gsimon@stern.nyu.edu}}
+\address{IOMS Department\\Stern School of Business\\NYU\\44 West 4th St.\\
+         New York, NY 10012\\\printead{e4}}
+
+\author{and\\}
+
+\author{\fnms{Mark} \snm{Tygert}\ead[label=e2]{tygert@aya.yale.edu}}
+\address{Courant Institute of Mathematical Sciences\\NYU\\251 Mercer St.\\
+         New York, NY 10012\\\printead{e2}}
+
+%%%\thankstext{t1}{Supported in part
+%%%by NSF Grant OISE-0730136
+%%%and an NSF Postdoctoral Research Fellowship.}
+%%%\thankstext{t4}{Supported in part by ??????.}
+%%%\thankstext{t2}{Supported in part
+%%%by a DARPA Young Faculty Award and an Alfred P. Sloan Research Fellowship.}
+
+\thankstext{tt}{Supported in part
+by NSF Grant OISE-0730136, an NSF Postdoctoral Research Fellowship,
+a DARPA Young Faculty Award, and an Alfred P. Sloan Research Fellowship.}
+
+\runauthor{W. Perkins, G. Simon, and M. Tygert}
+
+\begin{abstract}
+A natural (yet unconventional) test for goodness-of-fit measures
+the discrepancy between the model and empirical distributions
+via their Euclidean distance (or, equivalently, via its square).
+The present paper characterizes the statistical power of such a test
+against a family of alternative distributions,
+in the limit that the number of observations is large,
+with every alternative departing from the model in the same direction.
+Specifically, the paper provides an efficient numerical method for evaluating
+the cumulative distribution function (cdf) of the square
+of the Euclidean distance between the model and empirical distributions
+under the alternatives, in the limit that the number of observations is large.
+The paper illustrates the scheme by plotting the asymptotic power
+(as a function of the significance level) for several examples.
+\end{abstract}
+
+\begin{keyword}[class=AMS]
+\kwd[Primary ]{62G10}
+\kwd{62F03}
+\kwd[; secondary ]{65C60}
+\end{keyword}
+
+\begin{keyword}
+\kwd{rms}
+\kwd{root-mean-square}
+\kwd{significance}
+\kwd{statistic}
+\end{keyword}
+
+\tableofcontents
+
+\end{frontmatter}
+
+
+\section{Introduction}
+
+Given $n$ observations, each falling in one of $m$ bins,
+we would like to test if these observations are consistent with having arisen
+as independent and identically distributed (i.i.d.)\ draws
+from a specified probability distribution $p_0$
+over the $m$ bins ($p_0$ is known as the ``model'').
+A natural measure of the deviation between $p_0$ and the observations is
+the square $x_a$ of the Euclidean distance
+between the actually observed distribution of the draws
+and the expected distribution $p_0$, that is,
+%
+\begin{equation}
+x_a = \sum_{k=1}^m ((y_a)_k - (p_0)_k)^2,
+\end{equation}
+%
+where $(y_a)_1$,~$(y_a)_2$, \dots, $(y_a)_m$ are the proportions
+of the $n$ observations falling in bins $1$,~$2$, \dots, $m$, respectively.
+
+The ``P-value'' is then defined to be the probability that $X_0 \ge x_a$,
+where $X_0$ would be the same as $x_a$, but constructed from $n$ draws
+that definitely are taken i.i.d.\ from $p_0$, that is,
+%
+\begin{equation}
+X_0 = \sum_{k=1}^m ((Y_0)_k - (p_0)_k)^2,
+\end{equation}
+%
+where $(Y_0)_1$,~$(Y_0)_2$, \dots, $(Y_0)_m$ are the proportions
+of $n$ i.i.d.\ draws from $p_0$ falling in bins $1$,~$2$, \dots, $m$,
+respectively. When calculating the P-value
+--- the probability that $X_0 \ge x_a$ --- we view $X_0$ as a random variable
+while viewing $x_a$ as a fixed number.
+If the P-value is small, then we can be confident that the observed draws
+were not taken i.i.d.\ from the model $p_0$.
+
+To characterize the statistical power of the P-value based
+on the Euclidean distance,
+we consider $n$ i.i.d.\ draws from the alternative distribution
+%
+\begin{equation}
+\label{initalt}
+p_a = p_0 + a/\sqrt{n},
+\end{equation}
+%
+where $a$ is a vector whose $m$ entries satisfy $\sum_{k=1}^m a_k = 0$.
+We thus need to calculate the distribution of the square $X_a$
+of the Euclidean distance,
+%
+\begin{equation}
+\label{alt}
+X_a = \sum_{k=1}^m ((Y_a)_k - (p_0)_k)^2,
+\end{equation}
+%
+where $(Y_a)_1$,~$(Y_a)_2$, \dots, $(Y_a)_m$ are the proportions
+of $n$ i.i.d.\ draws from $p_a$ falling in bins $1$,~$2$, \dots, $m$,
+respectively.
+Section~\ref{method} below provides an efficient method
+for calculating the cumulative distribution function (cdf) of $n \cdot X_a$
+in the limit that the number $n$ of draws is large.
+Section~\ref{scheme} below then describes how to use such a method
+to plot the cdf of the P-values;
+this cdf is the same as the statistical power function
+of the hypothesis test based on the Euclidean distance
+(as a function of the significance level).
+Presenting this method is the principal purpose of the present paper,
+complementing the earlier discussions of~\cite{perkins-tygert-ward}
+and~\cite{perkins-tygert-ward3},
+which compare the Euclidean distance with classical statistics
+such as $\chi^2$, the log--likelihood-ratio $G^2$, and other members
+of the Cressie-Read power-divergence family;
+\cite{perkins-tygert-ward} and~\cite{perkins-tygert-ward3}
+review the classical statistics and provide detailed comparisons.
+
+As reviewed, for example, by~\cite{kendall-stuart-ord-arnold} and~\cite{rao},
+$m \cdot n \cdot X_a$ defined in~(\ref{alt}) converges in distribution
+to a noncentral $\chi^2$ in the limit that the number $n$ of draws is large,
+when the model $p_0$ is a uniform distribution.
+When $p_0$ is nonuniform, $m \cdot n \cdot X_a$ converges in distribution
+to the sum of the squares of independent Gaussian random variables
+in the limit that the number $n$ of draws is large,
+as shown by~\cite{moore-spruill} and reviewed in Section~\ref{linalg} below.
+Section~\ref{representation} provides integral representations
+for the cdf of the sum of the squares of independent Gaussian random variables
+and applies suitable quadratures for their numerical evaluation.
+Section~\ref{method} summarizes the numerical method obtained
+by combining Sections~\ref{linalg} and~\ref{representation}.
+Section~\ref{scheme} summarizes a scheme
+for plotting the asymptotic power (as a function of the significance level)
+using the method of Section~\ref{method}.
+Section~\ref{examples} illustrates the methods via several numerical examples.
+
+The extension to models with nuisance parameters is straightforward,
+following~\cite{perkins-tygert-ward2};
+the present paper focuses on the simpler case in which the model $p_0$
+is a single, fully specified probability distribution.
+
+
+
+\section{Preliminaries}
+\label{linalg}
+
+This section states Theorem~\ref{ms}, which is a special case
+of Theorem~4.2 of~\cite{moore-spruill}. Before stating the theorem,
+we need to set up some notation. The set-up amounts to an algorithm
+for computing the real numbers $\sigma_1$,~$\sigma_2$, \dots, $\sigma_{m-1}$
+and $\zeta_1$,~$\zeta_2$, \dots, $\zeta_{m-1}$ used in Theorem~\ref{ms},
+where $m$ is an integer greater than 1.
+
+First, we aim to define the positive real numbers
+$\sigma_1$,~$\sigma_2$, \dots, $\sigma_{m-1}$,
+given any $m \times 1$ vector $p_0$ whose entries are all positive.
+We define $D$ to be the diagonal $m \times m$ matrix
+%
+\begin{equation}
+D_{j,k} = \left\{ \begin{array}{rl}
+                  \frac{1}{(p_0)_j}, & j = k \phantom{\Bigm|}\\
+                  0, & j \ne k
+                  \end{array} \right.
+\end{equation}
+%
+for $j,k = 1$,~$2$, \dots, $m$.
+We define $H$ to be the $m \times m$ matrix
+%
+\begin{equation}
+H_{j,k} = \left\{ \begin{array}{rl}
+                  1 - \frac{1}{m}, & j = k \phantom{\Bigm|}\\
+                  -\frac{1}{m}, & j \ne k
+                  \end{array} \right.
+\end{equation}
+%
+for $j,k = 1$,~$2$, \dots, $m$.
+Note that $H$ is an orthogonal projector.
+We define $B = HDH$, so that $B$ is the self-adjoint $m \times m$ matrix
+%
+\begin{equation}
+\label{diagonalizer}
+B_{j,k} = \left\{ \begin{array}{rl}
+          \frac{1}{(p_0)_j}
+          - \frac{1}{m} \Bigl( \frac{1}{(p_0)_j}+\frac{1}{(p_0)_k} \Bigr)
+          + \frac{1}{m^2} \sum_{l=1}^m \frac{1}{(p_0)_l}, & j = k
+                                                            \phantom{\biggm|}\\
+          - \frac{1}{m} \Bigl( \frac{1}{(p_0)_j}+\frac{1}{(p_0)_k} \Bigr)
+          + \frac{1}{m^2} \sum_{l=1}^m \frac{1}{(p_0)_l}, & j \ne k
+          \end{array} \right.
+\end{equation}
+%
+for $j,k = 1$,~$2$, \dots, $m$.
+As a self-adjoint matrix whose rank is $m-1$
+(after all, $B = HDH$, $H$ is an orthogonal projector whose rank is $m-1$,
+and $D$ is a full-rank diagonal matrix), $B$ given in~(\ref{diagonalizer})
+has an eigendecomposition
+%
+\begin{equation}
+\label{eigendecomposition}
+B = Q \Lambda Q^{\top},
+\end{equation}
+%
+where $Q$ is a real unitary $m \times m$ matrix
+and $\Lambda$ is a diagonal $m \times m$ matrix
+such that $\Lambda_{m,m} = 0$.
+Finally, we define the positive real numbers

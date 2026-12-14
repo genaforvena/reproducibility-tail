@@ -1,0 +1,9 @@
+== fetch registered ODRPACK sources and install pinned Fortran compiler
+test.txt: OK
+d_test.f: OK
+d_odr.f: OK
+d_lpkbls.f: OK
+d_mprec0.f: OK
+== original TEST clean pass 1
+== original TEST clean pass 2
+VALUE Example 1 final weighted sum of squares 7.53263957E-04

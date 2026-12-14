@@ -81,6 +81,17 @@
       "why": "agrees with the record",
       "log": "reports/boggs1989-odrpack-example1-wss/evidence/replay-2026-12-06T013809Z.log",
       "seconds": 72
+    },
+    {
+      "utc": "2026-12-14T14:13:30Z",
+      "kind": "clean",
+      "values": {
+        "Example 1 final weighted sum of squares": 0.000753263957
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/boggs1989-odrpack-example1-wss/evidence/replay-2026-12-14T141330Z.log",
+      "seconds": 79
     }
   ]
 }

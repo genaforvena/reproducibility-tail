@@ -20,7 +20,7 @@ By field: astronomy 1, biology 6, ecology 1, numerics 182, other 5, physics 28, 
 By stack: C/C++ 34, Fortran 163, Java 3, MATLAB/Octave 23, Python 2, R 36, not-stated 14, other 4
 By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 95, 2020 1, unclassified 2
 
-Data as of 2026-12-14T09:11:34Z (the newest replay or funnel entry).
+Data as of 2026-12-14T09:41:59Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 279 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1494 candidates considered from 4 of 4 frames: 276 attempted (18%), 211 unreachable, 1007 rejected.**
+**1497 candidates considered from 4 of 4 frames: 277 attempted (19%), 211 unreachable, 1009 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 380 | 95% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 22 | 1 | 137 |
-| stat-co-2010-2015 | 1872 | 400 | 384 | 96% | 65 | 0 | 319 |
+| stat-co-2010-2015 | 1872 | 400 | 387 | 97% | 66 | 0 | 321 |
 | toms-calgo-index | 570 | 570 | 570 | 100% | 157 | 0 | 413 |
 
 | why a candidate was not attempted | candidates |
@@ -44,7 +44,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | no-numeric-claim | 180 |
 | claim-not-located | 194 |
 | no-method-description | 2 |
-| stochastic-no-seed | 229 |
+| stochastic-no-seed | 231 |
 | no-code | 13 |
 | runtime | 10 |
 | machine-dependent | 88 |
@@ -64,8 +64,8 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | Julia | 1 (0%) | 0 (0%) |
 | MATLAB/Octave | 95 (6%) | 21 (8%) |
 | Python | 14 (1%) | 2 (1%) |
-| R | 90 (6%) | 33 (12%) |
-| not-stated | 461 (31%) | 12 (4%) |
+| R | 91 (6%) | 34 (12%) |
+| not-stated | 463 (31%) | 12 (4%) |
 | other | 40 (3%) | 7 (3%) |
 
 ### Unreachable

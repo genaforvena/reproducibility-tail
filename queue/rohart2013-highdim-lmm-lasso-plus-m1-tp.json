@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Fixed effects Selection in high dimensional Linear Mixed Models",
+    "authors": [
+      "Florian Rohart",
+      "Magali San-Cristobal",
+      "Béatrice Laurent"
+    ],
+    "year": 2013,
+    "venue": "arXiv:1301.6365v1; later published in Computational Statistics & Data Analysis 80 (2014), 209-222",
+    "doi": "10.1016/j.csda.2014.06.022",
+    "url": "https://arxiv.org/abs/1301.6365"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/MMS/MMS_3.00.tar.gz",
+    "commit": "MMS 3.00 CRAN source archive, SHA-256 0faae17e1e982fd8fc3e649ec65a01b0d545c140408189b428198a2d424a2019"
+  },
+  "field": "statistics (high-dimensional linear mixed models)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": 20261214,
+    "seed_note": "A fixed seed registered before any run because the paper reports 100 independent simulation runs but no seed; this seed fixes the generated covariates, random effects and errors for the rerun.",
+    "location": "Appendix A, Table 3, model M1, Lasso+ row, TP column: 5.00, with reported standard error 0.00.",
+    "metric": "Mean number of true fixed-effect coefficients recovered by Algorithm 2.1 (Lasso+) over 100 generated M1 datasets (n=120, p=80, five true coefficients, two true random effects); the paper fits q=3 random effects.",
+    "paper_value": 5.0,
+    "values": [
+      {
+        "name": "lasso_plus_m1_mean_true_positives_seed_20261214",
+        "paper": 5.0,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "Fixed before any run. Table 3 prints the mean to two decimal places and reports 0.00 standard error for this metric across 100 runs, so half a unit in the last printed decimal covers display rounding only."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 15,
+    "data_size": "No external data; the paper fully specifies the M1 synthetic design (120 rows, 80 covariates, two Gaussian random effects and Gaussian errors), and the preregistered seed generates the 100 runs.",
+    "data_licence": "No external data. The archived MMS 3.00 package is GPL-3; its DESCRIPTION lists glmnet, Matrix and mht dependencies."
+  },
+  "why": "The paper specifies a small synthetic simulation and reports a numerical Lasso+ result that requires running the mixed-model selection algorithm; the authors' archived R package contains the corresponding lassop implementation.",
+  "registered": "2026-12-14T09:41:59Z"
+}

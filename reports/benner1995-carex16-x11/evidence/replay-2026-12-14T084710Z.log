@@ -1,0 +1,18 @@
+== fetch archive, verify registration, unpack; install explicit conda-forge Linux-64 environment
+carex_f.tgz: OK
+mm.tar.bz2: OK
+== source manifest pre (immediately after unpack, before any build setup)
+== build setup: f77 alias in scratch tool-bin; no author source or build configuration changed
+== source manifest mid (after setup, immediately before build)
+== authors' Makefile build with compiler compatibility flags and pinned BLAS/LAPACK paths
+f77 -O2 -fallow-argument-mismatch  -c -o example.o example.f
+f77 -O2 -fallow-argument-mismatch  -c -o carex.o carex.f
+f77 -O2 -fallow-argument-mismatch  -c -o sp2sy.o sp2sy.f
+f77 -O2 -fallow-argument-mismatch  -c -o sy2sp.o sy2sp.f
+f77  -o carex example.o carex.o sp2sy.o sy2sp.o /work/env/lib/liblapack.so /work/env/lib/libblas.so
+== source manifest post (after build)
+== pass 1: authors' input and executable
+== pass 2: repeat the deterministic sample with the same clean build
+pass1=0.3793 pass2=0.3793
+VALUE CARE example 16 X(1,1) 0.3793
+== done; scratch kept at /mnt/mishe-scratch/reproducibility-tail/benner1995-carex16-x11

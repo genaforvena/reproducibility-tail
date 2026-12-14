@@ -74,6 +74,17 @@
       "why": "agrees with the record",
       "log": "reports/benner1995-carex16-x11/evidence/replay-2026-12-06T041514Z.log",
       "seconds": 37
+    },
+    {
+      "utc": "2026-12-14T08:47:10Z",
+      "kind": "clean",
+      "values": {
+        "CARE example 16 X(1,1)": 0.3793
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benner1995-carex16-x11/evidence/replay-2026-12-14T084710Z.log",
+      "seconds": 36
     }
   ],
   "patch": {

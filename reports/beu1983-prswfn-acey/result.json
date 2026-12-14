@@ -103,6 +103,17 @@
       "why": "agrees with the record",
       "log": "reports/beu1983-prswfn-acey/evidence/replay-2026-12-01T183510Z.log",
       "seconds": 60
+    },
+    {
+      "utc": "2026-12-14T13:54:59Z",
+      "kind": "clean",
+      "values": {
+        "R1(m=0,l=0,c=1,xi=1.005)": 0.94675
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/beu1983-prswfn-acey/evidence/replay-2026-12-14T135459Z.log",
+      "seconds": 87
     }
   ],
   "patch": {

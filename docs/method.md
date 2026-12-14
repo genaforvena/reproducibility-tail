@@ -68,6 +68,8 @@ scout to try harder inside a pool it picked. The remedy is to take the choice aw
    of `queue/funnel.jsonl`: `registered` (becomes a queue entry), `rejected` with a reason
    from a fixed list, or `unreachable`. `checks/funnel.py` fails on a skipped or repeated
    item, a reason outside the list or a missing detail.
+   To continue a frame, take the first index in its `NAME.sample.json` order with no matching
+   frame-and-index line in `queue/funnel.jsonl`.
 4. **Report.** The ledger leads with the funnel: candidates considered per frame, attempted,
    unreachable, rejected by reason, and each stack's share among those considered against
    those attempted, so the survivorship is visible, not assumed away.

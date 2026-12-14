@@ -1,0 +1,58 @@
+{
+  "paper": {
+    "short": "derrac2015-javanpst-sign-pvalue",
+    "title": "JavaNPST: Nonparametric Statistical Tests in Java",
+    "year": 2015,
+    "doi": "10.48550/arXiv.1501.04222"
+  },
+  "field": "statistics (nonparametric inference)",
+  "field_class": "statistics",
+  "stack": "Java",
+  "stack_class": "Java",
+  "claim": {
+    "text": "Section 4.1, pp. 12-13: the JavaNPST example runs SignTest on the 43 dataset pairs in Table 2 and prints Sign test (double tail exact p-value): 0.0066.",
+    "source": "paper-text",
+    "determinism": "deterministic: the registered claim says the two-sided exact Sign test is computed from paired DROP3 and CHC values printed in Table 2; no random sampling is involved",
+    "values": [
+      {
+        "name": "javanpst_sign_exact_double_p_value",
+        "paper": 0.0066,
+        "tol_abs": 0.00005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The registered claim cannot be evaluated as written: Table 2 contains 50 pairs, not the 43 claimed, and the paper does not specify a 43-pair subset. A diagnostic reimplementation over all 50 printed pairs returned 0.0066004480, matching the printed value after rounding, but this is not recorded as ours for the registered claim.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "A fresh network-enabled sandbox fetch of the cited JavaNPST author page timed out after 5 seconds with zero bytes; no archive was obtained. The queue also records a prior HTTP 404 on 2026-12-07.",
+    "log": "reports/derrac2015-javanpst-sign-pvalue/evidence/original-attempt.log"
+  },
+  "queue_commit": "321f2c2e8fe5be939cdc281a5b9031661a4c5b11",
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/derrac2015-javanpst-sign-pvalue/recipe.sh",
+  "evidence": [
+    "reports/derrac2015-javanpst-sign-pvalue/claimed",
+    "reports/derrac2015-javanpst-sign-pvalue/note-to-scout.md",
+    "reports/derrac2015-javanpst-sign-pvalue/impl/SignTest.java",
+    "reports/derrac2015-javanpst-sign-pvalue/recipe.sh",
+    "reports/derrac2015-javanpst-sign-pvalue/evidence/paper.pdf",
+    "reports/derrac2015-javanpst-sign-pvalue/evidence/original-attempt.log",
+    "reports/derrac2015-javanpst-sign-pvalue/evidence/source-and-environment.md",
+    "reports/derrac2015-javanpst-sign-pvalue/evidence/environment-pins.txt",
+    "reports/derrac2015-javanpst-sign-pvalue/evidence/recipe-run.log",
+    "reports/derrac2015-javanpst-sign-pvalue/evidence/recipe-repeat.log"
+  ],
+  "replayed": []
+}

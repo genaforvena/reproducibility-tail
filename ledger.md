@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-278 papers attempted.
+279 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 15 |
 | X | not reproduced, cause diagnosed | 15 |
-| - | blocked or not yet run | 66 |
+| - | blocked or not yet run | 67 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 182, other 5, physics 28, statistics 55
-By stack: C/C++ 34, Fortran 163, Java 2, MATLAB/Octave 23, Python 2, R 36, not-stated 14, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 94, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 182, other 5, physics 28, statistics 56
+By stack: C/C++ 34, Fortran 163, Java 3, MATLAB/Octave 23, Python 2, R 36, not-stated 14, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 95, 2020 1, unclassified 2
 
 Data as of 2026-12-14T09:11:34Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-14T09:11:34Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-278 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+279 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1494 candidates considered from 4 of 4 frames: 276 attempted (18%), 211 unreachable, 1007 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 155 (did not run), not-possible 35 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 156 (did not run), not-possible 35 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -404,6 +404,7 @@ Authors' original artifact, among all attempted papers: failed 155 (did not run)
 | [demetriou2007-l2wpma-863](reports/demetriou2007-l2wpma-863/result.md) | numerics · 2007 · Fortran | Shipped reference Data/Appndx_B/WIVAPP (Appendix B of Doc/INSTDE04.txt): the data indices of the extrema of the best monotone fit, DRIVER1 on Data/Appndx_B/XFWDAT with KSECTN 5, default weights. Claim values: indices 0..5 = 1, 8, 27, 46, 69, 75, exact match (tolerance 0). (extremum index 3) [shipped reference output] | 46 ± 0 | 46 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [demetriou2007-l2wpma-863](reports/demetriou2007-l2wpma-863/result.md) | numerics · 2007 · Fortran | Shipped reference Data/Appndx_B/WIVAPP (Appendix B of Doc/INSTDE04.txt): the data indices of the extrema of the best monotone fit, DRIVER1 on Data/Appndx_B/XFWDAT with KSECTN 5, default weights. Claim values: indices 0..5 = 1, 8, 27, 46, 69, 75, exact match (tolerance 0). (extremum index 4) [shipped reference output] | 69 ± 0 | 69 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [demetriou2007-l2wpma-863](reports/demetriou2007-l2wpma-863/result.md) | numerics · 2007 · Fortran | Shipped reference Data/Appndx_B/WIVAPP (Appendix B of Doc/INSTDE04.txt): the data indices of the extrema of the best monotone fit, DRIVER1 on Data/Appndx_B/XFWDAT with KSECTN 5, default weights. Claim values: indices 0..5 = 1, 8, 27, 46, 69, 75, exact match (tolerance 0). (extremum index 5) [shipped reference output] | 75 ± 0 | 75 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
+| [derrac2015-javanpst-sign-pvalue](reports/derrac2015-javanpst-sign-pvalue/result.md) | statistics · 2015 · Java | Section 4.1, pp. 12-13: the JavaNPST example runs SignTest on the 43 dataset pairs in Table 2 and prints Sign test (double tail exact p-value): 0.0066. (javanpst_sign_exact_double_p_value) | 0.0066 ± 5e-05 | – | – | – | reimplemented | ✓ · · · | - | blocked | never clean |
 | [dette2015-bayesdisc-case1quad-mass](reports/dette2015-bayesdisc-case1quad-mass/result.md) | statistics · 2015 · R | Table 1, case (1), quadratic-programming method: design weight at the first support point x=0.130; paper prints 0.489 and the registered absolute tolerance is 0.0005. (case1_quad_weight_at_x_0_130) | 0.489 ± 0.0005 | 0.489066 | 6.60306e-05 | 13% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-05 ok |
 | [dimitriadis2011-rectangle-scan-p15](reports/dimitriadis2011-rectangle-scan-p15/result.md) | statistics · 2011 · R | Section 6.1 and Table 3, k=15 row: probability that every three-adjacent-day count sum is at most 15, with n=500, d=365, and p=(1/d,...,1/d). (markov_rectangle_scan_probability_k15) | 0.997996 ± 1e-07 | 0.997996 | -5.08871e-08 | 51% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-05 ok |
 | [Dobmann, Liepelt, Schittkowski 1995 (TOMS 746, ADM)](reports/dobmann1995-adm-746/result.md) | numerics · 1995 · Fortran | Generated derivative error for TP1 (Rosenbrock, X=(-2,1), MAXFUN=10000) as printed by the shipped driver output Results/tp1.res: 0.451D-03. Registered tolerance abs 5e-6 (half unit of the printed third digit). (tp1_generated_derivative_error) [shipped reference output] | 0.000451 ± 5e-06 | 0.000451 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |

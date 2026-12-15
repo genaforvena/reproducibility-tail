@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "A note on a universal random variate generator for integer-valued random variables",
+    "authors": [
+      "Lucio Barabesi",
+      "Luca Pratelli"
+    ],
+    "year": 2012,
+    "doi": "10.48550/arXiv.1211.0815",
+    "url": "https://arxiv.org/abs/1211.0815v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/pdf/1211.0815v1",
+    "commit": "arXiv v1 PDF SHA-256 463b46d74c124a90b52323e415c32883e8000b03db699c3e372faa911af2214f",
+    "archive": "The public paper PDF contains no executable author code. Section 2 fully specifies the rejection generator and its expected-complexity formula; rerun can implement the deterministic Poisson expected-proposal calculation from the paper."
+  },
+  "field": "statistics (random variate generation)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 3, Table I, page 6: row A_m* (the proposed generator), column λ=100",
+    "metric": "Expected number of proposal iterations per accepted Poisson variate for the proposed universal rejection generator with X~Poisson(λ=100) and m=round(λ), as defined by the expected-complexity formula in Section 2.",
+    "paper_value": 1.58,
+    "values": [
+      {
+        "name": "poisson_lambda_100_expected_proposals",
+        "paper": 1.58,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "Table I prints the expected complexity to two decimal places; half a unit in the last printed decimal allows only for that rounding."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "data_size": "No external data; deterministic one-dimensional numerical integration for a single Poisson parameter.",
+    "data_licence": "Not applicable; the distribution and characteristic function are specified in the paper."
+  },
+  "why": "The paper gives a fully specified universal rejection generator and a deterministic expected-complexity value for a Poisson distribution; computing the numerical integral tests the method without relying on a random sample or an unstated seed.",
+  "registered": "2026-12-15T11:47:48Z"
+}

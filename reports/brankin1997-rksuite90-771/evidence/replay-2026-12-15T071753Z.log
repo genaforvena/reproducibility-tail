@@ -1,0 +1,29 @@
+== fetch: 771.gz (sha256 checked), gunzipped and unpacked; gfortran (micromamba, conda-forge) into /work/env if missing
+/work/771.gz: OK
+unpacked
+== unpack listing (manifest pre: the authors' files as shipped, before any build)
+32
+25
+== pass 1 (original attempt, G1): copy of the unpacked tree, manifest (mid), then the README build
+copied
+25
+build_exit=0
+== manifest (post): after the build
+26
+== pass 1 run: the example, output kept
+run_exit=0
+== pass 2: clean copy of the unpacked tree, rebuilt with the same commands, run
+rc=0
+== reference: the shipped eg_simple_c0_a.r (member of 771.gz), tail
+
+             ymax     1.00E+00
+
+ The cost of the integration in calls to F was       117
+== values: calls to F, both passes
+pass1 calls 117
+pass2 calls 117
+agree True
+== build-only record (exit 0 means build-only; only once result.json exists)
+record_exit=0
+brankin1997-rksuite90-771: patch kind build-only: compared 25; ours modified 0, removed 0, added 0; build tool modified 0, added 1, removed 0
+VALUE calls to F, eg_simple_c0_a 117

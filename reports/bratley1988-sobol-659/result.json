@@ -79,6 +79,17 @@
       "why": "agrees with the record",
       "log": "reports/bratley1988-sobol-659/evidence/replay-2026-11-30T124828Z.log",
       "seconds": 64
+    },
+    {
+      "utc": "2026-12-15T13:22:00Z",
+      "kind": "clean",
+      "values": {
+        "ei_20_10000": 1.0121482137430844
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/bratley1988-sobol-659/evidence/replay-2026-12-15T132200Z.log",
+      "seconds": 76
     }
   ]
 }

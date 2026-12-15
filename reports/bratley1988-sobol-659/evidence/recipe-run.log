@@ -1,6 +1,6 @@
 == fetch: 659.gz (sha256 checked) and gfortran in /work/env if missing
 /work/659.gz: OK
-GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+GNU Fortran (conda-forge gcc 16.2.0-8) 16.2.0
 == unpack the authors' shell archive in an empty tree
 /work/tree/Fortran77/Dp/Drivers/data
 /work/tree/Fortran77/Dp/Drivers/driver.f

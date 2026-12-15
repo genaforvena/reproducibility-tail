@@ -105,6 +105,17 @@
       "why": "agrees with the record",
       "log": "reports/berry1999-modified-shepard-798/evidence/replay-2026-12-07T161228Z.log",
       "seconds": 11
+    },
+    {
+      "utc": "2026-12-15T03:06:48Z",
+      "kind": "clean",
+      "values": {
+        "modified_shepard_var1_2_2_2": -0.000600692699663341
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/berry1999-modified-shepard-798/evidence/replay-2026-12-15T030648Z.log",
+      "seconds": 12
     }
   ],
   "patch": {

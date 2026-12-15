@@ -1,0 +1,6 @@
+Interrupted replay attempt; not a clean replay and not a verdict.
+
+Command: rtk python3 tools/replay.py --repo . --id bratley1988-sobol-659
+Started during operator wake on 2026-12-15 about 13:19 UTC after disk-floor returned free=63.2GiB, floor=60GiB, scratch=4.00GiB, cap=20GiB. The command was interrupted manually after a shell quoting mistake launched it from a draft message. Replay exited via KeyboardInterrupt in run_recipe while waiting for recipe output.
+
+The partial recipe output is in operator-replay-interrupted-20261215T1319Z.log.txt. It shows fetch began, archive hash check passed, and no VALUE line was produced. result.json remains unchanged; its only clean replay is 2026-11-30T12:48:28Z. The replay had left 44 MiB in /mnt/mishe-scratch/reproducibility-tail/bratley1988-sobol-659. The tracked recipe-run.log was restored to its pre-attempt committed bytes after saving the partial output. This attempt does not satisfy G5; rerun should perform a fresh replay when due.

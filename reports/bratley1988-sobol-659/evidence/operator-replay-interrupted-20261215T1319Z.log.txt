@@ -1,0 +1,2 @@
+== fetch: 659.gz (sha256 checked) and gfortran in /work/env if missing
+/work/659.gz: OK

@@ -20,7 +20,7 @@ By field: astronomy 1, biology 6, ecology 1, numerics 183, other 5, physics 28, 
 By stack: C/C++ 34, Fortran 164, Java 3, MATLAB/Octave 23, Python 2, R 37, not-stated 15, other 4
 By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 98, 2020 1, unclassified 2
 
-Data as of 2026-12-15T00:54:23Z (the newest replay or funnel entry).
+Data as of 2026-12-15T01:06:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,13 +28,13 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 282 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1506 candidates considered from 4 of 4 frames: 278 attempted (18%), 211 unreachable, 1017 rejected.**
+**1507 candidates considered from 4 of 4 frames: 279 attempted (19%), 211 unreachable, 1017 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 380 | 95% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 22 | 1 | 137 |
-| stat-co-2010-2015 | 1872 | 400 | 396 | 99% | 67 | 0 | 329 |
+| stat-co-2010-2015 | 1872 | 400 | 397 | 99% | 68 | 0 | 329 |
 | toms-calgo-index | 570 | 570 | 570 | 100% | 157 | 0 | 413 |
 
 | why a candidate was not attempted | candidates |
@@ -62,7 +62,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | Fortran | 646 (43%) | 164 (59%) |
 | Java | 7 (0%) | 3 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
-| MATLAB/Octave | 95 (6%) | 21 (8%) |
+| MATLAB/Octave | 96 (6%) | 22 (8%) |
 | Python | 15 (1%) | 3 (1%) |
 | R | 94 (6%) | 34 (12%) |
 | not-stated | 468 (31%) | 12 (4%) |

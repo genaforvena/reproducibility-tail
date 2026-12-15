@@ -20,7 +20,7 @@ By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, 
 By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 23, Python 2, R 38, not-stated 15, other 4
 By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 99, 2020 1, unclassified 2
 
-Data as of 2026-12-15T13:22:00Z (the newest replay or funnel entry).
+Data as of 2026-12-15T14:43:52Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -28,20 +28,20 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 284 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**1518 candidates considered from 4 of 4 frames: 282 attempted (19%), 211 unreachable, 1025 rejected.**
+**1519 candidates considered from 4 of 4 frames: 282 attempted (19%), 211 unreachable, 1026 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
 | cpc-library | 2767 | 400 | 380 | 95% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 22 | 1 | 137 |
-| stat-co-2010-2015 | 1872 | 440 | 408 | 93% | 71 | 0 | 337 |
+| stat-co-2010-2015 | 1872 | 440 | 409 | 93% | 71 | 0 | 338 |
 | toms-calgo-index | 570 | 570 | 570 | 100% | 157 | 0 | 413 |
 
 | why a candidate was not attempted | candidates |
 |---|---|
 | paywalled | 217 |
 | figure-only | 37 |
-| no-numeric-claim | 181 |
+| no-numeric-claim | 182 |
 | claim-not-located | 194 |
 | no-method-description | 3 |
 | stochastic-no-seed | 241 |
@@ -65,7 +65,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | MATLAB/Octave | 99 (7%) | 22 (8%) |
 | Python | 15 (1%) | 3 (1%) |
 | R | 96 (6%) | 35 (12%) |
-| not-stated | 474 (31%) | 14 (5%) |
+| not-stated | 475 (31%) | 14 (5%) |
 | other | 40 (3%) | 7 (2%) |
 
 ### Unreachable

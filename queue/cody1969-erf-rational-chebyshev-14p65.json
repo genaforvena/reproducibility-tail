@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Rational Chebyshev Approximations for the Error Function",
+    "authors": [
+      "W. J. Cody"
+    ],
+    "year": 1969,
+    "venue": "Mathematics of Computation 23(107), July 1969, pp. 631-638",
+    "doi": "10.1090/S0025-5718-1969-0247736-4",
+    "url": "https://doi.org/10.1090/S0025-5718-1969-0247736-4"
+  },
+  "code": {
+    "url": "https://netlib.sandia.gov/specfun/",
+    "archive": "Netlib SPECFUN archive entry; `erf` and `erftst` are linked from the index. The `erf` routine identifies Cody's 1969 approximations and states latest modification March 19, 1990.",
+    "commit": "Netlib SPECFUN snapshot fetched 2026-12-15; no versioned commit published",
+    "note": "The Netlib routine is a later revised implementation, not evidence that the paper's specific starred approximation is already present unchanged. To evaluate the registered paper claim, use the coefficient set for the starred Table I erf approximant from Tables II-IV and cover its full stated |x|<0.5 interval. Inspect the authors' archive first; do not treat a grid ending at 0.46875 as testing that interval."
+  },
+  "field": "numerics (special functions)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic: the rational approximant and its coefficients are fixed in the paper; no random data or sampling are involved",
+    "location": "Cody (1969), p. 632, Table I, starred erf(x) entry 14.65 for |x|<0.5; the paper defines AM=-100 log10(max f(x)). Tables II-IV provide coefficients for the approximations.",
+    "metric": "AM = -100 log10 of the maximum relative error of the specific starred rational approximation to erf(x), evaluated over the full stated interval |x|<0.5.",
+    "paper_value": "14.65 (digits of accuracy, as defined in Table I)",
+    "values": [
+      {
+        "name": "erf starred rational approximation accuracy digits over |x|<0.5",
+        "paper": 14.65,
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "Fixed before any run; 0.005 is half of the 0.01 last-place resolution because Table I reports the metric to two decimal places. The full stated |x|<0.5 interval and the exact tabulated approximation are part of the claim."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 CPU minute to evaluate the fixed rational approximation and maximize relative error over a one-dimensional bounded interval.",
+    "data_size": "No external data; the paper supplies the approximation and coefficients.",
+    "data_licence": "No external dataset; record the Netlib/archive code licence in the rerun report."
+  },
+  "why": "The paper specifies a rational approximation and reports its maximum relative error over a stated interval; evaluating its accuracy tests the approximation rather than a closed-form result.",
+  "registered": "2026-12-15T20:25:00Z"
+}

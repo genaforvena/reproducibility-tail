@@ -1,0 +1,8 @@
+Source reviewed: arXiv:1301.6365v1, https://arxiv.org/html/1301.6365v1
+Relevant lines: 330-337, 348-351, and Appendix A lines 432-444 (HTML line numbering as served 2026-12-15).
+
+Section 4.2 defines the generated response as five fixed effects plus q=2 Gaussian random effects and Gaussian residual noise. For M1 it gives n=120, p=80, standardized Gaussian covariates, and two identical balanced grouping partitions with 20 groups of six. It then says the model is fit assuming q=3. Lines 348-351 identify the true fixed-effect indices for M1 and define TP, and Appendix A Table 3 reports the 100-run Lasso+ TP mean as 5.00 (SE 0.00).
+
+The paper does not define the third grouping factor's design (its level count, observation allocation, or relation to the two generated factors). Table 3 also reports an estimated variance for the third fitted effect. The MMS 3.00 package contains the authors' fitting implementation, but no simulation driver; its `lassop` interface takes the random-effect design and grouping variable as explicit inputs. The archived package documentation's example uses q=2 and does not specify the M1 third factor.
+
+Disposition: no data were generated and no fit was attempted. Any q=3 driver would have to invent a material input, so no claimed value is recorded.

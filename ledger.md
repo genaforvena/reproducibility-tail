@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-281 papers attempted.
+282 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
-| B | authors' code with build fixes | 117 |
+| B | authors' code with build fixes | 118 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 17 |
 | X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 67 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 183, other 5, physics 28, statistics 57
-By stack: C/C++ 34, Fortran 164, Java 3, MATLAB/Octave 23, Python 2, R 36, not-stated 15, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 97, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 183, other 5, physics 28, statistics 58
+By stack: C/C++ 34, Fortran 164, Java 3, MATLAB/Octave 23, Python 2, R 37, not-stated 15, other 4
+By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 98, 2020 1, unclassified 2
 
 Data as of 2026-12-15T00:38:09Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-15T00:38:09Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-281 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+282 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1506 candidates considered from 4 of 4 frames: 278 attempted (18%), 211 unreachable, 1017 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 156 (did not run), not-possible 37 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 157 (did not run), not-possible 37 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -424,6 +424,7 @@ Authors' original artifact, among all attempted papers: failed 156 (did not run)
 | [fay2010-interval-npmle-example1](reports/fay2010-interval-npmle-example1/result.md) | statistics · 2010 · R | summary(icfit(L, R), digits = 12): NPMLE probability of (2,3] for example1, JSS p. 29 (P((2,3])) | 0.285714 ± 1e-06 | 0.285714 | -2.85716e-13 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [FDLIBM 5.3 README Example 2](reports/fdlibm2002-y0-large-argument-ieee/result.md) | numerics · 2002 · C/C++ | The FDLIBM 5.3 README Example 2 reports the IEEE-mode value of y0(1e300). (ieee_y0_1e300) | -1.36814e-151 ± 1e-166 | -1.36814e-151 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [fence1973-routing-problem-456](reports/fence1973-routing-problem-456/result.md) | numerics · 1973 · Fortran | The integer length of the optimal connection for the first fixed driver case: 15 nodes, start node 1, end node 1, and five trials, as printed in the shipped res. (Route length, start=1 end=1) [shipped reference output] | 291 ± 0.5 | 291 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik](reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/result.md) | statistics · 2010 · R | Table 1, Turtle data, NNTS model M=2: maximized log-likelihood l_M = -107.97; absolute tolerance 0.005 (turtles_m2_loglik) | -107.97 ± 0.005 | -107.97 | -0.000102074 | 2% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [festa2001-grasp-feedback-set-815](reports/festa2001-grasp-feedback-set-815/result.md) | other · 2001 · Fortran | The authors' shipped Fortran/Sp/Drivers/res1.1, produced by driver1.f on data1 with dflset defaults (seedd=270001, alpha=-1, maxitr=10, prttyp=1, look4=0), prints 'size of feedback arc cutset: 3'. The registered claim is that integer cardinality, with abs tol 0 fixed by the scout at 2026-11-30T14:59:30Z. Deterministic: the Schrage integer generator is seeded and has no clock input. (GFAS best cutset size (shipped res1.1, driver1.f on data1)) [shipped reference output] | 3 ± 0 | 3 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [filippone-engler2015-ulisse-concrete-ess](reports/filippone-engler2015-ulisse-concrete-ess/result.md) | statistics · 2015 · C/C++ | Section 5.1 reports an effective sample size of about 0.1% for the 40,000-iteration SGLD chain on Concrete data. (Concrete-data SGLD effective sample size fraction) | 0.001 ± 0.0005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [fisher2014-interadapt-mistie-ad-power](reports/fisher2014-interadapt-mistie-ad-power/result.md) | statistics · 2014 · R | Section 5, MISTIE Phase III planning example; scenario (a), where the treatment effect is 12.5% in both subpopulations (MISTIE adaptive design H0C power at 12.5% treatment effect in both subpopulations) | 0.8 ± 0.02 | 0.8049 | 0.0049 | 24% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |

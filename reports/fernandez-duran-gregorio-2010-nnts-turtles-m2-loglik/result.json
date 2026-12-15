@@ -1,0 +1,61 @@
+{
+  "paper": {
+    "short": "fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik",
+    "title": "Maximum likelihood estimation of nonnegative trigonometric sum models using a Newton-like algorithm on manifolds",
+    "year": 2010,
+    "doi": "10.1214/10-EJS587"
+  },
+  "field": "statistics (circular statistics; nonnegative trigonometric sums)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 1, Turtle data, NNTS model M=2: maximized log-likelihood l_M = -107.97; absolute tolerance 0.005",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "turtles_m2_loglik",
+        "paper": -107.97,
+        "tol_abs": 0.005,
+        "ours": -107.9701020738
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "bash reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/recipe.sh; the recipe verified the registered CircNNTSR 1.0-1 archive, rebuilt R 4.3.3 from the explicit environment lock, added only export metadata in NAMESPACE, installed the authors' unchanged R source, and called nntsmanifoldnewtonestimation(Turtles_radians, M=2) with the documented 1000-iteration default. Two independent unpack/install/run passes returned -107.9701020738. The claim differs from the paper by 0.0001020738, less than the registered absolute tolerance 0.005.",
+  "queue_commit": "f5329e1f03522a6fc4636ea9098c95ab238a3cd5",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' unmodified 2010 source archive cannot be installed by R 4.3.3 because it has no NAMESPACE file; the direct install stopped with ERROR: a 'NAMESPACE' file is required. After recording that original failure, a one-line export metadata file allowed the original estimator to run.",
+    "log": "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Two fresh archive unpack/install/run passes using the author's function returned the identical log-likelihood -107.9701020738. The package source implements the paper's continuous log-likelihood and Newton-like update; see section 3 equations (6), (17), and (18), and section 4.1/Table 1."
+  },
+  "recipe": "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/recipe.sh",
+  "evidence": [
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/CircNNTSR_1.0-1.tar.gz",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/archive.sha256",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/original-attempt.log",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/patched-attempt.log",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/second-pass.log",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/recipe-run.log",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/recipe-pass1.log",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/recipe-pass2.log",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/environment.lock",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/R-version.txt",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/micromamba.tar.bz2",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/micromamba-archive.sha256",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/evidence/micromamba.sha256",
+    "reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/impl/NAMESPACE"
+  ],
+  "replayed": []
+}

@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-282 papers attempted.
+283 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
-| B | authors' code with build fixes | 118 |
+| B | authors' code with build fixes | 119 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 17 |
 | X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 67 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 183, other 5, physics 28, statistics 58
-By stack: C/C++ 34, Fortran 164, Java 3, MATLAB/Octave 23, Python 2, R 37, not-stated 15, other 4
-By decade: 1960 8, 1970 26, 1980 26, 1990 66, 2000 55, 2010 98, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 58
+By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 23, Python 2, R 37, not-stated 15, other 4
+By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 98, 2020 1, unclassified 2
 
 Data as of 2026-12-15T01:06:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2026-12-15T01:06:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-282 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+283 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1507 candidates considered from 4 of 4 frames: 279 attempted (19%), 211 unreachable, 1017 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 157 (did not run), not-possible 37 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 158 (did not run), not-possible 37 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -605,6 +605,7 @@ Authors' original artifact, among all attempted papers: failed 157 (did not run)
 | [megill2011-bernoulli-small-sample-interval](reports/megill2011-bernoulli-small-sample-interval/result.md) | statistics · 2011 · not-stated | Section 2, Example 1: the exact method's central 80% interval for n=5 trials and m=0 successes under a uniform prior has endpoints approximately 0.017 and 0.319. (Upper endpoint x2) | 0.319 ± 0.0005 | 0.318708 | -0.000292069 | 58% | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-04 ok |
 | [miminis1995-eigassign-747](reports/miminis1995-eigassign-747/result.md) | numerics · 1995 · Fortran | ddemo (double precision) on the shipped test01.dat (n=11, m=7) prints the computed gain matrix F; entry F(1,1) = 1.2366 and F(1,2) = -0.0621 (the first row, first two entries), as printed in the shipped dlog.ref. Absolute tolerance 5e-5 (the 4-decimal print half-unit), fixed in the queue entry before any run. (F(1,1) of test01, ddemo double precision (dlog.ref)) [shipped reference output] | 1.2366 ± 5e-05 | 1.2366 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [miminis1995-eigassign-747](reports/miminis1995-eigassign-747/result.md) | numerics · 1995 · Fortran | ddemo (double precision) on the shipped test01.dat (n=11, m=7) prints the computed gain matrix F; entry F(1,1) = 1.2366 and F(1,2) = -0.0621 (the first row, first two entries), as printed in the shipped dlog.ref. Absolute tolerance 5e-5 (the 4-decimal print half-unit), fixed in the queue entry before any run. (F(1,2) of test01 (dlog.ref)) [shipped reference output] | -0.0621 ± 5e-05 | -0.0621 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
+| [minpack-lmder1-example](reports/minpack-lmder1-example/result.md) | numerics · 1980 · Fortran | The Euclidean L2 norm of the 15 residuals at the LMDER1 solution for the manual's fixed three-parameter rational least-squares example: 0.9063596D-01 (0.09063596), from the shipped file06 expected output. Tolerance 5e-9 absolute, fixed before the run. (LMDER1 example final L2 residual norm) [shipped reference output] | 0.090636 ± 5e-09 | 0.090636 | 0 | 0% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [moler1972-linear-solver-423](reports/moler1972-linear-solver-423/result.md) | numerics · 1972 · Fortran | Second component of the solution returned by SOLVE for the bundled driver system; shipped reference 2.00000, absolute tolerance 5e-6. (Driver solution component 2) [shipped reference output] | 2 ± 5e-06 | 2 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [monahan1984-hodges-lehmann-616](reports/monahan1984-hodges-lehmann-616/result.md) | statistics · 1984 · Fortran | The Hodges-Lehmann estimate printed for N=9, repetition 3, first test of HLQEST (random input, RANG seed 434977), shipped as 0.545388 in the archive's printed run output, absolute tolerance 1e-6 (H-L estimator via HLQEST, N=9 rep 3, first test (random input)) | 0.545388 ± 1e-06 | 0.545388 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [montagna1995-wwgenpv-adbu](reports/montagna1995-wwgenpv-adbu/result.md) | physics · 1995 · Fortran | Section 5, Sample 2: unweighted-event cross section at sqrt(s)=176 GeV for NHIT=10000, including initial-state QED corrections, with RANLUX seeds 2, 0, 0 (sample 2 unweighted cross section) | 13.4145 ± 0.133242 | – | – | – | - | ✓ · · · | - | blocked | never clean |

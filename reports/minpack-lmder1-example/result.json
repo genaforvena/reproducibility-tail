@@ -1,0 +1,81 @@
+{
+  "paper": {
+    "short": "minpack-lmder1-example",
+    "title": "Documentation for MINPACK subroutine LMDER1 (double precision version)",
+    "year": 1980,
+    "doi": null
+  },
+  "field": "numerics (nonlinear least squares)",
+  "field_class": "numerics",
+  "stack": "Fortran 77 (Netlib MINPACK double-precision routines; the LMDER1 section 9 driver and FCN are printed in manual ex/file06)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "The Euclidean L2 norm of the 15 residuals at the LMDER1 solution for the manual's fixed three-parameter rational least-squares example: 0.9063596D-01 (0.09063596), from the shipped file06 expected output. Tolerance 5e-9 absolute, fixed before the run.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "LMDER1 example final L2 residual norm",
+        "paper": 0.09063596,
+        "tol_abs": 5e-9,
+        "ours": 0.09063596
+      }
+    ],
+    "reference": {
+      "file": "reports/minpack-lmder1-example/evidence/file06",
+      "sha256": "659f7a584aaaf446bb708b322abd5cc077a6fde1a0d6a45e7be01a4e049e3fb1",
+      "archive": "https://netlib.org/minpack/ex/file06"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "G1: fetched the authors' seven required MINPACK routines and attempted to link them as shipped; this fails with undefined reference to main because the routines are a library and the example driver is printed in the manual, not shipped as a separate source file. The patch transcribes the manual's LMDER1 section 9 driver and FCN into fixed-form source by removing the two printer-control columns and the page heading; no statements, input values, equations, or algorithm code were changed. Compiled with gfortran 16.2.0 from conda-forge, default flags. Two recipe runs produced 0.9063596D-01 with exit parameter 1, equal to the shipped reference within the registered 5e-9 tolerance.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' MINPACK routine files link as a library but have no program entry point; gfortran reports undefined reference to main. The section 9 driver is present as a formatted listing in file06 and requires transcription before compilation.",
+    "log": "reports/minpack-lmder1-example/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G0": "pass",
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G4": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/minpack-lmder1-example/recipe.sh",
+  "queue_commit": "49a3110",
+  "evidence": [
+    "reports/minpack-lmder1-example/evidence/fetch.log",
+    "reports/minpack-lmder1-example/evidence/gfortran-version.txt",
+    "reports/minpack-lmder1-example/evidence/original-attempt.log",
+    "reports/minpack-lmder1-example/evidence/file06",
+    "reports/minpack-lmder1-example/evidence/example.f",
+    "reports/minpack-lmder1-example/evidence/lmder1.f",
+    "reports/minpack-lmder1-example/evidence/lmder.f",
+    "reports/minpack-lmder1-example/evidence/lmpar.f",
+    "reports/minpack-lmder1-example/evidence/qrfac.f",
+    "reports/minpack-lmder1-example/evidence/qrsolv.f",
+    "reports/minpack-lmder1-example/evidence/dpmpar.f",
+    "reports/minpack-lmder1-example/evidence/enorm.f",
+    "reports/minpack-lmder1-example/evidence/pass1-recipe.log",
+    "reports/minpack-lmder1-example/evidence/pass1-run.log",
+    "reports/minpack-lmder1-example/evidence/pass2-recipe.log",
+    "reports/minpack-lmder1-example/evidence/pass2-run.log",
+    "reports/minpack-lmder1-example/evidence/fetch-attempt-1.log",
+    "reports/minpack-lmder1-example/evidence/fetch-attempt-2.log",
+    "reports/minpack-lmder1-example/evidence/recipe-attempt-3.log",
+    "reports/minpack-lmder1-example/evidence/recipe-attempt-4.log",
+    "reports/minpack-lmder1-example/evidence/recipe-attempt-5.log",
+    "reports/minpack-lmder1-example/evidence/recipe-attempt-6.log"
+  ],
+  "stack_note": "GNU Fortran (conda-forge gcc 16.2.0-8) 16.2.0; default flags, no -std option.",
+  "patch": {
+    "kind": "source",
+    "description": "The helper removes Netlib listing-control columns and the page-heading line while copying the manual's section 9 fixed-form Fortran driver and FCN. The numeric statements are preserved in evidence/example.f; see docs/method.md, Filling gaps in the artifact."
+  },
+  "replayed": []
+}

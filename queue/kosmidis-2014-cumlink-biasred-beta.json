@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Improved estimation in cumulative link models",
+    "authors": [
+      "Ioannis Kosmidis"
+    ],
+    "year": 2014,
+    "venue": "Journal of the Royal Statistical Society: Series B, 76(1), 169–196",
+    "doi": "10.1111/rssb.12025",
+    "url": "https://arxiv.org/abs/1204.0105"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1204.0105v3",
+    "commit": "arXiv v3 source archive SHA-256 1b03b8556173b9803b25da41b8a9548a28e6796de7021634d3d3f4d8d42346c9",
+    "archive": "Paper source archive only; it contains the method specification but no executable code. The article points to author supplementary R code, but the cited UCL software page currently returns a Cloudflare challenge. Rerun can implement the stated adjusted-score method from the paper."
+  },
+  "field": "statistics (ordinal regression)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "location": "Section 4, discussion after Example 4.1/Table 4.1, lines 825–829; both representations of Table 4.1 data",
+    "metric": "bias-reduced estimate of the common slope beta in the proportional-odds cumulative link model",
+    "paper_value": -1.761,
+    "values": [
+      {
+        "name": "bias-reduced proportional-odds beta",
+        "paper": -1.761,
+        "tol_abs": 0.0005
+      }
+    ],
+    "determinism": "deterministic: fixed contingency counts and the specified adjusted-score estimator, with no random component",
+    "tolerance": {
+      "abs": 0.0005,
+      "basis": "The paper prints beta to three decimal places; half a unit in the final printed place."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": 10,
+    "data_size": "tiny: contingency counts printed in Table 4.1",
+    "data_licence": "Counts are reproduced in the open article; no separate data licence stated."
+  },
+  "why": "The fixed-count ordinal regression example tests the paper’s proposed bias-reduced cumulative-link estimator; its method and both data representations are specified in the article, allowing a bounded reimplementation if the supplementary script remains unavailable.",
+  "registered": "2026-12-15T01:41:21Z"
+}

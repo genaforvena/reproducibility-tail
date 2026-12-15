@@ -1,0 +1,23 @@
+== fetch: 436.gz (sha256 checked), gunzip to 436.shar; gfortran in /work/env if missing
+/work/436.gz: OK
+/work/pre/436.shar: OK
+GNU Fortran (conda-forge gcc 16.2.0-8) 16.2.0
+ffe0384563098fb9752913ba647f1d103fdfac378eeddb9c344e4d724568f9da  /work/pre/436.shar
+== unpack with a text parser (never execute the shell archive)
+unpacked 4 files into /work/pre/unpacked
+/home/mesh-home/reproducibility-tail/reports/boland1972-product-trapezoidal-436/evidence/reference/res.txt: OK
+/mnt/mishe-scratch/reproducibility-tail/boland1972-product-trapezoidal-436/pre/unpacked/Fortran/Dp/Src/src.f: OK
+/mnt/mishe-scratch/reproducibility-tail/boland1972-product-trapezoidal-436/pre/unpacked/Fortran/Dp/Drivers/driver.f: OK
+== G1 original attempt: the authors' documented build and driver
+build_exit=0
+run_exit=0
+== pass 2: clean unpack from the same archive bytes, gfortran -O0, separate directory
+build_exit=0
+run_exit=0
+== compare both passes with the authors' shipped res
+pass1_diff_exit=1
+pass2_diff_exit=1
+passes_diff_exit=0
+== value: TEST01 N=10 VINT printed by the shipped driver
+VALUE TEST01 N=10 VINT (shipped res) 2.65114
+== done; scratch at /mnt/mishe-scratch/reproducibility-tail/boland1972-product-trapezoidal-436

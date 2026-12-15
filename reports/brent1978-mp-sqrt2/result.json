@@ -119,6 +119,17 @@
       "why": "agrees with the record",
       "log": "reports/brent1978-mp-sqrt2/evidence/replay-2026-12-06T015628Z.log",
       "seconds": 63
+    },
+    {
+      "utc": "2026-12-15T14:48:12Z",
+      "kind": "clean",
+      "values": {
+        "sqrt(2) to 40 decimal places": "1.4142135623730950488016887242096980785697"
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/brent1978-mp-sqrt2/evidence/replay-2026-12-15T144812Z.log",
+      "seconds": 76
     }
   ]
 }

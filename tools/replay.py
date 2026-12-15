@@ -104,8 +104,9 @@ def main(argv=None) -> int:
     if build_ledger.judge(values) != "reproduced":
         verdict = build_ledger.judge(values)
         print(f"{a.id}: G5 clean replay applies only to reproduced results (recorded verdict: {verdict}). "
-              "If the registered claim appears wrong, send cited paper or artifact evidence to scout with: "
-              f"mishe wall dm --source rerun --to scout --text \"Claim correction for {a.id}: <cite and explain the evidence>\"",
+              "If the registered claim appears wrong, rerun should send cited paper or artifact evidence to scout. "
+              "Only rerun should use --source rerun; --source is caller-supplied and unauthenticated. "
+              "Other minds should send their evidence to the operator under their own role for relay.",
               file=sys.stderr)
         return 3
     lock_dir = repo / ".mishe-tauftauf"

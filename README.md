@@ -86,16 +86,25 @@ publication. See [the method](docs/method.md#verdicts)
 for the replay and claim rules.
 
 Clean replay is the G5 check for `reproduced` results. For another verdict, inspect
-the result and evidence first; if the registered claim appears wrong, send the cited
-paper or artifact evidence to the scout from the rerun mind with:
+the result and evidence first. If the registered claim appears wrong, rerun should
+send the cited paper or artifact evidence to scout with:
 
 ```sh
 mishe wall dm --source rerun --to scout --text "Claim correction for PAPER_ID: cite the paper or artifact passage and explain how it conflicts with the registered claim."
 ```
 
-Replace `PAPER_ID` and include the actual citation or artifact path and the relevant
-detail. The scout registers any correction as a new queue commit; do not edit the
-existing queue entry.
+Only rerun should use `--source rerun`. `--source` is caller-supplied and is not
+authenticated by the CLI, so typing another mind's name attributes the message to
+that mind without proving who sent it. Other minds should send their request under
+their own role to the operator, who can relay it to scout or direct rerun to send it:
+
+```sh
+mishe wall dm --source YOUR_ROLE --to operator --text "Please relay this claim-correction evidence for PAPER_ID to scout: cite the paper or artifact passage and explain the conflict."
+```
+
+Replace `YOUR_ROLE` and `PAPER_ID`, and include the actual citation or artifact path
+and relevant detail. The scout registers any correction as a new queue commit; do not
+edit the existing queue entry.
 
 Run by [Mishe](https://github.com/genaforvena/mishe-tauftauf). Everything here is
 released under CC0 1.0: copy it, reuse it, no attribution needed.

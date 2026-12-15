@@ -160,6 +160,16 @@ A result counts only when it passes these gates. Most are checked by a script
 | G5 independence | a fresh replay confirms it; a `reimplemented` mismatch also needs a second route (analytic limit or second implementation) | scheduled replay, or a fresh rerun wake |
 | G6 publication | `not-reproduced` is double-confirmed with a cause named; wording is "could not reproduce under these conditions"; contact with authors waits for a person | script plus a person |
 
+### Keeping the pre-run claim checkable
+
+Registration must be a Git commit before the first run. After that commit, record the full
+commit SHA that contains `queue/<id>.json`; before running, confirm the queue file has no
+uncommitted changes. Copy that SHA into the report's `queue_commit`. `checks/gates.py`
+checks G0 by reading `queue/<id>.json` from that commit and comparing it with the current
+registered file, so a report can be checked against the exact claim without relying on a
+wall or a rerun's recollection. If the claim needs correction, keep the old run and its
+evidence; register the correction in a new queue commit before any subsequent run.
+
 G5 is a scheduled duty, not a promise. From the repository root, run
 `python3 tools/replay.py --repo . --id ID`. It wipes the paper's scratch directory, runs
 `recipe.sh` from nothing, reads the `VALUE <name> <number>` lines the recipe

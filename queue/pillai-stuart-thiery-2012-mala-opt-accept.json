@@ -1,0 +1,28 @@
+{
+  "paper": {
+    "title": "Optimal scaling and diffusion limits for the Langevin algorithm in high dimensions",
+    "authors": ["Natesh S. Pillai", "Andrew M. Stuart", "Alexandre H. Thiéry"],
+    "year": 2012,
+    "doi": "10.1214/11-AAP828",
+    "url": "https://arxiv.org/abs/1103.0542v3"
+  },
+  "code": {
+    "url": "https://arxiv.org/src/1103.0542v3",
+    "commit": "arXiv v3 source archive SHA-256 ace01cef661340e3cd5c0b62de778e5cbb03fee10512af7951e4d2f508a736",
+    "archive": "The source archive contains the paper TeX, class file, and one EPS figure, but no executable author code. The article fully specifies the Gaussian limiting acceptance calculation, so rerun can implement the numerical maximization from the paper."
+  },
+  "field": "statistics (Markov chain Monte Carlo)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "location": "Section 3.3, implications following Theorem 3.2 and Figure 1 caption; lines 1197–1212 in the arXiv v3 source",
+    "metric": "Asymptotic mean acceptance probability at the maximizer of the MALA speed function h(ell)=ell*alpha(ell), where alpha(ell)=E[min(1, exp(Z_ell))] and Z_ell is Normal(-ell^3/4, ell^3/2).",
+    "paper_value": 0.574,
+    "values": [{"name": "optimal_mala_acceptance_probability", "paper": 0.574, "tol_abs": 0.0005}],
+    "tolerance": {"abs": 0.0005, "basis": "The paper reports the universal optimal acceptance probability to three decimal places; half a unit in the final printed place."}
+  },
+  "cost": {"cpu_minutes_estimate": 5, "data_size": "No external data; one-dimensional deterministic numerical optimization.", "data_licence": "Not applicable."},
+  "why": "The paper gives a fully specified deterministic Gaussian expectation and speed function whose numerical maximization produces the reported optimal MALA acceptance probability; the missing author code can be replaced from these equations without guessing inputs.",
+  "registered": "2026-12-15T06:38:00Z"
+}

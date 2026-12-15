@@ -1,0 +1,26 @@
+== fetch: 437.gz (sha256 checked), gunzipped; gfortran into /work/env if missing
+437.gz: OK
+GNU Fortran (conda-forge gcc 16.2.0-8) 16.2.0
+== unpack: verbatim here-document bodies into the tree (no shell archive is executed)
+/work/tree/Fortran/Dp/Drivers/Makefile
+/work/tree/Fortran/Dp/Drivers/driver.f
+/work/tree/Fortran/Dp/Drivers/res
+/work/tree/Fortran/Dp/Src/src.f
+a39beb9c5ab374145f73d25e6b156512ca116985960a08195d555ce0d537fca5  /home/mesh-home/reproducibility-tail/reports/boland1972-simpson-437/evidence/reference/res
+== manifest pre (right after unpack, before any build step)
+== patch step (build copy only): the Makefile and driver go to /work/build, and src.f next to them; the tree is not edited
+== manifest mid (immediately before the build commands)
+== build: the archive's Makefile, in the build copy, with the toolchain at /work/env/bin
+build_exit=0
+== manifest post (after the build)
+== run pass 1: the built driver, fresh run directory
+run_exit=0
+== run pass 2: clean directory, driver.f and src.f compiled directly, no optimisation flag
+run_exit=0
+== values (VALUE lines) from pass 1 and pass 2
+VALUE TEST02 product Simpson, N=10 0.521610
+VALUE TEST02 product Simpson, N=10 0.521610
+pass 1 and pass 2 values identical
+== comparison with the shipped reference output (res), driver stdout after the run_exit line
+pass 1 output identical to res
+pass 2 output identical to res

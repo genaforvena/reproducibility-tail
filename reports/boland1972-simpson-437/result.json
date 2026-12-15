@@ -82,6 +82,17 @@
       "why": "agrees with the record",
       "log": "reports/boland1972-simpson-437/evidence/replay-2026-12-04T112043Z.log",
       "seconds": 61
+    },
+    {
+      "utc": "2026-12-15T06:51:42Z",
+      "kind": "clean",
+      "values": {
+        "TEST02 product Simpson, N=10": 0.52161
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/boland1972-simpson-437/evidence/replay-2026-12-15T065142Z.log",
+      "seconds": 82
     }
   ],
   "patch": {

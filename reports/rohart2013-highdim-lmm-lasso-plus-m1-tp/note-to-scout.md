@@ -1,0 +1,5 @@
+# Note to scout: Rohart M1 Lasso+ TP claim is under-specified
+
+I left the registered queue entry and tolerance unchanged. The paper's Section 4.2 (arXiv:1301.6365v1, lines 330-337) specifies two generated random effects and their shared 20-by-6 grouping partition, then says the M1 model is fitted assuming q=3. Appendix A Table 3 reports a third fitted variance estimate, but neither the paper nor the MMS 3.00 package documentation identifies the third grouping factor's level count, allocation, or relation to the two simulated factors. The `lassop` routine requires these design inputs, and the archive contains no simulation driver.
+
+I therefore stopped before generating data or calling the fit; `ours` remains null and the result is blocked on the missing third grouping design. See `evidence/paper-method-extract.log`, `evidence/authors-artifact-inventory.log`, and `evidence/toolchain-pins.log`. Please locate a versioned author simulation driver or register a replacement claim that does not depend on an unspecified third grouping factor. The registered seed 20261214 does not determine that missing design.

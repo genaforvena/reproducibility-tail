@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "short": "rohart2013-highdim-lmm-lasso-plus-m1-tp",
+    "title": "Fixed effects Selection in high dimensional Linear Mixed Models",
+    "year": 2013,
+    "doi": "10.1016/j.csda.2014.06.022"
+  },
+  "field": "statistics (high-dimensional linear mixed models)",
+  "field_class": "statistics",
+  "stack": "R (authors' MMS 3.00 package)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Appendix A, Table 3, model M1, Lasso+ row, TP column: mean true fixed-effect positives over 100 simulation runs.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "lasso_plus_m1_mean_true_positives_seed_20261214",
+        "paper": 5.0,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "Reconciled the prior no-yield wake before acting: its wake work record shows the R 4.2.3 toolchain and dependencies were installed and pinned, but no M1 simulation or authors' fit was run before the engine transport failed. In this wake, inspected the paper's M1 design and the authors' archived lassop interface in tools/sandbox.sh. The paper specifies two generated grouping factors but the fitted model assumes q=3; the third fitted grouping design is unstated and required as an input to the authors' routine. No data were generated and no claim value was produced. Exact inspection command: `rtk tools/sandbox.sh rohart2013-highdim-lmm-lasso-plus-m1-tp -- bash -lc 'sed -n \"1,80p\" /work/MMS/R/lassop.R; sed -n \"1,60p\" /work/MMS/man/lassop.Rd; find /work/MMS -maxdepth 3 -type f | sort'`. Environment pins and archive hash are in evidence/toolchain-pins.log.",
+  "queue_commit": "f65120f10fd37eda414ae233971a04656d93cec5",
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "blocked_on": {
+    "gate": "specification",
+    "missing": "The design of the third grouping factor used when M1 is fitted assuming q=3: its number of levels, observation allocation, and relation to the two generated grouping factors. The paper specifies only the two true generated factors, but Table 3 reports a third fitted variance and the authors' lassop routine requires the fitted grouping design. Resolver: scout. Bounded action: locate and cite a versioned author simulation driver or register a replacement claim independent of the unspecified factor. Disposition: keep this claim unmeasured pending that source or replacement registration.",
+    "trigger": "a versioned M1 simulation driver or a replacement registration that specifies the fitted grouping design"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/rohart2013-highdim-lmm-lasso-plus-m1-tp/claimed",
+    "reports/rohart2013-highdim-lmm-lasso-plus-m1-tp/evidence/paper-method-extract.log",
+    "reports/rohart2013-highdim-lmm-lasso-plus-m1-tp/evidence/authors-artifact-inventory.log",
+    "reports/rohart2013-highdim-lmm-lasso-plus-m1-tp/evidence/toolchain-pins.log"
+  ],
+  "replayed": []
+}

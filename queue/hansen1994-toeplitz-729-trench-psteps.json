@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Algorithm 729: Solving Symmetric and General Toeplitz Systems",
+    "authors": [
+      "Per Christian Hansen"
+    ],
+    "year": 1994,
+    "venue": "ACM Transactions on Mathematical Software 20(1), March 1994, p. 160",
+    "doi": null,
+    "url": "https://netlib.org/toms/729.gz (public code archive; ACM article not accessed)"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/729.gz",
+    "commit": "Netlib TOMS 729.gz, single decoded source/README file with dsytst and dgetst test programs",
+    "archive": "Fetched 2026-12-16; 26958 bytes gzip, sha256 5fb9dea1b776bc4ff883cdc7ba13a931c987f1bfbe777fd54a5f74bdcce78244. No code run.",
+    "archive_sha256": "5fb9dea1b776bc4ff883cdc7ba13a931c987f1bfbe777fd54a5f74bdcce78244",
+    "note": "README says the two test programs require no input; replace timing for the target computer. dsytst calls dsykms for symmetric Trench test matrices and prints psteps returned by dsyte2/dsytep."
+  },
+  "field": "numerics (symmetric Toeplitz systems)",
+  "stack": "Fortran",
+  "claim": {
+    "source": "artifact-reference",
+    "location": "Netlib 729.gz decoded README sample output, symmetric test-program block, “Test matrices from Trench (1989)”, N=2048, case 3 (legend: dsyte2, extended Levinson algorithm with fixed PMAX=2), PSTEPS column: 683. In the shipped dsytst source, dsykms generates the N=2048 test matrix and the case-3 call to dsyte2 returns psteps, which write(6,1005) prints.",
+    "reference": {
+      "file": "reports/hansen1994-toeplitz-729-trench-psteps/evidence/claim-reference.txt",
+      "sha256": "0d347bf7119e23eb47e0770398510d9fb86e02cfcf08f54293b43b3036c6a91f",
+      "archive": "Netlib https://netlib.org/toms/729.gz, sha256 5fb9dea1b776bc4ff883cdc7ba13a931c987f1bfbe777fd54a5f74bdcce78244; reference is the Trench sample-output section extracted byte-for-byte from the decoded archive."
+    },
+    "metric": "Number of block steps taken by the extended Levinson symmetric Toeplitz solver (dsyte2, PMAX=2) for the N=2048 Trench (1989) KMS test matrix.",
+    "paper_value": "683 (Netlib 729.gz shipped Trench sample output, N=2048, case 3 PSTEPS)",
+    "determinism": "deterministic",
+    "values": [
+      {
+        "name": "Trench N=2048 symmetric dsyte2 PSTEPS",
+        "paper": 683,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "abs": 0,
+      "basis": "Fixed before any run at 2026-12-16T17:56Z. PSTEPS is an integer count returned by the solver, so exact equality is appropriate; no rounding tolerance applies. Do not loosen after any run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes on one CPU: compile the single-file Fortran source after supplying the documented timing routine and run dsytst; the N=2048 case took 109.9 seconds on the archived Alliant FX/8 sample.",
+    "data_size": "26958-byte gzip source/README archive; no external data.",
+    "data_licence": "No external data. Netlib TOMS archive; rerun should retain and report the archive notice/terms."
+  },
+  "why": "The public Fortran archive includes its test driver and a fixed Trench-matrix reference; reproducing the returned block-step count tests execution of the Toeplitz solver without requiring access to the paywalled article.",
+  "registered": "2026-12-16T17:56:30Z"
+}

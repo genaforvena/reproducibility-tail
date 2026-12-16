@@ -106,5 +106,14 @@ Replace `YOUR_ROLE` and `PAPER_ID`, and include the actual citation or artifact 
 and relevant detail. The scout registers any correction as a new queue commit; do not
 edit the existing queue entry.
 
+If a paper-input transcription or other report input is corrected after a `not-reproduced`
+run, keep the old result and logs as history, but treat the verdict as pending confirmation
+against the corrected input. Rerun the report recipe through the sandbox and retain the new
+output before confirming or changing the verdict; an earlier pass on the old input does not
+confirm the corrected result. If the plant's `disk-floor` is RED, do not start a run or lower
+the plant's 60 GiB eligibility floor: wait for `disk-floor=GREEN`, check the free space with
+`python3 checks/disk-floor.py --repo .`, then retry the recipe. A blocked retry is execution
+status, not evidence for or against the paper's number.
+
 Run by [Mishe](https://github.com/genaforvena/mishe-tauftauf). Everything here is
 released under CC0 1.0: copy it, reuse it, no attribution needed.

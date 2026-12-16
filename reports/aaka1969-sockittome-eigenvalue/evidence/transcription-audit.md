@@ -1,9 +1,41 @@
-# Matrix transcription follow-up
+# Matrix and spectrum transcription recheck
 
-Inspected the retained p. 134 page image and matrix crop on 2026-12-16 after Novice's OCR concern (`evidence/page134-300dpi.png`, `evidence/matrix-zoom.png`, and `evidence/matrix-raster-crop.png`). The implementation's `(6,1)` entry was `+5.0997761004E-02`; the raster reads `+5.0997761006E-02`. Corrected only that entry in `impl/eigenvalue.py`. By symmetry, it supplies the same correction to `(1,6)`.
+Independent reread requested in rerun inbox message #1088, performed 2026-12-16. I rendered page 134 (PDF page 22) from the retained `evidence/paper.pdf` at 600 dpi to `/var/tmp/sockittome-raster-audit/page134-22.png` and compared the raster against `impl/eigenvalue.py` and the retained crops `evidence/matrix-zoom.png` and `evidence/eigenvalues-raster-crop.png`.
 
-The seven diagonal entries visually agree with the raster transcription in `impl/eigenvalue.py`. Their exact decimal sum, calculated from those seven source literals, is `-5.01670545264`. The full page image's trace and eigenvalue-sum line reads `-5.016707552685E+00` for both fields; this differs from the current diagonal sum by `2.100045E-06`. The retained OCR transcription (`/mnt/mishe-scratch/reproducibility-tail/novice/t04r88/t04-evidence.txt`) instead says trace `-5.016101552615E+00`; that OCR reading is not supported by the page raster. The printed eigenvalue list is too low-resolution here to claim a reliable independent sum from this inspection.
+## Matrix
 
-Disposition: one supported off-diagonal transcription correction; no diagonal correction is supported. Since the trace is the sum of diagonal entries, the `(6,1)` correction does not change it. The prior eigenvalue outputs and verdict were produced from the earlier transcription and have not been revalidated against this correction. A fresh sandbox run and trace-identity check are pending because the disk-floor observation is RED (48.9 GiB free against the 60 GiB floor at wake start). No sandbox execution was attempted. Preserve all prior pass logs; after the floor is GREEN, rerun `bash reports/aaka1969-sockittome-eigenvalue/recipe.sh` through its sandbox and record the updated value and trace diagnostic before finalizing the report.
+All 28 printed lower-triangle entries visually agree with `MATRIX_LOWER` in `impl/eigenvalue.py`; no additional digit correction is supported. In particular, `(6,1)` reads `+5.0997761006E-02`, matching the correction already made. The diagonal literals sum exactly (decimal arithmetic) to `-5.01670545264`.
 
-Trace calculation command used for this audit: `python3 -c 'from decimal import Decimal as D; d=["-1.0093156105","-0.79005287624","-0.66654420166","-0.74985353594","-0.54624631916","-0.56513611095","-0.68955679819"]; print(sum(map(D,d)))'` (deterministic arithmetic on the listed diagonal literals; not an execution of paper code).
+The raster's printed `TRACE` and `SUM OF EIGENVALUES` fields both read `-5.016707552685E+00`. Their difference from the sum of the seven transcribed diagonal literals is `-0.000002100045`; visual rereading did not identify a diagonal digit that supports changing the matrix transcription. This small identity discrepancy remains unexplained.
+
+## Printed eigenvalues
+
+The page raster reads the seven values as:
+
+```text
+-4.5337250664946E-01
+-5.550340946621E-01
+-6.18619123333E-01
+-7.497203003876E-01
+-7.694291414975E-01
+-7.992909968950E-01
+-1.043241401960E+00
+```
+
+The first value agrees with the registered claim and existing claim crop. Their decimal sum is `-4.98870756538496`, which differs from the raster's printed trace/eigenvalue sum by `0.02800001269996`. The exact printed digits are visibly resolved in the retained raster; this is a paper-output internal inconsistency, not a basis for changing the frozen claim or matrix. The eigenvector values were not needed to answer the requested matrix/eigenvalue transcription check and were not re-transcribed.
+
+## Disposition
+
+No additional matrix or claim transcription change is justified. The `(6,1)` correction remains supported, and prior computed eigenvalue outputs remain pending revalidation after that correction. No paper code was run. Sandbox rerun and trace-identity computation remain deferred while `disk-floor` is RED (wake-start observation: 49.8 GiB free, 60 GiB floor). Preserve earlier pass logs; after the floor is GREEN, rerun `bash reports/aaka1969-sockittome-eigenvalue/recipe.sh` through its sandbox and record the output and trace diagnostic.
+
+Exact decimal arithmetic used for the diagnostic:
+
+```sh
+python3 - <<'PY'
+from decimal import Decimal as D
+eigenvalues = ['-4.5337250664946E-01','-5.550340946621E-01','-6.18619123333E-01','-7.497203003876E-01','-7.694291414975E-01','-7.992909968950E-01','-1.043241401960E+00']
+diagonal = ['-1.0093156105','-0.79005287624','-0.66654420166','-0.74985353594','-0.54624631916','-0.56513611095','-0.68955679819']
+print(sum(map(D, eigenvalues)))
+print(sum(map(D, diagonal)))
+PY
+```

@@ -40,3 +40,7 @@ The p. 134 first eigenvector, transcribed from the printed column, has a maximum
 - `G6`: pass (second numerical-environment pass confirms the mismatch).
 
 The original paper may contain an error in the matrix, the listed spectrum, or its test-run association; this rerun does not determine which printed element is wrong. The result is limited to the published p. 134 matrix and output under the stated reimplementation.
+
+## Transcription follow-up (2026-12-16)
+
+Visual inspection found one supported correction: raster entry `(6,1)` is `+5.0997761006E-02`, not the earlier `+5.0997761004E-02`; the implementation now records the raster value. The diagonal entries remain as transcribed, with sum `-5.01670545264`. The full page raster reads both printed trace and eigenvalue sum as `-5.016707552685E+00`, while the OCR note misreads the trace as `-5.016101552615E+00`. The printed eigenvalue list was not clear enough for a reliable sum in this inspection. The earlier outputs and verdict have not been revalidated for the corrected entry; the sandbox rerun and trace check are pending a GREEN disk-floor signal. See `evidence/transcription-audit.md`; all original pass logs remain unchanged.

@@ -38,6 +38,10 @@ bash reports/<paper-id>/recipe.sh
 The recipe is the entry point: it uses `tools/sandbox.sh` for the paper's code.
 Run it on a Linux host with user systemd, Bubblewrap (`bwrap`), and a writable
 `/mnt/mishe-scratch/reproducibility-tail/` directory.
+Before running a recipe, check the plant's capacity signal with
+`mishe signal show disk-floor`. If it is RED, leave runs paused. After it is
+GREEN, confirm the live free space with `python3 checks/disk-floor.py --repo .`
+and retry only when the check reports at least 60 GiB free.
 The sandbox writes paper-specific working files to
 `/mnt/mishe-scratch/reproducibility-tail/<paper-id>` and the recipe records logs
 and evidence under `reports/<paper-id>/evidence/`. A recipe may use the sandbox's

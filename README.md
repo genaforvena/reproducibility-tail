@@ -60,6 +60,13 @@ the command refuses before it removes the paper's scratch directory or runs the
 recipe. Wait until at least 60 GiB is free, then retry; do not free space by
 deleting another paper's or plant's files.
 
+To read the current eligibility signal, run `mishe signal show disk-floor`. If it is
+RED, leave runs paused until it is GREEN and then check the live value with
+`python3 checks/disk-floor.py --repo .`. Scratch is owned by the plant or person
+that created it: this plant may clean only its own report scratch when the report
+is committed. Do not remove another plant's files to clear the shared drive; its
+owner handles its scratch, and shared host capacity needs go to the host owner.
+
 The `--min-free-gib` option can override this preflight for a manually managed
 run. Lowering it replaces the 60 GiB refusal check; it does not change this
 plant's 60 GiB `disk-floor` eligibility rule. Only lower it when the peak space
@@ -84,6 +91,16 @@ for review. A hunch alone does not reopen a result. A `not-reproduced` verdict
 requires confirmation by a second pass with a different seed or environment before
 publication. See [the method](docs/method.md#verdicts)
 for the replay and claim rules.
+
+If you independently rerun a recipe or check a reported value against the paper's
+or artifact's own oracle, send rerun or the operator the report ID, exact command
+and environment, retained log or calculation, and the cited paper or artifact
+location. Rerun reviews execution evidence and decides whether a confirmation pass
+is due; the operator routes claim or oracle evidence to scout when the registered
+claim may need correction. Do not edit the existing claim or report. For a
+`not-reproduced` report with a corrected input, send the retained run log and input
+change to rerun, which confirms the corrected input through the sandbox before the
+verdict is treated as confirmed.
 
 Clean replay is the G5 check for `reproduced` results. For another verdict, inspect
 the result and evidence first. If the registered claim appears wrong, rerun should

@@ -1,0 +1,2324 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0 41 7146k   41 2979k    0     0  1429k      0  0:00:04  0:00:02  0:00:02 3139k100 7146k  100 7146k    0     0  2739k      0  0:00:02  0:00:02 --:--:-- 4851k
+Fetch Shard Index for conda-forge/linux-64                                                      ⧖ Starting
+Fetch Shard Index for conda-forge/linux-64                                                ✔ Done (2.2 sec)
+Fetch Shard Index for conda-forge/noarch                                                        ⧖ Starting
+Fetch Shard Index for conda-forge/noarch                                                  ✔ Done (1.1 sec)
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                    ✔ Done (24.5 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+
+Transaction
+
+  Prefix: /work/env
+
+  Updating specs:
+
+   - gfortran_linux-64=16.2.0=hf502a2e_4
+
+
+  Package                     Version  Build                 Channel          Size
+────────────────────────────────────────────────────────────────────────────────────
+  Install:
+────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                 4.5  20_gnu                conda-forge      29kB
+  + binutils_impl_linux-64     2.46.1  default_hfdba357_103  conda-forge       4MB
+  + binutils_linux-64          2.46.1  default_h4852527_103  conda-forge      36kB
+  + gcc_impl_linux-64          16.2.0  h9891192_7            conda-forge      86MB
+  + gcc_linux-64               16.2.0  h0ab548f_4            conda-forge      30kB
+  + gfortran_impl_linux-64     16.2.0  hf930d89_7            conda-forge      21MB
+  + gfortran_linux-64          16.2.0  hf502a2e_4            conda-forge      28kB
+  + kernel-headers_linux-64    6.12.0  he073ed8_6            conda-forge       2MB
+  + ld_impl_linux-64           2.46.1  default_hbd61a6d_103  conda-forge     742kB
+  + libgcc                     16.2.0  ha9f2e26_7            conda-forge       1MB
+  + libgcc-devel_linux-64      16.2.0  he3ce08f_107          conda-forge       3MB
+  + libgfortran5               16.2.0  h6b99dfc_7            conda-forge       3MB
+  + libgomp                    16.2.0  he0feb66_7            conda-forge     641kB
+  + libsanitizer               16.2.0  h3048135_7            conda-forge       8MB
+  + libstdcxx                  16.2.0  h934c35e_7            conda-forge       7MB
+  + libstdcxx-devel_linux-64   16.2.0  h86e191b_107          conda-forge      23MB
+  + libzlib                     1.3.2  h25fd6f3_3            conda-forge      64kB
+  + sysroot_linux-64             2.39  hc4b9eeb_6            conda-forge      42MB
+  + tzdata                      2026e  h5d301ff_0            conda-forge     119kB
+  + zstd                        1.5.7  hb78ec9c_7            conda-forge     601kB
+
+  Summary:
+
+  Install: 20 packages
+
+  Total download: 202MB
+
+────────────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking libgcc-devel_linux-64-16.2.0-he3ce08f_107
+Linking libstdcxx-devel_linux-64-16.2.0-h86e191b_107
+Linking kernel-headers_linux-64-6.12.0-he073ed8_6
+Linking tzdata-2026e-h5d301ff_0
+Linking sysroot_linux-64-2.39-hc4b9eeb_6
+Linking libgomp-16.2.0-he0feb66_7
+Linking libzlib-1.3.2-h25fd6f3_3
+Linking _openmp_mutex-4.5-20_gnu
+Linking zstd-1.5.7-hb78ec9c_7
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking ld_impl_linux-64-2.46.1-default_hbd61a6d_103
+Linking libgfortran5-16.2.0-h6b99dfc_7
+Linking libstdcxx-16.2.0-h934c35e_7
+Linking binutils_impl_linux-64-2.46.1-default_hfdba357_103
+Linking libsanitizer-16.2.0-h3048135_7
+Linking binutils_linux-64-2.46.1-default_h4852527_103
+Linking gcc_impl_linux-64-16.2.0-h9891192_7
+Linking gfortran_impl_linux-64-16.2.0-hf930d89_7
+Linking gcc_linux-64-16.2.0-h0ab548f_4
+Linking gfortran_linux-64-16.2.0-hf502a2e_4
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate /work/env
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /work/env mycommand
+
+/work/env/bin/x86_64-conda-linux-gnu-ld:/work/adar: file format not recognized; treating as linker script
+/work/env/bin/x86_64-conda-linux-gnu-ld:/work/adar:1: syntax error
+collect2: error: ld returned 1 exit status
+/work/adar:1:2:
+
+    1 | ADARRAPGAP VERSION 1.0.  HARD DIFFRACTIVE SCATTERING IN HIGH ENERGY EP  ADAR0000
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adar:2:6:
+
+    2 | 1   COLLISIONS AND THE MONTE CARLO GENERATOR RAPGAP.  H. JUNG.          ADAR0000
+      |      1
+Error: Non-numeric character in statement label at (1)
+/work/adar:3:2:
+
+    3 | REF. IN COMP. PHYS. COMMUN. 86 (1995) 147                               ADAR0000
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adar:516:72:
+
+  516 | 10    IF(X(I).EQ.0..OR.X(I).EQ.1.) RETURN                               ADAR0513
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+/work/adar:654:72:
+
+  654 |          DO 20 J=1,5                                                    ADAR0651
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/adar:656:72:
+
+  656 |    20 KBEAM(I,J)=K(I,J)                                                 ADAR0653
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+/work/adar:845:72:
+
+  845 |    40 XD(I)=DBLE(XG(I))                                                 ADAR0842
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+/work/adar:854:72:
+
+  854 |    50 XPLUS(I)=1.                                                       ADAR0851
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 50 at (1)
+/work/adar:1122:72:
+
+ 1122 |          DO 10 J=1,5                                                    ADAR1119
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+/work/adar:1124:72:
+
+ 1124 |    10 P(I,J) = 0.0                                                      ADAR1121
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+/work/adar:1578:72:
+
+ 1578 |          DO 10 J=1,4                                                    ADAR1575
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+/work/adar:1588:72:
+
+ 1588 |    30 MS(1) = MS(1) + M(I)                                              ADAR1585
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+/work/adar:1597:72:
+
+ 1597 |    40 CALL BOO(J)                                                       ADAR1594
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+/work/adar:1657:72:
+
+ 1657 |    10 K(I+1,J) = K(I,J) - P(I,J)                                        ADAR1654
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+/work/adar:1661:72:
+
+ 1661 |    30 P(N,J) = K(I,J) - P(I,J)                                          ADAR1658
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+/work/adar:1800:72:
+
+ 1800 |    60 TWOM24 = TWOM24 * 0.5                                             ADAR1797
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+/work/adar:1914:72:
+
+ 1914 |          DO 20 J=1,5                                                    ADAR1911
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 20 at (1)
+/work/adar:1916:72:
+
+ 1916 |    20 P(I,J) = PBEAM(I,J)                                               ADAR1913
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+/work/adar:2343:72:
+
+ 2343 |    70    WTGLU =WTGLU+DBLE(XPQ(I))* FLOAT(LUCHGE(I))**2/9.D0            ADAR2340
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 70 at (1)
+/work/adar:2405:72:
+
+ 2405 |    10 XPQ(I) = 0.0                                                      ADAR2402
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+/work/adar:2442:72:
+
+ 2442 |    20       XPQ(I) = XP                                                 ADAR2439
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+/work/adar:2446:72:
+
+ 2446 |    30       XPQ(I) = XP                                                 ADAR2443
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+/work/adar:2450:72:
+
+ 2450 |    40       XPQ(I) = XP                                                 ADAR2447
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+/work/adar:2674:72:
+
+ 2674 |    20 X(I) = DBLE(XG(I))                                                ADAR2671
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+/work/adar:2762:20:
+
+ 2762 | 10000 FORMAT(44H0DIVON4 default options are altered by user.  )         ADAR2759
+      |                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/adar:2772:72:
+
+ 2772 |    10 X(I)=VEC(I)                                                       ADAR2769
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+/work/adar:3430:20:
+
+ 3430 |       FLOBD=-9.9E71                                                     ADAR3427
+      |                    1
+Error: Real constant overflows its kind at (1)
+/work/adar:3431:19:
+
+ 3431 |       FUPBD=9.9E71                                                      ADAR3428
+      |                   1
+Error: Real constant overflows its kind at (1)
+/work/adar:3441:7:
+
+ 2738 |       SUBROUTINE DVNOPT                                                 ADAR2735
+      |       2~~~~~~~~~~~~~~~~
+......
+ 3441 |       SUBROUTINE DVNOPT                                                 ADAR3438
+      |       1~~~~~~~~~~~~~~~~
+Error: Global name 'dvnopt' at (1) is already being used as a SUBROUTINE at (2)
+/work/adar:4198:20:
+
+ 4198 |       YMAX=-9.9E+60                                                     ADAR4195
+      |                    1
+Error: Real constant overflows its kind at (1)
+/work/adar:4199:19:
+
+ 4199 |       YMIN=9.9E+60                                                      ADAR4196
+      |                   1
+Error: Real constant overflows its kind at (1)
+/work/adar:4298:20:
+
+ 4298 |       DEVMIN=9.9E60                                                     ADAR4295
+      |                    1
+Error: Real constant overflows its kind at (1)
+/work/adar:6388:7:
+
+ 2766 |       SUBROUTINE RANUMS (X,N)                                           ADAR2763
+      |       2~~~~~~~~~~~~~~~~
+......
+ 6388 |       SUBROUTINE RANUMS (X,N)                                           ADAR6385
+      |       1~~~~~~~~~~~~~~~~
+Error: Global name 'ranums' at (1) is already being used as a SUBROUTINE at (2)
+/work/adar:6406:72:
+
+ 6406 |  30   X(I)=IY*S                                                         ADAR6403
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+/work/adar:6527:72:
+
+ 6527 |   100 V(IPA,J)=0.                                                       ADAR6524
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:6578:72:
+
+ 6578 |       DO 100 J=1,5                                                      ADAR6575
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 100 at (1)
+/work/adar:6581:72:
+
+ 6581 |   100 V(I,J)=0.                                                         ADAR6578
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:6666:72:
+
+ 6666 |       DO 100 J=1,5                                                      ADAR6663
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 100 at (1)
+/work/adar:6669:72:
+
+ 6669 |   100 V(I,J)=0.                                                         ADAR6666
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:6784:72:
+
+ 6784 |       DO 100 J=1,5                                                      ADAR6781
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 100 at (1)
+/work/adar:6787:72:
+
+ 6787 |   100 V(I,J)=0.                                                         ADAR6784
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:6929:72:
+
+ 6929 |   100 IF(IJN.EQ.1) KQS=KQ                                               ADAR6926
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:6945:72:
+
+ 6945 |   110 IF(IJN.EQ.NJOIN.AND.KQS.NE.2) K(I,KCS)=0                          ADAR6942
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:7035:72:
+
+ 7035 |       DO 150 LALP=1,26                                                  ADAR7032
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+/work/adar:7037:72:
+
+ 7037 |      &CHALP(2)(LALP:LALP)                                               ADAR7034
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:7040:72:
+
+ 7040 |   160 IF(CHNAM.EQ.CHVAR(IV)) IVAR=IV                                    ADAR7037
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:7381:72:
+
+ 7381 |       DO 100 J=1,6                                                      ADAR7378
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 100 at (1)
+/work/adar:7382:72:
+
+ 7382 |   100 PS(I,J)=0.                                                        ADAR7379
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:7386:72:
+
+ 7386 |   110 PS(1,J)=PS(1,J)+P(I,J)                                            ADAR7383
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:7459:72:
+
+ 7459 |   150 PS(2,J)=PS(2,J)+P(I,J)                                            ADAR7456
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:7523:72:
+
+ 7523 |   110   V(I1,J)=V(IA,J)                                                 ADAR7520
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:7575:72:
+
+ 7575 |   150   DPS(J)=P(I,J)                                                   ADAR7572
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:7580:72:
+
+ 7580 |   160   DPS(J)=DPS(J)+P(I,J)                                            ADAR7577
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:7583:72:
+
+ 7583 |   170   DPS(J)=DPS(J)+P(I,J)                                            ADAR7580
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:7590:72:
+
+ 7590 |   180     DPC(J)=DPS(J)                                                 ADAR7587
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:7661:72:
+
+ 7661 |   220   P(N+3,J)=-PA*UE(J)                                              ADAR7658
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+/work/adar:7670:72:
+
+ 7670 |   230   IF(K(I,1).EQ.1.OR.K(I,1).EQ.2) NP=NP+1                          ADAR7667
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+/work/adar:7683:72:
+
+ 7683 |   240   P(N+3,J)=(1.+HK2)*P(IC2,J)-HK1*P(IC1,J)                         ADAR7680
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/adar:7688:72:
+
+ 7688 |   250 V(N+3,J)=V(IC2,J)                                                 ADAR7685
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+/work/adar:7744:72:
+
+ 7744 |   290   V(N+2,J)=V(IC1,J)                                               ADAR7741
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+/work/adar:7774:72:
+
+ 7774 |   330 DPS(J)=0.                                                         ADAR7771
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 330 at (1)
+/work/adar:7789:72:
+
+ 7789 |   340 DPS(J)=DPS(J)+P(I,J)                                              ADAR7786
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 340 at (1)
+/work/adar:7800:72:
+
+ 7800 |   350   DPS(J)=0.                                                       ADAR7797
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 350 at (1)
+/work/adar:7834:72:
+
+ 7834 |   100 DPS(J)=0D0                                                        ADAR7831
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:7858:72:
+
+ 7858 |   120 IF(J.NE.4) DPS(J)=DPS(J)+P(I,J)                                   ADAR7855
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:7927:72:
+
+ 7927 |   160     P(N+1,J)=P(N+1,J)+P(N+NR,J)                                   ADAR7924
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:7934:72:
+
+ 7934 |   170     P(IR,J)=P(IR,J)+P(IR+1,J)                                     ADAR7931
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:7939:72:
+
+ 7939 |           DO 180 J=1,5                                                  ADAR7936
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+/work/adar:7940:72:
+
+ 7940 |   180     P(I,J)=P(I+1,J)                                               ADAR7937
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:7974:72:
+
+ 7974 |       DO 200 J=1,5                                                      ADAR7971
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 200 at (1)
+/work/adar:7975:72:
+
+ 7975 |   200 PJU(IU,J)=0.                                                      ADAR7972
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 200 at (1)
+/work/adar:7982:72:
+
+ 7982 |       DO 210 J=1,4                                                      ADAR7979
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 210 at (1)
+/work/adar:7983:72:
+
+ 7983 |   210 PJU(IU,J)=PJU(IU,J)+P(I1,J)                                       ADAR7980
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/adar:7985:72:
+
+ 7985 |   220 PJU(IU,5)=SQRT(PJU(IU,1)**2+PJU(IU,2)**2+PJU(IU,3)**2)            ADAR7982
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+/work/adar:8005:72:
+
+ 8005 |   230 TJU(J)=-(T1F*PJU(1,J)/PJU(1,5)+T2F*PJU(2,J)/PJU(2,5))             ADAR8002
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+/work/adar:8009:72:
+
+ 8009 |      &TJU(3)*PJU(IU,3)                                                  ADAR8006
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/adar:8014:72:
+
+ 8014 |   250   TJU(J)=0.                                                       ADAR8011
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+/work/adar:8034:72:
+
+ 8034 |   260 IF(IS.EQ.NS) DP(2,J)=-PJU(IU,J)                                   ADAR8031
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+/work/adar:8052:72:
+
+ 8052 |       DO 270 J=1,4                                                      ADAR8049
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 270 at (1)
+/work/adar:8054:72:
+
+ 8054 |   270 P(IN1+1,J)=(1.+DHK2)*DP(2,J)-DHK1*DP(1,J)                         ADAR8051
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 270 at (1)
+/work/adar:8076:72:
+
+ 8076 |       DO 290 IN1=N+NR+2+JQ,N+NR+4*NS-2+JQ,4                             ADAR8073
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 290 at (1)
+/work/adar:8079:72:
+
+ 8079 |   290 P(IN1,3)=1.                                                       ADAR8076
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+/work/adar:8085:72:
+
+ 8085 |   300 PJU(IU+3,J)=0.                                                    ADAR8082
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+/work/adar:8092:72:
+
+ 8092 |   310 DP(4,J)=0.                                                        ADAR8089
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 310 at (1)
+/work/adar:8114:72:
+
+ 8114 |      &DHCYX*DP(3,J))                                                    ADAR8111
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 320 at (1)
+/work/adar:8147:72:
+
+ 8147 |   350 IN(J)=IN(3+J)                                                     ADAR8144
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 350 at (1)
+/work/adar:8155:72:
+
+ 8155 |   360   P(I,J)=(PX(1)+PX(3))*P(IN(3),J)+(PY(1)+PY(3))*P(IN(3)+1,J)      ADAR8152
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+/work/adar:8177:72:
+
+ 8177 |   380   DP(4,J)=0.                                                      ADAR8174
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+/work/adar:8206:72:
+
+ 8206 |      &  DHCYX*DP(3,J))                                                  ADAR8203
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 390 at (1)
+/work/adar:8222:72:
+
+ 8222 |   400 P(I,J)=P(I,J)+P(IN1+2,3)*P(IN1,J)                                 ADAR8219
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 400 at (1)
+/work/adar:8223:72:
+
+ 8223 |       DO 410 IN2=IN(5),IN(2)-4,4                                        ADAR8220
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 410 at (1)
+/work/adar:8224:72:
+
+ 8224 |   410 P(I,J)=P(I,J)+P(IN2+2,3)*P(IN2,J)                                 ADAR8221
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+/work/adar:8232:72:
+
+ 8232 |       DO 420 IN1=IN(1),IN2-1,4                                          ADAR8229
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 420 at (1)
+/work/adar:8237:72:
+
+ 8237 |   420 IF(IN1.EQ.IN(1).AND.IN2.EQ.IN(2)) DHG(4)=DHG(4)-DHC               ADAR8234
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+/work/adar:8273:72:
+
+ 8273 |   440 PJU(IU+3,J)=PJU(IU+3,J)+P(I,J)                                    ADAR8270
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+/work/adar:8285:72:
+
+ 8285 |   450     P(IN(6)+1,J)=P(IN(3)+1,J)                                     ADAR8282
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 450 at (1)
+/work/adar:8290:72:
+
+ 8290 |   460   P(IN(JQ)+2,1)=P(IN(JQ)+2,1)-(3-2*JQ)*P(IN(JQ)+2,4)              ADAR8287
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 460 at (1)
+/work/adar:8299:72:
+
+ 8299 |   470 PJU(IU+3,J)=PJU(IU+3,J)-P(I+1,J)                                  ADAR8296
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 470 at (1)
+/work/adar:8312:72:
+
+ 8312 |   490 PJS(JT+2,J)=PJU(4,J)+PJU(5,J)                                     ADAR8309
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+/work/adar:8335:72:
+
+ 8335 |   520   W2SUM=W2SUM+P(N+NR+IS,1)                                        ADAR8332
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 520 at (1)
+/work/adar:8353:72:
+
+ 8353 |   540 IF(IS2.EQ.MJU(2)) DP(2,J)=PJS(2,J)-PJS(4,J)                       ADAR8350
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 540 at (1)
+/work/adar:8369:72:
+
+ 8369 |       DO 550 J=1,4                                                      ADAR8366
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 550 at (1)
+/work/adar:8371:72:
+
+ 8371 |   550 P(IN1+1,J)=(1.+DHK2)*DP(2,J)-DHK1*DP(1,J)                         ADAR8368
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 550 at (1)
+/work/adar:8389:72:
+
+ 8389 |       DO 570 IS=1,NR                                                    ADAR8386
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 570 at (1)
+/work/adar:8390:72:
+
+ 8390 |   570 P(N+NRS,J)=P(N+NRS,J)+P(N+IS,J)                                   ADAR8387
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 570 at (1)
+/work/adar:8399:72:
+
+ 8399 |       DO 580 IN1=N+NR+2+JT,N+NR+4*NS-2+JT,4                             ADAR8396
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 580 at (1)
+/work/adar:8402:72:
+
+ 8402 |   580 P(IN1,3)=1.                                                       ADAR8399
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 580 at (1)
+/work/adar:8416:72:
+
+ 8416 |   590   GAM(JT)=0.                                                      ADAR8413
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+/work/adar:8445:72:
+
+ 8445 |   610   P(IN1+1,3)=(2-JT)*(1.-ZR)+(JT-1)*ZR                             ADAR8442
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 610 at (1)
+/work/adar:8457:72:
+
+ 8457 |   620   DP(4,J)=0.                                                      ADAR8454
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 620 at (1)
+/work/adar:8479:72:
+
+ 8479 |      &  DHCYX*DP(3,J))                                                  ADAR8476
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 630 at (1)
+/work/adar:8483:72:
+
+ 8483 |   640   P(IN3+3,J)=P(IN3+1,J)                                           ADAR8480
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 640 at (1)
+/work/adar:8492:72:
+
+ 8492 |   660   P(N+NRS,J)=P(N+NRS,J)-PJS(JT+2,J)                               ADAR8489
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 660 at (1)
+/work/adar:8557:72:
+
+ 8557 |   700 IN(J)=IN(3*JT+J)                                                  ADAR8554
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 700 at (1)
+/work/adar:8565:72:
+
+ 8565 |   710   P(I,J)=(PX(JT)+PX(3))*P(IN(3),J)+(PY(JT)+PY(3))*P(IN(3)+1,J)    ADAR8562
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 710 at (1)
+/work/adar:8587:72:
+
+ 8587 |   730   DP(4,J)=0.                                                      ADAR8584
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 730 at (1)
+/work/adar:8616:72:
+
+ 8616 |      &  DHCYX*DP(3,J))                                                  ADAR8613
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 740 at (1)
+/work/adar:8634:72:
+
+ 8634 |   750 P(I,J)=P(I,J)+P(IN1+2,3)*P(IN1,J)                                 ADAR8631
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 750 at (1)
+/work/adar:8635:72:
+
+ 8635 |       DO 760 IN2=IN(3*JT+2),IN(2)-4*JS,4*JS                             ADAR8632
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 760 at (1)
+/work/adar:8636:72:
+
+ 8636 |   760 P(I,J)=P(I,J)+P(IN2+2,3)*P(IN2,J)                                 ADAR8633
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 760 at (1)
+/work/adar:8644:72:
+
+ 8644 |       DO 770 IN1=IN(1),IN2-1,4                                          ADAR8641
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 770 at (1)
+/work/adar:8649:72:
+
+ 8649 |   770 IF(IN1.EQ.IN(1).AND.IN2.EQ.IN(2)) DHG(4)=DHG(4)-DHC               ADAR8646
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 770 at (1)
+/work/adar:8685:72:
+
+ 8685 |   790 P(N+NRS,J)=P(N+NRS,J)-P(I,J)                                      ADAR8682
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 790 at (1)
+/work/adar:8695:72:
+
+ 8695 |   800   P(IN(3*JT+3)+1,J)=P(IN(3)+1,J)                                  ADAR8692
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 800 at (1)
+/work/adar:8700:72:
+
+ 8700 |   810 P(IN(JQ)+2,JT)=P(IN(JQ)+2,JT)-JS*(3-2*JQ)*P(IN(JQ)+2,4)           ADAR8697
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 810 at (1)
+/work/adar:8747:72:
+
+ 8747 |   830 P(I,J)=P(N+NRS,J)-P(I-1,J)                                        ADAR8744
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 830 at (1)
+/work/adar:8773:72:
+
+ 8773 |   850 V(NSAV,J)=V(IP,J)                                                 ADAR8770
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 850 at (1)
+/work/adar:8777:72:
+
+ 8777 |       DO 860 J=1,5                                                      ADAR8774
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 860 at (1)
+/work/adar:8780:72:
+
+ 8780 |   860 V(I,J)=0.                                                         ADAR8777
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 860 at (1)
+/work/adar:8784:72:
+
+ 8784 |   870 PARU9T(IZ)=PARU(90+IZ)                                            ADAR8781
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 870 at (1)
+/work/adar:8789:72:
+
+ 8789 |       DO 880 J=1,5                                                      ADAR8786
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 880 at (1)
+/work/adar:8791:72:
+
+ 8791 |   880 P(I-NSAV+N,J)=P(I,J)                                              ADAR8788
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 880 at (1)
+/work/adar:8798:72:
+
+ 8798 |   890 P(I1,J)=P(I,J)                                                    ADAR8795
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 890 at (1)
+/work/adar:8813:72:
+
+ 8813 |   920 P(I1,J)=P(I,J)                                                    ADAR8810
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 920 at (1)
+/work/adar:8844:72:
+
+ 8844 |       DO 960 J=1,4                                                      ADAR8841
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 960 at (1)
+/work/adar:8845:72:
+
+ 8845 |   960 V(I,J)=V(IP,J)                                                    ADAR8842
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 960 at (1)
+/work/adar:8871:72:
+
+ 8871 |   100 DPS(J)=0.                                                         ADAR8868
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:8888:72:
+
+ 8888 |   120 DPS(J)=DPS(J)+P(I,J)                                              ADAR8885
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:8905:72:
+
+ 8905 |   130 NFI(J)=0                                                          ADAR8902
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:8931:72:
+
+ 8931 |   160 KFLF(J)=0                                                         ADAR8928
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:9032:72:
+
+ 9032 |   210 V(I,J)=0.                                                         ADAR9029
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/adar:9040:72:
+
+ 9040 |   220 N=I                                                               ADAR9037
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+/work/adar:9083:72:
+
+ 9083 |   260 IF(K(I,1).EQ.1.AND.P2.LT.P2MIN) P2MIN=P2                          ADAR9080
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+/work/adar:9106:72:
+
+ 9106 |   270 IF(K(I,1).EQ.8) K(I,1)=1                                          ADAR9103
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 270 at (1)
+/work/adar:9117:72:
+
+ 9117 |   290 IF(IFET(J).GT.IABS(NFL(1))+IABS(NFL(2))) KFLF(J)=ISIGN(3,NFL(3))  ADAR9114
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+/work/adar:9138:72:
+
+ 9138 |   300 NFL(IABS(KFLF(J)))=NFL(IABS(KFLF(J)))-ISIGN(1,KFLF(J))            ADAR9135
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+/work/adar:9159:72:
+
+ 9159 |         DO 330 I=NSAV+NJET+1,N                                          ADAR9156
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 330 at (1)
+/work/adar:9160:72:
+
+ 9160 |   330   PSI(J)=PSI(J)+P(I,J)                                            ADAR9157
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 330 at (1)
+/work/adar:9167:72:
+
+ 9167 |   340   IF(MOD(MSTJ(3),5).EQ.3) PWS=PWS+1.                              ADAR9164
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 340 at (1)
+/work/adar:9174:72:
+
+ 9174 |   350   P(I,J)=P(I,J)-PSI(J)*PW/PWS                                     ADAR9171
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 350 at (1)
+/work/adar:9175:72:
+
+ 9175 |   360   P(I,4)=SQRT(P(I,1)**2+P(I,2)**2+P(I,3)**2+P(I,5)**2)            ADAR9172
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+/work/adar:9181:72:
+
+ 9181 |         DO 370 J=1,5                                                    ADAR9178
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 370 at (1)
+/work/adar:9182:72:
+
+ 9182 |   370   P(I,J)=0.                                                       ADAR9179
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 370 at (1)
+/work/adar:9190:72:
+
+ 9190 |   380   P(IR2,J)=P(IR2,J)+P(I,J)-PLS*P(IR1,J)                           ADAR9187
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+/work/adar:9192:72:
+
+ 9192 |   390   P(IR2,5)=P(IR2,5)+PLS                                           ADAR9189
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 390 at (1)
+/work/adar:9195:72:
+
+ 9195 |   400   IF(K(I,1).NE.0) PSS=PSS+P(I,4)/(PECM*(0.8*P(I,5)+0.2))          ADAR9192
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 400 at (1)
+/work/adar:9203:72:
+
+ 9203 |      &  P(IR1,J)                                                        ADAR9200
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+/work/adar:9204:72:
+
+ 9204 |   420   P(I,4)=SQRT(P(I,1)**2+P(I,2)**2+P(I,3)**2+P(I,5)**2)            ADAR9201
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+/work/adar:9215:72:
+
+ 9215 |   430   PQS=PQS+P(I,5)**2/P(I,4)                                        ADAR9212
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 430 at (1)
+/work/adar:9224:72:
+
+ 9224 |   450   P(I,J)=PFAC*P(I,J)                                              ADAR9221
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 450 at (1)
+/work/adar:9227:72:
+
+ 9227 |   460   PQS=PQS+P(I,5)**2/P(I,4)                                        ADAR9224
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 460 at (1)
+/work/adar:9234:72:
+
+ 9234 |   480 IF(MSTU(16).EQ.2) K(I,3)=K(K(I,3),3)                              ADAR9231
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 480 at (1)
+/work/adar:9260:72:
+
+ 9260 |   500 V(NSAV,J)=V(IP,J)                                                 ADAR9257
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 500 at (1)
+/work/adar:9264:72:
+
+ 9264 |       DO 510 J=1,5                                                      ADAR9261
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 510 at (1)
+/work/adar:9267:72:
+
+ 9267 |   510 V(I-NJET+1,J)=V(I,J)                                              ADAR9264
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+/work/adar:9270:72:
+
+ 9270 |   520 MSTU(90+IZ)=MSTU(90+IZ)-NJET+1                                    ADAR9267
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 520 at (1)
+/work/adar:9276:72:
+
+ 9276 |       DO 530 J=1,4                                                      ADAR9273
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 530 at (1)
+/work/adar:9277:72:
+
+ 9277 |   530 V(I,J)=V(IP,J)                                                    ADAR9274
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+/work/adar:9319:72:
+
+ 9319 |   100 VDCY(J)=V(IP,J)+V(IP,5)*P(IP,J)/P(IP,5)                           ADAR9316
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:9412:72:
+
+ 9412 |   160 IF(MBST.EQ.0) PV(1,J)=P(IP,J)                                     ADAR9409
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:9518:72:
+
+ 9518 |   200   KFL1(JT)=KFLO(JT)                                               ADAR9515
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 200 at (1)
+/work/adar:9524:72:
+
+ 9524 |   210   KFL1(JT)=-KFL2                                                  ADAR9521
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/adar:9546:72:
+
+ 9546 |   230   PS=PS+P(I,5)                                                    ADAR9543
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+/work/adar:9556:72:
+
+ 9556 |   240   PV(1,J)=(1.-PQT)*PV(1,J)                                        ADAR9553
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/adar:9657:72:
+
+ 9657 |   280     IF(K(IL,3).EQ.IM.AND.IL.NE.IP) ISIS=IL                        ADAR9654
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 280 at (1)
+/work/adar:9675:72:
+
+ 9675 |   290   P(N+1,J)=P(IP,J)                                                ADAR9672
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+/work/adar:9688:72:
+
+ 9688 |   300   WTMAX=WTMAX*PAWT(PMAX,PMIN,P(N+IL,5))                           ADAR9685
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+/work/adar:9711:72:
+
+ 9711 |   340   RORD(IL2+1)=RORD(IL2)                                           ADAR9708
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 340 at (1)
+/work/adar:9712:72:
+
+ 9712 |   350   RORD(IL2+1)=RSAV                                                ADAR9709
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 350 at (1)
+/work/adar:9717:72:
+
+ 9717 |   360   WT=WT*PAWT(PV(IL,5),PV(IL+1,5),P(N+IL,5))                       ADAR9714
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+/work/adar:9730:72:
+
+ 9730 |   380 PV(IL+1,J)=-PA*UE(J)                                              ADAR9727
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+/work/adar:9732:72:
+
+ 9732 |   390 PV(IL+1,4)=SQRT(PA**2+PV(IL+1,5)**2)                              ADAR9729
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 390 at (1)
+/work/adar:9736:72:
+
+ 9736 |   400 P(N+ND,J)=PV(ND,J)                                                ADAR9733
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 400 at (1)
+/work/adar:9739:72:
+
+ 9739 |   410 BE(J)=PV(IL,J)/PV(IL,4)                                           ADAR9736
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+/work/adar:9741:72:
+
+ 9741 |       DO 430 I=N+IL,N+ND                                                ADAR9738
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 430 at (1)
+/work/adar:9744:72:
+
+ 9744 |   420 P(I,J)=P(I,J)+GA*(GA*BEP/(1.+GA)+P(I,4))*BE(J)                    ADAR9741
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+/work/adar:9745:72:
+
+ 9745 |   430 P(I,4)=GA*(P(I,4)+BEP)                                            ADAR9742
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 430 at (1)
+/work/adar:9808:72:
+
+ 9808 |         DO 440 IS=N+3,N+NP                                              ADAR9805
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 440 at (1)
+/work/adar:9809:72:
+
+ 9809 |   440   P(N+NP+1,J)=P(N+NP+1,J)+P(IS,J)                                 ADAR9806
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+/work/adar:9824:72:
+
+ 9824 |   460   PV(1,J)=PV(1,J)/(1.-PQT)                                        ADAR9821
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 460 at (1)
+/work/adar:9861:72:
+
+ 9861 |   470   P(N+3,J)=P(N+3,J)+P(N+4,J)                                      ADAR9858
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 470 at (1)
+/work/adar:9875:72:
+
+ 9875 |   480   P(N+2,J)=P(N+2,J)-PCOR                                          ADAR9872
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 480 at (1)
+/work/adar:9919:72:
+
+ 9919 |   510   P(N+1,J)=P(N+3,J)                                               ADAR9916
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+/work/adar:9937:72:
+
+ 9937 |   530   BE(J)=P(IP,J)/P(IP,4)                                           ADAR9934
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+/work/adar:9942:72:
+
+ 9942 |   540   P(I,J)=P(I,J)+GA*(GA*BEP/(1.+GA)+P(I,4))*BE(J)                  ADAR9939
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 540 at (1)
+/work/adar:9943:72:
+
+ 9943 |   550   P(I,4)=GA*(P(I,4)+BEP)                                          ADAR9940
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 550 at (1)
+/work/adar:9949:72:
+
+ 9949 |   560 V(I,J)=VDCY(J)                                                    ADAR9946
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 560 at (1)
+/work/adar:9950:72:
+
+ 9950 |   570 V(I,5)=0.                                                         ADAR9947
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 570 at (1)
+/work/adar:10261:72:
+
+10261 |       DO 150 KT3=KT3L,KT3U                                              ADA10258
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+/work/adar:10267:72:
+
+10267 |       DO 160 KT3=KT3L,KT3U                                              ADA10264
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 160 at (1)
+/work/adar:10270:72:
+
+10270 |   160 IF(RFL.LE.0.) GOTO 170                                            ADA10267
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:10519:72:
+
+10519 |   101 KSH(IF)=0                                                         ADA10516
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 101 at (1)
+/work/adar:10541:72:
+
+10541 |   100 PMTH(5,IF)=SQRT(PMTH(1,IF)**2+0.25*PARJ(83)**2)+PMTH(2,22)        ADA10538
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:10548:72:
+
+10548 |   105 PMTH(5,IF)=PMTH(3,IF)                                             ADA10545
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 105 at (1)
+/work/adar:10567:72:
+
+10567 |   110   IPA(I)=IP1+I-1                                                  ADA10564
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:10577:72:
+
+10577 |   120 PS(J)=0.                                                          ADA10574
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:10591:72:
+
+10591 |       DO 130 J=1,4                                                      ADA10588
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 130 at (1)
+/work/adar:10592:72:
+
+10592 |   130 PS(J)=PS(J)+P(IPA(I),J)                                           ADA10589
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:10660:72:
+
+10660 |   150   K(N+I,3)=IM                                                     ADA10657
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:10666:72:
+
+10666 |   160   K(N+I,2)=K(IPA(I),2)                                            ADA10663
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:10701:72:
+
+10701 |   180   IF(ISI(I).EQ.0) P(N+I,5)=P(IPA(I),5)                            ADA10698
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:10714:72:
+
+10714 |   190 V(N+I,5)=P(N+I,5)**2                                              ADA10711
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+/work/adar:10720:72:
+
+10720 |   210 IF(INUM.EQ.0.AND.ISL(I).EQ.1) INUM=I                              ADA10717
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/adar:10744:72:
+
+10744 |   240 IF(IEP(I).GT.N+NEP) IEP(I)=N+1                                    ADA10741
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/adar:10746:72:
+
+10746 |   250 KFL(I)=IABS(K(IEP(I),2))                                          ADA10743
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+/work/adar:10820:72:
+
+10820 |   270   PM2=PM2+PM                                                      ADA10817
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 270 at (1)
+/work/adar:10827:72:
+
+10827 |   280 IF(PMS.GT.4.*PMTH(2,IF)**2) B0=(33.-2.*IF)/6.                     ADA10824
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 280 at (1)
+/work/adar:11238:72:
+
+11238 |   350   P(I,4)=GA*(DP(4)+DBP)                                           ADA11235
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 350 at (1)
+/work/adar:11246:72:
+
+11246 |   360   DPT(3,J)=P(N+1,J)                                               ADA11243
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+/work/adar:11252:72:
+
+11252 |   370   DPT(5,J)=DPT(3,J)-DPMD*DPT(1,J)/DPMM                            ADA11249
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 370 at (1)
+/work/adar:11359:72:
+
+11359 |       DO 400 J=1,5                                                      ADA11356
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 400 at (1)
+/work/adar:11360:72:
+
+11360 |   400 V(I,J)=V(IP1,J)                                                   ADA11357
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 400 at (1)
+/work/adar:11400:72:
+
+11400 |   100 DPS(J)=0.                                                         ADA11397
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:11404:72:
+
+11404 |   110 DPS(J)=DPS(J)+P(I,J)                                              ADA11401
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:11410:72:
+
+11410 |   130 IF(K(I,1).GE.1.AND.K(I,1).LE.10) PECM=PECM+P(I,4)                 ADA11407
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:11426:72:
+
+11426 |   140 P(NBE(IBE),J)=0.                                                  ADA11423
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+/work/adar:11459:72:
+
+11459 |   170 IF(IBIN.GE.2) BEI(IBIN)=BEI(IBIN)+BEI(IBIN-1)                     ADA11456
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:11493:72:
+
+11493 |   190 P(I2M,J)=P(I2M,J)-PD                                              ADA11490
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+/work/adar:11502:72:
+
+11502 |   220 P(I,J)=P(I,J)+P(IM,J)                                             ADA11499
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+/work/adar:11503:72:
+
+11503 |   230 P(I,4)=SQRT(P(I,5)**2+P(I,1)**2+P(I,2)**2+P(I,3)**2)              ADA11500
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+/work/adar:11517:72:
+
+11517 |   250 P(I,J)=FAC*P(I,J)                                                 ADA11514
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+/work/adar:11648:72:
+
+11648 |   100   IF(CHAU(LEM:LEM).NE.' ') LEN=LEM                                ADA11645
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:12098:72:
+
+12098 |   100   T=0.5*T                                                         ADA12095
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:12099:72:
+
+12099 |   110   RRLU(II)=S                                                      ADA12096
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:12102:72:
+
+12102 |   120   TWOM24=0.5*TWOM24                                               ADA12099
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:12152:72:
+
+12152 |   100   BACKSPACE(LFN,ERR=110,IOSTAT=IERR)                              ADA12149
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:12185:72:
+
+12185 |   100   BACKSPACE(LFN,ERR=120,IOSTAT=IERR)                              ADA12182
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:12193:72:
+
+12193 |      &(RRLU(I2),I2=1,100)                                               ADA12190
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:12240:72:
+
+12240 |         DO 100 J=1,5                                                    ADA12237
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 100 at (1)
+/work/adar:12241:72:
+
+12241 |   100   V(I,J)=0.                                                       ADA12238
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:12266:72:
+
+12266 |   120   VR(J)=V(I,J)                                                    ADA12263
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:12269:72:
+
+12269 |   130   V(I,J)=ROT(J,1)*VR(1)+ROT(J,2)*VR(2)+ROT(J,3)*VR(3)             ADA12266
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:12289:72:
+
+12289 |   150   DV(J)=V(I,J)                                                    ADA12286
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:12352:72:
+
+12352 |   100   V(I1,J)=V(I,J)                                                  ADA12349
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:12423:72:
+
+12423 |   150   V(I1,J)=V(I,J)                                                  ADA12420
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:12460:72:
+
+12460 |         DO 180 J=1,5                                                    ADA12457
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+/work/adar:12463:72:
+
+12463 |   180   V(MSTU(4)-I,J)=V(I,J)                                           ADA12460
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:12469:72:
+
+12469 |         DO 190 J=1,5                                                    ADA12466
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 190 at (1)
+/work/adar:12472:72:
+
+12472 |   190   V(I,J)=V(MSTU(4)-I,J)                                           ADA12469
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+/work/adar:12485:72:
+
+12485 |   200   IF(K(I,1).GT.10.AND.K(I,1).LE.20) K(I,1)=K(I,1)-10              ADA12482
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 200 at (1)
+/work/adar:12502:72:
+
+12502 |   220   PLS(IS)=0.                                                      ADA12499
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+/work/adar:12582:72:
+
+12582 |   100   IF(CHAP(LEM:LEM).NE.' ') LEN=LEM                                ADA12579
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:12644:72:
+
+12644 |   110     IF(I.EQ.MSTU(70+J)) ISEP=1                                    ADA12641
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:12652:72:
+
+12652 |   130   PS(J)=PLU(0,J)                                                  ADA12649
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:12670:72:
+
+12670 |   140   IF(CHAN.NE.' ') WRITE(MSTU(11),6700) KF,CHAP,-KF,CHAN           ADA12667
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+/work/adar:12672:72:
+
+12672 |         DO 150 KFLA=1,8                                                 ADA12669
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+/work/adar:12673:72:
+
+12673 |         DO 150 KFLB=1,KFLA-(3-KFLS)/2                                   ADA12670
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+/work/adar:12677:72:
+
+12677 |   150   WRITE(MSTU(11),6700) KF,CHAP,-KF,CHAN                           ADA12674
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:12691:72:
+
+12691 |         DO 170 KFLB=1,8                                                 ADA12688
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 170 at (1)
+/work/adar:12696:72:
+
+12696 |   160   WRITE(MSTU(11),6700) KF,CHAP,-KF,CHAN                           ADA12693
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:12699:72:
+
+12699 |   170   WRITE(MSTU(11),6700) KF,CHAP                                    ADA12696
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:12702:72:
+
+12702 |         DO 190 KFLA=1,8                                                 ADA12699
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 190 at (1)
+/work/adar:12703:72:
+
+12703 |         DO 190 KFLB=1,KFLA                                              ADA12700
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 190 at (1)
+/work/adar:12742:72:
+
+12742 |   200   CALL LUNAME(KFDP(IDC,J),CHAD(J))                                ADA12739
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 200 at (1)
+/work/adar:12744:72:
+
+12744 |      &  (CHAD(J),J=1,5)                                                 ADA12741
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/adar:12752:72:
+
+12752 |   230   WRITE(MSTU(11),7200) I,MSTU(I),PARU(I),MSTJ(I),PARJ(I),PARF(I)  ADA12749
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+/work/adar:12823:72:
+
+12823 |      &  (KFDP(IDC,J),J=1,5)                                             ADA12820
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:12832:72:
+
+12832 |         DO 120 J=1,5                                                    ADA12829
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 120 at (1)
+/work/adar:12833:72:
+
+12833 |   120   KFDP(I,J)=0                                                     ADA12830
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:12945:72:
+
+12945 |   180   IF(CHTMP(LL:LL).NE.' ') LHIG=LL                                 ADA12942
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:13007:72:
+
+13007 |   210     WRITE(LFN,5600) CHBLK(ILIN)                                   ADA13004
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/adar:13024:72:
+
+13024 |   230   WRITE(LFN,5600) CHBLK(ILIN)                                     ADA13021
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+/work/adar:13106:72:
+
+13106 |   120     IF(K(I1,3).EQ.I2.AND.K(I1,1).GT.0.AND.K(I1,1).LE.20) KLU=KLU+1ADA13103
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:13167:72:
+
+13167 |   100   IF(K(I1,1).GT.0.AND.K(I1,1).LE.10) PLU=PLU+P(I1,J)              ADA13164
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:13171:72:
+
+13171 |         DO 110 I1=1,N                                                   ADA13168
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 110 at (1)
+/work/adar:13172:72:
+
+13172 |   110   IF(K(I1,1).GT.0.AND.K(I1,1).LE.10) PSUM(J1)=PSUM(J1)+P(I1,J1)   ADA13169
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:13176:72:
+
+13176 |   120   IF(K(I1,1).GT.0.AND.K(I1,1).LE.10) PLU=PLU+LUCHGE(K(I1,2))/3.   ADA13173
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:13235:72:
+
+13235 |       DO 100 J2=J1,3                                                    ADA13232
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 100 at (1)
+/work/adar:13236:72:
+
+13236 |   100 SM(J1,J2)=0.                                                      ADA13233
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:13252:72:
+
+13252 |       DO 110 J2=J1,3                                                    ADA13249
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 110 at (1)
+/work/adar:13253:72:
+
+13253 |   110 SM(J1,J2)=SM(J1,J2)+PWT*P(I,J1)*P(I,J2)                           ADA13250
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:13265:72:
+
+13265 |       DO 130 J2=J1,3                                                    ADA13262
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 130 at (1)
+/work/adar:13266:72:
+
+13266 |   130 SM(J1,J2)=SM(J1,J2)/PS                                            ADA13263
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:13288:72:
+
+13288 |       DO 140 J2=J1+1,3                                                  ADA13285
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 140 at (1)
+/work/adar:13290:72:
+
+13290 |   140 SV(J2,J1)=SM(J1,J2)                                               ADA13287
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+/work/adar:13293:72:
+
+13293 |       DO 150 J2=1,3                                                     ADA13290
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+/work/adar:13303:72:
+
+13303 |       DO 160 J2=1,3                                                     ADA13300
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 160 at (1)
+/work/adar:13317:72:
+
+13317 |       DO 170 J=1,3                                                      ADA13314
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 170 at (1)
+/work/adar:13318:72:
+
+13318 |   170 P(N+I,J)=SGN*P(N+I,J)/PA                                          ADA13315
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:13332:72:
+
+13332 |       DO 180 J=1,5                                                      ADA13329
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+/work/adar:13333:72:
+
+13333 |   180 V(I,J)=0.                                                         ADA13330
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:13409:72:
+
+13409 |   110 P(ILF,4)=0.                                                       ADA13406
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:13414:72:
+
+13414 |       DO 120 J=1,5                                                      ADA13411
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 120 at (1)
+/work/adar:13415:72:
+
+13415 |   120 P(ILF+1,J)=P(ILF,J)                                               ADA13412
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:13418:72:
+
+13418 |   140 P(ILF+1,J)=P(I,J)                                                 ADA13415
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+/work/adar:13423:72:
+
+13423 |   160 P(ILG,4)=0.                                                       ADA13420
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:13427:72:
+
+13427 |   170 TDI(J)=0.                                                         ADA13424
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:13431:72:
+
+13431 |       DO 180 J=1,4-ILD                                                  ADA13428
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+/work/adar:13432:72:
+
+13432 |   180 TDI(J)=TDI(J)+SGN*P(N+NP+ILF+3,J)                                 ADA13429
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:13436:72:
+
+13436 |       DO 190 J=1,4                                                      ADA13433
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 190 at (1)
+/work/adar:13437:72:
+
+13437 |   190 P(ILG+1,J)=P(ILG,J)                                               ADA13434
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+/work/adar:13440:72:
+
+13440 |   210 P(ILG+1,J)=TDI(J)                                                 ADA13437
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/adar:13453:72:
+
+13453 |   250 TPR(J)=0.                                                         ADA13450
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+/work/adar:13456:72:
+
+13456 |       DO 260 J=1,4-ILD                                                  ADA13453
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 260 at (1)
+/work/adar:13457:72:
+
+13457 |   260 TPR(J)=TPR(J)+SGN*P(I,J)                                          ADA13454
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+/work/adar:13467:72:
+
+13467 |   270   P(N+NP+ILD,J)=SGN*TPR(J)/(PS*THP)                               ADA13464
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 270 at (1)
+/work/adar:13472:72:
+
+13472 |   280 IF(IAGR.LT.MSTU(45).AND.ILG.LT.MIN(10,NC)) GOTO 230               ADA13469
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 280 at (1)
+/work/adar:13481:72:
+
+13481 |   290 THP=THP+P(I,5)*ABS(P(N+NP+3,1)*P(I,1)+P(N+NP+3,2)*P(I,2))         ADA13478
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+/work/adar:13492:72:
+
+13492 |       DO 300 J=1,5                                                      ADA13489
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 300 at (1)
+/work/adar:13494:72:
+
+13494 |   300 V(N+ILD,J)=0.                                                     ADA13491
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+/work/adar:13532:72:
+
+13532 |   100   PS(J)=0.                                                        ADA13529
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:13538:72:
+
+13538 |   110   P(I,5)=SQRT(P(I,1)**2+P(I,2)**2+P(I,3)**2)                      ADA13535
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:13565:72:
+
+13565 |   120 P(N+NP,J)=P(I,J)                                                  ADA13562
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:13571:72:
+
+13571 |   130 PS(J)=PS(J)+P(N+NP,J)                                             ADA13568
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:13576:72:
+
+13576 |       DO 150 J=1,5                                                      ADA13573
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+/work/adar:13577:72:
+
+13577 |   150 P(I+NP,J)=P(I,J)                                                  ADA13574
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:13597:72:
+
+13597 |   170 K(I,4)=0                                                          ADA13594
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:13602:72:
+
+13602 |   180   P(N+1,J)=0.                                                     ADA13599
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:13608:72:
+
+13608 |   190   P(N+1,J)=P(N+1,J)+P(I,J)                                        ADA13605
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+/work/adar:13625:72:
+
+13625 |   230 P(N+NPRE,J)=P(IMAX,J)                                             ADA13622
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+/work/adar:13638:72:
+
+13638 |   240   P(N+NPRE,J)=P(N+NPRE,J)+P(I,J)                                  ADA13635
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/adar:13655:72:
+
+13655 |   280     P(N+NPRE,J)=P(N+NPRE,J)+P(IMIN,J)                             ADA13652
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 280 at (1)
+/work/adar:13673:72:
+
+13673 |         DO 310 J=1,4                                                    ADA13670
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 310 at (1)
+/work/adar:13674:72:
+
+13674 |   310   V(I,J)=0.                                                       ADA13671
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 310 at (1)
+/work/adar:13686:72:
+
+13686 |   330   V(IMIN,J)=V(IMIN,J)+P(I,J)                                      ADA13683
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 330 at (1)
+/work/adar:13691:72:
+
+13691 |   350   P(I,J)=V(I,J)                                                   ADA13688
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 350 at (1)
+/work/adar:13693:72:
+
+13693 |   360   PSJT=PSJT+P(I,5)                                                ADA13690
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+/work/adar:13699:72:
+
+13699 |       DO 370 ITRY2=ITRY1+1,N+NJET                                       ADA13696
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 370 at (1)
+/work/adar:13713:72:
+
+13713 |   380   P(IREC,J)=P(IMIN1,J)+P(IMIN2,J)                                 ADA13710
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+/work/adar:13716:72:
+
+13716 |         DO 390 J=1,5                                                    ADA13713
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 390 at (1)
+/work/adar:13717:72:
+
+13717 |   390   P(I-1,J)=P(I,J)                                                 ADA13714
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 390 at (1)
+/work/adar:13722:72:
+
+13722 |   400     IF(IORI.GT.IDEL) K(I,4)=K(I,4)-1                              ADA13719
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 400 at (1)
+/work/adar:13730:72:
+
+13730 |   410   K(I,5)=0                                                        ADA13727
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+/work/adar:13732:72:
+
+13732 |   420   K(N+K(I,4),5)=K(N+K(I,4),5)+1                                   ADA13729
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+/work/adar:13735:72:
+
+13735 |   430   IF(K(I,5).EQ.0) IEMP=I                                          ADA13732
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 430 at (1)
+/work/adar:13752:72:
+
+13752 |   450       P(IJET,J)=P(IJET,J)-P(ISPL,J)                               ADA13749
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 450 at (1)
+/work/adar:13769:72:
+
+13769 |       DO 460 J=1,5                                                      ADA13766
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 460 at (1)
+/work/adar:13770:72:
+
+13770 |   460 V(I,J)=P(I,J)                                                     ADA13767
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 460 at (1)
+/work/adar:13783:72:
+
+13783 |   480 P(INEW,J)=V(IMAX,J)                                               ADA13780
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 480 at (1)
+/work/adar:13785:72:
+
+13785 |   490 K(IMAX,5)=INEW                                                    ADA13782
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+/work/adar:13801:72:
+
+13801 |   510 V(I,J)=0.                                                         ADA13798
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+/work/adar:13802:72:
+
+13802 |   520 IF(K(I,4).EQ.0) IEMP=I                                            ADA13799
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 520 at (1)
+/work/adar:13888:72:
+
+13888 |   130   IF(MSTU(53).EQ.2) P(IC,5)=PEF*COSH(P(IC,1))                     ADA13885
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:13955:72:
+
+13955 |   170   IF(K(IC,5).LT.0) K(IC,5)=-K(IC,5)                               ADA13952
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:13962:72:
+
+13962 |   180   IF(K(IC,5).LT.0) K(IC,5)=0                                      ADA13959
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:13965:72:
+
+13965 |   190   P(NJ,J)=0.                                                      ADA13962
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+/work/adar:13992:72:
+
+13992 |       DO 230 J=1,5                                                      ADA13989
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 230 at (1)
+/work/adar:13994:72:
+
+13994 |   230 V(N+I,J)=0.                                                       ADA13991
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+/work/adar:14005:72:
+
+14005 |   240   P(I,5)=0.                                                       ADA14002
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/adar:14008:72:
+
+14008 |   250   P(I,5)=SQRT(MAX(0.,P(I,4)**2-P(I,1)**2-P(I,2)**2-P(I,3)**2))    ADA14005
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+/work/adar:14038:72:
+
+14038 |   100 SM(J1,J2)=0.                                                      ADA14035
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:14039:72:
+
+14039 |       DO 110 J2=1,4                                                     ADA14036
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 110 at (1)
+/work/adar:14040:72:
+
+14040 |   110 PS(J1,J2)=0.                                                      ADA14037
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:14061:72:
+
+14061 |   120 P(N+NP,J)=P(I,J)                                                  ADA14058
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:14068:72:
+
+14068 |       DO 130 J2=J1,3                                                    ADA14065
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 130 at (1)
+/work/adar:14069:72:
+
+14069 |   130 SM(J1,J2)=SM(J1,J2)+P(I,J1)*P(I,J2)                               ADA14066
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:14072:72:
+
+14072 |   140 PS(3,J)=PS(3,J)+P(N+NP,J)                                         ADA14069
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+/work/adar:14086:72:
+
+14086 |       DO 160 J2=J1,3                                                    ADA14083
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 160 at (1)
+/work/adar:14087:72:
+
+14087 |   160 SM(J1,J2)=SM(J1,J2)/PSS                                           ADA14084
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:14098:72:
+
+14098 |       DO 170 J2=J1+1,3                                                  ADA14095
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 170 at (1)
+/work/adar:14099:72:
+
+14099 |   170 SM(J2,J1)=SM(J1,J2)                                               ADA14096
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:14102:72:
+
+14102 |       DO 180 J2=1,3                                                     ADA14099
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+/work/adar:14112:72:
+
+14112 |       DO 190 J2=1,3                                                     ADA14109
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 190 at (1)
+/work/adar:14130:72:
+
+14130 |       DO 200 J=1,4                                                      ADA14127
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 200 at (1)
+/work/adar:14131:72:
+
+14131 |   200 PS(IS,J)=PS(IS,J)+P(I,J)                                          ADA14128
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 200 at (1)
+/work/adar:14139:72:
+
+14139 |   220 PS(3,J)=PS(1,J)-PS(2,J)                                           ADA14136
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+/work/adar:14156:72:
+
+14156 |   240   PS(3-IS,J)=PS(3-IS,J)+P(IM,J)                                   ADA14153
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/adar:14206:72:
+
+14206 |   100 P(N+NP,J)=P(I,J)                                                  ADA14203
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:14229:72:
+
+14229 |       DO 120 I2=I1+1,N+NP                                               ADA14226
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 120 at (1)
+/work/adar:14307:72:
+
+14307 |           DO 120 J=0,10                                                 ADA14304
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 120 at (1)
+/work/adar:14308:72:
+
+14308 |   120     NPIS(I+1,J)=NPIS(I,J)                                         ADA14305
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:14313:72:
+
+14313 |   130     NPIS(IKFIS,J)=0                                               ADA14310
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:14368:72:
+
+14368 |      &  (NPIS(I,J)/FLOAT(NPIS(I,0)),J=1,10)                             ADA14365
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:14387:72:
+
+14387 |         DO 170 J=1,5                                                    ADA14384
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 170 at (1)
+/work/adar:14389:72:
+
+14389 |   170   V(I,J)=FAC*NPIS(I,J+5)                                          ADA14386
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:14394:72:
+
+14394 |   180   V(N+1,J)=0.                                                     ADA14391
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/adar:14464:72:
+
+14464 |           DO 210 J=1,4                                                  ADA14461
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 210 at (1)
+/work/adar:14465:72:
+
+14465 |   210     NPFS(IP+1,J)=NPFS(IP,J)                                       ADA14462
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/adar:14469:72:
+
+14469 |   220     NPFS(IKFFS,J)=0                                               ADA14466
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+/work/adar:14484:72:
+
+14484 |      &  FAC*(NPFS(I,1)+NPFS(I,2)+NPFS(I,3)+NPFS(I,4))                   ADA14481
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/adar:14497:72:
+
+14497 |   250   V(I,J)=0.                                                       ADA14494
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+/work/adar:14499:72:
+
+14499 |   260   V(I,5)=0.                                                       ADA14496
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+/work/adar:14504:72:
+
+14504 |   270   V(N+1,J)=0.                                                     ADA14501
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 270 at (1)
+/work/adar:14518:72:
+
+14518 |         DO 280 IB=1,10                                                  ADA14515
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 280 at (1)
+/work/adar:14519:72:
+
+14519 |         DO 280 IP=1,4                                                   ADA14516
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 280 at (1)
+/work/adar:14521:72:
+
+14521 |   280   FM2FM(IM,IB,IP)=0.                                              ADA14518
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 280 at (1)
+/work/adar:14551:72:
+
+14551 |   290   IYEP=IYEP+4**IB*(2*MOD(IYETA/2**IB,2)+MOD(IPHI/2**IB,2))        ADA14548
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+/work/adar:14566:72:
+
+14566 |   300     K(I1+1,1)=K(I1,1)                                             ADA14563
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+/work/adar:14570:72:
+
+14570 |   320     K(I1+1,2)=K(I1,2)                                             ADA14567
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 320 at (1)
+/work/adar:14574:72:
+
+14574 |   340     K(I1+1,3)=K(I1,3)                                             ADA14571
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 340 at (1)
+/work/adar:14585:72:
+
+14585 |         DO 370 IP=1,4                                                   ADA14582
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 370 at (1)
+/work/adar:14586:72:
+
+14586 |   370   FEVFM(IB,IP)=0.                                                 ADA14583
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 370 at (1)
+/work/adar:14592:72:
+
+14592 |         DO 380 I=NLOW+2,NUPP+1                                          ADA14589
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 380 at (1)
+/work/adar:14621:72:
+
+14621 |         DO 390 IP=1,4                                                   ADA14618
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 390 at (1)
+/work/adar:14630:72:
+
+14630 |   390   FM2FM(IM,IB,IP)=FM2FM(IM,IB,IP)+FEVFM(IB,IP)**2                 ADA14627
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 390 at (1)
+/work/adar:14643:72:
+
+14643 |         DO 420 IB=1,10                                                  ADA14640
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 420 at (1)
+/work/adar:14652:72:
+
+14652 |   410   FMOMS(IP)=SQRT(MAX(0.,FAC*(FAC*FM2FM(IM,IB,IP)-FMOMA(IP)**2)))  ADA14649
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+/work/adar:14654:72:
+
+14654 |      &  IP=1,4)                                                         ADA14651
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+/work/adar:14660:72:
+
+14660 |         DO 430 IB=1,10                                                  ADA14657
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 430 at (1)
+/work/adar:14671:72:
+
+14671 |         DO 430 IP=1,4                                                   ADA14668
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 430 at (1)
+/work/adar:14673:72:
+
+14673 |   430   V(I,IP+1)=SQRT(MAX(0.,FAC*(FAC*FM2FM(IM,IB,IP)-P(I,IP+1)**2)))  ADA14670
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 430 at (1)
+/work/adar:14678:72:
+
+14678 |   440   V(N+1,J)=0.                                                     ADA14675
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+/work/adar:14693:72:
+
+14693 |   450   FE2EA(J)=0.                                                     ADA14690
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 450 at (1)
+/work/adar:14730:72:
+
+14730 |   470   FEVEE(J)=0.                                                     ADA14727
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 470 at (1)
+/work/adar:14732:72:
+
+14732 |         DO 480 I2=NLOW+1,I1-1                                           ADA14729
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 480 at (1)
+/work/adar:14737:72:
+
+14737 |   480   FEVEE(ITHE)=FEVEE(ITHE)+FAC*P(I1,4)*P(I2,4)                     ADA14734
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 480 at (1)
+/work/adar:14744:72:
+
+14744 |   490   FE2EA(J)=FE2EA(J)+(FEVEE(51-J)-FEVEE(J))**2                     ADA14741
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+/work/adar:14759:72:
+
+14759 |      &  FEECA,FEESA                                                     ADA14756
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 500 at (1)
+/work/adar:14779:72:
+
+14779 |   510   V(I,5)=3.6*I                                                    ADA14776
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+/work/adar:14784:72:
+
+14784 |   520   V(N+1,J)=0.                                                     ADA14781
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 520 at (1)
+/work/adar:14812:72:
+
+14812 |   530   KFDM(IDS+1)=KFDM(IDS)                                           ADA14809
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+/work/adar:14844:72:
+
+14844 |           DO 590 I=0,8                                                  ADA14841
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 590 at (1)
+/work/adar:14845:72:
+
+14845 |   590     KFDC(IDC+1,I)=KFDC(IDC,I)                                     ADA14842
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+/work/adar:14849:72:
+
+14849 |   600     KFDC(IKFDC,I)=KFDM(I)                                         ADA14846
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 600 at (1)
+/work/adar:14865:72:
+
+14865 |   610   IF(CHAU(13:13).NE.' ') CHDC(I)(12:12)='?'                       ADA14862
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 610 at (1)
+/work/adar:14866:72:
+
+14866 |   620   WRITE(MSTU(11),6000) FAC*NPDC(IDC),(CHDC(I),I=1,KFDC(IDC,0))    ADA14863
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 620 at (1)
+/work/adar:14880:72:
+
+14880 |   630   V(IDC,J)=0.                                                     ADA14877
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 630 at (1)
+/work/adar:14886:72:
+
+14886 |   640   IF(I.GE.6) V(IDC,I-5)=KF                                        ADA14883
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 640 at (1)
+/work/adar:14887:72:
+
+14887 |   650   V(IDC,5)=FAC*NPDC(IDC)                                          ADA14884
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 650 at (1)
+/work/adar:14892:72:
+
+14892 |   660   V(N+1,J)=0.                                                     ADA14889
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 660 at (1)
+/work/adar:15052:72:
+
+15052 |   110 K(IP,3)=K(IP,3)+MIN(MSTJ(115)/2,1)+(MSTJ(115)/3)*(NC-1)           ADA15049
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:15141:72:
+
+15141 |   100   RVA=RVA+3.*RQCD*(0.5*VQ*(3.-VQ**2)*VF**2+VQ**3)                 ADA15138
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:15465:72:
+
+15465 |   110     IF(ABS(CUT-0.01*IY).LT.0.0001) IZA=IY                         ADA15462
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:15660:72:
+
+15660 |   120     IF(ABS(CUT-0.01*IY).LT.0.0001) IZA=IY                         ADA15657
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:16151:72:
+
+16151 |   110 K(IP,3)=K(IP,3)+(MSTJ(115)/2)+(KFLC/5)*(MSTJ(115)/3)*(NC-1)       ADA16148
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:16246:72:
+
+16246 |   100   PHEP(J,I)=P(I,J)                                                ADA16243
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+/work/adar:16248:72:
+
+16248 |   110   VHEP(J,I)=V(I,J)                                                ADA16245
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:16287:72:
+
+16287 |   130     JDAHEP(1,I2)=I                                                ADA16284
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:16321:72:
+
+16321 |   160   P(I,J)=PHEP(J,I)                                                ADA16318
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 160 at (1)
+/work/adar:16323:72:
+
+16323 |   170   V(I,J)=VHEP(J,I)                                                ADA16320
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+/work/adar:16421:72:
+
+16421 |   110   PSUM(J)=0.                                                      ADA16418
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+/work/adar:16434:72:
+
+16434 |         DO 120 J=1,4                                                    ADA16431
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 120 at (1)
+/work/adar:16435:72:
+
+16435 |   120   PSUM(J)=PSUM(J)+P(I,J)                                          ADA16432
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+/work/adar:16480:72:
+
+16480 |   130 PINI(J)=PLU(0,J)                                                  ADA16477
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/adar:16484:72:
+
+16484 |   140 PFIN(J)=PLU(0,J)                                                  ADA16481
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+/work/adar:16497:72:
+
+16497 |   150   IF(ABS(PFIN(J)-PINI(J)).GT.0001*PINI(4)) MERR=MERR+1            ADA16494
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adar:17030:7:
+
+ 3008 |       SUBROUTINE ARINIT(MODE)                                           ADAR3005
+      |       2~~~~~~~~~~~~~~~~
+......
+17030 |       SUBROUTINE ARINIT(MODE)                                           ADA17027
+      |       1~~~~~~~~~~~~~~~~
+Error: Global name 'arinit' at (1) is already being used as a SUBROUTINE at (2)
+/work/adar:18460:7:
+
+ 3162 |       SUBROUTINE AREXEC                                                 ADAR3159
+      |       2~~~~~~~~~~~~~~~~
+......
+18460 |       SUBROUTINE AREXEC                                                 ADA18457
+      |       1~~~~~~~~~~~~~~~~
+Error: Global name 'arexec' at (1) is already being used as a SUBROUTINE at (2)
+/work/adar:21920:4:
+
+21920 |   GJEINI: INITIALISATION OF LUDAT1,2,3,4,R FOR JETSET 7.36 PERFORMED.
+      |    1
+Error: Non-numeric character in statement label at (1)
+/work/adar:21921:3:
+
+21921 |  H1RN initialized from seed:       213123
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adar:21921:4:
+
+21921 |  H1RN initialized from seed:       213123
+      |    1
+Error: Invalid character in name at (1)
+/work/adar:21922:4:
+
+21922 |   BLOCK DATA for RAPGAP 1.00 initialised
+      |    1
+Error: Non-numeric character in statement label at (1)
+/work/adar:21922:8:
+
+21922 |   BLOCK DATA for RAPGAP 1.00 initialised
+      |        1
+Fatal Error: Coarrays disabled at (1), use '-fcoarray=' to enable
+compilation terminated.

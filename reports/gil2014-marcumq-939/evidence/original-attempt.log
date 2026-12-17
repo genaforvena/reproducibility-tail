@@ -1,0 +1,2 @@
+make_exit=2
+make: *** No rule to make target 'cons.f90', needed by 'cons.o'.  Stop.

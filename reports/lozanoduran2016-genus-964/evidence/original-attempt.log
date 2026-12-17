@@ -1,0 +1,8 @@
+
+Building genus for
+Compiler flags : -c -O3
+Linker flags : -O3
+compiling genusMod.f90
+/bin/sh: 1: nagfor: not found
+make: *** [Makefile:31: genusMod.o] Error 127
+make_exit=2

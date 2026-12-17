@@ -1,0 +1,10 @@
+== gfortran, authors source as shipped, no flags
+693.f:9357:72:
+
+ 9357 |       PROGRAM ROOTS
+      |                                                                        1
+......
+ 9534 |       PROGRAM TEST
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+compile_exit=1

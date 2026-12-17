@@ -1,0 +1,360 @@
+/work/adfk:1:2:
+
+    1 | ADFKRANLUXI.  ACCELERATION OF RANLUX.  K.G. HAMILTON, F. JAMES.         ADFK0000
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:68:72:
+
+   68 |   150 CALL RANLUX(RVEC,1000)                                                0067
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 150 at (1)
+/work/adfk:84:2:
+
+   84 | ---- The following is RANLUX2.FOR ----                                      0083
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:265:72:
+
+  265 |   195 TWOM24 = TWOM24 * 0.5                                                 0264
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 195 at (1)
+/work/adfk:425:2:
+
+  425 | ---- The following is LUXTST.OUT ----
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:427:3:
+
+  427 |  CALL RANLUX(RVEC,100)
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:428:2:
+
+  428 | RANLUX DEFAULT INITIALIZATION:    314159265
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:429:2:
+
+  429 | RANLUX DEFAULT LUXURY LEVEL =   3      p = 223
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:430:2:
+
+  430 | RANLUX default numbers   1-  5:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:431:12:
+
+  431 |           0.53981817  0.76155043  0.06029940  0.79600263  0.30631220
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:432:2:
+
+  432 | RANLUX default numbers 101-105:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:433:12:
+
+  433 |           0.43156743  0.03774416  0.24897110  0.00147784  0.90274453
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:435:3:
+
+  435 |  CALL RLUXGO(0,0,0,0)
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:436:2:
+
+  436 | RANLUX LUXURY LEVEL SET BY RLUXGO : 0     P=  24
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:437:2:
+
+  437 | RANLUX INITIALIZED BY RLUXGO FROM DEFAULT SEED
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:438:2:
+
+  438 | RANLUX luxury level 0,   1-  5:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:439:12:
+
+  439 |           0.53981817  0.76155043  0.06029940  0.79600263  0.30631220
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:440:2:
+
+  440 | RANLUX luxury level 0, 101-105:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:441:12:
+
+  441 |           0.41538775  0.05330932  0.58195311  0.91397446  0.67034441
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:443:4:
+
+  443 |   CALL RLUXGO(389,1,0,0)
+      |    1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:444:2:
+
+  444 | RANLUX LUXURY LEVEL SET BY RLUXGO : 4     P= 389
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:445:2:
+
+  445 | RANLUX INITIALIZED BY RLUXGO FROM SEEDS           1           0           0
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:446:2:
+
+  446 | RANLUX luxury p=389,   1-  5:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:447:12:
+
+  447 |           0.94589490  0.47347850  0.95152789  0.42971975  0.09127384
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:448:2:
+
+  448 | RANLUX luxury p=389, 101-105:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:449:12:
+
+  449 |           0.02618265  0.03775346  0.97274780  0.13302165  0.43126065
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:451:3:
+
+  451 |  CALL RLUXGO(75,0,0,0)
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:452:2:
+
+  452 | RANLUX P-VALUE SET BY RLUXGO TO:   75
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:453:2:
+
+  453 | RANLUX INITIALIZED BY RLUXGO FROM DEFAULT SEED
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:454:2:
+
+  454 | RANLUX luxury p= 75,   1-  5:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:455:12:
+
+  455 |           0.53981817  0.76155043  0.06029940  0.79600263  0.30631220
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:456:2:
+
+  456 | RANLUX luxury p= 75, 101-105:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:457:12:
+
+  457 |           0.25600731  0.23443210  0.59164381  0.59035838  0.07011414
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:459:3:
+
+  459 |  test restarting from the full vector
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:461:3:
+
+  461 |  current RANLUX status saved:
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:462:8:
+
+  462 |       16156027      16534309      15243811       2751687       6002207
+      |        1
+Error: Invalid character in name at (1)
+/work/adfk:463:9:
+
+  463 |        7979506       1301976       4567313       4305996       5872599
+      |         1
+Error: Invalid character in name at (1)
+/work/adfk:464:8:
+
+  464 |       12003090       2146823      12606367       4111505       5979640
+      |        1
+Error: Invalid character in name at (1)
+/work/adfk:465:8:
+
+  465 |       12739666      10489318      14036909      11729352       8061448
+      |        1
+Error: Invalid character in name at (1)
+/work/adfk:466:9:
+
+  466 |        7832659       6069758       3197719       1832730      75080216
+      |         1
+Error: Invalid character in name at (1)
+/work/adfk:467:2:
+
+  467 | RANLUX numbers 1- 5:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:468:12:
+
+  468 |           0.22617835  0..60655993  0.86417443  0.43920082  0.23382509
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:469:2:
+
+  469 | RANLUX numbers 101-105:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:470:12:
+
+  470 |           0.08107197  0.21466845  0.84856731  0.94078046  0.85626233
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:472:4:
+
+  472 |   previous RANLUX status will be restored
+      |    1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:473:2:
+
+  473 | FULL INITIALIZATION OF RANLUX WITH 25 INTEGERS:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:474:10:
+
+  474 |         16156027    16534309    15243811     2751687     6002207
+      |          1
+Error: Invalid character in name at (1)
+/work/adfk:475:11:
+
+  475 |          7979506     1301976     4567313     4305996     5872599
+      |           1
+Error: Invalid character in name at (1)
+/work/adfk:476:10:
+
+  476 |         12003090     2146823    12606367     4111505     5979640
+      |          1
+Error: Invalid character in name at (1)
+/work/adfk:477:10:
+
+  477 |         12739666    10489318    14036909    11729352     8061448
+      |          1
+Error: Invalid character in name at (1)
+/work/adfk:478:11:
+
+  478 |          7832659     6069758     3197719     1832730    75080216
+      |           1
+Error: Invalid character in name at (1)
+/work/adfk:479:2:
+
+  479 | RANLUX P-VALUE SET BY RLUXIN TO:   75
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:480:2:
+
+  480 | RANLUX numbers 1- 5:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:481:12:
+
+  481 |           0.22617835  0.60655993  0.86417443  0.43920082  0.23382509
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:482:2:
+
+  482 | RANLUX numbers 101-105:
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:483:12:
+
+  483 |           0.08107197  0.21466845  0.84856731  0.94078046  0.85626233
+      |            1
+Error: Invalid character in name at (1)
+/work/adfk:485:6:
+
+  485 |     test the restarting by skipping
+      |      1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:486:2:
+
+  486 | RANLUX LUXURY LEVEL SET BY RLUXGO : 4     P= 389
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:487:2:
+
+  487 | RANLUX INITIALIZED BY RLUXGO FROM SEEDS     7674985           0           0
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:488:3:
+
+  488 |  RLUXAT values =         4   7674985         0         0
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:488:57:
+
+  488 |  RLUXAT values =         4   7674985         0         0
+      |                                                         1
+Error: Integer too big for its kind at (1). This check can be disabled with the option '-fno-range-check'
+/work/adfk:489:3:
+
+  489 |  RLUXAT values =         4   7674985    161840         0
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:489:57:
+
+  489 |  RLUXAT values =         4   7674985    161840         0
+      |                                                         1
+Error: Integer too big for its kind at (1). This check can be disabled with the option '-fno-range-check'
+/work/adfk:490:3:
+
+  490 |  Next and 200th numbers are:  0.019648  0.590586
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:491:2:
+
+  491 | RANLUX LUXURY LEVEL SET BY RLUXGO : 4     P= 389
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:492:2:
+
+  492 | RANLUX INITIALIZED BY RLUXGO FROM SEEDS     7674985      161840           0
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:493:3:
+
+  493 |  Next and 200th numbers are:  0.019648  0.590586
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:495:2:
+
+  495 | The following should provoke an error message
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:496:2:
+
+  496 | RANLUX LUXURY LEVEL SET BY RLUXGO : 4     P= 389
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:497:2:
+
+  497 | RANLUX INITIALIZED BY RLUXGO FROM SEEDS       11111          31           0
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:498:3:
+
+  498 |  Error in RESTARTING with RLUXGO:
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/adfk:499:3:
+
+  499 |  The values      11111         31          0 cannot occur at luxury level    4
+      |   1
+Error: Non-numeric character in statement label at (1)

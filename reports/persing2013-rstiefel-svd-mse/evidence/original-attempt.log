@@ -1,0 +1,12 @@
+Original attempt: the Section 2.2 R statements published in arXiv:1304.3673v1 were transcribed without changing the model or sampler and run with the authors' rstiefel 1.0.1 package. The exact script is reports/persing2013-rstiefel-svd-mse/impl/published_example.R. Command in the sandbox:
+  export PATH=/work/r/bin:$PATH R_LIBS=/work/Rlib
+  Rscript --vanilla /work/published_example.R
+Environment: R 4.6.2, rstiefel 1.0.1; see environment-pins.txt and environment-linux-64.explicit. Both runs completed successfully.
+
+Attempt 1:
+VALUE posterior_mean_matrix_mse 0.13105291378470998
+
+Attempt 2:
+VALUE posterior_mean_matrix_mse 0.13105291378470998
+
+Full stdout/stderr are in attempt1.log and attempt2.log.

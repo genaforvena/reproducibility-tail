@@ -1,0 +1,1597 @@
+582.txt:2948:0:
+
+ 2948 |      4        18H GPSKCA SPACE CODE, I8 )                               GPSDR249
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:2950:21:
+
+ 2950 | 63000 FORMAT (28H0PROGRAM TERMINATED BY ERROR)                          GPSDR251
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:2953:87:
+
+ 2953 |      1        17H0REQUIRE AT LEAST , I8)                                GPSDR254
+      |                                                                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:2957:0:
+
+ 2957 |      2        33H0WOULD NEED A WORKSPACE OF LENGTH , I8)                GPSDR258
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3085:0:
+
+ 3085 |      8        28H         (INCLUDES DIAGONAL)       )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3090:0:
+
+ 3090 |      3        31H                NON-ZERO VALUES , 1X, 12A1 )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3093:87:
+
+ 3093 |      1        17H0REQUIRE AT LEAST , I8)
+      |                                                                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3096:87:
+
+ 3096 |      1        17H0REQUIRE AT LEAST , I8)
+      |                                                                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3100:0:
+
+ 3100 |      2        27H N AND NZ MUST BE POSITIVE. )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3106:0:
+
+ 3106 |      4        21H                 NZ =, I8 )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3259:113:
+
+ 3259 |      1        4H I =, I8 /  4H J =, I8)
+      |                                                                                                                 1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3264:0:
+
+ 3264 |      3        4H J =, I8)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3339:33:
+
+ 3339 | 63000 FORMAT (1H0 / 35H0PROGRAM CHECK IN SUBROUTINE GPSRPK )
+      |                                 1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3475:87:
+
+ 3475 |      1        17H0I, J, NEWI, NEWJ, 4I10)
+      |                                                                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3479:0:
+
+ 3479 |      2        20H0LENGTH REQUIRED IS , I8)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3510:0:
+
+ 3510 |      B        26H TRIANGLE PRINTED BY ROWS. / )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3689:0:
+
+ 3689 |      2        17H0LENGTH REQUIRED , I8)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3693:21:
+
+ 3693 | 63100 FORMAT (39H0INTERNAL DIAGNOSTIC -- PROGRAM FAILURE)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3697:21:
+
+ 3697 | 63200 FORMAT (34H0PROGRAM FAILURE, I, J, NEWI, NEWJ, 4I9)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3738:0:
+
+ 3738 |      C         9H ENTRIES. /)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3760:0:
+
+ 3760 |      4        36H INDEX        INDEX       REORDERING /
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+582.txt:3764:2:
+
+ 3764 | T
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3765:2:
+
+ 3765 | SYMMETRIC STRUCTURE (STANDARD TEST POWER SYSTEM - NEW ENGLAND)          BCSPWR01
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3766:9:
+
+ 3766 |        9    39    39      85      3 (16I5)        6 (16I5)        0 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3767:11:
+
+ 3767 |     1    4    8   11   14   17   21   23   25   27   31   33   35   37   39   41
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3768:10:
+
+ 3768 |    46   49   50   53   55   57   60   63   64   67   71   72   74   76   77   78
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3769:10:
+
+ 3769 |    79   80   81   82   83   84   85   86
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3770:11:
+
+ 3770 |     1    2   39    2    3   25   30    3    4   18    4   14   18    5    6    8
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3771:11:
+
+ 3771 |     6    7   11   31    7    8    8    9    9   39   10   11   13   32   11   12
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3772:10:
+
+ 3772 |    12   13   13   14   14   15   15   16   16   17   19   21   24   17   18   27
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3773:10:
+
+ 3773 |    18   19   20   33   20   34   21   22   22   23   35   23   24   36   24   25
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3774:10:
+
+ 3774 |    26   37   26   27   28   29   27   28   29   29   38   30   31   32   33   34
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3775:10:
+
+ 3775 |    35   36   37   38   39
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3776:4:
+
+ 3776 | 33.33               33.29               34.33               29.29
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3776:5:
+
+ 3776 | 33.33               33.29               34.33               29.29
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3777:4:
+
+ 3777 | 29.24               29.23               30.29               24.24
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3777:5:
+
+ 3777 | 29.24               29.23               30.29               24.24
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3778:4:
+
+ 3778 | 24.22               24.21               22.22               22.20
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3778:5:
+
+ 3778 | 24.22               24.21               22.22               22.20
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3779:4:
+
+ 3779 | 22.21               37.37               37.35               39.37
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3779:5:
+
+ 3779 | 22.21               37.37               37.35               39.37
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3780:4:
+
+ 3780 | 35.35               38.35               35.31               35.32
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3780:5:
+
+ 3780 | 35.35               38.35               35.31               35.32
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3781:4:
+
+ 3781 | 38.38               39.38               39.39               39.36
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3781:5:
+
+ 3781 | 38.38               39.38               39.39               39.36
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3782:4:
+
+ 3782 | 36.36               36.34               27.27               31.27
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3782:5:
+
+ 3782 | 36.36               36.34               27.27               31.27
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3783:4:
+
+ 3783 | 27.26               27.25               31.31               31.28
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3783:5:
+
+ 3783 | 27.26               27.25               31.31               31.28
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3784:4:
+
+ 3784 | 28.28               28.26               26.26               26.20
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3784:5:
+
+ 3784 | 28.28               28.26               26.26               26.20
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3785:4:
+
+ 3785 | 20.20               20.16               16.16               16.12
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3785:5:
+
+ 3785 | 20.20               20.16               16.16               16.12
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3786:4:
+
+ 3786 | 12.12               17.12               12.09               12.07
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3786:5:
+
+ 3786 | 12.12               17.12               12.09               12.07
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3787:4:
+
+ 3787 | 12.08               17.17               21.17               17.14
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3787:5:
+
+ 3787 | 12.08               17.17               21.17               17.14
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3788:4:
+
+ 3788 | 21.21               09.09               09.04               10.09
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3788:5:
+
+ 3788 | 21.21               09.09               09.04               10.09
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3789:4:
+
+ 3789 | 04.04               04.01               07.07               07.05
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3789:5:
+
+ 3789 | 04.04               04.01               07.07               07.05
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3790:4:
+
+ 3790 | 05.05               06.05               05.02               06.06
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3790:5:
+
+ 3790 | 05.05               06.05               05.02               06.06
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3791:4:
+
+ 3791 | 08.06               06.03               08.08               23.23
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3791:5:
+
+ 3791 | 08.06               06.03               08.08               23.23
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3792:4:
+
+ 3792 | 23.18               23.19               18.18               18.14
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3792:5:
+
+ 3792 | 23.18               23.19               18.18               18.14
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3793:4:
+
+ 3793 | 18.15               18.13               14.14               15.15
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3793:5:
+
+ 3793 | 18.15               18.13               14.14               15.15
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3794:4:
+
+ 3794 | 15.13               13.13               13.11               30.30
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3794:5:
+
+ 3794 | 15.13               13.13               13.11               30.30
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3795:4:
+
+ 3795 | 32.32               25.25               10.10               01.01
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3795:5:
+
+ 3795 | 32.32               25.25               10.10               01.01
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3796:4:
+
+ 3796 | 02.02               03.03               19.19               11.11
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3796:5:
+
+ 3796 | 02.02               03.03               19.19               11.11
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3797:4:
+
+ 3797 | 34.34
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3797:5:
+
+ 3797 | 34.34
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3798:2:
+
+ 3798 | T
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3799:2:
+
+ 3799 | SYMMETRIC TRIDIAGONAL OUT OF ORDER                                      TRIDIAGP
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3800:9:
+
+ 3800 |        9    05    05      09      1 (16I5)        1 (16I5)        3 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3801:11:
+
+ 3801 |     1    3    5    7    9   10
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3802:11:
+
+ 3802 |     1    3    2    4    3    5    4    5    5
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3803:4:
+
+ 3803 | 01.01               2.01                5.05                5.04
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3803:5:
+
+ 3803 | 01.01               2.01                5.05                5.04
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3804:3:
+
+ 3804 | 2.02                3.02                4.04                4.03
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3804:4:
+
+ 3804 | 2.02                3.02                4.04                4.03
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3805:3:
+
+ 3805 | 3.3
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3805:4:
+
+ 3805 | 3.3
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3806:2:
+
+ 3806 | F
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3807:2:
+
+ 3807 | SYMMETRIC STRUCTURE (STANDARD TEST POWER SYSTEM - NEW ENGLAND)          BCSPWR01
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3808:9:
+
+ 3808 |        9    39    39      85      3 (16I5)        6 (16I5)        0 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3809:11:
+
+ 3809 |     1    4    8   11   14   17   21   23   25   27   31   33   35   37   39   41
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3810:10:
+
+ 3810 |    46   49   50   53   55   57   60   63   64   67   71   72   74   76   77   78
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3811:10:
+
+ 3811 |    79   80   81   82   83   84   85   86
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3812:11:
+
+ 3812 |     1    2   39    2    3   25   30    3    4   18    4   14   18    5    6    8
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3813:11:
+
+ 3813 |     6    7   11   31    7    8    8    9    9   39   10   11   13   32   11   12
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3814:10:
+
+ 3814 |    12   13   13   14   14   15   15   16   16   17   19   21   24   17   18   27
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3815:10:
+
+ 3815 |    18   19   20   33   20   34   21   22   22   23   35   23   24   36   24   25
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3816:10:
+
+ 3816 |    26   37   26   27   28   29   27   28   29   29   38   30   31   32   33   34
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3817:10:
+
+ 3817 |    35   36   37   38   39
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3818:4:
+
+ 3818 | 32.32               32.29               35.32               29.29
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3818:5:
+
+ 3818 | 32.32               32.29               35.32               29.29
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3819:4:
+
+ 3819 | 29.24               29.25               31.29               24.24
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3819:5:
+
+ 3819 | 29.24               29.25               31.29               24.24
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3820:4:
+
+ 3820 | 24.23               24.19               23.23               23.18
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3820:5:
+
+ 3820 | 24.23               24.19               23.23               23.18
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3821:4:
+
+ 3821 | 23.19               37.37               37.34               39.37
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3821:5:
+
+ 3821 | 23.19               37.37               37.34               39.37
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3822:4:
+
+ 3822 | 34.34               36.34               34.30               34.33
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3822:5:
+
+ 3822 | 34.34               36.34               34.30               34.33
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3823:4:
+
+ 3823 | 36.36               39.36               39.39               39.38
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3823:5:
+
+ 3823 | 36.36               39.36               39.39               39.38
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3824:4:
+
+ 3824 | 38.38               38.35               28.28               30.28
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3824:5:
+
+ 3824 | 38.38               38.35               28.28               30.28
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3825:4:
+
+ 3825 | 28.22               28.26               30.30               30.27
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3825:5:
+
+ 3825 | 28.22               28.26               30.30               30.27
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3826:4:
+
+ 3826 | 27.27               27.22               22.22               22.18
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3826:5:
+
+ 3826 | 27.27               27.22               22.22               22.18
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3827:4:
+
+ 3827 | 18.18               18.13               13.13               13.11
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3827:5:
+
+ 3827 | 18.18               18.13               13.13               13.11
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3828:4:
+
+ 3828 | 11.11               14.11               11.07               11.08
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3828:5:
+
+ 3828 | 11.11               14.11               11.07               11.08
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3829:4:
+
+ 3829 | 11.09               14.14               19.14               16.14
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3829:5:
+
+ 3829 | 11.09               14.14               19.14               16.14
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3830:4:
+
+ 3830 | 19.19               07.07               07.04               10.07
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3830:5:
+
+ 3830 | 19.19               07.07               07.04               10.07
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3831:4:
+
+ 3831 | 04.04               04.01               08.08               08.05
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3831:5:
+
+ 3831 | 04.04               04.01               08.08               08.05
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3832:4:
+
+ 3832 | 05.05               06.05               05.02               06.06
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3832:5:
+
+ 3832 | 05.05               06.05               05.02               06.06
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3833:4:
+
+ 3833 | 09.06               06.03               09.09               25.25
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3833:5:
+
+ 3833 | 09.06               06.03               09.09               25.25
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3834:4:
+
+ 3834 | 25.20               25.21               20.20               20.16
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3834:5:
+
+ 3834 | 25.20               25.21               20.20               20.16
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3835:4:
+
+ 3835 | 20.17               20.15               16.16               17.17
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3835:5:
+
+ 3835 | 20.17               20.15               16.16               17.17
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3836:4:
+
+ 3836 | 17.15               15.15               15.12               31.31
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3836:5:
+
+ 3836 | 17.15               15.15               15.12               31.31
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3837:4:
+
+ 3837 | 33.33               26.26               10.10               01.01
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3837:5:
+
+ 3837 | 33.33               26.26               10.10               01.01
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3838:4:
+
+ 3838 | 02.02               03.03               21.21               12.12
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3838:5:
+
+ 3838 | 02.02               03.03               21.21               12.12
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3839:4:
+
+ 3839 | 35.35
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3839:5:
+
+ 3839 | 35.35
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3840:2:
+
+ 3840 | F
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3841:2:
+
+ 3841 | SYMMETRIC TRIDIAGONAL OUT OF ORDER                                      TRIDIAGB
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3842:9:
+
+ 3842 |        9    05    05      09      1 (16I5)        1 (16I5)        3 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3843:11:
+
+ 3843 |     1    3    5    7    9   10
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3844:11:
+
+ 3844 |     1    3    2    4    3    5    4    5    5
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3845:4:
+
+ 3845 | 01.01               02.01               05.05               05.04
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3845:5:
+
+ 3845 | 01.01               02.01               05.05               05.04
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3846:4:
+
+ 3846 | 02.02               03.02               04.04               04.03
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3846:5:
+
+ 3846 | 02.02               03.02               04.04               04.03
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3847:4:
+
+ 3847 | 03.03
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3847:5:
+
+ 3847 | 03.03
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3848:2:
+
+ 3848 | F
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3849:2:
+
+ 3849 | DENSE MATRIX, 6 BY 6                                                    DENSBAND
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3850:9:
+
+ 3850 |        6    06    06      21      3 ( 6I5)        6 ( 6I5)        0 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3851:11:
+
+ 3851 |     1    7   12   16   19   21
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3852:5:
+
+ 3852 |    22
+      |     1
+Error: Statement label without statement at (1)
+582.txt:3853:11:
+
+ 3853 |     1    2    3    4    5    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3854:11:
+
+ 3854 |     2    3    4    5    6    3
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3855:11:
+
+ 3855 |     4    5    6    4    5    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3856:11:
+
+ 3856 |     5    6    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3857:4:
+
+ 3857 | 01.01               06.01               02.01               03.01
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3857:5:
+
+ 3857 | 01.01               06.01               02.01               03.01
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3858:4:
+
+ 3858 | 04.01               05.01               06.06               06.02
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3858:5:
+
+ 3858 | 04.01               05.01               06.06               06.02
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3859:4:
+
+ 3859 | 06.03               06.04               06.05               02.02
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3859:5:
+
+ 3859 | 06.03               06.04               06.05               02.02
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3860:4:
+
+ 3860 | 03.02               04.02               05.02               03.03
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3860:5:
+
+ 3860 | 03.02               04.02               05.02               03.03
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3861:4:
+
+ 3861 | 04.03               05.03               04.04               05.04
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3861:5:
+
+ 3861 | 04.03               05.03               04.04               05.04
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3862:4:
+
+ 3862 | 05.05
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3862:5:
+
+ 3862 | 05.05
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3863:2:
+
+ 3863 | F
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3864:2:
+
+ 3864 | DIAGONAL MATRIX, 6 BY 6                                                 DIAGBAND
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3865:9:
+
+ 3865 |        6    06    06      06      3 ( 6I5)        6 ( 6I5)        0 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3866:11:
+
+ 3866 |     1    2    3    4    5    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3867:5:
+
+ 3867 |     7
+      |     1
+Error: Statement label without statement at (1)
+582.txt:3868:11:
+
+ 3868 |     1    2    3    4    5    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3869:4:
+
+ 3869 | 01.01               02.02               03.03               04.04
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3869:5:
+
+ 3869 | 01.01               02.02               03.03               04.04
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3870:4:
+
+ 3870 | 05.05               06.06
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3870:5:
+
+ 3870 | 05.05               06.06
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3871:2:
+
+ 3871 | T
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3872:2:
+
+ 3872 | DENSE MATRIX, 6 BY 6                                                    DENSPROF
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3873:9:
+
+ 3873 |        6    06    06      21      3 ( 6I5)        6 ( 6I5)        0 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3874:11:
+
+ 3874 |     1    7   12   16   19   21
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3875:5:
+
+ 3875 |    22
+      |     1
+Error: Statement label without statement at (1)
+582.txt:3876:11:
+
+ 3876 |     1    2    3    4    5    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3877:11:
+
+ 3877 |     2    3    4    5    6    3
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3878:11:
+
+ 3878 |     4    5    6    4    5    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3879:11:
+
+ 3879 |     5    6    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3880:4:
+
+ 3880 | 01.01               06.01               02.01               03.01
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3880:5:
+
+ 3880 | 01.01               06.01               02.01               03.01
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3881:4:
+
+ 3881 | 04.01               05.01               06.06               06.02
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3881:5:
+
+ 3881 | 04.01               05.01               06.06               06.02
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3882:4:
+
+ 3882 | 06.03               06.04               06.05               02.02
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3882:5:
+
+ 3882 | 06.03               06.04               06.05               02.02
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3883:4:
+
+ 3883 | 03.02               04.02               05.02               03.03
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3883:5:
+
+ 3883 | 03.02               04.02               05.02               03.03
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3884:4:
+
+ 3884 | 04.03               05.03               04.04               05.04
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3884:5:
+
+ 3884 | 04.03               05.03               04.04               05.04
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3885:4:
+
+ 3885 | 05.05
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3885:5:
+
+ 3885 | 05.05
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3886:2:
+
+ 3886 | T
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3887:2:
+
+ 3887 | DIAGONAL MATRIX, 6 BY 6                                                 DIAGPROF
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3888:9:
+
+ 3888 |        6    06    06      06      3 ( 6I5)        6 ( 6I5)        0 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3889:11:
+
+ 3889 |     1    2    3    4    5    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3890:5:
+
+ 3890 |     7
+      |     1
+Error: Statement label without statement at (1)
+582.txt:3891:11:
+
+ 3891 |     1    2    3    4    5    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3892:4:
+
+ 3892 | 01.01               02.02               03.03               04.04
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3892:5:
+
+ 3892 | 01.01               02.02               03.03               04.04
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3893:4:
+
+ 3893 | 05.05               06.06
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3893:5:
+
+ 3893 | 05.05               06.06
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3894:2:
+
+ 3894 | T
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3895:2:
+
+ 3895 | ARROW MATRIX, 10 BY 10                                                  ARROWPRF
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3896:9:
+
+ 3896 |        9    10    10      19      3 (16I5)        6 (16I5)        0 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3897:10:
+
+ 3897 |     1   11   12   13   14   15   16   17   18   19   20
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3898:11:
+
+ 3898 |     1    2    3    4    5    6    7    8    9   10    2    3    4    5    6    7
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3899:11:
+
+ 3899 |     8    9   10
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3900:3:
+
+ 3900 | 6.06                 6.01                 7.06                 6.02
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3900:4:
+
+ 3900 | 6.06                 6.01                 7.06                 6.02
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3901:3:
+
+ 3901 | 8.06                 6.03                 9.06                 6.04
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3901:4:
+
+ 3901 | 8.06                 6.03                 9.06                 6.04
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3902:4:
+
+ 3902 | 10.06                6.05                 1.01                 7.07
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3902:5:
+
+ 3902 | 10.06                6.05                 1.01                 7.07
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3903:3:
+
+ 3903 | 2.02                 8.08                 3.03                 9.09
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3903:4:
+
+ 3903 | 2.02                 8.08                 3.03                 9.09
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3904:3:
+
+ 3904 | 4.04                 10.10                05.05
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3904:4:
+
+ 3904 | 4.04                 10.10                05.05
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3905:2:
+
+ 3905 | F
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3906:2:
+
+ 3906 | ARROW MATRIX, 10 BY 10                                                  ARROWBND
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3907:9:
+
+ 3907 |        9    10    10      19      3 (16I5)        6 (16I5)        0 (4E20.12)
+      |         1
+Error: Invalid character in name at (1)
+582.txt:3908:10:
+
+ 3908 |     1   11   12   13   14   15   16   17   18   19   20
+      |          1
+Error: Invalid character in name at (1)
+582.txt:3909:11:
+
+ 3909 |     1    2    3    4    5    6    7    8    9   10    2    3    4    5    6    7
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3910:11:
+
+ 3910 |     8    9   10
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3911:3:
+
+ 3911 | 6.06                 6.01                 7.06                 6.02
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3911:4:
+
+ 3911 | 6.06                 6.01                 7.06                 6.02
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3912:3:
+
+ 3912 | 8.06                 6.03                 9.06                 6.04
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3912:4:
+
+ 3912 | 8.06                 6.03                 9.06                 6.04
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3913:4:
+
+ 3913 | 10.06                6.05                 1.01                 7.07
+      |    1
+Error: Non-numeric character in statement label at (1)
+582.txt:3913:5:
+
+ 3913 | 10.06                6.05                 1.01                 7.07
+      |     1
+Error: Invalid character in name at (1)
+582.txt:3914:3:
+
+ 3914 | 2.02                 8.08                 3.03                 9.09
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3914:4:
+
+ 3914 | 2.02                 8.08                 3.03                 9.09
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3915:3:
+
+ 3915 | 4.04                 10.10                05.05
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3915:4:
+
+ 3915 | 4.04                 10.10                05.05
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3916:2:
+
+ 3916 | T
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3917:2:
+
+ 3917 | ONE BY ONE MATRIX                                                       1BY1PROF
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3918:14:
+
+ 3918 |             01    01      01        (16I5)          (16I5)          (4E20.12)
+      |              1
+Error: Invalid character in name at (1)
+582.txt:3919:11:
+
+ 3919 |     1    2
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3920:5:
+
+ 3920 |     1
+      |     1
+Error: Statement label without statement at (1)
+582.txt:3921:3:
+
+ 3921 | 1.01
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3921:4:
+
+ 3921 | 1.01
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3922:2:
+
+ 3922 | F
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3923:2:
+
+ 3923 | ONE BY ONE MATRIX                                                       1BY1BAND
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3924:14:
+
+ 3924 |             01    01      01        (16I5)          (16I5)          (4E20.12)
+      |              1
+Error: Invalid character in name at (1)
+582.txt:3925:11:
+
+ 3925 |     1    2
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3926:5:
+
+ 3926 |     1
+      |     1
+Error: Statement label without statement at (1)
+582.txt:3927:3:
+
+ 3927 | 1.01
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3927:4:
+
+ 3927 | 1.01
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3928:2:
+
+ 3928 | T
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3929:2:
+
+ 3929 | TRIDIAGONAL MATRIX PLUS CORNER ELEMENTS (6 BY 6)                        PERIODPR
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3930:14:
+
+ 3930 |             06    06      12        (16I5)          (16I5)          (4E20.12)
+      |              1
+Error: Invalid character in name at (1)
+582.txt:3931:11:
+
+ 3931 |     1    4    6    8   10   12   13
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3932:11:
+
+ 3932 |     1    2    6    2    3    3    4    4    5    5    6    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3933:3:
+
+ 3933 | 1.01                2.01                3.01                2.02
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3933:4:
+
+ 3933 | 1.01                2.01                3.01                2.02
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3934:3:
+
+ 3934 | 4.02                4.04                6.04                6.06
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3934:4:
+
+ 3934 | 4.02                4.04                6.04                6.06
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3935:3:
+
+ 3935 | 6.05                5.05                5.03                3.03
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3935:4:
+
+ 3935 | 6.05                5.05                5.03                3.03
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3936:2:
+
+ 3936 | F
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3937:2:
+
+ 3937 | TRIDIAGONAL MATRIX PLUS CORNER ELEMENTS (6 BY 6)                        PERIODBD
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3938:14:
+
+ 3938 |             06    06      12        (16I5)          (16I5)          (4E20.12)
+      |              1
+Error: Invalid character in name at (1)
+582.txt:3939:11:
+
+ 3939 |     1    4    6    8   10   12   13
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3940:11:
+
+ 3940 |     1    2    6    2    3    3    4    4    5    5    6    6
+      |           1
+Error: Invalid character in name at (1)
+582.txt:3941:3:
+
+ 3941 | 1.01                2.01                3.01                2.02
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3941:4:
+
+ 3941 | 1.01                2.01                3.01                2.02
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3942:3:
+
+ 3942 | 4.02                4.04                6.04                6.06
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3942:4:
+
+ 3942 | 4.02                4.04                6.04                6.06
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3943:3:
+
+ 3943 | 6.05                5.05                5.03                3.03
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3943:4:
+
+ 3943 | 6.05                5.05                5.03                3.03
+      |    1
+Error: Invalid character in name at (1)
+582.txt:3944:2:
+
+ 3944 | T
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3945:2:
+
+ 3945 | STOPPER -- N = 0 SHOULD CAUSE PROGRAM TO HALT                           ZEROSTOP
+      |  1
+Error: Non-numeric character in statement label at (1)
+582.txt:3949:3:
+
+ 3949 | 1G I B B S  -  P O O L E  -  S T O C K M E Y E R
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3950:3:
+
+ 3950 | 0B A N D W I D T H  /  P R O F I L E   R E D U C T I O N
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3951:6:
+
+ 3951 | 0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+582.txt:3951:1:
+
+ 3951 | 0
+      | 1
+Error: Statement label without statement at (1)
+582.txt:3952:3:
+
+ 3952 | 0MATRIX TITLE
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3954:3:
+
+ 3954 | 0MATRIX LABEL
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3956:6:
+
+ 3956 | 0       REORDERING TO REDUCE   PROFILE
+      |      1
+Warning: Zero is not a valid statement label at (1)
+582.txt:3958:3:
+
+ 3958 |  NONZEROES IN LOWER TRIANGLE        85
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3960:3:
+
+ 3960 | 0VARIABLE FORMATS FOR ADJACENCY AND NUMERIC DATA
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3964:3:
+
+ 3964 | 0R E O R D E R I N G    S T A T I S T I C S
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3965:3:
+
+ 3965 |  ------------------------------------------
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3967:6:
+
+ 3967 | 0        BANDWIDTH       6
+      |      1
+Warning: Zero is not a valid statement label at (1)
+582.txt:3969:3:
+
+ 3969 |  GPSKCA ERROR CODE       0
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3970:3:
+
+ 3970 |  GPSKCA SPACE CODE     156
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3971:3:
+
+ 3971 | 0R E O R D E R I N G
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3972:3:
+
+ 3972 |  -------------------
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3973:3:
+
+ 3973 | 0(VECTOR RESULTS FROM GPSKCA)
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3974:3:
+
+ 3974 | 0ORIGINAL   REORDERED     INVERSE OF
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3975:3:
+
+ 3975 |  INDEX        INDEX       REORDERING
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:3976:8:
+
+ 3976 |       1          33             34
+      |        1
+Error: Invalid character in name at (1)
+582.txt:3977:8:
+
+ 3977 |       2          29             35
+      |        1
+Error: Invalid character in name at (1)
+582.txt:3978:8:
+
+ 3978 |       3          24             36
+      |        1
+Error: Invalid character in name at (1)
+582.txt:3979:8:
+
+ 3979 |       4          22             20
+      |        1
+Error: Invalid character in name at (1)
+582.txt:3980:8:
+
+ 3980 |       5          37             22
+      |        1
+Error: Invalid character in name at (1)
+582.txt:3981:8:
+
+ 3981 |       6          35             23
+      |        1
+Error: Invalid character in name at (1)
+582.txt:3982:8:
+
+ 3982 |       7          38             21
+      |        1
+Error: Invalid character in name at (1)
+582.txt:3983:8:
+
+ 3983 |       8          39             24
+      |        1
+Error: Invalid character in name at (1)
+582.txt:3984:8:
+
+ 3984 |       9          36             19
+      |        1
+Error: Invalid character in name at (1)
+582.txt:4015:6:
+
+ 4015 | 0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+582.txt:4015:1:
+
+ 4015 | 0
+      | 1
+Error: Statement label without statement at (1)
+582.txt:4016:3:
+
+ 4016 | 0E N V E L O P E    O U T P U T
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:4017:3:
+
+ 4017 |  ------------------------------
+      |   1
+Error: Non-numeric character in statement label at (1)
+582.txt:4019:6:
+
+ 4019 | 0          N =      39
+      |      1
+Warning: Zero is not a valid statement label at (1)
+582.txt:2816:72:
+
+ 2816 |      2            MXREQD, GPSWLN, GPSWRK, IREQD                         GPSDR117
+      |                                                                        1
+......
+ 4019 | 0          N =      39
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+compile_exit=1

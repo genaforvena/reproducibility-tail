@@ -1,0 +1,2046 @@
+opkdmain.f:1352:41:
+
+ 1352 |  80     RWORK(I+LSAVF-1) = RWORK(I+LWM-1)
+      |                                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkdmain.f:1361:24:
+
+ 1361 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:1395:29:
+
+ 1395 |  115    RWORK(I+LYH-1) = Y(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkdmain.f:1402:47:
+
+ 1402 |  120    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkdmain.f:1426:30:
+
+ 1426 |  130    TOL = MAX(TOL,RTOL(I))
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkdmain.f:1447:42:
+
+ 1447 |  190    RWORK(I+LF0-1) = H0*RWORK(I+LF0-1)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:1498:47:
+
+ 1498 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:1566:29:
+
+ 1566 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:1636:29:
+
+ 1636 |  590    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+opkdmain.f:3216:34:
+
+ 3216 |  72       RWORK(J) = RWORK(J+LYHD)
+      |                                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 72 at (1)
+opkdmain.f:3220:34:
+
+ 3220 |  76       RWORK(I) = RWORK(I+LYHD)
+      |                                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 76 at (1)
+opkdmain.f:3230:47:
+
+ 3230 |  82     RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 82 at (1)
+opkdmain.f:3253:24:
+
+ 3253 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:3275:29:
+
+ 3275 |  105    RWORK(I+LYH-1) = Y(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 105 at (1)
+opkdmain.f:3284:47:
+
+ 3284 |  110    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkdmain.f:3348:30:
+
+ 3348 |  130    TOL = MAX(TOL,RTOL(I))
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkdmain.f:3369:42:
+
+ 3369 |  190    RWORK(I+LF0-1) = H0*RWORK(I+LF0-1)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:3420:47:
+
+ 3420 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:3488:29:
+
+ 3488 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:3573:29:
+
+ 3573 |  590    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+opkdmain.f:4917:24:
+
+ 4917 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:4954:29:
+
+ 4954 |  115    RWORK(I+LYH-1) = Y(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkdmain.f:4961:47:
+
+ 4961 |  120    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkdmain.f:4988:30:
+
+ 4988 |  130    TOL = MAX(TOL,RTOL(I))
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkdmain.f:5009:42:
+
+ 5009 |  190    RWORK(I+LF0-1) = H0*RWORK(I+LF0-1)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:5065:47:
+
+ 5065 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:5156:29:
+
+ 5156 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:5244:29:
+
+ 5244 |  590    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+opkdmain.f:6697:24:
+
+ 6697 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:6734:29:
+
+ 6734 |  115    RWORK(I+LYH-1) = Y(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkdmain.f:6741:47:
+
+ 6741 |  120    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkdmain.f:6768:30:
+
+ 6768 |  130    TOL = MAX(TOL,RTOL(I))
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkdmain.f:6789:42:
+
+ 6789 |  190    RWORK(I+LF0-1) = H0*RWORK(I+LF0-1)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:6873:47:
+
+ 6873 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:6977:29:
+
+ 6977 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:7068:29:
+
+ 7068 |  590    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+opkdmain.f:8486:41:
+
+ 8486 |  80     RWORK(I+LSAVF-1) = RWORK(I+LWM-1)
+      |                                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkdmain.f:8494:24:
+
+ 8494 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:8537:29:
+
+ 8537 |  115    RWORK(I+LYH-1) = Y(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkdmain.f:8544:47:
+
+ 8544 |  120    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkdmain.f:8568:30:
+
+ 8568 |  130    TOL = MAX(TOL,RTOL(I))
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkdmain.f:8589:42:
+
+ 8589 |  190    RWORK(I+LF0-1) = H0*RWORK(I+LF0-1)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:8684:47:
+
+ 8684 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:8752:29:
+
+ 8752 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:8835:29:
+
+ 8835 |  590    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+opkdmain.f:10358:41:
+
+10358 |  80     RWORK(I+LSAVF-1) = RWORK(I+LWM-1)
+      |                                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkdmain.f:10366:24:
+
+10366 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:10411:29:
+
+10411 |  115    RWORK(I+LYH-1) = Y(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkdmain.f:10418:47:
+
+10418 |  120    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkdmain.f:10431:42:
+
+10431 |  190    RWORK(I+LF0-1) = H0*RWORK(I+LF0-1)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:10554:47:
+
+10554 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:10635:29:
+
+10635 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:10723:29:
+
+10723 |  590    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+opkdmain.f:12165:33:
+
+12165 |  80     YDOTI(I) = RWORK(I+LWM-1)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkdmain.f:12174:24:
+
+12174 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:12214:33:
+
+12214 |  115        RWORK(I+LYH-1) = Y(I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkdmain.f:12219:38:
+
+12219 |  125        RWORK(I+LYD0-1) = YDOTI(I)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+opkdmain.f:12227:47:
+
+12227 |  135    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 135 at (1)
+opkdmain.f:12251:30:
+
+12251 |  140    TOL = MAX(TOL,RTOL(I))
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+opkdmain.f:12272:44:
+
+12272 |  190    RWORK(I+LYD0-1) = H0*RWORK(I+LYD0-1)
+      |                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:12323:47:
+
+12323 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:12396:29:
+
+12396 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:12494:30:
+
+12494 |  585     Y(I) = RWORK(I+LYH-1)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 585 at (1)
+opkdmain.f:12506:29:
+
+12506 |  592    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 592 at (1)
+opkdmain.f:13964:33:
+
+13964 |  80     YDOTI(I) = RWORK(I+LWM-1)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkdmain.f:13973:24:
+
+13973 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:14013:33:
+
+14013 |   115       RWORK(I+LYH-1) = Y(I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkdmain.f:14018:38:
+
+14018 |   125       RWORK(I+LYD0-1) = YDOTI(I)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+opkdmain.f:14026:47:
+
+14026 |  135    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 135 at (1)
+opkdmain.f:14050:30:
+
+14050 |  140    TOL = MAX(TOL,RTOL(I))
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+opkdmain.f:14071:44:
+
+14071 |  190    RWORK(I+LYD0-1) = H0*RWORK(I+LYD0-1)
+      |                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:14122:47:
+
+14122 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:14195:29:
+
+14195 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:14293:30:
+
+14293 |  585     Y(I) = RWORK(I+LYH-1)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 585 at (1)
+opkdmain.f:14305:29:
+
+14305 |  592    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 592 at (1)
+opkdmain.f:16009:34:
+
+16009 |  72       RWORK(J) = RWORK(J+LYHD)
+      |                                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 72 at (1)
+opkdmain.f:16013:34:
+
+16013 |  76       RWORK(I) = RWORK(I+LYHD)
+      |                                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 76 at (1)
+opkdmain.f:16022:47:
+
+16022 |  82     RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 82 at (1)
+opkdmain.f:16044:35:
+
+16044 |  92     YDOTI(I) = RWORK(I+LSAVF-1)
+      |                                   1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 92 at (1)
+opkdmain.f:16051:24:
+
+16051 |  95     RWORK(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+opkdmain.f:16074:29:
+
+16074 |  105    RWORK(I+LYH-1) = Y(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 105 at (1)
+opkdmain.f:16079:34:
+
+16079 |  106    RWORK(I+LYD0-1) = YDOTI(I)
+      |                                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 106 at (1)
+opkdmain.f:16085:47:
+
+16085 |  110    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkdmain.f:16150:30:
+
+16150 |  140    TOL = MAX(TOL,RTOL(I))
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+opkdmain.f:16171:44:
+
+16171 |  190    RWORK(I+LYD0-1) = H0*RWORK(I+LYD0-1)
+      |                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+opkdmain.f:16222:47:
+
+16222 |  260    RWORK(I+LEWT-1) = 1.0D0/RWORK(I+LEWT-1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkdmain.f:16296:29:
+
+16296 |  410    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkdmain.f:16409:30:
+
+16409 |  585     Y(I) = RWORK(I+LYH-1)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 585 at (1)
+opkdmain.f:16421:29:
+
+16421 |  592    Y(I) = RWORK(I+LYH-1)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 592 at (1)
+opkdmain.f:3445:49:
+
+ 1523 |      1   RWORK(LSAVF), RWORK(LACOR), RWORK(LWM), IWORK(LIWM),
+      |                                                 2
+......
+ 3445 |      1   RWORK(LSAVF), RWORK(LACOR), RWORK(LWM), RWORK(LWM),
+      |                                                 1
+Error: Type mismatch between actual argument at (1) and actual argument at (2) (REAL(8)/INTEGER(4)).
+opkdmain.f:16250:9:
+
+12351 |      2   IWORK(LIWM), RES, ADDA, JAC, DPREPJI, DSOLSY )
+      |         2
+......
+16250 |      2   RWORK(LWM), RES, ADDA, JAC, DPRJIS, DSOLSS )
+      |         1
+Error: Type mismatch between actual argument at (1) and actual argument at (2) (REAL(8)/INTEGER(4)).
+opkda1.f:123:39:
+
+  123 |  110      PC(I) = PC(I-1) + FNQM1*PC(I)
+      |                                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:132:41:
+
+  132 |  120      XPIN = XPIN + TSIGN*PC(I)/(I+1)
+      |                                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:137:39:
+
+  137 |  130      ELCO(I+1,NQ) = RQ1FAC*PC(I)/I
+      |                                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkda1.f:160:37:
+
+  160 |  210      PC(I) = PC(I-1) + FNQ*PC(I)
+      |                                     1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:164:34:
+
+  164 |  220      ELCO(I,NQ) = PC(I)/PC(2)
+      |                                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+opkda1.f:246:18:
+
+  246 |  10     IC = IC*JJ
+      |                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:249:26:
+
+  249 |  20     DKY(I) = C*YH(I,L)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:259:20:
+
+  259 |  30       IC = IC*JJ
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+opkda1.f:262:41:
+
+  262 |  40       DKY(I) = C*YH(I,JP1) + S*DKY(I)
+      |                                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+opkda1.f:267:25:
+
+  267 |  60     DKY(I) = R*DKY(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+opkda1.f:369:23:
+
+  369 |  110    WM(I+2) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:373:29:
+
+  373 |  120    WM(I+2) = WM(I+2)*CON
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:388:44:
+
+  388 |  220      WM(I+J1) = (FTEM(I) - SAVF(I))*FAC
+      |                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+opkda1.f:398:19:
+
+  398 |  250    J = J + NP1
+      |                   1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+opkda1.f:407:45:
+
+  407 |  310    Y(I) = Y(I) + R*(H*SAVF(I) - YH(I,2))
+      |                                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 310 at (1)
+opkda1.f:429:23:
+
+  429 |  410    WM(I+2) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkda1.f:433:29:
+
+  433 |  420    WM(I+2) = WM(I+2)*CON
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+opkda1.f:450:25:
+
+  450 |  530      Y(I) = Y(I) + R
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+opkda1.f:461:46:
+
+  461 |  540        WM(II+I) = (FTEM(I) - SAVF(I))*FAC
+      |                                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 540 at (1)
+opkda1.f:469:24:
+
+  469 |  580    II = II + MEBAND
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 580 at (1)
+opkda1.f:553:26:
+
+  553 |  320    WM(I+2) = 1.0D0/DI
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 320 at (1)
+opkda1.f:555:27:
+
+  555 |  340    X(I) = WM(I+2)*X(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 340 at (1)
+opkda1.f:616:24:
+
+  616 |  10     RSAV(I) = RLS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:618:24:
+
+  618 |  20     ISAV(I) = ILS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:623:25:
+
+  623 |  110     RLS(I) = RSAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:625:25:
+
+  625 |  120     ILS(I) = ISAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:807:26:
+
+  807 |  125    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+opkda1.f:828:26:
+
+  828 |  155    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 155 at (1)
+opkda1.f:851:22:
+
+  851 |         DO 180 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+opkda1.f:852:29:
+
+  852 |  180      YH(I,J) = YH(I,J)*R
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+opkda1.f:873:38:
+
+  873 |  210      YH1(I) = YH1(I) + YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:883:22:
+
+  883 |  230    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+opkda1.f:899:23:
+
+  899 |  260    ACOR(I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkda1.f:907:32:
+
+  907 |  290    Y(I) = SAVF(I) - ACOR(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+opkda1.f:911:25:
+
+  911 |  300    ACOR(I) = SAVF(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+opkda1.f:919:46:
+
+  919 |  360    Y(I) = H*SAVF(I) - (YH(I,2) + ACOR(I))
+      |                                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+opkda1.f:926:38:
+
+  926 |  380    Y(I) = YH(I,1) + EL(1)*ACOR(I)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+opkda1.f:961:38:
+
+  961 |  440      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+opkda1.f:996:22:
+
+  996 |         DO 470 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 470 at (1)
+opkda1.f:997:43:
+
+  997 |  470      YH(I,J) = YH(I,J) + EL(J)*ACOR(I)
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 470 at (1)
+opkda1.f:1003:28:
+
+ 1003 |  490    YH(I,LMAX) = ACOR(I)
+      |                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+opkda1.f:1019:38:
+
+ 1019 |  510      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+opkda1.f:1039:38:
+
+ 1039 |  530    SAVF(I) = ACOR(I) - YH(I,LMAX)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+opkda1.f:1066:32:
+
+ 1066 |  600    YH(I,NEWQ+1) = ACOR(I)*R
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 600 at (1)
+opkda1.f:1096:22:
+
+ 1096 |  645    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 645 at (1)
+opkda1.f:1100:27:
+
+ 1100 |  650    YH(I,2) = H*SAVF(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 650 at (1)
+opkda1.f:1121:27:
+
+ 1121 |  710    ACOR(I) = ACOR(I)*R
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 710 at (1)
+opkda1.f:1159:47:
+
+ 1159 |  15     EWT(I) = RTOL(1)*ABS(YCUR(I)) + ATOL(1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 15 at (1)
+opkda1.f:1163:47:
+
+ 1163 |  25     EWT(I) = RTOL(1)*ABS(YCUR(I)) + ATOL(I)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 25 at (1)
+opkda1.f:1167:47:
+
+ 1167 |  35     EWT(I) = RTOL(I)*ABS(YCUR(I)) + ATOL(1)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 35 at (1)
+opkda1.f:1171:47:
+
+ 1171 |  45     EWT(I) = RTOL(I)*ABS(YCUR(I)) + ATOL(I)
+      |                                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 45 at (1)
+opkda1.f:1205:34:
+
+ 1205 |  10     SUM = SUM + (V(I)*W(I))**2
+      |                                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:1265:32:
+
+ 1265 |  10     RWORK(I) = RWORK(I+LYHD)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:1275:42:
+
+ 1275 |  30     RWORK(I+LEWTN-1) = RWORK(I+LEWT-1)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+opkda1.f:1369:20:
+
+ 1369 |  25     Y(I) = YH(I)
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 25 at (1)
+opkda1.f:1407:25:
+
+ 1407 |  75       SAVF(I) = 0.0D0
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 75 at (1)
+opkda1.f:1449:20:
+
+ 1449 |  145    Y(I) = YH(I)
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 145 at (1)
+opkda1.f:1479:22:
+
+ 1479 |  170    IWK(IBR+I) = I
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 170 at (1)
+opkda1.f:1494:25:
+
+ 1494 |  180    WK(IBA+I) = 0.0D0
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+opkda1.f:1569:20:
+
+ 1569 |  10     JDONE(J) = 0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:1574:21:
+
+ 1574 |  20       INCL(I) = 0
+      |                     1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:1591:23:
+
+ 1591 |  40         INCL(I) = 1
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+opkda1.f:1649:36:
+
+ 1649 |           IF (JA(J) - II) 10, 40, 30
+      |                                    1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+opkda1.f:1759:25:
+
+ 1759 |  110      FTEM(I) = 0.0D0
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:1782:27:
+
+ 1782 |  210      Y(JJ) = Y(JJ) + R
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:1830:23:
+
+ 1830 |  295    FTEM(I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 295 at (1)
+opkda1.f:1848:45:
+
+ 1848 |  310    Y(I) = Y(I) + R*(H*SAVF(I) - YH(I,2))
+      |                                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 310 at (1)
+opkda1.f:1934:26:
+
+ 1934 |  320    WK(I+2) = 1.0D0/DI
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 320 at (1)
+opkda1.f:1936:27:
+
+ 1936 |  340    X(I) = WK(I+2)*X(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 340 at (1)
+opkda1.f:1969:24:
+
+ 1969 |  10     RSAV(I) = RLS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:1971:32:
+
+ 1971 |  15     RSAV(LENRLS+I) = RLSS(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 15 at (1)
+opkda1.f:1974:24:
+
+ 1974 |  20     ISAV(I) = ILS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:1976:32:
+
+ 1976 |  25     ISAV(LENILS+I) = ILSS(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 25 at (1)
+opkda1.f:1982:25:
+
+ 1982 |  110     RLS(I) = RSAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:1984:33:
+
+ 1984 |  115     RLSS(I) = RSAV(LENRLS+I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkda1.f:1987:25:
+
+ 1987 |  120     ILS(I) = ISAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:1989:33:
+
+ 1989 |  125     ILSS(I) = ISAV(LENILS+I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+opkda1.f:2307:25:
+
+ 2307 |    5    last(next(k)) = k
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 5 at (1)
+opkda1.f:2323:20:
+
+ 2323 |    1    head(vi) = 0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 1 at (1)
+opkda1.f:2334:28:
+
+ 2334 |           if (vj-vi) 2, 5, 4
+      |                            1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+opkda1.f:2372:22:
+
+ 2372 |    7    mark(vi) = tag
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 7 at (1)
+opkda1.f:2544:31:
+
+ 2544 |         if (last(vi))  1, 10, 8
+      |                               1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+opkda1.f:2650:16:
+
+ 2650 |   1     q(i) = 0
+      |                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 1 at (1)
+opkda1.f:2666:25:
+
+ 2666 |   2       q(k) = q(k) + 1
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 2 at (1)
+opkda1.f:2674:22:
+
+ 2674 |   4     q(i) = ia(i+1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 4 at (1)
+opkda1.f:2695:15:
+
+ 2695 |   6     j = j-1
+      |               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 6 at (1)
+opkda1.f:2937:38:
+
+ 2937 |    4      isp(ju+j-1) = isp(jutmp+j-1)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 4 at (1)
+opkda1.f:3208:22:
+
+ 3208 |    4      a(j) = ar(i)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 4 at (1)
+opkda1.f:3289:18:
+
+ 3289 |    1    jru(k) = 0
+      |                  1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 1 at (1)
+opkda1.f:3299:20:
+
+ 3299 |    2    ira(k) = iak
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 2 at (1)
+opkda1.f:3366:37:
+
+ 3366 |           if (jl(j) - qm)  12, 13, 15
+      |                                     1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+opkda1.f:3385:22:
+
+ 3385 |   16        jl(j) = qm
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 16 at (1)
+opkda1.f:3468:37:
+
+ 3468 |           if (ju(j) - qm)  29, 30, 32
+      |                                     1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+opkda1.f:3487:22:
+
+ 3487 |   33        ju(j) = qm
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 33 at (1)
+opkda1.f:3611:24:
+
+ 3611 |    4      row(ju(j)) = 0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 4 at (1)
+opkda1.f:3633:54:
+
+ 3633 |    8        row(ju(mu+j)) = row(ju(mu+j)) + lki * u(j)
+      |                                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 8 at (1)
+opkda1.f:3648:35:
+
+ 3648 |   11      u(j) = row(ju(mu+j)) * dk
+      |                                   1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 11 at (1)
+opkda1.f:3681:42:
+
+ 3681 |   20      sum = sum - u(j) * tmp(ju(mu+j))
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:3684:15:
+
+ 3684 |   22    k = k-1
+      |               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 22 at (1)
+opkda1.f:3722:24:
+
+ 3722 |    1    tmp(k) = b(r(k))
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 1 at (1)
+opkda1.f:3732:53:
+
+ 3732 |    2      tmp(jl(ml+j)) = tmp(jl(ml+j)) + tmpk * l(j)
+      |                                                     1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 2 at (1)
+opkda1.f:3743:42:
+
+ 3743 |    4      sum = sum + u(j) * tmp(ju(mu+j))
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 4 at (1)
+opkda1.f:3775:24:
+
+ 3775 |    1    tmp(k) = b(c(k))
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 1 at (1)
+opkda1.f:3784:53:
+
+ 3784 |    2      tmp(ju(mu+j)) = tmp(ju(mu+j)) + tmpk * u(j)
+      |                                                     1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 2 at (1)
+opkda1.f:3795:42:
+
+ 3795 |    4      sum = sum + l(j) * tmp(jl(ml+j))
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 4 at (1)
+opkda1.f:3958:39:
+
+ 3958 |  10     CM2(I) = TESCO(2,I)*ELCO(I+1,I)
+      |                                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:3961:39:
+
+ 3961 |  20     CM1(I) = TESCO(2,I)*ELCO(I+1,I)
+      |                                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:3986:26:
+
+ 3986 |  155    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 155 at (1)
+opkda1.f:4021:22:
+
+ 4021 |         DO 180 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+opkda1.f:4022:29:
+
+ 4022 |  180      YH(I,J) = YH(I,J)*R
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+opkda1.f:4043:38:
+
+ 4043 |  210      YH1(I) = YH1(I) + YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:4056:22:
+
+ 4056 |  230    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+opkda1.f:4072:23:
+
+ 4072 |  260    ACOR(I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkda1.f:4080:32:
+
+ 4080 |  290    Y(I) = SAVF(I) - ACOR(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+opkda1.f:4084:25:
+
+ 4084 |  300    ACOR(I) = SAVF(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+opkda1.f:4092:46:
+
+ 4092 |  360    Y(I) = H*SAVF(I) - (YH(I,2) + ACOR(I))
+      |                                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+opkda1.f:4099:38:
+
+ 4099 |  380    Y(I) = YH(I,1) + EL(1)*ACOR(I)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+opkda1.f:4153:38:
+
+ 4153 |  440      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+opkda1.f:4192:22:
+
+ 4192 |         DO 460 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 460 at (1)
+opkda1.f:4193:43:
+
+ 4193 |  460      YH(I,J) = YH(I,J) + EL(J)*ACOR(I)
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 460 at (1)
+opkda1.f:4301:28:
+
+ 4301 |  490    YH(I,LMAX) = ACOR(I)
+      |                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+opkda1.f:4317:38:
+
+ 4317 |  510      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+opkda1.f:4337:38:
+
+ 4337 |  530    SAVF(I) = ACOR(I) - YH(I,LMAX)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+opkda1.f:4371:32:
+
+ 4371 |  600    YH(I,NEWQ+1) = ACOR(I)*R
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 600 at (1)
+opkda1.f:4404:22:
+
+ 4404 |  645    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 645 at (1)
+opkda1.f:4408:27:
+
+ 4408 |  650    YH(I,2) = H*SAVF(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 650 at (1)
+opkda1.f:4429:27:
+
+ 4429 |  710    ACOR(I) = ACOR(I)*R
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 710 at (1)
+opkda1.f:4505:23:
+
+ 4505 |  110    WM(I+2) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:4509:29:
+
+ 4509 |  120    WM(I+2) = WM(I+2)*CON
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:4524:44:
+
+ 4524 |  220      WM(I+J1) = (FTEM(I) - SAVF(I))*FAC
+      |                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+opkda1.f:4537:19:
+
+ 4537 |  250    J = J + NP1
+      |                   1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+opkda1.f:4552:23:
+
+ 4552 |  410    WM(I+2) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkda1.f:4556:29:
+
+ 4556 |  420    WM(I+2) = WM(I+2)*CON
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+opkda1.f:4573:25:
+
+ 4573 |  530      Y(I) = Y(I) + R
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+opkda1.f:4584:46:
+
+ 4584 |  540        WM(II+I) = (FTEM(I) - SAVF(I))*FAC
+      |                                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 540 at (1)
+opkda1.f:4595:24:
+
+ 4595 |  580    II = II + MEBAND
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 580 at (1)
+opkda1.f:4615:35:
+
+ 4615 |  10     VM = MAX(VM,ABS(V(I))*W(I))
+      |                                   1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:4635:38:
+
+ 4635 |  10       SUM = SUM + ABS(A(I,J))/W(J)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:4665:41:
+
+ 4665 |  10       SUM = SUM + ABS(A(I1-J,J))/W(J)
+      |                                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:4699:24:
+
+ 4699 |  10     RSAV(I) = RLS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:4701:32:
+
+ 4701 |  15     RSAV(LENRLS+I) = RLSA(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 15 at (1)
+opkda1.f:4704:24:
+
+ 4704 |  20     ISAV(I) = ILS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:4706:32:
+
+ 4706 |  25     ISAV(LENILS+I) = ILSA(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 25 at (1)
+opkda1.f:4712:25:
+
+ 4712 |  110     RLS(I) = RSAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:4714:33:
+
+ 4714 |  115     RLSA(I) = RSAV(LENRLS+I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkda1.f:4717:25:
+
+ 4717 |  120     ILS(I) = ISAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:4719:33:
+
+ 4719 |  125     ILSA(I) = ISAV(LENILS+I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+opkda1.f:4786:20:
+
+ 4786 |  10     JROOT(I) = 0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:4798:49:
+
+ 4798 |  110    IF (ABS(G0(I)) .LE. 0.0D0) ZROOT = .TRUE.
+      |                                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:4805:35:
+
+ 4805 |  120    Y(I) = Y(I) + TEMP2*YH(I,2)
+      |                                   1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:4810:49:
+
+ 4810 |  130    IF (ABS(G0(I)) .LE. 0.0D0) ZROOT = .TRUE.
+      |                                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkda1.f:4828:49:
+
+ 4828 |  210    IF (ABS(G0(I)) .LE. 0.0D0) ZROOT = .TRUE.
+      |                                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:4836:35:
+
+ 4836 |  220    Y(I) = Y(I) + TEMP2*YH(I,2)
+      |                                   1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+opkda1.f:4864:22:
+
+ 4864 |  320    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 320 at (1)
+opkda1.f:5137:24:
+
+ 5137 |  10     RSAV(I) = RLS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:5139:32:
+
+ 5139 |  15     RSAV(LENRLS+I) = RLSA(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 15 at (1)
+opkda1.f:5142:30:
+
+ 5142 |  20     RSAV(IOFF+I) = RLSR(I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:5145:24:
+
+ 5145 |  30     ISAV(I) = ILS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+opkda1.f:5147:32:
+
+ 5147 |  35     ISAV(LENILS+I) = ILSA(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 35 at (1)
+opkda1.f:5150:30:
+
+ 5150 |  40     ISAV(IOFF+I) = ILSR(I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+opkda1.f:5156:25:
+
+ 5156 |  110     RLS(I) = RSAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:5158:33:
+
+ 5158 |  115     RLSA(I) = RSAV(LENRLS+I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+opkda1.f:5161:31:
+
+ 5161 |  120     RLSR(I) = RSAV(IOFF+I)
+      |                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:5164:25:
+
+ 5164 |  130     ILS(I) = ISAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkda1.f:5166:33:
+
+ 5166 |  135     ILSA(I) = ISAV(LENILS+I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 135 at (1)
+opkda1.f:5169:31:
+
+ 5169 |  140     ILSR(I) = ISAV(IOFF+I)
+      |                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+opkda1.f:5351:26:
+
+ 5351 |  125    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+opkda1.f:5373:26:
+
+ 5373 |  155    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 155 at (1)
+opkda1.f:5397:22:
+
+ 5397 |         DO 180 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+opkda1.f:5398:29:
+
+ 5398 |  180      YH(I,J) = YH(I,J)*R
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+opkda1.f:5424:38:
+
+ 5424 |  210      YH1(I) = YH1(I) + YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:5435:22:
+
+ 5435 |  230    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+opkda1.f:5451:23:
+
+ 5451 |  260    ACOR(I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkda1.f:5459:32:
+
+ 5459 |  290    Y(I) = SAVF(I) - ACOR(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+opkda1.f:5463:25:
+
+ 5463 |  300    ACOR(I) = SAVF(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+opkda1.f:5471:49:
+
+ 5471 |  360    SAVX(I) = H*SAVF(I) - (YH(I,2) + ACOR(I))
+      |                                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+opkda1.f:5478:38:
+
+ 5478 |  380    Y(I) = YH(I,1) + EL(1)*ACOR(I)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+opkda1.f:5515:38:
+
+ 5515 |  440      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+opkda1.f:5550:22:
+
+ 5550 |         DO 470 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 470 at (1)
+opkda1.f:5551:43:
+
+ 5551 |  470      YH(I,J) = YH(I,J) + EL(J)*ACOR(I)
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 470 at (1)
+opkda1.f:5557:28:
+
+ 5557 |  490    YH(I,LMAX) = ACOR(I)
+      |                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+opkda1.f:5573:38:
+
+ 5573 |  510      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+opkda1.f:5593:38:
+
+ 5593 |  530    SAVF(I) = ACOR(I) - YH(I,LMAX)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+opkda1.f:5620:32:
+
+ 5620 |  600    YH(I,NEWQ+1) = ACOR(I)*R
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 600 at (1)
+opkda1.f:5650:22:
+
+ 5650 |  645    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 645 at (1)
+opkda1.f:5654:27:
+
+ 5654 |  650    YH(I,2) = H*SAVF(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 650 at (1)
+opkda1.f:5675:27:
+
+ 5675 |  710    ACOR(I) = ACOR(I)*R
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 710 at (1)
+opkda1.f:6001:29:
+
+ 6001 |  10     V(I,1) = B(I)*WGHT(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:6009:20:
+
+ 6009 |  25     X(I) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 25 at (1)
+opkda1.f:6020:29:
+
+ 6020 |  50     V(I,1) = B(I)*WGHT(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 50 at (1)
+opkda1.f:6028:26:
+
+ 6028 |  60       HES(I,J) = 0.0D0
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+opkda1.f:6094:20:
+
+ 6094 |  210    B(K) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:6098:20:
+
+ 6098 |  220    X(K) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+opkda1.f:6103:27:
+
+ 6103 |  240    X(I) = X(I)/WGHT(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+opkda1.f:6193:30:
+
+ 6193 |  10     VTEM(I) = V(I)/WGHT(I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:6200:29:
+
+ 6200 |  20     Y(I) = Z(I) + VTEM(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:6211:30:
+
+ 6211 |  40     Z(I) = VTEM(I)*WGHT(I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+opkda1.f:6217:35:
+
+ 6217 |  50     Y(I) = Z(I) + VTEM(I)*RNORM
+      |                                   1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 50 at (1)
+opkda1.f:6227:32:
+
+ 6227 |  70     Z(I) = FTEM(I) - SAVF(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 70 at (1)
+opkda1.f:6229:33:
+
+ 6229 |  80     Z(I) = VTEM(I) - FAC*Z(I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkda1.f:6238:27:
+
+ 6238 |  90     Z(I) = Z(I)*WGHT(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 90 at (1)
+opkda1.f:6434:29:
+
+ 6434 |  10     V(I,1) = B(I)*WGHT(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:6442:20:
+
+ 6442 |  25     X(I) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 25 at (1)
+opkda1.f:6453:29:
+
+ 6453 |  50     V(I,1) = B(I)*WGHT(I)
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 50 at (1)
+opkda1.f:6461:26:
+
+ 6461 |  60       HES(I,J) = 0.0D0
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+opkda1.f:6500:44:
+
+ 6500 |  70             DL(K) = S*DL(K) + C*V(K,IP1)
+      |                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 70 at (1)
+opkda1.f:6507:41:
+
+ 6507 |  80         DL(K) = S*DL(K) + C*V(K,LLP1)
+      |                                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkda1.f:6539:20:
+
+ 6539 |  210    B(K) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:6543:20:
+
+ 6543 |  220    X(K) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+opkda1.f:6548:27:
+
+ 6548 |  240    X(I) = X(I)/WGHT(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+opkda1.f:6646:20:
+
+ 6646 |  10     X(I) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:6674:31:
+
+ 6674 |  60     P(I) = Z(I) + BETA*P(I)
+      |                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+opkda1.f:6792:20:
+
+ 6792 |  10     X(I) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:6814:40:
+
+ 6814 |  45     ZTR = ZTR + Z(I)*R(I)*WGHT(I)**2
+      |                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 45 at (1)
+opkda1.f:6822:31:
+
+ 6822 |  60     P(I) = Z(I) + BETA*P(I)
+      |                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+opkda1.f:6831:40:
+
+ 6831 |  80     PTW = PTW + P(I)*W(I)*WGHT(I)**2
+      |                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkda1.f:6915:32:
+
+ 6915 |  20     Y(I) = W(I) + P(I)*RPNRM
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:6921:43:
+
+ 6921 |  40     W(I) = P(I) - FAC*(WK(I) - SAVF(I))
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+opkda1.f:6999:20:
+
+ 6999 |  20     X(I) = 0.0D0
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:7045:24:
+
+ 7045 |  20     ISAV(I) = ILS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:7047:32:
+
+ 7047 |  40     ISAV(LENILS+I) = ILSP(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+opkda1.f:7054:25:
+
+ 7054 |  120     ILS(I) = ISAV(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:7056:33:
+
+ 7056 |  140     ILSP(I) = ISAV(LENILS+I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+opkda1.f:7626:33:
+
+ 7626 |  60     Y(I) = Y0(I) + HG*YDOT(I)
+      |                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+opkda1.f:7629:40:
+
+ 7629 |  70     TEMP(I) = (TEMP(I) - YDOT(I))/HG
+      |                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 70 at (1)
+opkda1.f:7841:26:
+
+ 7841 |  125    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+opkda1.f:7863:26:
+
+ 7863 |  155    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 155 at (1)
+opkda1.f:7887:22:
+
+ 7887 |         DO 180 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+opkda1.f:7888:29:
+
+ 7888 |  180      YH(I,J) = YH(I,J)*R
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+opkda1.f:7917:38:
+
+ 7917 |  210      YH1(I) = YH1(I) + YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:7934:22:
+
+ 7934 |  230    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+opkda1.f:7960:23:
+
+ 7960 |  260    ACOR(I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkda1.f:7968:32:
+
+ 7968 |  290    Y(I) = SAVF(I) - ACOR(I)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+opkda1.f:7972:25:
+
+ 7972 |  300    ACOR(I) = SAVF(I)
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+opkda1.f:7982:49:
+
+ 7982 |  360    SAVX(I) = H*SAVF(I) - (YH(I,2) + ACOR(I))
+      |                                                 1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+opkda1.f:7991:38:
+
+ 7991 |  380    Y(I) = YH(I,1) + EL(1)*ACOR(I)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+opkda1.f:8050:38:
+
+ 8050 |  440      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+opkda1.f:8091:22:
+
+ 8091 |         DO 470 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 470 at (1)
+opkda1.f:8092:43:
+
+ 8092 |  470      YH(I,J) = YH(I,J) + EL(J)*ACOR(I)
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 470 at (1)
+opkda1.f:8098:28:
+
+ 8098 |  490    YH(I,LMAX) = ACOR(I)
+      |                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+opkda1.f:8114:38:
+
+ 8114 |  510      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+opkda1.f:8134:38:
+
+ 8134 |  530    SAVF(I) = ACOR(I) - YH(I,LMAX)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+opkda1.f:8161:32:
+
+ 8161 |  600    YH(I,NEWQ+1) = ACOR(I)*R
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 600 at (1)
+opkda1.f:8191:22:
+
+ 8191 |  645    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 645 at (1)
+opkda1.f:8195:27:
+
+ 8195 |  650    YH(I,2) = H*SAVF(I)
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 650 at (1)
+opkda1.f:8216:27:
+
+ 8216 |  710    ACOR(I) = ACOR(I)*R
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 710 at (1)
+opkda1.f:8321:24:
+
+ 8321 |  20     ISAV(I) = ILS(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:8328:30:
+
+ 8328 |  30     ISAV(IOFF+I) = ILSR(I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+opkda1.f:8331:30:
+
+ 8331 |  40     ISAV(IOFF+I) = ILSP(I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+opkda1.f:8340:24:
+
+ 8340 |  120    ILS(I) = ISAV(I)
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:8347:30:
+
+ 8347 |  130    ILSR(I) = ISAV(IOFF+I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+opkda1.f:8350:30:
+
+ 8350 |  140    ILSP(I) = ISAV(IOFF+I)
+      |                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 140 at (1)
+opkda1.f:8380:22:
+
+ 8380 |    10    PW(I) = 0.0D0
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:8400:22:
+
+ 8400 |   110    PW(I) = 0.0D0
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:8579:26:
+
+ 8579 |  125    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+opkda1.f:8600:26:
+
+ 8600 |  155    EL(I) = ELCO(I,NQ)
+      |                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 155 at (1)
+opkda1.f:8623:22:
+
+ 8623 |         DO 180 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+opkda1.f:8624:29:
+
+ 8624 |  180      YH(I,J) = YH(I,J)*R
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+opkda1.f:8645:38:
+
+ 8645 |  210      YH1(I) = YH1(I) + YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:8656:22:
+
+ 8656 |  230    Y(I) = YH(I,1)
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+opkda1.f:8680:23:
+
+ 8680 |  260    ACOR(I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+opkda1.f:8694:37:
+
+ 8694 |  380    Y(I) = YH(I,1) + EL1H*ACOR(I)
+      |                                     1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+opkda1.f:8732:38:
+
+ 8732 |  440      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+opkda1.f:8771:22:
+
+ 8771 |         DO 470 I = 1,N
+      |                      1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 470 at (1)
+opkda1.f:8772:42:
+
+ 8772 |  470      YH(I,J) = YH(I,J) + ELJH*ACOR(I)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 470 at (1)
+opkda1.f:8778:28:
+
+ 8778 |  490    YH(I,LMAX) = ACOR(I)
+      |                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+opkda1.f:8794:38:
+
+ 8794 |  510      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+opkda1.f:8814:38:
+
+ 8814 |  530    SAVF(I) = ACOR(I) - YH(I,LMAX)
+      |                                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+opkda1.f:8841:32:
+
+ 8841 |  600    YH(I,NEWQ+1) = ACOR(I)*R
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 600 at (1)
+opkda1.f:8872:27:
+
+ 8872 |  710    ACOR(I) = ACOR(I)*R
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 710 at (1)
+opkda1.f:8949:23:
+
+ 8949 |  110    WM(I+2) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:8953:29:
+
+ 8953 |  120    WM(I+2) = WM(I+2)*CON
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:8972:44:
+
+ 8972 |  220      WM(I+J1) = (RTEM(I) - SAVR(I))*FAC
+      |                                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+opkda1.f:9001:23:
+
+ 9001 |  410    WM(I+2) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+opkda1.f:9005:29:
+
+ 9005 |  420    WM(I+2) = WM(I+2)*CON
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+opkda1.f:9025:25:
+
+ 9025 |  530      Y(I) = Y(I) + R
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+opkda1.f:9038:46:
+
+ 9038 |  540        WM(II+I) = (RTEM(I) - SAVR(I))*FAC
+      |                                              1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 540 at (1)
+opkda1.f:9082:21:
+
+ 9082 |  10     PW(I) = 0.0D0
+      |                     1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:9170:23:
+
+ 9170 |  110    WM(I+2) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:9174:29:
+
+ 9174 |  120    WM(I+2) = WM(I+2)*CON
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:9186:23:
+
+ 9186 |  205    WM(2+I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 205 at (1)
+opkda1.f:9199:39:
+
+ 9199 |  215        RTEM(I) = RTEM(I) - SAVR(I)
+      |                                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 215 at (1)
+opkda1.f:9210:43:
+
+ 9210 |  221          WM(IPA+J2) = RTEM(IIA+J2)*FAC
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 221 at (1)
+opkda1.f:9216:43:
+
+ 9216 |  222          WM(IPB+J2) = RTEM(IIB+J2)*FAC
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 222 at (1)
+opkda1.f:9223:43:
+
+ 9223 |  224          WM(IPC+J2) = RTEM(IIC+J2)*FAC
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 224 at (1)
+opkda1.f:9229:39:
+
+ 9229 |  226          WM(IPC+J2) = RTEM(J2)*FAC
+      |                                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 226 at (1)
+opkda1.f:9236:43:
+
+ 9236 |  228          WM(IPB+J2) = RTEM(IIB+J2)*FAC
+      |                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 228 at (1)
+opkda1.f:9368:59:
+
+ 9368 |  80       CALL DGESL (A(1,1,K), M, M, IP(1,K), B(1,J,K), 0)
+      |                                                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+opkda1.f:9509:32:
+
+ 9509 |  10     RWORK(I) = RWORK(I+LYHD)
+      |                                1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:9519:42:
+
+ 9519 |  30     RWORK(I+LEWTN-1) = RWORK(I+LEWT-1)
+      |                                          1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+opkda1.f:9625:23:
+
+ 9625 |  25      S(I) = YH(N+I)
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 25 at (1)
+opkda1.f:9635:25:
+
+ 9635 |  35       IWK(LIWK+I) = 0
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 35 at (1)
+opkda1.f:9668:28:
+
+ 9668 |  75     WK(LENWK1+I) = 0.0D0
+      |                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 75 at (1)
+opkda1.f:9692:28:
+
+ 9692 |  105    WK(LENWK1+I) = 0.0D0
+      |                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 105 at (1)
+opkda1.f:9728:23:
+
+ 9728 |  155    SAVR(I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 155 at (1)
+opkda1.f:9793:20:
+
+ 9793 |  245    Y(I) = YH(I)
+      |                    1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 245 at (1)
+opkda1.f:9826:22:
+
+ 9826 |  270    IWK(IBR+I) = I
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 270 at (1)
+opkda1.f:9841:25:
+
+ 9841 |  280    WK(IBA+I) = 0.0D0
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 280 at (1)
+opkda1.f:9942:25:
+
+ 9942 |  10     WK(IBA+I) = 0.0D0
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+opkda1.f:9953:24:
+
+ 9953 |  15       TEM(I) = 0.0D0
+      |                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 15 at (1)
+opkda1.f:9957:28:
+
+ 9957 |  20       WK(IBA+K) = TEM(I)
+      |                            1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+opkda1.f:9963:22:
+
+ 9963 |  40     TEM(I) = 0.0D0
+      |                      1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+opkda1.f:10064:25:
+
+10064 |  110      RTEM(I) = 0.0D0
+      |                         1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+opkda1.f:10067:31:
+
+10067 |  120      RTEM(I) = RTEM(I)*CON
+      |                               1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+opkda1.f:10090:27:
+
+10090 |  210      Y(JJ) = Y(JJ) + R
+      |                           1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+opkda1.f:10122:23:
+
+10122 |  295    RTEM(I) = 0.0D0
+      |                       1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 295 at (1)
+opkda1.f:1255:70:
+
+ 1255 |      1   RWORK(LACOR), IA, JA, RWORK(LWM), RWORK(LWM), IPFLAG, F, JAC)
+      |                                                                      1
+Error: Type mismatch in argument 'iwk' at (1); passed REAL(8) to INTEGER(4)
+opkda1.f:9499:24:
+
+ 9499 |      2   RES, JAC, ADDA)
+      |                        1
+Error: Type mismatch in argument 'iwk' at (1); passed REAL(8) to INTEGER(4)
+opkda2.f:630:45:
+
+  630 |       IF (INCX .EQ. INCY) IF (INCX-1) 5,20,60
+      |                                             1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+opkda2.f:719:45:
+
+  719 |       IF (INCX .EQ. INCY) IF (INCX-1) 5,20,60
+      |                                             1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+opkda2.f:812:45:
+
+  812 |       IF (INCX .EQ. INCY) IF (INCX-1) 5,20,60
+      |                                             1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+opkda2.f:938:23:
+
+  938 |    10 ASSIGN 30 TO NEXT
+      |                       1
+Warning: Deleted feature: ASSIGN statement at (1)
+opkda2.f:945:20:
+
+  945 |    20    GO TO NEXT,(30, 50, 70, 110)
+      |                    1
+Warning: Deleted feature: Assigned GOTO statement at (1)
+opkda2.f:947:23:
+
+  947 |       ASSIGN 50 TO NEXT
+      |                       1
+Warning: Deleted feature: ASSIGN statement at (1)
+opkda2.f:957:23:
+
+  957 |       ASSIGN 70 TO NEXT
+      |                       1
+Warning: Deleted feature: ASSIGN statement at (1)
+opkda2.f:963:24:
+
+  963 |       ASSIGN 110 TO NEXT
+      |                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+opkda2.f:997:29:
+
+  997 |    95    SUM = SUM + DX(J)**2
+      |                             1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)

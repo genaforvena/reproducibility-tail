@@ -1,0 +1,4 @@
+gfortran: not on PATH
+attempt: gfortran -std=legacy -O2 -o driver1 Drivers/driver1.f Src/src.f
+sh: 1: gfortran: not found
+exit=127

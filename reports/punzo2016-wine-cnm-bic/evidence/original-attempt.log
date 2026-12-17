@@ -1,0 +1,695 @@
+ERROR: dependencies ‘mixture’, ‘mnormt’, ‘mclust’ are not available for package ‘ContaminatedMixt’
+Perhaps try a variation of:
+install.packages(c('mixture', 'mnormt', 'mclust'))
+* removing ‘/work/Rlib/ContaminatedMixt’
+== step 2 (fetch): installing Imports into /work/Rlib from CRAN
+also installing the dependencies ‘lattice’, ‘Rcpp’, ‘RcppArmadillo’, ‘BH’, ‘RcppGSL’
+
+trying URL 'https://cloud.r-project.org/src/contrib/lattice_0.23-1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/Rcpp_1.1.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/RcppArmadillo_15.8.0-1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/BH_1.90.0-1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/RcppGSL_0.3.14.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mixture_2.2.1.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mnormt_2.1.2.tar.gz'
+trying URL 'https://cloud.r-project.org/src/contrib/mclust_6.1.4.tar.gz'
+* installing *source* package ‘lattice’ ...
+** this is package ‘lattice’ version ‘0.23-1’
+** package ‘lattice’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c init.c -o init.o
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c threeDplot.c -o threeDplot.o
+x86_64-conda-linux-gnu-cc -shared -L/work/r/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r/lib -Wl,-rpath-link,/work/r/lib -L/work/r/lib -o lattice.so init.o threeDplot.o -L/work/r/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-lattice/00new/lattice/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (lattice)
+* installing *source* package ‘Rcpp’ ...
+** this is package ‘Rcpp’ version ‘1.1.2’
+** package ‘Rcpp’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include/  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c api.cpp -o api.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include/  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c attributes.cpp -o attributes.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include/  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c barrier.cpp -o barrier.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include/  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c date.cpp -o date.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include/  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c module.cpp -o module.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include/  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c rcpp_init.cpp -o rcpp_init.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -shared -L/work/r/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r/lib -Wl,-rpath-link,/work/r/lib -L/work/r/lib -o Rcpp.so api.o attributes.o barrier.o date.o module.o rcpp_init.o -L/work/r/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-Rcpp/00new/Rcpp/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+code for methods in class “C++OverloadedMethods” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “RcppClass” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “RcppClass” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (Rcpp)
+* installing *source* package ‘BH’ ...
+** this is package ‘BH’ version ‘1.90.0-1’
+** package ‘BH’ successfully unpacked and MD5 sums checked
+** using staged installation
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (BH)
+* installing *source* package ‘mnormt’ ...
+** this is package ‘mnormt’ version ‘2.1.2’
+** package ‘mnormt’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 16.2.0-7) 16.2.0’
+using Fortran compiler: ‘GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -I/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c biv-nt.f -o biv-nt.o
+f951: Warning: Nonexistent include directory '/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include' [-Wmissing-include-dirs]
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c mnormt_init.c -o mnormt_init.o
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -I/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c rtmng.f -o rtmng.o
+f951: Warning: Nonexistent include directory '/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include' [-Wmissing-include-dirs]
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -I/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c sadmvnt.f -o sadmvnt.o
+f951: Warning: Nonexistent include directory '/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include' [-Wmissing-include-dirs]
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -I/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c tvpack.f -o tvpack.o
+f951: Warning: Nonexistent include directory '/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include' [-Wmissing-include-dirs]
+x86_64-conda-linux-gnu-cc -shared -L/work/r/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r/lib -Wl,-rpath-link,/work/r/lib -L/work/r/lib -o mnormt.so biv-nt.o mnormt_init.o rtmng.o sadmvnt.o tvpack.o -lgfortran -lm -lquadmath -L/work/r/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-mnormt/00new/mnormt/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (mnormt)
+* installing *source* package ‘mclust’ ...
+** this is package ‘mclust’ version ‘6.1.4’
+** package ‘mclust’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 16.2.0-7) 16.2.0’
+using Fortran compiler: ‘GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c init.c -o init.o
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -I/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c mclust.f -o mclust.o
+f951: Warning: Nonexistent include directory '/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include' [-Wmissing-include-dirs]
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -I/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c mclust2.f -o mclust2.o
+f951: Warning: Nonexistent include directory '/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include' [-Wmissing-include-dirs]
+x86_64-conda-linux-gnu-gfortran  -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -I/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c util.f -o util.o
+f951: Warning: Nonexistent include directory '/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/_build_env/include' [-Wmissing-include-dirs]
+x86_64-conda-linux-gnu-cc -shared -L/work/r/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r/lib -Wl,-rpath-link,/work/r/lib -L/work/r/lib -o mclust.so init.o mclust.o mclust2.o util.o -llapack -lblas -lgfortran -lm -lquadmath -lgfortran -lm -lquadmath -L/work/r/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-mclust/00new/mclust/libs
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (mclust)
+* installing *source* package ‘RcppArmadillo’ ...
+** this is package ‘RcppArmadillo’ version ‘15.8.0-1’
+** package ‘RcppArmadillo’ successfully unpacked and MD5 sums checked
+** using staged installation
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C++... yes
+checking whether x86_64-conda-linux-gnu-c++ -std=gnu++20 accepts -g... yes
+checking for x86_64-conda-linux-gnu-c++ -std=gnu++20 option to enable C++11 features... -std=gnu++11
+checking how to run the C++ preprocessor... x86_64-conda-linux-gnu-c++ -std=gnu++20 -std=gnu++11 -E
+checking whether the compiler supports GNU C++... (cached) yes
+checking whether x86_64-conda-linux-gnu-c++ -std=gnu++20 -std=gnu++11 accepts -g... (cached) yes
+checking for x86_64-conda-linux-gnu-c++ -std=gnu++20 -std=gnu++11 option to enable C++11 features... (cached) -std=gnu++11
+checking what system we are on... running Linux on x86_64
+checking whether we have a suitable tempdir... /tmp
+checking whether on Linux... yes
+checking whether R CMD SHLIB can already compile OpenMP programs... yes
+checking whether on macOS... no
+checking for OpenMP... found and suitable
+configure: creating ./config.status
+config.status: creating inst/include/RcppArmadillo/config/RcppArmadilloConfigGenerated.h
+config.status: creating src/Makevars
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include -DARMA_USE_CURRENT -I'/work/Rlib/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib   -fopenmp -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c RcppArmadillo.cpp -o RcppArmadillo.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include -DARMA_USE_CURRENT -I'/work/Rlib/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib   -fopenmp -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I../inst/include -DARMA_USE_CURRENT -I'/work/Rlib/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib   -fopenmp -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c fastLm.cpp -o fastLm.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -shared -L/work/r/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r/lib -Wl,-rpath-link,/work/r/lib -L/work/r/lib -o RcppArmadillo.so RcppArmadillo.o RcppExports.o fastLm.o -fopenmp -llapack -lblas -lgfortran -lm -lquadmath -L/work/r/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-RcppArmadillo/00new/RcppArmadillo/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (RcppArmadillo)
+* installing *source* package ‘RcppGSL’ ...
+** this is package ‘RcppGSL’ version ‘0.3.14’
+** package ‘RcppGSL’ successfully unpacked and MD5 sums checked
+** using staged installation
+checking for gsl-config... /work/r/bin/gsl-config
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I/work/r/include -I../inst/include -I'/work/Rlib/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I/work/r/include -I../inst/include -I'/work/Rlib/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c fastLm.cpp -o fastLm.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -I/work/r/include -I../inst/include -I'/work/Rlib/Rcpp/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c setErrorHandler.cpp -o setErrorHandler.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -shared -L/work/r/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r/lib -Wl,-rpath-link,/work/r/lib -L/work/r/lib -o RcppGSL.so RcppExports.o fastLm.o setErrorHandler.o -L/work/r/lib -lgsl -lgslcblas -lm -L/work/r/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-RcppGSL/00new/RcppGSL/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (RcppGSL)
+* installing *source* package ‘mixture’ ...
+** this is package ‘mixture’ version ‘2.2.1’
+** package ‘mixture’ successfully unpacked and MD5 sums checked
+** using staged installation
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C++ compiler... yes
+checking whether x86_64-conda-linux-gnu-c++ -std=gnu++20 accepts -g... yes
+checking how to run the C++ preprocessor... x86_64-conda-linux-gnu-c++ -std=gnu++20 -E
+checking for x86_64-conda-linux-gnu-c++ -std=gnu++20 option to support OpenMP... -fopenmp
+checking for gsl-config... /work/r/bin/gsl-config
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -fopenmp -DARMA_64BIT_WORD -I/work/r/include -I../inst/include -I'/work/Rlib/Rcpp/include' -I'/work/Rlib/RcppArmadillo/include' -I'/work/Rlib/BH/include' -I'/work/Rlib/RcppGSL/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c RcppExports.cpp -o RcppExports.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -fopenmp -DARMA_64BIT_WORD -I/work/r/include -I../inst/include -I'/work/Rlib/Rcpp/include' -I'/work/Rlib/RcppArmadillo/include' -I'/work/Rlib/BH/include' -I'/work/Rlib/RcppGSL/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c density.cpp -o density.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -I"/work/r/lib/R/include" -DNDEBUG -fopenmp -DARMA_64BIT_WORD -I/work/r/include -I../inst/include -I'/work/Rlib/Rcpp/include' -I'/work/Rlib/RcppArmadillo/include' -I'/work/Rlib/BH/include' -I'/work/Rlib/RcppGSL/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794591369439/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix   -c pcm.cpp -o pcm.o
+x86_64-conda-linux-gnu-c++ -std=gnu++20 -shared -L/work/r/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r/lib -Wl,-rpath-link,/work/r/lib -L/work/r/lib -o mixture.so RcppExports.o density.o pcm.o -fopenmp -L/work/r/lib -lgsl -lgslcblas -lm -llapack -lblas -lgfortran -lm -lquadmath -L/work/r/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-mixture/00new/mixture/libs
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (mixture)
+
+The downloaded source packages are in
+	‘/tmp/RtmpdQJ4v5/downloaded_packages’
+== step 3 (G1 build): R CMD INSTALL of unmodified authors' package
+* installing *source* package ‘ContaminatedMixt’ ...
+** this is package ‘ContaminatedMixt’ version ‘1.0’
+** package ‘ContaminatedMixt’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (ContaminatedMixt)
+== step 4 (G1 run): driver, seed 1
+data dim: 178 13 
+With G = 1, some models are equivalent, so only one model from each set of equivalent models will be run.
+
+Estimating model EEE with G = 1:*
+
+Estimating model EEI with G = 1:*
+
+Estimating model EII with G = 1:*
+
+Estimating model EEE with G = 2:****************************************************************************************************************
+
+Estimating model EEI with G = 2:**************************************
+
+Estimating model EEV with G = 2:************************************
+
+Estimating model EII with G = 2:*********************************************************
+
+Estimating model EVE with G = 2:***********************************************************
+
+Estimating model EVI with G = 2:********************************************************
+
+Estimating model EVV with G = 2:*************************
+
+Estimating model VEE with G = 2:******************************
+
+Estimating model VEI with G = 2:*****************************************************
+
+Estimating model VEV with G = 2:**********
+
+Estimating model VII with G = 2:*************************************************************************************
+
+Estimating model VVE with G = 2:********************************************
+
+Estimating model VVI with G = 2:**************************************************************************************************************************************************************
+
+Estimating model VVV with G = 2:******************************
+
+Estimating model EEE with G = 3:*********************************************
+
+Estimating model EEI with G = 3:***********************************************************
+
+Estimating model EEV with G = 3:*********************************************************
+
+Estimating model EII with G = 3:*********************************************
+
+Estimating model EVE with G = 3:*************************************
+
+Estimating model EVI with G = 3:**********************************************************
+
+Estimating model EVV with G = 3:**********************************
+
+Estimating model VEE with G = 3:*************************
+
+Estimating model VEI with G = 3:************************
+
+Estimating model VEV with G = 3:******
+
+Estimating model VII with G = 3:*********************************************************************************************************************************
+
+Estimating model VVE with G = 3:*********************************************************************************
+
+Estimating model VVI with G = 3:***************************************
+
+Estimating model VVV with G = 3:**************************************************
+
+Estimating model EEE with G = 4:*****************************************************************************************************************************************************
+
+Estimating model EEI with G = 4:***********************************************************
+
+Estimating model EEV with G = 4:**************************************
+
+Estimating model EII with G = 4:**************************************************
+
+Estimating model EVE with G = 4:Error in get_best_model(info_matrix) : error: no models estimated.
+Calls: CNmixt ... lapply -> FUN -> job -> .CNmixtG -> gpcm -> get_best_model
+In addition: Warning messages:
+1: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: EEV G: 2 Number of Parameters exceed number of observations.
+
+2: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: EVV G: 2 Number of Parameters exceed number of observations.
+
+3: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: VEV G: 2 Number of Parameters exceed number of observations.
+
+4: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: VVV G: 2 Number of Parameters exceed number of observations.
+
+5: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: EEV G: 3 Number of Parameters exceed number of observations.
+
+6: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: EVV G: 3 Number of Parameters exceed number of observations.
+
+7: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: VEV G: 3 Number of Parameters exceed number of observations.
+
+8: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: VVV G: 3 Number of Parameters exceed number of observations.
+
+9: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: EEV G: 4 Number of Parameters exceed number of observations.
+
+10: In gpcm(data = X, G = G, mnames = modelname, start = start, label = lab,  :
+  Model: EVE G: 4 Number of Parameters exceed number of observations.
+
+Execution halted
+== step 5 (G1 retry, per-fit driver, same unmodified package, seed 1)
+data dim: 178 13 
+
+Estimating model EII with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure EII 
+
+Estimating model VII with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure VII 
+
+Estimating model EEI with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure EEI 
+
+Estimating model VEI with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure VEI 
+
+Estimating model EVI with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure EVI 
+
+Estimating model VVI with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure VVI 
+
+Estimating model EEE with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure EEE 
+
+Estimating model VEE with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure VEE 
+
+Estimating model EVE with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure EVE 
+
+Estimating model EEV with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure EEV 
+
+Estimating model VVE with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure VVE 
+
+Estimating model VEV with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure VEV 
+
+Estimating model EVV with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure EVV 
+
+Estimating model VVV with G = 1:*
+
+
+Estimated one model with G = 1 group(s) and parsimonious structure VVV 
+
+Estimating model EII with G = 2:*********************************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure EII 
+
+Estimating model VII with G = 2:*************************************************************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure VII 
+
+Estimating model EEI with G = 2:**************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure EEI 
+
+Estimating model VEI with G = 2:*****************************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure VEI 
+
+Estimating model EVI with G = 2:********************************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure EVI 
+
+Estimating model VVI with G = 2:**************************************************************************************************************************************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure VVI 
+
+Estimating model EEE with G = 2:****************************************************************************************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure EEE 
+
+Estimating model VEE with G = 2:******************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure VEE 
+
+Estimating model EVE with G = 2:***********************************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure EVE 
+
+Estimating model EEV with G = 2:************************************
+
+FAILED G=2 structure=EEV: invalid subscript type 'list' 
+
+Estimating model VVE with G = 2:********************************************
+
+
+Estimated one model with G = 2 group(s) and parsimonious structure VVE 
+
+Estimating model VEV with G = 2:**********
+
+FAILED G=2 structure=VEV: invalid subscript type 'list' 
+
+Estimating model EVV with G = 2:*************************
+
+FAILED G=2 structure=EVV: invalid subscript type 'list' 
+
+Estimating model VVV with G = 2:******************************
+
+FAILED G=2 structure=VVV: invalid subscript type 'list' 
+
+Estimating model EII with G = 3:*********************************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure EII 
+
+Estimating model VII with G = 3:*********************************************************************************************************************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure VII 
+
+Estimating model EEI with G = 3:***********************************************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure EEI 
+
+Estimating model VEI with G = 3:************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure VEI 
+
+Estimating model EVI with G = 3:**********************************************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure EVI 
+
+Estimating model VVI with G = 3:***************************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure VVI 
+
+Estimating model EEE with G = 3:*********************************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure EEE 
+
+Estimating model VEE with G = 3:*************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure VEE 
+
+Estimating model EVE with G = 3:*************************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure EVE 
+
+Estimating model EEV with G = 3:*********************************************************
+
+FAILED G=3 structure=EEV: invalid subscript type 'list' 
+
+Estimating model VVE with G = 3:*********************************************************************************
+
+
+Estimated one model with G = 3 group(s) and parsimonious structure VVE 
+
+Estimating model VEV with G = 3:******
+
+FAILED G=3 structure=VEV: invalid subscript type 'list' 
+
+Estimating model EVV with G = 3:**********************************
+
+FAILED G=3 structure=EVV: invalid subscript type 'list' 
+
+Estimating model VVV with G = 3:**************************************************
+
+FAILED G=3 structure=VVV: invalid subscript type 'list' 
+
+Estimating model EII with G = 4:**************************************************
+
+
+Estimated one model with G = 4 group(s) and parsimonious structure EII 
+
+Estimating model VII with G = 4:**************************************************************
+
+
+Estimated one model with G = 4 group(s) and parsimonious structure VII 
+
+Estimating model EEI with G = 4:***********************************************************
+
+
+Estimated one model with G = 4 group(s) and parsimonious structure EEI 
+
+Estimating model VEI with G = 4:***************************************************
+
+
+Estimated one model with G = 4 group(s) and parsimonious structure VEI 
+
+Estimating model EVI with G = 4:**********************************************************
+
+
+Estimated one model with G = 4 group(s) and parsimonious structure EVI 
+
+Estimating model VVI with G = 4:FAILED G=4 structure=VVI: error: no models estimated. 
+
+Estimating model EEE with G = 4:*****************************************************************************************************************************************************
+
+
+Estimated one model with G = 4 group(s) and parsimonious structure EEE 
+
+Estimating model VEE with G = 4:***************
+
+
+Estimated one model with G = 4 group(s) and parsimonious structure VEE 
+
+Estimating model EVE with G = 4:FAILED G=4 structure=EVE: error: no models estimated. 
+
+Estimating model EEV with G = 4:**************************************
+
+FAILED G=4 structure=EEV: invalid subscript type 'list' 
+
+Estimating model VVE with G = 4:****************************
+
+FAILED G=4 structure=VVE: invalid subscript type 'list' 
+
+Estimating model VEV with G = 4:************************
+
+FAILED G=4 structure=VEV: invalid subscript type 'list' 
+
+Estimating model EVV with G = 4:************************************
+
+FAILED G=4 structure=EVV: invalid subscript type 'list' 
+
+Estimating model VVV with G = 4:*****
+
+FAILED G=4 structure=VVV: invalid subscript type 'list' 
+
+== successful fits: 41  failed fits: 15 
+FAILED G=2 structure=EEV: invalid subscript type 'list' 
+FAILED G=2 structure=VEV: invalid subscript type 'list' 
+FAILED G=2 structure=EVV: invalid subscript type 'list' 
+FAILED G=2 structure=VVV: invalid subscript type 'list' 
+FAILED G=3 structure=EEV: invalid subscript type 'list' 
+FAILED G=3 structure=VEV: invalid subscript type 'list' 
+FAILED G=3 structure=EVV: invalid subscript type 'list' 
+FAILED G=3 structure=VVV: invalid subscript type 'list' 
+FAILED G=4 structure=VVI: error: no models estimated. 
+FAILED G=4 structure=EVE: error: no models estimated. 
+FAILED G=4 structure=EEV: invalid subscript type 'list' 
+FAILED G=4 structure=VVE: invalid subscript type 'list' 
+FAILED G=4 structure=VEV: invalid subscript type 'list' 
+FAILED G=4 structure=EVV: invalid subscript type 'list' 
+FAILED G=4 structure=VVV: invalid subscript type 'list' 
+MODEL G=1 structure=EII BIC=-27323.3993436
+MODEL G=1 structure=VII BIC=-27323.3993436
+MODEL G=1 structure=EEI BIC=-8171.65680028
+MODEL G=1 structure=VEI BIC=-8171.65680028
+MODEL G=1 structure=EVI BIC=-8171.65680028
+MODEL G=1 structure=VVI BIC=-8171.65680028
+MODEL G=1 structure=EEE BIC=-7211.3847974
+MODEL G=1 structure=VEE BIC=-7211.3847974
+MODEL G=1 structure=EVE BIC=-7781.01233558
+MODEL G=1 structure=EEV BIC=-7211.3847974
+MODEL G=1 structure=VVE BIC=-7785.33438492
+MODEL G=1 structure=VEV BIC=-7211.3847974
+MODEL G=1 structure=EVV BIC=-7211.3847974
+MODEL G=1 structure=VVV BIC=-7211.3847974
+MODEL G=2 structure=EII BIC=-23127.4175521
+MODEL G=2 structure=VII BIC=-23135.0488443
+MODEL G=2 structure=EEI BIC=-7466.52545901
+MODEL G=2 structure=VEI BIC=-7469.52757509
+MODEL G=2 structure=EVI BIC=-7383.08226347
+MODEL G=2 structure=VVI BIC=-7383.72547378
+MODEL G=2 structure=EEE BIC=-7178.32275219
+MODEL G=2 structure=VEE BIC=-7175.22826741
+MODEL G=2 structure=EVE BIC=-7139.63222467
+MODEL G=2 structure=VVE BIC=-7142.72722287
+MODEL G=3 structure=EII BIC=-21462.5464244
+MODEL G=3 structure=VII BIC=-21410.8307845
+MODEL G=3 structure=EEI BIC=-6997.52976286
+MODEL G=3 structure=VEI BIC=-7005.41442963
+MODEL G=3 structure=EVI BIC=-6935.37262548
+MODEL G=3 structure=VVI BIC=-6941.20781022
+MODEL G=3 structure=EEE BIC=-6924.78498806
+MODEL G=3 structure=VEE BIC=-7078.02131236
+MODEL G=3 structure=EVE BIC=-7035.33868792
+MODEL G=3 structure=VVE BIC=-7048.64776002
+MODEL G=4 structure=EII BIC=-20476.1082426
+MODEL G=4 structure=VII BIC=-20428.5823842
+MODEL G=4 structure=EEI BIC=-6976.93378518
+MODEL G=4 structure=VEI BIC=-6984.0929484
+MODEL G=4 structure=EVI BIC=-6955.97152241
+MODEL G=4 structure=EEE BIC=-6928.9513491
+MODEL G=4 structure=VEE BIC=-7077.96625031
+Error in res$models[[best]] : no such index at level 2
+Execution halted

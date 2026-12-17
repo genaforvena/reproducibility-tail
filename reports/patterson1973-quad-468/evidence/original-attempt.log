@@ -1,0 +1,16 @@
+468.shar: 1: C: not found
+468.shar: 2: C: not found
+468.shar: 3: C: not found
+Fortran/Sp/Drivers/Makefile
+Fortran/Sp/Drivers/driver.f
+Fortran/Sp/Drivers/res
+Fortran/Sp/Src/src.f
+== G1 original: make (shipped Makefile, no overrides)
+f77  -c driver.f
+make: f77: No such file or directory
+make: *** [Makefile:7: driver.o] Error 127
+make_exit=2
+== G1 original (documented make, F77 as shipped: default make rule)
+x86_64-conda-linux-gnu-gfortran  -c driver.f
+make: *** No rule to make target 'src.f', needed by 'src.o'.  Stop.
+sh: 1: Bad substitution

@@ -1,0 +1,102 @@
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/oct8/share/octave/8.4.0/m/optimization/PKG_ADD at line 2 column 5
+    /work/run/example1.m at line 1 column 1
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/oct8/share/octave/8.4.0/m/optimization/PKG_ADD at line 4 column 5
+    /work/run/example1.m at line 1 column 1
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/oct8/share/octave/8.4.0/m/optimization/PKG_ADD at line 6 column 5
+    /work/run/example1.m at line 1 column 1
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/oct8/share/octave/8.4.0/m/optimization/PKG_ADD at line 8 column 5
+    /work/run/example1.m at line 1 column 1
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/oct8/share/octave/8.4.0/m/optimization/PKG_ADD at line 10 column 5
+    /work/run/example1.m at line 1 column 1
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/oct8/share/octave/8.4.0/m/optimization/PKG_ADD at line 12 column 5
+    /work/run/example1.m at line 1 column 1
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/oct8/share/octave/8.4.0/m/optimization/PKG_ADD at line 14 column 5
+    /work/run/example1.m at line 1 column 1
+
+warning: 'fieldnames' undefined near line 58, column 15
+warning: called from
+    __all_opts__ at line 62 column 9
+    /work/oct8/share/octave/8.4.0/m/optimization/PKG_ADD at line 16 column 5
+    /work/run/example1.m at line 1 column 1
+
+Variables visible from the current scope:
+
+variables in scope: top scope
+
+  Attr   Name                 Size                     Bytes  Class
+  ====   ====                 ====                     =====  ===== 
+         distanceMatrix0      3x7                        168  double
+         noOfAnchors          1x1                          8  double
+         noOfSensors          1x1                          8  double
+         pars                 1x1                         40  struct
+         sDim                 1x1                          8  double
+         xMatrix0             2x7                        112  double
+
+Total is 39 elements using 344 bytes
+
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: called from
+    /work/run/example1.m at line 10 column 17
+
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: called from
+    /work/run/example1.m at line 10 column 17
+
+## sDim = 2, noOfSensors = 3, noOfAnchors = 4
+## the number of dist. eq. between two sensors  = 3
+## the number of dist. eq. between a sensor & an anchor = 5
+## the min., max. and ave. degrees over sensor nodes = 3, 4,   3.67
+## +0.0000e+00 <= x(1) <= +1.0000e+00
+## +0.0000e+00 <= x(2) <= +1.0000e+00
+## the max. radio range = 8.0623e-01, the estimated noisy factor = 2.0250e-05
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: called from
+    SFSDPplus at line 262 column 31
+    /work/run/example1.m at line 10 column 17
+
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: called from
+    SFSDPplus at line 262 column 31
+    /work/run/example1.m at line 10 column 17
+
+
+SFSDP --- A Sparse version of FSDP (Biswas and Ye)
+Sunyoung Kim, Masakazu Kojima, Hayato Waki and Makoto Yamashita
+Version 1.11, July 2009
+
+## pars: eps = 1.00e-05, free = 0, minDegree = 4, objSW = 1
+## the number of dist. eq. used in SFSDP between two sensors  = 3
+## the number of dist. eq. used in SFSDP between a sensor & an anchor = 5
+## the min., max. and ave. degrees over sensor nodes = 3, 4,   3.67
+## elapsed time for generating an SDP relaxation problem =     0.01
+-SeDuMi Wrapper for SDPA Start-
+Free Variables are divided into positive and negative part of LP cone
+fatal: caught signal Segmentation fault -- stopping myself...
+timeout: the monitored command dumped core

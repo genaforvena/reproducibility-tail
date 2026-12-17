@@ -1,0 +1,846 @@
+616.f:10:67:
+
+   10 | 99997 FORMAT (3H N=, I3, 4H REP, I3, 28H   H-L ESTIMATOR BY SORTING=,   MAN   70
+      |                                                                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+616.f:12:67:
+
+   12 | 99996 FORMAT (3H N=, I3, 4H REP, I3, 28H   H-L ESTIMATOR VIA HLQEST=,   MAN   90
+      |                                                                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+616.f:14:21:
+
+   14 | 99995 FORMAT (41H  FIRST TEST OF HLQEST USING RANDOM INPUT)             MAN  110
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+616.f:15:21:
+
+   15 | 99994 FORMAT (42H  SECOND TEST OF HLQEST USING LOTS OF TIES)            MAN  120
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+616.f:257:72:
+
+  257 |       IF (SQ-K1) 140, 180, 120
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+616.f:326:72:
+
+  326 |       IF (J-R) 50, 60, 70
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Arithmetic IF statement at (1)
+616.f:355:4:
+
+  355 |    6
+      |    1
+Error: Statement label without statement at (1)
+616.f:356:2:
+
+  356 | -1.00-1.00-1.00 0.00 0.00 0.00
+      |  1
+Error: Non-numeric character in statement label at (1)
+616.f:356:3:
+
+  356 | -1.00-1.00-1.00 0.00 0.00 0.00
+      |   1
+Error: Invalid character in name at (1)
+616.f:357:4:
+
+  357 |    8
+      |    1
+Error: Statement label without statement at (1)
+616.f:358:2:
+
+  358 | -1.00-1.00-1.00 0.00 0.00 1.00 1.00 1.00
+      |  1
+Error: Non-numeric character in statement label at (1)
+616.f:358:3:
+
+  358 | -1.00-1.00-1.00 0.00 0.00 1.00 1.00 1.00
+      |   1
+Error: Invalid character in name at (1)
+616.f:359:4:
+
+  359 |    8
+      |    1
+Error: Statement label without statement at (1)
+616.f:360:2:
+
+  360 | -1.00-1.00 0.00 0.00 1.00 1.00 2.00 2.00
+      |  1
+Error: Non-numeric character in statement label at (1)
+616.f:360:3:
+
+  360 | -1.00-1.00 0.00 0.00 1.00 1.00 2.00 2.00
+      |   1
+Error: Invalid character in name at (1)
+616.f:361:4:
+
+  361 |    4
+      |    1
+Error: Statement label without statement at (1)
+616.f:362:4:
+
+  362 |  1.00 1.00 1.00 1.00
+      |    1
+Error: Non-numeric character in statement label at (1)
+616.f:362:5:
+
+  362 |  1.00 1.00 1.00 1.00
+      |     1
+Error: Invalid character in name at (1)
+616.f:363:4:
+
+  363 |    7
+      |    1
+Error: Statement label without statement at (1)
+616.f:364:2:
+
+  364 | -1.00-1.00 0.00 0.00 0.00 1.00 1.00
+      |  1
+Error: Non-numeric character in statement label at (1)
+616.f:364:3:
+
+  364 | -1.00-1.00 0.00 0.00 0.00 1.00 1.00
+      |   1
+Error: Invalid character in name at (1)
+616.f:365:6:
+
+  365 |    0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+616.f:365:4:
+
+  365 |    0
+      |    1
+Error: Statement label without statement at (1)
+616.f:366:4:
+
+  366 |   FIRST TEST OF HLQEST USING RANDOM INPUT
+      |    1
+Error: Non-numeric character in statement label at (1)
+616.f:367:3:
+
+  367 |  N=  1 REP  1   H-L ESTIMATOR BY SORTING=     .912473
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:367:4:
+
+  367 |  N=  1 REP  1   H-L ESTIMATOR BY SORTING=     .912473
+      |    1
+Error: Invalid character in name at (1)
+616.f:368:3:
+
+  368 |  N=  1 REP  1   H-L ESTIMATOR VIA HLQEST=     .912473
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:368:4:
+
+  368 |  N=  1 REP  1   H-L ESTIMATOR VIA HLQEST=     .912473
+      |    1
+Error: Invalid character in name at (1)
+616.f:369:3:
+
+  369 |  N=  1 REP  2   H-L ESTIMATOR BY SORTING=     .936232
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:369:4:
+
+  369 |  N=  1 REP  2   H-L ESTIMATOR BY SORTING=     .936232
+      |    1
+Error: Invalid character in name at (1)
+616.f:370:3:
+
+  370 |  N=  1 REP  2   H-L ESTIMATOR VIA HLQEST=     .936232
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:370:4:
+
+  370 |  N=  1 REP  2   H-L ESTIMATOR VIA HLQEST=     .936232
+      |    1
+Error: Invalid character in name at (1)
+616.f:371:3:
+
+  371 |  N=  1 REP  3   H-L ESTIMATOR BY SORTING=     .258434
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:371:4:
+
+  371 |  N=  1 REP  3   H-L ESTIMATOR BY SORTING=     .258434
+      |    1
+Error: Invalid character in name at (1)
+616.f:372:3:
+
+  372 |  N=  1 REP  3   H-L ESTIMATOR VIA HLQEST=     .258434
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:372:4:
+
+  372 |  N=  1 REP  3   H-L ESTIMATOR VIA HLQEST=     .258434
+      |    1
+Error: Invalid character in name at (1)
+616.f:373:3:
+
+  373 |  N=  2 REP  1   H-L ESTIMATOR BY SORTING=     .352310
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:373:4:
+
+  373 |  N=  2 REP  1   H-L ESTIMATOR BY SORTING=     .352310
+      |    1
+Error: Invalid character in name at (1)
+616.f:374:3:
+
+  374 |  N=  2 REP  1   H-L ESTIMATOR VIA HLQEST=     .352310
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:374:4:
+
+  374 |  N=  2 REP  1   H-L ESTIMATOR VIA HLQEST=     .352310
+      |    1
+Error: Invalid character in name at (1)
+616.f:375:3:
+
+  375 |  N=  2 REP  2   H-L ESTIMATOR BY SORTING=     .431988
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:375:4:
+
+  375 |  N=  2 REP  2   H-L ESTIMATOR BY SORTING=     .431988
+      |    1
+Error: Invalid character in name at (1)
+616.f:376:3:
+
+  376 |  N=  2 REP  2   H-L ESTIMATOR VIA HLQEST=     .431988
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:376:4:
+
+  376 |  N=  2 REP  2   H-L ESTIMATOR VIA HLQEST=     .431988
+      |    1
+Error: Invalid character in name at (1)
+616.f:377:3:
+
+  377 |  N=  2 REP  3   H-L ESTIMATOR BY SORTING=     .612260
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:377:4:
+
+  377 |  N=  2 REP  3   H-L ESTIMATOR BY SORTING=     .612260
+      |    1
+Error: Invalid character in name at (1)
+616.f:378:3:
+
+  378 |  N=  2 REP  3   H-L ESTIMATOR VIA HLQEST=     .612260
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:378:4:
+
+  378 |  N=  2 REP  3   H-L ESTIMATOR VIA HLQEST=     .612260
+      |    1
+Error: Invalid character in name at (1)
+616.f:379:3:
+
+  379 |  N=  3 REP  1   H-L ESTIMATOR BY SORTING=     .538737
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:379:4:
+
+  379 |  N=  3 REP  1   H-L ESTIMATOR BY SORTING=     .538737
+      |    1
+Error: Invalid character in name at (1)
+616.f:380:3:
+
+  380 |  N=  3 REP  1   H-L ESTIMATOR VIA HLQEST=     .538737
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:380:4:
+
+  380 |  N=  3 REP  1   H-L ESTIMATOR VIA HLQEST=     .538737
+      |    1
+Error: Invalid character in name at (1)
+616.f:381:3:
+
+  381 |  N=  3 REP  2   H-L ESTIMATOR BY SORTING=     .364135
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:381:4:
+
+  381 |  N=  3 REP  2   H-L ESTIMATOR BY SORTING=     .364135
+      |    1
+Error: Invalid character in name at (1)
+616.f:382:3:
+
+  382 |  N=  3 REP  2   H-L ESTIMATOR VIA HLQEST=     .364135
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:382:4:
+
+  382 |  N=  3 REP  2   H-L ESTIMATOR VIA HLQEST=     .364135
+      |    1
+Error: Invalid character in name at (1)
+616.f:383:3:
+
+  383 |  N=  3 REP  3   H-L ESTIMATOR BY SORTING=     .653684
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:383:4:
+
+  383 |  N=  3 REP  3   H-L ESTIMATOR BY SORTING=     .653684
+      |    1
+Error: Invalid character in name at (1)
+616.f:384:3:
+
+  384 |  N=  3 REP  3   H-L ESTIMATOR VIA HLQEST=     .653684
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:384:4:
+
+  384 |  N=  3 REP  3   H-L ESTIMATOR VIA HLQEST=     .653684
+      |    1
+Error: Invalid character in name at (1)
+616.f:385:3:
+
+  385 |  N=  4 REP  1   H-L ESTIMATOR BY SORTING=     .564986
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:385:4:
+
+  385 |  N=  4 REP  1   H-L ESTIMATOR BY SORTING=     .564986
+      |    1
+Error: Invalid character in name at (1)
+616.f:386:3:
+
+  386 |  N=  4 REP  1   H-L ESTIMATOR VIA HLQEST=     .564986
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:386:4:
+
+  386 |  N=  4 REP  1   H-L ESTIMATOR VIA HLQEST=     .564986
+      |    1
+Error: Invalid character in name at (1)
+616.f:387:3:
+
+  387 |  N=  4 REP  2   H-L ESTIMATOR BY SORTING=     .530469
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:387:4:
+
+  387 |  N=  4 REP  2   H-L ESTIMATOR BY SORTING=     .530469
+      |    1
+Error: Invalid character in name at (1)
+616.f:388:3:
+
+  388 |  N=  4 REP  2   H-L ESTIMATOR VIA HLQEST=     .530469
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:388:4:
+
+  388 |  N=  4 REP  2   H-L ESTIMATOR VIA HLQEST=     .530469
+      |    1
+Error: Invalid character in name at (1)
+616.f:389:3:
+
+  389 |  N=  4 REP  3   H-L ESTIMATOR BY SORTING=     .645029
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:389:4:
+
+  389 |  N=  4 REP  3   H-L ESTIMATOR BY SORTING=     .645029
+      |    1
+Error: Invalid character in name at (1)
+616.f:390:3:
+
+  390 |  N=  4 REP  3   H-L ESTIMATOR VIA HLQEST=     .645029
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:390:4:
+
+  390 |  N=  4 REP  3   H-L ESTIMATOR VIA HLQEST=     .645029
+      |    1
+Error: Invalid character in name at (1)
+616.f:391:3:
+
+  391 |  N=  5 REP  1   H-L ESTIMATOR BY SORTING=     .514445
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:391:4:
+
+  391 |  N=  5 REP  1   H-L ESTIMATOR BY SORTING=     .514445
+      |    1
+Error: Invalid character in name at (1)
+616.f:392:3:
+
+  392 |  N=  5 REP  1   H-L ESTIMATOR VIA HLQEST=     .514445
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:392:4:
+
+  392 |  N=  5 REP  1   H-L ESTIMATOR VIA HLQEST=     .514445
+      |    1
+Error: Invalid character in name at (1)
+616.f:393:3:
+
+  393 |  N=  5 REP  2   H-L ESTIMATOR BY SORTING=     .347596
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:393:4:
+
+  393 |  N=  5 REP  2   H-L ESTIMATOR BY SORTING=     .347596
+      |    1
+Error: Invalid character in name at (1)
+616.f:394:3:
+
+  394 |  N=  5 REP  2   H-L ESTIMATOR VIA HLQEST=     .347596
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:394:4:
+
+  394 |  N=  5 REP  2   H-L ESTIMATOR VIA HLQEST=     .347596
+      |    1
+Error: Invalid character in name at (1)
+616.f:395:3:
+
+  395 |  N=  5 REP  3   H-L ESTIMATOR BY SORTING=     .641199
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:395:4:
+
+  395 |  N=  5 REP  3   H-L ESTIMATOR BY SORTING=     .641199
+      |    1
+Error: Invalid character in name at (1)
+616.f:396:3:
+
+  396 |  N=  5 REP  3   H-L ESTIMATOR VIA HLQEST=     .641199
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:396:4:
+
+  396 |  N=  5 REP  3   H-L ESTIMATOR VIA HLQEST=     .641199
+      |    1
+Error: Invalid character in name at (1)
+616.f:397:3:
+
+  397 |  N=  6 REP  1   H-L ESTIMATOR BY SORTING=     .568994
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:397:4:
+
+  397 |  N=  6 REP  1   H-L ESTIMATOR BY SORTING=     .568994
+      |    1
+Error: Invalid character in name at (1)
+616.f:398:3:
+
+  398 |  N=  6 REP  1   H-L ESTIMATOR VIA HLQEST=     .568994
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:398:4:
+
+  398 |  N=  6 REP  1   H-L ESTIMATOR VIA HLQEST=     .568994
+      |    1
+Error: Invalid character in name at (1)
+616.f:399:3:
+
+  399 |  N=  6 REP  2   H-L ESTIMATOR BY SORTING=     .495615
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:399:4:
+
+  399 |  N=  6 REP  2   H-L ESTIMATOR BY SORTING=     .495615
+      |    1
+Error: Invalid character in name at (1)
+616.f:400:3:
+
+  400 |  N=  6 REP  2   H-L ESTIMATOR VIA HLQEST=     .495615
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:400:4:
+
+  400 |  N=  6 REP  2   H-L ESTIMATOR VIA HLQEST=     .495615
+      |    1
+Error: Invalid character in name at (1)
+616.f:401:3:
+
+  401 |  N=  6 REP  3   H-L ESTIMATOR BY SORTING=     .492328
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:401:4:
+
+  401 |  N=  6 REP  3   H-L ESTIMATOR BY SORTING=     .492328
+      |    1
+Error: Invalid character in name at (1)
+616.f:402:3:
+
+  402 |  N=  6 REP  3   H-L ESTIMATOR VIA HLQEST=     .492328
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:402:4:
+
+  402 |  N=  6 REP  3   H-L ESTIMATOR VIA HLQEST=     .492328
+      |    1
+Error: Invalid character in name at (1)
+616.f:403:3:
+
+  403 |  N=  7 REP  1   H-L ESTIMATOR BY SORTING=     .528868
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:403:4:
+
+  403 |  N=  7 REP  1   H-L ESTIMATOR BY SORTING=     .528868
+      |    1
+Error: Invalid character in name at (1)
+616.f:404:3:
+
+  404 |  N=  7 REP  1   H-L ESTIMATOR VIA HLQEST=     .528868
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:404:4:
+
+  404 |  N=  7 REP  1   H-L ESTIMATOR VIA HLQEST=     .528868
+      |    1
+Error: Invalid character in name at (1)
+616.f:405:3:
+
+  405 |  N=  7 REP  2   H-L ESTIMATOR BY SORTING=     .581494
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:405:4:
+
+  405 |  N=  7 REP  2   H-L ESTIMATOR BY SORTING=     .581494
+      |    1
+Error: Invalid character in name at (1)
+616.f:406:3:
+
+  406 |  N=  7 REP  2   H-L ESTIMATOR VIA HLQEST=     .581494
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:406:4:
+
+  406 |  N=  7 REP  2   H-L ESTIMATOR VIA HLQEST=     .581494
+      |    1
+Error: Invalid character in name at (1)
+616.f:407:3:
+
+  407 |  N=  7 REP  3   H-L ESTIMATOR BY SORTING=     .252737
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:407:4:
+
+  407 |  N=  7 REP  3   H-L ESTIMATOR BY SORTING=     .252737
+      |    1
+Error: Invalid character in name at (1)
+616.f:408:3:
+
+  408 |  N=  7 REP  3   H-L ESTIMATOR VIA HLQEST=     .252737
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:408:4:
+
+  408 |  N=  7 REP  3   H-L ESTIMATOR VIA HLQEST=     .252737
+      |    1
+Error: Invalid character in name at (1)
+616.f:409:3:
+
+  409 |  N=  8 REP  1   H-L ESTIMATOR BY SORTING=     .570038
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:409:4:
+
+  409 |  N=  8 REP  1   H-L ESTIMATOR BY SORTING=     .570038
+      |    1
+Error: Invalid character in name at (1)
+616.f:410:3:
+
+  410 |  N=  8 REP  1   H-L ESTIMATOR VIA HLQEST=     .570038
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:410:4:
+
+  410 |  N=  8 REP  1   H-L ESTIMATOR VIA HLQEST=     .570038
+      |    1
+Error: Invalid character in name at (1)
+616.f:411:3:
+
+  411 |  N=  8 REP  2   H-L ESTIMATOR BY SORTING=     .652288
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:411:4:
+
+  411 |  N=  8 REP  2   H-L ESTIMATOR BY SORTING=     .652288
+      |    1
+Error: Invalid character in name at (1)
+616.f:412:3:
+
+  412 |  N=  8 REP  2   H-L ESTIMATOR VIA HLQEST=     .652288
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:412:4:
+
+  412 |  N=  8 REP  2   H-L ESTIMATOR VIA HLQEST=     .652288
+      |    1
+Error: Invalid character in name at (1)
+616.f:413:3:
+
+  413 |  N=  8 REP  3   H-L ESTIMATOR BY SORTING=     .513623
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:413:4:
+
+  413 |  N=  8 REP  3   H-L ESTIMATOR BY SORTING=     .513623
+      |    1
+Error: Invalid character in name at (1)
+616.f:414:3:
+
+  414 |  N=  8 REP  3   H-L ESTIMATOR VIA HLQEST=     .513623
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:414:4:
+
+  414 |  N=  8 REP  3   H-L ESTIMATOR VIA HLQEST=     .513623
+      |    1
+Error: Invalid character in name at (1)
+616.f:415:3:
+
+  415 |  N=  9 REP  1   H-L ESTIMATOR BY SORTING=     .267995
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:415:4:
+
+  415 |  N=  9 REP  1   H-L ESTIMATOR BY SORTING=     .267995
+      |    1
+Error: Invalid character in name at (1)
+616.f:416:3:
+
+  416 |  N=  9 REP  1   H-L ESTIMATOR VIA HLQEST=     .267995
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:416:4:
+
+  416 |  N=  9 REP  1   H-L ESTIMATOR VIA HLQEST=     .267995
+      |    1
+Error: Invalid character in name at (1)
+616.f:417:3:
+
+  417 |  N=  9 REP  2   H-L ESTIMATOR BY SORTING=     .550645
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:417:4:
+
+  417 |  N=  9 REP  2   H-L ESTIMATOR BY SORTING=     .550645
+      |    1
+Error: Invalid character in name at (1)
+616.f:418:3:
+
+  418 |  N=  9 REP  2   H-L ESTIMATOR VIA HLQEST=     .550645
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:418:4:
+
+  418 |  N=  9 REP  2   H-L ESTIMATOR VIA HLQEST=     .550645
+      |    1
+Error: Invalid character in name at (1)
+616.f:419:3:
+
+  419 |  N=  9 REP  3   H-L ESTIMATOR BY SORTING=     .545388
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:419:4:
+
+  419 |  N=  9 REP  3   H-L ESTIMATOR BY SORTING=     .545388
+      |    1
+Error: Invalid character in name at (1)
+616.f:420:3:
+
+  420 |  N=  9 REP  3   H-L ESTIMATOR VIA HLQEST=     .545388
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:420:4:
+
+  420 |  N=  9 REP  3   H-L ESTIMATOR VIA HLQEST=     .545388
+      |    1
+Error: Invalid character in name at (1)
+616.f:421:4:
+
+  421 |   SECOND TEST OF HLQEST USING LOTS OF TIES
+      |    1
+Error: Non-numeric character in statement label at (1)
+616.f:422:4:
+
+  422 |    6
+      |    1
+Error: Statement label without statement at (1)
+616.f:423:2:
+
+  423 | -1.00-1.00-1.00 0.00 0.00 0.00
+      |  1
+Error: Non-numeric character in statement label at (1)
+616.f:423:3:
+
+  423 | -1.00-1.00-1.00 0.00 0.00 0.00
+      |   1
+Error: Invalid character in name at (1)
+616.f:424:3:
+
+  424 |  N=  6 REP  4   H-L ESTIMATOR BY SORTING=    -.500000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:424:4:
+
+  424 |  N=  6 REP  4   H-L ESTIMATOR BY SORTING=    -.500000
+      |    1
+Error: Invalid character in name at (1)
+616.f:425:3:
+
+  425 |  N=  6 REP  4   H-L ESTIMATOR VIA HLQEST=    -.500000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:425:4:
+
+  425 |  N=  6 REP  4   H-L ESTIMATOR VIA HLQEST=    -.500000
+      |    1
+Error: Invalid character in name at (1)
+616.f:426:4:
+
+  426 |    8
+      |    1
+Error: Statement label without statement at (1)
+616.f:427:2:
+
+  427 | -1.00-1.00-1.00 0.00 0.00 1.00 1.00 1.00
+      |  1
+Error: Non-numeric character in statement label at (1)
+616.f:427:3:
+
+  427 | -1.00-1.00-1.00 0.00 0.00 1.00 1.00 1.00
+      |   1
+Error: Invalid character in name at (1)
+616.f:428:3:
+
+  428 |  N=  8 REP  4   H-L ESTIMATOR BY SORTING=    0.000000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:428:4:
+
+  428 |  N=  8 REP  4   H-L ESTIMATOR BY SORTING=    0.000000
+      |    1
+Error: Invalid character in name at (1)
+616.f:429:3:
+
+  429 |  N=  8 REP  4   H-L ESTIMATOR VIA HLQEST=    0.000000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:429:4:
+
+  429 |  N=  8 REP  4   H-L ESTIMATOR VIA HLQEST=    0.000000
+      |    1
+Error: Invalid character in name at (1)
+616.f:430:4:
+
+  430 |    8
+      |    1
+Error: Statement label without statement at (1)
+616.f:431:2:
+
+  431 | -1.00-1.00 0.00 0.00 1.00 1.00 2.00 2.00
+      |  1
+Error: Non-numeric character in statement label at (1)
+616.f:431:3:
+
+  431 | -1.00-1.00 0.00 0.00 1.00 1.00 2.00 2.00
+      |   1
+Error: Invalid character in name at (1)
+616.f:432:3:
+
+  432 |  N=  8 REP  4   H-L ESTIMATOR BY SORTING=     .500000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:432:4:
+
+  432 |  N=  8 REP  4   H-L ESTIMATOR BY SORTING=     .500000
+      |    1
+Error: Invalid character in name at (1)
+616.f:433:3:
+
+  433 |  N=  8 REP  4   H-L ESTIMATOR VIA HLQEST=     .500000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:433:4:
+
+  433 |  N=  8 REP  4   H-L ESTIMATOR VIA HLQEST=     .500000
+      |    1
+Error: Invalid character in name at (1)
+616.f:434:4:
+
+  434 |    4
+      |    1
+Error: Statement label without statement at (1)
+616.f:435:4:
+
+  435 |  1.00 1.00 1.00 1.00
+      |    1
+Error: Non-numeric character in statement label at (1)
+616.f:435:5:
+
+  435 |  1.00 1.00 1.00 1.00
+      |     1
+Error: Invalid character in name at (1)
+616.f:436:3:
+
+  436 |  N=  4 REP  4   H-L ESTIMATOR BY SORTING=    1.000000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:436:4:
+
+  436 |  N=  4 REP  4   H-L ESTIMATOR BY SORTING=    1.000000
+      |    1
+Error: Invalid character in name at (1)
+616.f:437:3:
+
+  437 |  N=  4 REP  4   H-L ESTIMATOR VIA HLQEST=    1.000000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:437:4:
+
+  437 |  N=  4 REP  4   H-L ESTIMATOR VIA HLQEST=    1.000000
+      |    1
+Error: Invalid character in name at (1)
+616.f:438:4:
+
+  438 |    7
+      |    1
+Error: Statement label without statement at (1)
+616.f:439:2:
+
+  439 | -1.00-1.00 0.00 0.00 0.00 1.00 1.00
+      |  1
+Error: Non-numeric character in statement label at (1)
+616.f:439:3:
+
+  439 | -1.00-1.00 0.00 0.00 0.00 1.00 1.00
+      |   1
+Error: Invalid character in name at (1)
+616.f:440:3:
+
+  440 |  N=  7 REP  4   H-L ESTIMATOR BY SORTING=    0.000000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:440:4:
+
+  440 |  N=  7 REP  4   H-L ESTIMATOR BY SORTING=    0.000000
+      |    1
+Error: Invalid character in name at (1)
+616.f:441:3:
+
+  441 |  N=  7 REP  4   H-L ESTIMATOR VIA HLQEST=    0.000000
+      |   1
+Error: Non-numeric character in statement label at (1)
+616.f:441:4:
+
+  441 |  N=  7 REP  4   H-L ESTIMATOR VIA HLQEST=    0.000000
+      |    1
+Error: Invalid character in name at (1)
+616.f:154:23:
+
+  154 |       HLQEST = (X(1)+X(2))/2.
+      |                       1
+Warning: Array reference at (1) is out of bounds (2 > 1) in dimension 1
+compile_exit=1

@@ -1,0 +1,159 @@
+689.f:4:3:
+
+    4 |  FILE_1: THIS INFO.
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:5:3:
+
+    5 |  FILE_2: SUBROUTINE COLDOC: DOCUMENTATION OF "COLVI2".
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:6:3:
+
+    6 |  FILE_3: SUBPROGRAMS OF "COLVI2"; "SOLVING" ROUTINES.
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:6:36:
+
+    6 |  FILE_3: SUBPROGRAMS OF "COLVI2"; "SOLVING" ROUTINES.
+      |                                    1
+Error: Invalid character in name at (1)
+689.f:7:3:
+
+    7 |  FILE_4: SUBPROGRAMS OF "COLVI2"; "INITIALIZING" ROUTINES.
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:7:36:
+
+    7 |  FILE_4: SUBPROGRAMS OF "COLVI2"; "INITIALIZING" ROUTINES.
+      |                                    1
+Error: Invalid character in name at (1)
+689.f:8:3:
+
+    8 |  FILE_5: SUBPROGRAMS OF "COLVI2"; "UTILITIES".
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:8:36:
+
+    8 |  FILE_5: SUBPROGRAMS OF "COLVI2"; "UTILITIES".
+      |                                    1
+Error: Invalid character in name at (1)
+689.f:9:3:
+
+    9 |  FILE_6: SYSTEM DEPENDENT SUBPROGRAMS OF "COLVI2":
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:17:3:
+
+   17 |  FILE_7: ENVIRONMENT DEPENDENT SUBPROGRAMS OF "COLVI2" THAT INVOKE
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:22:3:
+
+   22 |  FILE_8: SAME AS ABOVE BUT FOR USE ON A MACHINE WITHOUT NUMERICAL LIBRARIES.
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:24:3:
+
+   24 |  FILE_9: MACHAR ROUTINE (REVISION DECEMBER 4, 1987) FROM W.J.CODY TO
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:26:3:
+
+   26 |  FILE10: THREE UTILITY SUBROUTINES USED BY THE DRIVER PROGRAMS.
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:27:3:
+
+   27 |  FILE11: SUBROUTINES DEFINING THE VIE2 FOR PASS 1 - PASS 10.
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:34:3:
+
+   34 |  FILE12: OUTPUT PASS 1 - 6.
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:43:3:
+
+   43 |  ------------------------------------------------------------------------
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:45:3:
+
+   45 |  LIST OF SUBPROGRAM NAMES IN "COLVI2" + PARAMETER LIST
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:91:33:
+
+   91 |        INTEGER FUNCTION NCPJOB ()
+      |                                 1
+Error: Expected expression in array specification at (1)
+689.f:132:3:
+
+  132 |  -----------------------------------------------------------------------
+      |   1
+Error: Non-numeric character in statement label at (1)
+689.f:4534:73:
+
+ 4534 |       WRITE(VAROUT,'(1H(,I2,1H,,I2,1H,,I2,1H))') METHR, MR, ORDERR
+      |                                                                         1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+689.f:6446:7:
+
+   48 |        SUBROUTINE ADDABM (A, IA, IO, JO, N, S, B, IB)
+      |        2~~~~~~~~~~~~~~~~
+......
+ 6446 |       SUBROUTINE ADDABM (A, IA, IO, JO, N, S, B, IB)
+      |       1~~~~~~~~~~~~~~~~
+Error: Global name 'addabm' at (1) is already being used as a SUBROUTINE at (2)
+689.f:6787:6:
+
+ 6761 |       INTEGER FUNCTION NCPJOB ()
+      |      2
+......
+ 6787 |       INTEGER FUNCTION NCPJOB ()
+      |      1
+Error: Global name 'ncpjob' at (1) is already being used as a FUNCTION at (2)
+689.f:7055:7:
+
+ 6873 |       SUBROUTINE DECLUF (A, N, IA, WKAREA, IERROR)
+      |       2~~~~~~~~~~~~~~~~
+......
+ 7055 |       SUBROUTINE DECLUF (A, N, IA, P, IERROR)
+      |       1~~~~~~~~~~~~~~~~
+Error: Global name 'decluf' at (1) is already being used as a SUBROUTINE at (2)
+689.f:7145:7:
+
+ 6926 |       SUBROUTINE SOLLUF (A, N, IA, B, WKAREA)
+      |       2~~~~~~~~~~~~~~~~
+......
+ 7145 |       SUBROUTINE SOLLUF (A, N, IA, B, P)
+      |       1~~~~~~~~~~~~~~~~
+Error: Global name 'solluf' at (1) is already being used as a SUBROUTINE at (2)
+689.f:7184:7:
+
+ 6971 |       SUBROUTINE ZERPOL (C, N, S, IERROR)
+      |       2~~~~~~~~~~~~~~~~
+......
+ 7184 |       SUBROUTINE ZERPOL (C, N, S, IERROR)
+      |       1~~~~~~~~~~~~~~~~
+Error: Global name 'zerpol' at (1) is already being used as a SUBROUTINE at (2)
+689.f:8516:20:
+
+ 8516 |       WRITE(NOUT,'(1H1)')
+      |                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+689.f:8519:28:
+
+ 8519 |       WRITE (VAROUT,'(F4.2,1H,,F5.2)') T0, TE
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+689.f:8597:72:
+
+ 8597 |       PROGRAM DRIVER
+      |                                                                        1
+......
+ 8732 |       PROGRAM DRIVER
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+gfortran_exit=1

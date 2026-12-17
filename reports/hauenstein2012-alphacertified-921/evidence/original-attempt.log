@@ -1,0 +1,9 @@
+gcc -I/home/GMP_4_3_2//include -I/home/MPFR_2_4_2//include  -O3 -funroll-loops -fexpensive-optimizations -Wall   -c misc.c 
+In file included from alphaCertified.h:14,
+                 from misc.c:10:
+alphaCertified_basic.h:23:10: fatal error: mpfr.h: No such file or directory
+   23 | #include <mpfr.h>
+      |          ^~~~~~~~
+compilation terminated.
+make: *** [Makefile:16: misc.o] Error 1
+original_make_exit=2

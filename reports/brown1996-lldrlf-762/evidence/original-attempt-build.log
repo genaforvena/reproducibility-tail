@@ -1,0 +1,5 @@
+PATH=/work/bin:/usr/local/bin:/usr/bin:/bin
+gfortran: not on PATH
+f77: not on PATH
+g77: not on PATH
+no Fortran compiler on PATH: build cannot start (exit 127)

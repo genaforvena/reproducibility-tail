@@ -1,0 +1,129 @@
+720.f:20:2:
+
+   20 | dtest1: dtest1.o dcutet.o dadtet.o dchtet.o \
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:24:2:
+
+   24 | dtest2: dtest2.o dcutet.o dadtet.o dchtet.o \
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:28:2:
+
+   28 | dtest1.o: dtest1.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:30:2:
+
+   30 | dtest2.o: dtest2.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:32:2:
+
+   32 | dcutet.o: dcutet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:34:2:
+
+   34 | dadtet.o: dadtet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:36:2:
+
+   36 | dchtet.o: dchtet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:38:2:
+
+   38 | dtrtet.o: dtrtet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:40:2:
+
+   40 | drltet.o: drltet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:42:2:
+
+   42 | dortet.o: dortet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:44:2:
+
+   44 | d1mach.o: d1mach.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:44:3:
+
+   44 | d1mach.o: d1mach.f
+      |   1
+Error: Invalid character in name at (1)
+720.f:46:2:
+
+   46 | stest1: stest1.o scutet.o sadtet.o schtet.o \
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:50:2:
+
+   50 | stest2: stest2.o scutet.o sadtet.o schtet.o \
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:54:2:
+
+   54 | stest1.o: stest1.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:56:2:
+
+   56 | stest2.o: stest2.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:58:2:
+
+   58 | scutet.o: scutet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:60:2:
+
+   60 | sadtet.o: sadtet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:62:2:
+
+   62 | schtet.o: schtet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:64:2:
+
+   64 | strtet.o: strtet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:66:2:
+
+   66 | srltet.o: srltet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:68:2:
+
+   68 | sortet.o: sortet.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:70:2:
+
+   70 | r1mach.o: r1mach.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+720.f:70:3:
+
+   70 | r1mach.o: r1mach.f
+      |   1
+Error: Invalid character in name at (1)
+720.f:1867:72:
+
+ 1867 |       PROGRAM DTEST1
+      |                                                                        1
+......
+ 1908 |       PROGRAM DTEST2
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+build_exit=1

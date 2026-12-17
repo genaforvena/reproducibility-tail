@@ -1,0 +1,14 @@
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+src/crc.c: In function ‘main’:
+src/crc.c:155:65: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  155 |         if(argc!=1){  fprintf(stderr,"usage: lsr|%s\n",argv[0]);exit(1);}
+      |                                                                 ^~~~
+src/crc.c:145:1: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+  144 | #include <sys/stat.h>
+  +++ |+#include <stdlib.h>
+  145 | 
+src/crc.c:168:9: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  168 |         exit(0);
+      |         ^~~~
+src/crc.c:168:9: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+a/beatson 495383361 21424 c2b189b1

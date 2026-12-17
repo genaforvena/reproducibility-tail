@@ -1,0 +1,22 @@
+* installing *source* package ‘DepthProc’ ...
+** package ‘DepthProc’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 15.3.0-7) 15.3.0’
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 15.3.0-7) 15.3.0’
+make: Nothing to be done for 'all'.
+installing to /work/r-env/lib/R/library/00LOCK-DepthProc/00new/DepthProc/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+Creating a generic function for ‘abline’ from package ‘graphics’ in package ‘DepthProc’
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (DepthProc)
+exit=0

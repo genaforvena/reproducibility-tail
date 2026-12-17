@@ -1,0 +1,6 @@
+error: 'clf' undefined near line 9, column 1
+error: called from
+    TP_Lobptsts_MAIN at line 9 column 1
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit
+octave_exit=1

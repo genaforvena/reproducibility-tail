@@ -1,0 +1,5 @@
+/work/env/bin/x86_64-conda-linux-gnu-ld: driver.o: in function `MAIN__':
+driver.f:(.text+0x4b): undefined reference to `i1mach_'
+/work/env/bin/x86_64-conda-linux-gnu-ld: driver.f:(.text+0x57): undefined reference to `i1mach_'
+collect2: error: ld returned 1 exit status
+link_exit=1

@@ -1,0 +1,11 @@
+== gfortran -O2 -std=legacy -o as_shipped /work/tree/584.f
+/work/tree/584.f:75:71:
+
+   75 | 99999 FORMAT (1H1, 41X, 6HCUBTRI/42X, 6(1H-)///)                        MAN  720
+      |                                                                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/tree/584.f:80:0:
+
+   80 |      * 5X, 9(1H-), 5X, 14(1H-), 4X, 14(1H-), 4X, 11(1H-)/)              MAN  770
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+gfortran exit=0

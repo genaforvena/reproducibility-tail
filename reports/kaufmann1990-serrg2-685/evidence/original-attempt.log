@@ -1,0 +1,1333 @@
+/work/685.f:4440:20:
+
+ 4440 |  9000 FORMAT(39H1ERROR    1 IN I1MACH - I OUT OF BOUNDS)
+      |                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:4867:22:
+
+ 4867 |  9000   FORMAT(52H1ERROR    1 IN SETERR - MESSAGE LENGTH NOT POSITIVE.)
+      |                      1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:4882:88:
+
+ 4882 |      1         34H THE CURRENT ERROR MESSAGE FOLLOWS///)
+      |                                                                                        1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:4894:0:
+
+ 4894 |      2         48H THE PREVIOUS AND CURRENT ERROR MESSAGES FOLLOW.///)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:4909:88:
+
+ 4909 |      1         34H THE CURRENT ERROR MESSAGE FOLLOWS///)
+      |                                                                                        1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5037:46:
+
+ 5037 |  9000   FORMAT(7H ERROR ,I4,4H IN )
+      |                                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5240:23:
+
+ 5240 |  9901   FORMAT (11H1STACK DUMP)
+      |                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5281:26:
+
+ 5281 |  9902      FORMAT (29H0STACK HEADING IS OVERWRITTEN)
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5283:26:
+
+ 5283 |  9903      FORMAT (47H UNSTRUCTURED DUMP OF THE DEFAULT STACK FOLLOWS)
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5302:26:
+
+ 5302 |  9904      FORMAT (19H0STORAGE PARAMETERS)
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5304:80:
+
+ 5304 |  9905      FORMAT (18H LOGICAL          , I7, 14H STORAGE UNITS)
+      |                                                                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5306:80:
+
+ 5306 |  9906      FORMAT (18H INTEGER          , I7, 14H STORAGE UNITS)
+      |                                                                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5308:80:
+
+ 5308 |  9907      FORMAT (18H REAL             , I7, 14H STORAGE UNITS)
+      |                                                                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5310:80:
+
+ 5310 |  9908      FORMAT (18H DOUBLE PRECISION , I7, 14H STORAGE UNITS)
+      |                                                                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5312:80:
+
+ 5312 |  9909      FORMAT (18H COMPLEX          , I7, 14H STORAGE UNITS)
+      |                                                                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5317:26:
+
+ 5317 |  9910      FORMAT (17H0STACK STATISTICS)
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5319:26:
+
+ 5319 |  9911      FORMAT (23H STACK SIZE            , I7)
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5321:26:
+
+ 5321 |  9912      FORMAT (23H MAXIMUM STACK USED    , I7)
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5323:26:
+
+ 5323 |  9913      FORMAT (23H CURRENT STACK USED    , I7)
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5325:26:
+
+ 5325 |  9914      FORMAT (23H NUMBER OF ALLOCATIONS , I7)
+      |                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5372:32:
+
+ 5372 |  9915            FORMAT (28H0STACK PARTIALLY OVERWRITTEN)
+      |                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5374:30:
+
+ 5374 |  9916          FORMAT (45H UNSTRUCTURED DUMP OF REMAINING STACK FOLLOWS)
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5424:92:
+
+ 5424 |      1            I7, 23H,          TYPE LOGICAL)
+      |                                                                                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5430:92:
+
+ 5430 |      1            I7, 23H,          TYPE INTEGER)
+      |                                                                                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5436:92:
+
+ 5436 |      1            I7, 20H,          TYPE REAL)
+      |                                                                                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5442:92:
+
+ 5442 |      1            I7, 32H,          TYPE DOUBLE PRECISION)
+      |                                                                                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5448:92:
+
+ 5448 |      1            I7, 23H,          TYPE COMPLEX)
+      |                                                                                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5460:23:
+
+ 5460 |  9922   FORMAT (18H0END OF STACK DUMP)
+      |                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5520:21:
+
+ 5520 |    1  FORMAT (14H0LOGICAL STACK)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5523:21:
+
+ 5523 |    2  FORMAT (14H0INTEGER STACK)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5526:21:
+
+ 5526 |    3  FORMAT (11H0REAL STACK)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5529:21:
+
+ 5529 |    4  FORMAT (23H0DOUBLE PRECISION STACK)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:5532:21:
+
+ 5532 |    5  FORMAT (14H0COMPLEX STACK)
+      |                     1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:6616:94:
+
+ 6616 |      1 5HERROR,6X,5HERROR)
+      |                                                                                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:6618:90:
+
+ 6618 | 6     FORMAT(30X,8HSOLUTION,4X,10HDERIVATIVE,1X,10HDERIVATIVE)
+      |                                                                                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:6620:46:
+
+ 6620 | 7     FORMAT(44X,4HIN X,7X,4HIN Y)
+      |                                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:6745:20:
+
+ 6745 | 51      FORMAT(1H ,3I9,3E12.3)
+      |                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/685.f:7294:11:
+
+ 7294 |     2    2    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7295:11:
+
+ 7295 |     2    3    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7296:11:
+
+ 7296 |     2    4    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7297:11:
+
+ 7297 |     2    5    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7298:11:
+
+ 7298 |     4    3    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7299:11:
+
+ 7299 |     4    4    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7300:11:
+
+ 7300 |     4    5    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7301:11:
+
+ 7301 |     6    3    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7302:11:
+
+ 7302 |     6    4    1     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7303:11:
+
+ 7303 |     2    2    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7304:11:
+
+ 7304 |     2    3    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7305:11:
+
+ 7305 |     2    4    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7306:11:
+
+ 7306 |     2    5    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7307:11:
+
+ 7307 |     4    3    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7308:11:
+
+ 7308 |     4    4    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7309:11:
+
+ 7309 |     4    5    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7310:11:
+
+ 7310 |     6    3    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7311:11:
+
+ 7311 |     6    4    2     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7312:11:
+
+ 7312 |     2    2    3     0.D0           0.5D0           0.D0           0.5D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7313:11:
+
+ 7313 |     2    3    3     0.D0           0.5D0           0.D0           0.5D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7314:11:
+
+ 7314 |     2    4    3     0.D0           0.5D0           0.D0           0.5D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7315:11:
+
+ 7315 |     2    5    3     0.D0           0.5D0           0.D0           0.5D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7316:11:
+
+ 7316 |     4    3    3     0.D0           0.5D0           0.D0           0.5D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7317:11:
+
+ 7317 |     4    4    3     0.D0           0.5D0           0.D0           0.5D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7318:11:
+
+ 7318 |     4    5    3     0.D0           0.5D0           0.D0           0.5D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7319:11:
+
+ 7319 |     6    3    3     0.D0           0.5D0           0.D0           0.5D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7320:11:
+
+ 7320 |     6    4    3     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7321:11:
+
+ 7321 |     2    2    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7322:11:
+
+ 7322 |     2    3    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7323:11:
+
+ 7323 |     2    4    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7324:11:
+
+ 7324 |     2    5    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7325:11:
+
+ 7325 |     4    3    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7326:11:
+
+ 7326 |     4    4    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7327:11:
+
+ 7327 |     4    5    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7328:11:
+
+ 7328 |     6    3    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7329:11:
+
+ 7329 |     6    4    4     0.D0           0.50           0.D0           0.50
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7330:11:
+
+ 7330 |     2    2    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7331:11:
+
+ 7331 |     2    3    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7332:11:
+
+ 7332 |     2    4    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7333:11:
+
+ 7333 |     2    5    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7334:11:
+
+ 7334 |     4    3    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7335:11:
+
+ 7335 |     4    4    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7336:11:
+
+ 7336 |     4    5    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7337:11:
+
+ 7337 |     6    3    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7338:11:
+
+ 7338 |     6    4    5     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7339:11:
+
+ 7339 |     2    2    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7340:11:
+
+ 7340 |     2    3    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7341:11:
+
+ 7341 |     2    4    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7342:11:
+
+ 7342 |     2    5    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7343:11:
+
+ 7343 |     4    3    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7344:11:
+
+ 7344 |     4    4    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7345:11:
+
+ 7345 |     4    5    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7346:11:
+
+ 7346 |     6    3    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7347:11:
+
+ 7347 |     6    4    6     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7348:11:
+
+ 7348 |     2    2    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7349:11:
+
+ 7349 |     2    3    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7350:11:
+
+ 7350 |     2    4    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7351:11:
+
+ 7351 |     2    5    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7352:11:
+
+ 7352 |     4    3    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7353:11:
+
+ 7353 |     4    4    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7354:11:
+
+ 7354 |     4    5    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7355:11:
+
+ 7355 |     6    3    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7356:11:
+
+ 7356 |     6    4    7     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7357:11:
+
+ 7357 |     2    2    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7358:11:
+
+ 7358 |     2    3    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7359:11:
+
+ 7359 |     2    4    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7360:11:
+
+ 7360 |     2    5    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7361:11:
+
+ 7361 |     4    3    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7362:11:
+
+ 7362 |     4    4    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7363:11:
+
+ 7363 |     4    5    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7364:11:
+
+ 7364 |     6    3    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7365:11:
+
+ 7365 |     6    4    8     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7366:11:
+
+ 7366 |     2    2    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7367:11:
+
+ 7367 |     2    3    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7368:11:
+
+ 7368 |     2    4    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7369:11:
+
+ 7369 |     2    5    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7370:11:
+
+ 7370 |     4    3    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7371:11:
+
+ 7371 |     4    4    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7372:11:
+
+ 7372 |     4    5    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7373:11:
+
+ 7373 |     6    3    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7374:11:
+
+ 7374 |     6    4    9     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7375:11:
+
+ 7375 |     2    2   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7376:11:
+
+ 7376 |     2    3   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7377:11:
+
+ 7377 |     2    4   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7378:11:
+
+ 7378 |     2    5   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7379:11:
+
+ 7379 |     4    3   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7380:11:
+
+ 7380 |     4    4   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7381:11:
+
+ 7381 |     4    5   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7382:11:
+
+ 7382 |     6    3   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7383:11:
+
+ 7383 |     6    4   10     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7384:11:
+
+ 7384 |     2    2   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7385:11:
+
+ 7385 |     2    3   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7386:11:
+
+ 7386 |     2    4   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7387:11:
+
+ 7387 |     2    5   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7388:11:
+
+ 7388 |     4    3   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7389:11:
+
+ 7389 |     4    4   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7390:11:
+
+ 7390 |     4    5   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7391:11:
+
+ 7391 |     6    3   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7392:11:
+
+ 7392 |     6    4   11     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7393:11:
+
+ 7393 |     2    2   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7394:11:
+
+ 7394 |     2    3   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7395:11:
+
+ 7395 |     2    4   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7396:11:
+
+ 7396 |     2    5   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7397:11:
+
+ 7397 |     4    3   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7398:11:
+
+ 7398 |     4    4   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7399:11:
+
+ 7399 |     4    5   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7400:11:
+
+ 7400 |     6    3   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7401:11:
+
+ 7401 |     6    4   12     0.D0           1.D0           0.D0           1.D0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7402:6:
+
+ 7402 |     0    0    0
+      |      1
+Warning: Zero is not a valid statement label at (1)
+/work/685.f:7402:11:
+
+ 7402 |     0    0    0
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7404:2:
+
+ 7404 | This is the output file produced on a Vax 750. The problem number
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7406:2:
+
+ 7406 | The order is the order of the approximation. If the mesh size is given
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7407:2:
+
+ 7407 | as p then 2**p points have been put on a side. The error in the
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7408:2:
+
+ 7408 | solution and the derivatives is the maximum determined at
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7410:2:
+
+ 7410 | decrease by a factor of 4 when the order is 2, by a factor of
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7411:5:
+
+ 7411 | 16 when the order is 4, and a factor of 64 when the order is 6.
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7412:2:
+
+ 7412 | The error in the derivatives shoiuld decrease be a factor of 2
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7413:2:
+
+ 7413 | when the order is 2, a factor of 8 when the order is 4, and a
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7414:2:
+
+ 7414 | factor of 32 when the order is 16.
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7415:3:
+
+ 7415 |  PROBLEM   ORDER     MESH SIZE  ERROR      ERROR      ERROR
+      |   1
+Error: Non-numeric character in statement label at (1)
+/work/685.f:7418:11:
+
+ 7418 |          1        2        5    .738E-01    .140E+01    .140E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7419:11:
+
+ 7419 |          1        2        9    .222E-01    .774E+00    .774E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7420:11:
+
+ 7420 |          1        2       17    .619E-02    .415E+00    .415E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7421:11:
+
+ 7421 |          1        2       33    .150E-02    .215E+00    .215E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7422:11:
+
+ 7422 |          1        4        9    .254E-04    .109E-02    .109E-02
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7423:11:
+
+ 7423 |          1        4       17    .150E-05    .133E-03    .133E-03
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7424:11:
+
+ 7424 |          1        4       33    .923E-07    .163E-04    .163E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7425:11:
+
+ 7425 |          1        6        9    .260E-07    .729E-06    .729E-06
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7426:11:
+
+ 7426 |          1        6       17    .347E-09    .254E-07    .254E-07
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7427:11:
+
+ 7427 |          2        2        5    .201E+00    .143E+01    .143E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7428:11:
+
+ 7428 |          2        2        9    .497E-01    .771E+00    .771E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7429:11:
+
+ 7429 |          2        2       17    .124E-01    .415E+00    .415E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7430:11:
+
+ 7430 |          2        2       33    .309E-02    .216E+00    .216E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7431:11:
+
+ 7431 |          2        4        9    .254E-04    .109E-02    .109E-02
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7432:11:
+
+ 7432 |          2        4       17    .150E-05    .133E-03    .133E-03
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7433:11:
+
+ 7433 |          2        4       33    .923E-07    .163E-04    .163E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7434:11:
+
+ 7434 |          2        6        9    .260E-07    .729E-06    .729E-06
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7435:11:
+
+ 7435 |          2        6       17    .347E-09    .254E-07    .254E-07
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7436:11:
+
+ 7436 |          3        2        5    .712E-02    .204E+00    .204E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7437:11:
+
+ 7437 |          3        2        9    .206E-02    .107E+00    .107E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7438:11:
+
+ 7438 |          3        2       17    .548E-03    .546E-01    .546E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7439:11:
+
+ 7439 |          3        2       33    .125E-03    .276E-01    .276E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7440:11:
+
+ 7440 |          3        4        9    .792E-06    .648E-04    .648E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7441:11:
+
+ 7441 |          3        4       17    .563E-07    .784E-05    .784E-05
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7442:11:
+
+ 7442 |          3        4       33    .342E-08    .965E-06    .965E-06
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7443:11:
+
+ 7443 |          3        6        9    .232E-09    .370E-07    .370E-07
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7444:11:
+
+ 7444 |          3        6       17    .394E-11    .120E-08    .120E-08
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7445:11:
+
+ 7445 |          4        2        5    .164E-01    .188E+00    .188E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7446:11:
+
+ 7446 |          4        2        9    .473E-02    .987E-01    .987E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7447:11:
+
+ 7447 |          4        2       17    .127E-02    .525E-01    .525E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7448:11:
+
+ 7448 |          4        2       33    .312E-03    .270E-01    .270E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7449:11:
+
+ 7449 |          4        4        9    .796E-06    .542E-04    .542E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7450:11:
+
+ 7450 |          4        4       17    .565E-07    .678E-05    .678E-05
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7451:11:
+
+ 7451 |          4        4       33    .339E-08    .847E-06    .847E-06
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7452:11:
+
+ 7452 |          4        6        9    .232E-09    .117E-07    .117E-07
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7453:11:
+
+ 7453 |          4        6       17    .394E-11    .390E-09    .390E-09
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7454:11:
+
+ 7454 |          5        2        5    .222E+00    .155E+01    .489E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7455:11:
+
+ 7455 |          5        2        9    .540E-01    .464E+00    .247E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7456:11:
+
+ 7456 |          5        2       17    .149E-01    .183E+00    .123E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7457:11:
+
+ 7457 |          5        2       33    .357E-02    .867E-01    .617E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7458:11:
+
+ 7458 |          5        4        9    .572E-03    .283E-02    .397E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7459:11:
+
+ 7459 |          5        4       17    .341E-04    .200E-03    .406E-02
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7460:11:
+
+ 7460 |          5        4       33    .208E-05    .208E-04    .483E-03
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7461:11:
+
+ 7461 |          5        6        9    .997E-05    .302E-03    .117E-02
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7462:11:
+
+ 7462 |          5        6       17    .131E-06    .837E-05    .360E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7463:11:
+
+ 7463 |          6        2        5    .222E+00    .140E+01    .489E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7464:11:
+
+ 7464 |          6        2        9    .527E-01    .458E+00    .247E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7465:11:
+
+ 7465 |          6        2       17    .129E-01    .156E+00    .123E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7466:11:
+
+ 7466 |          6        2       33    .322E-02    .556E-01    .617E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7467:11:
+
+ 7467 |          6        4        9    .610E-03    .127E-02    .260E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7468:11:
+
+ 7468 |          6        4       17    .343E-04    .692E-04    .309E-02
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7469:11:
+
+ 7469 |          6        4       33    .208E-05    .418E-05    .378E-03
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7470:11:
+
+ 7470 |          6        6        9    .105E-04    .211E-04    .469E-03
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7471:11:
+
+ 7471 |          6        6       17    .131E-06    .263E-06    .126E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7472:11:
+
+ 7472 |          7        2        5    .222E+00    .489E+01    .149E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7473:11:
+
+ 7473 |          7        2        9    .527E-01    .247E+01    .461E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7474:11:
+
+ 7474 |          7        2       17    .129E-01    .123E+01    .155E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7475:11:
+
+ 7475 |          7        2       33    .322E-02    .617E+00    .552E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7476:11:
+
+ 7476 |          7        4        9    .610E-03    .260E-01    .127E-02
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7477:11:
+
+ 7477 |          7        4       17    .343E-04    .309E-02    .692E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7478:11:
+
+ 7478 |          7        4       33    .208E-05    .378E-03    .418E-05
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7479:11:
+
+ 7479 |          7        6        9    .105E-04    .469E-03    .211E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7480:11:
+
+ 7480 |          7        6       17    .131E-06    .126E-04    .263E-06
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7481:11:
+
+ 7481 |          8        2        5    .260E+00    .579E+00    .366E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7482:11:
+
+ 7482 |          8        2        9    .830E-01    .230E+00    .231E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7483:11:
+
+ 7483 |          8        2       17    .220E-01    .892E-01    .121E+01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7484:11:
+
+ 7484 |          8        2       33    .559E-02    .379E-01    .614E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7485:11:
+
+ 7485 |          8        4        9    .603E-03    .122E-02    .259E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7486:11:
+
+ 7486 |          8        4       17    .342E-04    .686E-04    .309E-02
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7487:11:
+
+ 7487 |          8        4       33    .208E-05    .417E-05    .378E-03
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7488:11:
+
+ 7488 |          8        6        9    .105E-04    .210E-04    .469E-03
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7489:11:
+
+ 7489 |          8        6       17    .131E-06    .263E-06    .126E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7490:11:
+
+ 7490 |          9        2        5    .211E+00    .400E+01    .585E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7491:11:
+
+ 7491 |          9        2        9    .678E-01    .235E+01    .221E+00
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7492:11:
+
+ 7492 |          9        2       17    .180E-01    .122E+01    .887E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7493:11:
+
+ 7493 |          9        2       33    .455E-02    .615E+00    .374E-01
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7494:11:
+
+ 7494 |          9        4        9    .603E-03    .259E-01    .122E-02
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7495:11:
+
+ 7495 |          9        4       17    .342E-04    .309E-02    .686E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7496:11:
+
+ 7496 |          9        4       33    .208E-05    .378E-03    .417E-05
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7497:11:
+
+ 7497 |          9        6        9    .105E-04    .469E-03    .210E-04
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7498:11:
+
+ 7498 |          9        6       17    .131E-06    .126E-04    .263E-06
+      |           1
+Error: Invalid character in name at (1)
+/work/685.f:7499:10:
+
+ 7499 |         10        2        5    .536E-02    .122E-01    .945E-01
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7500:10:
+
+ 7500 |         10        2        9    .147E-02    .527E-02    .487E-01
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7501:10:
+
+ 7501 |         10        2       17    .383E-03    .264E-02    .250E-01
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7502:10:
+
+ 7502 |         10        2       33    .900E-04    .133E-02    .127E-01
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7503:10:
+
+ 7503 |         10        4        9    .262E-06    .116E-05    .184E-04
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7504:10:
+
+ 7504 |         10        4       17    .161E-07    .997E-07    .208E-05
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7505:10:
+
+ 7505 |         10        4       33    .972E-09    .113E-07    .255E-06
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7506:10:
+
+ 7506 |         10        6        9    .106E-09    .400E-08    .130E-07
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7507:10:
+
+ 7507 |         10        6       17    .177E-11    .128E-09    .445E-09
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7508:10:
+
+ 7508 |         11        2        5    .536E-02    .945E-01    .122E-01
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7509:10:
+
+ 7509 |         11        2        9    .147E-02    .487E-01    .527E-02
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7510:10:
+
+ 7510 |         11        2       17    .383E-03    .250E-01    .264E-02
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7511:10:
+
+ 7511 |         11        2       33    .900E-04    .127E-01    .133E-02
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7512:10:
+
+ 7512 |         11        4        9    .262E-06    .184E-04    .116E-05
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7513:10:
+
+ 7513 |         11        4       17    .161E-07    .208E-05    .997E-07
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7514:10:
+
+ 7514 |         11        4       33    .972E-09    .255E-06    .113E-07
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7515:10:
+
+ 7515 |         11        6        9    .106E-09    .130E-07    .400E-08
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7516:10:
+
+ 7516 |         11        6       17    .177E-11    .445E-09    .128E-09
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7517:10:
+
+ 7517 |         12        2        5    .793E-02    .100E+00    .100E+00
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7518:10:
+
+ 7518 |         12        2        9    .207E-02    .510E-01    .510E-01
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7519:10:
+
+ 7519 |         12        2       17    .526E-03    .260E-01    .260E-01
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7520:10:
+
+ 7520 |         12        2       33    .125E-03    .132E-01    .132E-01
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7521:10:
+
+ 7521 |         12        4        9    .497E-06    .195E-04    .195E-04
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7522:10:
+
+ 7522 |         12        4       17    .322E-07    .218E-05    .218E-05
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7523:10:
+
+ 7523 |         12        4       33    .190E-08    .266E-06    .266E-06
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7524:10:
+
+ 7524 |         12        6        9    .211E-09    .150E-07    .150E-07
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:7525:10:
+
+ 7525 |         12        6       17    .353E-11    .512E-09    .512E-09
+      |          1
+Error: Invalid character in name at (1)
+/work/685.f:6589:72:
+
+ 6589 |      1                 ONE,  ZERO,   ZR, ON1
+      |                                                                        1
+......
+ 7539 |      1                 F5, UTRUE5, P25, GAMA5, GAMB5, DX
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+original compile failed as observed

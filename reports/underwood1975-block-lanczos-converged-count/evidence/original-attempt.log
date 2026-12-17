@@ -1,0 +1,7 @@
+Attempt 1, before compiler installation:
+$ gfortran /work/underwood.f -o /work/underwood && /work/underwood
+bash: line 1: gfortran: command not found
+
+After installing the pinned gfortran environment, source-only link attempt:
+$ /work/env/bin/x86_64-conda-linux-gnu-gfortran /work/underwood.f -o /work/underwood
+See original-failed-link.log for complete compiler output. Link failed with undefined references to tred2_ and tql2_; no executable was produced.

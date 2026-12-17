@@ -1,0 +1,12 @@
+Daniluk (2014), RHEED_DIFF authors' original artifact attempt
+Queue commit: recorded in result.json (last commit touching queue/daniluk2014-rheed-diff-aetw.json)
+Archive URL: https://data.mendeley.com/public-files/datasets/hh4ym65vtv/files/98333e00-5714-4ab4-91fa-76c5a39a21ce/file_downloaded
+Archive SHA-256: b1f459d5152aad4a6977a06dd8d1518ec0763ee5dfc4ef345dc322dabe8ba3f2
+Sandbox: tools/sandbox.sh, default 3 GiB memory cap, 2 CPU quota, read-only root, no network during build/run; scratch /mnt/mishe-scratch/reproducibility-tail/daniluk2014-rheed-diff-aetw
+Toolchain: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+The archive was extracted under /work/src/final_RHEED_DIFF. The source's documented commands were run unmodified:
+  g++ RHEED_DIFF.cpp -o RHEED_DIFF
+  printf '\n' | ./RHEED_DIFF
+The second command's stdin newline satisfies the source's final cin.get(). Compilation succeeded with one warning: converting the string literal "potential.dat" to char* is forbidden in ISO C++.
+The run printed "End of calculations..." and generated Test Data curve files plus 1.dat. Against the authors' Test_Data_Fig_7/1.dat, the generated 1.dat has 500 rows; the first row is 0.5, 0.146495, and all 500 intensity values are numerically identical (maximum absolute difference 0). The generated text-file SHA-256 is 45c0452b2fc07ec8cd9ce6669085239452a8a50f355afd836c2393c415d5bf83; reference SHA-256 is 6198774b1c96eab8036e45b6e87508aeb2b1969552985228559754a2be1df7b2. The byte hashes differ although parsed numeric rows match.

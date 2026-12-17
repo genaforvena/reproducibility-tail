@@ -1,0 +1,891 @@
+724.f:30:72:
+
+   30 |              DO 10 K = 1,8
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+724.f:653:3:
+
+  653 |  P =  0.90000
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:653:5:
+
+  653 |  P =  0.90000
+      |     1
+Error: Invalid character in name at (1)
+724.f:655:6:
+
+  655 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:655:7:
+
+  655 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:657:8:
+
+  657 |       1   0.39863458E+002  0.49500000E+002  0.53593245E+002  0.60194980E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:658:8:
+
+  658 |       2   0.85263158E+001  0.90000000E+001  0.91617902E+001  0.93915728E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:659:8:
+
+  659 |       3   0.55383195E+001  0.54623833E+001  0.53907733E+001  0.52304113E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:663:8:
+
+  663 |     100   0.27563780E+001  0.23564274E+001  0.21393762E+001  0.16632251E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:664:8:
+
+  664 |     200   0.27307304E+001  0.23292992E+001  0.21113394E+001  0.16307758E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:666:6:
+
+  666 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:666:7:
+
+  666 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:668:8:
+
+  668 |       1   0.61740292E+002  0.62688052E+002  0.63007277E+002  0.63167977E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:669:8:
+
+  669 |       2   0.94413094E+001  0.94712356E+001  0.94812251E+001  0.94862225E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:670:8:
+
+  670 |       3   0.51844817E+001  0.51546171E+001  0.51442595E+001  0.51390194E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:674:8:
+
+  674 |     100   0.14943480E+001  0.13548104E+001  0.12934390E+001  0.12570616E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:675:8:
+
+  675 |     200   0.14574916E+001  0.13100201E+001  0.12418229E+001  0.11992434E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:678:3:
+
+  678 |  P =  0.99000
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:678:5:
+
+  678 |  P =  0.99000
+      |     1
+Error: Invalid character in name at (1)
+724.f:680:6:
+
+  680 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:680:7:
+
+  680 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:682:8:
+
+  682 |       1   0.40521807E+004  0.49995000E+004  0.54033520E+004  0.60558467E+004
+      |        1
+Error: Invalid character in name at (1)
+724.f:683:8:
+
+  683 |       2   0.98502513E+002  0.99000000E+002  0.99166201E+002  0.99399196E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:684:8:
+
+  684 |       3   0.34116222E+002  0.30816520E+002  0.29456695E+002  0.27228734E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:688:8:
+
+  688 |     100   0.68953010E+001  0.48239098E+001  0.39836953E+001  0.25033111E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:689:8:
+
+  689 |     200   0.67626803E+001  0.47128548E+001  0.38807134E+001  0.24103654E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:691:6:
+
+  691 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:691:7:
+
+  691 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:693:8:
+
+  693 |       1   0.62087302E+004  0.63025172E+004  0.63341100E+004  0.63500152E+004
+      |        1
+Error: Invalid character in name at (1)
+724.f:694:8:
+
+  694 |       2   0.99449171E+002  0.99479164E+002  0.99489163E+002  0.99494163E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:695:8:
+
+  695 |       3   0.26689791E+002  0.26354225E+002  0.26240242E+002  0.26182916E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:699:8:
+
+  699 |     100   0.20666461E+001  0.17352918E+001  0.15976691E+001  0.15183428E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:700:8:
+
+  700 |     200   0.19711304E+001  0.16294909E+001  0.14810567E+001  0.13912712E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:703:3:
+
+  703 |  P =  0.99900
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:703:5:
+
+  703 |  P =  0.99900
+      |     1
+Error: Invalid character in name at (1)
+724.f:705:6:
+
+  705 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:705:7:
+
+  705 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:707:8:
+
+  707 |       1   0.40528407E+006  0.49999950E+006  0.54037920E+006  0.60562097E+006
+      |        1
+Error: Invalid character in name at (1)
+724.f:708:8:
+
+  708 |       2   0.99850025E+003  0.99900000E+003  0.99916662E+003  0.99939992E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:709:8:
+
+  709 |       3   0.16702922E+003  0.14850000E+003  0.14110846E+003  0.12924668E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:713:8:
+
+  713 |     100   0.11495431E+002  0.74076811E+001  0.58568069E+001  0.32958666E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:714:8:
+
+  714 |     200   0.11148262E+002  0.71519305E+001  0.56310496E+001  0.31203674E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:716:6:
+
+  716 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:716:7:
+
+  716 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:718:8:
+
+  718 |       1   0.62090767E+006  0.63028538E+006  0.63344433E+006  0.63503468E+006
+      |        1
+Error: Invalid character in name at (1)
+724.f:719:8:
+
+  719 |       2   0.99944992E+003  0.99947992E+003  0.99948992E+003  0.99949492E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:720:8:
+
+  720 |       3   0.12641777E+003  0.12466351E+003  0.12406883E+003  0.12376993E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:724:8:
+
+  724 |     100   0.25908800E+001  0.20755944E+001  0.18674014E+001  0.17484688E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:725:8:
+
+  725 |     200   0.24227258E+001  0.19022348E+001  0.16824310E+001  0.15517293E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:728:3:
+
+  728 |  P =  0.99990
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:728:5:
+
+  728 |  P =  0.99990
+      |     1
+Error: Invalid character in name at (1)
+724.f:730:6:
+
+  730 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:730:7:
+
+  730 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:732:8:
+
+  732 |       1   0.40528473E+008  0.50000000E+008  0.54037964E+008  0.60562134E+008
+      |        1
+Error: Invalid character in name at (1)
+724.f:733:8:
+
+  733 |       2   0.99985000E+004  0.99990000E+004  0.99991667E+004  0.99994000E+004
+      |        1
+Error: Invalid character in name at (1)
+724.f:734:8:
+
+  734 |       3  -0.60000000E+001  0.69473833E+003 -0.20000000E+001  0.60275497E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:738:8:
+
+  738 |     100   0.16429538E+002  0.10113222E+002  0.77912271E+001  0.40841334E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:739:8:
+
+  739 |     200   0.15704014E+002  0.96478196E+001  0.73708346E+001  0.37871583E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:741:6:
+
+  741 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:741:7:
+
+  741 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:743:8:
+
+  743 |       1   0.62090802E+008  0.63028572E+008  0.63344467E+008  0.63503548E+008
+      |        1
+Error: Invalid character in name at (1)
+724.f:744:8:
+
+  744 |       2   0.99994500E+004  0.99994800E+004  0.99994900E+004  0.99994950E+004
+      |        1
+Error: Invalid character in name at (1)
+724.f:745:8:
+
+  745 |       3   0.58929668E+003  0.58095747E+003  0.57813163E+003  0.57671147E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:749:8:
+
+  749 |     100   0.31036561E+001  0.24037776E+001  0.21261428E+001  0.19626450E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:750:8:
+
+  750 |     200   0.28527336E+001  0.21550788E+001  0.18674140E+001  0.16984149E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:753:3:
+
+  753 |  P =  0.99999
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:753:5:
+
+  753 |  P =  0.99999
+      |     1
+Error: Invalid character in name at (1)
+724.f:755:6:
+
+  755 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:755:7:
+
+  755 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:757:8:
+
+  757 |       1   0.40528474E+010  0.50000000E+010  0.54037965E+010  0.60562134E+010
+      |        1
+Error: Invalid character in name at (1)
+724.f:758:8:
+
+  758 |       2   0.99998500E+005  0.99999000E+005  0.99999167E+005  0.99999400E+005
+      |        1
+Error: Invalid character in name at (1)
+724.f:759:8:
+
+  759 |       3  -0.60000000E+001  0.32301520E+004 -0.20000000E+001 -0.60000000E+000
+      |        1
+Error: Invalid character in name at (1)
+724.f:763:8:
+
+  763 |     100   0.21661951E+002  0.12946271E+002 -0.66666667E+002  0.48844467E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:764:8:
+
+  764 |     200   0.20012255E+002  0.12201845E+002 -0.13333333E+003  0.43125991E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:766:6:
+
+  766 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:766:7:
+
+  766 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:768:8:
+
+  768 |       1   0.62090802E+010  0.63028572E+010  0.63344467E+010  0.63503548E+010
+      |        1
+Error: Invalid character in name at (1)
+724.f:769:8:
+
+  769 |       2   0.99999450E+005  0.99999480E+005  0.99999490E+005  0.99999495E+005
+      |        1
+Error: Invalid character in name at (1)
+724.f:770:8:
+
+  770 |       3  -0.30000000E+000 -0.12000000E+000 -0.60000000E-001 -0.30000000E-001
+      |        1
+Error: Invalid character in name at (1)
+724.f:774:8:
+
+  774 |     100   0.36185942E+001  0.27301830E+001  0.23825305E+001  0.21887287E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:775:8:
+
+  775 |     200   0.32697750E+001  0.23977060E+001  0.20437407E+001  0.18377357E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:777:6:
+
+  777 |     M,N,P =  -1  3      0.900000000
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:777:7:
+
+  777 |     M,N,P =  -1  3      0.900000000
+      |       1
+Error: Invalid character in name at (1)
+724.f:779:6:
+
+  779 |     M,N,P =   3 -1      0.900000000
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:779:7:
+
+  779 |     M,N,P =   3 -1      0.900000000
+      |       1
+Error: Invalid character in name at (1)
+724.f:781:6:
+
+  781 |     M,N,P =   3  3     -0.500000000
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:781:7:
+
+  781 |     M,N,P =   3  3     -0.500000000
+      |       1
+Error: Invalid character in name at (1)
+724.f:783:6:
+
+  783 |     M,N,P =   3  3      0.000000000
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:783:7:
+
+  783 |     M,N,P =   3  3      0.000000000
+      |       1
+Error: Invalid character in name at (1)
+724.f:786:2:
+
+  786 | My output:
+      |  1
+Error: Non-numeric character in statement label at (1)
+724.f:789:3:
+
+  789 |  P =  0.90000
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:789:5:
+
+  789 |  P =  0.90000
+      |     1
+Error: Invalid character in name at (1)
+724.f:791:6:
+
+  791 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:791:7:
+
+  791 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:793:8:
+
+  793 |       1   0.39863458E+002  0.49500000E+002  0.53593245E+002  0.60194980E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:794:8:
+
+  794 |       2   0.85263158E+001  0.90000000E+001  0.91617902E+001  0.93915728E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:795:8:
+
+  795 |       3   0.55383195E+001  0.54623833E+001  0.53907733E+001  0.52304113E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:799:8:
+
+  799 |     100   0.27563780E+001  0.23564274E+001  0.21393762E+001  0.16632251E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:800:8:
+
+  800 |     200   0.27307304E+001  0.23292992E+001  0.21113394E+001  0.16307758E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:802:6:
+
+  802 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:802:7:
+
+  802 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:804:8:
+
+  804 |       1   0.61740292E+002  0.62688052E+002  0.63007277E+002  0.63167977E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:805:8:
+
+  805 |       2   0.94413094E+001  0.94712356E+001  0.94812251E+001  0.94862225E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:806:8:
+
+  806 |       3   0.51844817E+001  0.51546171E+001  0.51442595E+001  0.51390194E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:810:8:
+
+  810 |     100   0.14943480E+001  0.13548104E+001  0.12934390E+001  0.12570616E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:811:8:
+
+  811 |     200   0.14574916E+001  0.13100201E+001  0.12418229E+001  0.11992434E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:814:3:
+
+  814 |  P =  0.99000
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:814:5:
+
+  814 |  P =  0.99000
+      |     1
+Error: Invalid character in name at (1)
+724.f:816:6:
+
+  816 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:816:7:
+
+  816 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:818:8:
+
+  818 |       1   0.40521807E+004  0.49995000E+004  0.54033520E+004  0.60558467E+004
+      |        1
+Error: Invalid character in name at (1)
+724.f:819:8:
+
+  819 |       2   0.98502513E+002  0.99000000E+002  0.99166201E+002  0.99399196E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:820:8:
+
+  820 |       3   0.34116222E+002  0.30816520E+002  0.29456695E+002  0.27228734E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:824:8:
+
+  824 |     100   0.68953010E+001  0.48239098E+001  0.39836953E+001  0.25033111E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:825:8:
+
+  825 |     200   0.67626803E+001  0.47128548E+001  0.38807134E+001  0.24103654E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:827:6:
+
+  827 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:827:7:
+
+  827 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:829:8:
+
+  829 |       1   0.62087302E+004  0.63025172E+004  0.63341100E+004  0.63500152E+004
+      |        1
+Error: Invalid character in name at (1)
+724.f:830:8:
+
+  830 |       2   0.99449171E+002  0.99479164E+002  0.99489163E+002  0.99494163E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:831:8:
+
+  831 |       3   0.26689791E+002  0.26354225E+002  0.26240242E+002  0.26182916E+002
+      |        1
+Error: Invalid character in name at (1)
+724.f:835:8:
+
+  835 |     100   0.20666461E+001  0.17352918E+001  0.15976691E+001  0.15183428E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:836:8:
+
+  836 |     200   0.19711304E+001  0.16294909E+001  0.14810567E+001  0.13912712E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:839:3:
+
+  839 |  P =  0.99900
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:839:5:
+
+  839 |  P =  0.99900
+      |     1
+Error: Invalid character in name at (1)
+724.f:841:6:
+
+  841 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:841:7:
+
+  841 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:843:8:
+
+  843 |       1   0.40528407E+006  0.49999950E+006  0.54037920E+006  0.60562097E+006
+      |        1
+Error: Invalid character in name at (1)
+724.f:844:8:
+
+  844 |       2   0.99850025E+003  0.99900000E+003  0.99916662E+003  0.99939992E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:845:8:
+
+  845 |       3   0.16702927E+003  0.14850000E+003  0.14110846E+003  0.12924668E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:849:8:
+
+  849 |     100   0.11495431E+002  0.74076811E+001  0.58568069E+001  0.32958666E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:850:8:
+
+  850 |     200   0.11148262E+002  0.71519305E+001  0.56310496E+001  0.31203674E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:852:6:
+
+  852 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:852:7:
+
+  852 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:854:8:
+
+  854 |       1   0.62090767E+006  0.63028538E+006  0.63344433E+006  0.63503468E+006
+      |        1
+Error: Invalid character in name at (1)
+724.f:855:8:
+
+  855 |       2   0.99944992E+003  0.99947992E+003  0.99948992E+003  0.99949492E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:856:8:
+
+  856 |       3   0.12641777E+003  0.12466351E+003  0.12406883E+003  0.12376993E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:860:8:
+
+  860 |     100   0.25908800E+001  0.20755944E+001  0.18674014E+001  0.17484688E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:861:8:
+
+  861 |     200   0.24227258E+001  0.19022348E+001  0.16824310E+001  0.15517293E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:864:3:
+
+  864 |  P =  0.99990
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:864:5:
+
+  864 |  P =  0.99990
+      |     1
+Error: Invalid character in name at (1)
+724.f:866:6:
+
+  866 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:866:7:
+
+  866 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:868:8:
+
+  868 |       1   0.40528473E+008  0.49999999E+008  0.54037964E+008  0.60562134E+008
+      |        1
+Error: Invalid character in name at (1)
+724.f:869:8:
+
+  869 |       2   0.99985000E+004  0.99990000E+004  0.99991667E+004  0.99994000E+004
+      |        1
+Error: Invalid character in name at (1)
+724.f:870:8:
+
+  870 |       3  -0.60000000E+001  0.69473833E+003 -0.20000000E+001  0.60275497E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:874:8:
+
+  874 |     100   0.16429538E+002  0.10113222E+002  0.77912271E+001  0.40841334E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:875:8:
+
+  875 |     200   0.15704014E+002  0.96478196E+001  0.73708353E+001  0.37871583E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:877:6:
+
+  877 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:877:7:
+
+  877 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:879:8:
+
+  879 |       1   0.62090802E+008  0.63028572E+008  0.63344467E+008  0.63503548E+008
+      |        1
+Error: Invalid character in name at (1)
+724.f:880:8:
+
+  880 |       2   0.99994500E+004  0.99994800E+004  0.99994900E+004  0.99994950E+004
+      |        1
+Error: Invalid character in name at (1)
+724.f:881:8:
+
+  881 |       3   0.58929668E+003  0.58095747E+003  0.57813163E+003  0.57671147E+003
+      |        1
+Error: Invalid character in name at (1)
+724.f:885:8:
+
+  885 |     100   0.31036561E+001  0.24037776E+001  0.21261428E+001  0.19626450E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:886:8:
+
+  886 |     200   0.28527336E+001  0.21550788E+001  0.18674140E+001  0.16984149E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:889:3:
+
+  889 |  P =  0.99999
+      |   1
+Error: Non-numeric character in statement label at (1)
+724.f:889:5:
+
+  889 |  P =  0.99999
+      |     1
+Error: Invalid character in name at (1)
+724.f:891:6:
+
+  891 |     N:M           1                2                3               10
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:891:7:
+
+  891 |     N:M           1                2                3               10
+      |       1
+Error: Invalid character in name at (1)
+724.f:893:8:
+
+  893 |       1   0.40528474E+010  0.50000000E+010  0.54037965E+010  0.60562134E+010
+      |        1
+Error: Invalid character in name at (1)
+724.f:894:8:
+
+  894 |       2   0.99998500E+005  0.99999000E+005  0.99999167E+005  0.99999400E+005
+      |        1
+Error: Invalid character in name at (1)
+724.f:895:8:
+
+  895 |       3  -0.60000000E+001  0.32301520E+004 -0.20000000E+001 -0.60000000E+000
+      |        1
+Error: Invalid character in name at (1)
+724.f:899:8:
+
+  899 |     100   0.21661951E+002  0.12946271E+002 -0.66666667E+002  0.48844467E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:900:8:
+
+  900 |     200   0.20012255E+002  0.12201845E+002 -0.13333333E+003  0.43125991E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:902:6:
+
+  902 |     N:M          20               50              100              200
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:902:7:
+
+  902 |     N:M          20               50              100              200
+      |       1
+Error: Invalid character in name at (1)
+724.f:904:8:
+
+  904 |       1   0.62090802E+010  0.63028572E+010  0.63344467E+010  0.63503548E+010
+      |        1
+Error: Invalid character in name at (1)
+724.f:905:8:
+
+  905 |       2   0.99999450E+005  0.99999480E+005  0.99999490E+005  0.99999495E+005
+      |        1
+Error: Invalid character in name at (1)
+724.f:906:8:
+
+  906 |       3  -0.30000000E+000 -0.12000000E+000 -0.60000000E-001 -0.30000000E-001
+      |        1
+Error: Invalid character in name at (1)
+724.f:910:8:
+
+  910 |     100   0.36185942E+001  0.27301830E+001  0.23825305E+001  0.21887287E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:911:8:
+
+  911 |     200   0.32697750E+001  0.23977060E+001  0.20437407E+001  0.18377357E+001
+      |        1
+Error: Invalid character in name at (1)
+724.f:913:6:
+
+  913 |     M,N,P =  -1  3      0.900000000
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:913:7:
+
+  913 |     M,N,P =  -1  3      0.900000000
+      |       1
+Error: Invalid character in name at (1)
+724.f:914:6:
+
+  914 |     M,N,P =   3 -1      0.900000000
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:914:7:
+
+  914 |     M,N,P =   3 -1      0.900000000
+      |       1
+Error: Invalid character in name at (1)
+724.f:915:6:
+
+  915 |     M,N,P =   3  3     -0.500000000
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:915:7:
+
+  915 |     M,N,P =   3  3     -0.500000000
+      |       1
+Error: Invalid character in name at (1)
+724.f:916:6:
+
+  916 |     M,N,P =   3  3      0.000000000
+      |      1
+Error: Non-numeric character in statement label at (1)
+724.f:916:7:
+
+  916 |     M,N,P =   3  3      0.000000000
+      |       1
+Error: Invalid character in name at (1)
+build_exit=1

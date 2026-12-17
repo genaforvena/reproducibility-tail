@@ -1,0 +1,10 @@
+/usr/bin/make
+gfortran: not on PATH
+f77: not on PATH
+g77: not on PATH
+epcf90: not on PATH
+== make tp1 (Doc/Makefile)
+make: Entering directory '/work/tree/Fortran77/Dp/Drivers'
+/work/tree/Doc/Makefile:12: *** missing separator.  Stop.
+make: Leaving directory '/work/tree/Fortran77/Dp/Drivers'
+make exit=2

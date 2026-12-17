@@ -1,0 +1,4 @@
+gcc -O2 -Wall -c mtst.c
+gcc -g -O2 -Wall -fno-builtin   -c -o acosh.o acosh.c
+make: *** No rule to make target 'airy.o', needed by 'libmd.a'.  Stop.
+original_make_exit=2

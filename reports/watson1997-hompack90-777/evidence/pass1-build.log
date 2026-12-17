@@ -1,0 +1,9 @@
+hompack90.f:6451:10:
+
+ 4294 |         FUNCTION DNRM2(N,X,STRIDE)
+      |        2  
+......
+ 6451 |       R = DNRM2(2,XXXX,1)
+      |          1
+Warning: Shape mismatch in argument 'x' between (1) and (2)
+build_exit=0

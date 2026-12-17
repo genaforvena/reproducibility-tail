@@ -1,0 +1,119 @@
+dtest.f:24:2:
+
+   24 | dtest1: dtest1.o dcutri.o dadtri.o dchtri.o \
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:28:2:
+
+   28 | dtest2: dtest2.o dcutri.o dadtri.o dchtri.o \
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:32:2:
+
+   32 | dtest1.o: dtest1.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:34:2:
+
+   34 | dtest2.o: dtest2.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:36:2:
+
+   36 | dcutri.o: dcutri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:38:2:
+
+   38 | dadtri.o: dadtri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:40:2:
+
+   40 | dchtri.o: dchtri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:42:2:
+
+   42 | dtrtri.o: dtrtri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:44:2:
+
+   44 | drltri.o: drltri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:46:2:
+
+   46 | d1mach.o: d1mach.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:46:3:
+
+   46 | d1mach.o: d1mach.f
+      |   1
+Error: Invalid character in name at (1)
+dtest.f:48:2:
+
+   48 | stest1: stest1.o scutri.o sadtri.o schtri.o \
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:52:2:
+
+   52 | stest2: stest2.o scutri.o sadtri.o schtri.o \
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:56:2:
+
+   56 | stest1.o: stest1.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:58:2:
+
+   58 | stest2.o: stest2.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:60:2:
+
+   60 | scutri.o: scutri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:62:2:
+
+   62 | sadtri.o: sadtri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:64:2:
+
+   64 | schtri.o: schtri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:66:2:
+
+   66 | strtri.o: strtri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:68:2:
+
+   68 | srltri.o: srltri.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:70:2:
+
+   70 | r1mach.o: r1mach.f
+      |  1
+Error: Non-numeric character in statement label at (1)
+dtest.f:70:3:
+
+   70 | r1mach.o: r1mach.f
+      |   1
+Error: Invalid character in name at (1)
+dtest.f:1367:72:
+
+ 1367 |       PROGRAM DTEST1
+      |                                                                        1
+......
+ 1424 |       PROGRAM DTEST2
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+compile_exit=1

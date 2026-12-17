@@ -1,0 +1,738 @@
+/work/orig/615.f:60:0:
+
+   60 |      3 23HBEST SUBSET LAV PROGRAM)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/orig/615.f:103:43:
+
+  103 |    60 FORMAT (3X,5H     ,14HPROBLEM TITLE ,2X,40A1)
+      |                                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/orig/615.f:105:19:
+
+  105 |    80 FORMAT (8H IFAULT=,I3)
+      |                   1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/orig/615.f:106:49:
+
+  106 |    90 FORMAT (3X/6H BETA(,I3,1H),F15.3)
+      |                                                 1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/orig/615.f:107:43:
+
+  107 |   100 FORMAT (4X,14(1H*),23HSUM OF ABSOLUTE VALUES=,F15.3)
+      |                                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/orig/615.f:108:31:
+
+  108 |   110 FORMAT (//3X,36HBEST RESULTS FOR LAV SUBSET OF SIZE=,I3)
+      |                               1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/orig/615.f:111:31:
+
+  111 |   160 FORMAT (//5X,16HITERATION COUNT=,I7)
+      |                               1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+/work/orig/615.f:337:72:
+
+  337 |    20 INCOL(I)=I
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+/work/orig/615.f:600:72:
+
+  600 |    50 INDEX(I)=I
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 50 at (1)
+/work/orig/615.f:651:72:
+
+  651 |    10 PI(I)=Y(K)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+/work/orig/615.f:678:72:
+
+  678 |    40    ZC=ZC+BETA(I)*X(J,LL)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+/work/orig/615.f:714:72:
+
+  714 |    90 ZC=ZC+BETA(I)*X(IIN,LL)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 90 at (1)
+/work/orig/615.f:755:72:
+
+  755 |   130 PI(I)=PI(I)+TEST*REPP(I)*RHO
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+/work/orig/615.f:786:72:
+
+  786 |   180 BETA(L)=BETA(L)-ZC*REPP(L)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+/work/orig/615.f:863:72:
+
+  863 |    50    TOT(I)=TOT(I)-SIGMA(J)*X(J,I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 50 at (1)
+/work/orig/615.f:972:72:
+
+  972 |   200 TOT(L)=TOT(L)+RHO*X(IOUT,L)+SIGMA(IIN)*X(IIN,L)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 200 at (1)
+/work/orig/615.f:977:72:
+
+  977 |   210 D(J)=D(J)-RATIO*DELTA(J)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+/work/orig/615.f:993:72:
+
+  993 |  240  SAD=SAD+DABS(D(J))
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 240 at (1)
+/work/orig/615.f:1051:72:
+
+ 1051 |       DO 70 I=1,II
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 70 at (1)
+/work/orig/615.f:1185:72:
+
+ 1185 |    40    PI(II)=PI(II)-LU(K,I)*PI(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+/work/orig/615.f:1702:33:
+
+ 1702 |     3   DL1BL3= BLISS VOL II P.294... ALL DATA
+      |                                 1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1703:8:
+
+ 1703 |    60 1  5.0
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1704:4:
+
+ 1704 |   (1X,F6.3,F3.0,2F6.3)
+      |    1
+Error: Non-numeric character in statement label at (1)
+/work/orig/615.f:1704:5:
+
+ 1704 |   (1X,F6.3,F3.0,2F6.3)
+      |     1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1705:7:
+
+ 1705 |     125  1   300   402
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1705:8:
+
+ 1705 |     125  1   300   402
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1706:7:
+
+ 1706 |     164  1   156   258
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1706:8:
+
+ 1706 |     164  1   156   258
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1707:5:
+
+ 1707 |    -065  1   401   503
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/orig/615.f:1707:6:
+
+ 1707 |    -065  1   401   503
+      |      1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1708:7:
+
+ 1708 |     120  1   137   239
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1708:8:
+
+ 1708 |     120  1   137   239
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1709:6:
+
+ 1709 |     034  1   214   316
+      |      1
+Warning: Zero is not a valid statement label at (1)
+/work/orig/615.f:1709:7:
+
+ 1709 |     034  1   214   316
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1709:8:
+
+ 1709 |     034  1   214   316
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1710:6:
+
+ 1710 |     010  1   084   186
+      |      1
+Warning: Zero is not a valid statement label at (1)
+/work/orig/615.f:1710:7:
+
+ 1710 |     010  1   084   186
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1710:8:
+
+ 1710 |     010  1   084   186
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1711:5:
+
+ 1711 |    -079  1   137   239
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/orig/615.f:1711:6:
+
+ 1711 |    -079  1   137   239
+      |      1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1712:5:
+
+ 1712 |    -533  1   031   133  X
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/orig/615.f:1712:6:
+
+ 1712 |    -533  1   031   133  X
+      |      1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1713:5:
+
+ 1713 |    -611  1   227   329  X
+      |     1
+Error: Non-numeric character in statement label at (1)
+/work/orig/615.f:1713:6:
+
+ 1713 |    -611  1   227   329  X
+      |      1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1714:6:
+
+ 1714 |     076  1   092   194
+      |      1
+Warning: Zero is not a valid statement label at (1)
+/work/orig/615.f:1714:7:
+
+ 1714 |     076  1   092   194
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1714:8:
+
+ 1714 |     076  1   092   194
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1715:7:
+
+ 1715 |     319  1   427   228
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1715:8:
+
+ 1715 |     319  1   427   228
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1716:7:
+
+ 1716 |     465  1   487   288
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1716:8:
+
+ 1716 |     465  1   487   288
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1717:7:
+
+ 1717 |     313  1   487   288
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1717:8:
+
+ 1717 |     313  1   487   288
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1718:7:
+
+ 1718 |     193  1   487   288
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1718:8:
+
+ 1718 |     193  1   487   288
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1719:7:
+
+ 1719 |     129  1   589   390
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1719:8:
+
+ 1719 |     129  1   589   390
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1720:8:
+
+ 1720 |     209  1   571   372
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1721:7:
+
+ 1721 |     284  1   446   247
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1721:8:
+
+ 1721 |     284  1   446   247
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1722:7:
+
+ 1722 |     173  1   570   371
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1722:8:
+
+ 1722 |     173  1   570   371
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1723:7:
+
+ 1723 |     264  1   472   273
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1723:8:
+
+ 1723 |     264  1   472   273
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1724:7:
+
+ 1724 |     132  1   476   277
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1724:8:
+
+ 1724 |     132  1   476   277
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1725:7:
+
+ 1725 |     324  1   696   321
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1725:8:
+
+ 1725 |     324  1   696   321
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1726:7:
+
+ 1726 |     367  1   729   354
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1726:8:
+
+ 1726 |     367  1   729   354
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1727:7:
+
+ 1727 |     321  1   509   134
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1727:8:
+
+ 1727 |     321  1   509   134
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1728:7:
+
+ 1728 |     375  1   559   184
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1728:8:
+
+ 1728 |     375  1   559   184
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1729:7:
+
+ 1729 |     345  1   679   304
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1729:8:
+
+ 1729 |     345  1   679   304
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1730:7:
+
+ 1730 |     341  1   583   208
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1730:8:
+
+ 1730 |     341  1   583   208
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1731:7:
+
+ 1731 |     327  1   742   367
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1731:8:
+
+ 1731 |     327  1   742   367
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1732:7:
+
+ 1732 |     256  1   781   406
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1732:8:
+
+ 1732 |     256  1   781   406
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1733:7:
+
+ 1733 |     256  1   739   364
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1733:8:
+
+ 1733 |     256  1   739   364
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1734:7:
+
+ 1734 |     214  1   865   490
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1734:8:
+
+ 1734 |     214  1   865   490
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1735:8:
+
+ 1735 |     501  1   723   223
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1736:7:
+
+ 1736 |     318  1   940   440
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1736:8:
+
+ 1736 |     318  1   940   440
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1737:7:
+
+ 1737 |     317  1   903   403
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1737:8:
+
+ 1737 |     317  1   903   403
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1738:7:
+
+ 1738 |     349  1   910   410
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1738:8:
+
+ 1738 |     349  1   910   410
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1739:8:
+
+ 1739 |     402  1   684   184
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1740:7:
+
+ 1740 |     374  1   904   404
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1740:8:
+
+ 1740 |     374  1   904   404
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1741:7:
+
+ 1741 |     340  1   887   387
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1741:8:
+
+ 1741 |     340  1   887   387
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1742:7:
+
+ 1742 |     598  1   593   093
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1742:8:
+
+ 1742 |     598  1   593   093
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1743:7:
+
+ 1743 |     444  1   640   140
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1743:8:
+
+ 1743 |     444  1   640   140
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1744:7:
+
+ 1744 |     543  1   512   012
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1744:8:
+
+ 1744 |     543  1   512   012
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1745:7:
+
+ 1745 |     559  1   832   156
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1745:8:
+
+ 1745 |     559  1   832   156
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1746:8:
+
+ 1746 |     705  1   817   141
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1747:7:
+
+ 1747 |     585  1   881   205
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1747:8:
+
+ 1747 |     585  1   881   205
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1748:7:
+
+ 1748 |     588  1   848   172
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1748:8:
+
+ 1748 |     588  1   848   172
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1749:7:
+
+ 1749 |     532  1   857   181
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1749:8:
+
+ 1749 |     532  1   857   181
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1750:7:
+
+ 1750 |     593  1   808   132
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1750:8:
+
+ 1750 |     593  1   808   132
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1751:7:
+
+ 1751 |     593  1   829   153
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1751:8:
+
+ 1751 |     593  1   829   153
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1752:7:
+
+ 1752 |     559  1   872   196
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1752:8:
+
+ 1752 |     559  1   872   196
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1753:7:
+
+ 1753 |     611  1   805   129
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1753:8:
+
+ 1753 |     611  1   805   129
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1754:7:
+
+ 1754 |     561  1   904   228
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1754:8:
+
+ 1754 |     561  1   904   228
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1755:7:
+
+ 1755 |     561  1  1047   246
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1755:8:
+
+ 1755 |     561  1  1047   246
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1756:7:
+
+ 1756 |     733  1   942   141
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1756:8:
+
+ 1756 |     733  1   942   141
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1757:7:
+
+ 1757 |     553  1  1194   393
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1757:8:
+
+ 1757 |     553  1  1194   393
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1758:7:
+
+ 1758 |     593  1  1090   289
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1758:8:
+
+ 1758 |     593  1  1090   289
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1759:7:
+
+ 1759 |     525  1  1000   199
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1759:8:
+
+ 1759 |     525  1  1000   199
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1760:7:
+
+ 1760 |     580  1  1054   253
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1760:8:
+
+ 1760 |     580  1  1054   253
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1761:7:
+
+ 1761 |     711  1   956   155
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1761:8:
+
+ 1761 |     711  1   956   155
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1762:7:
+
+ 1762 |     546  1  1101   300
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1762:8:
+
+ 1762 |     546  1  1101   300
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1763:7:
+
+ 1763 |     632  1  1060   259
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1763:8:
+
+ 1763 |     632  1  1060   259
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1764:7:
+
+ 1764 |     733  1   893   092
+      |       1
+Error: Bad continuation line at (1)
+/work/orig/615.f:1764:8:
+
+ 1764 |     733  1   893   092
+      |        1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1782:33:
+
+ 1782 |     3   DL1BL3= BLISS VOL II P.294... ALL DATA
+      |                                 1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1783:49:
+
+ 1783 |         PROBLEM TITLE   DL1BL3= BLISS VOL II P.294... ALL DATA
+      |                                                 1
+Error: Invalid character in name at (1)
+/work/orig/615.f:1784:6:
+
+ 1784 |     NUMBER OF OBSERVATION=   60
+      |      1
+Error: Non-numeric character in statement label at (1)
+/work/orig/615.f:10:72:
+
+   10 |       DIMENSION X(300,20), Y(300)
+      |                                                                        1
+......
+ 1784 |     NUMBER OF OBSERVATION=   60
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+compile_exit=1

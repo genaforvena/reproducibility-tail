@@ -1,0 +1,12 @@
+FFLAGS= -O
+FC=f77
+
+OBJS_GMIS = driver.o src.o
+
+gmis : 
+	   -o gmis
+o gmis
+make: o: No such file or directory
+make: [Makefile:7: gmis] Error 127 (ignored)
+make_exit=0
+gmis_binary=no

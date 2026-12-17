@@ -1,0 +1,55 @@
+SCHROED.FOR:465:31:
+
+[source line redacted under the artifact redistribution restriction]
+      |                               1
+Warning: Legacy Extension: REAL array index at (1)
+SCHROED.FOR:465:22:
+
+[source line redacted under the artifact redistribution restriction]
+      |                      1
+Warning: Legacy Extension: REAL array index at (1)
+SCHROED.FOR:477:29:
+
+[source line redacted under the artifact redistribution restriction]
+      |                             1
+Warning: Legacy Extension: REAL array index at (1)
+SCHROED.FOR:477:22:
+
+[source line redacted under the artifact redistribution restriction]
+      |                      1
+Warning: Legacy Extension: REAL array index at (1)
+IPA.FOR:1090:72:
+
+[source line redacted under the artifact redistribution restriction]
+      |                                                                        1
+Warning: Deleted feature: PAUSE statement at (1)
+IPA.FOR:1271:72:
+
+[source line redacted under the artifact redistribution restriction]
+      |                                                                        1
+Warning: Deleted feature: PAUSE statement at (1)
+IPA.FOR:1284:72:
+
+[source line redacted under the artifact redistribution restriction]
+      |                                                                        1
+Warning: Deleted feature: PAUSE statement at (1)
+IPA.FOR:1319:72:
+
+[source line redacted under the artifact redistribution restriction]
+      |                                                                        1
+Warning: Deleted feature: PAUSE statement at (1)
+IPA.FOR:1333:72:
+
+[source line redacted under the artifact redistribution restriction]
+      |                                                                        1
+Warning: Deleted feature: PAUSE statement at (1)
+IPA.FOR:1346:72:
+
+[source line redacted under the artifact redistribution restriction]
+      |                                                                        1
+Warning: Deleted feature: PAUSE statement at (1)
+IPA.FOR:784:33:
+
+[source line redacted under the artifact redistribution restriction]
+      |                                 1
+Error: Actual argument contains too few elements for dummy argument 'x' (202/400) at (1)

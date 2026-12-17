@@ -1,0 +1,5 @@
+error: 'poly' undefined near line 4, column 5
+error: called from
+    /work/run_example.m at line 4 column 1
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit

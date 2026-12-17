@@ -1,0 +1,815 @@
+sh: 1: set: Illegal option -o pipefail
+R_VERSION R version 4.4.3 (2025-02-28) -- "Trophy Case"
+* installing *source* package ‘PCAmixdata’ ...
+** package ‘PCAmixdata’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (PCAmixdata)
+== original shipped vignette script ==
+                   density primaryres   houses owners council
+ABZAC               131.70      88.77  inf 90%  64.23  sup 5%
+AILLAS               21.21      87.52  sup 90%  77.12  inf 5%
+AMBARES-ET-LAGRAVE  531.99      94.90  inf 90%  65.74  sup 5%
+AMBES               101.21      93.79  sup 90%  66.54  sup 5%
+ANDERNOS-LES-BAINS  551.87      62.14  inf 90%  71.54  inf 5%
+ANGLADE              63.82      81.02  sup 90%  80.54  inf 5%
+
+Call:
+PCAmix(X.quanti = X1, X.quali = X2, rename.level = TRUE, graph = FALSE)
+
+Method = Principal Component of mixed data (PCAmix)
+
+
+"name" "description"
+"$eig" "eigenvalues of the principal components (PC) "
+"$ind" "results for the individuals (coord,contrib,cos2)"
+"$quanti" "results for the quantitative variables (coord,contrib,cos2)"
+"$levels" "results for the levels of the qualitative variables (coord,contrib,cos2)"
+"$quali" "results for the qualitative variables (contrib,relative contrib)"
+"$sqload" "squared loadings"
+"$coef" "coef of the linear combinations defining the PC"
+      Eigenvalue Proportion Cumulative
+dim 1  2.5268771  50.537541   50.53754
+dim 2  1.0692777  21.385553   71.92309
+dim 3  0.6303253  12.606505   84.52960
+dim 4  0.4230216   8.460432   92.99003
+dim 5  0.3504984   7.009968  100.00000
+plot.PCAmix             package:PCAmixdata             R Documentation
+
+_G_r_a_p_h_i_c_a_l _o_u_t_p_u_t_s _o_f _P_C_A_m_i_x _a_n_d _P_C_A_r_o_t
+
+_D_e_s_c_r_i_p_t_i_o_n:
+
+     Displays the graphical outputs of PCAmix and PCArot.  The
+     individuals (observations), the quantitative variables and the
+     levels of the qualitative variables are plotted as points using
+     their factor coordinates (scores). All the variables (quantitative
+     and qualitative) are plotted as points on the same graph using
+     their squared loadings.
+
+_U_s_a_g_e:
+
+     ## S3 method for class 'PCAmix'
+     plot(x, axes = c(1, 2), choice = "ind", label = TRUE,
+       coloring.ind = NULL, col.ind = NULL, coloring.var = FALSE,
+       lim.cos2.plot = 0, lim.contrib.plot = 0, posleg = "topleft",
+       xlim = NULL, ylim = NULL, cex = 1, leg = TRUE, main = NULL,
+       cex.leg = 1, ...)
+     
+_A_r_g_u_m_e_n_t_s:
+
+       x: an object of class PCAmix obtained with the function ‘PCAmix’
+          or ‘PCArot’.
+
+    axes: a length 2 vector specifying the components to plot.
+
+  choice: the graph to plot:
+
+            • "ind" for the individuals component map,
+
+            • "cor" for the correlation circle if quantitative
+              variables are available in the data,
+
+            • "levels" for the levels components map (if qualitative
+              variables are available in the data),
+
+            • "sqload" for the plot of the squared loadings of all the
+              variables.
+
+   label: boolean, if FALSE the labels of the points are not plotted.
+
+coloring.ind: a qualitative variable such as a character vector or a
+          factor of size n (the number of individuals). The individuals
+          are colored according to the levels of this variable. If
+          NULL, the individuals are not colored.
+
+ col.ind: a vector of colors, of size the number of levels of
+          ‘coloring.ind’. If NULL, colors are chosen automatically.
+
+coloring.var: boolean, if TRUE, the variables in the plot of the
+          squared loadings are colored according to their type
+          (quantitative or qualitative).
+
+lim.cos2.plot: a value between 0 and 1. Points with squared cosinus
+          below this value are not plotted.
+
+lim.contrib.plot: a value between 0 and 100. Points with relative
+          contributions (in percentage) below this value are not
+          plotted.
+
+  posleg: position of the legend.
+
+    xlim: a numeric vectors of length 2, giving the x coordinates
+          range. If NULL (by default) the range is defined
+          automatically (recommended).
+
+    ylim: a numeric vectors of length 2, giving the y coordinates
+          range.  If NULL (by default) the range is defined
+          automatically (recommended).
+
+     cex: cf. function ‘par’ in the *graphics* package
+
+     leg: boolean, if TRUE, a legend is displayed.
+
+    main: a string corresponding to the title of the graph to draw.
+
+ cex.leg: a numerical value giving the amount by which the legend
+          should be magnified. Default is 0.8.
+
+     ...: arguments to be passed to methods, such as graphical
+          parameters.
+
+_D_e_t_a_i_l_s:
+
+     The observations can be colored according to the levels of a
+     qualitative variable. The observations, the quantitative variables
+     and the levels can be selected according to their squared cosine
+     (lim.cos2.plot) or their relative contribution (lim.contrib.plot)
+     to the component map. Only points with squared cosine or relative
+     contribution greater than a given threshold are plotted. Note that
+     the relative contribution of a point to the component map (a plan)
+     is the sum of the absolute contributions to each dimension,
+     divided by the sum of the corresponding eigenvalues.
+
+_A_u_t_h_o_r(_s):
+
+     Marie Chavent <mailto:marie.chavent@u-bordeaux.fr>, Amaury Labenne
+
+_R_e_f_e_r_e_n_c_e_s:
+
+     Chavent M., Kuentz-Simonet V., Labenne A., Saracco J.,
+     Multivariate analysis of mixed data: The PCAmixdata R package,
+     arXiv:1411.4911 [stat.CO].
+
+_S_e_e _A_l_s_o:
+
+     ‘summary.PCAmix’,‘PCAmix’,‘PCArot’
+
+_E_x_a_m_p_l_e_s:
+
+     data(gironde)
+     base <- gironde$housing[1:20,]
+     X.quanti <-splitmix(base)$X.quanti
+     X.quali <- splitmix(base)$X.quali
+     res<-PCAmix(X.quanti, X.quali, rename.level=TRUE, ndim=3,graph=FALSE)
+     
+     #----quantitative variables on the correlation circle
+     plot(res,choice="cor",cex=0.8)
+     
+     #----individuals component map
+     plot(res,choice="ind",cex=0.8)
+     
+     #----individuals colored with the qualitative variable "houses"
+     houses <- X.quali$houses
+     plot(res,choice="ind",cex=0.6,coloring.ind=houses) 
+     
+     #----individuals selected according to their cos2
+     plot(res,choice="ind",cex=0.6,lim.cos2.plot=0.8)
+     #----all the variables plotted with the squared loadings
+     plot(res,choice="sqload",cex=0.8)
+     
+     #----variables colored according to their type (quanti or quali)
+     plot(res,choice="sqload",cex=0.8,coloring.var=TRUE) 
+     
+     #----levels component map
+     plot(res,choice="levels",cex=0.8)
+     
+     #----example with supplementary variables
+     data(wine)
+     X.quanti <- splitmix(wine)$X.quanti[,1:5]
+     X.quali <- splitmix(wine)$X.quali[,1,drop=FALSE]
+     X.quanti.sup <-splitmix(wine)$X.quanti[,28:29]
+     X.quali.sup <-splitmix(wine)$X.quali[,2,drop=FALSE]
+     pca<-PCAmix(X.quanti,X.quali,ndim=4,graph=FALSE)
+     pca2 <- supvar(pca,X.quanti.sup,X.quali.sup)
+     plot(pca2,choice="levels")
+     plot(pca2,choice="cor")
+     plot(pca2,choice="sqload")
+     
+
+ VENDAYS-MONTALIVET             CARCANS             LACANAU      SOULAC-SUR-MER 
+          -6.171971           -6.087304           -6.070451           -5.802359 
+GRAYAN-ET-L'HOPITAL     LEGE-CAP-FERRET      VERDON-SUR-MER             HOURTIN 
+          -5.791642           -5.596315           -5.008545           -4.493259 
+           ARCACHON               PORGE 
+          -4.013374           -3.751233 
+predict.PCAmix           package:PCAmixdata            R Documentation
+
+_P_r_e_d_i_c_t_i_o_n _o_f _n_e_w _s_c_o_r_e_s _i_n _P_C_A_m_i_x _o_r _P_C_A_r_o_t
+
+_D_e_s_c_r_i_p_t_i_o_n:
+
+     This function performs the scores of new observations on the
+     principal components of PCAmix. If the components have been
+     rotated, this function performs the scores of the new observations
+     on the rotated principal components. In other words, this function
+     is projecting the new observations onto the principal components
+     of PCAmix (or PCArot) obtained previoulsy on a separated dataset.
+     Note that the new observations must be described with the same
+     variables than those used in PCAmix (or PCArot).
+
+_U_s_a_g_e:
+
+     ## S3 method for class 'PCAmix'
+     predict(object, X.quanti = NULL, X.quali = NULL,
+       rename.level = FALSE, ...)
+     
+_A_r_g_u_m_e_n_t_s:
+
+  object: an object of class PCAmix obtained with the function ‘PCAmix’
+          or ‘PCArot’.
+
+X.quanti: a numeric data matrix or an object that can be coerced to
+          such a matrix (such as a numeric vector or a data frame with
+          all numeric columns).
+
+ X.quali: a categorical matrix of data, or an object that can be
+          coerced to such a matrix (such as a character vector, a
+          factor or a data frame with all factor columns).
+
+rename.level: boolean, if TRUE all the levels of the qualitative
+          variables are renamed as follows: "variable_name=level_name".
+          This prevents to have identical names for the levels.
+
+     ...: urther arguments passed to or from other methods.  They are
+          ignored in this function.
+
+_V_a_l_u_e:
+
+     Returns the matrix of the scores of the new observations on the
+     principal components or on the rotated principal components of
+     PCAmix.
+
+_A_u_t_h_o_r(_s):
+
+     Marie Chavent <mailto:marie.chavent@u-bordeaux.fr>, Amaury
+     Labenne.
+
+_R_e_f_e_r_e_n_c_e_s:
+
+     Chavent M., Kuentz-Simonet V., Labenne A., Saracco J.,
+     Multivariate analysis of mixed data: The PCAmixdata R package,
+     arXiv:1411.4911 [stat.CO].
+
+_S_e_e _A_l_s_o:
+
+     ‘PCAmix’,‘PCArot’
+
+_E_x_a_m_p_l_e_s:
+
+     # quantitative data
+     data(decathlon)
+     n <- nrow(decathlon)
+     sub <- sample(1:n,20)
+     pca<-PCAmix(decathlon[sub,1:10], graph=FALSE)
+     predict(pca,decathlon[-sub,1:10])
+     rot <- PCArot(pca,dim=4)
+     predict(rot,decathlon[-sub,1:10])
+     
+     # quantitative and qualitative data
+     data(wine)
+     str(wine)
+     X.quanti <- splitmix(wine)$X.quanti
+     X.quali <- splitmix(wine)$X.quali
+     pca<-PCAmix(X.quanti[,1:27],X.quali,ndim=4,graph=FALSE)
+     n <- nrow(wine)
+     sub <- sample(1:n,10)
+     pca<-PCAmix(X.quanti[sub,1:27],X.quali[sub,],ndim=4)
+     pred <- predict(pca,X.quanti[-sub,1:27],X.quali[-sub,])
+     plot(pca,axes=c(1,2))
+     points(pred[,c(1,2)],col=2,pch=16)
+     text(pred[,c(1,2)], labels = rownames(X.quanti[-sub,1:27]), col=2,pos=3)
+     
+
+                                  dim1       dim2
+SAUTERNES                    1.2714339 -0.4359316
+PRECHAC                     -0.6192702 -0.5340886
+SAINT-AUBIN-DE-MEDOC        -0.9680987  1.1288975
+SAINT-SAUVEUR-DE-PUYNORMAND -1.1618985  0.9280902
+SAINT-MEDARD-EN-JALLES       2.0546163  0.7584507
+SAINT-MEDARD-D'EYRANS        0.6749368  0.5036931
+supvar.PCAmix            package:PCAmixdata            R Documentation
+
+_S_u_p_p_l_e_m_e_n_t_a_r_y _v_a_r_i_a_b_l_e_s _i_n _P_C_A_m_i_x
+
+_D_e_s_c_r_i_p_t_i_o_n:
+
+     Performs the coordinates of supplementary variables on the
+     component of an object of class ‘PCAmix’.
+
+_U_s_a_g_e:
+
+     ## S3 method for class 'PCAmix'
+     supvar(obj, X.quanti.sup = NULL, X.quali.sup = NULL,
+       rename.level = FALSE, ...)
+     
+_A_r_g_u_m_e_n_t_s:
+
+     obj: an object of class ‘PCAmix’.
+
+X.quanti.sup: a numeric matrix of data.
+
+X.quali.sup: a categorical matrix of data.
+
+rename.level: boolean, if TRUE all the levels of the qualitative
+          variables are renamed as follows: "variable_name=level_name".
+          This prevents to have identical names of the levels.
+
+     ...: further arguments passed to or from other methods.
+
+_S_e_e _A_l_s_o:
+
+     ‘PCAmix’
+
+_E_x_a_m_p_l_e_s:
+
+     data(wine)
+     X.quanti <- splitmix(wine)$X.quanti[,1:5]
+     X.quali <- splitmix(wine)$X.quali[,1,drop=FALSE]
+     X.quanti.sup <-splitmix(wine)$X.quanti[,28:29]
+     X.quali.sup <-splitmix(wine)$X.quali[,2,drop=FALSE]
+     pca<-PCAmix(X.quanti,X.quali,ndim=4,graph=FALSE)
+     pcasup <- supvar(pca,X.quanti.sup,X.quali.sup)
+     
+
+              dim1      dim2
+building 0.6945295 0.1884711
+                     dim1         dim2
+doctor=0      -0.44403187 -0.006224754
+doctor=1 to 2  0.07592759 -0.112352412
+doctor=3 or +  1.11104073  0.099723319
+plot.PCAmix             package:PCAmixdata             R Documentation
+
+_G_r_a_p_h_i_c_a_l _o_u_t_p_u_t_s _o_f _P_C_A_m_i_x _a_n_d _P_C_A_r_o_t
+
+_D_e_s_c_r_i_p_t_i_o_n:
+
+     Displays the graphical outputs of PCAmix and PCArot.  The
+     individuals (observations), the quantitative variables and the
+     levels of the qualitative variables are plotted as points using
+     their factor coordinates (scores). All the variables (quantitative
+     and qualitative) are plotted as points on the same graph using
+     their squared loadings.
+
+_U_s_a_g_e:
+
+     ## S3 method for class 'PCAmix'
+     plot(x, axes = c(1, 2), choice = "ind", label = TRUE,
+       coloring.ind = NULL, col.ind = NULL, coloring.var = FALSE,
+       lim.cos2.plot = 0, lim.contrib.plot = 0, posleg = "topleft",
+       xlim = NULL, ylim = NULL, cex = 1, leg = TRUE, main = NULL,
+       cex.leg = 1, ...)
+     
+_A_r_g_u_m_e_n_t_s:
+
+       x: an object of class PCAmix obtained with the function ‘PCAmix’
+          or ‘PCArot’.
+
+    axes: a length 2 vector specifying the components to plot.
+
+  choice: the graph to plot:
+
+            • "ind" for the individuals component map,
+
+            • "cor" for the correlation circle if quantitative
+              variables are available in the data,
+
+            • "levels" for the levels components map (if qualitative
+              variables are available in the data),
+
+            • "sqload" for the plot of the squared loadings of all the
+              variables.
+
+   label: boolean, if FALSE the labels of the points are not plotted.
+
+coloring.ind: a qualitative variable such as a character vector or a
+          factor of size n (the number of individuals). The individuals
+          are colored according to the levels of this variable. If
+          NULL, the individuals are not colored.
+
+ col.ind: a vector of colors, of size the number of levels of
+          ‘coloring.ind’. If NULL, colors are chosen automatically.
+
+coloring.var: boolean, if TRUE, the variables in the plot of the
+          squared loadings are colored according to their type
+          (quantitative or qualitative).
+
+lim.cos2.plot: a value between 0 and 1. Points with squared cosinus
+          below this value are not plotted.
+
+lim.contrib.plot: a value between 0 and 100. Points with relative
+          contributions (in percentage) below this value are not
+          plotted.
+
+  posleg: position of the legend.
+
+    xlim: a numeric vectors of length 2, giving the x coordinates
+          range. If NULL (by default) the range is defined
+          automatically (recommended).
+
+    ylim: a numeric vectors of length 2, giving the y coordinates
+          range.  If NULL (by default) the range is defined
+          automatically (recommended).
+
+     cex: cf. function ‘par’ in the *graphics* package
+
+     leg: boolean, if TRUE, a legend is displayed.
+
+    main: a string corresponding to the title of the graph to draw.
+
+ cex.leg: a numerical value giving the amount by which the legend
+          should be magnified. Default is 0.8.
+
+     ...: arguments to be passed to methods, such as graphical
+          parameters.
+
+_D_e_t_a_i_l_s:
+
+     The observations can be colored according to the levels of a
+     qualitative variable. The observations, the quantitative variables
+     and the levels can be selected according to their squared cosine
+     (lim.cos2.plot) or their relative contribution (lim.contrib.plot)
+     to the component map. Only points with squared cosine or relative
+     contribution greater than a given threshold are plotted. Note that
+     the relative contribution of a point to the component map (a plan)
+     is the sum of the absolute contributions to each dimension,
+     divided by the sum of the corresponding eigenvalues.
+
+_A_u_t_h_o_r(_s):
+
+     Marie Chavent <mailto:marie.chavent@u-bordeaux.fr>, Amaury Labenne
+
+_R_e_f_e_r_e_n_c_e_s:
+
+     Chavent M., Kuentz-Simonet V., Labenne A., Saracco J.,
+     Multivariate analysis of mixed data: The PCAmixdata R package,
+     arXiv:1411.4911 [stat.CO].
+
+_S_e_e _A_l_s_o:
+
+     ‘summary.PCAmix’,‘PCAmix’,‘PCArot’
+
+_E_x_a_m_p_l_e_s:
+
+     data(gironde)
+     base <- gironde$housing[1:20,]
+     X.quanti <-splitmix(base)$X.quanti
+     X.quali <- splitmix(base)$X.quali
+     res<-PCAmix(X.quanti, X.quali, rename.level=TRUE, ndim=3,graph=FALSE)
+     
+     #----quantitative variables on the correlation circle
+     plot(res,choice="cor",cex=0.8)
+     
+     #----individuals component map
+     plot(res,choice="ind",cex=0.8)
+     
+     #----individuals colored with the qualitative variable "houses"
+     houses <- X.quali$houses
+     plot(res,choice="ind",cex=0.6,coloring.ind=houses) 
+     
+     #----individuals selected according to their cos2
+     plot(res,choice="ind",cex=0.6,lim.cos2.plot=0.8)
+     #----all the variables plotted with the squared loadings
+     plot(res,choice="sqload",cex=0.8)
+     
+     #----variables colored according to their type (quanti or quali)
+     plot(res,choice="sqload",cex=0.8,coloring.var=TRUE) 
+     
+     #----levels component map
+     plot(res,choice="levels",cex=0.8)
+     
+     #----example with supplementary variables
+     data(wine)
+     X.quanti <- splitmix(wine)$X.quanti[,1:5]
+     X.quali <- splitmix(wine)$X.quali[,1,drop=FALSE]
+     X.quanti.sup <-splitmix(wine)$X.quanti[,28:29]
+     X.quali.sup <-splitmix(wine)$X.quali[,2,drop=FALSE]
+     pca<-PCAmix(X.quanti,X.quali,ndim=4,graph=FALSE)
+     pca2 <- supvar(pca,X.quanti.sup,X.quali.sup)
+     plot(pca2,choice="levels")
+     plot(pca2,choice="cor")
+     plot(pca2,choice="sqload")
+     
+
+      Eigenvalue Proportion Cumulative
+dim 1  2.5189342  50.378685   50.37868
+dim 2  1.0781913  21.563825   71.94251
+dim 3  0.6290897  12.581794   84.52430
+dim 4  0.4269180   8.538361   93.06267
+dim 5  0.3468667   6.937335  100.00000
+         Variance Proportion
+dim1.rot 1.919546   38.39092
+dim2.rot 1.057868   21.15737
+dim3.rot 1.248801   24.97601
+[1] 84.5243
+
+Call:
+PCArot(obj = res.pcamix, dim = 3, graph = FALSE)
+
+Method = rotation after Principal Component of mixed data (PCAmix)
+number of iterations:  4
+
+"name" "description"
+"$eig" "variances of the 'ndim' first dimensions after rotation"
+"$ind" "results for the individuals after rotation (coord)"
+"$quanti" "results for the quantitative variables (coord) after rotation"
+"$levels" "results for the levels of the qualitative variables (coord) after rotation"
+"$quali" "results for the qualitative variables (coord) after rotation "
+"$sqload" "squared loadings after rotation"
+"$coef" "coef of the linear combinations defining the rotated PC"
+"$theta" "angle of rotation if 'dim'=2"
+"$T" "matrix of rotation"
+           dim 1 dim 2 dim 3
+density     0.49  0.07  0.39
+primaryres  0.00  0.94  0.02
+owners      0.73  0.02  0.00
+houses      0.68  0.03  0.03
+council     0.61  0.01  0.18
+           dim1.rot dim2.rot dim3.rot
+density        0.04     0.01     0.90
+primaryres     0.00     0.96     0.01
+owners         0.48     0.03     0.25
+houses         0.63     0.03     0.08
+council        0.76     0.03     0.01
+                     dim1.rot   dim2.rot    dim3.rot
+ABZAC               3.2685436  0.3494533 -0.85177749
+AILLAS             -0.7235629  0.1200285 -0.22254455
+AMBARES-ET-LAGRAVE  2.8852451  0.9823515 -0.03451571
+AMBES               1.7220716  1.1590890 -0.78227835
+ANDERNOS-LES-BAINS  0.3423361 -2.6886415  0.90574890
+ANGLADE            -0.9131248 -0.4514258 -0.20108349
+ARBANATS           -0.6653760  0.4217893  0.13105217
+ARBIS              -0.7668742  0.3099338 -0.23304721
+ARCACHON            1.8825083 -4.4533014  2.36935740
+ARCINS             -0.6896492  0.2060403 -0.09049882
+[1] "employment"  "housing"     "services"    "environment"
+[1] "MFAmix"
+**Results of the Multiple Factor Analysis for mixed data (MFAmix)**
+The analysis was performed on 542 individuals, described by 27 variables
+*Results are available in the following objects :
+
+"name" "description"
+plot.MFAmix             package:PCAmixdata             R Documentation
+
+_G_r_a_p_h_i_c_a_l _o_u_t_p_u_t_s _o_f _M_F_A_m_i_x
+
+_D_e_s_c_r_i_p_t_i_o_n:
+
+     Displays the graphical outputs of MFAmix.  Individuals
+     (observations), quantitative variables and levels of the
+     qualitative variables are plotted as points using their factor
+     coordinates (scores) in MFAmix.  All the variables (quantitative
+     and qualitative) are plotted on the same graph as points using
+     their squared loadings.  The groups of variables are plotted using
+     their contributions to the component coordinates. Partial axes and
+     partial individuals of separated analyses can also be plotted.
+
+_U_s_a_g_e:
+
+     ## S3 method for class 'MFAmix'
+     plot(x, axes = c(1, 2), choice = "ind", label = TRUE,
+       coloring.var = "not", coloring.ind = NULL, nb.partial.axes = 3,
+       col.ind = NULL, col.groups = NULL, partial = NULL, lim.cos2.plot = 0,
+       lim.contrib.plot = 0, xlim = NULL, ylim = NULL, cex = 1,
+       main = NULL, leg = TRUE, posleg = "topleft", cex.leg = 0.8,
+       col.groups.sup = NULL, posleg.sup = "topright", nb.paxes.sup = 3, ...)
+     
+_A_r_g_u_m_e_n_t_s:
+
+       x: an object of class MFAmix obtained with the function
+          ‘MFAmix’.
+
+    axes: a length 2 vector specifying the components to plot.
+
+  choice: the graph to plot:
+
+            • "ind" for the individuals,
+
+            • "cor" for the correlation circle of the quantitative
+              variables,
+
+            • "levels" for the levels of of the qualitative variables,
+
+            • "sqload" for the plot of the squared loadings of all the
+              variables,
+
+            • "groups" for the plot of the contributions of the groups,
+
+            • "axes" for the correlation circle of the partial axes.
+
+   label: boolean, if FALSE the labels of the points are not plotted.
+
+coloring.var: a value to choose among:
+
+            • "type": the variables in the plot of the squared loadings
+              are colored according to their type (quantitative or
+              qualitative),
+
+            • "groups": the variables are colored according to their
+              group.
+
+            • NULL: variables are not colored.
+
+coloring.ind: a qualitative variable such as a character vector or a
+          factor of size n (the number of individuals). The individuals
+          are colored according to the levels of this variable. If
+          NULL, the individuals are not colored.
+
+nb.partial.axes: f choice="axes", the maximum number of partial axes
+          related to each group to plot on the correlation circle. By
+          default equal to 3.
+
+ col.ind: a vector of colors, of size the number of levels of
+          ‘coloring.ind’. If NULL, colors are chosen automatically.
+
+col.groups: a vector of colors, of size the number of groups.  If NULL,
+          colors are chosen automatically.
+
+ partial: a vector of class character with the row names of the
+          individuals, for which the partial individuals should be
+          drawn.  By default partial = NULL and no partial points are
+          drawn.  Partial points are colored according to ‘col.groups’
+
+lim.cos2.plot: a value between 0 and 1. Points with squared cosinus
+          below this value are not plotted.
+
+lim.contrib.plot: a value between 0 and 100. Points with relative
+          contributions (in percentage) below this value are not
+          plotted.
+
+    xlim: a numeric vectors of length 2, giving the x coordinates
+          range. If NULL (by default) the range is defined
+          automatically (recommended).
+
+    ylim: a numeric vectors of length 2, giving the y coordinates
+          range.  If NULL (by default) the range is defined
+          automatically (recommended).
+
+     cex: cf. function ‘par’ in the *graphics* package
+
+    main: a string corresponding to the title of the graph to draw.
+
+     leg: boolean, if TRUE, a legend is displayed..
+
+  posleg: position of the legend.
+
+ cex.leg: a numerical value giving the amount by which the legend
+          should be magnified. Default is 0.8.
+
+col.groups.sup: a vector of colors, of size the number of supplementary
+          groups.  If NULL, colors are chosen automatically.
+
+posleg.sup: position of the legend for the supplementary groups.
+
+nb.paxes.sup: if choice="axes", the maximum number of partial axes of
+          supplementary groups ploted on the correlation circle. By
+          default equal to 3.
+
+     ...: arguments to be passed to methods, such as graphical
+          parameters.
+
+_D_e_t_a_i_l_s:
+
+     The observations can be colored according to the levels of a
+     qualitative variable. The observations, the quantitative variables
+     and the levels can be selected according to their squared cosine
+     (lim.cos2.plot) or their relative contribution (lim.contrib.plot)
+     to the component map. Only points with squared cosine or relative
+     contribution greater than a given threshold are plotted.  Note
+     that the relative contribution of a point to the component map (a
+     plan) is the sum of the absolute contributions to each dimension,
+     divided by the sum of the corresponding eigenvalues.
+
+_A_u_t_h_o_r(_s):
+
+     , <mailto:marie.chavent@u-bordeaux.fr>, Amaury Labenne
+
+_R_e_f_e_r_e_n_c_e_s:
+
+     Chavent M., Kuentz-Simonet V., Labenne A., Saracco J.,
+     Multivariate analysis of mixed data: The PCAmixdata R package,
+     arXiv:1411.4911 [stat.CO].
+
+_S_e_e _A_l_s_o:
+
+     ‘summary.PCAmix’,‘PCAmix’,‘PCArot’
+
+_E_x_a_m_p_l_e_s:
+
+     data(gironde)
+     class.var<-c(rep(1,9),rep(2,5),rep(3,9),rep(4,4))
+     names <- c("employment","housing","services","environment")
+     dat <- cbind(gironde$employment[1:20,],gironde$housing[1:20,],
+                gironde$services[1:20,],gironde$environment[1:20,])
+     res <- MFAmix(data=dat,groups=class.var,
+                 name.groups=names, rename.level=TRUE, ndim=3,graph=FALSE)
+     
+     #---- quantitative variables
+     plot(res,choice="cor",cex=0.6)
+     plot(res,choice="cor",cex=0.6,coloring.var="groups")
+     plot(res,choice="cor",cex=0.6,coloring.var="groups",
+          col.groups=c("red","yellow","pink","brown"),leg=TRUE)
+     
+     #----partial axes
+     plot(res,choice="axes",cex=0.6)
+     plot(res,choice="axes",cex=0.6,coloring.var="groups")
+     plot(res,choice="axes",cex=0.6,coloring.var="groups",
+          col.groups=c("red","yellow","pink","brown"),leg=TRUE)
+     
+     #----groups
+     plot(res,choice="groups",cex=0.6)   #no colors for groups
+     plot(res,choice="groups",cex=0.6,coloring.var="groups") 
+     plot(res,choice="groups",cex=0.6,coloring.var="groups",
+          col.groups=c("red","yellow","pink","blue")) 
+     #----squared loadings
+     plot(res,choice="sqload",cex=0.8)    #no colors for groups
+     plot(res,choice="sqload",cex=0.8,coloring.var="groups",
+          posleg="topright") 
+     plot(res,choice="sqload",cex=0.6,coloring.var="groups",
+          col.groups=c("red","yellow","pink","blue"),ylim=c(0,1)) 
+     plot(res,choice="sqload",cex=0.8,coloring.var="type",
+          cex.leg=0.9,posleg="topright")  
+     
+     #----individuals 
+     plot(res,choice="ind",cex=0.6) 
+     
+     #----individuals with squared cosine greater than 0.5
+     plot(res,choice="ind",cex=0.6,lim.cos2.plot=0.5)  
+     
+     #----individuals colored with a qualitative variable
+     nbchem <- gironde$services$chemist[1:20]
+     plot(res,choice="ind",cex=0.6,coloring.ind=nbchem,
+          posleg="topright")   
+     plot(res,choice="ind",coloring.ind=nbchem,
+          col.ind=c("pink","brown","darkblue"),label=FALSE,posleg="topright")     
+     
+     #----partial individuals colored by groups
+     plot(res,choice="ind",partial=c("AUBIAC","ARCACHON"),
+         cex=0.6,posleg="bottomright")
+     
+     #----levels of qualitative variables
+     plot(res,choice="levels",cex=0.8)
+     plot(res,choice="levels",cex=0.8,coloring.var="groups")
+     
+     #levels with squared cosine greater than 0.6
+     plot(res,choice="levels",cex=0.8, lim.cos2.plot=0.6)
+     
+     #supplementary groups
+     data(wine)
+     X.quanti <- splitmix(wine)$X.quanti[,1:5]
+     X.quali <- splitmix(wine)$X.quali[,1,drop=FALSE]
+     X.quanti.sup <- splitmix(wine)$X.quanti[,28:29]
+     X.quali.sup <- splitmix(wine)$X.quali[,2,drop=FALSE]
+     data <- cbind(X.quanti,X.quali)
+     data.sup <- cbind(X.quanti.sup,X.quali.sup)
+     
+     groups <-c(1,2,2,3,3,1)
+     name.groups <- c("G1","G2","G3")
+     groups.sup <- c(1,1,2)
+     name.groups.sup <- c("Gsup1","Gsup2")
+     mfa <- MFAmix(data,groups,name.groups,ndim=4,rename.level=TRUE,graph=FALSE)
+     mfa.sup <- supvar(mfa,data.sup,groups.sup,name.groups.sup,rename.level=TRUE)
+     plot(mfa.sup,choice="sqload",coloring.var="groups")
+     plot(mfa.sup,choice="axes",coloring.var="groups")
+     plot(mfa.sup,choice="groups",coloring.var="groups")
+     plot(mfa.sup,choice="levels",coloring.var="groups")
+     plot(mfa.sup,choice="levels")
+     plot(mfa.sup,choice="cor",coloring.var = "groups")
+     
+
+"$eig" "eigenvalues"
+"$eig.separate" "eigenvalues of the separate analyses"
+"$separate.analyses" "separate analyses for each group of variables"
+"$groups" "results for all the groups"
+"$partial.axes" "results for the partial axes"
+"$ind" "results for the individuals"
+"$ind.partial" "results for the partial individuals"
+"$quanti" "results for the quantitative variables"
+"$levels" "results for the levels of the qualitative variables"
+"$quali" "results for the qualitative variables"
+"$sqload" "squared loadings"
+"$listvar.group" "list of variables in each group"
+"$global.pca" "results for the global PCA"
+              dim 1
+density   0.7237913
+owners   -0.6863817
+building  0.7161893
+agricul  -0.5390967
+               dim 2
+managers   0.5463422
+middleempl 0.5992579
+employrate 0.5545209
+income     0.6038040
+vegetation 0.5642491
+                         dim1      dim2
+SAINTE-FOY-LA-GRANDE 8.273689 -4.363703

@@ -1,0 +1,7 @@
+cd MAX;make -f makefile.sun4 all
+make[1]: Entering directory '/work/src/MAX'
+f77 -w -O  -o max.sun4 max.sun.f
+make[1]: f77: No such file or directory
+make[1]: *** [makefile.sun4:8: max.sun4] Error 127
+make[1]: Leaving directory '/work/src/MAX'
+make: *** [Makefile:53: sun4] Error 2

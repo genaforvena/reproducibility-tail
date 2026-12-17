@@ -1,0 +1,15 @@
+make_src_rc=2
+g++ -c  -O2  -ansi MixedVolDriver.cpp
+MixedVolDriver.cpp: In function ‘int main(int, char**)’:
+MixedVolDriver.cpp:189:19: error: ‘INT_MAX’ was not declared in this scope
+  189 |            kmin = INT_MAX/2;
+      |                   ^~~~~~~
+MixedVolDriver.cpp:69:1: note: ‘INT_MAX’ is defined in header ‘<climits>’; did you forget to ‘#include <climits>’?
+   68 | #include "MixedVol/MixedVol.h"
+  +++ |+#include <climits>
+   69 | 
+MixedVolDriver.cpp:209:19: error: ‘INT_MAX’ was not declared in this scope
+  209 |            kmin = INT_MAX/2;
+      |                   ^~~~~~~
+MixedVolDriver.cpp:209:19: note: ‘INT_MAX’ is defined in header ‘<climits>’; did you forget to ‘#include <climits>’?
+make: *** [../Doc/makefile:16: MixedVolDriver.o] Error 1

@@ -1,0 +1,8 @@
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccJG32KB.o: in function `MAIN__':
+driver1.f:(.text+0x1d0): undefined reference to `testdt_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: driver1.f:(.text+0xa95): undefined reference to `tstfn1_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: driver1.f:(.text+0xb70): undefined reference to `tstfn1_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: driver1.f:(.text+0xca7): undefined reference to `cshep2_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: driver1.f:(.text+0xdb6): undefined reference to `cs2val_'
+collect2: error: ld returned 1 exit status
+link_exit=1

@@ -1,0 +1,42 @@
+* installing *source* package ‘JGL’ ...
+** package ‘JGL’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (JGL)
+* installing *source* package ‘ElemStatLearn’ ...
+** package ‘ElemStatLearn’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (ElemStatLearn)
+Loading required package: igraph
+
+Attaching package: ‘igraph’
+
+The following objects are masked from ‘package:stats’:
+
+    decompose, spectrum
+
+The following object is masked from ‘package:base’:
+
+    union
+
+JGL_documented_GGL_example_theta_dimensions 200,200 
+zip.train 7291 257 classes 1194,1005,731,658,652,556,664,645,542,644 
+zip.test 2007 257 classes 359,264,198,166,200,160,170,147,166,177 

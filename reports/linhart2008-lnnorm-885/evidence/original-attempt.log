@@ -1,0 +1,75 @@
+gcc -lm -o main main.c lnnorm.c normal.c log1px.c anorm.c enorm.c lnanorm.c lnenorm.c
+main.c: In function ‘main’:
+main.c:42:9: warning: ‘__builtin_memcpy’ writing 14 bytes into a region of size 13 overflows the destination [-Wstringop-overflow=]
+   42 |         strcpy(str, "evenly spaced");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+main.c:28:14: note: destination object ‘str’ of size 13
+   28 |         char str[13], file[11];
+      |              ^~~
+main.c:46:9: warning: ‘__builtin_memcpy’ writing 12 bytes into a region of size 11 overflows the destination [-Wstringop-overflow=]
+   46 |         strcpy(file, "random.itex");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+main.c:28:23: note: destination object ‘file’ of size 11
+   28 |         char str[13], file[11];
+      |                       ^~~~
+main.c:52:9: warning: ‘__builtin_memcpy’ writing 14 bytes into a region of size 13 overflows the destination [-Wstringop-overflow=]
+   52 |         strcpy(str, "evenly spaced");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+main.c:28:14: note: destination object ‘str’ of size 13
+   28 |         char str[13], file[11];
+      |              ^~~
+main.c:56:9: warning: ‘__builtin_memcpy’ writing 13 bytes into a region of size 11 overflows the destination [-Wstringop-overflow=]
+   56 |         strcpy(file, "random2.itex");
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+main.c:28:23: note: destination object ‘file’ of size 11
+   28 |         char str[13], file[11];
+      |                       ^~~~
+/usr/bin/ld: /tmp/ccAfPgp8.o: in function `runtests':
+main.c:(.text+0x1072): undefined reference to `log'
+/usr/bin/ld: main.c:(.text+0x1551): undefined reference to `log'
+/usr/bin/ld: main.c:(.text+0x158c): undefined reference to `log'
+/usr/bin/ld: /tmp/cc8XYgVl.o: in function `lnnorm':
+lnnorm.c:(.text+0xe5): undefined reference to `exp'
+/usr/bin/ld: lnnorm.c:(.text+0x1dc): undefined reference to `log'
+/usr/bin/ld: lnnorm.c:(.text+0x206): undefined reference to `log'
+/usr/bin/ld: lnnorm.c:(.text+0x436): undefined reference to `log'
+/usr/bin/ld: lnnorm.c:(.text+0x46b): undefined reference to `log'
+/usr/bin/ld: lnnorm.c:(.text+0x4a0): undefined reference to `log1p'
+/usr/bin/ld: /tmp/cc3VgdYa.o: in function `norm':
+normal.c:(.text+0x9c): undefined reference to `exp'
+/usr/bin/ld: /tmp/cczGLrBh.o: in function `anorm':
+anorm.c:(.text+0x265): undefined reference to `trunc'
+/usr/bin/ld: anorm.c:(.text+0x2c4): undefined reference to `exp'
+/usr/bin/ld: anorm.c:(.text+0x2f5): undefined reference to `exp'
+/usr/bin/ld: anorm.c:(.text+0x457): undefined reference to `trunc'
+/usr/bin/ld: anorm.c:(.text+0x4b6): undefined reference to `exp'
+/usr/bin/ld: anorm.c:(.text+0x4e7): undefined reference to `exp'
+/usr/bin/ld: /tmp/ccn7ZaL7.o: in function `enorm':
+enorm.c:(.text+0x74): undefined reference to `erf'
+/usr/bin/ld: enorm.c:(.text+0xe3): undefined reference to `erfc'
+/usr/bin/ld: enorm.c:(.text+0x128): undefined reference to `erfc'
+/usr/bin/ld: /tmp/ccWDIxXy.o: in function `lnanorm':
+lnanorm.c:(.text+0x1af): undefined reference to `log'
+/usr/bin/ld: lnanorm.c:(.text+0x297): undefined reference to `trunc'
+/usr/bin/ld: lnanorm.c:(.text+0x2f6): undefined reference to `exp'
+/usr/bin/ld: lnanorm.c:(.text+0x324): undefined reference to `exp'
+/usr/bin/ld: lnanorm.c:(.text+0x372): undefined reference to `log1p'
+/usr/bin/ld: lnanorm.c:(.text+0x399): undefined reference to `log'
+/usr/bin/ld: lnanorm.c:(.text+0x3b5): undefined reference to `log'
+/usr/bin/ld: lnanorm.c:(.text+0x4cb): undefined reference to `trunc'
+/usr/bin/ld: lnanorm.c:(.text+0x52a): undefined reference to `exp'
+/usr/bin/ld: lnanorm.c:(.text+0x558): undefined reference to `exp'
+/usr/bin/ld: lnanorm.c:(.text+0x597): undefined reference to `log1p'
+/usr/bin/ld: lnanorm.c:(.text+0x5b0): undefined reference to `log'
+/usr/bin/ld: /tmp/ccuIzSS6.o: in function `lnenorm':
+lnenorm.c:(.text+0xba): undefined reference to `erf'
+/usr/bin/ld: lnenorm.c:(.text+0xf1): undefined reference to `log'
+/usr/bin/ld: lnenorm.c:(.text+0x11b): undefined reference to `log'
+/usr/bin/ld: lnenorm.c:(.text+0x153): undefined reference to `erfc'
+/usr/bin/ld: lnenorm.c:(.text+0x193): undefined reference to `log1p'
+/usr/bin/ld: lnenorm.c:(.text+0x1ba): undefined reference to `log'
+/usr/bin/ld: lnenorm.c:(.text+0x1e5): undefined reference to `erfc'
+/usr/bin/ld: lnenorm.c:(.text+0x204): undefined reference to `log'
+collect2: error: ld returned 1 exit status
+make: *** [../Doc/makefile:6: main] Error 1
+make_exit=2

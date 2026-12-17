@@ -1,0 +1,184 @@
+make install
+make[1]: Entering directory '/work/g1'
+make dsdplibrary
+make[2]: Entering directory '/work/g1'
+==========================================
+ 
+Compiling DSDP5
+ 
+For help with installation problems, please send EVERYTHING
+printed out below to the developers
+==========================================
+On Mon Dec 14 09:11:39 UTC 2026 on mesh-home
+Machine characteristics: Linux mesh-home 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec 2 12:32:28 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+-----------------------------------------
+Using C compiler: gcc
+Using compiler options: -O3 -I. -I/work/g1/include 
+-----------------------------------------
+Current Directory: /work/g1
+Using DSDP directory: /work/g1
+==========================================
+ 
+cd src; make all
+make[3]: Entering directory '/work/g1/src'
+cd solver; make dsdplib;
+make[4]: Entering directory '/work/g1/src/solver'
+gcc -O3 -I. -I/work/g1/include   -c dualalg.c
+gcc -O3 -I. -I/work/g1/include   -c dualimpl.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpcops.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpschurmat.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpcg.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpconverge.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpsetup.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpcone.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpsetoptions.c
+dsdpsetoptions.c: In function ‘DSDPReadOptions’:
+dsdpsetoptions.c:161:7: warning: ignoring return value of ‘fgets’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  161 |       fgets(thisline,BUFFERSIZ,fp);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -O3 -I. -I/work/g1/include   -c dsdpsetdata.c
+gcc -O3 -I. -I/work/g1/include   -c dsdprescone.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpobjcone.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpprintout.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpschurmatadd.c
+gcc -O3 -I. -I/work/g1/include   -c dsdpx.c
+ar cr /work/g1/lib/libdsdp.a dualalg.o dualimpl.o dsdpcops.o dsdpschurmat.o dsdpcg.o dsdpconverge.o dsdpsetup.o dsdpcone.o dsdpsetoptions.o dsdpsetdata.o dsdprescone.o dsdpobjcone.o dsdpprintout.o dsdpschurmatadd.o dsdpx.o
+ranlib /work/g1/lib/libdsdp.a	
+make clean
+make[5]: Entering directory '/work/g1/src/solver'
+rm -f dualalg.o dualimpl.o dsdpcops.o dsdpschurmat.o dsdpcg.o dsdpconverge.o dsdpsetup.o dsdpcone.o dsdpsetoptions.o dsdpsetdata.o dsdprescone.o dsdpobjcone.o dsdpprintout.o dsdpschurmatadd.o dsdpx.o
+make[5]: Leaving directory '/work/g1/src/solver'
+make[4]: Leaving directory '/work/g1/src/solver'
+cd sdp; make dsdplib;
+make[4]: Entering directory '/work/g1/src/sdp'
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdpstep.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c printsdpa.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c sdpconevec.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c sdpsss.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdpadddata.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdpadddatamat.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdpblock.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c sdpcone.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c sdpkcone.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c sdpcompute.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c sdpconesetup.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdpdsmat.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdpdatamat.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdpdualmat.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdpxmat.c
+ar cr /work/g1/lib/libdsdp.a dsdpstep.o printsdpa.o  sdpconevec.o sdpsss.o dsdpadddata.o dsdpadddatamat.o dsdpblock.o sdpcone.o sdpkcone.o sdpcompute.o sdpconesetup.o dsdpdsmat.o dsdpdatamat.o dsdpdualmat.o dsdpxmat.o
+ranlib /work/g1/lib/libdsdp.a	
+make clean
+make[5]: Entering directory '/work/g1/src/sdp'
+rm -f dsdpstep.o printsdpa.o  sdpconevec.o sdpsss.o dsdpadddata.o dsdpadddatamat.o dsdpblock.o sdpcone.o sdpkcone.o sdpcompute.o sdpconesetup.o dsdpdsmat.o dsdpdatamat.o dsdpdualmat.o dsdpxmat.o
+make[5]: Leaving directory '/work/g1/src/sdp'
+make[4]: Leaving directory '/work/g1/src/sdp'
+cd lp; make dsdplib;
+make[4]: Entering directory '/work/g1/src/lp'
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dsdplp.c
+ar cr /work/g1/lib/libdsdp.a dsdplp.o
+ranlib /work/g1/lib/libdsdp.a	
+make clean
+make[5]: Entering directory '/work/g1/src/lp'
+rm -f dsdplp.o
+make[5]: Leaving directory '/work/g1/src/lp'
+make[4]: Leaving directory '/work/g1/src/lp'
+cd vecmat; make dsdplib;
+make[4]: Entering directory '/work/g1/src/vecmat'
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c vech.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c vechu.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c drowcol.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c dlpack.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c dufull.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdpvec.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c identity.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c spds.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c zeromat.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c onemat.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c diag.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c rmmat.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c cholmat.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c cholmat2.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c dtrsm2.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdpmatx.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdpnfac.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdporder.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdpalloc.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdpsymb.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdpxlist.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdpdvct.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -I../sdp -c sdpexit.c
+ar cr /work/g1/lib/libdsdp.a vech.o vechu.o drowcol.o dlpack.o dufull.o sdpvec.o identity.o spds.o zeromat.o onemat.o diag.o rmmat.o cholmat.o cholmat2.o dtrsm2.o sdpmatx.o sdpnfac.o sdporder.o sdpalloc.o sdpsymb.o sdpxlist.o sdpdvct.o sdpexit.o
+ranlib /work/g1/lib/libdsdp.a	
+make clean
+make[5]: Entering directory '/work/g1/src/vecmat'
+rm -f vech.o vechu.o drowcol.o dlpack.o dufull.o sdpvec.o identity.o spds.o zeromat.o onemat.o diag.o rmmat.o cholmat.o cholmat2.o dtrsm2.o sdpmatx.o sdpnfac.o sdporder.o sdpalloc.o sdpsymb.o sdpxlist.o sdpdvct.o sdpexit.o
+make[5]: Leaving directory '/work/g1/src/vecmat'
+make[4]: Leaving directory '/work/g1/src/vecmat'
+cd sys; make dsdplib;
+make[4]: Entering directory '/work/g1/src/sys'
+gcc -O3 -I. -I/work/g1/include  -DDSDP_TIME -c dsdperror.c
+gcc -O3 -I. -I/work/g1/include  -DDSDP_TIME -c dsdploginfo.c
+gcc -O3 -I. -I/work/g1/include  -DDSDP_TIME -c dsdplog.c
+gcc -O3 -I. -I/work/g1/include  -DDSDP_TIME -c dsdptime.c
+ar cr /work/g1/lib/libdsdp.a dsdperror.o dsdploginfo.o  dsdplog.o dsdptime.o
+ranlib /work/g1/lib/libdsdp.a	
+make clean
+make[5]: Entering directory '/work/g1/src/sys'
+rm -f dsdperror.o dsdploginfo.o  dsdplog.o dsdptime.o
+make[5]: Leaving directory '/work/g1/src/sys'
+make[4]: Leaving directory '/work/g1/src/sys'
+cd bounds; make dsdplib;
+make[4]: Entering directory '/work/g1/src/bounds'
+gcc -O3 -I. -I/work/g1/include  -I../solver -c dbounds.c
+gcc -O3 -I. -I/work/g1/include  -I../solver -c allbounds.c
+ar cr /work/g1/lib/libdsdp.a dbounds.o allbounds.o
+ranlib /work/g1/lib/libdsdp.a	
+make clean
+make[5]: Entering directory '/work/g1/src/bounds'
+rm -f dbounds.o allbounds.o
+make[5]: Leaving directory '/work/g1/src/bounds'
+make[4]: Leaving directory '/work/g1/src/bounds'
+make[3]: Leaving directory '/work/g1/src'
+ranlib /work/g1/lib/libdsdp.a
+make[2]: Leaving directory '/work/g1'
+make example
+make[2]: Entering directory '/work/g1'
+cd examples; make most
+make[3]: Entering directory '/work/g1/examples'
+
+Compiler version: gcc
+Compiler flags: -O3 -I. -I/work/g1/include 
+Using Linker: gcc -O3
+Using libraries: /work/g1/lib/libdsdp.a -llapack -lblas -lg2c -lm
+
+make maxcut
+make[4]: Entering directory '/work/g1/examples'
+
+Compiler version: gcc
+Compiler flags: -O3 -I. -I/work/g1/include 
+Using Linker: gcc -O3
+Using libraries: /work/g1/lib/libdsdp.a -llapack -lblas -lg2c -lm
+
+rm -f *~ *.o allc/* *.h
+gcc -O3 -I. -I/work/g1/include   -c maxcut.c
+maxcut.c: In function ‘ReadGraph’:
+maxcut.c:254:5: warning: ignoring return value of ‘fgets’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  254 |     fgets(thisline,BUFFERSIZ,fp); line++;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+maxcut.c:270:5: warning: ignoring return value of ‘fgets’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  270 |     fgets(thisline,BUFFERSIZ,fp); line++;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -O3 -o maxcut maxcut.o /work/g1/lib/libdsdp.a -llapack -lblas -lg2c -lm
+/usr/bin/ld: cannot find -lg2c: No such file or directory
+collect2: error: ld returned 1 exit status
+make[4]: *** [Makefile:19: maxcut] Error 1
+make[4]: Leaving directory '/work/g1/examples'
+make[3]: *** [Makefile:70: most] Error 2
+make[3]: Leaving directory '/work/g1/examples'
+make[2]: *** [Makefile:17: example] Error 2
+make[2]: Leaving directory '/work/g1'
+make[1]: *** [Makefile:34: install] Error 2
+make[1]: Leaving directory '/work/g1'
+make: *** [Makefile:39: all] Error 2
+make_exit=2

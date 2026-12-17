@@ -1,0 +1,4 @@
+* installing *source* package ‘CircNNTSR’ ...
+** using staged installation
+ERROR: a 'NAMESPACE' file is required
+* removing ‘/work/lib/CircNNTSR’

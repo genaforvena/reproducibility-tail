@@ -1,0 +1,20 @@
+configure_exit=0
+make_exit=0
+check_exit=0
+make[4]: Leaving directory '/work/orig-run/965/examples/implicit'
+============================================================================
+Testsuite summary for libridc 0.2
+============================================================================
+# TOTAL: 1
+# PASS:  1
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[3]: Leaving directory '/work/orig-run/965/examples/implicit'
+make[2]: Leaving directory '/work/orig-run/965/examples/implicit'
+make[1]: Leaving directory '/work/orig-run/965/examples/implicit'
+:test-result: PASS
+diff_log_end

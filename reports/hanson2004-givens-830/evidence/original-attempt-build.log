@@ -1,0 +1,5 @@
+== make res1 (Makefile as shipped)
+/opt/NAGWare/bin/f95 -g90 -gline -dcfuns -nan -save -C -c ../Src/Import_Kinds.f90
+make: /opt/NAGWare/bin/f95: No such file or directory
+make: *** [Makefile:115: Import_Kinds.o] Error 127
+make exit=2

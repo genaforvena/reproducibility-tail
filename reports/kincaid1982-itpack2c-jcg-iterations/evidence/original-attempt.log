@@ -1,0 +1,666 @@
+../src/src2c.f:7334:19:
+
+ 7332 |       DO 20 II = 1,N
+      |                                                                        2
+ 7333 |          IBGN = IA(II)
+ 7334 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:7348:19:
+
+ 7346 |       DO 80 II = 1,N
+      |                                                                        2
+ 7347 |          IBGN = IA(II)
+ 7348 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:7408:19:
+
+ 7406 |       DO 120 II = 1,N
+      |                                                                        2
+ 7407 |          IBGN = IA(II)
+ 7408 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:5626:19:
+
+ 5623 |       DO 30 I = 1,N
+      |                                                                        2
+......
+ 5626 |          IEND = IA(I+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:5698:12:
+
+ 5697 |       DO 80 I = 1,N
+      |                                                                        2
+ 5698 |          IA(I+1) = NEWIA(I)
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:5699:16:
+
+ 5697 |       DO 80 I = 1,N
+      |                                                                        2
+ 5698 |          IA(I+1) = NEWIA(I)
+ 5699 |          K = IA(I+1)-IA(I)
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:7899:19:
+
+ 7897 |       DO 80 II = 1,N
+      |                                                                        2
+ 7898 |          IBGN = IA(II)
+ 7899 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:7958:19:
+
+ 7956 |       DO 140 II = 1,N
+      |                                                                        2
+ 7957 |          IBGN = IA(II)
+ 7958 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:6106:19:
+
+ 6104 |       DO 20 II = 1,N
+      |                                                                        2
+ 6105 |          IBGN = IA(II)
+ 6106 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:6121:19:
+
+ 6119 |    30 DO 50 II = 1,N
+      |                                                                        2
+ 6120 |          IBGN = IA(II)
+ 6121 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:4477:23:
+
+ 4476 |       DO 10 I = 2,N
+      |                                                                        2
+ 4477 |          D(I) = -TRI(1,I)
+      |                       1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:4478:27:
+
+ 4476 |       DO 10 I = 2,N
+      |                                                                        2
+ 4477 |          D(I) = -TRI(1,I)
+ 4478 |          E2(I) = ABS(TRI(2,I))
+      |                           1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:8327:19:
+
+ 8325 |       DO 30 II = 1,N
+      |                                                                        2
+ 8326 |          IBGN = IA(II)
+ 8327 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:8340:19:
+
+ 8338 |       DO 60 II = 1,N
+      |                                                                        2
+ 8339 |          IBGN = IA(II)
+ 8340 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:366:72:
+
+  366 |       CALL PERROR (N,IA,JA,A,RHS,U,WKSP,DIGIT1,DIGIT2,IDGTS)
+      |                                                                        1
+Error: Too many arguments in call to 'perror' at (1)
+../src/src2c.f:6811:19:
+
+ 6809 |       DO 20 II = 1,N
+      |                                                                        2
+ 6810 |          IBGN = IA(II)
+ 6811 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:737:72:
+
+  737 |       CALL PERROR (N,IA,JA,A,RHS,U,WKSP,DIGIT1,DIGIT2,IDGTS)
+      |                                                                        1
+Error: Too many arguments in call to 'perror' at (1)
+../src/src2c.f:6018:19:
+
+ 6016 |       DO 30 II = 1,N
+      |                                                                        2
+ 6017 |          IBGN = IA(II)
+ 6018 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:6036:19:
+
+ 6034 |    40 DO 80 II = 1,N
+      |                                                                        2
+ 6035 |          IBGN = IA(II)
+ 6036 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:1089:72:
+
+ 1089 |       CALL PERROR (N,IA,JA,A,RHS,U,WKSP,DIGIT1,DIGIT2,IDGTS)
+      |                                                                        1
+Error: Too many arguments in call to 'perror' at (1)
+../src/src2c.f:5415:19:
+
+ 5412 |       DO 70 K = 2,NM1
+      |                                                                        2
+......
+ 5415 |          IBGN = IA(K)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:5416:19:
+
+ 5412 |       DO 70 K = 2,NM1
+      |                                                                        2
+......
+ 5416 |          IEND = IA(K+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (3 > 1) in loop beginning at (2)
+../src/src2c.f:5446:19:
+
+ 5444 |   110 DO 130 II = 1,N
+      |                                                                        2
+ 5445 |          IBGN = IA(II)
+ 5446 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:5934:19:
+
+ 5932 |       DO 30 II = 1,N
+      |                                                                        2
+ 5933 |          IBGN = IA(II)
+ 5934 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:5950:19:
+
+ 5948 |    40 DO 80 II = 1,N
+      |                                                                        2
+ 5949 |          IBGN = IA(II)
+ 5950 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:5524:19:
+
+ 5521 |    40 DO 60 II = 1,N
+      |                                                                        2
+......
+ 5524 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:1493:72:
+
+ 1493 |       CALL PERROR (N,IA,JA,A,RHS,U,WKSP,DIGIT1,DIGIT2,IDGTS)
+      |                                                                        1
+Error: Too many arguments in call to 'perror' at (1)
+../src/src2c.f:6625:19:
+
+ 6622 |       DO 30 II = 1,N
+      |                                                                        2
+......
+ 6625 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:6645:19:
+
+ 6642 |    40 DO 80 II = 1,N
+      |                                                                        2
+......
+ 6645 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:1885:72:
+
+ 1885 |       CALL PERROR (N,IA,JA,A,RHS,U,WKSP,DIGIT1,DIGIT2,IDGTS)
+      |                                                                        1
+Error: Too many arguments in call to 'perror' at (1)
+../src/src2c.f:6558:19:
+
+ 6556 |       DO 20 II = 1,NR
+      |                                                                        2
+ 6557 |          IBGN = IA(II)
+ 6558 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:6520:19:
+
+ 6518 |    30 DO 50 I = 1,NR
+      |                                                                        2
+ 6519 |          IBGN = IA(I)
+ 6520 |          IEND = IA(I+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:2303:72:
+
+ 2303 |       CALL PERROR (N,IA,JA,A,RHS,U,WKSP,DIGIT1,DIGIT2,IDGTS)
+      |                                                                        1
+Error: Too many arguments in call to 'perror' at (1)
+../src/src2c.f:2699:72:
+
+ 2699 |       CALL PERROR (N,IA,JA,A,RHS,U,WKSP,DIGIT1,DIGIT2,IDGTS)
+      |                                                                        1
+Error: Too many arguments in call to 'perror' at (1)
+../src/src2c.f:6182:19:
+
+ 6180 |       DO 30 II = 1,N
+      |                                                                        2
+ 6181 |          IBGN = IA(II)
+ 6182 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:6198:19:
+
+ 6196 |       DO 70 II = 1,N
+      |                                                                        2
+ 6197 |          IBGN = IA(II)
+ 6198 |          IEND = IA(II+1)-1
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:7247:16:
+
+ 7246 |       DO 80 I = 1,N
+      |                                                                        2
+ 7247 |          J = IA(I+1)-1
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:7628:19:
+
+ 7627 |       DO 100 I = 1,N
+      |                                                                        2
+ 7628 |          IDEG = IA(I+1)
+      |                   1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/src2c.f:7629:12:
+
+ 7627 |       DO 100 I = 1,N
+      |                                                                        2
+ 7628 |          IDEG = IA(I+1)
+ 7629 |          IA(I+1) = L
+      |            1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/tst2c.f:1:14:
+
+    1 |       PROGRAM ITPTST (OUTPUT, TAPE6=OUTPUT)
+      |              1
+Error: Invalid form of PROGRAM statement at (1)
+../src/tst2c.f:109:0:
+
+  109 |      B            /15X,40HUSES FIVE POINT SYMMETRIC DISCRETIZATION  )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:162:18:
+
+  162 |    63 FORMAT(1H1///)
+      |                  1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:306:32:
+
+  306 |    91 FORMAT(//15X,29HSYMMETRIC SPARSE STORAGE USED )
+      |                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:307:32:
+
+  307 |    92 FORMAT(//15X,32HNONSYMMETRIC SPARSE STORAGE USED )
+      |                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:308:28:
+
+  308 |    93 FORMAT(15X,21HNATURAL ORDERING USED )
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:309:28:
+
+  309 |    94 FORMAT(15X,23HRED-BLACK ORDERING USED )
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:345:0:
+
+  345 |      E 3X,7HRES/RHS,4X,4HUSED/15X,103(1H-))
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:352:0:
+
+  352 |      7       15X,17HREDUCED SYSTEM SI,2F10.3,I14,F10.1,1X,2F10.1,I10/)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:459:0:
+
+  459 |      B       E11.4,1H,,E11.4,5H) X (,E11.4,1H,,E11.4,1H)  )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:462:30:
+
+  462 |    30 FORMAT(/10X,35HCOEFFICIENTS OF VERTICAL MESH LINES    )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:466:30:
+
+  466 |    50 FORMAT(/10X,37HCOEFFICIENTS OF HORIZONTAL MESH LINES  )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:470:122:
+
+  470 |      A       3(1X,I1,1H,),1X,I1,1H.  )
+      |                                                                                                                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:509:30:
+
+  509 |   110 FORMAT(/10X,30HSYM5PT COMPLETED SUCCESSFULLY.  )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:516:0:
+
+  516 |      C       /15X,25HTOTAL MATRIX STORAGE    =,I8  /)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:524:30:
+
+  524 |   160 FORMAT(/10X,30HSYM5PT ERROR -- NGRIDX .LT. 3     )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:526:30:
+
+  526 |   170 FORMAT(/10X,30HSYM5PT ERROR -- NGRIDY .LT. 3     )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:531:78:
+
+  531 |   270 FORMAT(/10X,17HN .GT. MXNEQ, N =,I10,8H MXNEQ =,I10)
+      |                                                                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:668:86:
+
+  668 |      A       24HRIGHT HAND SIDE =       ,E15.7)
+      |                                                                                      1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:690:52:
+
+  690 |    20 FORMAT(20X,6HCOLUMN,I8,10H   VALUE =,E15.7)
+      |                                                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:790:0:
+
+  790 |      B            /15X,41HUSES SEVEN POINT SYMMETRIC DISCRETIZATION  )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:860:18:
+
+  860 |    63 FORMAT(1H1///)
+      |                  1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1005:32:
+
+ 1005 |    91 FORMAT(//15X,29HSYMMETRIC SPARSE STORAGE USED )
+      |                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1006:32:
+
+ 1006 |    92 FORMAT(//15X,32HNONSYMMETRIC SPARSE STORAGE USED )
+      |                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1007:28:
+
+ 1007 |    93 FORMAT(15X,21HNATURAL ORDERING USED )
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1008:28:
+
+ 1008 |    94 FORMAT(15X,23HRED-BLACK ORDERING USED )
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1147:0:
+
+ 1147 |      C       E11.4,1H)  )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1150:30:
+
+ 1150 |    30 FORMAT(/10X,28HCOEFFICIENTS OF X-MESH LINES    )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1154:30:
+
+ 1154 |    50 FORMAT(/10X,28HCOEFFICIENTS OF Y-MESH LINES  )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1157:30:
+
+ 1157 |    55 FORMAT(/10X,28HCOEFFICIENTS OF Z-MESH LINES  )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1161:122:
+
+ 1161 |      A       5(1X,I1,1H,),1X,I1,1H. //)
+      |                                                                                                                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1205:30:
+
+ 1205 |   110 FORMAT(/10X,30HSYM7PT COMPLETED SUCCESSFULLY.  )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1212:0:
+
+ 1212 |      C       /15X,25HTOTAL MATRIX STORAGE    =,I8  /)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1220:32:
+
+ 1220 |   160 FORMAT(//20X,30HSYM7PT ERROR -- NGRIDX .LT. 3     )
+      |                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1222:32:
+
+ 1222 |   170 FORMAT(//20X,30HSYM7PT ERROR -- NGRIDY .LT. 3     )
+      |                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1224:32:
+
+ 1224 |   180 FORMAT(//20X,30HSYM7PT ERROR -- NGRIDZ .LT. 3     )
+      |                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1229:78:
+
+ 1229 |   270 FORMAT(/10X,17HN .GT. MXNEQ, N =,I10,8H MXNEQ =,I10)
+      |                                                                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1420:86:
+
+ 1420 |      A       24HRIGHT HAND SIDE =         ,E15.7)
+      |                                                                                      1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1444:52:
+
+ 1444 |    20 FORMAT(20X,6HCOLUMN,I8,10H   VALUE =,E15.7)
+      |                                                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1541:40:
+
+ 1541 |  6000 FORMAT(1H1 //15X,32HITPACK 2C  TEST PROGRAM -- TEST3  // )
+      |                                        1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1552:0:
+
+ 1552 |      C           /5X,33HNUMBER OF RED NONZERO ENTRIES   =, I5 /)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1566:36:
+
+ 1566 | 41    FORMAT(1H0,14X,22HSYMMETRIC SYSTEM USING)
+      |                                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1567:36:
+
+ 1567 | 42    FORMAT(1H0,14X,25HNONSYMMETRIC SYSTEM USING)
+      |                                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1568:28:
+
+ 1568 | 45    FORMAT(15X,16HNATURAL ORDERING)
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1569:28:
+
+ 1569 | 46    FORMAT(15X,18HRED-BLACK ORDERING)
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1645:28:
+
+ 1645 |    20 FORMAT(/2X,18HQSORT ERROR, IER =, I5 )
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1663:106:
+
+ 1663 |  6001 FORMAT(/2X,20(1H+),24HSYMMETRIC STORAGE FORMAT ,20(1H+) )
+      |                                                                                                          1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1674:96:
+
+ 1674 |  6002 FORMAT(/2X,17H NONZERO ENTRY ( ,I10,3H , ,I10,9H ) SET = ,G15.8)
+      |                                                                                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1687:112:
+
+ 1687 |  6003 FORMAT(/2X,20(1H+),27HNONSYMMETRIC STORAGE FORMAT ,20(1H+) )
+      |                                                                                                                1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1773:34:
+
+ 1773 |  6015 FORMAT(1H1/2X,45HPATTERN OF NONZEROS WITH NATURAL ORDERING    /)
+      |                                  1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1781:98:
+
+ 1781 |      A         ,2X,34HP ARRAY  BEFORE RED-BLACK INDEXING  )
+      |                                                                                                  1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1813:0:
+
+ 1813 |      D           /5X,33HELAPSED TIME FOR INDEXING       =, F5.3 / )
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1823:34:
+
+ 1823 |  6017 FORMAT(1H1/2X,45HPATTERN OF NONZEROS WITH RED-BLACK ORDERING  /)
+      |                                  1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1828:98:
+
+ 1828 |      A         ,2X,33HP ARRAY  AFTER RED-BLACK INDEXING )
+      |                                                                                                  1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2018:0:
+
+ 2018 |      E 3X,7HRES/RHS,4X,4HTRUE,7X,4HUSED/15X,103(1H-))
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2025:0:
+
+ 2025 |      7       15X,17HREDUCED SYSTEM SI,2F10.3,I14,F10.1,1X,3F10.1,I10/)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2049:30:
+
+ 2049 |    30 FORMAT(/13X,29HNO. OF DIGITS IN TRUE RATIO =,F5.1)
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2165:20:
+
+ 2165 |    51 FORMAT(16H0  SYSTEM (A,B)  )
+      |                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2191:28:
+
+ 2191 | 880   FORMAT(//2X,8HIA ARRAY )
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2197:28:
+
+ 2197 | 881   FORMAT(//2X,8HJA ARRAY )
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2202:28:
+
+ 2202 | 882   FORMAT(//2X,8HA ARRAY  )
+      |                            1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2205:30:
+
+ 2205 | 883   FORMAT(//2X,10HRHS ARRAY )
+      |                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2236:40:
+
+ 2236 |     2 FORMAT(1H1 //15X,32HITPACK 2C  TEST PROGRAM -- TEST4  )
+      |                                        1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2260:23:
+
+ 2260 |     5    FORMAT(50H0 *********************************************** )
+      |                       1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2261:27:
+
+ 2261 |     6    FORMAT(5X,7H BETA =,F10.5)
+      |                           1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2409:20:
+
+ 2409 |    10 FORMAT(24H0 SYMMETRIC STORAGE USED )
+      |                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:2469:20:
+
+ 2469 |    10 FORMAT(27H0 NONSYMMETRIC STORAGE USED )
+      |                    1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+../src/tst2c.f:1620:14:
+
+ 1620 |       IP(I) = IRAND ( 1, N , ISEED )
+      |              1
+Error: Too many arguments in call to 'irand' at (1)
+../src/tst2c.f:1668:14:
+
+ 1668 |  501      I = IRAND ( 1, NRED, ISEED )
+      |              1
+Error: Too many arguments in call to 'irand' at (1)
+../src/tst2c.f:1669:13:
+
+ 1669 |          J = IRAND ( NRED+1, N, ISEED )
+      |             1
+Error: Too many arguments in call to 'irand' at (1)
+../src/tst2c.f:1692:13:
+
+ 1692 |  506     I = IRAND ( 1, NRED, ISEED)
+      |             1
+Error: Too many arguments in call to 'irand' at (1)
+../src/tst2c.f:1693:13:
+
+ 1693 |          J = IRAND ( NRED+1, N, ISEED )
+      |             1
+Error: Too many arguments in call to 'irand' at (1)
+../src/tst2c.f:1705:13:
+
+ 1705 |  507     I = IRAND ( NRED+1, N, ISEED )
+      |             1
+Error: Too many arguments in call to 'irand' at (1)
+../src/tst2c.f:1706:13:
+
+ 1706 |          J = IRAND ( 1, NRED, ISEED )
+      |             1
+Error: Too many arguments in call to 'irand' at (1)
+../src/tst2c.f:2175:16:
+
+ 2173 |       DO 10 I=1,N
+      |                                                                        2
+ 2174 |       IBGN = IA(I)
+ 2175 |       IEND = IA(I+1) - 1
+      |                1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)
+../src/tst2c.f:1745:13:
+
+ 1745 |       NBIG = IRAND(1,N,ISEED)
+      |             1
+Error: Too many arguments in call to 'irand' at (1)
+../src/tst2c.f:2131:22:
+
+ 2127 |          DO 80 I = 1, N
+      |                                                                        2
+......
+ 2131 |             IEND = IA(I+1) - 1
+      |                      1
+Warning: Array reference at (1) out of bounds (2 > 1) in loop beginning at (2)

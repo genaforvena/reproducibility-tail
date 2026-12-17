@@ -1,0 +1,107 @@
+
+Attaching package: ‘zoo’
+
+The following objects are masked from ‘package:base’:
+
+    as.Date, as.Date.numeric
+
+Registered S3 methods overwritten by 'RcppEigen':
+  method               from         
+  predict.fastLm       RcppArmadillo
+  print.fastLm         RcppArmadillo
+  summary.fastLm       RcppArmadillo
+  print.summary.fastLm RcppArmadillo
+
+Attaching package: ‘RcppEigen’
+
+The following objects are masked from ‘package:RcppArmadillo’:
+
+    fastLm, fastLmPure
+
+R.matlab v3.8.1 (2026-09-30 20:50:02 UTC) successfully loaded. See ?R.matlab for help.
+
+Attaching package: ‘R.matlab’
+
+The following objects are masked from ‘package:base’:
+
+    getOption, isOpen
+
+[[1]]
+[1] "lattice"   "stats"     "graphics"  "grDevices" "utils"     "datasets" 
+[7] "methods"   "base"     
+
+[[2]]
+[1] "Rcpp"      "lattice"   "stats"     "graphics"  "grDevices" "utils"    
+[7] "datasets"  "methods"   "base"     
+
+[[3]]
+ [1] "MASS"      "Rcpp"      "lattice"   "stats"     "graphics"  "grDevices"
+ [7] "utils"     "datasets"  "methods"   "base"     
+
+[[4]]
+ [1] "MASS"      "Rcpp"      "lattice"   "stats"     "graphics"  "grDevices"
+ [7] "utils"     "datasets"  "methods"   "base"     
+
+[[5]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[6]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[7]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[8]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[9]]
+ [1] "zoo"       "MASS"      "Rcpp"      "lattice"   "stats"     "graphics" 
+ [7] "grDevices" "utils"     "datasets"  "methods"   "base"     
+
+[[10]]
+ [1] "RcppArmadillo" "zoo"           "MASS"          "Rcpp"         
+ [5] "lattice"       "stats"         "graphics"      "grDevices"    
+ [9] "utils"         "datasets"      "methods"       "base"         
+
+[[11]]
+ [1] "RcppEigen"     "RcppArmadillo" "zoo"           "MASS"         
+ [5] "Rcpp"          "lattice"       "stats"         "graphics"     
+ [9] "grDevices"     "utils"         "datasets"      "methods"      
+[13] "base"         
+
+[[12]]
+ [1] "R.matlab"      "RcppEigen"     "RcppArmadillo" "zoo"          
+ [5] "MASS"          "Rcpp"          "lattice"       "stats"        
+ [9] "graphics"      "grDevices"     "utils"         "datasets"     
+[13] "methods"       "base"         
+
+using C++ compiler: ‘x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0’
+using C++11
+In file included from /work/renv/lib/R/library/Rcpp/include/Rcpp/sugar/functions/functions.h:50,
+                 from /work/renv/lib/R/library/Rcpp/include/Rcpp/sugar/sugar.h:31,
+                 from /work/renv/lib/R/library/Rcpp/include/Rcpp.h:78,
+                 from /work/renv/lib/R/library/RcppArmadillo/include/RcppArmadillo.h:32,
+                 from mainfunctionsinC.cpp:3:
+/work/renv/lib/R/library/Rcpp/include/Rcpp/sugar/functions/max.h: In instantiation of 'Rcpp::sugar::Max<RTYPE, NA, T>::operator STORAGE() const [with int RTYPE = 19; bool NA = true; T = Rcpp::Vector<19>; STORAGE = SEXPREC*]':
+mainfunctionsinC.cpp:595:10:   required from here
+  595 |           if(max(groups)==0)
+      |              ~~~^~~~~~~~
+/work/renv/lib/R/library/Rcpp/include/Rcpp/sugar/functions/max.h:36:32: error: invalid 'static_cast' from type 'double' to type 'Rcpp::sugar::Max<19, true, Rcpp::Vector<19> >::STORAGE' {aka 'SEXPREC*'}
+   36 |             if (n == 0) return(static_cast<STORAGE>(R_NegInf));
+      |                               ~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /work/renv/lib/R/library/Rcpp/include/Rcpp/r/headers.h:67,
+                 from /work/renv/lib/R/library/Rcpp/include/RcppCommon.h:30,
+                 from /work/renv/lib/R/library/RcppArmadillo/include/RcppArmadillo/interface/RcppArmadilloForward.h:25,
+                 from /work/renv/lib/R/library/RcppArmadillo/include/RcppArmadillo.h:29:
+/work/renv/lib/R/include/Rinternals.h:180:16: note: class type 'SEXPREC' is incomplete
+  180 | typedef struct SEXPREC *SEXP;
+      |                ^~~~~~~
+make: *** [/work/renv/lib/R/etc/Makeconf:200: mainfunctionsinC.o] Error 1
+x86_64-conda-linux-gnu-c++ -std=gnu++11 -I"/work/renv/lib/R/include" -DNDEBUG -I../inst/include -fopenmp  -I"/work/renv/lib/R/library/Rcpp/include" -I"/work/renv/lib/R/library/RcppArmadillo/include" -I"/work/HLAG/code/Application/FRED" -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/renv/include -I/work/renv/include -Wl,-rpath-link,/work/renv/lib    -fpic  -fvisibility-inlines-hidden  -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /work/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1773736293962/work=/usr/local/src/conda/r-base-4.3.3 -fdebug-prefix-map=/work/renv=/usr/local/src/conda-prefix  -c mainfunctionsinC.cpp -o mainfunctionsinC.o
+Error in sourceCpp("mainfunctionsinC.cpp") : 
+  Error 1 occurred building shared library.
+Execution halted

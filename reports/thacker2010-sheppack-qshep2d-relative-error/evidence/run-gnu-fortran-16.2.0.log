@@ -1,0 +1,51 @@
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c real_precision.f95
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c qshepmdata.f95
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c qshepmd.f95 
+qshepmd.f95:1448:11:
+
+ 1448 |         LI=((X(I,K)-XMIN(I))/DX(I))+1
+      |           1
+Warning: Possible change of value in conversion from REAL(8) to INTEGER(4) at (1) [-Wconversion]
+qshepmd.f95:909:17:
+
+  909 |              LCI=LCI*NR+IW(J,3)-1
+      |                 1
+Warning: Possible change of value in conversion from REAL(8) to INTEGER(4) at (1) [-Wconversion]
+qshepmd.f95:728:17:
+
+  728 |              LCI=LCI-(IW(I,2)-IW(I,1))*NRP
+      |                 1
+Warning: Possible change of value in conversion from REAL(8) to INTEGER(4) at (1) [-Wconversion]
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c qshep3d.f95
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c qshep2d.f95
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c cshep2d.f95
+cshep2d.f95:635:59:
+
+  635 |           DY <= 0.0E+00_R8  .OR.  RMAX < 0.0E+00_R8) RETURN
+      |                                                           ^
+Warning: '__result_cs2val' may be used uninitialized [-Wmaybe-uninitialized]
+cshep2d.f95:527:6:
+
+  527 |       FUNCTION CS2VAL (PX,PY,N,X,Y,F,NR,LCELL,LNEXT,XMIN, &
+      |      ^
+note: '__result_cs2val' declared here
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c linear_shepard.f95 
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c sheppack.f95
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -c blas_shep.f95
+/work/gfortran-env/bin/x86_64-conda-linux-gnu-gfortran -std=f95 -pedantic -Wall -fbounds-check -o test_qshep2d qshep2d_test.f95 sheppack.o \
+blas_shep.o qshep2d.o
+  
+ Test for QSHEP2.
+  
+ Maximum absolute errors in the interpolant Q and partial
+ derivatives QX and QY relative to machine precision EPS.
+  
+ Function   Max error   Max error/EPS
+  
+  Q         0.333E-15     1.50
+  QX        0.193E-13
+  QY        0.144E-13
+  
+ Normal end of execution.
+
+exit_code=0

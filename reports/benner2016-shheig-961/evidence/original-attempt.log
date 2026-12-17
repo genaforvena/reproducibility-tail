@@ -1,0 +1,5 @@
+lib_exit=0
+example_exit=2
+/work/env/bin/x86_64-conda-linux-gnu-ld: cannot find ../libs/blas64.a: No such file or directory
+collect2: error: ld returned 1 exit status
+make: *** [makefile:47: TDGHFDF] Error 1

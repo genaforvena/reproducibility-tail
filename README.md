@@ -58,6 +58,21 @@ verdict, check it with a clean replay from the repository root:
 python3 tools/replay.py --repo . --id PAPER_ID
 ```
 
+To check the report's gates against a fresh clone, run:
+
+```sh
+python3 checks/gates.py --repo .
+```
+
+For a G1 finding that says the original-attempt log is missing, check
+`original_attempt.log` in that report's `result.json`. The referenced log must be
+present at that path in the clone. Logs cited as original-attempt evidence are
+tracked explicitly; other generated `.log` files remain ignored. If the file
+exists locally but not in Git, add and commit that exact evidence file, then rerun
+the gate check. If it is absent locally, preserve the finding and have rerun
+recover the retained attempt evidence or document why it cannot be recovered; do
+not replace a missing observation with a pass.
+
 Replay requires at least 60 GiB free on the filesystem holding
 `/mnt/mishe-scratch/reproducibility-tail/` (the default safety floor). Below that,
 the command refuses before it removes the paper's scratch directory or runs the

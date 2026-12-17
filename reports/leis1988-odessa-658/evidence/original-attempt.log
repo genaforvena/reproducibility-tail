@@ -1,0 +1,420 @@
+658.f:31:72:
+
+   31 |       DO 10 J = 2,4
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 10 at (1)
+658.f:32:72:
+
+   32 |  10     ATOL(I,J) = 1.0D-5
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+658.f:55:0:
+
+   55 |      6  30X,12H   ATOL(S) =,E10.1)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+658.f:70:0:
+
+   70 |      3        2X,3HNST,2X,3HNRS)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+658.f:75:0:
+
+   75 |      2             20X,6HS(3,1),9X,6HS(3,2),9X,6HS(3,3))
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+658.f:78:72:
+
+   78 |  60           RWORK(I) = 0.0D0
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+658.f:80:72:
+
+   80 |  70           IWORK(I) = 0
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 70 at (1)
+658.f:82:72:
+
+   82 |             DO 80 J = 1,4
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 80 at (1)
+658.f:83:72:
+
+   83 |  80           Y(I,J) = 0.0D0
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+658.f:101:72:
+
+  101 |  100            WRITE (LOUT,110) Y(I,2),Y(I,3),Y(I,4)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 100 at (1)
+658.f:109:62:
+
+  109 |  150        FORMAT(1X,9H ISTATE =,I3,20H  CHECK DIAGNOSTIC!!)
+      |                                                              1
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+658.f:138:0:
+
+  138 |      1      1X,19H NUMBER OF DF-S   =,I5)
+Warning: The H format specifier at (1) is a Fortran 95 deleted feature
+658.f:1562:72:
+
+ 1562 |  26     IF (IOPT(I) .LT. 0 .OR. IOPT(I) .GT. 1) GO TO 607
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 26 at (1)
+658.f:1656:72:
+
+ 1656 |  80     RWORK(I+LSAVF-1) = RWORK(I+LWM-1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 80 at (1)
+658.f:1700:72:
+
+ 1700 |  110    IWORK(J + LNRS - 1) = 0
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+658.f:1703:72:
+
+ 1703 |  115    RWORK(I+LYH-1) = Y(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 115 at (1)
+658.f:1710:72:
+
+ 1710 |  120    RWORK(I+LEWT-1) = ONE/RWORK(I+LEWT-1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+658.f:1743:72:
+
+ 1743 |  130    TOL = MAX(TOL,RTOL(I))
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+658.f:1764:72:
+
+ 1764 |  190    RWORK(I+LF0-1) = H0*RWORK(I+LF0-1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 190 at (1)
+658.f:1816:72:
+
+ 1816 |  260    RWORK(I+LEWT-1) = ONE/RWORK(I+LEWT-1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+658.f:1887:72:
+
+ 1887 |  410    Y(I) = RWORK(I+LYH-1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+658.f:1967:72:
+
+ 1967 |  590    Y(I) = RWORK(I+LYH-1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 590 at (1)
+658.f:2305:72:
+
+ 2305 |  110    WM(I+2) = ZERO
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+658.f:2310:72:
+
+ 2310 |  120    WM(I+2) = WM(I+2)*CON
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+658.f:2325:72:
+
+ 2325 |  220      WM(I+J1) = (FTEM(I) - SAVF(I))*FAC
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+658.f:2335:72:
+
+ 2335 |  250    J = J + (N + 1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 250 at (1)
+658.f:2344:72:
+
+ 2344 |  310    Y(I) = Y(I) + R*(H*SAVF(I) - YH(I,2))
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 310 at (1)
+658.f:2366:72:
+
+ 2366 |  410    WM(I+2) = ZERO
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 410 at (1)
+658.f:2371:72:
+
+ 2371 |  420    WM(I+2) = WM(I+2)*CON
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 420 at (1)
+658.f:2388:72:
+
+ 2388 |  530      Y(I) = Y(I) + R
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+658.f:2399:72:
+
+ 2399 |  540        WM(II+I) = (FTEM(I) - SAVF(I))*FAC
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 540 at (1)
+658.f:2408:72:
+
+ 2408 |  580    II = II + MEBAND
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 580 at (1)
+658.f:2457:72:
+
+ 2457 |  110    DFDP(I) = (FTEM(I) - SAVF(I))*FAC
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+658.f:2463:72:
+
+ 2463 |  210    DFDP(I) = 0.0D0
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+658.f:2506:72:
+
+ 2506 |  10     IC = IC*JJ
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+658.f:2509:72:
+
+ 2509 |  20     DKY(I) = C*YH(I,L)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+658.f:2519:72:
+
+ 2519 |  30       IC = IC*JJ
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+658.f:2522:72:
+
+ 2522 |  40       DKY(I) = C*YH(I,JP1) + S*DKY(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+658.f:2527:72:
+
+ 2527 |  60     DKY(I) = R*DKY(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+658.f:2606:72:
+
+ 2606 |  20     Y(I,2) = Y(I,1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+658.f:2629:72:
+
+ 2629 |  40       Y(I,J) = YH(I,J,1) - EL0*YH(I,J,2) + HL0*Y(I,J)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+658.f:2641:72:
+
+ 2641 |  50       ACOR(I,J) = (Y(I,J) - YH(I,J,1))*EL0I
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 50 at (1)
+658.f:2652:72:
+
+ 2652 |  60       Y(I,J) = ACOR(I,J) - YH(I,J,LMAX)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 60 at (1)
+658.f:2837:72:
+
+ 2837 |  125    EL(I) = ELCO(I,NQ)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 125 at (1)
+658.f:2858:72:
+
+ 2858 |  155    EL(I) = ELCO(I,NQ)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 155 at (1)
+658.f:2881:72:
+
+ 2881 |         DO 180 I = 1,NYH
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 180 at (1)
+658.f:2882:72:
+
+ 2882 |  180      YH(I,J) = YH(I,J)*R
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 180 at (1)
+658.f:2903:72:
+
+ 2903 |  210      YH1(I) = YH1(I) + YH1(I+NYH)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+658.f:2915:72:
+
+ 2915 |  230    Y(I) = YH(I,1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 230 at (1)
+658.f:2932:72:
+
+ 2932 |  260    ACOR(I) = ZERO
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 260 at (1)
+658.f:2941:72:
+
+ 2941 |  290    Y(I) = SAVF(I) - ACOR(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 290 at (1)
+658.f:2945:72:
+
+ 2945 |  300    ACOR(I) = SAVF(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 300 at (1)
+658.f:2953:72:
+
+ 2953 |  360    Y(I) = H*SAVF(I) - (YH(I,2) + ACOR(I))
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 360 at (1)
+658.f:2960:72:
+
+ 2960 |  380    Y(I) = YH(I,1) + EL(1)*ACOR(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 380 at (1)
+658.f:2994:72:
+
+ 2994 |  440      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 440 at (1)
+658.f:3043:72:
+
+ 3043 |         DO 470 I = 1,NYH
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 470 at (1)
+658.f:3044:72:
+
+ 3044 |  470      YH(I,J) = YH(I,J) + EL(J)*ACOR(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 470 at (1)
+658.f:3050:72:
+
+ 3050 |  490    YH(I,LMAX) = ACOR(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 490 at (1)
+658.f:3067:72:
+
+ 3067 |  510      YH1(I) = YH1(I) - YH1(I+NYH)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 510 at (1)
+658.f:3090:72:
+
+ 3090 |  530    SAVF(I) = ACOR(I) - YH(I,LMAX)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 530 at (1)
+658.f:3126:72:
+
+ 3126 |  600    YH(I,NEWQ+1) = ACOR(I)*R
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 600 at (1)
+658.f:3156:72:
+
+ 3156 |  645    Y(I) = YH(I,1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 645 at (1)
+658.f:3164:72:
+
+ 3164 |  646    YH(I,2) = H*YH(I,2)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 646 at (1)
+658.f:3166:72:
+
+ 3166 |  650    YH(I,2) = H*SAVF(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 650 at (1)
+658.f:3187:72:
+
+ 3187 |  710    ACOR(I) = ACOR(I)*R
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 710 at (1)
+658.f:3250:72:
+
+ 3250 |  110      PC(I) = PC(I-1) + FNQM1*PC(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 110 at (1)
+658.f:3259:72:
+
+ 3259 |  120      XPIN = XPIN + TSIGN*PC(I)/REAL(I+1)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 120 at (1)
+658.f:3264:72:
+
+ 3264 |  130      ELCO(I+1,NQ) = RQ1FAC*PC(I)/REAL(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 130 at (1)
+658.f:3287:72:
+
+ 3287 |  210      PC(I) = PC(I-1) + FNQ*PC(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 210 at (1)
+658.f:3291:72:
+
+ 3291 |  220      ELCO(I,NQ) = PC(I)/PC(2)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 220 at (1)
+658.f:3347:72:
+
+ 3347 |  320    WM(I+2) = ONE/DI
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 320 at (1)
+658.f:3349:72:
+
+ 3349 |  340    X(I) = WM(I+2)*X(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 340 at (1)
+658.f:3468:72:
+
+ 3468 |  10     RSAV(I) = RODE1(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+658.f:3471:72:
+
+ 3471 |  20     RSAV(J) = RODE2(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+658.f:3473:72:
+
+ 3473 |  30     ISAV(I) = IODE1(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+658.f:3476:72:
+
+ 3476 |  40     ISAV(J) = IODE2(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+658.f:3497:72:
+
+ 3497 |  10     RODE1(I) = RSAV(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 10 at (1)
+658.f:3500:72:
+
+ 3500 |  20     RODE2(I) = RSAV(J)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 20 at (1)
+658.f:3502:72:
+
+ 3502 |  30     IODE1(I) = ISAV(I)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 30 at (1)
+658.f:3505:72:
+
+ 3505 |  40     IODE2(I) = ISAV(J)
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 40 at (1)
+658.f:4465:4:
+
+ 4465 |   DEMONSTRATION PROGRAM FOR ODESSA PACKAGE
+      |    1
+Error: Non-numeric character in statement label at (1)
+658.f:4467:4:
+
+ 4467 |   CHEMICAL KINETICS.. SECOND-ORDER REACTIONS IN SERIES
+      |    1
+Error: Non-numeric character in statement label at (1)
+658.f:4469:5:
+
+ 4469 |    YDOT(2) =  P(1)*Y(1)**2 - P(2)*Y(2)**2 ;  P(2) = 2,
+      |     1
+Error: Non-numeric character in statement label at (1)
+658.f:19:72:
+
+   19 |       PROGRAM MAIN
+      |                                                                        1
+......
+ 4469 |    YDOT(2) =  P(1)*Y(1)**2 - P(2)*Y(2)**2 ;  P(2) = 2,
+      |                                            2                            
+Error: Two main PROGRAMs at (1) and (2)
+compile_exit=1

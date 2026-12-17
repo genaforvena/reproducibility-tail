@@ -1,0 +1,666 @@
+Original command 1: gfortran --version
+bash: line 1: gfortran: command not found
+Original command 2: /work/env/bin/x86_64-conda-linux-gnu-gfortran -std=legacy -ffixed-line-length-none /work/ACEY.f -o /work/original-bin
+/work/ACEY.f:1:2:
+
+    1 | ACEYPRSWFN.  PROLATE RADIAL SPHEROIDAL WAVE FUNCTIONS.  T.A. BEU,       ACEY0000
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/ACEY.f:2:6:
+
+    2 | 1   R.I. CAMPEANU.                                                      ACEY0000
+      |      1
+Error: Non-numeric character in statement label at (1)
+/work/ACEY.f:2:7:
+
+    2 | 1   R.I. CAMPEANU.                                                      ACEY0000
+      |       1
+Error: Invalid character in name at (1)
+/work/ACEY.f:3:2:
+
+    3 | REF. IN COMP. PHYS. COMMUN. 30 (1983) 177                               ACEY0000
+      |  1
+Error: Non-numeric character in statement label at (1)
+/work/ACEY.f:14:34:
+
+   14 |       DIMENSION D(1500),ORD(1500)                                       ACEY0011
+      |                                  1
+Error: Unexpected character in variable list at (1)
+/work/ACEY.f:15:38:
+
+   15 |       DIMENSION PPSI(4),RR1(4),RR2(4)                                   ACEY0012
+      |                                      1
+Error: Unexpected character in variable list at (1)
+/work/ACEY.f:22:27:
+
+   22 |     6 FORMAT(5X,'NIT=',I5)                                              ACEY0019
+      |                           1
+Error: Syntax error in FORMAT statement at (1)
+/work/ACEY.f:24:32:
+
+   24 |   100 FORMAT(' ERRB=',1PE8.1//)                                         ACEY0021
+      |                                1
+Error: Syntax error in FORMAT statement at (1)
+/work/ACEY.f:25:73:
+
+   25 |       PRINT 88                                                          ACEY0022
+      |                                                                         1
+Error: Expected comma in I/O list at (1)
+/work/ACEY.f:27:73:
+
+   27 |      *1.077)      R2(1.005)   R2(1.02)    R2(1.044)   R2(1.077)  NT2MX')ACEY0024
+      |                                                                         1
+Error: Syntax error in FORMAT statement at (1)
+/work/ACEY.f:27:7:
+
+   27 |      *1.077)      R2(1.005)   R2(1.02)    R2(1.044)   R2(1.077)  NT2MX')ACEY0024
+      |       1
+Error: Bad continuation line at (1)
+/work/ACEY.f:27:8:
+
+   27 |      *1.077)      R2(1.005)   R2(1.02)    R2(1.044)   R2(1.077)  NT2MX')ACEY0024
+      |        1
+Error: Invalid character in name at (1)
+/work/ACEY.f:32:19:
+
+   32 |       DO 55 MM=1,4                                                      ACEY0029
+      |                   1
+Error: Syntax error in DO statement at (1)
+/work/ACEY.f:34:20:
+
+   34 |       DO 55 LL=MM,4                                                     ACEY0031
+      |                    1
+Error: Syntax error in DO statement at (1)
+/work/ACEY.f:36:73:
+
+   36 |       PRINT 66                                                          ACEY0033
+      |                                                                         1
+Error: Expected comma in I/O list at (1)
+/work/ACEY.f:37:17:
+
+   37 |    66 FORMAT(//)                                                        ACEY0034
+      |                 1
+Error: Syntax error in FORMAT statement at (1)
+/work/ACEY.f:38:19:
+
+   38 |       DO 55 IC=1,5                                                      ACEY0035
+      |                   1
+Error: Syntax error in DO statement at (1)
+/work/ACEY.f:41:27:
+
+   41 |       CALL COEF(NIT,D,ORD)                                              ACEY0038
+      |                           1
+Error: Syntax error in CALL statement at (1)
+/work/ACEY.f:42:27:
+
+   42 |       CALL NORM(NIT,D,ORD)                                              ACEY0039
+      |                           1
+Error: Syntax error in CALL statement at (1)
+/work/ACEY.f:43:20:
+
+   43 |       DO 334 IP=1,4                                                     ACEY0040
+      |                    1
+Error: Syntax error in DO statement at (1)
+/work/ACEY.f:48:15:
+
+   48 |   334 CONTINUE                                                          ACEY0045
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:50:43:
+
+   50 |    45 FORMAT(2I3,F5.0,2(5X,4(1PE12.4)),I5)                              ACEY0047
+      |                                           1
+Error: Syntax error in FORMAT statement at (1)
+/work/ACEY.f:51:15:
+
+   51 |    55 CONTINUE                                                          ACEY0048
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:53:9:
+
+   53 |       END                                                               ACEY0050
+      |         1
+Error: Expecting END PROGRAM statement at (1)
+/work/ACEY.f:74:80:
+
+   74 |       INTEGER RI                                                        ACEY0071
+      |                                                                                1
+Error: data declaration statement at (1) cannot appear after executable statements
+/work/ACEY.f:75:19:
+
+   75 |       COMMON /SF/L,M,C,LM,RI,VAL,ERRB,ERRV,ERRD,NT1,NT2                 ACEY0072
+      |                   1
+Error: Symbol 'l' at (1) is already in a COMMON block
+/work/ACEY.f:76:32:
+
+   76 |       DIMENSION D(NIT),ORD(NIT)                                         ACEY0073
+      |                                1
+Error: Unexpected character in variable list at (1)
+/work/ACEY.f:80:44:
+
+   80 |       IF((RI-LM)/4.-  INT((RI-LM)/4.).NE.0)EXF=-1.                      ACEY0077
+      |                                            1
+Error: Syntax error in IF-clause after (1)
+/work/ACEY.f:97:22:
+
+   97 |       IF(N.EQ.0)GO TO 2                                                 ACEY0094
+      |                      1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:100:15:
+
+  100 |     1 CONTINUE                                                          ACEY0097
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:101:15:
+
+  101 |     2 CONTINUE                                                          ACEY0098
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:109:15:
+
+  109 |     3 CONTINUE                                                          ACEY0106
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:117:36:
+
+  117 |       IF( ABS(BJJ/BJ).GT.ERRB)GO TO 3                                   ACEY0114
+      |                                    1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:127:68:
+
+  127 |       IF( ABS(DFAC*BJ/R1).LE.ERRB.AND. ABS(DFAC/RFAC).LE.ERRB)GO TO 5   ACEY0124
+      |                                                                    1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:131:15:
+
+  131 |     4 CONTINUE                                                          ACEY0128
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:132:15:
+
+  132 |     5 CONTINUE                                                          ACEY0129
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:136:46:
+
+  136 |      *OR GREATER THEN ERRB. INCREASE NIT **')                           ACEY0133
+      |                                              1
+Error: Syntax error in FORMAT statement at (1)
+/work/ACEY.f:136:7:
+
+  136 |      *OR GREATER THEN ERRB. INCREASE NIT **')                           ACEY0133
+      |       1
+Error: Bad continuation line at (1)
+/work/ACEY.f:141:40:
+
+  141 |       IF((X.EQ.1.).AND.(M.EQ.0)) RETURN                                 ACEY0138
+      |                                        1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:143:13:
+
+  143 |       RETURN                                                            ACEY0140
+      |             1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:144:9:
+
+  144 |       END                                                               ACEY0141
+      |         1
+Error: Expecting END DO statement at (1)
+/work/ACEY.f:158:80:
+
+  158 |       INTEGER RI                                                        ACEY0155
+      |                                                                                1
+Error: Unexpected data declaration statement at (1)
+/work/ACEY.f:159:19:
+
+  159 |       COMMON /SF/L,M,C,LM,RI,VAL,ERRB,ERRV,ERRD,NT1,NT2                 ACEY0156
+      |                   1
+Error: Symbol 'l' at (1) is already in a COMMON block
+/work/ACEY.f:160:32:
+
+  160 |       DIMENSION D(NIT),ORD(NIT)                                         ACEY0157
+      |                                1
+Error: Unexpected character in variable list at (1)
+/work/ACEY.f:165:44:
+
+  165 |       IF((RI-LM)/4.-  INT((RI-LM)/4.).NE.0)EXF=-1.                      ACEY0162
+      |                                            1
+Error: Syntax error in IF-clause after (1)
+/work/ACEY.f:180:6:
+
+  180 |     Y1=-( COS(Z)/Z+ SIN(Z))/Z                                           ACEY0177
+      |      1
+Error: Non-numeric character in statement label at (1)
+/work/ACEY.f:180:7:
+
+  180 |     Y1=-( COS(Z)/Z+ SIN(Z))/Z                                           ACEY0177
+      |       1
+Error: Invalid character in name at (1)
+/work/ACEY.f:184:22:
+
+  184 |       IF(N.EQ.0)GO TO 2                                                 ACEY0181
+      |                      1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:185:80:
+
+   91 |       DO 4 I=1,NIT                                                      ACEY0088
+      |                                                                                2
+......
+  185 |       DO 1 I=1,N                                                        ACEY0182
+      |                                                                                1
+Error: Variable 'i' at (1) cannot be redefined inside loop beginning at (2)
+/work/ACEY.f:189:15:
+
+  189 |     1 CONTINUE                                                          ACEY0186
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:190:15:
+
+  190 |     2 CONTINUE                                                          ACEY0187
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:194:80:
+
+  185 |       DO 1 I=1,N                                                        ACEY0182
+      |                                                                                2
+......
+  194 |       DO 5 I=1,NIT                                                      ACEY0191
+      |                                                                                1
+Error: Variable 'i' at (1) cannot be redefined inside loop beginning at (2)
+/work/ACEY.f:203:36:
+
+  203 |       IF( ABS(FDY/R2).LE.ERRB)GO TO 6                                   ACEY0200
+      |                                    1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:209:80:
+
+   98 |       DO 1 J=1,N                                                        ACEY0095
+      |                                                                                2
+......
+  209 |       DO 3 J=N1,N2                                                      ACEY0206
+      |                                                                                1
+Error: Variable 'j' at (1) cannot be redefined inside loop beginning at (2)
+/work/ACEY.f:213:15:
+
+  213 |     3 CONTINUE                                                          ACEY0210
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:222:26:
+
+  222 |       IF(TEST.EQ.0.)GO TO 4                                             ACEY0219
+      |                          1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:227:32:
+
+  227 |       IF( ABS(DD/RFAC).LE.ERRB)TEST=0                                   ACEY0224
+      |                                1
+Error: Syntax error in IF-clause after (1)
+/work/ACEY.f:228:15:
+
+  228 |     4 CONTINUE                                                          ACEY0225
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:229:15:
+
+  229 |     5 CONTINUE                                                          ACEY0226
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:230:15:
+
+  230 |     6 CONTINUE                                                          ACEY0227
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:234:46:
+
+  234 |      *OR GREATER THEN ERRB. INCREASE NIT **')                           ACEY0231
+      |                                              1
+Error: Syntax error in FORMAT statement at (1)
+/work/ACEY.f:234:7:
+
+  234 |      *OR GREATER THEN ERRB. INCREASE NIT **')                           ACEY0231
+      |       1
+Error: Bad continuation line at (1)
+/work/ACEY.f:239:40:
+
+  239 |       IF((X.EQ.1.).AND.(M.EQ.0)) RETURN                                 ACEY0236
+      |                                        1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:241:13:
+
+  241 |       RETURN                                                            ACEY0238
+      |             1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:242:9:
+
+  242 |       END                                                               ACEY0239
+      |         1
+Error: Expecting END DO statement at (1)
+/work/ACEY.f:270:80:
+
+  270 |       INTEGER RI,R                                                      ACEY0267
+      |                                                                                1
+Error: Unexpected data declaration statement at (1)
+/work/ACEY.f:271:80:
+
+  271 |       REAL NR,NR2                                                       ACEY0268
+      |                                                                                1
+Error: Unexpected data declaration statement at (1)
+/work/ACEY.f:272:19:
+
+  272 |       COMMON /SF/L,M,C,LM,RI,VAL,ERRB,ERRV,ERRD,NT1,NT2                 ACEY0269
+      |                   1
+Error: Symbol 'l' at (1) is already in a COMMON block
+/work/ACEY.f:283:36:
+
+  283 |       IF(LM/2.-  INT(LM/2.).NE.0)  RI=1                                 ACEY0280
+      |                                    1
+Error: Syntax error in IF-clause after (1)
+/work/ACEY.f:292:22:
+
+  292 |       IF(C.LE.4)GO TO 1                                                 ACEY0289
+      |                      1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:315:15:
+
+  315 |     1 CONTINUE                                                          ACEY0312
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:324:15:
+
+  324 |     2 CONTINUE                                                          ACEY0321
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:340:15:
+
+  340 |     3 CONTINUE                                                          ACEY0337
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:347:23:
+
+  347 |       IF(R.LT.LM)GO TO 3                                                ACEY0344
+      |                       1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:352:80:
+
+  194 |       DO 5 I=1,NIT                                                      ACEY0191
+      |                                                                                2
+......
+  352 |       DO 4 I=1,NUM                                                      ACEY0349
+      |                                                                                1
+Error: Variable 'i' at (1) cannot be redefined inside loop beginning at (2)
+/work/ACEY.f:367:15:
+
+  367 |     4 CONTINUE                                                          ACEY0364
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:373:38:
+
+  373 |       IF( ABS(DVAL/VAL).GT.ERRV)GO TO 2                                 ACEY0370
+      |                                      1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:377:25:
+
+  377 |       IF(NRIT.GT.1)GO TO 1                                              ACEY0374
+      |                         1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:378:13:
+
+  378 |       RETURN                                                            ACEY0375
+      |             1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:379:9:
+
+  379 |       END                                                               ACEY0376
+      |         1
+Error: Expecting END DO statement at (1)
+/work/ACEY.f:394:80:
+
+  394 |       INTEGER RI,R                                                      ACEY0391
+      |                                                                                1
+Error: Unexpected data declaration statement at (1)
+/work/ACEY.f:395:80:
+
+  395 |       REAL NR,NR2                                                       ACEY0392
+      |                                                                                1
+Error: Unexpected data declaration statement at (1)
+/work/ACEY.f:396:19:
+
+  396 |       COMMON /SF/L,M,C,LM,RI,VAL,ERRB,ERRV,ERRD,NT1,NT2                 ACEY0393
+      |                   1
+Error: Symbol 'l' at (1) is already in a COMMON block
+/work/ACEY.f:397:32:
+
+  397 |       DIMENSION D(NIT),ORD(NIT)                                         ACEY0394
+      |                                1
+Error: Unexpected character in variable list at (1)
+/work/ACEY.f:411:8:
+
+  411 |       D(I)=1.                                                           ACEY0408
+      |        1
+Error: 'd' at (1) is not a variable
+/work/ACEY.f:414:15:
+
+  414 |     1 CONTINUE                                                          ACEY0411
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:420:23:
+
+  420 |       IF(R.GE.LM)GO TO 4                                                ACEY0417
+      |                       1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:427:8:
+
+  427 |       D(I)=DR(NR,M,R,C,DR2)                                             ACEY0424
+      |        1
+Error: 'd' at (1) is not a variable
+/work/ACEY.f:433:31:
+
+  433 |     2 IF( ABS(D(I)).GT.1)GO TO 3                                        ACEY0430
+      |                               1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:435:8:
+
+  435 |       D(I)=10.*D(I)                                                     ACEY0432
+      |        1
+Error: 'd' at (1) is not a variable
+/work/ACEY.f:436:12:
+
+  436 |       GO TO 2                                                           ACEY0433
+      |            1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:437:15:
+
+  437 |     3 CONTINUE                                                          ACEY0434
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:439:25:
+
+  439 |       IF(I.EQ.NIT)RETURN                                                ACEY0436
+      |                         1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:440:12:
+
+  440 |       GO TO 1                                                           ACEY0437
+      |            1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:444:15:
+
+  444 |     4 CONTINUE                                                          ACEY0441
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:455:15:
+
+  455 |     5 CONTINUE                                                          ACEY0452
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:464:41:
+
+  464 |       IF( ABS((NR-NR2)/NR).LE.ERRD)GO TO 7                              ACEY0461
+      |                                         1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:477:28:
+
+  477 |     6 IF( ABS(P2).LT.1.E 65.AND. ABS(Q2).LT.1.E 65)GO TO 5              ACEY0474
+      |                            1
+Error: Real constant overflows its kind at (1)
+/work/ACEY.f:482:12:
+
+  482 |       GO TO 6                                                           ACEY0479
+      |            1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:483:15:
+
+  483 |     7 CONTINUE                                                          ACEY0480
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:485:8:
+
+  485 |       D(I)=DR(NR,M,R,C,DR2)                                             ACEY0482
+      |        1
+Error: 'd' at (1) is not a variable
+/work/ACEY.f:490:32:
+
+  490 |     8 IF( ABS(D(I)).GT.1.)GO TO 9                                       ACEY0487
+      |                                1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:492:8:
+
+  492 |       D(I)=10.*D(I)                                                     ACEY0489
+      |        1
+Error: 'd' at (1) is not a variable
+/work/ACEY.f:493:12:
+
+  493 |       GO TO 8                                                           ACEY0490
+      |            1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:494:15:
+
+  494 |     9 CONTINUE                                                          ACEY0491
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:496:25:
+
+  496 |       IF(I.EQ.NIT)RETURN                                                ACEY0493
+      |                         1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:497:12:
+
+  497 |       GO TO 4                                                           ACEY0494
+      |            1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:498:9:
+
+  498 |       END                                                               ACEY0495
+      |         1
+Error: Expecting END DO statement at (1)
+/work/ACEY.f:514:80:
+
+  514 |       INTEGER RI,R                                                      ACEY0511
+      |                                                                                1
+Error: Unexpected data declaration statement at (1)
+/work/ACEY.f:515:19:
+
+  515 |       COMMON /SF/L,M,C,LM,RI,VAL,ERRB,ERRV,ERRD,NT1,NT2                 ACEY0512
+      |                   1
+Error: Symbol 'l' at (1) is already in a COMMON block
+/work/ACEY.f:516:32:
+
+  516 |       DIMENSION D(NIT),ORD(NIT)                                         ACEY0513
+      |                                1
+Error: Unexpected character in variable list at (1)
+/work/ACEY.f:528:37:
+
+  528 |       IF(POT-  INT(POT).EQ.0.) GO TO 1                                  ACEY0525
+      |                                     1
+Error: Syntax error in GOTO statement at (1)
+/work/ACEY.f:530:15:
+
+  530 |     1 CONTINUE                                                          ACEY0527
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:531:73:
+
+  531 |       B=B*FFACT(L+M+RI)/(2**LM*FFACT(IFIX((LM-RI)/2.))                  ACEY0528
+      |                                                                         1
+Error: Expected a right parenthesis in expression at (1)
+/work/ACEY.f:538:80:
+
+  352 |       DO 4 I=1,NUM                                                      ACEY0349
+      |                                                                                2
+......
+  538 |       DO 2 I=1,NIT                                                      ACEY0535
+      |                                                                                1
+Error: Variable 'i' at (1) cannot be redefined inside loop beginning at (2)
+/work/ACEY.f:543:24:
+
+  543 |       IF(ORRD.GE.1.E 65)GO TO 3                                         ACEY0540
+      |                        1
+Error: Real constant overflows its kind at (1)
+/work/ACEY.f:550:15:
+
+  550 |     2 CONTINUE                                                          ACEY0547
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:551:15:
+
+  551 |     3 CONTINUE                                                          ACEY0548
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:553:80:
+
+  538 |       DO 2 I=1,NIT                                                      ACEY0535
+      |                                                                                2
+......
+  553 |       DO 4 I=1,NIT                                                      ACEY0550
+      |                                                                                1
+Error: Variable 'i' at (1) cannot be redefined inside loop beginning at (2)
+/work/ACEY.f:554:8:
+
+  554 |       D(I)=FACTOR*D(I)                                                  ACEY0551
+      |        1
+Error: 'd' at (1) is not a variable
+/work/ACEY.f:555:15:
+
+  555 |     4 CONTINUE                                                          ACEY0552
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:556:13:
+
+  556 |       RETURN                                                            ACEY0553
+      |             1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:557:9:
+
+  557 |       END                                                               ACEY0554
+      |         1
+Error: Expecting END DO statement at (1)
+/work/ACEY.f:568:23:
+
+  568 |       IF(N.EQ.0)RETURN                                                  ACEY0565
+      |                       1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:569:80:
+
+  553 |       DO 4 I=1,NIT                                                      ACEY0550
+      |                                                                                2
+......
+  569 |       DO 1 I=1,N                                                        ACEY0566
+      |                                                                                1
+Error: Variable 'i' at (1) cannot be redefined inside loop beginning at (2)
+/work/ACEY.f:571:15:
+
+  571 |     1 CONTINUE                                                          ACEY0568
+      |               1
+Error: Syntax error in CONTINUE statement at (1)
+/work/ACEY.f:572:13:
+
+  572 |       RETURN                                                            ACEY0569
+      |             1
+Error: Alternate RETURN statement at (1) is only allowed within a SUBROUTINE
+/work/ACEY.f:573:9:
+
+  573 |       END                                                               ACEY0570
+      |         1
+Error: Expecting END DO statement at (1)
+f951: Error: Unexpected end of file in '/work/ACEY.f'
+exit=1

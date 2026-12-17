@@ -1,0 +1,10 @@
+All attempts below ran through tools/sandbox.sh for schmidt2015-sag4crf-ocr-mixed-memory. The archive was fetched with --fetch and SHA-256 verified as ee7de3df47f3423cdd207485588e9bba1ce1d24f8f2ad641e57b9840a00a4303. Octave installed in scratch was GNU Octave 10.3.0.
+
+1. First launch attempt: /work/env/bin/octave --no-gui --quiet --eval 'addpath(genpath("/work/source/SAG4CRF")); run("../example_SAG4CRF.m")'. Observed: error: 'run' undefined near line 1, column 43. This was a malformed launch attempt, retained here as a failed attempt.
+2. From misc/, ran ../example_SAG4CRF.m with only the archive root and listed directories on OCTAVE_PATH. Observed: error: 'minFunc' undefined near line 32, column 5.
+3. Added the recursively enumerated Octave m directories and archive source directories to the function path. Observed: legacy Octave nargin/inline functions shadowed built-ins; execution stopped at error: 'fobj' undefined.
+4. Excluded Octave's legacy directories. Observed: error: structure has no member 'player' while minFunc_processInputOptions handled options.
+5. Also excluded @class directories. Observed: error: invalid function handle, unable to find function for @crfChain_lossC. The archive's precompiled Linux MEX binary did not provide a callable Octave function.
+6. Ran the authors' mexAll.m build script. Observed: mkoctfile: unable to find the mkoctfile command, Octave installation is incomplete. Adding /work/env/bin to PATH did not change this result.
+
+No authors' optimizer value was produced. The metric was then reimplemented from the paper's storage definition and the archived data; see reimplemented-run.txt.

@@ -1,0 +1,17 @@
+polsys_plp.f90:1371:23:
+
+  763 |           CALL ROOT_PLP
+      |                       2
+......
+ 1371 |         ITER = ITER + 1
+      |                       1
+Error: Index variable 'iter' redefined at (1) in procedure 'root_plp' called from within DO loop at (2)
+polsys_plp.f90:1447:23:
+
+  763 |           CALL ROOT_PLP
+      |                       2
+......
+ 1447 |         ITER = ITER + 1
+      |                       1
+Error: Index variable 'iter' redefined at (1) in procedure 'root_plp' called from within DO loop at (2)
+build_exit=1

@@ -1,0 +1,5 @@
+make: Entering directory '/work/sky3d/Code'
+gfortran -O3  -c params.f90
+make: gfortran: No such file or directory
+make: *** [Makefile:74: params.o] Error 127
+make: Leaving directory '/work/sky3d/Code'

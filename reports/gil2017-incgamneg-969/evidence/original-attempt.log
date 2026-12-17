@@ -1,0 +1,2 @@
+make: *** No rule to make target 'setprecision.f90', needed by 'setprecision.o'.  Stop.
+make_exit=2

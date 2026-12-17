@@ -1,0 +1,2634 @@
+681.f:4:2:
+
+    4 | Installation
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:7:2:
+
+    7 | two sample input files and the sample output file, and this
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:8:2:
+
+    8 | documentation file.  While the input and output files are explained
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:9:2:
+
+    9 | below, the source files consist of
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:11:3:
+
+   11 | 1)       INTARI.FOR -- the interval arithmetic subpackage;
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:13:3:
+
+   13 | 2)       STKMAN.FOR -- the stack management subpackage;
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:15:3:
+
+   15 | 3)       INTBIS.FOR -- the core routines for the package; and
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:17:3:
+
+   17 | 4)       LPKD1M.FOR -- the machine constant routine D1MACH and
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:22:2:
+
+   22 | (i)     making sure input and output units are correct, and
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:25:2:
+
+   25 | (ii)    possibly adjusting the size of workspace parameters;
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:27:2:
+
+   27 | (iii)   setting a machine-dependent constant in SIMINI and
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:30:2:
+
+   30 | (iv)    making sure the package has access to the appropriate
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:35:2:
+
+   35 | program GENBIS defines the configuration file unit;  it is set to
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:36:2:
+
+   36 | unit 20 by default.  Parameter NUNITI in GENBIS defines the
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:37:2:
+
+   37 | equation file unit;  it is set to 5 by default.  All input occurs
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:38:2:
+
+   38 | in GENBIS and INPUT.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:41:2:
+
+   41 | defined with parameter NUNITO in GENBIS;  the default unit number
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:42:2:
+
+   42 | is 6.  All output occurs in GENBIS, OUTPUT, and ERROUT.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:45:2:
+
+   45 | the maximum allowable number of variables and equations, the
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:46:2:
+
+   46 | maximum number of possible root-containing boxes, and the maximum
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:47:2:
+
+   47 | height of a stack.  The package does error checking for these
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:48:2:
+
+   48 | values, so they need not be altered on the initial installation.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:49:2:
+
+   49 | The default maximum dimension is 10;  the maximum stack height is
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:50:6:
+
+   50 | 200 and the maximum number in the list is 50.  With these values,
+      |      1
+Error: Non-numeric character in statement label at (1)
+681.f:51:2:
+
+   51 | the executable code for an IBM-PC takes about 310K, depending on
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:52:2:
+
+   52 | the compiler.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:55:2:
+
+   55 | these may need to be changed in several routines if the package
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:56:2:
+
+   56 | is to be used for more than ten equations and unknowns; this
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:57:2:
+
+   57 | should not be too difficult.  See details in GENBIS and INPUT.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:60:2:
+
+   60 | routines. The most important of these routines is SIMINI, where
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:61:2:
+
+   61 | data statement for MAXERR may need to be altered.  See the in-
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:62:2:
+
+   62 | line documentation.  The second routine is ERRHND, in which the
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:63:2:
+
+   63 | system defaults for handling underflows, etc. may need to be
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:67:2:
+
+   67 | with the package.  See the documentation within that routine.  THE
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:68:2:
+
+   68 | IMPORTANCE OF CORRECT INSTALLATION OF D1MACH AND SIMINI CANNOT BE
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:69:2:
+
+   69 | OVEREMPHASIZED.  This is because, if the machine constants are not
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:70:2:
+
+   70 | properly set, then the code could indicate that there are no roots in a
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:71:2:
+
+   71 | region which actually contains roots.  One of the authors should be
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:75:2:
+
+   75 | test configuration file CONFIG.BIS, and the corresponding output
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:76:2:
+
+   76 | file TOMS86SH.OU1.  Results should vary little from machine to
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:77:2:
+
+   77 | machine.  This test takes about 4 seconds of CPU time on an
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:78:2:
+
+   78 | IBM-3090.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:81:2:
+
+   81 | separate the two subroutines FTESTH and HNSNG.  Also, the
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:82:2:
+
+   82 | package calls the LINPACK routines DGEFA and DGESL and the
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:83:2:
+
+   83 | LINPACK or BLA routines DAXPY, DCOPY, DDOT, DNRM2, DSCAL, and
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:84:2:
+
+   84 | IDAMAX.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:87:2:
+
+   87 | labeled GENBIS;  this may be changed since other programs by that
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:88:2:
+
+   88 | name may exist.  However, the documentation throughout the
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:89:2:
+
+   89 | package refers to the main routine as GENBIS.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:92:2:
+
+   92 | family of machines is available on an MS-DOS 360KB diskette from
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:93:2:
+
+   93 | one of the authors.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:1450:72:
+
+ 1450 |       ASSIGN 1000 TO I1000
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1451:72:
+
+ 1451 |       ASSIGN 1030 TO I1030
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1452:72:
+
+ 1452 |       ASSIGN 1040 TO I1040
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1453:72:
+
+ 1453 |       ASSIGN 1050 TO I1050
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1454:72:
+
+ 1454 |       ASSIGN 1060 TO I1060
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1456:72:
+
+ 1456 |          ASSIGN 1020 TO I1010
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1457:72:
+
+ 1457 |          ASSIGN 1020 TO I1020
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1459:72:
+
+ 1459 |          ASSIGN 1011 TO I1010
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1460:72:
+
+ 1460 |          ASSIGN 1021 TO I1020
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1462:72:
+
+ 1462 |          ASSIGN 1012 TO I1010
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1463:72:
+
+ 1463 |          ASSIGN 1022 TO I1020
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1465:72:
+
+ 1465 |          ASSIGN 1013 TO I1010
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:1466:72:
+
+ 1466 |          ASSIGN 1023 TO I1020
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:4578:72:
+
+ 4578 |             DO 115 J = I+1,N
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 115 at (1)
+681.f:4597:72:
+
+ 4597 |             DO 130 J = I+1, N
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 130 at (1)
+681.f:4607:72:
+
+ 4607 |          DO 150 J = 1, N
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+681.f:4610:72:
+
+ 4610 |             DO 150 K = 1, N
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: Shared DO termination label 150 at (1)
+681.f:8839:72:
+
+ 8839 |    10 ASSIGN 30 TO NEXT
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:8844:20:
+
+ 8844 |    20    GO TO NEXT,(30, 50, 70, 110)
+      |                    1
+Warning: Deleted feature: Assigned GOTO statement at (1)
+681.f:8846:72:
+
+ 8846 |       ASSIGN 50 TO NEXT
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:8855:72:
+
+ 8855 |       ASSIGN 70 TO NEXT
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:8861:72:
+
+ 8861 |       ASSIGN 110 TO NEXT
+      |                                                                        1
+Warning: Deleted feature: ASSIGN statement at (1)
+681.f:8897:72:
+
+ 8897 |    95    SUM = SUM + DX(J)**2
+      |                                                                        1
+Warning: Fortran 2018 deleted feature: DO termination statement which is not END DO or CONTINUE with label 95 at (1)
+681.f:9719:2:
+
+ 9719 | Test problem no. 1:  cubic-parabola.........................
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:9723:6:
+
+ 9723 | 00000                      DEG(1,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9724:17:
+
+ 9724 |                4.0D 00     A(1,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9726:6:
+
+ 9726 | 00000                      DEG(1,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9728:6:
+
+ 9728 | 00000                      DEG(1,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9733:6:
+
+ 9733 | 00000                      DEG(2,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9734:17:
+
+ 9734 |                1.0D 00     A(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9735:6:
+
+ 9735 | 00000                      DEG(2,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9739:17:
+
+ 9739 |                2.0D 00     D0(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9741:17:
+
+ 9741 |                2.0D 00     D0(2,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9742:2:
+
+ 9742 | Test problem no. 2 -- a counterexample to a method of Branin
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:9746:6:
+
+ 9746 | 00000                      DEG(1,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9747:17:
+
+ 9747 |                4.0D 00     A(1,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9748:6:
+
+ 9748 | 00000                      DEG(1,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9750:17:
+
+ 9750 |                4.0D 00     A(1,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9753:6:
+
+ 9753 | 00000                      DEG(2,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9754:17:
+
+ 9754 |                1.0D 00     A(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9755:6:
+
+ 9755 | 00000                      DEG(2,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9760:17:
+
+ 9760 |                1.0D 00     A(2,3)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9765:6:
+
+ 9765 | 00000                      DEG(2,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9769:17:
+
+ 9769 |                4.0D 00     A(2,6)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9771:6:
+
+ 9771 | 00000                      DEG(2,2,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9772:17:
+
+ 9772 |                7.0D 00     A(2,7)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9773:6:
+
+ 9773 | 00000                      DEG(2,1,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9775:17:
+
+ 9775 |                1.0D 00     A(2,8)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9777:17:
+
+ 9777 |                2.0D 00     D0(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9779:17:
+
+ 9779 |                2.0D 00     D0(2,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9780:2:
+
+ 9780 | Test problem no. 9  --  circle-circle intersection..........
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:9784:6:
+
+ 9784 | 00000                      DEG(1,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9785:10:
+
+ 9785 |         .100000000D 01     A(1,1)
+      |          1
+Error: Invalid character in name at (1)
+681.f:9787:6:
+
+ 9787 | 00000                      DEG(1,2,2 )
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9789:6:
+
+ 9789 | 00000                      DEG(1,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9791:10:
+
+ 9791 |         .100000000D 01     A(1,3)
+      |          1
+Error: Invalid character in name at (1)
+681.f:9792:6:
+
+ 9792 | 00000                      DEG(1,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9795:6:
+
+ 9795 | 00000                      DEG(1,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9796:6:
+
+ 9796 | 00000                      DEG(1,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9797:10:
+
+ 9797 |         .100027344D 03     A(1,5)
+      |          1
+Error: Invalid character in name at (1)
+681.f:9800:6:
+
+ 9800 | 00000                      DEG(2,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9801:10:
+
+ 9801 |         .100000000D 01     A(2,1)
+      |          1
+Error: Invalid character in name at (1)
+681.f:9803:6:
+
+ 9803 | 00000                      DEG(2,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9804:10:
+
+ 9804 |         .200000000D 03     A(2,2)
+      |          1
+Error: Invalid character in name at (1)
+681.f:9805:6:
+
+ 9805 | 00000                      DEG(2,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9807:10:
+
+ 9807 |         .100000000D 01     A(2,3)
+      |          1
+Error: Invalid character in name at (1)
+681.f:9808:6:
+
+ 9808 | 00000                      DEG(2,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9811:6:
+
+ 9811 | 00000                      DEG(2,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9812:6:
+
+ 9812 | 00000                      DEG(2,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9814:17:
+
+ 9814 |                0.0D 00     D0(1,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9815:17:
+
+ 9815 |                1.0D 00     D0(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9816:17:
+
+ 9816 |                0.0D 00     D0(1,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9817:17:
+
+ 9817 |                1.0D 00     D0(2,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9818:2:
+
+ 9818 | Test problem no. 10  --  A combustion chemistry problem.....
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:9821:6:
+
+ 9821 | 00000                      DEG(1,1,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9823:6:
+
+ 9823 | 00000                      DEG(1,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9826:6:
+
+ 9826 | 00000                      DEG(1,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9828:6:
+
+ 9828 | 00000                      DEG(1,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9829:6:
+
+ 9829 | 00000                      DEG(1,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9830:14:
+
+ 9830 |             2.1770D 07     A(1,2)
+      |              1
+Error: Invalid character in name at (1)
+681.f:9832:6:
+
+ 9832 | 00000                      DEG(1,2,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9833:6:
+
+ 9833 | 00000                      DEG(1,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9835:14:
+
+ 9835 |             0.5500D 00     A(1,3)
+      |              1
+Error: Invalid character in name at (1)
+681.f:9837:6:
+
+ 9837 | 00000                      DEG(1,2,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9838:6:
+
+ 9838 | 00000                      DEG(1,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9839:6:
+
+ 9839 | 00000                      DEG(1,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9840:13:
+
+ 9840 |            0.45000D 00     A(1,4)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9841:6:
+
+ 9841 | 00000                      DEG(1,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9842:6:
+
+ 9842 | 00000                      DEG(1,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9843:6:
+
+ 9843 | 00000                      DEG(1,3,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9847:6:
+
+ 9847 | 00000                      DEG(2,1,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9849:6:
+
+ 9849 | 00000                      DEG(2,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9851:13:
+
+ 9851 |            1.58500D 14     A(2,1)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9853:6:
+
+ 9853 | 00000                      DEG(2,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9855:6:
+
+ 9855 | 00000                      DEG(2,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9856:13:
+
+ 9856 |            4.12600D 07     A(2,2)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9858:6:
+
+ 9858 | 00000                      DEG(2,2,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9859:6:
+
+ 9859 | 00000                      DEG(2,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9862:6:
+
+ 9862 | 00000                      DEG(2,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9863:6:
+
+ 9863 | 00000                      DEG(2,2,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9866:13:
+
+ 9866 |            2.28400D 07     A(2,4)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9867:6:
+
+ 9867 | 00000                      DEG(2,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9868:6:
+
+ 9868 | 00000                      DEG(2,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9870:6:
+
+ 9870 | 00000                      DEG(2,4,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9872:6:
+
+ 9872 | 00000                      DEG(2,1,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9873:6:
+
+ 9873 | 00000                      DEG(2,2,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9874:6:
+
+ 9874 | 00000                      DEG(2,3,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9876:13:
+
+ 9876 |            48.4000D 00     A(2,6)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9877:6:
+
+ 9877 | 00000                      DEG(2,1,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9878:6:
+
+ 9878 | 00000                      DEG(2,2,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9879:6:
+
+ 9879 | 00000                      DEG(2,3,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9880:6:
+
+ 9880 | 00000                      DEG(2,4,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9884:6:
+
+ 9884 | 00000                      DEG(3,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9885:6:
+
+ 9885 | 00000                      DEG(3,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9886:6:
+
+ 9886 | 00000                      DEG(3,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9887:13:
+
+ 9887 |            1.00000D 00     A(3,1)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9888:6:
+
+ 9888 | 00000                      DEG(3,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9890:6:
+
+ 9890 | 00000                      DEG(3,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9891:6:
+
+ 9891 | 00000                      DEG(3,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9894:6:
+
+ 9894 | 00000                      DEG(4,1,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9895:6:
+
+ 9895 | 00000                      DEG(4,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9896:6:
+
+ 9896 | 00000                      DEG(4,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9898:13:
+
+ 9898 |            1.00000D 00     A(4,1)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9899:6:
+
+ 9899 | 00000                      DEG(4,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9900:6:
+
+ 9900 | 00000                      DEG(4,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9902:6:
+
+ 9902 | 00000                      DEG(4,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9904:17:
+
+ 9904 |                0.0D 00     D0(1,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9905:17:
+
+ 9905 |                1.0D 00     D0(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9906:17:
+
+ 9906 |                0.0D 00     D0(1,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9907:17:
+
+ 9907 |                1.0D 00     D0(2,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9908:17:
+
+ 9908 |                0.0D 00     D0(1,3)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9909:17:
+
+ 9909 |                1.0D 00     D0(2,3)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9910:17:
+
+ 9910 |                0.0D 00     D0(1,4)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9911:17:
+
+ 9911 |                1.0D 00     D0(2,4)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9912:2:
+
+ 9912 | Test problem no. 12  --  a numerical bifurcation problem....
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:9916:6:
+
+ 9916 | 00000                      DEG(1,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9917:6:
+
+ 9917 | 00000                      DEG(1,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9918:13:
+
+ 9918 |            .500000D 01     A(1,1)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9921:6:
+
+ 9921 | 00000                      DEG(1,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9925:6:
+
+ 9925 | 00000                      DEG(1,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9926:13:
+
+ 9926 |            .100000D 01     A(1,3)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9928:6:
+
+ 9928 | 00000                      DEG(1,2,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9930:13:
+
+ 9930 |            .200000D 01     A(1,4)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9934:6:
+
+ 9934 | 00000                      DEG(2,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9938:6:
+
+ 9938 | 00000                      DEG(2,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9939:13:
+
+ 9939 |            .200000D 01     A(2,2)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9940:6:
+
+ 9940 | 00000                      DEG(2,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9943:13:
+
+ 9943 |            .200000D 01     A(2,3)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9946:6:
+
+ 9946 | 00000                      DEG(3,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9947:6:
+
+ 9947 | 00000                      DEG(3,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9948:13:
+
+ 9948 |            .100000D 01     A(3,1)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9949:6:
+
+ 9949 | 00000                      DEG(3,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9951:6:
+
+ 9951 | 00000                      DEG(3,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9952:13:
+
+ 9952 |            .100000D 01     A(3,2)
+      |             1
+Error: Invalid character in name at (1)
+681.f:9953:6:
+
+ 9953 | 00000                      DEG(3,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9954:6:
+
+ 9954 | 00000                      DEG(3,2,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9955:6:
+
+ 9955 | 00000                      DEG(3,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9958:17:
+
+ 9958 |                0.6D 00     D0(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9960:17:
+
+ 9960 |                0.6D 00     D0(2,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9962:17:
+
+ 9962 |                5.0D 00     D0(2,3)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:9963:2:
+
+ 9963 | Test problem no. 14  --  two intersecting parabolas.........
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:9967:6:
+
+ 9967 | 00000                      DEG(1,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9969:6:
+
+ 9969 | 00000                      DEG(1,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9973:6:
+
+ 9973 | 00000                      DEG(2,1,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9977:6:
+
+ 9977 | 00000                      DEG(2,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9979:6:
+
+ 9979 | 00000                      DEG(2,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9986:2:
+
+ 9986 | Test problem no. 15  --  Rosenbrock's function..............
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:9990:6:
+
+ 9990 | 00000                      DEG(1,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9992:6:
+
+ 9992 | 00000                      DEG(1,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9993:6:
+
+ 9993 | 00000                      DEG(1,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9994:18:
+
+ 9994 |                 .1D 01     A(1,2)
+      |                  1
+Error: Invalid character in name at (1)
+681.f:9997:6:
+
+ 9997 | 00000                      DEG(2,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:9999:6:
+
+ 9999 | 00000                      DEG(2,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10001:18:
+
+10001 |                 .1D 02     A(2,2)
+      |                  1
+Error: Invalid character in name at (1)
+681.f:10003:18:
+
+10003 |                 .4D 01     D0(2,1)
+      |                  1
+Error: Invalid character in name at (1)
+681.f:10005:18:
+
+10005 |                 .4D 01     D0(2,2)
+      |                  1
+Error: Invalid character in name at (1)
+681.f:10006:2:
+
+10006 | Test problem no. 16  --  a variable-dimension system of quadrics
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:10010:6:
+
+10010 | 00000                      DEG(1,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10011:6:
+
+10011 | 00000                      DEG(1,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10012:6:
+
+10012 | 00000                      DEG(1,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10013:16:
+
+10013 |               .100D 01     A(1,1)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10015:6:
+
+10015 | 00000                      DEG(1,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10016:6:
+
+10016 | 00000                      DEG(1,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10017:6:
+
+10017 | 00000                      DEG(1,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10019:6:
+
+10019 | 00000                      DEG(1,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10021:6:
+
+10021 | 00000                      DEG(1,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10022:6:
+
+10022 | 00000                      DEG(1,4,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10023:16:
+
+10023 |               .100D 01     A(1,3)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10024:6:
+
+10024 | 00000                      DEG(1,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10025:6:
+
+10025 | 00000                      DEG(1,2,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10026:6:
+
+10026 | 00000                      DEG(1,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10027:6:
+
+10027 | 00000                      DEG(1,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10030:6:
+
+10030 | 00000                      DEG(2,1,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10032:6:
+
+10032 | 00000                      DEG(2,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10033:6:
+
+10033 | 00000                      DEG(2,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10034:16:
+
+10034 |               .100D 01     A(2,1)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10035:6:
+
+10035 | 00000                      DEG(2,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10037:6:
+
+10037 | 00000                      DEG(2,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10038:6:
+
+10038 | 00000                      DEG(2,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10040:6:
+
+10040 | 00000                      DEG(2,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10041:6:
+
+10041 | 00000                      DEG(2,2,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10043:6:
+
+10043 | 00000                      DEG(2,4,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10044:16:
+
+10044 |               .100D 01     A(2,3)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10045:6:
+
+10045 | 00000                      DEG(2,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10046:6:
+
+10046 | 00000                      DEG(2,2,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10047:6:
+
+10047 | 00000                      DEG(2,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10048:6:
+
+10048 | 00000                      DEG(2,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10051:6:
+
+10051 | 00000                      DEG(3,1,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10052:6:
+
+10052 | 00000                      DEG(3,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10054:6:
+
+10054 | 00000                      DEG(3,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10055:16:
+
+10055 |               .100D 01     A(3,1)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10056:6:
+
+10056 | 00000                      DEG(3,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10057:6:
+
+10057 | 00000                      DEG(3,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10059:6:
+
+10059 | 00000                      DEG(3,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10061:6:
+
+10061 | 00000                      DEG(3,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10062:6:
+
+10062 | 00000                      DEG(3,2,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10063:6:
+
+10063 | 00000                      DEG(3,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10065:16:
+
+10065 |               .100D 01     A(3,3)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10066:6:
+
+10066 | 00000                      DEG(3,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10067:6:
+
+10067 | 00000                      DEG(3,2,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10068:6:
+
+10068 | 00000                      DEG(3,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10069:6:
+
+10069 | 00000                      DEG(3,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10072:6:
+
+10072 | 00000                      DEG(4,1,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10073:6:
+
+10073 | 00000                      DEG(4,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10074:6:
+
+10074 | 00000                      DEG(4,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10076:16:
+
+10076 |               .100D 01     A(4,1)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10077:6:
+
+10077 | 00000                      DEG(4,1,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10078:6:
+
+10078 | 00000                      DEG(4,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10079:6:
+
+10079 | 00000                      DEG(4,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10083:6:
+
+10083 | 00000                      DEG(4,2,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10084:6:
+
+10084 | 00000                      DEG(4,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10085:6:
+
+10085 | 00000                      DEG(4,4,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10086:16:
+
+10086 |               .100D 01     A(4,3)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10087:6:
+
+10087 | 00000                      DEG(4,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10088:6:
+
+10088 | 00000                      DEG(4,2,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10089:6:
+
+10089 | 00000                      DEG(4,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10090:6:
+
+10090 | 00000                      DEG(4,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10093:17:
+
+10093 |                0.2D 00     D0(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10095:17:
+
+10095 |                0.2D 00     D0(2,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10097:17:
+
+10097 |                0.2D 00     D0(2,3)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10099:17:
+
+10099 |                0.2D 00     D0(2,4)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10100:2:
+
+10100 | Test problem no. 17  --  Broyden's banded function with N=5.
+      |  1
+Error: Non-numeric character in statement label at (1)
+681.f:10104:6:
+
+10104 | 00000                      DEG(1,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10105:6:
+
+10105 | 00000                      DEG(1,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10106:6:
+
+10106 | 00000                      DEG(1,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10107:6:
+
+10107 | 00000                      DEG(1,5,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10108:16:
+
+10108 |               .500D 01     A(1,1)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10110:6:
+
+10110 | 00000                      DEG(1,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10111:6:
+
+10111 | 00000                      DEG(1,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10112:6:
+
+10112 | 00000                      DEG(1,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10113:6:
+
+10113 | 00000                      DEG(1,5,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10114:16:
+
+10114 |               .200D 01     A(1,2)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10115:6:
+
+10115 | 00000                      DEG(1,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10117:6:
+
+10117 | 00000                      DEG(1,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10118:6:
+
+10118 | 00000                      DEG(1,4,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10119:6:
+
+10119 | 00000                      DEG(1,5,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10121:6:
+
+10121 | 00000                      DEG(1,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10123:6:
+
+10123 | 00000                      DEG(1,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10124:6:
+
+10124 | 00000                      DEG(1,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10125:6:
+
+10125 | 00000                      DEG(1,5,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10127:6:
+
+10127 | 00000                      DEG(1,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10128:6:
+
+10128 | 00000                      DEG(1,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10129:6:
+
+10129 | 00000                      DEG(1,3,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10130:6:
+
+10130 | 00000                      DEG(1,4,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10131:6:
+
+10131 | 00000                      DEG(1,5,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10132:16:
+
+10132 |               .100D 01     A(1,5)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10135:6:
+
+10135 | 00000                      DEG(2,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10136:6:
+
+10136 | 00000                      DEG(2,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10137:6:
+
+10137 | 00000                      DEG(2,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10138:6:
+
+10138 | 00000                      DEG(2,5,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10141:6:
+
+10141 | 00000                      DEG(2,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10142:6:
+
+10142 | 00000                      DEG(2,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10143:6:
+
+10143 | 00000                      DEG(2,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10144:6:
+
+10144 | 00000                      DEG(2,5,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10146:6:
+
+10146 | 00000                      DEG(2,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10148:6:
+
+10148 | 00000                      DEG(2,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10149:6:
+
+10149 | 00000                      DEG(2,4,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10150:6:
+
+10150 | 00000                      DEG(2,5,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10151:16:
+
+10151 |               .500D 01     A(2,3)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10152:6:
+
+10152 | 00000                      DEG(2,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10154:6:
+
+10154 | 00000                      DEG(2,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10155:6:
+
+10155 | 00000                      DEG(2,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10156:6:
+
+10156 | 00000                      DEG(2,5,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10157:16:
+
+10157 |               .200D 01     A(2,4)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10158:6:
+
+10158 | 00000                      DEG(2,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10159:6:
+
+10159 | 00000                      DEG(2,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10161:6:
+
+10161 | 00000                      DEG(2,4,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10162:6:
+
+10162 | 00000                      DEG(2,5,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10164:6:
+
+10164 | 00000                      DEG(2,1,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10165:6:
+
+10165 | 00000                      DEG(2,2,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10167:6:
+
+10167 | 00000                      DEG(2,4,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10168:6:
+
+10168 | 00000                      DEG(2,5,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10170:6:
+
+10170 | 00000                      DEG(2,1,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10171:6:
+
+10171 | 00000                      DEG(2,2,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10172:6:
+
+10172 | 00000                      DEG(2,3,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10173:6:
+
+10173 | 00000                      DEG(2,4,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10174:6:
+
+10174 | 00000                      DEG(2,5,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10175:16:
+
+10175 |               .100D 01     A(2,7)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10178:6:
+
+10178 | 00000                      DEG(3,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10179:6:
+
+10179 | 00000                      DEG(3,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10180:6:
+
+10180 | 00000                      DEG(3,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10181:6:
+
+10181 | 00000                      DEG(3,5,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10184:6:
+
+10184 | 00000                      DEG(3,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10185:6:
+
+10185 | 00000                      DEG(3,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10186:6:
+
+10186 | 00000                      DEG(3,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10187:6:
+
+10187 | 00000                      DEG(3,5,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10189:6:
+
+10189 | 00000                      DEG(3,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10191:6:
+
+10191 | 00000                      DEG(3,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10192:6:
+
+10192 | 00000                      DEG(3,4,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10193:6:
+
+10193 | 00000                      DEG(3,5,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10195:6:
+
+10195 | 00000                      DEG(3,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10197:6:
+
+10197 | 00000                      DEG(3,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10198:6:
+
+10198 | 00000                      DEG(3,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10199:6:
+
+10199 | 00000                      DEG(3,5,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10201:6:
+
+10201 | 00000                      DEG(3,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10202:6:
+
+10202 | 00000                      DEG(3,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10204:6:
+
+10204 | 00000                      DEG(3,4,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10205:6:
+
+10205 | 00000                      DEG(3,5,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10206:16:
+
+10206 |               .500D 01     A(3,5)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10207:6:
+
+10207 | 00000                      DEG(3,1,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10208:6:
+
+10208 | 00000                      DEG(3,2,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10210:6:
+
+10210 | 00000                      DEG(3,4,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10211:6:
+
+10211 | 00000                      DEG(3,5,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10212:16:
+
+10212 |               .200D 01     A(3,6)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10213:6:
+
+10213 | 00000                      DEG(3,1,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10214:6:
+
+10214 | 00000                      DEG(3,2,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10215:6:
+
+10215 | 00000                      DEG(3,3,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10217:6:
+
+10217 | 00000                      DEG(3,5,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10219:6:
+
+10219 | 00000                      DEG(3,1,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10220:6:
+
+10220 | 00000                      DEG(3,2,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10221:6:
+
+10221 | 00000                      DEG(3,3,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10223:6:
+
+10223 | 00000                      DEG(3,5,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10225:6:
+
+10225 | 00000                      DEG(3,1,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10226:6:
+
+10226 | 00000                      DEG(3,2,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10227:6:
+
+10227 | 00000                      DEG(3,3,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10228:6:
+
+10228 | 00000                      DEG(3,4,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10229:6:
+
+10229 | 00000                      DEG(3,5,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10230:16:
+
+10230 |               .100D 01     A(3,8)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10233:6:
+
+10233 | 00000                      DEG(4,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10234:6:
+
+10234 | 00000                      DEG(4,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10235:6:
+
+10235 | 00000                      DEG(4,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10236:6:
+
+10236 | 00000                      DEG(4,5,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10239:6:
+
+10239 | 00000                      DEG(4,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10240:6:
+
+10240 | 00000                      DEG(4,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10241:6:
+
+10241 | 00000                      DEG(4,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10242:6:
+
+10242 | 00000                      DEG(4,5,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10244:6:
+
+10244 | 00000                      DEG(4,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10246:6:
+
+10246 | 00000                      DEG(4,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10247:6:
+
+10247 | 00000                      DEG(4,4,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10248:6:
+
+10248 | 00000                      DEG(4,5,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10250:6:
+
+10250 | 00000                      DEG(4,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10252:6:
+
+10252 | 00000                      DEG(4,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10253:6:
+
+10253 | 00000                      DEG(4,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10254:6:
+
+10254 | 00000                      DEG(4,5,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10256:6:
+
+10256 | 00000                      DEG(4,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10257:6:
+
+10257 | 00000                      DEG(4,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10259:6:
+
+10259 | 00000                      DEG(4,4,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10260:6:
+
+10260 | 00000                      DEG(4,5,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10262:6:
+
+10262 | 00000                      DEG(4,1,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10263:6:
+
+10263 | 00000                      DEG(4,2,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10265:6:
+
+10265 | 00000                      DEG(4,4,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10266:6:
+
+10266 | 00000                      DEG(4,5,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10268:6:
+
+10268 | 00000                      DEG(4,1,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10269:6:
+
+10269 | 00000                      DEG(4,2,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10270:6:
+
+10270 | 00000                      DEG(4,3,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10272:6:
+
+10272 | 00000                      DEG(4,5,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10273:16:
+
+10273 |               .500D 01     A(4,7)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10274:6:
+
+10274 | 00000                      DEG(4,1,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10275:6:
+
+10275 | 00000                      DEG(4,2,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10276:6:
+
+10276 | 00000                      DEG(4,3,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10278:6:
+
+10278 | 00000                      DEG(4,5,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10279:16:
+
+10279 |               .200D 01     A(4,8)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10280:6:
+
+10280 | 00000                      DEG(4,1,9)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10281:6:
+
+10281 | 00000                      DEG(4,2,9)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10282:6:
+
+10282 | 00000                      DEG(4,3,9)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10283:6:
+
+10283 | 00000                      DEG(4,4,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10286:6:
+
+10286 | 00000                      DEG(4,1,10)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10287:6:
+
+10287 | 00000                      DEG(4,2,10)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10288:6:
+
+10288 | 00000                      DEG(4,3,10)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10289:6:
+
+10289 | 00000                      DEG(4,4,10)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10292:6:
+
+10292 | 00000                      DEG(4,1,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10293:6:
+
+10293 | 00000                      DEG(4,2,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10294:6:
+
+10294 | 00000                      DEG(4,3,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10295:6:
+
+10295 | 00000                      DEG(4,4,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10296:6:
+
+10296 | 00000                      DEG(4,5,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10297:16:
+
+10297 |               .100D 01     A(4,11)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10300:6:
+
+10300 | 00000                      DEG(5,2,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10301:6:
+
+10301 | 00000                      DEG(5,3,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10302:6:
+
+10302 | 00000                      DEG(5,4,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10303:6:
+
+10303 | 00000                      DEG(5,5,1)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10306:6:
+
+10306 | 00000                      DEG(5,2,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10307:6:
+
+10307 | 00000                      DEG(5,3,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10308:6:
+
+10308 | 00000                      DEG(5,4,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10309:6:
+
+10309 | 00000                      DEG(5,5,2)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10311:6:
+
+10311 | 00000                      DEG(5,1,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10313:6:
+
+10313 | 00000                      DEG(5,3,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10314:6:
+
+10314 | 00000                      DEG(5,4,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10315:6:
+
+10315 | 00000                      DEG(5,5,3)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10317:6:
+
+10317 | 00000                      DEG(5,1,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10319:6:
+
+10319 | 00000                      DEG(5,3,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10320:6:
+
+10320 | 00000                      DEG(5,4,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10321:6:
+
+10321 | 00000                      DEG(5,5,4)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10323:6:
+
+10323 | 00000                      DEG(5,1,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10324:6:
+
+10324 | 00000                      DEG(5,2,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10326:6:
+
+10326 | 00000                      DEG(5,4,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10327:6:
+
+10327 | 00000                      DEG(5,5,5)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10329:6:
+
+10329 | 00000                      DEG(5,1,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10330:6:
+
+10330 | 00000                      DEG(5,2,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10332:6:
+
+10332 | 00000                      DEG(5,4,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10333:6:
+
+10333 | 00000                      DEG(5,5,6)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10335:6:
+
+10335 | 00000                      DEG(5,1,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10336:6:
+
+10336 | 00000                      DEG(5,2,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10337:6:
+
+10337 | 00000                      DEG(5,3,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10339:6:
+
+10339 | 00000                      DEG(5,5,7)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10341:6:
+
+10341 | 00000                      DEG(5,1,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10342:6:
+
+10342 | 00000                      DEG(5,2,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10343:6:
+
+10343 | 00000                      DEG(5,3,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10345:6:
+
+10345 | 00000                      DEG(5,5,8)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10347:6:
+
+10347 | 00000                      DEG(5,1,9)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10348:6:
+
+10348 | 00000                      DEG(5,2,9)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10349:6:
+
+10349 | 00000                      DEG(5,3,9)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10350:6:
+
+10350 | 00000                      DEG(5,4,9)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10352:16:
+
+10352 |               .500D 01     A(5,9)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10353:6:
+
+10353 | 00000                      DEG(5,1,10)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10354:6:
+
+10354 | 00000                      DEG(5,2,10)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10355:6:
+
+10355 | 00000                      DEG(5,3,10)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10356:6:
+
+10356 | 00000                      DEG(5,4,10)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10358:16:
+
+10358 |               .200D 01     A(5,10)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10359:6:
+
+10359 | 00000                      DEG(5,1,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10360:6:
+
+10360 | 00000                      DEG(5,2,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10361:6:
+
+10361 | 00000                      DEG(5,3,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10362:6:
+
+10362 | 00000                      DEG(5,4,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10363:6:
+
+10363 | 00000                      DEG(5,5,11)
+      |      1
+Warning: Zero is not a valid statement label at (1)
+681.f:10364:16:
+
+10364 |               .100D 01     A(5,11)
+      |                1
+Error: Invalid character in name at (1)
+681.f:10366:17:
+
+10366 |                1.0D 00     D0(2,1)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10368:17:
+
+10368 |                1.0D 00     D0(2,2)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10370:17:
+
+10370 |                1.0D 00     D0(2,3)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10372:17:
+
+10372 |                1.0D 00     D0(2,4)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10374:17:
+
+10374 |                1.0D 00     D0(2,5)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10375:9:
+
+10375 |        1                       DLSFLG (0 no del. list, 1 del. list)
+      |         1
+Error: Invalid character in name at (1)
+681.f:10376:9:
+
+10376 |        2                       PRTCON (1 ordinary, 2 extended, 3 1+path)
+      |         1
+Error: Invalid character in name at (1)
+681.f:10377:9:
+
+10377 |        1                       ITRFLG (presently unused)
+      |         1
+Error: Invalid character in name at (1)
+681.f:10378:9:
+
+10378 |        2                       PIVFLG (0 wid., 1 scl. wid., 2 max. sm.)
+      |         1
+Error: Invalid character in name at (1)
+681.f:10379:9:
+
+10379 |        1                       JACFLG (0 ordinary, 1 transpose)
+      |         1
+Error: Invalid character in name at (1)
+681.f:10380:9:
+
+10380 |        1                       ADJFLG (0 no expansion/del., 1 exp./del.)
+      |         1
+Error: Invalid character in name at (1)
+681.f:10381:13:
+
+10381 |            .6d0                TOL1   (good vol. ratio. in iteration)
+      |             1
+Error: Invalid character in name at (1)
+681.f:10383:13:
+
+10383 |            0d0                 TOL3   (presently unused)
+      |             1
+Error: Invalid character in name at (1)
+681.f:10384:17:
+
+10384 |                1.0D-05         EPSMIN (domain tolerance times 16)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10385:17:
+
+10385 |                1.0D-10         EPSF   (range tolerance)
+      |                 1
+Error: Invalid character in name at (1)
+681.f:10386:8:
+
+10386 |    10000                       MAXFT  (max. no. calls to inclusion tst.)
+      |        1
+Error: Invalid character in name at (1)
+681.f:10387:9:
+
+10387 |        0                       IECHO  (0 no echo, 1 config., 2 all)
+      |         1
+Error: Invalid character in name at (1)
+681.f:10388:9:
+
+10388 |        1                       IPTFMT (0 lg, 1 med, 2 sh, 3 132)
+      |         1
+Error: Invalid character in name at (1)
+681.f:10390:3:
+
+10390 |  The interval arithmetic routines supplied
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:10391:3:
+
+10391 |  with this package will be used.
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:10393:4:
+
+10393 |  ************************************************************
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10393:5:
+
+10393 |  ************************************************************
+      |     1
+Error: Invalid character in name at (1)
+681.f:10397:3:
+
+10397 |  Generalized bisection package
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:10398:3:
+
+10398 |  Test problem no. 1:  cubic-parabola.........................
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:10399:3:
+
+10399 |  SUCCESSFUL COMPLETION OF BINARY SEARCH.
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:10400:3:
+
+10400 |  After ROOTS:
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:10401:4:
+
+10401 |   Number of roots found:       3
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10402:4:
+
+10402 |   Number of leaves:       6
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10403:4:
+
+10403 |   Number of adjusted boxes:       4
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10404:4:
+
+10404 |   Number of boxes deleted due to redundancy:       2
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10405:4:
+
+10405 |   Maximum binary tree level reached:       4
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10406:4:
+
+10406 |   Maximum stack depth reached:       3
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10407:4:
+
+10407 |   Number of ftest calls:       8
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10408:4:
+
+10408 |   Number of interval function calls to determine the range:      22
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10409:4:
+
+10409 |   Number of Jacobian calls:      21
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10410:4:
+
+10410 |   Number of function calls to do the interval Newton method:      21
+      |    1
+Error: Non-numeric character in statement label at (1)
+681.f:10413:3:
+
+10413 |  LIST OF ROOT-CONTAINING BOXES FOLLOWS:
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:10416:3:
+
+10416 |  BOX NUMBER        1
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:10417:6:
+
+10417 |     Pointer in the linked list       7
+      |      1
+Error: Non-numeric character in statement label at (1)
+681.f:10418:3:
+
+10418 |  Point Newton method succeeded with NITR =       1
+      |   1
+Error: Non-numeric character in statement label at (1)
+681.f:94:72:
+
+   94 |       PROGRAM GENBIS
+      |                                                                        1
+......
+10418 |  Point Newton method succeeded with NITR =       1
+      |                                                                        2
+Error: Two main PROGRAMs at (1) and (2)
+compile_exit=1

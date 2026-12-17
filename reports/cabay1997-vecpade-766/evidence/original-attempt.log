@@ -1,0 +1,11 @@
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccdZZB2q.o: in function `sgefa_':
+linpack.f:(.text+0xd4): undefined reference to `isamax_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: linpack.f:(.text+0x23c): undefined reference to `sscal_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: linpack.f:(.text+0x368): undefined reference to `saxpy_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccdZZB2q.o: in function `sgesl_':
+linpack.f:(.text+0x565): undefined reference to `saxpy_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: linpack.f:(.text+0x747): undefined reference to `saxpy_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: linpack.f:(.text+0x7c7): undefined reference to `sdot_'
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: linpack.f:(.text+0x8e1): undefined reference to `sdot_'
+collect2: error: ld returned 1 exit status
+build_exit=1

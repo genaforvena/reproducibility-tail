@@ -1,0 +1,342 @@
+== fetch: tarball, micromamba
+/work/interval.tar.gz: OK
+== fetch: R and dependencies
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.2 sec)
+Using Cached Shard Index for bioconda/linux-64                                                      ✔ Done
+Using Cached Shard Index for bioconda/noarch                                                        ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.0 sec)
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.2 sec)
+Using Cached Shard Index for bioconda/linux-64                                                      ✔ Done
+Using Cached Shard Index for bioconda/noarch                                                        ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.0 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.5 sec)
+
+Transaction
+
+  Prefix: /work/r
+
+  Updating specs:
+
+   - r-base
+   - r-survival
+   - r-perm
+   - bioconductor-icens
+   - gcc_linux-64
+   - gxx_linux-64
+   - gfortran_linux-64
+   - make
+
+
+  Package                           Version  Build                 Channel           Size
+───────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+───────────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                       4.5  20_gnu                conda-forge     Cached
+  + _r-mutex                          1.0.1  anacondar_1           conda-forge     Cached
+  + binutils_impl_linux-64           2.46.1  bootstrap_h59bd682_3  conda-forge     Cached
+  + binutils_linux-64                2.46.1  bootstrap_h4852527_3  conda-forge     Cached
+  + bioconductor-icens               1.82.0  r45hdfd78af_0         bioconda        Cached
+  + bwidget                          1.10.1  hfc2019e_3            conda-forge     Cached
+  + bzip2                             1.0.8  hda65f42_10           conda-forge     Cached
+  + c-ares                           1.34.9  hebe6cf0_0            conda-forge     Cached
+  + ca-certificates              2026.11.20  hbd8a1cb_0            conda-forge     Cached
+  + cairo                            1.18.6  h3c89d7e_0            conda-forge     Cached
+  + curl                             8.23.0  h4c5f8ca_1            conda-forge     Cached
+  + font-ttf-dejavu-sans-mono          2.37  hab24e00_0            conda-forge     Cached
+  + font-ttf-inconsolata              3.000  h77eed37_0            conda-forge     Cached
+  + font-ttf-source-code-pro          2.038  h77eed37_0            conda-forge     Cached
+  + font-ttf-ubuntu                    0.83  h77eed37_4            conda-forge     Cached
+  + fontconfig                       2.18.4  h4db4eae_0            conda-forge     Cached
+  + fonts-conda-ecosystem                 1  0                     conda-forge     Cached
+  + fonts-conda-forge                     1  hc364b38_1            conda-forge     Cached
+  + fribidi                          1.0.18  h7cc23a3_0            conda-forge     Cached
+  + gcc_impl_linux-64                16.2.0  h9891192_7            conda-forge     Cached
+  + gcc_linux-64                     16.2.0  h0ab548f_4            conda-forge     Cached
+  + gfortran_impl_linux-64           16.2.0  hf930d89_7            conda-forge     Cached
+  + gfortran_linux-64                16.2.0  hf502a2e_4            conda-forge     Cached
+  + graphite2                        1.3.15  h54a6638_1            conda-forge     Cached
+  + gsl                                 2.7  he838d99_0            conda-forge     Cached
+  + gxx_impl_linux-64                16.2.0  h0d273dc_7            conda-forge     Cached
+  + gxx_linux-64                     16.2.0  h223162a_4            conda-forge     Cached
+  + icu                                78.3  py310h44b86e0_2       conda-forge     Cached
+  + kernel-headers_linux-64          6.12.0  he073ed8_6            conda-forge     Cached
+  + keyutils                          1.6.3  h7cc23a3_1            conda-forge     Cached
+  + krb5                             1.22.2  hbc21106_2            conda-forge     Cached
+  + ld_impl_linux-64                 2.46.1  bootstrap_ha15bf96_3  conda-forge     Cached
+  + lerc                              4.3.0  he78707d_0            conda-forge     Cached
+  + libblas                          3.11.0  12_h4a7cf45_openblas  conda-forge     Cached
+  + libcblas                         3.11.0  12_h0358290_openblas  conda-forge     Cached
+  + libcurl                          8.23.0  h4c5f8ca_1            conda-forge     Cached
+  + libdeflate                         1.26  h351257e_0            conda-forge     Cached
+  + libedit                    3.1.20260512  pl5321h373387f_0      conda-forge     Cached
+  + libev                              4.33  h280c20c_3            conda-forge     Cached
+  + libexpat                         2.11.0  hd2095e1_0            conda-forge     Cached
+  + libffi                            3.7.0  h81df57d_1            conda-forge     Cached
+  + libfreetype                      2.14.3  ha770c72_2            conda-forge     Cached
+  + libfreetype6                     2.14.3  h5e6c136_2            conda-forge     Cached
+  + libgcc                           16.2.0  ha9f2e26_7            conda-forge     Cached
+  + libgcc-devel_linux-64            16.2.0  he3ce08f_107          conda-forge     Cached
+  + libgcc-ng                        16.2.0  h69a702a_7            conda-forge     Cached
+  + libgfortran                      16.2.0  h69a702a_7            conda-forge     Cached
+  + libgfortran5                     16.2.0  h6b99dfc_7            conda-forge     Cached
+  + libglib                          2.90.1  hb382ddc_4            conda-forge     Cached
+  + libgomp                          16.2.0  he0feb66_7            conda-forge     Cached
+  + libharfbuzz                      15.0.0  h23af247_0            conda-forge     Cached
+  + libiconv                           1.18  h0cb94f2_3            conda-forge     Cached
+  + libjpeg-turbo                     3.2.1  h7cc23a3_0            conda-forge     Cached
+  + liblapack                        3.11.0  12_h47877c9_openblas  conda-forge     Cached
+  + liblzma                           5.8.3  hb03c661_1            conda-forge     Cached
+  + libnghttp2                       1.71.0  hc5e5977_0            conda-forge     Cached
+  + libopenblas                      0.3.34  pthreads_hf13c14d_2   conda-forge     Cached
+  + libpango                         1.58.2  hce4e988_3            conda-forge     Cached
+  + libpng                           1.6.59  h922cc85_0            conda-forge     Cached
+  + libpsl                           0.23.1  hd9e3e90_1            conda-forge     Cached
+  + libsanitizer                     16.2.0  h3048135_7            conda-forge     Cached
+  + libssh2                          1.11.1  h6154650_1            conda-forge     Cached
+  + libstdcxx                        16.2.0  h934c35e_7            conda-forge     Cached
+  + libstdcxx-devel_linux-64         16.2.0  h86e191b_107          conda-forge     Cached
+  + libtiff                           4.7.2  h0787c44_3            conda-forge     Cached
+  + libuuid                          2.42.4  hcfc3c73_1            conda-forge     Cached
+  + libwebp-base                      1.6.0  hd42ef1d_1            conda-forge     Cached
+  + libxcb                           1.17.0  hb83e432_3            conda-forge     Cached
+  + libzlib                           1.3.2  h25fd6f3_3            conda-forge     Cached
+  + make                              4.4.1  h1114479_4            conda-forge     Cached
+  + ncurses                             6.6  hdb14827_1            conda-forge     Cached
+  + openssl                           3.6.5  h781a0a9_0            conda-forge     Cached
+  + pcre2                             10.49  h8b3dc9c_0            conda-forge     Cached
+  + pixman                           0.46.4  h54a6638_3            conda-forge     Cached
+  + pthread-stubs                       0.4  h7cc23a3_1004         conda-forge     Cached
+  + r-base                            4.5.3  hd9d65d3_6            conda-forge     Cached
+  + r-lattice                        0.23_1  r45hddc5280_0         conda-forge     Cached
+  + r-matrix                          1.7_6  r45h0e4624f_0         conda-forge     Cached
+  + r-perm                          1.0_0.4  r45hc72bb7e_2         conda-forge     Cached
+  + r-survival                       3.8_12  r45hddc5280_0         conda-forge     Cached
+  + readline                            8.3  hd6e31c0_1            conda-forge     Cached
+  + sed                                4.10  h529d415_1            conda-forge     Cached
+  + sysroot_linux-64                   2.39  hc4b9eeb_6            conda-forge     Cached
+  + tk                               8.6.13  noxft_h1df4ec4_4      conda-forge     Cached
+  + tktable                            2.10  h0eb2ad0_11           conda-forge     Cached
+  + tzdata                            2026e  h5d301ff_0            conda-forge     Cached
+  + xorg-libice                       1.1.2  h280c20c_0            conda-forge     Cached
+  + xorg-libsm                        1.2.6  h0d788c3_1            conda-forge     Cached
+  + xorg-libx11                      1.8.14  hb83e432_0            conda-forge     Cached
+  + xorg-libxau                      1.0.12  h7cc23a3_2            conda-forge     Cached
+  + xorg-libxdmcp                     1.1.5  h7cc23a3_2            conda-forge     Cached
+  + xorg-libxext                      1.3.7  h7cc23a3_1            conda-forge     Cached
+  + xorg-libxrender                  0.9.13  h7cc23a3_0            conda-forge     Cached
+  + xorg-libxt                        1.3.1  h7cc23a3_1            conda-forge     Cached
+  + zstd                              1.6.0  h5c3369b_0            conda-forge     Cached
+
+  Summary:
+
+  Install: 95 packages
+
+  Total download: 0 B
+
+───────────────────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking font-ttf-dejavu-sans-mono-2.37-hab24e00_0
+Linking font-ttf-inconsolata-3.000-h77eed37_0
+Linking font-ttf-source-code-pro-2.038-h77eed37_0
+Linking font-ttf-ubuntu-0.83-h77eed37_4
+Linking _r-mutex-1.0.1-anacondar_1
+Linking tzdata-2026e-h5d301ff_0
+Linking kernel-headers_linux-64-6.12.0-he073ed8_6
+Linking libstdcxx-devel_linux-64-16.2.0-h86e191b_107
+Linking libgcc-devel_linux-64-16.2.0-he3ce08f_107
+Linking ca-certificates-2026.11.20-hbd8a1cb_0
+Linking fonts-conda-forge-1-hc364b38_1
+Linking sysroot_linux-64-2.39-hc4b9eeb_6
+Linking fonts-conda-ecosystem-1-0
+Linking libzlib-1.3.2-h25fd6f3_3
+Linking libgomp-16.2.0-he0feb66_7
+Linking ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3
+Linking zstd-1.6.0-h5c3369b_0
+Linking _openmp_mutex-4.5-20_gnu
+Linking binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking binutils_linux-64-2.46.1-bootstrap_h4852527_3
+Linking xorg-libice-1.1.2-h280c20c_0
+Linking xorg-libxau-1.0.12-h7cc23a3_2
+Linking xorg-libxdmcp-1.1.5-h7cc23a3_2
+Linking libev-4.33-h280c20c_3
+Linking keyutils-1.6.3-h7cc23a3_1
+Linking openssl-3.6.5-h781a0a9_0
+Linking ncurses-6.6-hdb14827_1
+Linking libwebp-base-1.6.0-hd42ef1d_1
+Linking bzip2-1.0.8-hda65f42_10
+Linking sed-4.10-h529d415_1
+Linking liblzma-5.8.3-hb03c661_1
+Linking tk-8.6.13-noxft_h1df4ec4_4
+Linking c-ares-1.34.9-hebe6cf0_0
+Linking libgfortran5-16.2.0-h6b99dfc_7
+Linking libiconv-1.18-h0cb94f2_3
+Linking libffi-3.7.0-h81df57d_1
+Linking libuuid-2.42.4-hcfc3c73_1
+Linking fribidi-1.0.18-h7cc23a3_0
+Linking libexpat-2.11.0-hd2095e1_0
+Linking pthread-stubs-0.4-h7cc23a3_1004
+Linking libstdcxx-16.2.0-h934c35e_7
+Linking libgcc-ng-16.2.0-h69a702a_7
+Linking libpng-1.6.59-h922cc85_0
+Linking libdeflate-1.26-h351257e_0
+Linking libjpeg-turbo-3.2.1-h7cc23a3_0
+Linking make-4.4.1-h1114479_4
+Linking libssh2-1.11.1-h6154650_1
+Linking libedit-3.1.20260512-pl5321h373387f_0
+Linking readline-8.3-hd6e31c0_1
+Linking pcre2-10.49-h8b3dc9c_0
+Linking bwidget-1.10.1-hfc2019e_3
+Linking libgfortran-16.2.0-h69a702a_7
+Linking xorg-libsm-1.2.6-h0d788c3_1
+Linking libxcb-1.17.0-hb83e432_3
+Linking graphite2-1.3.15-h54a6638_1
+Linking icu-78.3-py310h44b86e0_2
+Linking libsanitizer-16.2.0-h3048135_7
+Linking lerc-4.3.0-he78707d_0
+Linking libnghttp2-1.71.0-hc5e5977_0
+Linking pixman-0.46.4-h54a6638_3
+Linking libfreetype6-2.14.3-h5e6c136_2
+Linking krb5-1.22.2-hbc21106_2
+Linking libglib-2.90.1-hb382ddc_4
+Linking libopenblas-0.3.34-pthreads_hf13c14d_2
+Linking xorg-libx11-1.8.14-hb83e432_0
+Linking libpsl-0.23.1-hd9e3e90_1
+Linking gcc_impl_linux-64-16.2.0-h9891192_7
+Linking libtiff-4.7.2-h0787c44_3
+Linking libfreetype-2.14.3-ha770c72_2
+Linking libblas-3.11.0-12_h4a7cf45_openblas
+Linking xorg-libxt-1.3.1-h7cc23a3_1
+Linking tktable-2.10-h0eb2ad0_11
+Linking xorg-libxrender-0.9.13-h7cc23a3_0
+Linking xorg-libxext-1.3.7-h7cc23a3_1
+Linking libcurl-8.23.0-h4c5f8ca_1
+Linking gxx_impl_linux-64-16.2.0-h0d273dc_7
+Linking gfortran_impl_linux-64-16.2.0-hf930d89_7
+Linking gcc_linux-64-16.2.0-h0ab548f_4
+Linking fontconfig-2.18.4-h4db4eae_0
+Linking liblapack-3.11.0-12_h47877c9_openblas
+Linking libcblas-3.11.0-12_h0358290_openblas
+Linking curl-8.23.0-h4c5f8ca_1
+Linking gxx_linux-64-16.2.0-h223162a_4
+Linking gfortran_linux-64-16.2.0-hf502a2e_4
+Linking cairo-1.18.6-h3c89d7e_0
+Linking gsl-2.7-he838d99_0
+Linking libharfbuzz-15.0.0-h23af247_0
+Linking libpango-1.58.2-hce4e988_3
+Linking r-base-4.5.3-hd9d65d3_6
+Linking r-lattice-0.23_1-r45hddc5280_0
+Linking r-matrix-1.7_6-r45h0e4624f_0
+Linking r-survival-3.8_12-r45hddc5280_0
+Linking r-perm-1.0_0.4-r45hc72bb7e_2
+Linking bioconductor-icens-1.82.0-r45hdfd78af_0
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate /work/r
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /work/r mycommand
+
+trying URL 'https://cloud.r-project.org/src/contrib/MLEcens_0.1-7.1.tar.gz'
+Content type 'application/x-gzip' length 41087 bytes (40 KB)
+==================================================
+downloaded 40 KB
+
+* installing *source* package ‘MLEcens’ ...
+** this is package ‘MLEcens’ version ‘0.1-7.1’
+** package ‘MLEcens’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 16.2.0-7) 16.2.0’
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794592514817/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c MLEcens_init.c -o MLEcens_init.o
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794592514817/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c canon2real.c -o canon2real.o
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794592514817/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c computeMLE.c -o computeMLE.o
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794592514817/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c real2canon.c -o real2canon.o
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794592514817/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c reduc.c -o reduc.o
+x86_64-conda-linux-gnu-cc -I"/work/r/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/r/include -I/work/r/include -Wl,-rpath-link,/work/r/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/r/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1794592514817/work=/usr/local/src/conda/r-base-4.5.3 -fdebug-prefix-map=/work/r=/usr/local/src/conda-prefix  -c util.c -o util.o
+x86_64-conda-linux-gnu-cc -shared -L/work/r/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/r/lib -Wl,-rpath-link,/work/r/lib -L/work/r/lib -o MLEcens.so MLEcens_init.o canon2real.o computeMLE.o real2canon.o reduc.o util.o -llapack -lblas -lgfortran -lm -lquadmath -L/work/r/lib/R/lib -lR
+installing to /work/Rlib/00LOCK-MLEcens/00new/MLEcens/libs
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (MLEcens)
+
+The downloaded source packages are in
+	‘/tmp/RtmpTb8h23/downloaded_packages’
+MLEcens 0.1.7.1 
+== build interval 0.9-9.6 (authors' code) and run the paper listing
+* installing *source* package ‘interval’ ...
+** this is package ‘interval’ version ‘0.9-9.6’
+** using staged installation
+** R
+** data
+** demo
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (interval)
+== driver run 1
+Loading required package: survival
+Loading required package: perm
+Loading required package: Icens
+Loading required package: MLEcens
+  Interval    Probability
+1    (2,3] 0.285714285714
+2    (5,6] 0.285714285714
+3   (9,10] 0.214285714286
+4  (10,12] 0.214285714286
+  Interval Probability
+1    (2,3]   0.2857143
+2    (5,6]   0.2857143
+3   (9,10]   0.2142857
+4  (10,12]   0.2142857
+interval package version: 0.9.9.6 
+== driver run 2
+Loading required package: survival
+Loading required package: perm
+Loading required package: Icens
+Loading required package: MLEcens
+  Interval    Probability
+1    (2,3] 0.285714285714
+2    (5,6] 0.285714285714
+3   (9,10] 0.214285714286
+4  (10,12] 0.214285714286
+  Interval Probability
+1    (2,3]   0.2857143
+2    (5,6]   0.2857143
+3   (9,10]   0.2142857
+4  (10,12]   0.2142857
+interval package version: 0.9.9.6 
+== done

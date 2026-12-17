@@ -1,0 +1,35 @@
+Iteration: 1 Objective: -50.0177 Mu: 0.5 Step size: 0.16002
+Iteration: 2 Objective: -117.8461 Mu: 1 Step size: 0.066002
+Iteration: 3 Objective: -131.4746 Mu: 1 Step size: 0.041787
+Iteration: 4 Objective: -138.6395 Mu: 1 Step size: 0.032425
+Iteration: 5 Objective: -143.2957 Mu: 1 Step size: 0.025838
+Iteration: 6 Objective: -146.382 Mu: 1 Step size: 0.020836
+Iteration: 7 Objective: -148.4445 Mu: 1 Step size: 0.016923
+Iteration: 8 Objective: -149.8295 Mu: 1 Step size: 0.013811
+Iteration: 9 Objective: -150.7625 Mu: 1 Step size: 0.011309
+Iteration: 10 Objective: -151.3924 Mu: 1 Step size: 0.009282
+Iteration: 11 Objective: -151.8184 Mu: 1 Step size: 0.0076313
+Iteration: 12 Objective: -152.1068 Mu: 1 Step size: 0.0062819
+Iteration: 13 Objective: -152.3021 Mu: 1 Step size: 0.0051759
+Iteration: 14 Objective: -152.4343 Mu: 1 Step size: 0.0042674
+Iteration: 15 Objective: -152.5239 Mu: 1 Step size: 0.0035201
+Iteration: 16 Objective: -152.5845 Mu: 1 Step size: 0.0029048
+Iteration: 17 Objective: -152.6255 Mu: 1 Step size: 0.0023978
+Iteration: 18 Objective: -152.6532 Mu: 1 Step size: 0.0019797
+Iteration: 19 Objective: -152.6718 Mu: 1 Step size: 0.0016348
+Iteration: 20 Objective: -152.6844 Mu: 1 Step size: 0.0013501
+Iteration: 21 Objective: -152.6928 Mu: 1 Step size: 0.0011152
+Iteration: 22 Objective: -152.6984 Mu: 1 Step size: 0.00092117
+warning: using the gnuplot graphics toolkit is discouraged
+
+The gnuplot graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.  Communication with gnuplot
+uses a one-directional pipe and limited information is passed back to the
+Octave interpreter so most changes made interactively in the plot window
+will not be reflected in the graphics properties managed by Octave.  For
+example, if the plot window is closed with a mouse click, Octave will not
+be notified and will not update its internal list of open figure windows.
+The qt toolkit is recommended instead.
+error: thetaIter_num(_,1): out of bound 0 (dimensions are 0x0)
+error: called from
+    RUNME_example1 at line 73 column 1

@@ -1,0 +1,4 @@
+== make F77=gfortran F77OPTS=-O2 -std=legacy Res (Makefile as shipped)
+gfortran -O2 -std=legacy -c driver.f
+make: *** No rule to make target 'src.f', needed by 'src.o'.  Stop.
+make exit=2

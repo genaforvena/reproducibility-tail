@@ -1,0 +1,2 @@
+n=10 seed=1 post_change=4 pre_change_alarm=6 censored=0
+VALUE FET CPM lambda=0.1 delay theta0=0.1 theta1=0.2 tau=300 62

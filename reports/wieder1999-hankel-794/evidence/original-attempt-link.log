@@ -1,0 +1,55 @@
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.o: in function `funk3_':
+driver.f:(.text+0x2b): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.f:(.text+0xf2): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.f:(.text+0x106): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.f:(.text+0x122): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.f:(.text+0x136): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.f:(.text+0x1c3): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.o:driver.f:(.text+0x1e5): more undefined references to `d1mach_' follow
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.o: in function `funk2_':
+driver.f:(.text+0x740): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.o: in function `funk1_':
+driver.f:(.text+0xc15): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.f:(.text+0xc3c): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.o: in function `MAIN__':
+driver.f:(.text+0xd0e): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.f:(.text+0xd1d): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: driver.o:driver.f:(.text+0x1bff): more undefined references to `i1mach_' follow
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dhjnux_':
+src.f:(.text+0x404): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `funint_':
+src.f:(.text+0x1432): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `gper_':
+src.f:(.text+0x18c2): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `errmss_':
+src.f:(.text+0x1a46): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `hnklnm_':
+src.f:(.text+0x1d78): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `funche_':
+src.f:(.text+0x2b7b): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `hankel_':
+src.f:(.text+0x3199): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x31f8): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x46a4): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dhrw_':
+src.f:(.text+0x4bb1): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x4bca): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x4bde): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x4bfa): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x4c0e): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.f:(.text+0x4df6): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o:src.f:(.text+0x4e18): more undefined references to `d1mach_' follow
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `tfunc_':
+src.f:(.text+0x5803): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: src.o: in function `dgamma_':
+src.f:(.text+0x5dc3): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: specfun.o: in function `inthp_':
+specfun.f:(.text+0x75d): undefined reference to `d1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: specfun.o: in function `tbesse_':
+specfun.f:(.text+0x3f10): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: specfun.f:(.text+0x3f1f): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: specfun.o: in function `tinthp_':
+specfun.f:(.text+0x44d1): undefined reference to `i1mach_'
+/work/env16/bin/x86_64-conda-linux-gnu-ld: specfun.f:(.text+0x44e0): undefined reference to `i1mach_'
+collect2: error: ld returned 1 exit status
+link_exit=1

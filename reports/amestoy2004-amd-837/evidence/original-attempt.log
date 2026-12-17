@@ -1,0 +1,70 @@
+( cd Source ; make )
+make[1]: Entering directory '/work/g1/Source'
+cc -O -DNBLAS -I../Include -DDINT -c amd_aat.c -o amd_i_aat.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_1.c -o amd_i_1.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_2.c -o amd_i_2.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_dump.c -o amd_i_dump.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_postorder.c -o amd_i_postorder.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_post_tree.c -o amd_i_post_tree.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_defaults.c -o amd_i_defaults.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_order.c -o amd_i_order.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_control.c -o amd_i_control.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_info.c -o amd_i_info.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_valid.c -o amd_i_valid.o
+cc -O -DNBLAS -I../Include -DDINT -c amd_preprocess.c -o amd_i_preprocess.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_aat.c -o amd_l_aat.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_1.c -o amd_l_1.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_2.c -o amd_l_2.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_dump.c -o amd_l_dump.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_postorder.c -o amd_l_postorder.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_post_tree.c -o amd_l_post_tree.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_defaults.c -o amd_l_defaults.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_order.c -o amd_l_order.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_control.c -o amd_l_control.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_info.c -o amd_l_info.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_valid.c -o amd_l_valid.o
+cc -O -DNBLAS -I../Include -DDLONG -c amd_preprocess.c -o amd_l_preprocess.o
+ar cr ../Lib/libamd.a amd_i_aat.o amd_i_1.o amd_i_2.o amd_i_dump.o amd_i_postorder.o amd_i_post_tree.o amd_i_defaults.o amd_i_order.o amd_i_control.o amd_i_info.o amd_i_valid.o amd_i_preprocess.o amd_l_aat.o amd_l_1.o amd_l_2.o amd_l_dump.o amd_l_postorder.o amd_l_post_tree.o amd_l_defaults.o amd_l_order.o amd_l_control.o amd_l_info.o amd_l_valid.o amd_l_preprocess.o
+ranlib ../Lib/libamd.a
+make[1]: Leaving directory '/work/g1/Source'
+( cd Demo   ; make )
+make[1]: Entering directory '/work/g1/Demo'
+cc -O -DNBLAS -I../Include -DDINT -o amd_simple amd_simple.c ../Lib/libamd.a -lm
+./amd_simple > my_amd_simple.out
+diff amd_simple.out my_amd_simple.out
+cc -O -DNBLAS -I../Include -DDINT -o amd_demo amd_demo.c ../Lib/libamd.a -lm
+./amd_demo > my_amd_demo.out
+diff amd_demo.out my_amd_demo.out
+cc -O -DNBLAS -I../Include -DDINT -o amd_demo2 amd_demo2.c ../Lib/libamd.a -lm
+./amd_demo2 > my_amd_demo2.out
+diff amd_demo2.out my_amd_demo2.out
+make[1]: Leaving directory '/work/g1/Demo'
+cat Doc/License
+AMD Version 1.1 (Jan. 21, 2004),  Copyright (c) 2004 by Timothy A.
+Davis, Patrick R. Amestoy, and Iain S. Duff.  All Rights Reserved.
+
+AMD License:
+
+    Your use or distribution of AMD or any modified version of
+    AMD implies that you agree to this License.
+
+    THIS MATERIAL IS PROVIDED AS IS, WITH ABSOLUTELY NO WARRANTY
+    EXPRESSED OR IMPLIED.  ANY USE IS AT YOUR OWN RISK.
+
+    Permission is hereby granted to use or copy this program, provided
+    that the Copyright, this License, and the Availability of the original
+    version is retained on all copies.  User documentation of any code that
+    uses AMD or any modified version of AMD code must cite the
+    Copyright, this License, the Availability note, and "Used by permission."
+    Permission to modify the code and to distribute modified code is granted,
+    provided the Copyright, this License, and the Availability note are
+    retained, and a notice that the code was modified is included.  This
+    software was developed with support from the National Science Foundation,
+    and is provided to you free of charge.
+
+Availability:
+
+    http://www.cise.ufl.edu/research/sparse/amd
+lib_exit=0
+make: 'amd_demo' is up to date.
+demo_exit=0

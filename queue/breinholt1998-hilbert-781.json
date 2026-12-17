@@ -1,0 +1,83 @@
+{
+  "paper": {
+    "title": "Generating Hilbert's Space-Filling Curves by Recursion",
+    "authors": [
+      "Greg Breinholt",
+      "Christoph Schierz",
+      "H. Krueger"
+    ],
+    "year": 1998,
+    "venue": "ACM Transactions on Mathematical Software 24(2), June 1998, p. 184 (TOMS Algorithm 781)",
+    "doi": null,
+    "url": "https://netlib.org/toms/781.gz"
+  },
+  "code": {
+    "url": "https://netlib.org/toms/781.gz",
+    "archive": "sha256 169bd8ff5244adecfb3c234aeddc660796a54a3e91af72d4c639d616f5ca8c7b (fetched 2026-12-17, 1884 bytes)",
+    "commit": "Netlib TOMS archive 781.gz",
+    "note": "The archive includes Src/C/Sp/src.c, data, and Res. Feed the fixed data (16, resolution 1, then -1) to the program; it recursively generates and prints the Hilbert coordinates. Compare its coordinate lines with the shipped Res transcript. The paper is paywalled and was not read."
+  },
+  "field": "numerics (space-filling curves, computational geometry)",
+  "stack": "C/C++",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "location": "The shipped Src/C/Sp/Res transcript in 781.gz, generated from the adjacent data input (width 16, resolution 1). The 256 coordinate pairs appear between the driver's prompts.",
+    "reference": {
+      "file": "Src/C/Sp/Res (member of 781.gz)",
+      "sha256": "44b15bfa7e6089afa6843860099fdb762b897a4b30e1248703b2cf5ca4a271c3",
+      "archive": "netlib.org/toms/781.gz sha256 169bd8ff5244adecfb3c234aeddc660796a54a3e91af72d4c639d616f5ca8c7b"
+    },
+    "metric": "Exact integer summaries of the generated coordinate sequence: pair count, sum of x, sum of y, and points 128 and 129 (one-based), compared with the shipped Res.",
+    "paper_value": "Not used: the paper is paywalled and was not read.",
+    "values": [
+      {
+        "name": "Hilbert coordinate count",
+        "paper": 256,
+        "tol_abs": 0
+      },
+      {
+        "name": "Hilbert sum of x",
+        "paper": 1920,
+        "tol_abs": 0
+      },
+      {
+        "name": "Hilbert sum of y",
+        "paper": 1920,
+        "tol_abs": 0
+      },
+      {
+        "name": "Hilbert point 128 x",
+        "paper": 7,
+        "tol_abs": 0
+      },
+      {
+        "name": "Hilbert point 128 y",
+        "paper": 8,
+        "tol_abs": 0
+      },
+      {
+        "name": "Hilbert point 129 x",
+        "paper": 8,
+        "tol_abs": 0
+      },
+      {
+        "name": "Hilbert point 129 y",
+        "paper": 8,
+        "tol_abs": 0
+      }
+    ],
+    "tolerance": {
+      "rel": null,
+      "abs": 0,
+      "basis": "Fixed before the formal rerun from the authors' shipped transcript. Coordinates and all registered summaries are integers, so the exact expected values admit no rounding tolerance."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute: one C compile and one run that prints 256 coordinates.",
+    "data_size": "None beyond the archive; the fixed input is three integers.",
+    "data_licence": "No external data. The source and reference are distributed in the Netlib TOMS archive; no separate data licence is stated."
+  },
+  "why": "The archive ships a fixed input and the transcript of the recursive computation; the code must compute the Hilbert coordinate ordering rather than echoing its input.",
+  "registered": "2026-12-17T08:59:00Z"
+}

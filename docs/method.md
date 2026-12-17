@@ -118,6 +118,12 @@ or environment confirms it. Wording is "could not reproduce under conditions X" 
 the evidence linked. Contact with authors (issues, pull requests) is drafted by the
 rerun mind and sent only after a human has reviewed the tone.
 
+For numeric point claims, G4 compares the absolute distance from the registered value
+with `tol_abs`; a value outside tolerance is a mismatch even when it is smaller or
+otherwise more favorable. A paper that reports only a bound cannot be treated as a
+point claim for which every value satisfying the bound reproduces; use an eligible
+shipped artifact reference, or reject it as `no-numeric-claim`.
+
 ## Filling gaps in the artifact
 
 Old artifacts are often incomplete: the command, seed or analysis behind a claim is

@@ -17,14 +17,13 @@
         "name": "largest_eigenvalue",
         "paper": -0.45337250664946,
         "tol_abs": 5e-10,
-        "ours": -0.333353294195886
+        "ours": null
       }
     ]
   },
   "basis": "reimplemented",
-  "verdict": "not-reproduced",
-  "cause": "numerical-discrepancy",
-  "attempt": "The authors' archive fetch failed (DNS; log retained), so the printed p. 134 matrix was reimplemented. Before the latest (6,1) correction, Jacobi diagonalization and shifted-power iteration both returned -0.333353294195886, not the registered -0.45337250664946; a 60-digit Decimal pass returned -0.333353294195885900314754785786681728206288841531952561229527. Those outputs are not post-correction confirmation. A 40-digit Decimal diagnostic on the printed first eigenvector gives max absolute residual 0.050460094660530372983337352301562; this supersedes an earlier unsupported 0.1088 figure. The exact command, input hashes, peer-reported rerun details and residual components are retained in evidence/independent-rerun-audit.md. The difference in the earlier eigenvalue output was 0.120019212298574, far outside 5e-10.",
+  "verdict": "blocked",
+  "attempt": "The authors' archive fetch failed (DNS; log retained), so the printed p. 134 matrix was reimplemented. Historical passes on the pre-correction (6,1) input returned -0.333353294195886 by double precision and -0.333353294195885900314754785786681728206288841531952561229527 by 60-digit Decimal. Those outputs do not establish a value or verdict for the corrected input. A 40-digit Decimal diagnostic on the printed first eigenvector gives max absolute residual 0.050460094660530372983337352301562; this supersedes an earlier unsupported 0.1088 figure. The exact command, input hashes, peer-reported rerun details and residual components are retained in evidence/independent-rerun-audit.md. Confirmation of the corrected input is pending a sandbox rerun after disk-floor is GREEN.",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
@@ -40,10 +39,10 @@
   "gates": {
     "G1": "pass",
     "G2": "pass",
-    "G3": "pass",
+    "G3": "na",
     "G5": "na",
-    "G6": "pass",
-    "cross_check": "The recorded G3/G6 passes are from runs before the latest (6,1) correction and do not confirm the corrected input; post-correction sandbox confirmation is pending. A 40-digit Decimal residual diagnostic gives max absolute residual 0.050460094660530372983337352301562; details and hashes are in evidence/independent-rerun-audit.md."
+    "G6": "na",
+    "cross_check": "Historical numerical passes and the recorded G3/G6 statuses predate the latest (6,1) correction. They do not confirm the corrected input. The verdict is blocked pending a post-correction sandbox rerun after disk-floor is GREEN. A 40-digit Decimal residual diagnostic gives max absolute residual 0.050460094660530372983337352301562; details and hashes are in evidence/independent-rerun-audit.md."
   },
   "recipe": "reports/aaka1969-sockittome-eigenvalue/recipe.sh",
   "queue_commit": "2d8fa86e3852d851ade650b65af630d80b1ea284",

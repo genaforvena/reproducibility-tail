@@ -13,8 +13,8 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 119 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 17 |
-| X | not reproduced, cause diagnosed | 15 |
-| - | blocked or not yet run | 68 |
+| X | not reproduced, cause diagnosed | 14 |
+| - | blocked or not yet run | 69 |
 
 By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 59
 By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 23, Python 2, R 38, not-stated 15, other 4
@@ -292,7 +292,7 @@ Authors' original artifact, among all attempted papers: failed 158 (did not run)
 
 | paper | field · year · stack | claim | paper value ± tol | our value | Δ | margin | basis | gates G1 G2 G3 G5 | grade | verdict | last replay |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [aaka1969-sockittome-eigenvalue](reports/aaka1969-sockittome-eigenvalue/result.md) | physics · 1969 · Fortran | Printed p. 134, TEST RUN OUTPUT: first listed eigenvalue of the paper's 7x7 matrix is -0.45337250664946; absolute tolerance 5e-10 fixed in the queue before the rerun. (largest_eigenvalue) | -0.453373 ± 5e-10 | -0.333353 | 0.120019 | 24003842491% ⚠ | reimplemented | ✓ ✓ ✓ · | X | not-reproduced | never clean |
+| [aaka1969-sockittome-eigenvalue](reports/aaka1969-sockittome-eigenvalue/result.md) | physics · 1969 · Fortran | Printed p. 134, TEST RUN OUTPUT: first listed eigenvalue of the paper's 7x7 matrix is -0.45337250664946; absolute tolerance 5e-10 fixed in the queue before the rerun. (largest_eigenvalue) | -0.453373 ± 5e-10 | – | – | – | reimplemented | ✓ ✓ · · | - | blocked | never clean |
 | [abernathy1993-finv-724](reports/abernathy1993-finv-724/result.md) | numerics · 1993 · Fortran | FINV(M=10, N=10, P=0.9), the cell in row N = 10, column M = 10 of the P = 0.90 table in the archive's printed TEST driver output: 0.23226039E+001. Registered by scout from the artifact's own printed output, not a paper table. Tolerance 2e-7 absolute, fixed before any run. (FINV_M10_N10_P090) [shipped reference output] | 2.3226 ± 2e-07 | 2.3226 | 0 | 0% | patched | ✓ · ✓ ✓ | B | reproduced | 2026-12-13 ok |
 | [ackland2011-moldy-aeju](reports/ackland2011-moldy-aeju/result.md) | physics · 2011 · Fortran | Section 6.2 and Table 3, p. 23: molecular-statics vacancy formation energy for α-iron, E_f^v = 1.72 eV. (α-iron vacancy formation energy E_f^v) | 1.72 ± 0.005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [adams1980-fishpack-hw3crt-error](reports/adams1980-fishpack-hw3crt-error/result.md) | numerics · 1980 · Fortran | Maximum absolute discretization error in the authors' HW3CRT example on the stated 10×40×15 grid, checked against its shipped CDC 7600 reference. (HW3CRT example maximum discretization error) [shipped reference output] | 0.00964802 ± 5e-08 | 0.009648 | -2e-08 | 40% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-13 ok |
@@ -740,7 +740,7 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | missing-code | 1 |
 | missing-data | 1 |
 | unstated-parameter | 10 |
-| numerical-discrepancy | 15 |
+| numerical-discrepancy | 14 |
 | nondeterminism | 0 |
 | platform | 1 |
 | other | 9 |

@@ -116,6 +116,17 @@
       "why": "agrees with the record",
       "log": "reports/brown1996-lldrlf-762/evidence/replay-2026-12-04T115413Z.log",
       "seconds": 70
+    },
+    {
+      "utc": "2026-12-18T21:54:32Z",
+      "kind": "clean",
+      "values": {
+        "logf_W-1000": -1418.0151734062165
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/brown1996-lldrlf-762/evidence/replay-2026-12-18T215432Z.log",
+      "seconds": 61
     }
   ]
 }

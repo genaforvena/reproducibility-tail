@@ -67,6 +67,17 @@
       "why": "agrees with the record",
       "log": "reports/buehler2014-chaplin-aetc/evidence/replay-2026-12-02T172732Z.log",
       "seconds": 45
+    },
+    {
+      "utc": "2026-12-18T22:07:50Z",
+      "kind": "clean",
+      "values": {
+        "hpl4_real": 0.07785614184831391
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/buehler2014-chaplin-aetc/evidence/replay-2026-12-18T220750Z.log",
+      "seconds": 50
     }
   ],
   "patch": {

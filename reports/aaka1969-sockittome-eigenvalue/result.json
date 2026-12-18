@@ -17,13 +17,13 @@
         "name": "largest_eigenvalue",
         "paper": -0.45337250664946,
         "tol_abs": 5e-10,
-        "ours": null
+        "ours": -0.333353294195808
       }
     ]
   },
   "basis": "reimplemented",
-  "verdict": "blocked",
-  "attempt": "The authors' archive fetch failed (DNS; log retained), so the printed p. 134 matrix was reimplemented. Historical passes on the pre-correction (6,1) input returned -0.333353294195886 by double precision and -0.333353294195885900314754785786681728206288841531952561229527 by 60-digit Decimal. Those outputs do not establish a value or verdict for the corrected input. A 40-digit Decimal diagnostic on the printed first eigenvector gives max absolute residual 0.050460094660530372983337352301562; this supersedes an earlier unsupported 0.1088 figure. The exact command, input hashes, peer-reported rerun details and residual components are retained in evidence/independent-rerun-audit.md. Confirmation of the corrected input is pending a sandbox rerun after disk-floor is GREEN.",
+  "verdict": "not-reproduced",
+  "attempt": "The authors\u2019 archive fetch failed (DNS; log retained), so the printed p. 134 matrix was reimplemented. After correcting matrix entry (6,1) to +5.0997761006E-02, the sandbox recipe returned -0.333353294195808 twice. The independent 60-digit Decimal shifted-power pass returned -0.333353294195808228629108894109886634165179187596920861147435. Both differ from the registered -0.45337250664946 by about 0.12001921245, outside tolerance 5e-10. Historical outputs on the pre-correction input are retained but are not used to support this verdict.",
   "original_attempt": {
     "tried": true,
     "outcome": "failed",
@@ -31,18 +31,19 @@
     "log": "reports/aaka1969-sockittome-eigenvalue/evidence/original-fetch.log"
   },
   "second_pass": {
-    "description": "Different numerical environment: 60-digit Python Decimal shifted-power iteration over the printed matrix entries, independently implemented from the double-precision Jacobi and shifted-power pass.",
+    "description": "Different numerical method and precision: 60-digit Python Decimal shifted-power iteration over the corrected printed matrix entries.",
     "command": "python_code=$(cat reports/aaka1969-sockittome-eigenvalue/impl/eigenvalue.py); tools/sandbox.sh aaka1969-sockittome-eigenvalue -- python3 -c \"$python_code\" --decimal",
-    "value": -0.3333532941958859,
-    "log": "reports/aaka1969-sockittome-eigenvalue/evidence/pass5-decimal.log"
+    "value": -0.3333532941958082,
+    "value_text": "-0.333353294195808228629108894109886634165179187596920861147435",
+    "log": "reports/aaka1969-sockittome-eigenvalue/evidence/pass9-corrected-decimal.log"
   },
   "gates": {
     "G1": "pass",
     "G2": "pass",
-    "G3": "na",
+    "G3": "pass",
     "G5": "na",
-    "G6": "na",
-    "cross_check": "Historical numerical passes and the recorded G3/G6 statuses predate the latest (6,1) correction. They do not confirm the corrected input. The verdict is blocked pending a post-correction sandbox rerun after disk-floor is GREEN. A 40-digit Decimal residual diagnostic gives max absolute residual 0.050460094660530372983337352301562; details and hashes are in evidence/independent-rerun-audit.md."
+    "G6": "pass",
+    "cross_check": "The corrected-input recipe printed -0.333353294195808 in two same-environment runs (pass8 and pass10). A separate 60-digit Decimal shifted-power route returned -0.333353294195808228629108894109886634165179187596920861147435 (pass9). The methods agree on the computed value; each differs from the frozen paper value outside tolerance. The evidence establishes a numerical discrepancy for the transcribed matrix, but does not identify whether the paper\u2019s matrix, listed spectrum, or their association contains the error."
   },
   "recipe": "reports/aaka1969-sockittome-eigenvalue/recipe.sh",
   "queue_commit": "2d8fa86e3852d851ade650b65af630d80b1ea284",
@@ -64,7 +65,11 @@
     "reports/aaka1969-sockittome-eigenvalue/evidence/pass7-final-recipe.log",
     "reports/aaka1969-sockittome-eigenvalue/note-to-scout.md",
     "reports/aaka1969-sockittome-eigenvalue/evidence/independent-rerun-audit.md",
-    "reports/aaka1969-sockittome-eigenvalue/evidence/printed-eigenvector-residual.py"
+    "reports/aaka1969-sockittome-eigenvalue/evidence/printed-eigenvector-residual.py",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass8-corrected-input.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass9-corrected-decimal.log",
+    "reports/aaka1969-sockittome-eigenvalue/evidence/pass10-corrected-repeat.log"
   ],
-  "replayed": []
+  "replayed": [],
+  "cause": "numerical-discrepancy"
 }

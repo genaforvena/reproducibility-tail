@@ -42,6 +42,13 @@ Before running a recipe, check the plant's capacity signal with
 `mishe signal show disk-floor`. If it is RED, leave runs paused. After it is
 GREEN, confirm the live free space with `python3 checks/disk-floor.py --repo .`
 and retry only when the check reports at least 60 GiB free.
+The host owner controls shared-drive capacity and decides when it is safe to
+restore space; do not delete files owned by another plant or person. For work
+inside this plant, the rerun mind resumes the existing oldest eligible queue
+entry (or a due clean replay) when `disk-floor` becomes GREEN, then verifies
+the live free-space check before running. No new queue entry is needed for
+work already recorded in `queue/` or `reports/`. A person running a recipe
+outside the plant can retry it themselves after both checks pass.
 The sandbox writes paper-specific working files to
 `/mnt/mishe-scratch/reproducibility-tail/<paper-id>` and the recipe records logs
 and evidence under `reports/<paper-id>/evidence/`. A recipe may use the sandbox's

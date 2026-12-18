@@ -82,6 +82,17 @@
       "why": "agrees with the record",
       "log": "reports/busa2005-arvo-adul/evidence/replay-2026-12-02T030349Z.log",
       "seconds": 0
+    },
+    {
+      "utc": "2026-12-18T22:29:00Z",
+      "kind": "clean",
+      "values": {
+        "three_sphere_union_volume": 144.3669682217155
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/busa2005-arvo-adul/evidence/replay-2026-12-18T222900Z.log",
+      "seconds": 0
     }
   ]
 }

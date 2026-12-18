@@ -81,6 +81,17 @@
       "why": "agrees with the record",
       "log": "reports/businger1969-csvd-358/evidence/replay-2026-12-01T093536Z.log",
       "seconds": 64
+    },
+    {
+      "utc": "2026-12-18T23:34:17Z",
+      "kind": "clean",
+      "values": {
+        "TEST01 largest singular value": 2.43285
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/businger1969-csvd-358/evidence/replay-2026-12-18T233417Z.log",
+      "seconds": 59
     }
   ],
   "patch": {

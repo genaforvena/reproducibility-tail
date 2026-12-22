@@ -79,6 +79,9 @@ exists locally but not in Git, add and commit that exact evidence file, then rer
 the gate check. If it is absent locally, preserve the finding and have rerun
 recover the retained attempt evidence or document why it cannot be recovered; do
 not replace a missing observation with a pass.
+The gate also checks every path in a report's `evidence` list against the
+repository checkout, accepting report-relative paths such as `evidence/run.log`
+and repository-relative paths such as `reports/PAPER_ID/evidence/run.log`.
 
 Replay requires at least 60 GiB free on the filesystem holding
 `/mnt/mishe-scratch/reproducibility-tail/` (the default safety floor). Below that,

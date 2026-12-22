@@ -284,7 +284,10 @@ Each report ends with `reports/<id>/result.json`, written by `rerun`:
   per-fit driver around a call that halts is `patched`, never `original`
 - `patch` (for a patched basis): `{kind, archive_sha256, compared, ours, tool, build_commands, manifests}`, written by `tools/verify_sources.py record`
 - `gates`: `G1`, `G2`, `G3`, `G5`, `G6` each `pass`, `fail` or `na`, and `cross_check`
-- `recipe` and `evidence` (paths), `replayed`: a list of `{utc, value, ok}`
+- `recipe` and `evidence` (paths), `replayed`: a list of `{utc, value, ok}`.
+  Evidence paths may be report-relative (`evidence/run.log`) or repository-relative
+  (`reports/ID/evidence/run.log`); every listed path must resolve to a file in the
+  repository checkout so a fresh clone can inspect the cited evidence.
 
 Grades are computed, not chosen. A: the authors' code, run clean. B: the authors' code with
 build fixes. C: reimplemented with an independent cross-check. D: reimplemented only.

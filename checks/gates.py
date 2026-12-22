@@ -162,6 +162,37 @@ def extraction_problems(repo: Path, rid: str, r: dict, qrel) -> list[str]:
     return bad
 
 
+def evidence_problems(repo: Path, rid: str, r: dict) -> list[str]:
+    """Every listed evidence path must resolve to a file in this checkout."""
+    evidence = r.get("evidence")
+    if not isinstance(evidence, list):
+        return []
+    bad: list[str] = []
+    root = repo.resolve()
+    report = root / "reports" / rid
+    for item in evidence:
+        if not isinstance(item, str) or not item.strip():
+            bad.append(f"{rid}: evidence entries must be non-empty repository paths, got {item!r}")
+            continue
+        rel = Path(item)
+        if rel.is_absolute():
+            bad.append(f"{rid}: evidence path must be relative to the repository: {item}")
+            continue
+        # Existing records use both report-relative paths (evidence/foo.log) and
+        # repository-relative paths (reports/ID/evidence/foo.log, queue/foo.json).
+        root_relative = bool(rel.parts) and rel.parts[0] in ("reports", "queue")
+        target = root / rel if root_relative else report / rel
+        resolved = target.resolve()
+        try:
+            resolved.relative_to(root)
+        except ValueError:
+            bad.append(f"{rid}: evidence path escapes the repository: {item}")
+            continue
+        if not resolved.is_file():
+            bad.append(f"{rid}: evidence file missing from repository: {item}")
+    return bad
+
+
 def violations(repo: Path) -> list[str]:
     bad: list[str] = []
     reports = repo / "reports"
@@ -178,6 +209,7 @@ def violations(repo: Path) -> list[str]:
         except ValueError as exc:
             bad.append(f"{rid}: result.json unreadable: {exc}")
             continue
+        bad.extend(evidence_problems(repo, rid, r))
         values = r.get("claim", {}).get("values")
         if not isinstance(values, list) or not values:
             bad.append(f"{rid}: claim.values missing")

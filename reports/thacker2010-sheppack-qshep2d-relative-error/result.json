@@ -62,5 +62,12 @@
     "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/recipe-run-1.log",
     "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/recipe-run-2.log"
   ],
-  "replayed": []
+  "replayed": [],
+  "second_pass": {
+    "description": "Independent clean build of the authors’ test target with -O2 added; it completed normally and returned the same RQ metric.",
+    "command": "See evidence/run-gnu-fortran-16.2.0-O2.log for the fresh build and run.",
+    "environment": "GNU Fortran 16.2.0, documented flags plus -O2; sandbox; authors’ test_qshep2d target.",
+    "value": 1.5,
+    "log": "reports/thacker2010-sheppack-qshep2d-relative-error/evidence/run-gnu-fortran-16.2.0-O2.log"
+  }
 }

@@ -42,5 +42,15 @@
   },
   "recipe": "reports/wieder1995-sbgbbg-adaf/recipe.sh",
   "evidence": "reports/wieder1995-sbgbbg-adaf/evidence",
-  "replayed": []
+  "replayed": [],
+  "second_pass": {
+    "description": "Independent confirmation after rebuilding the same extracted authors’ source with GNU Fortran 16.2.0 at -O0; the output matches the -O2 pass.",
+    "command": "See recipe.sh O0 build path and evidence/pass2-o0.txt; produced output is pass2-o0-phipsi.out.",
+    "environment": "GNU Fortran 16.2.0, -O0; same extracted source and included sample inputs, sandbox.",
+    "value": 536260000.0,
+    "logs": [
+      "reports/wieder1995-sbgbbg-adaf/evidence/pass2-o0.txt",
+      "reports/wieder1995-sbgbbg-adaf/evidence/pass2-o0-phipsi.out"
+    ]
+  }
 }

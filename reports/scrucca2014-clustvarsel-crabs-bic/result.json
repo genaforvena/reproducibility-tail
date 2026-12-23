@@ -53,5 +53,15 @@
     "reports/scrucca2014-clustvarsel-crabs-bic/evidence/recipe-value-filter-error.log",
     "reports/scrucca2014-clustvarsel-crabs-bic/evidence/mclust-4.3.1-fetch-failure.txt"
   ],
-  "replayed": []
+  "replayed": [],
+  "second_pass": {
+    "description": "Independent confirmation with R 4.4.2; the patched authors’ package call returned the same BIC value outside the registered tolerance as the R 4.4.3 pass.",
+    "command": "R CMD INSTALL /work/clustvarsel_2.0.tar.gz followed by the paper call clustvarsel(X, G=1:5, direction=\"forward\"); full invocation is in recipe.sh.",
+    "environment": "R 4.4.2 runtime with the recorded package environment; sandbox.",
+    "value": -2661.0676677379702,
+    "logs": [
+      "reports/scrucca2014-clustvarsel-crabs-bic/evidence/environment-install-alt.log",
+      "reports/scrucca2014-clustvarsel-crabs-bic/evidence/alternative-attempt.log"
+    ]
+  }
 }

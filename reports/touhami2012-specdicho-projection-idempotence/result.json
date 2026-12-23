@@ -55,5 +55,15 @@
     "reports/touhami2012-specdicho-projection-idempotence/evidence/full-precision-diagnostic-thread1.log",
     "reports/touhami2012-specdicho-projection-idempotence/impl/octave-explicit.txt"
   ],
-  "replayed": []
+  "replayed": [],
+  "second_pass": {
+    "description": "Independent environment check of the authors’ driver with OPENBLAS_NUM_THREADS=1; the printed and full-precision projection idempotence values remain outside tolerance.",
+    "command": "See recipe.sh run_driver invocation with OPENBLAS_NUM_THREADS=1; complete output and diagnostic retained in the cited logs.",
+    "environment": "GNU Octave 10.3.0, OPENBLAS_NUM_THREADS=1; same archived source and driver in sandbox.",
+    "value": 1.6569104574655304e-15,
+    "logs": [
+      "reports/touhami2012-specdicho-projection-idempotence/evidence/alternate-thread-environment.log",
+      "reports/touhami2012-specdicho-projection-idempotence/evidence/full-precision-diagnostic-thread1.log"
+    ]
+  }
 }

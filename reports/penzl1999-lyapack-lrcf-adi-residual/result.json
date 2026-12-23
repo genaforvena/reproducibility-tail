@@ -67,5 +67,15 @@
     "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/recipe-pass1.log",
     "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/recipe-pass2.log"
   ],
-  "replayed": []
+  "replayed": [],
+  "second_pass": {
+    "description": "Independent confirmation in GNU Octave 10.3.0; the authors’ demo plus compatibility shim produced a different out-of-tolerance residual from the pinned Octave 8.4.0 recipe environment.",
+    "command": "Run of demo_l1 in the sandbox with GNU Octave 10.3.0; installation record and output are retained in the cited logs.",
+    "environment": "GNU Octave 10.3.0 from conda-forge; sandbox; authors’ demo and the documented flops compatibility shim.",
+    "value": 2.609518e-07,
+    "logs": [
+      "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/toolchain-install.log",
+      "reports/penzl1999-lyapack-lrcf-adi-residual/evidence/patched-run-1.log"
+    ]
+  }
 }

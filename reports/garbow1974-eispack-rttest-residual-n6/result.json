@@ -65,5 +65,12 @@
     "reports/garbow1974-eispack-rttest-residual-n6/evidence/FILE39",
     "reports/garbow1974-eispack-rttest-residual-n6/evidence/FILE40"
   ],
-  "replayed": []
+  "replayed": [],
+  "second_pass": {
+    "description": "Independent build of the authors’ EISPACK driver at -O0; it returned the same order-6 residual statistic as the -O2 pass.",
+    "command": "See evidence/run-o0.log; the report records the compiler and -O0 build in result.md.",
+    "environment": "GNU Fortran 16.2.0, -O0; sandbox; same authors’ driver, input and pinned fetched routines.",
+    "value": 0.041,
+    "log": "reports/garbow1974-eispack-rttest-residual-n6/evidence/run-o0.log"
+  }
 }

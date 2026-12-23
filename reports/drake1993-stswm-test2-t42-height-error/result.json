@@ -80,5 +80,12 @@
       "mid": "reports/drake1993-stswm-test2-t42-height-error/evidence/manifest.mid",
       "post": "reports/drake1993-stswm-test2-t42-height-error/evidence/manifest.post"
     }
+  },
+  "second_pass": {
+    "description": "Independent confirmation with the same authors’ model and pinned GNU Fortran 16.2.0, rebuilt with -O2 -fno-align-commons instead of the first pass flags; the full five-day run reached step 480 and returned the same height L2 error.",
+    "command": "See recipe.sh second build command (make MACHINE=sun ... SUNFFLAGS=\"-O2 -fno-align-commons -fdefault-real-8 -fno-range-check -std=legacy -ffixed-line-length-none -fallow-argument-mismatch\" ...); run output retained in pass2-fno-align.stdout.",
+    "environment": "GNU Fortran 16.2.0; -O2 -fno-align-commons; sandbox; same pinned archive and inputs.",
+    "value": 1.281415471e-11,
+    "log": "reports/drake1993-stswm-test2-t42-height-error/evidence/pass2-fno-align.stdout"
   }
 }

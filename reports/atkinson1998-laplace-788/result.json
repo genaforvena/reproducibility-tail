@@ -75,8 +75,11 @@
     }
   },
   "second_pass": {
-    "description": "Different environment: -O0 build with no source patch to d1mach beyond the authors' documented block, and a bounds/NaN-init checked build (-fcheck=all -finit-real=snan). Same value to 11 digits, plus the analytic check above.",
-    "value": -0.77655687809
+    "description": "Independent confirmation from fresh -O0 and bounds/NaN-initialized builds; both completed with the same value. The existing analytic check is separately recorded in diagnostics.",
+    "command": "See evidence/diagnostic-O0-and-checks.txt for the two diagnostic build and run commands and successful output.",
+    "environment": "GNU Fortran 16.2.0; -O0 and -O0 -g -fcheck=all -finit-real=snan; fresh build directories; sandbox.",
+    "value": -0.77655687809,
+    "log": "reports/atkinson1998-laplace-788/evidence/diagnostic-O0-and-checks.txt"
   },
   "queue_commit": "28eb8ad",
   "recipe": "reports/atkinson1998-laplace-788/recipe.sh",

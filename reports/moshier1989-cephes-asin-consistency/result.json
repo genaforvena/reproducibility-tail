@@ -67,5 +67,12 @@
     "confirmation_flags": "-O0 -Wall -fno-builtin -Disfinite=cephes_isfinite",
     "sandbox": "tools/sandbox.sh; bwrap, no network after archive fetch"
   },
-  "replayed": []
+  "replayed": [],
+  "second_pass": {
+    "description": "Independent optimized-flag environment check: the focused authors-source probe compiled at -O0 after the -O2 pass and returned the same value.",
+    "command": "See recipe.sh command building asin_probe-o0 and running it to evidence/pass2.txt.",
+    "environment": "GNU C 13.3.0, -O0; Linux x86_64; sandbox; same archived CEphes sources and probe inputs.",
+    "value": 2.9901596823127377e-16,
+    "log": "reports/moshier1989-cephes-asin-consistency/evidence/pass2.txt"
+  }
 }

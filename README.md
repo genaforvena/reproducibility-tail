@@ -71,6 +71,12 @@ To check the report's gates against a fresh clone, run:
 python3 checks/gates.py --repo .
 ```
 
+The command prints `GATE CHECK PASSED` and exits 0 when no findings remain. It
+prints `GATE CHECK FAILED` with the finding count and exits 2 when a report or
+evidence-path check fails; findings that do not belong to a numbered gate are
+listed under `Other findings`. Exit 3 means the checker could not run because of
+an input or system error.
+
 For a G1 finding that says the original-attempt log is missing, check
 `original_attempt.log` in that report's `result.json`. The referenced log must be
 present at that path in the clone. Logs cited as original-attempt evidence are

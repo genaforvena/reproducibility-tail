@@ -316,7 +316,8 @@ def main(argv=None) -> int:
             gate = next((g for g in gates if f": {g} " in finding), None)
             (grouped[gate] if gate else other).append(finding)
 
-        print(f"Gate summary ({records} result records present):")
+        print(f"GATE CHECK FAILED: {len(bad)} finding(s) across {records} result records.")
+        print("Gate summary:")
         for gate in gates:
             print(f"  {gate}: {len(grouped[gate])} finding(s)")
         if other:
@@ -330,7 +331,7 @@ def main(argv=None) -> int:
             print("\nOther findings:")
             print("\n".join(other))
         return 2
-    print("all reports pass the gates")
+    print("GATE CHECK PASSED: all reports pass the gates.")
     return 0
 
 

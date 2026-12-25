@@ -1,2 +1,2 @@
-bin/micromamba: OK
-GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+bin/micromamba: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match

@@ -92,6 +92,14 @@
       "why": "agrees with the record",
       "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-2026-12-13T102830Z.log",
       "seconds": 34
+    },
+    {
+      "utc": "2026-12-25T18:28:00Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-not-run-2026-12-25T182800Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 4
     }
   ]
 }

@@ -56,6 +56,20 @@ explicit `--fetch` step to download the paper's public code or data; the run
 steps have no network access. Rerunning can replace that report's evidence and
 scratch files.
 
+To verify that a claim was committed before its first result, read the report's
+`queue_commit` SHA, show that commit's timestamp for the queue entry, and compare
+it with the first commit that added the report result. From the checkout root, replace
+`PAPER_ID` and `QUEUE_COMMIT` with the report ID and SHA:
+
+```sh
+git show -s --format='%cI %H %s' QUEUE_COMMIT -- queue/PAPER_ID.json
+git log --follow --reverse --format='%cI %H %s' -- reports/PAPER_ID/result.json | head -1
+```
+
+The queue timestamp must be earlier than the first result timestamp. `queue_commit`
+is recorded in `reports/PAPER_ID/result.json`; the result history command finds the
+first committed result even when later commits update that file.
+
 ## If a verdict looks wrong
 
 Start with the report's `result.json` and linked evidence. For a `reproduced`

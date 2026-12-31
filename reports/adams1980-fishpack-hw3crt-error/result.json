@@ -68,7 +68,10 @@
     "reports/adams1980-fishpack-hw3crt-error/evidence/recipe-fetch-failure.log",
     "reports/adams1980-fishpack-hw3crt-error/evidence/recipe-fetch.log",
     "reports/adams1980-fishpack-hw3crt-error/evidence/recipe-run.log",
-    "reports/adams1980-fishpack-hw3crt-error/evidence/values.txt"
+    "reports/adams1980-fishpack-hw3crt-error/evidence/values.txt",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/recipe-fetch-failure-2026-12-26T184155Z.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/recipe-fetch-failure-2026-12-26T184238Z.log",
+    "reports/adams1980-fishpack-hw3crt-error/evidence/micromamba-2.10.0-1-fetch-check.txt"
   ],
   "replayed": [
     {
@@ -100,6 +103,33 @@
       "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-not-run-2026-12-25T182800Z.log",
       "why": "recipe exited 1 before printing any value",
       "seconds": 4
+    },
+    {
+      "utc": "2026-12-26T18:41:55Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-not-run-2026-12-26T184155Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 4
+    },
+    {
+      "utc": "2026-12-26T18:42:38Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-not-run-2026-12-26T184238Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 4
+    },
+    {
+      "utc": "2026-12-31T08:04:17Z",
+      "kind": "clean",
+      "values": {
+        "HW3CRT example maximum discretization error": 0.009648
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/adams1980-fishpack-hw3crt-error/evidence/replay-2026-12-31T080417Z.log",
+      "seconds": 48
     }
   ]
 }

@@ -34,7 +34,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -48,6 +48,18 @@
     "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/impl/barabesi_eci.py",
     "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/result.md"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2027-01-01T21:18:41Z",
+      "kind": "clean",
+      "values": {
+        "poisson_lambda_100_expected_proposals": 1.5764023381
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/evidence/replay-2027-01-01T211841Z.log",
+      "seconds": 17
+    }
+  ],
   "g2_basis": "Paper check against the arXiv v1 text: Section 2 (Result 1, inequality (3), Result 2 and the definitions of rho, sigma, sigma-tilde, E_tau) and Section 3 (Poisson c.f.). The text extraction garbles the square root in sigma-tilde; the reading was confirmed by dimensional analysis, by the paper's stated asymptote 4*sqrt(rho*sigma), and by matching all seven Table I Poisson columns at tau=round(lambda)."
 }

@@ -1,0 +1,20 @@
+== fetch: arXiv v1 PDF (hash logged against the registered value), G1 original attempt
+463b46d74c124a90b52323e415c32883e8000b03db699c3e372faa911af2214f  paper.pdf
+registered=463b46d74c124a90b52323e415c32883e8000b03db699c3e372faa911af2214f
+G1 original attempt: the arXiv PDF is paper text only; no executable author code
+== reimplementation, pass 1 (200000 panels)
+CHECK lam=1 tau=1 E=1.991176 paper_table=1.99 rho=0.465759608 sigma=0.445422995 sig_tilde=1.5
+CHECK lam=2 tau=2 E=1.833931 paper_table=1.83 rho=0.308508323 sigma=0.681304824 sig_tilde=1.5
+CHECK lam=5 tau=5 E=1.660144 paper_table=1.66 rho=0.183540813 sigma=0.928049979 sig_tilde=2.5
+CHECK lam=10 tau=10 E=1.614601 paper_table=1.61 rho=0.127833337 sigma=1.259593377 sig_tilde=3.5
+CHECK lam=20 tau=20 E=1.586878 paper_table=1.59 rho=0.089780312 sigma=1.752423909 sig_tilde=4.5
+CHECK lam=50 tau=50 E=1.580691 paper_table=1.58 rho=0.056561627 sigma=2.746000816 sig_tilde=7.5
+CHECK lam=100 tau=100 E=1.576402 paper_table=1.58 rho=0.039944379 sigma=3.872244457 sig_tilde=10.5
+RESULT lam=100 tau=100 E=1.5764023381 rho=0.0399443793 sigma=3.8722444574 sig_tilde=10.5 panels=200000
+VALUE poisson_lambda_100_expected_proposals 1.5764023381
+python_exit=0
+== reimplementation, pass 2 (400000 panels, fresh run directory)
+RESULT lam=100 tau=100 E=1.5764023415 rho=0.0399443793 sigma=3.8722444752 sig_tilde=10.5 panels=400000
+VALUE poisson_lambda_100_expected_proposals 1.5764023415
+python_exit=0
+VALUE poisson_lambda_100_expected_proposals 1.5764023381

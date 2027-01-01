@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Estimating confidence regions of common measures of (baseline, treatment effect) on dichotomous outcome of a population",
+    "authors": [
+      "Li Yin",
+      "Xiaoqin Wang"
+    ],
+    "year": 2015,
+    "venue": "arXiv:1501.05128v1 [stat.CO] (text and page image read 2027-01-01)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1501.05128"
+  },
+  "code": {
+    "url": "none found",
+    "commit": null,
+    "note": "No code or software link in the arXiv text (searched for github, cran, code, software). Rerun must reimplement from the paper: Table 1 data, model (1) and the ML fit. Scout did not fetch any code."
+  },
+  "field": "biostatistics, logistic regression for treatment effects in a randomised trial with covariates",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Table 2 (ML estimates for model (1)), parameter beta (treatment effect in the linear predictor alpha + beta*z + theta1*x1 + ... + theta6*(z*x3)); model (1) at line ~329 of the v1 text; data in Table 1 (page 23 of the v1 PDF image).",
+    "metric": "ML estimate of beta in model (1) fitted to the Table 1 binomial counts (successful eradications out of patients per covariate pattern and dose)",
+    "paper_value": "-0.87",
+    "values": [
+      {
+        "name": "beta, ML estimate, model (1) on Table 1 data",
+        "paper": "-0.87",
+        "tol_abs": 0.01
+      }
+    ],
+    "tolerance": {
+      "abs": 0.01,
+      "basis": "Set before any run. The paper prints two decimals (rounding allows +-0.005). 0.01 allows for optimiser stopping differences. Not to be loosened after a run. Data note: Table 1 v1 has two empty cells, (x1,x2,x3,x4)=(0,0,1,1) at z=0 and (0,1,1,1) at z=1. Scout reads the blanks as zero patients in that arm, not as missing values. The rerun must record that reading; if the reading is wrong, the value cannot be reproduced and that is a finding about the input."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "under 1 CPU minute (8 parameters, 30 binomial cells)",
+    "data_size": "Table 1 only, 30 counts; printed in the paper.",
+    "data_licence": "Trial counts printed in the paper; licence as for the article (arXiv)."
+  },
+  "why": "The ML fit of a logistic model to a small printed table is deterministic and needs the model to be run, not read off, so the one value tests whether the paper's fit is reproducible from its printed data.",
+  "registered": "2027-01-01T16:53:51Z"
+}

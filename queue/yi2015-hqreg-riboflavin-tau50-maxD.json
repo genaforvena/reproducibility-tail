@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Semismooth Newton Coordinate Descent Algorithm for Elastic-Net Penalized Huber Loss Regression and Quantile Regression",
+    "authors": [
+      "Congrui Yi",
+      "Jian Huang"
+    ],
+    "year": 2015,
+    "venue": "arXiv:1509.02957v2 [stat.CO] (text read from the v2 PDF, dated 20 May 2016)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1509.02957"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/hqreg/",
+    "commit": "CRAN archive of hqreg 1.0 to 1.4 (tarballs listed at that URL on 2027-01-01). The paper does not state which version it used; the rerun must choose and record one. Current CRAN page is hqreg 1.4-1 (fetched 2027-01-01).",
+    "note": "Scout listed the archive only. Nothing downloaded or run. The comparison is hqreg against quantreg (rq.fit / rq, a CRAN package whose version the paper does not state)."
+  },
+  "field": "statistics, penalised quantile and Huber regression (numerical optimisation)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Table 1 (Section 5, 'Table 1: The range of the relative differences D(lambda_i), 1 <= i <= 100, between hqreg and quantreg'), row Riboflavin, tau = 0.50. Text on the same page: 'the range of D(lambda_i)s is extremely narrow and all values are very close to zero'. Relative difference D compares objective values fQ(beta_hqreg) and fQ(beta_quantreg) on the same lambda grid.",
+    "metric": "the upper end of the range of D(lambda_i), i = 1..100, for the riboflavin data at tau = 0.50 (second value in the row; the first value in the row is -3.6e-10)",
+    "paper_value": "2.0e-2",
+    "values": [
+      {
+        "name": "Riboflavin, tau=0.50: max over lambda_1..lambda_100 of D(lambda)",
+        "paper": "2.0e-2",
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "Set before any run. The paper prints two significant figures, so rounding allows +-0.00005. The 0.005 allowance (about 25% of the value) covers differences in the quantreg version and its convergence settings, which the paper does not state and which move the maximum of a near-zero relative difference. Not to be loosened after a run. The quantity is a maximum over 100 lambdas, so it is sensitive to the single worst lambda; a result that misses is evidence, not an error to fit away."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Paper Table 2: quantreg total for riboflavin at tau=0.5 about 532 s; hqreg about 3 s. Table 1 needs both fits over 100 lambdas: roughly 10 CPU minutes on the paper's machine.",
+    "data_size": "Riboflavin (Buhlmann et al. 2014, gene expression, 71 samples) from R package hdi via data(riboflavin); the paper keeps the 1000 features with largest variance. Small.",
+    "data_licence": "hdi package (GPL-3). Not verified by scout beyond the package being on CRAN."
+  },
+  "why": "The row is a numerical comparison of two solvers on a fixed dataset, no random draws in either fit, and it tests whether hqreg and quantreg still agree on the same objective path the paper reports.",
+  "registered": "2027-01-01T16:50:52Z"
+}

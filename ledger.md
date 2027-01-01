@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-290 papers attempted.
+291 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
-| B | authors' code with build fixes | 119 |
+| B | authors' code with build fixes | 120 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 20 |
 | X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 71 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 185, other 5, physics 28, statistics 64
-By stack: C/C++ 34, Fortran 166, Java 3, MATLAB/Octave 24, Python 3, R 39, not-stated 17, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 66, 2000 55, 2010 104, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 186, other 5, physics 28, statistics 64
+By stack: C/C++ 34, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 39, not-stated 17, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 67, 2000 55, 2010 104, 2020 1, unclassified 2
 
 Data as of 2027-01-01T14:20:44Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T14:20:44Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-290 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+291 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1531 candidates considered from 4 of 4 frames: 287 attempted (19%), 211 unreachable, 1033 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 160 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 40 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 161 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 40 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -476,6 +476,7 @@ Authors' original artifact, among all attempted papers: failed 160 (did not run)
 | [hamalainen2014-fisher-ub1-n1000](reports/hamalainen2014-fisher-ub1-n1000/result.md) | statistics · 2014 · not-stated | Section 8, Table 2, setting 1, row m(XA)=269: ub1 for n=1000, m(X)=500 and m(A)=500. (ub1_n1000_mxa269) | 0.0107 ± 5e-05 | 0.0107264 | 2.64252e-05 | 53% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-04 ok |
 | [hamilton1995-gfsrpc-acvx](reports/hamilton1995-gfsrpc-acvx/result.md) | numerics · 1995 · Fortran | First signed 32-bit pseudorandom integer in the VAX-XOR test from the shipped SAMP.OUT reference, using seed 19940103. (first signed integer, VAX-XOR, seed 19940103) [shipped reference output] | -1.61912e+09 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [hamilton1997-ranluxi-1550](reports/hamilton1997-ranluxi-1550/result.md) | physics · 1997 · Fortran | The first pseudorandom value from the authors' shipped LUXTST driver at luxury p=389, initialized with RLUXGO(389,1,0,0). (RANLUX RVEC(1), p=389, seed=1) [shipped reference output] | 0.945895 ± 1e-08 | – | – | – | patched | ✓ ✗ ✓ · | - | blocked | never clean |
+| [hansen1994-toeplitz-729-trench-psteps](reports/hansen1994-toeplitz-729-trench-psteps/result.md) | numerics · 1994 · Fortran | Netlib 729.gz shipped sample output, symmetric block, 'Test matrices from Trench (1989)', N=2048, case 3 (dsyte2, extended Levinson, PMAX=2): PSTEPS column 683. Exact (tol 0). (trench_n2048_dsyte2_psteps) [shipped reference output] | 683 ± 0 | 683 | 0 | exact | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [hanson2004-givens-830](reports/hanson2004-givens-830/result.md) | numerics · 2004 · Fortran | The first element of the scaled x-vector in the first test of the shipped reference output res1 (rotm_battery.f90 on data3): 14.519450 (E16.8 print), compared with tolerance 1e-5 absolute. (rotm-x1-scaled) [shipped reference output] | 14.5195 ± 1e-05 | 14.5195 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [harman2014-resource-block-design-count](reports/harman2014-resource-block-design-count/result.md) | statistics · 2014 · MATLAB/Octave | Section 3.1, block model with limits on treatment replications: number of blocks in the best feasible exact design returned by Algorithm 1 for v=16 treatments, replication limits (4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,56), and a 120-second search limit. (block_count) | 65 ± 0.5 | 65 | 0 | 0% | original | ✓ ✓ ✓ ✓ | A | reproduced | 2026-12-05 ok |
 | [hauenstein2012-alphacertified-921](reports/hauenstein2012-alphacertified-921/result.md) | numerics · 2012 · C/C++ | The bundled Conics/Conic2 example certifies four distinct real solutions from its four fixed approximate solutions, as reported in the shipped output file. The registered absolute tolerance is 0.5 because the value is an integer count. (Conic2_certified_real_distinct_solutions) [shipped reference output] | 4 ± 0.5 | 4 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |

@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "hansen1994-toeplitz-729-trench-psteps",
+    "title": "Algorithm 729: Solving Symmetric and General Toeplitz Systems",
+    "year": 1994,
+    "doi": null
+  },
+  "field": "numerics (symmetric Toeplitz systems)",
+  "field_class": "numerics",
+  "stack": "Fortran (Netlib TOMS 729 single text archive; dsytst driver)",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Netlib 729.gz shipped sample output, symmetric block, 'Test matrices from Trench (1989)', N=2048, case 3 (dsyte2, extended Levinson, PMAX=2): PSTEPS column 683. Exact (tol 0).",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "trench_n2048_dsyte2_psteps",
+        "paper": 683,
+        "tol_abs": 0,
+        "ours": 683
+      }
+    ],
+    "reference": {
+      "file": "reports/hansen1994-toeplitz-729-trench-psteps/evidence/claim-reference.txt",
+      "sha256": "abffe5d9c68066c4018d4baf521c477e8c3dc841778e641251462422d98452e7",
+      "archive": "Netlib https://netlib.org/toms/729.gz, sha256 5fb9dea1b776bc4ff883cdc7ba13a931c987f1bfbe777fd54a5f74bdcce78244. Extracted lines 152-176 of the decoded text (Trench sample-output table, symmetric block, lines 152-176 incl. the FORTRAN STOP-preceding rule line).",
+      "registered_sha256": "0d347bf7119e23eb47e0770398510d9fb86e02cfcf08f54293b43b3036c6a91f",
+      "note": "The registered reference hash is not matched by this byte range (tried 151-176, 152-177, with and without trailing newline). The value 683 is present at lines 172-175 of the archive, which the gate shows; the hash mismatch is recorded, not repaired, because the queue entry is frozen."
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "attempt": "Toolchain: GNU Fortran 16.2.0 (conda-forge) installed inside the sandbox (micromamba). Archive sha256 matched the registered hash. Build: the archive is one text file (README, sample output, makefile text, code). impl/extract_units.py keeps the code lines, drops the unused dgetst program, and replaces the archive's placeholder timing function (etime(it) with a scalar, which gfortran rejects) with impl/timing.f (cpu_time). Build: gfortran -O -std=legacy -ffixed-line-length-none. Run: dsytst, no input. Line 74 of run.log, the Trench block, N=2048 case 3: PSTEPS 683, error 1.53E-13, matching the registered value. Remaining gfortran warnings: REAL(8) passed to INTEGER ipvt arguments (the authors' own code; not changed). Pass 2 at -O0 aborted in the classical dsytcl routine at N=1024 (info=2, NaN) and never reached the Trench block, so it is inconclusive; see the cause note in result.md.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "Compiling the archive's code as shipped fails: its timing function calls etime(it) with a scalar argument, which gfortran rejects. The authors' documented build expects the user to supply timing. Logged in evidence/original-attempt.log.",
+    "log": "reports/hansen1994-toeplitz-729-trench-psteps/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/hansen1994-toeplitz-729-trench-psteps/recipe.sh",
+  "queue_commit": "9ec94371bf4526d28e65679d4d5e13926ba82cec",
+  "evidence": [
+    "reports/hansen1994-toeplitz-729-trench-psteps/evidence/fetch.log",
+    "reports/hansen1994-toeplitz-729-trench-psteps/evidence/original-attempt.log",
+    "reports/hansen1994-toeplitz-729-trench-psteps/evidence/build.log",
+    "reports/hansen1994-toeplitz-729-trench-psteps/evidence/run.log",
+    "reports/hansen1994-toeplitz-729-trench-psteps/evidence/run-exit.log",
+    "reports/hansen1994-toeplitz-729-trench-psteps/evidence/recipe-run.log",
+    "reports/hansen1994-toeplitz-729-trench-psteps/evidence/pass2-O0.log",
+    "reports/hansen1994-toeplitz-729-trench-psteps/impl/extract_units.py",
+    "reports/hansen1994-toeplitz-729-trench-psteps/impl/timing.f",
+    "reports/hansen1994-toeplitz-729-trench-psteps/result.md"
+  ],
+  "replayed": [],
+  "g2_basis": "Paper-check: the claimed value is the archive's own shipped sample output (PSTEPS 683 for N=2048 Trench case 3). The ACM article was not accessed. Our run reproduces that printed value exactly, and the archive sha256 was checked. The g2 check is the comparison with the shipped sample output."
+}

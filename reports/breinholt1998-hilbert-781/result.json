@@ -1,0 +1,124 @@
+{
+  "paper": {
+    "short": "breinholt1998-hilbert-781",
+    "title": "Generating Hilbert's Space-Filling Curves by Recursion",
+    "year": 1998,
+    "doi": null,
+    "venue": "ACM Transactions on Mathematical Software 24(2), June 1998, p. 184 (TOMS Algorithm 781)"
+  },
+  "field": "numerics (space-filling curves, computational geometry)",
+  "stack": "C (ANSI C recursive Hilbert curve generator, Netlib TOMS 781 shar archive)",
+  "field_class": "numerics",
+  "stack_class": "C/C++",
+  "claim": {
+    "text": "The Netlib TOMS 781 program, run on its shipped input (width 16, resolution 1), reproduces the shipped Src/C/Sp/Res transcript: 256 coordinate pairs with the registered integer summaries (sum of x 1920, sum of y 1920) and points 128 and 129 (one-based).",
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "reference": {
+      "file": "reports/breinholt1998-hilbert-781/evidence/reference-Res.txt",
+      "sha256": "44b15bfa7e6089afa6843860099fdb762b897a4b30e1248703b2cf5ca4a271c3",
+      "archive": "https://netlib.org/toms/781.gz; sha256 169bd8ff5244adecfb3c234aeddc660796a54a3e91af72d4c639d616f5ca8c7b"
+    },
+    "values": [
+      {
+        "name": "Hilbert coordinate count",
+        "paper": 256,
+        "tol_abs": 0,
+        "ours": 256
+      },
+      {
+        "name": "Hilbert sum of x",
+        "paper": 1920,
+        "tol_abs": 0,
+        "ours": 1920
+      },
+      {
+        "name": "Hilbert sum of y",
+        "paper": 1920,
+        "tol_abs": 0,
+        "ours": 1920
+      },
+      {
+        "name": "Hilbert point 128 x",
+        "paper": 7,
+        "tol_abs": 0,
+        "ours": 7
+      },
+      {
+        "name": "Hilbert point 128 y",
+        "paper": 8,
+        "tol_abs": 0,
+        "ours": 8
+      },
+      {
+        "name": "Hilbert point 129 x",
+        "paper": 8,
+        "tol_abs": 0,
+        "ours": 8
+      },
+      {
+        "name": "Hilbert point 129 y",
+        "paper": 8,
+        "tol_abs": 0,
+        "ours": 8
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Archive fetched with the registered sha256 and unpacked as text (shar members extracted by impl/extract_shar.py, no execution). The authors' src.c does not link with gcc: log10 is undefined (-lm missing). The only change is the link flag -lm; src.c and data are unchanged (manifest pre = mid = post). Two runs of the authors' program on data (16, 1, -1) produced byte-identical output, which equals the shipped Res transcript byte for byte (cmp). The 256 coordinate pairs give the registered summaries exactly.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "gcc links src.c without the math library and fails with undefined reference to log10; the archive ships no Makefile or other build instructions.",
+    "log": "reports/breinholt1998-hilbert-781/evidence/original-attempt.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/breinholt1998-hilbert-781/recipe.sh",
+  "queue_commit": "fc7c255e8bb30927153407fe8b89819f2eaceef5",
+  "evidence": [
+    "reports/breinholt1998-hilbert-781/evidence/fetch.log",
+    "reports/breinholt1998-hilbert-781/evidence/original-attempt.log",
+    "reports/breinholt1998-hilbert-781/evidence/build.log",
+    "reports/breinholt1998-hilbert-781/evidence/pass1-stdout.txt",
+    "reports/breinholt1998-hilbert-781/evidence/pass2-stdout.txt",
+    "reports/breinholt1998-hilbert-781/evidence/res-compare.txt",
+    "reports/breinholt1998-hilbert-781/evidence/recipe-run.log",
+    "reports/breinholt1998-hilbert-781/evidence/manifest.pre",
+    "reports/breinholt1998-hilbert-781/evidence/manifest.mid",
+    "reports/breinholt1998-hilbert-781/evidence/manifest.post",
+    "reports/breinholt1998-hilbert-781/evidence/reference-Res.txt"
+  ],
+  "replayed": [],
+  "patch": {
+    "kind": "build-only",
+    "archive_sha256": "169bd8ff5244adecfb3c234aeddc660796a54a3e91af72d4c639d616f5ca8c7b",
+    "compared": 1,
+    "ours": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "tool": {
+      "modified": [],
+      "removed": [],
+      "added": []
+    },
+    "build_commands": [
+      "gcc -O0 -o /work/build/hilbert src.c -lm"
+    ],
+    "manifests": {
+      "pre": "reports/breinholt1998-hilbert-781/evidence/manifest.pre",
+      "mid": "reports/breinholt1998-hilbert-781/evidence/manifest.mid",
+      "post": "reports/breinholt1998-hilbert-781/evidence/manifest.post"
+    }
+  }
+}

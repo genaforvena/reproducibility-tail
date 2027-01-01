@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-291 papers attempted.
+292 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
-| B | authors' code with build fixes | 120 |
+| B | authors' code with build fixes | 121 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 20 |
 | X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 71 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 186, other 5, physics 28, statistics 64
-By stack: C/C++ 34, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 39, not-stated 17, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 67, 2000 55, 2010 104, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 187, other 5, physics 28, statistics 64
+By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 39, not-stated 17, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 104, 2020 1, unclassified 2
 
 Data as of 2027-01-01T15:39:22Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T15:39:22Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-291 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+292 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1549 candidates considered from 4 of 4 frames: 288 attempted (19%), 211 unreachable, 1050 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 161 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 40 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 162 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 40 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -370,6 +370,13 @@ Authors' original artifact, among all attempted papers: failed 161 (did not run)
 | [boyd2005-prolate-lobatto-840](reports/boyd2005-prolate-lobatto-840/result.md) | numerics · 2005 · MATLAB/Octave | N=6, c=5: xprol(2) = -0.7456 and wprol(3) = 0.5305, the first vector printed in the shipped reference output Matlab/Dp/Drivers/Res, absolute tolerance 2e-4. (wprol(3), N=6, c=5) [shipped reference output] | 0.5305 ± 0.0002 | – | – | – | patched | ✓ ? ✓ ? | - | blocked | never clean |
 | [brankin1997-rksuite90-771](reports/brankin1997-rksuite90-771/result.md) | numerics · 1997 · Fortran | The example eg_simple_c0_a (complex scalar dependent variable, RKSUITE_90 step_integrate, method high, tol 5e-23 thresholds) prints 'The cost of the integration in calls to F was' with the value 117, as in the shipped eg_simple_c0_a.r. Integer count, tol_abs 2 (fixed in the queue entry before any run). (calls to F, eg_simple_c0_a) [shipped reference output] | 117 ± 2 | 117 | 0 | 0% | patched (build-only; the build tool rewrote 1 files) | ✓ · ✓ ✓ | B | reproduced | 2026-12-15 ok |
 | [bratley1988-sobol-659](reports/bratley1988-sobol-659/result.md) | numerics · 1988 · Fortran | The estimate EI printed by the authors' own driver.f for DIMEN=20, ATMOST=10000, the first block of the shipped Fortran77/Dp/Drivers/res: ' EI = 1.01214821'. The driver initializes INSOBL and calls GOSOBL 10000 times over 20 coordinates, accumulating the product of ABS(4*QUASI(j)-2); the analytic integral (1/2)^20 is far from the printed estimate, so the number can only come from running the generator. (ei_20_10000) [shipped reference output] | 1.01215 ± 1e-06 | 1.01215 | 3.74308e-09 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-15 ok |
+| [breinholt1998-hilbert-781](reports/breinholt1998-hilbert-781/result.md) | numerics · 1998 · C/C++ | The Netlib TOMS 781 program, run on its shipped input (width 16, resolution 1), reproduces the shipped Src/C/Sp/Res transcript: 256 coordinate pairs with the registered integer summaries (sum of x 1920, sum of y 1920) and points 128 and 129 (one-based). (Hilbert coordinate count) [shipped reference output] | 256 ± 0 | 256 | 0 | exact | patched (build-only) | ✓ · ✓ · | B | reproduced | never clean |
+| [breinholt1998-hilbert-781](reports/breinholt1998-hilbert-781/result.md) | numerics · 1998 · C/C++ | The Netlib TOMS 781 program, run on its shipped input (width 16, resolution 1), reproduces the shipped Src/C/Sp/Res transcript: 256 coordinate pairs with the registered integer summaries (sum of x 1920, sum of y 1920) and points 128 and 129 (one-based). (Hilbert sum of x) [shipped reference output] | 1920 ± 0 | 1920 | 0 | exact | patched (build-only) | ✓ · ✓ · | B | reproduced | never clean |
+| [breinholt1998-hilbert-781](reports/breinholt1998-hilbert-781/result.md) | numerics · 1998 · C/C++ | The Netlib TOMS 781 program, run on its shipped input (width 16, resolution 1), reproduces the shipped Src/C/Sp/Res transcript: 256 coordinate pairs with the registered integer summaries (sum of x 1920, sum of y 1920) and points 128 and 129 (one-based). (Hilbert sum of y) [shipped reference output] | 1920 ± 0 | 1920 | 0 | exact | patched (build-only) | ✓ · ✓ · | B | reproduced | never clean |
+| [breinholt1998-hilbert-781](reports/breinholt1998-hilbert-781/result.md) | numerics · 1998 · C/C++ | The Netlib TOMS 781 program, run on its shipped input (width 16, resolution 1), reproduces the shipped Src/C/Sp/Res transcript: 256 coordinate pairs with the registered integer summaries (sum of x 1920, sum of y 1920) and points 128 and 129 (one-based). (Hilbert point 128 x) [shipped reference output] | 7 ± 0 | 7 | 0 | exact | patched (build-only) | ✓ · ✓ · | B | reproduced | never clean |
+| [breinholt1998-hilbert-781](reports/breinholt1998-hilbert-781/result.md) | numerics · 1998 · C/C++ | The Netlib TOMS 781 program, run on its shipped input (width 16, resolution 1), reproduces the shipped Src/C/Sp/Res transcript: 256 coordinate pairs with the registered integer summaries (sum of x 1920, sum of y 1920) and points 128 and 129 (one-based). (Hilbert point 128 y) [shipped reference output] | 8 ± 0 | 8 | 0 | exact | patched (build-only) | ✓ · ✓ · | B | reproduced | never clean |
+| [breinholt1998-hilbert-781](reports/breinholt1998-hilbert-781/result.md) | numerics · 1998 · C/C++ | The Netlib TOMS 781 program, run on its shipped input (width 16, resolution 1), reproduces the shipped Src/C/Sp/Res transcript: 256 coordinate pairs with the registered integer summaries (sum of x 1920, sum of y 1920) and points 128 and 129 (one-based). (Hilbert point 129 x) [shipped reference output] | 8 ± 0 | 8 | 0 | exact | patched (build-only) | ✓ · ✓ · | B | reproduced | never clean |
+| [breinholt1998-hilbert-781](reports/breinholt1998-hilbert-781/result.md) | numerics · 1998 · C/C++ | The Netlib TOMS 781 program, run on its shipped input (width 16, resolution 1), reproduces the shipped Src/C/Sp/Res transcript: 256 coordinate pairs with the registered integer summaries (sum of x 1920, sum of y 1920) and points 128 and 129 (one-based). (Hilbert point 129 y) [shipped reference output] | 8 ± 0 | 8 | 0 | exact | patched (build-only) | ✓ · ✓ · | B | reproduced | never clean |
 | [MP](reports/brent1978-mp-sqrt2/result.md) | numerics · 1978 · Fortran | The first multiple-precision constant printed by the authors' TEST driver, sqrt(2) to 40 decimal places, with grouping spaces removed. (sqrt(2) to 40 decimal places) [shipped reference output] | 1.4142135623730950488016887242096980785697 ± 5e-41 | 1.4142135623730950488016887242096980785697 | – | match | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-15 ok |
 | [broucke1973-chebyshev-series-446](reports/broucke1973-chebyshev-series-446/result.md) | numerics · 1973 · Fortran | In the shipped Fortran/Sp/Drivers/res member of Netlib 446.gz, TEST01 'Test CHEBY, which computes the Chebyshev series for several functions', first numeric row under the Sin(x)/Cos(x)/Sin(2x)/Cos(2x)/X^5 header printed by driver.f FORMAT 5(2x,f10.4), the second entry is 1.5304, the leading Chebyshev coefficient of cos(x) computed by CHEBY from ten nodes. Absolute tolerance 5e-5, fixed by the scout before any run; neighbouring coefficients are far away and the value is a transform output, not an input constant. (TEST01 cos(x) Chebyshev coefficient 0 (shipped res)) [shipped reference output] | 1.5304 ± 5e-05 | 1.5304 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-18 ok |
 | [brown1996-lldrlf-762](reports/brown1996-lldrlf-762/result.md) | numerics · 1996 · Fortran | log(f(exp(W)|DFN,DFD)) at W = -1000 standard deviations, A = B = 1e-3, as printed by LLDRLF through the authors' driver1.f (shipped RES1, first block, line 'log(f(exp(W)|DFN,DFD))'). Registered tolerance: abs 1e-6. (logf_W-1000) [shipped reference output] | -1418.02 ± 1e-06 | -1418.02 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-18 ok |

@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "Polynomial regression using trapezoidal rule for computing Legendre coefficients",
+    "authors": [
+      "Demetris T. Christopoulos"
+    ],
+    "year": 2013,
+    "venue": "arXiv:1311.7525v1 [math.NA] (text read 2027-01-01)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1311.7525"
+  },
+  "code": {
+    "url": "none found",
+    "commit": null,
+    "note": "No code link in the arXiv v1 text. The only program named is a third-party Fortran 90 routine (Moreau, reference [8]) used for the comparison column. Rerun must reimplement formula (22) from the paper."
+  },
+  "field": "numerical analysis and regression: trapezoidal estimation of Legendre coefficients",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Section 3 (numerical example), Table 1 'Legendre coefficients', column P_k, row k=1; method is formula (22) in Section 2, applied to f(x)=sin(3x)cos(5x)e^{-x}+3 sin(pi x)e^{x/2} on 629 equispaced points on [-pi, pi], data transformed to [-1,1] (text, formula (23)).",
+    "metric": "Legendre coefficient beta_1 (k=1) from the trapezoidal estimate in column P_k of Table 1",
+    "paper_value": "12.33649",
+    "values": [
+      {
+        "name": "beta_1, column P_k, Table 1",
+        "paper": "12.33649",
+        "tol_abs": 0.0001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.0001,
+      "basis": "Set before any run. The paper prints 5 decimals (rounding allows +-0.000005). Tolerance 1e-4 absolute (about 8e-6 relative) leaves room for floating-point differences in a direct trapezoidal quadrature, which is well conditioned. It is much smaller than the gap to the OLS column (12.50049) and the Taylor column (12.42478), so a different method would fail. Not to be loosened after a run. Reading caveat: the formula in (23) is reproduced from a garbled PDF as e^{-x} and e^{x/2}; if the rerun's reading of (23) disagrees with the paper's printed Table 1 for every k, record that as a reading finding, not a tolerance change."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "under 1 CPU second (629 points, degree 30 Legendre basis)",
+    "data_size": "none: the function is given in closed form on a grid defined in the paper",
+    "data_licence": "not applicable (arXiv article)"
+  },
+  "why": "A deterministic quadrature estimate on a closed-form function, with the printed Table 1 value being a direct output of formula (22) rather than a value read off a table, so the run can confirm or refute the printed coefficient.",
+  "registered": "2027-01-01T17:18:10Z"
+}

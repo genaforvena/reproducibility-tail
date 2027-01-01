@@ -15,7 +15,7 @@ PKG=https://cran.r-project.org/src/contrib/rstiefel_1.0.1.tar.gz
 MM=https://micro.mamba.pm/api/micromamba/linux-64/2.10.0
 PAPER_SHA=d8303682e80ff50965ab1b695e0c756a938292b020aca74958cde05970eb43d4
 PKG_SHA=ef3981285254e389097b06b18894a35b4c6d42a3a69ad942e3857d2ca6917618
-MM_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MM_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 
 # Fetch public sources and micromamba. Network is confined to this fetch step.
 tools/sandbox.sh --fetch "$ID" -- sh -c "set -e; cd /work; curl -fsSL --retry 2 -o paper.tar.gz '$PAPER'; curl -fsSL --retry 2 -o rstiefel_1.0.1.tar.gz '$PKG'; curl -fsSL --retry 2 -o mm.tar.bz2 '$MM'; mkdir -p mm; tar -xjf mm.tar.bz2 -C /work/mm bin/micromamba; test \"\$(/work/mm/bin/micromamba --version)\" = 2.10.0"

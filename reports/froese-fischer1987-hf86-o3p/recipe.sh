@@ -9,7 +9,7 @@ set -euo pipefail
 ID=froese-fischer1987-hf86-o3p
 URL=https://data.mendeley.com/public-api/zip/cgp65hn6hn/download/1
 ARCHIVE_SHA=21e6c9144e1213a10ff7cc7e23f662cc9f80b08ed2ab444db29eb99281ab901a
-MM_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MM_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 EXPECT=-74.80939845
 TOL=0.0000001
 NAME='O 3P non-relativistic total energy (hartree)'

@@ -3,7 +3,7 @@ set -euo pipefail
 ID=muller2009-motion4d-aeex
 URL=https://codeload.github.com/tauzero7/Motion4D/tar.gz/77c9b0787ef9bfeffbba144e57e6c2a45e2c99c7
 SHA=24243aff89afbf87889d9a113c83cf4dc2fa8d226d64b5cdcbd61fe9091c2f6d
-MM_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MM_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 SCR=/mnt/mishe-scratch/reproducibility-tail/$ID
 root="$(cd "$(dirname "$0")/../.." && pwd)"
 E="$root/reports/$ID/evidence"

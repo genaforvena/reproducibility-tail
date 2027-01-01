@@ -5,7 +5,7 @@ rtk tools/sandbox.sh --fetch "$id" -- bash -lc '
   set -euo pipefail
   mkdir -p /work/bin
   curl -fsSL https://micro.mamba.pm/api/micromamba/linux-64/2.10.0 -o /work/micromamba.tar.bz2
-  echo "9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b  /work/micromamba.tar.bz2" | sha256sum -c
+  echo "ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad  /work/micromamba.tar.bz2" | sha256sum -c
   tar -xj -C /work/bin bin/micromamba --strip-components=1 -f /work/micromamba.tar.bz2
   test "$(/work/bin/micromamba --version)" = "2.10.0"
   /work/bin/micromamba create -y -p /work/gf -c conda-forge gfortran_linux-64=13.2.0

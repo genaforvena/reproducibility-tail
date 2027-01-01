@@ -12,7 +12,7 @@ cp "$repo/reports/$id/evidence/environment.yml" "$scratch/environment.yml"
   curl -fsSL -o /work/interAdapt_0.1.tar.gz https://cran.r-project.org/src/contrib/Archive/interAdapt/interAdapt_0.1.tar.gz
   echo "45cc4fb683c945177ca29b1365d16f08917cd533ca2453174dcde61aa819711a  /work/interAdapt_0.1.tar.gz" | sha256sum -c -
   curl -fsSL -o /work/micromamba.tar.bz2 https://micro.mamba.pm/api/micromamba/linux-64/latest
-  echo "9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b  /work/micromamba.tar.bz2" | sha256sum -c -
+  echo "ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad  /work/micromamba.tar.bz2" | sha256sum -c -
   mkdir -p /work/bin
   tar -xjf /work/micromamba.tar.bz2 -C /work bin/micromamba
   /work/bin/micromamba create -y -q -p /work/env -r /work/mamba -f /work/environment.yml

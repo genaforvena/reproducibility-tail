@@ -4,7 +4,7 @@ set -euo pipefail
 ID=moler1972-linear-solver-423
 URL=https://netlib.org/toms/423.gz
 SHA=5c020b84d8b6b5c18e98793674ad2d4308bdee1a6d53bc5d5b58898046341560
-MM_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MM_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 E="$root/reports/$ID/evidence"

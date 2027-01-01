@@ -3,7 +3,7 @@ set -euo pipefail
 ID=ji2012-mixed-fem-helmholtz-922
 URL=https://calgo.acm.org/922.zip
 SHA=de1aaf1c2f82294dede937b02d3d5e383b82b38df7fe15daa1a076d43aec59be
-MAMBA_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MAMBA_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 E="$here/evidence"

@@ -4,7 +4,7 @@ set -euo pipefail
 ID=schrauf1988-gbsol-664
 URL=https://netlib.org/toms/664.gz
 SHA=0c56194025ccab0cae2fb334d3ad6513f69f1b81b61088d7d28c8f86b6ee427c
-MM_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MM_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 E="$here/evidence"

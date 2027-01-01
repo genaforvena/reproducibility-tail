@@ -9,7 +9,7 @@ tools/sandbox.sh --fetch "$id" -- bash -lc '
   curl -fL --connect-timeout 20 --max-time 180 https://download.r-forge.r-project.org/src/contrib/Clustericat_0.5.tar.gz -o /work/Clustericat_0.5.tar.gz
   printf "%s  %s\n" 3a402c468cea735554aa87aa5e8196176fea1f7a0490b4c92daa080831e564a9 /work/Clustericat_0.5.tar.gz | sha256sum -c -
   curl -fL --connect-timeout 20 --max-time 180 https://micro.mamba.pm/api/micromamba/linux-64/latest -o /work/micromamba.tar.bz2
-  printf "%s  %s\n" 9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b /work/micromamba.tar.bz2 | sha256sum -c -
+  printf "%s  %s\n" ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad /work/micromamba.tar.bz2 | sha256sum -c -
   tar -xjf /work/micromamba.tar.bz2 -C /work bin/micromamba
   mkdir -p /work/rlib
   /work/bin/micromamba create -y -p /work/r-env -c conda-forge r-base=4.3.3 r-rcpp=1.0.10 cxx-compiler=2.0.0 gcc=15.3.0 gxx=15.3.0

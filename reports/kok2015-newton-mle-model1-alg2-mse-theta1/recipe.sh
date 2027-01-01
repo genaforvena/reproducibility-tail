@@ -17,7 +17,7 @@ exec > >(tee "$LOG") 2>&1
 SOURCE=https://codeload.github.com/compops/newton-sysid2015/tar.gz/2836e79757eb4ad85fef24a9851f3dddd3ec09d9
 SOURCE_SHA=e4ba6bc1a82ede51ff62b693c3527cf1f29eafa3949962892a56f015cbc89ece
 MM=https://micro.mamba.pm/api/micromamba/linux-64/2.10.0
-MM_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MM_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 
 echo '== fetch the pinned source commit and pinned micromamba'
 SANDBOX_WALL_SECONDS=120 tools/sandbox.sh --fetch "$ID" -- sh -c "curl -fsSL -o /work/source.tar.gz '$SOURCE' && curl -fsSL -o /work/micromamba.tar.bz2 '$MM' && echo '$SOURCE_SHA  /work/source.tar.gz' | sha256sum -c - && echo '$MM_SHA  /work/micromamba.tar.bz2' | sha256sum -c - && mkdir -p /work/bin && tar -xjf /work/micromamba.tar.bz2 -C /work/bin --strip-components=1"

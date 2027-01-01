@@ -4,7 +4,7 @@ set -euo pipefail
 ID=benham2015-ceoptim-peaks-optimum
 ARCHIVE_URL=https://cran.r-project.org/src/contrib/Archive/CEoptim/CEoptim_1.1.tar.gz
 ARCHIVE_SHA=7d08616170e9a9fea467f91c9b74d6c767807684d34fdb9fd714554e4b101d8c
-MICROMAMBA_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MICROMAMBA_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 E="$here/evidence"

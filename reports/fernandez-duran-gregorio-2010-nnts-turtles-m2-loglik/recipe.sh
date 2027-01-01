@@ -9,7 +9,7 @@ set -euo pipefail
 ID=fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik
 URL=https://cran.r-project.org/src/contrib/Archive/CircNNTSR/CircNNTSR_1.0-1.tar.gz
 SHA=f3da37b111232d4b3941921cfa69d1dbc6a12cf11e92cf1198b5430828ad0679
-MM_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MM_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 BIN_SHA=701f39c06f8e6a670a0e186c8479b9e5c0502a2f0cda6cef65d83bdd2875e8bd
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"

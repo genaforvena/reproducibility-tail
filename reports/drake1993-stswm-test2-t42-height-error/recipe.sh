@@ -4,7 +4,7 @@ set -euo pipefail
 ID=drake1993-stswm-test2-t42-height-error
 URL=https://www.netlib.org/chammp/stswm.tgz
 SHA=385b001d0b116f86026e8df9f8c27f7749ed0533231c8b42541b1b8e2af2d9f1
-MAMBA_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MAMBA_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 W=/mnt/mishe-scratch/reproducibility-tail/$ID

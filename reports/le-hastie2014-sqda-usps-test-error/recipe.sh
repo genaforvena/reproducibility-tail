@@ -13,7 +13,7 @@ curl -fsSL -o ElemStatLearn_2015.6.26.2.tar.gz https://cran.r-project.org/src/co
 curl -fsSL -o mm.tar.bz2 https://micro.mamba.pm/api/micromamba/linux-64/2.10.0
 echo "c2b7f32f19f4c2bdf4e3782ed2b727fc5ddc45681fd35605531376b581c85b7f  JGL_2.3.2.tar.gz" | sha256sum -c -
 echo "a0f94a72f6188a0a5c855e3362b6b849bf7fd14efc2d824a8d2581f8bb1bd7fa  ElemStatLearn_2015.6.26.2.tar.gz" | sha256sum -c -
-echo "9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b  mm.tar.bz2" | sha256sum -c -
+echo "ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad  mm.tar.bz2" | sha256sum -c -
 tar -xjf mm.tar.bz2 -C . bin/micromamba
 MAMBA_ROOT_PREFIX=/work/mamba /work/bin/micromamba create -y -q -p /work/Renv -c conda-forge r-base=4.3.3 r-igraph=2.1.4
 mkdir -p /work/Rlib

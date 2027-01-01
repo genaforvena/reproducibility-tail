@@ -1,0 +1,9 @@
+alpha   ML +1.127460  paper(Table 2) +1.19  sqrt(var) 0.6274
+beta    ML -0.778862  paper(Table 2) -0.87  sqrt(var) 0.8125
+theta1  ML -0.624676  paper(Table 2) -0.57  sqrt(var) 0.4825
+theta2  ML -1.742349  paper(Table 2) -1.82  sqrt(var) 0.6559
+theta3  ML +0.236418  paper(Table 2) +0.10  sqrt(var) 0.6546
+theta4  ML +0.632365  paper(Table 2) +0.55  sqrt(var) 0.4900
+theta5  ML +1.840849  paper(Table 2) +1.96  sqrt(var) 0.9363
+theta6  ML +2.016660  paper(Table 2) +2.18  sqrt(var) 1.0780
+VALUE beta_ML -0.778862

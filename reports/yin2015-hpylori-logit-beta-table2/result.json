@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "short": "yin2015-hpylori-logit-beta-table2",
+    "title": "Estimating confidence regions of common measures of (baseline, treatment effect) on dichotomous outcome of a population",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "biostatistics, logistic regression for treatment effects in a randomised trial with covariates",
+  "field_class": "statistics",
+  "stack": "not-stated (no code published; reimplemented in Python stdlib)",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Table 2 (ML estimates for model (1)): beta = -0.87, the treatment effect, on the Table 1 counts (H. pylori eradication, high vs low dose). Absolute tolerance 0.01, fixed in the queue before the rerun.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "beta_ML",
+        "paper": -0.87,
+        "tol_abs": 0.01,
+        "ours": -0.778862
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "not-reproduced",
+  "cause": "other",
+  "attempt": "No code was published (queue: 'none found'), so there was no authors' artifact to run. The model (1) ML fit was written from the paper's text (impl/fit.py) and run in the sandbox: beta = -0.778862. Pass 2 (impl/second_pass.py) checked the paper's own Table 2 vector: its score is not zero and its log-likelihood is 0.057 below the ML. The likelihood is flat in beta (beta = -0.87 costs 0.006). The cause is not diagnosed. Candidate causes are listed in result.md.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The arXiv text (v1) has no code or software link (queue entry: 'No code or software link ... Scout did not fetch any code'). No authors' artifact exists to run.",
+    "log": "reports/yin2015-hpylori-logit-beta-table2/evidence/arxiv1501.05128v1-pdftotext.txt"
+  },
+  "second_pass": {
+    "description": "Different computation from pass 1: score and log-likelihood at the paper's Table 2 vector, and a profile fit with beta fixed at -0.87. Deterministic, so no seed change applies.",
+    "command": "reports/yin2015-hpylori-logit-beta-table2/recipe.sh",
+    "value": null,
+    "log": "reports/yin2015-hpylori-logit-beta-table2/evidence/second-pass-run2.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "Table 1 transcription checked against the rendered table page image (evidence/table1-page23.png). Pass 2 is a different computation (score and profile) and agrees with pass 1 to the printed precision (logLik -59.3826 at the ML vector)."
+  },
+  "recipe": "reports/yin2015-hpylori-logit-beta-table2/recipe.sh",
+  "queue_commit": "398d17ee4dc744d2b74550182001de65870bc1d3",
+  "evidence": [
+    "reports/yin2015-hpylori-logit-beta-table2/evidence/arxiv1501.05128v1-pdftotext.txt",
+    "reports/yin2015-hpylori-logit-beta-table2/evidence/table1-page23.png",
+    "reports/yin2015-hpylori-logit-beta-table2/evidence/fit-run1.txt",
+    "reports/yin2015-hpylori-logit-beta-table2/evidence/second-pass-run2.txt"
+  ],
+  "replayed": []
+}

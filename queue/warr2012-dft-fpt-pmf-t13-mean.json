@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Numerical Approximation of Probability Mass Functions Via the Inverse Discrete Fourier Transform",
+    "authors": [
+      "Richard L. Warr"
+    ],
+    "year": 2012,
+    "venue": "arXiv:1212.6546v1 [stat.ME], 28 Dec 2012 (preprint)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1212.6546v1"
+  },
+  "code": {
+    "url": "https://arxiv.org/abs/1212.6546v1",
+    "commit": "Appendix 'R Code' printed in the arXiv v1 PDF, page 13 (no separate repository found)",
+    "note": "The appendix gives the full R script: discrete Weibull PMF, p = 0.95, N = 2^17, FFT of the three transition transforms, and the first-passage PMF T_1st_Pas_13. No code was run by scout. The script printed in the paper is the artifact; its output is not printed."
+  },
+  "field": "statistics and numerics (inversion of characteristic functions, semi-Markov first-passage times)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-table",
+    "determinism": "deterministic",
+    "location": "Table 1 (page 11), row T13*, column 'Mean' = 67.191. T13* is the first-passage time from state 1 ('Working') to state 3 ('Treatment failed, tank full'); the text defines it as the random variable whose PMF the appendix code computes.",
+    "metric": "Mean of the first-passage PMF returned by the appendix script, computed as sum over x = 0..N-1 of x * T_1st_Pas_13[x] with N = 2^17 (the support vector in the script). The sum of the PMF should also be close to 1.",
+    "paper_value": "67.191",
+    "values": [
+      {
+        "name": "mean of T13* (first passage, state 1 to state 3)",
+        "paper": "67.191",
+        "tol_abs": 0.001
+      }
+    ],
+    "tolerance": {
+      "abs": 0.001,
+      "basis": "Table 1 prints the mean to three decimals, so rounding alone allows ±0.0005. 0.001 absolute covers that rounding with margin. The DFT truncation error is bounded at 2e-6 per point by the paper's Cantelli argument (eps = 1e-6, N = 2^17), and the tail mass beyond N is negligible; a mean outside 0.001 is a mismatch to report, not to retune. Fixed before any run; not to be loosened after a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 1 minute in R (one FFT of length 2^17 per transform).",
+    "data_size": "None; the distributions are synthetic (discrete Weibull with q = 0.3, b = 0.5 and q = 0.5, b = 0.7).",
+    "data_licence": "No external data."
+  },
+  "why": "The paper's Table 1 reports a mean of a first-passage variable that the shipped R script computes only as a PMF; summing the PMF needs the method to run, so the number tests the algorithm and the truncation, not the algebra.",
+  "registered": "2027-01-01T13:17:10Z"
+}

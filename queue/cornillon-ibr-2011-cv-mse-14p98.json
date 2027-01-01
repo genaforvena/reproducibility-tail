@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Iterative Bias Reduction Multivariate Smoothing in R: The ibr Package",
+    "authors": [
+      "Pierre-André Cornillon",
+      "Nicolas Hengartner",
+      "Eric Matzner-Lober"
+    ],
+    "year": 2011,
+    "venue": "arXiv:1105.3605v1 [stat.CO], 2011 (preprint)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1105.3605"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/ibr_2.4-2.tar.gz",
+    "commit": "CRAN ibr version 2.4-2 (published 2026-06-02); the tarball includes data/ozone.rda, the 330 x 8 ozone data the paper uses",
+    "note": "Scout fetched the tarball's file list and DESCRIPTION only; no R was run and the package was not executed. The paper's own script (Section 4, 'To emulate Buhlmann and Yu, 2003') is printed in the arXiv PDF and is the procedure to run."
+  },
+  "field": "statistics (multivariate nonparametric smoothing, iterative bias reduction)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "stochastic",
+    "seed": "set.seed(aa+i) with aa <- c(1, 945095059, 162152953) for i in 1..50, as printed in the paper",
+    "location": "Section 4 (the ozone example, after Figure 7): 'We get an error of 14.98' for the mean out-of-sample squared prediction error of ibr over 50 random splits (33 test, 297 train) of the ozone data, using the paper's commands.",
+    "metric": "mean(erreur1.5^2): mean of squared test residuals pooled over the 50 splits (33 x 50 = 1650 values).",
+    "paper_value": "14.98",
+    "values": [
+      {
+        "name": "pooled out-of-sample MSE of ibr on 50 random splits of ozone",
+        "paper": "14.98",
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance": {
+      "abs": 0.005,
+      "basis": "The paper prints two decimals, so rounding alone allows ±0.005. Fixed before any run; not to be loosened after a run. Caveat for the rerun, not a change of claim: the splits use sample(), whose algorithm changed in R 3.6.0. The 2011 value is reproducible only under RNGkind(sample.kind = 'Rounding'); a run under the default sampler is a different experiment and must say so. Also note set.seed() uses only the first element of the seed vector, as in the paper's own code."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Under 5 minutes in R: 50 ibr fits on 297 x 8 data.",
+    "data_size": "ozone.rda inside the package, small (330 rows).",
+    "data_licence": "GPL (>= 2) package data; public."
+  },
+  "why": "The paper states a single pooled prediction error that depends on the iterative smoother and the seeded random splits, so the number needs the method to run; a closed form does not exist.",
+  "registered": "2027-01-01T14:20:44Z"
+}

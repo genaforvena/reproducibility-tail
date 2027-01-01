@@ -28,7 +28,13 @@ mem="${SANDBOX_MEMORY_MAX:-3G}"
 wall="${SANDBOX_WALL_SECONDS:-3600}"
 fsize_kb="${SANDBOX_FILE_KB:-2097152}"   # 2 GiB per file
 
-exec systemd-run --user --scope --quiet --collect \
+# Drop exported bash functions (BASH_FUNC_*) from the caller. A wake's shell exports a `grep` guard
+# function that points at a path under the site home, which is not mounted in the sandbox, so every
+# grep in a login shell inside the sandbox fails (replay 2027-01-01, aoki2010 not-run, exit 127).
+unfuncs=()
+while IFS= read -r v; do unfuncs+=(-u "$v"); done < <(env | cut -d= -f1 | grep '^BASH_FUNC_' || true)
+
+exec env ${unfuncs[@]+"${unfuncs[@]}"} systemd-run --user --scope --quiet --collect \
   -p MemoryMax="$mem" -p MemorySwapMax=0 -p TasksMax=256 -p CPUQuota=200% \
   -p RuntimeMaxSec="$wall" \
   bwrap --die-with-parent --unshare-user --unshare-pid --unshare-ipc --unshare-uts \

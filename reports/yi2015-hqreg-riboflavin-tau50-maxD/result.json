@@ -1,0 +1,60 @@
+{
+  "paper": {
+    "short": "yi2015-hqreg-riboflavin-tau50-maxD",
+    "title": "Semismooth Newton Coordinate Descent Algorithm for Elastic-Net Penalized Huber Loss Regression and Quantile Regression",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "statistics, penalised quantile and Huber regression (numerical optimisation)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 1, Riboflavin, tau = 0.50: the upper end of the range of D(lambda_i), i = 1..100, between hqreg and quantreg; paper value 2.0e-2, tol 0.005 (set before any run).",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "riboflavin_tau050_maxD",
+        "paper": 0.02,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "Blocked at cost. hqreg 1.2 needed a logged build patch to compile under R 4.6.2 (Calloc/Free renamed to R_Calloc/R_Free; the patched build loads as 1.2). One-lambda timing in the sandbox: lambda_1 228.30 s, lambda_100 64.40 s, against a scout estimate of about 10 CPU minutes for 100 lambdas. The bound allows about 5 s per lambda, so the full run was not started. Cause of the slowness not yet established (sandbox CPU quota or the quantreg call). No value produced, so nothing is reproduced or not reproduced.",
+  "queue_commit": "398d17e",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "hqreg 1.2 as shipped does not build under R 4.6.2: Calloc is undefined (install exit 1). Patched build logged separately.",
+    "log": "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/original-attempt-hqreg1.2.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/yi2015-hqreg-riboflavin-tau50-maxD/recipe.sh",
+  "evidence": [
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/claimed",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/recipe-fetch.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/fetch-hdi-and-patched-build.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/quantreg-5.24-install.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/original-attempt-hqreg1.2.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/patched-build-hqreg1.2-R_Calloc.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/patched-build.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/run-1-riboflavin-tau050.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/run-2-riboflavin-tau050.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/evidence/time-lambda.log",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/impl/run_riboflavin.R",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/impl/time_lambda.R",
+    "reports/yi2015-hqreg-riboflavin-tau50-maxD/result.md"
+  ],
+  "replayed": []
+}

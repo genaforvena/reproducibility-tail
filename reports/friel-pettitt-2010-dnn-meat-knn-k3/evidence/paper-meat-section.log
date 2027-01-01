@@ -1,0 +1,71 @@
+24:                                               field model. The results of our algorithm are encouraging in comparison to the
+30:                                         in both statistics and machine learning. Hastie et al (2001) gives a description of
+45:                                         basis of leave-one-out cross-validation.
+54:a class of models, the distance nearest neighbour model, which shares many of the
+57:the distance nearest neighbour model is a discrete-valued Markov random field, and,
+58:as is typical with such models, depends on an intractable normalising constant. To
+61:ing properties. This contrasts with the difficulties encountered by Cucala et al. (2009)
+65:new distance nearest neighbour model and outlines how it compares and contrasts to
+67:efficient framework for carrying out inference for the distance nearest neighbour model
+73:2    Probabilistic nearest neighbour models
+92:neighbourhood system. In their probabilistic k-nn (pk-nn) model, the full-conditional
+112:Therefore under this model, following (1), mutual neighbours are given double weight,
+113:with respect to non-mutual neighbours and for this reason the model could be seen,
+123:interest focuses on modelling the distribution of the training data as a Markov random
+125:but in contrast our approach explicitly models and depends on the distances between
+137:model, here the neighbourhood set of xi is constructed to be
+139:and is therefore of maximal size. We consider three possible models depending on how
+153:      class of yi is modelled using the marginal proportions of the class labels.
+158:    Clearly the neighbour system for both models is symmetric, and so the Hammersley-
+180:     are not sensitive to outliers. By contrast the distance nearest neighbour models
+184:  2. The formulation of distance nearest neighbour models includes every training
+186:     ence of points in the neighbourhood set. For the d−nn1 model, small values of
+189:     uniformly weighted. Similarly, for the d−nn2 model, points within a σ radius of
+192:     the d−nn3 model, large values of the parameter σ imply that points close to the
+194:  3. For the d−nn2 model, if there are no features in the training set within a distance
+216:     A model similar to the d−nn1 model appeared in (Zhu and Ghahramani 2002), but
+219:note that inference for this model is challenging. The aim of this paper is to illustrate
+220:how this model may be generalised and to illustrate an efficient algorithm to sample
+221:from this model. We now address the latter issue.
+249:class labels are modelled as being mutually independent. Clearly, this is not ideal from
+---
+5.2.1   Classifying meat samples
+Here 231 samples of meat were collected. The aim of this study was to see if these
+measurements could be used to classify each meat sample according to whether it is
+chicken, turkey, pork, beef or lamb. The data were randomly split into 60 training
+samples and 171 test samples. The respective number of samples in each class is given
+in the table below.
+
+                                          Training   Test
+                               Chicken       15       40
+                               Turkey        20       35
+                                Pork         13       42
+                                Beef         11       21
+                                Lamb         11       23
+
+
+Table 3: Number of samples within each class for both the training and test datasets
+
+   As before, non-informative normal, N (0, 502 ) and uniform U (0, 10) priors were
+chosen for β and σ, respectively. In the exchange algorithm, the auxiliary chain was
+run for 1000 iterations, and the overall chain ran for 20, 000 of which the first 10, 000
+were discarded as burn-in iterations. The overall acceptance rate for the exchange
+algorithm was around 25% for each of the d−nn models.
+                                            9
+    The misclassification error rate for leave-one-out cross-validation on the training
+dataset is minimised for k = 3 and k = 4. See Figure 1 (a). At both of these values,
+the k−nn algorithm yielded a misclassification error rate of 35% and 39%, respectively,
+for the test dataset. See Figure 1 (b). By comparison, the d−nn1 , d−nn2 and d−nn3
+models achieved misclassification error rates of 29%, 33% and 27%, respectively, for
+the test dataset. This example further illustrates the value of the d−nn models.
+
+
+
+
+        0.65                                                   0.42
+
+        0.6                                                    0.4
+
+        0.55                                                   0.38
+
+        0.5                                                    0.36

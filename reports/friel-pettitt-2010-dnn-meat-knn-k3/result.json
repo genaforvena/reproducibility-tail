@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "friel-pettitt-2010-dnn-meat-knn-k3",
+    "title": "Classification using distance nearest neighbours",
+    "year": 2010,
+    "doi": "10.1007/s11222-010-9179-y"
+  },
+  "field": "statistics (Bayesian classification)",
+  "stack": "MATLAB/Octave",
+  "field_class": "statistics",
+  "stack_class": "MATLAB/Octave",
+  "claim": {
+    "text": "Section 5.2.1 ('Classifying meat samples'): test-set misclassification proportion of the authors' knn.m at k=3 (chosen among the leave-one-out minima k=3 and k=4) on the fixed 171-row meat test set; paper value 0.35 (printed as 35%), tol_abs 0.005.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "meat_knn_k3_test_misclassification_rate",
+        "paper": 0.35,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "Authors' knn.m (unchanged, SHA-256 checked) with a driver calling knn(3, train, test) under GNU Octave 11.3.0 (conda-forge). Octave has no mode function; impl/mode.m supplies MATLAB's documented mode (most frequent value, smallest on ties). Under that rule the value is 0.345029 (59/171), inside tolerance. Under the opposite tie rule it is 0.339181 (58/171), outside it. The paper does not state a tie rule, and the shim has no paper citation, so G2 cannot pass: the verdict is withheld.",
+  "queue_commit": "ca6f33ba7f784b549df2f658df9105fa7dd532b6",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "knn.m calls MATLAB's built-in mode, which Octave 11.3.0 (conda-forge build, no statistics package, incomplete m-library) does not provide: \"'mode' undefined near line 21\".",
+    "log": "reports/friel-pettitt-2010-dnn-meat-knn-k3/evidence/original-attempt-no-mode.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "fail",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/friel-pettitt-2010-dnn-meat-knn-k3/recipe.sh",
+  "evidence": [
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/evidence/fetch-probe.log",
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/evidence/fetch.log",
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/evidence/original-attempt-no-mode.log",
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/evidence/run-pass1.log",
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/evidence/run-pass2.log",
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/evidence/sensitivity-largest-tie.log",
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/evidence/paper-meat-section.log",
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/impl/mode.m",
+    "reports/friel-pettitt-2010-dnn-meat-knn-k3/impl/run_knn_k3.m"
+  ],
+  "replayed": []
+}

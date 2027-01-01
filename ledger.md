@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-285 papers attempted.
+286 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 17 |
 | X | not reproduced, cause diagnosed | 15 |
-| - | blocked or not yet run | 69 |
+| - | blocked or not yet run | 70 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 60
-By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 23, Python 3, R 38, not-stated 15, other 4
-By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 100, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 61
+By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 24, Python 3, R 38, not-stated 15, other 4
+By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 101, 2020 1, unclassified 2
 
 Data as of 2027-01-01T11:01:38Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T11:01:38Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-285 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+286 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1521 candidates considered from 4 of 4 frames: 285 attempted (19%), 211 unreachable, 1025 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 158 (did not run), none 1 (not recorded), not-possible 38 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 159 (did not run), none 1 (not recorded), not-possible 38 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -433,6 +433,7 @@ Authors' original artifact, among all attempted papers: failed 158 (did not run)
 | [fraysse2008-fgmres-881](reports/fraysse2008-fgmres-881/result.md) | numerics · 2008 · Fortran | The number of outer FGMRES iterations reported by the bundled deterministic double-precision test driver. (Double-precision driver outer iterations) [shipped reference output] | 11 ± 0.5 | 11 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-01 ok |
 | [freund-grigas-mazumder2015-if01-movielens10m-rank](reports/freund-grigas-mazumder2015-if01-movielens10m-rank/result.md) | numerics · 2015 · MATLAB/Octave | Table 3, MovieLens10M, IF-(0,1), relative optimality gap 10^-2: final solution rank 79. (MovieLens10M IF-(0,1) final rank at gap 10^-2) | 79 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [freund-grigas-mazumder2015-ifrank-movielens10m-rank](reports/freund-grigas-mazumder2015-ifrank-movielens10m-rank/result.md) | numerics · 2015 · MATLAB/Octave | Table 3, MovieLens10M dataset, IF-(0,infinity) method, relative optimality gap 10^-2: final solution rank 79; rank counts singular values above 10^-6. (MovieLens10M IF-(0,infinity) final rank at gap 10^-2) | 79 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |
+| [friel-pettitt-2010-dnn-meat-knn-k3](reports/friel-pettitt-2010-dnn-meat-knn-k3/result.md) | statistics · 2010 · MATLAB/Octave | Section 5.2.1 ('Classifying meat samples'): test-set misclassification proportion of the authors' knn.m at k=3 (chosen among the leave-one-out minima k=3 and k=4) on the fixed 171-row meat test set; paper value 0.35 (printed as 35%), tol_abs 0.005. (meat_knn_k3_test_misclassification_rate) | 0.35 ± 0.005 | – | – | – | patched | ✓ ✗ · · | - | blocked | never clean |
 | [fritsch1973-lambertw-443](reports/fritsch1973-lambertw-443/result.md) | numerics · 1973 · Fortran | TEST01 of the shipped driver: WEW_A(x = 1.0), the Computed column, is 0.56714326 (printed to 8 decimals in the shipped res). Registered by scout from the artifact's own reference output, not a paper table. Tolerance 1e-7 absolute, fixed before any run. (W_WEW_A_AT_1) [shipped reference output] | 0.567143 ± 1e-07 | 0.567143 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [froese-fischer1987-hf86-o3p](reports/froese-fischer1987-hf86-o3p/result.md) | physics · 1987 · Fortran | The non-relativistic Hartree-Fock total energy for neutral oxygen 3P, Z=8, configuration 1s(2) 2s(2) 2p(4), matches the paper's test run. (O 3P non-relativistic total energy (hartree)) | -74.8094 ± 1e-07 | -74.8094 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [frommlet2010-gwas-hmm32074-mbic2-count](reports/frommlet2010-gwas-hmm32074-mbic2-count/result.md) | biology · 2010 · not-stated | Section 4, Table 2, row hmm32074-S, with population dummy variables: mBIC2 selects 11 SNPs. (mBIC2 selected SNP count for hmm32074-S with population indicators) | 11 ± 0.5 | – | – | – | - | ✓ · · · | - | blocked | never clean |

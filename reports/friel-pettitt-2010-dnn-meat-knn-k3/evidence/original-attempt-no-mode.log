@@ -1,0 +1,8 @@
+rows train=60 test=171 cols=1051
+error: 'mode' undefined near line 21, column 16
+error: called from
+    knn at line 21 column 5
+    run_knn_k3 at line 9 column 2
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit
+octave_exit=1

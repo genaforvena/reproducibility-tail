@@ -1,0 +1,8 @@
+knn.m: OK
+cross_valid_knn.m: OK
+0652b5722d6a8929b6bcee46f2e06d35c84c57c5852cd0c83541dff17982f406  meat_stan_training.dat
+4a65e3a8b279ae3d70b1ac4a2124048473a388f6375f37f6303c78364565d281  meat_stan_test.dat
+     60 meat_stan_training.dat
+    171 meat_stan_test.dat
+    231 total
+GNU Octave (x86_64-conda-linux-gnu) version 11.3.0

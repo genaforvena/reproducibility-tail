@@ -1,0 +1,3 @@
+octave: No working Wayland or X11 display is connected or X11 DISPLAY environment variable not set
+octave: disabling GUI features
+GNU Octave (x86_64-conda-linux-gnu) version 11.3.0

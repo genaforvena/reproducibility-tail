@@ -1,0 +1,6 @@
+rows train=60 test=171 cols=1051
+VALUE meat_knn_k3_test_misclassification_rate 0.345029
+misclassified=59 of 171
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit
+octave_exit=0

@@ -1,0 +1,6 @@
+error: 'fullfile' undefined near line 439, column 27
+error: called from
+    pkg at line 439 column 3
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit
+pkg_exit=1

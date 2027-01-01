@@ -1,0 +1,22 @@
+GET https://mathsci.ucd.ie/~nial/dnn/matlab_code/knn.m
+  ok 1230 bytes
+GET https://mathsci.ucd.ie/~nial/dnn/matlab_code/cross_valid_knn.m
+  ok 1991 bytes
+GET https://mathsci.ucd.ie/~nial/dnn/datasets/meat_stan_training.dat
+  ok 1009020 bytes
+GET https://mathsci.ucd.ie/~nial/dnn/datasets/meat_stan_test.dat
+  ok 2875707 bytes
+70e0e23e54d4ab661b19c180076a4d2afdbab81063a1d9ed5f620aeb8c2f9368  knn.m
+7aaba5a405f450c51de8ad16cea7eaafb8798681daf258ff4c21ab10d6f3c429  cross_valid_knn.m
+     60 meat_stan_training.dat
+    171 meat_stan_test.dat
+    231 total
+function [k_nearest,class,misclass] = knn(k,training_data,test_data)
+
+dim_y2 = size(test_data,2);
+dim_x2 = size(training_data,2);
+
+x = training_data(:,1:dim_x2-1); % training features
+group = training_data(:,dim_x2); % training class labels
+y = test_data(:,1:dim_y2-1); % test features
+test = test_da

@@ -1,0 +1,42 @@
+-rw------- 1 mesh-home mesh-home 298080 Jan  1 11:07 /work/paper.pdf
+/usr/bin/pdftotext
+11:                                               random field approach. The joint distribution of class labels is explicitly mod-
+23:                                               computational algorithm to overcome the intractability of the Markov random
+24:                                               field model. The results of our algorithm are encouraging in comparison to the
+30:                                         in both statistics and machine learning. Hastie et al (2001) gives a description of
+54:a class of models, the distance nearest neighbour model, which shares many of the
+57:the distance nearest neighbour model is a discrete-valued Markov random field, and,
+58:as is typical with such models, depends on an intractable normalising constant. To
+61:ing properties. This contrasts with the difficulties encountered by Cucala et al. (2009)
+65:new distance nearest neighbour model and outlines how it compares and contrasts to
+67:efficient framework for carrying out inference for the distance nearest neighbour model
+73:2    Probabilistic nearest neighbour models
+92:neighbourhood system. In their probabilistic k-nn (pk-nn) model, the full-conditional
+112:Therefore under this model, following (1), mutual neighbours are given double weight,
+113:with respect to non-mutual neighbours and for this reason the model could be seen,
+123:interest focuses on modelling the distribution of the training data as a Markov random
+124:field. Similar to these approaches, we consider a Markov random field based approach,
+125:but in contrast our approach explicitly models and depends on the distances between
+135:Positive values of the Markov random field parameter β encourage aggregation of the
+137:model, here the neighbourhood set of xi is constructed to be
+139:and is therefore of maximal size. We consider three possible models depending on how
+153:      class of yi is modelled using the marginal proportions of the class labels.
+158:    Clearly the neighbour system for both models is symmetric, and so the Hammersley-
+160:random field. This joint distribution is written as
+167:   As usual, the normalising constant of such a Markov random field is difficult to
+180:     are not sensitive to outliers. By contrast the distance nearest neighbour models
+184:  2. The formulation of distance nearest neighbour models includes every training
+186:     ence of points in the neighbourhood set. For the d−nn1 model, small values of
+189:     uniformly weighted. Similarly, for the d−nn2 model, points within a σ radius of
+192:     the d−nn3 model, large values of the parameter σ imply that points close to the
+194:  3. For the d−nn2 model, if there are no features in the training set within a distance
+216:     A model similar to the d−nn1 model appeared in (Zhu and Ghahramani 2002), but
+217:it does not contain the β Markov random field parameter to control the level of aggre-
+219:note that inference for this model is challenging. The aim of this paper is to illustrate
+220:how this model may be generalised and to illustrate an efficient algorithm to sample
+221:from this model. We now address the latter issue.
+227:bution of test labels and Markov random field parameters can be expressed as
+249:class labels are modelled as being mutually independent. Clearly, this is not ideal from
+263:A standard approach to approximate the distribution of a Markov random field is to use
+265:consists of a product of easily normalised full-conditional distributions. For our model,
+306:variables (β 0 , σ 0 ) which might depend on the variables (β, σ), for example, a random

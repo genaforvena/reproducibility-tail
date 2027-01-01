@@ -37,3 +37,6 @@ Earlier manual passes (outside the sandbox, before the recipe) are kept in `evid
 ## Reproduce
 
 `bash reports/kraft1994-tomp-733/recipe.sh` (fetches the archive and, if missing, gfortran into the scratch spare drive; the scratch tree is kept as the source for the archive range).
+
+**Sandbox rule (recorded 2027-01-01).** The passes in `evidence/manual-prior-run/` were run outside
+`tools/sandbox.sh`. Charter rule 2 forbids that. They are kept as superseded evidence, and the verdict does not use them.

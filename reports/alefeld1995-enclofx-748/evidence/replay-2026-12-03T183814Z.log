@@ -1,0 +1,34 @@
+== fetch: 748.gz (sha256 checked), split into members, micromamba gfortran (conda-forge) into the sandbox scratch
+748.gz: OK
+driver.f 273
+enclofx.f 372
+exdrive.f 118
+testdata 154
+testout 463
+== shipped members (archive and member hashes)
+d82ccafd0407e2bd3cdf89347d968348d02b070da7f46e793436500629f5ac92  /work/748.gz
+1fae02d909a12dcdd4da5af0936ab24f46118b0374e515da1f35379a65dc7af1  /work/pre/parts/driver.f
+788833d7aee29437054df3a4d73a560d0f7e655a5e94ad8ace24bedb48d30965  /work/pre/parts/enclofx.f
+18ff8419cf8bde59c655e1db013feb05e522e96cb0df496bbcaa4755c346a8c5  /work/pre/parts/exdrive.f
+f463b52ebc3b1081e64c2660cd254177d2731b572b7bd47fc5d21f1ce3eeef44  /work/pre/parts/testdata
+214a35a74557a93fc9f9d0be35c59eed8e0c4fc5a2049471c7f862651fbcc315  /work/pre/parts/testout
+== G1 original attempt: authors' sources as shipped, no patch (kept once)
+compile_exit=0
+run_exit=0
+ PROBLEM NUMBER            1  WITH PROBLEM PARAMETER            1
+ COMPUTED ROOT =   1.8954942670339809     
+  
+ PROBLEM NUMBER            2  WITH PROBLEM PARAMETER            1
+ COMPUTED ROOT =   3.0229153472730568     
+  
+== run1: clean directory, -O2 build of the authors' sources, full testdata list
+run1_exit=0
+Note: The following floating-point exceptions are signalling: IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+run1: roots in shipped testout 154, in run 154, compared 154, within 1e-8 154, max abs diff 3.979e-13
+== run2: clean directory, -O0 build of the authors' sources, full testdata list
+run2_exit=0
+Note: The following floating-point exceptions are signalling: IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+run2: roots in shipped testout 154, in run 154, compared 154, within 1e-8 154, max abs diff 3.979e-13
+VALUE NPROB=1, N=1, ROOT 1.8954942670339809
+== run1 and run2 values
+1.8954942670339809	1.8954942670339809

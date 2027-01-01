@@ -1,0 +1,9 @@
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccfToGJ4.o: in function `init_':
+exdrive.f:(.text+0x370): multiple definition of `init_'; /tmp/ccMNPUQv.o:driver.f:(.text+0x0): first defined here
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccfToGJ4.o: in function `main':
+exdrive.f:(.text.startup+0x0): multiple definition of `main'; /tmp/ccMNPUQv.o:driver.f:(.text.startup+0x0): first defined here
+/work/fortran/bin/x86_64-conda-linux-gnu-ld: /tmp/ccfToGJ4.o: in function `func_':
+exdrive.f:(.text+0x3b0): multiple definition of `func_'; /tmp/ccMNPUQv.o:driver.f:(.text+0x400): first defined here
+collect2: error: ld returned 1 exit status
+compile_exit=1
+run_exit=127

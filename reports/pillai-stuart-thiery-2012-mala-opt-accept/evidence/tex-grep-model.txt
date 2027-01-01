@@ -1,0 +1,60 @@
+40:\newcommand{\Normal}{\mathrm{N}}
+202:\alpha(x, y) = 1 \wedge{\pi^N(y) q(y,x) \over\pi^N(x) q(x,y)}.
+209:y = x + \sqrt{2\delta} Z^N,\qquad Z^N \sim\Normal(0, \mathrm{I}_N),
+217:Z^N \sim\Normal(0, \mathrm{I}_N) .
+232:which proceed via local\vadjust{\goodbreak} proposals is to determine
+280:\frac{dz}{dt} = h(\ell) [\log f(z)]'+\sqrt{2 h(\ell) }\,\frac
+284:for $h(\ell)>0$, a constant determined by the parameter
+287:to achieve this limit is determined by the
+298:maximizes $h(\ell)$. This value of $\ell$ leads, in both
+367:\frac{dz}{dt} = - h(\ell) \bigl(z + \C\nabla\Psi(z) \bigr)+ \sqrt{2
+368:h(\ell)}\, \frac{dW}{dt},\qquad
+418:speed $h(\ell)$ of the limiting diffusion is maximized
+467:\item Two sequences $\{\alpha_n\}$ and $\{\beta_n\}$ satisfy $\alpha_n
+469:if there exists a constant $K>0$ satisfying $\alpha_n \leq K \beta_n$
+471:The notation $\alpha_n \asymp\beta_n$ means that $\alpha_n \lesssim
+472:\beta_n$ and $\beta_n \lesssim\alpha_n$.
+534:variables distributed as $x_j \sim\Normal(0,\lambda_j^2)$. Thus, in
+612:the Gaussian measures $\Normal(0,\C)$ on $\h$
+613:and $\Normal(0,\C_r)$ on $\h^r$, for those $r$ for
+718:the operator $\C$ has a smoothing effect: $\C^{\alpha} h$ gains $2
+719:\alpha\kappa$ orders of regularity
+720:in the sense that the $\h^{\beta}$-norm of $\C^{\alpha}h$ is
+722:the $\h^{\beta-2 \alpha\kappa}$-norm of $h \in\h$.
+729:\| \C^{\alpha}h \|_{\beta} \asymp\|h\|_{\beta- 2 \alpha\kappa}.
+773:$\pi_0^N = \Normal(0, \C^N)$.
+916:with $\xi^N= \sum_{i=1}^N \xi_i \phi_i$ and $\xi_i \dist\Normal(0,1)$.
+917:Notice that $(\C^N)^{{1}/{2}}\xi^N \dist\Normal(0, \C^N)$.
+953:\alpha^N(x,\xi^N) = 1 \wedge\frac{\pi^N(y) T^N(y,x)}{\pi^N(x)
+967:The local mean acceptance probability $\alpha^N(x)$ is
+971:\alpha^N(x) = \EE_x[ \alpha^N(x,\xi^N) ].
+990:with $k^{th}$ success probability $\alpha^N(x^{k,N},\break\xi^{k,N})$.
+992:$\gamma^{k,N} = 1_{\{U^k < \alpha^N(x^{k,N},\xi^{k,N})\}}$ where
+1042:small compared to the dominant Gaussian effects described here.
+1049:$\alpha^N(x,\xi^N) = 1 \wedge e^{ Q^N(x,\xi^N) }$ satisfies
+1075:^N = \Normal(0,\C^N)$.
+1076:Therefore, with $x \dist\Normal(0,\C^N)$ and $\xi^N \dist\Normal
+1091:\approx-\frac{\ell^3}{4} N^{1-3 \gamma},
+1095:$\exp( -\frac{\ell^3}{4} N^{1-3 \gamma} )$. The same argument
+1107:Q^N(x,\xi^N) \approx\Normal\biggl(-\frac{\ell^3}{4}, \frac{\ell^3}{2}\biggr).
+1137:probability $\alpha^N(x,\xi^N) = 1 \wedge e^{ Q^N(x,\xi^N) }$
+1138:satisfies $Q^N(x,\xi^N) \to Z_{\ell} \dist\Normal(-\frac{\ell^3}{4},
+1139:\frac{\ell^3}{2})$.
+1146:\alpha(\ell) \eqdef\lim_{N \to\infty} \EE^{\pi^N} [ \alpha
+1148:= \EE[ 1 \wedge e^{Z_{\ell}}].
+1155:h(\ell) = \ell\alpha(\ell).
+1159:and that if this is accepted a fraction $\alpha(\ell)$ of the
+1161:effective time-step is reduced to $h(l)\Delta t.$
+1163:which shows that the quantity $h(\ell)$ is the asymptotic speed function
+1178:\frac{dz}{dt} = - h(\ell) \bigl(z + \C\nabla\Psi(z) \bigr)+ \sqrt{2
+1179:h(\ell)} \,\frac{dW}{dt}
+1199:by choosing $\ell$ so as to maximize $h(\ell)$;
+1221:\eqref{eqnspdemain} with $h(\ell)\equiv1$, then, in law,
+1222:$z(t)=Z(h(\ell)t).$
+1224:the speed function $h(\cdot)$ since $z(t)$ will then
+1229:probability $\alpha(\ell)$. Figure~\ref{figoptaccept} shows that the speed
+1230:function $h(\cdot)$ is maximized for an optimal acceptance probability
+1231:of $\alpha^{\star} =0.574$, to three-decimal places.
+1258:Let us first examine a simpler situation:
+1269:with i.i.d. $\xi^k \dist\Normal(0,1)$
+1277:of Bernoulli random variables with success rate $\alpha(\ell)$,

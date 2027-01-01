@@ -1,0 +1,38 @@
+$\gamma= \frac{1}{3}$,
+the acceptance probability is of order $\OO(1)$.
+In fact Lemma~\ref{lemgaussianapprox}
+shows that for $\gamma= \frac13$, even when $\Psi(\cdot)$ is
+nonzero, the following Gaussian approximation holds:
+%
+\[
+Q^N(x,\xi^N) \approx\Normal\biggl(-\frac{\ell^3}{4}, \frac{\ell^3}{2}\biggr).
+\]
+%
+This approximation is key to derivation of the diffusion limit.
+optimal scale $\gamma= \frac13$; the proposal variance is given by
+$\delta= 2 \ell N^{-1/3}$.
+In this case, Lemma~\ref{lemgaussianapprox} shows that the local mean
+acceptance
+probability $\alpha^N(x,\xi^N) = 1 \wedge e^{ Q^N(x,\xi^N) }$
+satisfies $Q^N(x,\xi^N) \to Z_{\ell} \dist\Normal(-\frac{\ell^3}{4},
+\frac{\ell^3}{2})$.
+As a consequence, the asymptotic mean
+acceptance probability of the MALA algorithm can
+be explicitly computed as a function
+of the parameter $\ell> 0$,
+%
+\[
+\alpha(\ell) \eqdef\lim_{N \to\infty} \EE^{\pi^N} [ \alpha
+^N(x,\xi^N) ]
+= \EE[ 1 \wedge e^{Z_{\ell}}].
+\]
+%
+This result is rigorously proved as Corollary~\ref{remconcentration}.
+We then define the ``speed function''
+%
+\begin{equation} \label{espeedfunc}
+h(\ell) = \ell\alpha(\ell).
+\end{equation}
+---
+297:that the optimal choice of $\ell$ is that which
+933:\ref{secoptimalscale}. The quantity $\ell> 0$ is

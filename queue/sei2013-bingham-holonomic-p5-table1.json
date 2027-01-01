@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Calculating the normalising constant of the Bingham distribution on the sphere using the holonomic gradient method",
+    "authors": [
+      "Tomonari Sei",
+      "Alfred Kume"
+    ],
+    "year": 2013,
+    "venue": "arXiv:1304.7973v1 [stat.CO] (text read 2027-01-01)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1304.7973"
+  },
+  "code": {
+    "url": "none found",
+    "commit": null,
+    "note": "No code link in the arXiv v1 text. Rerun must implement the holonomic gradient method (Pfaffian system, equations (11)-(12) and Corollary 2) from the paper."
+  },
+  "field": "computational statistics: normalising constants for directional distributions",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Table 1 (p. 11 of v1), row p=5, first component of G~(theta)/C(0) for theta = ((p-i)/2p); the same value 1.224897 appears as C(theta)/C(0) in Table 2, row p=5, a=1/10, b=1, ||theta||_1=1, which is an internal cross-check.",
+    "metric": "G~(theta)/C(0), the normalised normalising constant of the Bingham distribution, first component, p=5",
+    "paper_value": "1.224897",
+    "values": [
+      {
+        "name": "G~(theta)/C(0), p=5, first component",
+        "paper": "1.224897",
+        "tol_abs": 1e-05
+      }
+    ],
+    "tolerance": {
+      "abs": 1e-05,
+      "basis": "Set before any run. The paper prints 6 decimals (rounding +-5e-7). The paper's truncation accuracy target is epsilon = 1e-6 (Section 4 text), so 1e-5 absolute leaves room for truncation and floating point, and is far below the gap to other components (0.259286 and the rest of the row). Not to be loosened after a run."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "under 1 CPU minute for p=5 (power series time 0.2 s printed)",
+    "data_size": "none: the parameter vector is given in the paper",
+    "data_licence": "not applicable (arXiv article)"
+  },
+  "why": "A deterministic special-function value with a printed internal cross-check (Table 1 against Table 2), so the rerun can test the holonomic or power-series computation against two locations in the paper.",
+  "registered": "2027-01-01T17:24:16Z"
+}

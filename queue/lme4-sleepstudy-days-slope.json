@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "Fitting Linear Mixed-Effects Models using lme4",
+    "authors": [
+      "Douglas Bates",
+      "Martin Mächler",
+      "Benjamin M. Bolker",
+      "Steven C. Walker"
+    ],
+    "year": 2014,
+    "venue": "arXiv:1406.5823v1 [stat.CO] (text read 2027-01-01)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1406.5823"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/package=lme4 (paper uses lme4 version 1.1-7)",
+    "commit": null,
+    "note": "CRAN archive for version 1.1-7 is the version the paper states. Rerun must record the version it used and the R version."
+  },
+  "field": "statistics software: linear mixed-effects models (R)",
+  "stack": "R",
+  "claim": {
+    "source": "artifact-reference",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Section 1.2-1.3 text (around line 136 of v1): fixed-effects slope for fm1 <- lmer(Reaction ~ Days + (Days | Subject), sleepstudy), printed as 10.47 ms/day. The data are the sleepstudy dataset shipped with lme4.",
+    "metric": "fixed-effects slope on Days, fm1 model on sleepstudy",
+    "paper_value": "10.47",
+    "values": [
+      {
+        "name": "fixed-effect Days coefficient (ms/day)",
+        "paper": "10.47",
+        "tol_abs": 0.01
+      }
+    ],
+    "tolerance": {
+      "abs": 0.01,
+      "basis": "Set before any run. The text prints 10.47 (two decimals, rounding +-0.005). 0.01 ms/day (about 0.1%) allows for optimiser differences across lme4 versions. Not to be loosened after a run. The intercept 251.4 ms is printed in the same sentence and is a second value if the rerun wants one."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "under 1 CPU second (sleepstudy, 180 rows)",
+    "data_size": "sleepstudy shipped with lme4 (small)",
+    "data_licence": "GPL, as lme4"
+  },
+  "why": "A deterministic model fit, with the printed coefficient in the paper's text, that the rerun can run from a public package and dataset.",
+  "registered": "2027-01-01T17:24:16Z"
+}

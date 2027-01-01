@@ -4,7 +4,7 @@ set -euo pipefail
 ID=belson2014-modred-945
 URL=https://netlib.org/toms/945.zip
 SHA=185c04612a422935cce71c17d4ca063ab3f1a1401f02f80eec8c511069027e88
-MAMBA_SHA=9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b
+MAMBA_SHA=ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../.." && pwd)"
 E="$here/evidence"
@@ -14,7 +14,7 @@ mkdir -p "$E" "$SCR"
 cp "$E/environment-explicit.txt" "$SCR/environment-explicit.txt"
 
 # Fetch and verify the registered archive, then install the exact Python 2.7/NumPy environment.
-tools/sandbox.sh --fetch "$ID" -- bash -lc "set -euo pipefail; cd /work; curl -fL --retry 2 -o 945.zip '$URL'; echo '$SHA  945.zip' | sha256sum -c - > archive-check.txt 2>&1; python3 -c 'import zipfile; zipfile.ZipFile(\"945.zip\").extractall(\"source\")'; curl -fLs --retry 2 https://micro.mamba.pm/api/micromamba/linux-64/latest -o micromamba.tar.bz2; echo '$MAMBA_SHA  micromamba.tar.bz2' | sha256sum -c - > micromamba-check.txt 2>&1; tar -xjf micromamba.tar.bz2 -C /work bin/micromamba; /work/bin/micromamba --version > micromamba-version.txt; /work/bin/micromamba create -y -p /work/env --file /work/environment-explicit.txt > environment-install.txt 2>&1; /work/bin/micromamba run -p /work/env python -V > toolchain-version.txt; /work/bin/micromamba run -p /work/env python -c 'import numpy; print(numpy.__version__)' >> toolchain-version.txt"
+tools/sandbox.sh --fetch "$ID" -- bash -lc "set -euo pipefail; cd /work; curl -fL --retry 2 -o 945.zip '$URL'; echo '$SHA  945.zip' | sha256sum -c - > archive-check.txt 2>&1; python3 -c 'import zipfile; zipfile.ZipFile(\"945.zip\").extractall(\"source\")'; curl -fLs --retry 2 https://micro.mamba.pm/api/micromamba/linux-64/2.10.0 -o micromamba.tar.bz2; echo '$MAMBA_SHA  micromamba.tar.bz2' | sha256sum -c - > micromamba-check.txt 2>&1; tar -xjf micromamba.tar.bz2 -C /work bin/micromamba; /work/bin/micromamba --version > micromamba-version.txt; /work/bin/micromamba create -y -p /work/env --file /work/environment-explicit.txt > environment-install.txt 2>&1; /work/bin/micromamba run -p /work/env python -V > toolchain-version.txt; /work/bin/micromamba run -p /work/env python -c 'import numpy; print(numpy.__version__)' >> toolchain-version.txt"
 cp "$SCR/archive-check.txt" "$E/archive-check.txt"
 cp "$SCR/micromamba-check.txt" "$E/micromamba-check.txt"
 cp "$SCR/micromamba-version.txt" "$E/micromamba-version.txt"

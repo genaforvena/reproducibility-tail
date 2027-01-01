@@ -84,6 +84,25 @@
       "why": "agrees with the record",
       "log": "reports/belson2014-modred-945/evidence/replay-2026-12-14T075110Z.log",
       "seconds": 51
+    },
+    {
+      "utc": "2027-01-01T23:52:47Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/belson2014-modred-945/evidence/replay-not-run-2027-01-01T235247Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 5
+    },
+    {
+      "utc": "2027-01-01T23:53:29Z",
+      "kind": "clean",
+      "values": {
+        "SISO second OKID Markov parameter": 0.6601476490963953
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/belson2014-modred-945/evidence/replay-2027-01-01T235329Z.log",
+      "seconds": 53
     }
   ]
 }

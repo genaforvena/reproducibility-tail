@@ -1,0 +1,4 @@
+/work/source/945/src/okid.py:58: FutureWarning: `rcond` parameter will change to the default of machine precision times ``max(M, N)`` where M and N are the input matrix dimensions.
+To use the future default and silence this warning we advise to pass `rcond=None`, to keep using the old, explicitly pass `rcond=-1`.
+  Markov_aug = N.linalg.lstsq(V.T, outputs.T)[0].T
+VALUE SISO second OKID Markov parameter 0.6601476490963953

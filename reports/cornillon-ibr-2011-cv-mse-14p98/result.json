@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "cornillon-ibr-2011-cv-mse-14p98",
+    "title": "Iterative Bias Reduction Multivariate Smoothing in R: The ibr Package",
+    "year": 2011,
+    "doi": null
+  },
+  "field": "statistics (multivariate nonparametric smoothing, iterative bias reduction)",
+  "stack": "R (authors' CRAN package ibr 2.4-2 with the paper's Section 4 loop; R 4.6.2, mgcv 1.9.4 from conda-forge)",
+  "claim": {
+    "text": "Section 4 ozone example: mean(erreur1.5^2) of ibr over 50 seeded random splits (33 test, 297 train), printed as 'error of 14.98'",
+    "values": [
+      {
+        "name": "pooled out-of-sample MSE of ibr on 50 random splits of ozone",
+        "paper": 14.98,
+        "tol_abs": 0.005,
+        "ours": 14.98146
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "Paper's printed call ibr(XXA, YA) fails on ibr 2.4-2 (formula interface). Ported to ibr(y ~ . - 1, data = cbind(y = YA, XXA)) and predict(newdata = XXT); seeds, splits and the mean are the paper's own. RNGkind(sample.kind='Rounding') per the registered caveat. Two passes (identical bytes) plus a from-scratch recipe run agree: 14.981460, |diff| 0.00146 <= 0.005.",
+  "queue_commit": "0ed48ff4ffe831a2742f6dd2b8e4a81fabdb47df",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "ibr(XXA, YA): 'data' must be a data.frame, environment, or list (ibr 2.4-2 takes ibr(formula, data); the 2011 matrix interface is gone)",
+    "log": "reports/cornillon-ibr-2011-cv-mse-14p98/evidence/original-attempt-ibr-XXA-YA.log"
+  },
+  "stack_class": "R",
+  "field_class": "statistics",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/cornillon-ibr-2011-cv-mse-14p98/recipe.sh",
+  "evidence": [
+    "reports/cornillon-ibr-2011-cv-mse-14p98/impl/section4.R",
+    "reports/cornillon-ibr-2011-cv-mse-14p98/evidence/original-attempt-ibr-XXA-YA.log",
+    "reports/cornillon-ibr-2011-cv-mse-14p98/evidence/run-pass1-rounding.log",
+    "reports/cornillon-ibr-2011-cv-mse-14p98/evidence/run-pass2-rounding-repeat.log",
+    "reports/cornillon-ibr-2011-cv-mse-14p98/evidence/recipe-fetch.log",
+    "reports/cornillon-ibr-2011-cv-mse-14p98/evidence/recipe-run.log",
+    "reports/cornillon-ibr-2011-cv-mse-14p98/evidence/values.txt",
+    "reports/cornillon-ibr-2011-cv-mse-14p98/evidence/env-explicit.txt",
+    "reports/cornillon-ibr-2011-cv-mse-14p98/result.md"
+  ],
+  "replayed": [],
+  "patch": null
+}

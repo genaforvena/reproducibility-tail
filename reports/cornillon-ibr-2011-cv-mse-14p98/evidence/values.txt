@@ -1,0 +1,1 @@
+VALUE pooled out-of-sample MSE of ibr on 50 random splits of ozone 14.981460

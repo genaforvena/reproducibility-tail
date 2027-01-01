@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Local Likelihood Estimation for Covariance Functions with Spatially-Varying Parameters: The convoSPAT Package for R",
+    "authors": [
+      "Mark D. Risser",
+      "Catherine A. Calder"
+    ],
+    "year": 2015,
+    "venue": "arXiv:1507.08613 [stat.CO] (v4 text read 2017 version; table values as printed there)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1507.08613"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/src/contrib/Archive/convoSPAT/convoSPAT_1.1.1.tar.gz",
+    "commit": "CRAN convoSPAT 1.1.1 (Date 2016-09-28), archive tarball downloaded 2027-01-01 (115235 bytes); includes data/USprecip97.RData",
+    "note": "Scout fetched the tarball and read its R code only. Nothing was run. The paper's NS4 fit is at coarse grid K=15, lambda_w=6.0, fit radius r=3.9 (Table 3)."
+  },
+  "field": "spatial statistics (nonstationary covariance, convolution-based spatial modelling)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Table 4 (parameter estimates), column NS4, row 'beta0 (int.)'; the model configuration is Table 3 row NS4 (coarse grid K=15, lambda_w=6.0, r=3.9). Text: Section 7 around 'Table 4'.",
+    "metric": "the NS4 intercept beta0 from the mean-model regression on log annual precipitation, as printed in the paper",
+    "paper_value": "-1.167",
+    "values": [
+      {
+        "name": "NS4 beta0 (intercept), USprecip97 log annual precipitation, coarse grid K=15, lambda_w=6.0, r=3.9",
+        "paper": "-1.167",
+        "tol_abs": 0.01
+      }
+    ],
+    "tolerance": {
+      "abs": 0.01,
+      "basis": "Set before any run. The paper prints three decimals (rounding allows +-0.0005). 0.01 is about 0.9% of the value, which allows for optimizer and platform differences in optim() across R versions. Not to be loosened after a run. Caveat for rerun: the paper's fit uses the NS4 model from the 2016-era convoSPAT code; the 1.1.1 tarball is the version that matches the paper's own release. The S (stationary) column is not used, because its fit took 86 minutes on the paper's machine."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "Paper reports 9.49 min for NS4 (Table 3) on a Dual Quad Core Xeon 2.66 GHz with 32 GB RAM; this host is not known to be faster.",
+    "data_size": "USprecip97.RData inside the package: 1270 locations (four columns: longitude, latitude, annual.ppt, log.annual.ppt).",
+    "data_licence": "Source is UCAR/NCAR GSP monthly meteorology data (http://www.image.ucar.edu/GSP/Data/US.monthly.met/); package GPL. Licence of the raw data not verified by scout."
+  },
+  "why": "The NS4 intercept is a single number the optimiser produces from a fixed data file and fixed grid, with no random draws in the fit code (checked: no set.seed, sample or rnorm in convoSPAT R/ fitting code), so it tests whether the package still computes the published fit.",
+  "registered": "2027-01-01T15:39:10Z"
+}

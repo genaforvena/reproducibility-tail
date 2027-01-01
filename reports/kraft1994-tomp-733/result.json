@@ -48,7 +48,10 @@
     "reports/kraft1994-tomp-733/evidence/values.txt",
     "reports/kraft1994-tomp-733/evidence/reference-block.txt",
     "reports/kraft1994-tomp-733/evidence/record.log",
-    "reports/kraft1994-tomp-733/evidence/manual-prior-run"
+    "reports/kraft1994-tomp-733/evidence/manual-prior-run/pass1-stderr.txt",
+    "reports/kraft1994-tomp-733/evidence/manual-prior-run/pass1-stdout.txt",
+    "reports/kraft1994-tomp-733/evidence/manual-prior-run/pass1-tomp.out",
+    "reports/kraft1994-tomp-733/evidence/manual-prior-run/pass2-stdout.txt"
   ],
   "replayed": [
     {

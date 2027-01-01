@@ -56,7 +56,7 @@
     "evidence/fetch.log",
     "evidence/env-pins.txt",
     "evidence/original-attempt.log",
-    "evidence/recipe-run.log (first run: the build passed, the record step refused the patch as source, kind source, record_exit 2; cause: the build commands were not literal text in the recipe)",
+    "reports/gil2014-marcumq-939/evidence/recipe-run.log",
     "evidence/recipe-run-pass1.log",
     "evidence/recipe-run-pass2.log",
     "evidence/build.log",

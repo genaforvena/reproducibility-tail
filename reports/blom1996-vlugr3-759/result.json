@@ -48,7 +48,6 @@
   },
   "recipe": "reports/blom1996-vlugr3-759/recipe.sh",
   "evidence": [
-    "reports/blom1996-vlugr3-759/evidence/archive-check.txt",
     "reports/blom1996-vlugr3-759/evidence/original-attempt.txt",
     "reports/blom1996-vlugr3-759/evidence/build.log",
     "reports/blom1996-vlugr3-759/evidence/run-pass1.txt",

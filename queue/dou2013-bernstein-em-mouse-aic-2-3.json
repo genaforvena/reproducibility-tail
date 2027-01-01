@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "title": "EM algorithms for estimating the Bernstein copula",
+    "authors": [
+      "Xiaoling Dou",
+      "Satoshi Kuriki",
+      "Gwo Dong Lin",
+      "Donald Richards"
+    ],
+    "year": 2013,
+    "venue": "arXiv:1301.2677v4 [stat.CO], text read 2027-01-01 from the arXiv PDF",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1301.2677"
+  },
+  "code": {
+    "url": "none found",
+    "commit": null,
+    "note": "No code or software link in the arXiv v4 text. The method is given in Section 2 (EM Algorithms 2.1 and 2.2, pseudo-likelihood, initial value R-tilde in eq. 13) and Section 4 (kernel marginals with Silverman rule-of-thumb bandwidths, empirical cdfs, AIC choice of matrix size). Rerun reimplements from the paper. The data are the female consomic mouse TG and HDL measurements of Takada et al. (2012), Genome Research 18(3):500-508; the paper gives the data URL http://molossinus.lab.nig.ac.jp/phenotype/index.html. On 2027-01-01 that URL 301-redirects to https://molossinus.brc.riken.jp/mogplus/, which returned HTTP 000 (no response) from this host; the Wayback snapshot of the index (2018-02-04) is reachable but rate-limited. Data reachability is therefore UNKNOWN and is rerun's first check."
+  },
+  "field": "statistics: copula density estimation by EM (semiparametric, Bernstein copula)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Section 4 text ('we find that the AIC attains its minimum value, 5210.52, when (m, n) = (2, 3)') and Table 1 (AIC for female consomic mouse data), row m=2, column n=3; the minimum is boxed in the table. Same table: m=2, n=2 gives 5210.57.",
+    "metric": "AIC of the EM-fitted Bernstein copula density (eq. 7, with matrix size (m,n)) for the two-variable female consomic mouse data (TG, HDL; 314 females), marginals by Gaussian kernel with Silverman rule-of-thumb bandwidths (Figure 1 prints bandwidth 3.828 for HDL) and empirical cdfs; the EM runs from the paper's starting point (1/2,1/2) and R-tilde; minimum over the (m,n) grid.",
+    "paper_value": "AIC = 5210.52 at (m,n) = (2,3) (Table 1, Section 4)",
+    "values": [
+      {
+        "name": "minimum AIC over the (m,n) grid, mouse TG-HDL data",
+        "paper": "5210.52",
+        "tol_abs": 0.05
+      }
+    ],
+    "tolerance_reason": "The paper prints AIC to two decimals, so 0.05 is half a unit in the second decimal, the same rule used for wang2015. Fixed at registration, not to be loosened after a run. The paper says only 'the conventional AIC' (Section 3.1 and the Section 4 remark on AIC, about line 1501), with no formula or parameter count printed. The count k of free parameters of R under constraint (1) is therefore not fixed by the paper; scout leaves it to rerun, which must derive k from constraint (1), state the formula in its report before running, and not choose k to fit 5210.52."
+  },
+  "cost": {
+    "cpu_minutes_estimate": 5,
+    "data_size": "314 bivariate rows (TG, HDL); grid of about 8 (m,n) pairs; a few EM runs each",
+    "data_licence": "unknown: public mouse phenotype data from the Takada et al. 2012 resource; terms not checked"
+  },
+  "why": "The number is a minimum over an EM-fitted copula model grid on a published public data set, so it needs the method to run; the method is described in enough detail to reimplement (EM algorithm, starting value, marginal estimator and bandwidth rule), and the printed AIC and the Figure 1 bandwidth give two intermediate checks.",
+  "registered": "2027-01-01T23:01:55Z"
+}

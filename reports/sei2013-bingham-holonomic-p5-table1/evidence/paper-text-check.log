@@ -1,0 +1,5 @@
+pdftotext of arXiv 1304.7973v1 (fetched via web-fetch 2027-01-01, saved PDF: 241135 bytes); lines 596-606 Table 1; lines 536-560 eq (21) and 22; appendix B lines 940-975
+555:                                     ×       ···                                          .                               (21)
+596:   Table 1 shows the computed values of G̃(θ) (see Corollary 2 for the definition of G̃(θ)) at θ = ((p−i)/2p)pi=1
+599:   The power series expansion (21) is clearly valid for every θ while the number of terms needed for the
+604:Table 1: A set of values G̃(θ) normalized by C(0) = 2π p/2 /Γ(p/2) is shown, where θ is ((p − i)/(2p))pi=1 .

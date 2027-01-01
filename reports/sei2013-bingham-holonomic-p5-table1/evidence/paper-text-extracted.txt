@@ -1,0 +1,1053 @@
+                                           Calculating the normalising constant of the Bingham distribution
+                                                  on the sphere using the holonomic gradient method
+arXiv:1304.7973v1 [stat.CO] 30 Apr 2013
+
+
+
+
+                                                                                 Tomonari Sei∗ and Alfred Kume†
+
+
+                                                                                               Abstract
+                                                     In this paper we implement the holonomic gradient method to exactly compute the normalising
+                                                 constant of Bingham distributions. This idea is originally applied for general Fisher-Bingham distri-
+                                                 butions in Nakayama et al. (2011). In this paper we explicitly apply this algorithm to show the exact
+                                                 calculation of the normalising constant; derive explicitly the Pfaffian system for this parametric case;
+                                                 implement the general approach for the maximum likelihood solution search and finally adjust the
+                                                 method for degenerate cases, namely when the parameter values have multiplicities.
+                                                 Keywords: Bingham distributions, directional statistics, holonomic functions.
+
+
+                                          1      Introduction
+                                          Let p ≥ 2 and S p−1 = {x ∈ Rp | x⊤ xR= 1}, the unit sphere in the p-dimensional Euclidean space. Let dx be
+                                          the uniform measure on S p−1 with S p−1 dx = 2π p/2 /Γ(p/2). Then modulo an orthogonal transformation
+                                          in S p−1 , the Bingham distribution has density function with respect to dx on S p−1 as
+                                                                                                       1 Ppi=1 θi x2i
+                                                                                         f (x|θ) =         e          ,                                     (1)
+                                                                                                      C(θ)
+
+                                          where θ = (θ1 , . . . , θp )⊤ is the parameter and C(θ) is the normalising constant
+                                                                                                      Pp
+                                                                                              Z
+                                                                                                               2
+                                                                                       C(θ) =        e i=1 θi xi dx.                                        (2)
+                                                                                                     S p−1
+
+                                              Simple arguments confirm that for any c ∈ R
+
+                                                                                            C(θ)ec = C(θ + c)
+
+                                          where θ + c = (θ1 + c, . . . , θp + c)⊤ . Hence without loss of generality we can assume that θi can be all
+                                          positive.
+                                             Kume and Wood (2005) show that C(θ) is actually closely related to a particular value of the density of
+                                          a random variable defined as a linear combination of the p independent χ21 random variables. In particular,
+                                          using the Laplace-transform inversion arguments one can show the following one-dimensional representation
+                                          of C(θ) is useful (Kume and Wood (2005)).
+                                                                                              Z t0 +i∞
+                                                                                       C(0)            1
+                                                                              C(θ) =                  √      Qp  e−t dt,                           (3)
+                                                                                       2πi
+                                                                                        t0 −i∞   k=1    −θ k − t
+
+                                          where t0 is any real number less than −θk for all k. Recall that C(0) = S p−1 dx = 2π p/2 /Γ(p/2). If p = 2,
+                                                                                                                   R
+                                          the integral in (3) should be interpreted appropriately because it is not integrable in the Lebesgue sense
+                                              ∗ Department of Mathematics, Keio University, Japan.
+                                              † SMSAS, University of Kent, UK.
+
+
+
+
+                                                                                                         1
+(see Appendix). Note however that for the p = 2 case the normalizing constant is related to that of the
+von Mises-Fisher distribution involving the Bessel function of the first kind. While in general there is not
+a closed form for C(θ), its calculation is essential in likelihood estimation of the parameters of Bingham
+distributions. The saddlepoint approximation is shown to work very well in a range of parameter values (see
+Kume and Wood (2005)). In this paper however, we will exploit the connection between partial derivatives
+of C(θ) to implement the theory of differential equations. The basic idea here is that provided that we have
+a well defined curve in the parameter space θ whose value C(θ0 ) at initial point θ0 is accurately known
+then the numerical methods of the differential theory will provide accurate solutions for the end point of
+the curve. In principle, if we can then provide the starting point accurately we will get the end point after
+numerical routines implementation. This approach has started to be implemented for similar distributions
+in Nakayama et al. (2011). In this paper we will explicitly adopt the theory for the Bingham distribution
+by constructing the relevant Pfaffian equation and using it for deriving numerically the exact solution of
+C(θ).
+   The paper is organised as follows. In section 2 we provide a quick review of the Holonomic gradient
+methods. In section 3, we provide the necessary calculations for implementing this particular gradient
+method to Bingham distributions including the degenerate cases of multiplicities in the parameters. In
+section 4 we provide the numerical evidence of the method proposed. We then compare it with the saddle
+point approximation and other cases when we know the normalizing constant expression exactly. We
+conclude the paper with some discussion.
+
+
+2    Review of the holonomic gradient methods
+In this section we review the framework of the holonomic gradient methods. See Nakayama et al. (2011),
+Hashiguchi et al. (2012), Sei et al. (2011), Koyama (2011), Koyama et al. (2012a) and Koyama et al. (2012b)
+for details and further information.
+  We consider not only the Bingham distribution but also a general parametric family f (x|θ) on the
+sample space X with the parameter θ = (θ1 , . . . , θd )⊤ . The parameter space Θ is an open subset of the
+d-dimensional Euclidean space.
+  We assume that the density function f (x|θ) is an elementary function of θ and a r-dimensional vector
+G = G(θ) satisfying the following PDE:
+                                    ∂i G(θ) = Pi (θ)G(θ),    i = 1, . . . , d,                           (4)
+where ∂i denotes ∂/∂θi and Pi (θ) is a r × r-matrix of rational functions of θ. The equation (4) is called
+the Pfaffian equation of G and plays an essential role in this paper. Typically the vector G consists of the
+normalising constant of f (x|θ) and its derivatives. We give an example.
+Example 1. Consider the von Mises–Fisher distribution
+                                            1 θµ⊤ x
+                                                                Z
+                                                                          ⊤
+                             f (x|θ, µ) =      e     , C(θ) =          eθµ x dx,
+                                          C(θ)                   S p−1
+
+on the unit sphere S p−1 , where θ ≥ 0, µ ∈ S p−1 , and dx is the uniform measure. It is known that
+C(θ) = (2π)p/2 Ip/2−1 (θ)/θp/2−1 and Iν denotes the modified Bessel function of the first kind and order
+ν (see p. 168 of Mardia and Jupp (2000)). The function C satisfies the following ordinary differential
+equation:
+                                                   p−1 ′
+                                      C ′′ (θ) +      C (θ) − C(θ) = 0.
+                                                    θ
+Putting θ = (θ1 ) and G = (C, C ′ )⊤ , we have the Pfaffian equation:
+                                                             
+                                           G1       0      1      G1
+                                       ∂1        =         p−1        .
+                                           G2       1 − θ         G2
+
+
+                                                        2
+                                                                                         ⊤
+The density function is written as an elementary function f (x|θ, µ) = eθµ x /G1 (θ) of θ, µ and G. Note
+that the modified Bessel function itself is not an elementary function.
+
+2.1     The HG algorithm
+Assume that a numerical value of the vector G(θ(0) ) at some point θ(0) ∈ Θ is given. The holonomic
+gradient (HG) algorithm evaluates G(θ(1) ) at any other point θ(1) . The algorithm is based on the following
+lemma.
+Lemma 1. Let θ̄(τ ), τ ∈ [0, 1], be a smooth curve in Θ such that θ̄(0) = θ(0) and θ̄(1) = θ(1) . Put
+Ḡ(τ ) = G(θ̄(τ )). Then Ḡ(τ ) is the solution of the ordinary differential equation (ODE)
+                                                    d
+                                        d          X   dθ̄i (τ )
+                                          Ḡ(τ ) =               Pi (θ̄(τ ))Ḡ(τ ),                          (5)
+                                       dτ          i=1
+                                                         dτ
+
+with the initial condition Ḡ(0) = G(θ(0) ). In particular, Ḡ(1) = G(θ(1) ).
+Proof. By differentiation of composite functions, we have
+                                                   d
+                                      dG(θ̄(τ )) X dθ̄i
+                                                =        ∂i G(θ̄(τ ))
+                                        dτ        i=1
+                                                      dτ
+                                                      d
+                                                      X dθ̄i
+                                                  =              Pi (θ̄(τ ))G(θ̄(τ )),
+                                                      i=1
+                                                            dτ
+
+where the last equality uses the Pfaffian equation (4). This proves (5). The initial condition is obvious.
+  The HG algorithm is described as follows. A natural choice of θ̄ is the segment θ̄(τ ) = (1 − τ )θ(0) + τ θ(1)
+connecting θ(0) and θ(1) .
+
+Input θ(0) , G(θ(0) ) and θ(1) .
+Output G(θ(1) ).
+Algorithm
+
+   1. Numerically solve the ODE (5) over τ ∈ [0, 1].
+   2. Return Ḡ(1).
+
+Note that the standard numerical routines for solving (5) are highly accurate and available in most computer
+packages.
+
+2.2     The discrete-time HGD algorithm
+In the following, we will implement the HG algorithm for maximum likelihood estimation of the param-
+eters for the parametric family f (x|θ) (including that of Bingham). Let x(1), . . . , x(N ) be some ob-
+served Pdata and we want to perform MLE based on the parametric family. The log-likelihood function
+          N
+ℓ(θ) = t=1 log f (x(t)|θ) is written as ℓ(θ) = L(θ, G(θ)), where L : Θ × Rr → R is an elementary function
+and G satisfying the Pfaffian equation (4). We consider the (naive) Newton-Raphson method:
+
+                                   θ(k+1) = θ(k) − [Hess ℓ(θ(k) )]−1 grad ℓ(θ(k) ).                          (6)
+
+where
+                                              grad ℓ(θ) = (∂i ℓ(θ))di=1
+
+                                                            3
+and
+                                           Hess ℓ(θ) = (∂i ∂j ℓ(θ))di,j=1 .
+
+It is expected that the solution θ(k) converges to the MLE θ̂ as k → ∞.
+   The holonomic gradient descent (HGD) algorithm numerically updates G(θ(k) ) by the HG algorithm.
+The gradient vector and Hessian matrix of ℓ(θ) at θ(k) are computed only in terms of θ(k) and G(θ(k) ). In
+fact G is a vector of the normalizing constant and its derivatives which are closely related to derivatives in
+(6). More explicitly, the following lemma holds.
+Lemma 2. For any i and j in {1, . . . , d}, we have
+                                                r
+                                           ∂L X            ∂L
+                               ∂i ℓ(θ) =      +   (Pi G)a                        ,
+                                           ∂θi a=1        ∂Ga
+                                                                        G=G(θ)
+                                                   r
+                                           ∂2L     X          ∂2L
+                             ∂i ∂j ℓ(θ) =        +   (Pi G)a
+                                          ∂θi ∂θj a=1        ∂θj ∂Ga
+                                               r
+                                               X              ∂2L
+                                           +       (Pj G)a
+                                               a=1
+                                                             ∂θi ∂Ga
+                                               r
+                                               X                            ∂L
+                                           +       ((∂j Pi )G + Pi Pj G)a
+                                               a=1
+                                                                            ∂Ga
+                                               r
+                                               X                        ∂2L
+                                           +         (Pi G)a (Pj G)b                          ,
+                                                                       ∂Ga ∂Gb
+                                               a,b=1
+                                                                                     G=G(θ)
+
+where (Pi G)a is the a-th component of the r-vector Pi G and so on.
+Proof. The formulas are obtained by differentiation of composite functions and the Pfaffian equation (4).
+  The holonomic gradient descent algorithm is described as follows. We refer to this algorithm as the
+discrete-time HGD algorithm in order to distinguish it from the continuous-time HGD algorithm defined
+in the following section.
+
+Input The initial point θ(0) ∈ Rd and G(θ(0) ) ∈ Rr .
+
+Output The MLE θ̂ and G(θ̂).
+Algorithm
+
+  1. Let k = 0.
+  2. Compute θ(k+1) by the formula (6) via Lemma 2.
+  3. Compute G(θ(k+1) ) by the HG algorithm, i.e., numerically solve the ODE (5) with θ̄(τ ) = (1−τ )θ(k) +
+     τ θ(k+1) .
+  4. If the norm k grad ℓ(θ)k is sufficiently small, then return θ(k+1) as output. Otherwise, put k ← k + 1
+     and go to Step 2.
+
+
+
+
+                                                             4
+2.3    The continuous-time HGD algorithm
+We can also consider a continous-time version of the Newton-Raphson scheme. Let ℓ(θ) be the log-likelihood
+function as in the preceding section. Consider the solution θ̄(τ ) of the following differential equation:
+                                dθ̄     1
+                                    =−     [Hess ℓ(θ̄)]−1 grad ℓ(θ̄), 0 ≤ τ < 1,                           (7)
+                                dτ     1−τ
+where the gradient vector and Hessian matrix of ℓ(θ) are calculated as in Lemma 2. The solution θ̄(τ ) of
+(7) converges to the (local) maximum likelihood estimate θ̂ as τ → 1 because
+                             d                                   dθ̄    −1
+                               [grad ℓ(θ̄(τ ))] = Hess ℓ(θ̄(τ ))     =     grad ℓ(θ̄(τ ))
+                            dτ                                   dτ    1−τ
+by (7). This means
+                                       grad ℓ(θ̄(τ )) = (1 − τ ) grad ℓ(θ̄(0)),                            (8)
+which converges to 0 as τ → 1. The update rule for Ḡ(τ ) := G(θ̄(τ )) is the same as the equation (5).
+ The continuous-time version of the holonomic gradient descent is described as follows.
+Input The initial point θ(0) ∈ Rd , G(θ(0) ) ∈ Rr and a sufficiently small number ε > 0.
+
+Output The MLE θ̂ and G(θ̂).
+Algorithm
+    1 Solve the ordinary differential equation (5) and (7) from τ = 0 to τ = 1 − ε, simultaneously, with the
+      initial value θ̄(0) = θ(0) and Ḡ(0) = G(θ(0) ).
+
+    2 Return θ̄(1 − ε) as θ̂.
+Remark 1. The continuous-time version is eaisier to implement than the discrete-time one. A drawback
+of the continuous version is that the point τ = 1 of the equation (7) is singular. Therefore the number ε
+in the HGD algorithm cannot be very small. Instead, the approximate value θ̄(1 − ε) will be improved by
+one or several steps of the discrete-time scheme (6).
+
+
+3     Pfaffian equation for the Bingham distribution
+In this section, we consider the Bingham distribution (2) again. The Pfaffian equation for the Bingham
+distribution is initially derived for a generic case and then we focus on the singular cases which occur when
+parameter values of θ have multiplicities. For example, the complex Bingham distribution is a singular
+case.
+
+3.1    Generic case
+We first derive partial differential equations satisfied by the normalising constant of the Bingham distribu-
+tion on the set {θ | θi 6= θj for i 6= j}. Denote the partial derivative ∂/∂θi by ∂i .
+Lemma 3. The normalising constant of the Bingham distribution satisfies the following set of partial
+differential equations:
+                                     p
+                                     X
+                                            ∂i C = C,                                                      (9)
+                                      i=1
+                                                 ∂i C − ∂j C
+                                     ∂i ∂j C =               ,   1 ≤ i < j ≤ p.                           (10)
+                                                 2(θi − θj )
+
+
+                                                           5
+  Equation (10) is known as the Euler-Darboux (or Euler-Poisson-Darboux) equation (e.g. Takayama
+(1992)).
+Proof. Equation (9) immediately follows from the definition (2) of C(θ). Indeed, since the support of the
+measure dx is S p−1 , we have
+                                 p                 p
+                                                          !
+                                                            Pp
+                                           Z
+                                X                 X                 2
+                                    ∂i C =            xi e i=1 θi xi dx
+                                                        2
+
+                                       i=1           S p−1       i=1
+                                                                 Pp
+                                                    Z
+                                                                          2
+                                                =            e    i=1 θi xi   dx
+                                                     S p−1
+                                                = C.
+
+Equation (10) is proved as follows. Assume p ≥ 3 for simplicity. Based on (3) and Lebesgue’s convergence
+theorem, the first derivative of C is
+                                             Z t0 +i∞
+                                   C(0)                                    1
+                            ∂i C =                                        Qp        √             e−t dt.
+                                   2πi        t0 −i∞    2(−θi − t)            k=1       −θk − t
+
+For i 6= j, the second derivative is
+                                                    Z t0 +i∞
+                                             C(0)
+                               ∂i ∂j C =
+                                             2πi     t0 −i∞
+                                                        1
+                                                                √        e−t dt.
+                                        4(−θi − t)(−θj − t) pk=1 −θk − t
+                                                           Q
+
+The partial fractional decomposition yields
+                                            1
+                                  4(−θi − t)(−θj − t)
+                                                                      
+                                          1           1         1
+                                  =                        −             .
+                                     2(θi − θj ) 2(−θi − t) 2(−θj − t)
+
+Then we obtain (10). For p = 2, the same equation is derived.
+  We give the Pfaffian equation of C(θ). Let
+
+                                             G = G(θ) = (∂1 C, . . . , ∂p C).
+                                 Pp
+Note that C is written as C = i=1 Gi due to (9).
+Theorem 1. The vector G satisfies the following PDEs. For i and j in {1, . . . , p},
+
+                                                         Gi − Gj
+                                              ∂i Gj =               ,         i 6= j,                       (11)
+                                                        2(θi − θj )
+
+and
+                                                                 p
+                                                                 X Gi − Gk
+                                             ∂i Gi = Gi −                               ,                   (12)
+                                                                        2(θi − θk )
+                                                                 k6=i
+        Pp
+where    k6=i denotes summation over k ∈ {1, . . . , p} \ {i}.
+
+
+
+
+                                                                 6
+Proof. The equation (11) follows from the definition of G and the equation (10). We prove (12). By (9),
+∂i Gi is written as
+
+                                             ∂i Gi = ∂i2 C
+                                                                              
+                                                                    X
+                                                   = ∂i C −               ∂k C 
+                                                                    k6=i
+                                                             X
+                                                   = Gi −           ∂i Gk .
+                                                             k6=i
+
+Since ∂i Gk is given by (11), we have (12).
+  For the Bingham distribution, the parameter θ has redundancy because the following identity holds for
+any real number c:
+
+                                               f (x|θ) = f (x|θ − c1p ),                                 (13)
+
+where 1p is the p-vector of ones. There are two methods to remove the redundancy. One of them is to
+restrict one of the parameter say θp = 0. Then the derivative ∂p has to be removed from the Pfaffian
+equation in a proper way. The result is the following corollary.
+Corollary 2. The vector
+                              G̃ = (G̃1 , . . . , G̃p ) = (C, ∂1 C, . . . , ∂p−1 C)|θp =0
+satisfies the following equations. For i and j in {1, . . . , p − 1},
+
+                                                                   G̃i+1 − G̃j+1
+                                ∂i G̃1 = G̃i+1 ,   ∂i G̃j+1 =                    ,   i 6= j,             (14)
+                                                                     2(θi − θj )
+
+and
+                                                             p−1
+                                                             XG̃i+1 − G̃k+1
+                                      ∂i G̃i+1 = G̃i+1 −
+                                                                2(θi − θk )
+                                                         k6=i
+                                                                 Pp−1
+                                                 G̃i+1 − (G̃1 − ℓ=1 G̃ℓ+1 )
+                                               −                            ,                            (15)
+                                                              2θi
+        Pp−1
+where     k6=i denotes the sum over k ∈ {1, . . . , p − 1} \ {i}.
+
+Proof. In (14), the equation ∂i G̃1 = G̃i+1 for 1 ≤ i ≤ p−1 is obvious from the definition of G̃. The equation
+                                                                                               Pp−1
+for ∂i G̃j+1 is the same as (11). Finally, (15) is obtained from (12) if one notes Gp = G̃1 − i=1 G̃i+1 .
+  Another method to remove the redundancy is to impose a penalty factor to the likelihood function like
+                                                                   2
+                                               f˜(x|θ) = f (x|θ)e−θp /2 .
+
+Then the resultant MLE should satisfy θp = 0. Similarly, if we adopt
+                                                                          2
+                                          f˜(x|θ) = f (x|θ)e−(θ1 +···+θp ) /2 ,
+                                    Pp
+then the resultant MLE satisfies       i=1 θi = 0. The penalty factor can be considered as the Bayesian prior
+density for θ.
+
+
+
+
+                                                             7
+3.2     Degenerate case
+We now consider the degenerate points of equations (11) and (12). If multiplicities occur, i.e. some θi = θj
+for some i 6= j, coincide, then the Pfaffian equation can not be defined because the demonimator in (11)
+becomes zero. Connections between such degenerate cases and those in the generic case are essentially
+higher order derivatives (see e.g. (Kume and Wood, 2007)). To deal with such degenerate cases, we give
+the following theorem.
+Theorem 3. Let θ = (φ1 , . . . , φ1 , . . . , φq , . . . , φq ), where {φj } takes distinct values and φj appears dj times
+for each j = 1, . . . , q. Denote the derivative ∂/∂φj by ∂φj . Then we have the following equation of
+
+                                              G := (∂φ1 C(θ), . . . , ∂φq C(θ)).
+
+For i and j in {1, . . . , q},
+
+                                                      dj Gi − di Gj
+                                            ∂φi Gj =                , i 6= j,                                              (16)
+                                                       2(φi − φj )
+                                                             q
+                                                            X   dk Gi − di Gk
+                                             ∂φi Gi = Gi −                    .                                            (17)
+                                                                 2(φi − φk )
+                                                                  k6=i
+
+In particular, if q = p and d1 = · · · = dp = 1, then the equations coincide with (11) and (12). Furthermore,
+G̃ = (G̃1 , . . . , G̃p ) = (C, ∂φ1 , . . . , ∂φp−1 C)|φp =0 satisfies the following equations. For i and j in {1, . . . , p−1},
+
+                                                                         di G̃j − dj G̃i
+                                 ∂φi G̃1 = G̃i+1 ,     ∂φi G̃j+1 =                       ,        i 6= j,                  (18)
+                                                                          2(φi − φj )
+                                                           p−1
+                                                           Xdi G̃k+1 − dk G̃i+1
+                                 ∂φi G̃i+1 = G̃i+1 −
+                                                                 2(φi − φk )
+                                                       k6=i
+                                                             Pp−1
+                                       dk G̃i+1 − di (G̃1 − ℓ=1 G̃ℓ+1 )
+                                     −                                      .                                              (19)
+                                                       2φi
+Proof. These equations are derived in the same way as Theorem 1 using the 1-dimensional representation
+(3) of C(θ).
+  As a corollary of the theorem, we obtain the Pfaffian equation for the complex Bingham distribution.
+The complex Bingham distribution is a distribution on the complex sphere Sc2q−1 = {x ∈ Cq | x† x = 1},
+where x† denotes the complex conjugate transpose of the complex vector x. The complex Bingham density
+function with respect to the uniform distribution is
+                                                                          Pq              2
+                                             fc (x|φ) = Cc (φ)−1 e         i=1 φi |xi |       ,
+
+where Cc (φ) is the normalising constant Cc (φ). It is known that
+                                                     q
+                                                     X                          Y
+                                    Cc (φ) = 2π q          aj e φj ,     a−1
+                                                                          j =    (−φi + φj )
+                                                     j=1                        i6=j
+
+and this is a special case of Bingham distributions where the entries in the θ parameter are in pairs i.e.
+d1 = · · · = dq = 2 (see e.g. Kent (1994) p.472 of Kume and Wood (2005)). We will compare the exact
+expression above with that of the HG algorithm in the next Section.
+  From Theorem 3, the PDE varies depending on how the parameter vector θ is degenerated, namely
+the multiplicities in θ. However we show below that, at least for the maximum likelihood estimation,
+                                                                                                   PN       the
+multiplicities in θ do not change since they are driven by the sufficient statistics. Let si = N −1 t=1 xi (t)2 ,
+
+
+                                                                   8
+i = 1, . . . , p, be the sufficient statistics with respect to the Bingham density. Then the log-likelkihood
+function is given by
+                                                       p
+                                                                         !
+                                                      X
+                                          ℓ(θ) = N       θi si − log C(θ) .
+                                                            i=1
+
+From the theory of exponential families, there exists the unique MLE up to the redundancy (13) if and
+only if the sufficient statistics satisfy si > 0 for i = 1, . . . , p (see e.g. Barndorff-Nielsen (1978), Corollary
+9.6). Note that if si = 0 for some i, then all the data {xk (t)} lies on a common hyperplane xi = 0 and the
+i-th coordinate can be removed from the analysis. We assume the condition si > 0 for all i hereafter.
+   We first give a lemma.
+Lemma 4. Assume s = (σ1 , . . . , σ1 , . . . , σq , . . . , σq ), where σi appears di times for each i = 1, . . . , q and
+satisfies σ1 < · · · < σq . Then the maximum likelihood estimate forms into θ̂ = (φ̂1 , . . . , φ̂1 , . . . , φ̂q , . . . , φ̂q ),
+where φ̂1 < · · · < φ̂q .
+
+Proof. Let θ̂ = (θ̂i )pi=1 be the unique MLE. We first prove that θ̂i ≤ θ̂j for any i < j. Note that si ≤ sj
+for any i < j by the assumption. Assume θ̂i > θ̂j for some i < j. Then define a permuted vector θ̂π by
+θ̂iπ = θ̂j , θ̂jπ = θ̂i and θ̂kπ = θ̂k for other k’s. Since C(θ̂π ) = C(θ̂) by symmetry, we have
+                                                             p
+                                                             X                 p
+                                                                               X
+                                              π
+                                          ℓ(θ̂ ) − ℓ(θ̂) =         θ̂kπ sk −         θ̂k sk
+                                                             k=1               k=1
+
+                                                          = (θ̂i − θ̂j )(sj − si ) ≥ 0.
+
+This contradicts to uniqueness of the MLE. Hence θ̂i ≤ θ̂j for any i < j. The same argument shows that
+θ̂i = θ̂j for any i < j such that si = sj . Finally, we prove θ̂i < θ̂j for any i < j such that si < sj . Assume
+θ̂i = θ̂j for such i and j. Then, by using the likelihood equation, we have
+                                                   ∂               ∂
+                                         si =         log C(θ̂) =     log C(θ̂) = sj ,
+                                                  ∂θi             ∂θj
+which contradicts to the assumption si < sj . This completes the proof.
+
+   By the above lemma and symmetry with respect to indices, the order of θ̂1 , . . . , θ̂p coincides with that of
+s1 , . . . , sp including the number of multiplicities. Furthermore, the following theorem states that the order
+is preserved during the HGD algorithm.
+Theorem 4. Assume that the order of θ(0) coincides with that of the sufficient statistics s (including
+multiplicities). Then the order of θ̄(τ ) is preserved over τ ∈ [0, 1), where θ̄(τ ) is the update rule (7) of the
+continuous-time HGD algorithm.
+Proof. Let η(θ) = grad log C(θ) be the expectation parameter. Then the update rule (8), equivalent to (7),
+is written as
+                                    s − η(θ̄(τ )) = (1 − τ ){s − η(θ(0) )},
+or
+
+                                                η(θ̄(τ )) = (1 − τ )η(θ(0) ) + τ s.                                         (20)
+
+This is the line segment connecting η(θ(0) ) and s. From the argument of exponential families, θ(0) is
+considered as the MLE when the sufficient statistic is η(θ(0) ). Therefore, by Lemma 4, the order of θ(0)
+coincides with η(θ(0) ). By (20) and the assumption on the order of θ(0) , we deduce that the order of η(θ̄(τ ))
+is preserved over τ ∈ [0, 1). Finally, since θ̄(τ ) is considered as the MLE when the sufficient statistic is
+η(θ̄(τ )), the order of θ̄(τ ) is the same as η(θ̄(τ )) by Lemma 4 again. This proves the theorem.
+
+
+                                                                  9
+4     Implementation issues and numerical evidence
+In this section we focus on the performance of our method. Note that there are two numerical procedures
+which need to work here. One is the accurate initial condition of the PDE equation and secondly the
+accuracy of the solution obtained via the PDE machinery. The later is a standard issue in implementation
+of the relevant packages where controllable accuracy is possible. We focus on the first procedure here, that
+of accurate calculation of the initial values.
+
+4.1     Initial values
+For the HG and HGD algorithms, we need to compute C(θ(0) ) and its derivatives at an appropriate point
+θ(0) . If θ(0) is sufficiently small, then they are calculated by the following power series expansion with an
+appropriate truncation.
+   Let θ(φ, d) = (φ1 , . . . , φ1P
+                                 , . . . , φq , . . . , φq ) be a parameter vector, where the multiplicity of φi is di for each
+                                     q
+i = 1, . . . , q and therefore i=1 di = p. Denote φ = (φi )qi=1 and d = (di )qi=1 . Then, by using the argument
+of Kume and Wood (2007), we have
+
+                                                   2π p/2
+                                   C(θ(φ, d)) = Qq        di
+                                                  i=1 Γ( 2 )
+                                        ∞        ∞               k    Qq           di
+                                        X        X  φk11 · · · φq q    i=1 Γ(ki + 2 )
+                                     ×       ···                                          .                               (21)
+                                                     k1 ! · · · kq ! Γ( qi=1 (ki + d2i ))
+                                                                       P
+                                           k1 =0        kq =0
+
+The derivatives are calculated by
+
+                                                   ∂ |j|
+                                                          j C(θ(φ, d))
+                                           ∂φj11 · · · ∂φqq
+                                              Qq
+                                                        Γ(di + 2ji )
+                                           = i=1  |j|
+                                                       Qq            C(θ(φ, d + 2j)).
+                                                π        i=1 Γ(di )
+                                                      Pq
+for any index j = (j1 , . . . , jq ), where |j| =           i=1 ji (Kume and Wood (2007)). Let
+
+                                                    2π p/2
+                                   CN (θ(φ, d)) = Qq       di
+                                                   i=1 Γ( 2 )
+                                                                            k    Qq          di
+                                                   X            φk11 · · · φq q   i=1 Γ(ki + 2 )
+                                       ×                                            q        d
+                                                                                                   .
+                                                                k1 ! · · · kq ! Γ( i=1 (ki + 2i ))
+                                                                                  P
+                                           k1 +···+kq <N
+
+
+According to Koyama et al. (2012a), we have
+
+                                              |C(θ(φ, d)) − CN (θ(φ, d))|
+                                                           kφkN
+                                                              1    N +1
+                                                    ≤                        C(0).                                        (22)
+                                                            N ! N + 1 − kφk1
+
+where kφk1 = qi=1 |φi |. See Appendix B for details.
+               P
+
+   Table 1 shows the computed values of G̃(θ) (see Corollary 2 for the definition of G̃(θ)) at θ = ((p−i)/2p)pi=1
+for each dimension p. The truncation number N is selected to make the right hand sides of (22) less than
+some required accuracy ε. In our numerical examples we have chosen ε to be 10−6 .
+   The power series expansion (21) is clearly valid for every θ while the number of terms needed for the
+series approximation will be heavily dependent on the norm of the parameter θ. Hence, if the norm of θ
+is large, then the truncation number N that assures the required accuracy is likely to become intolerably
+
+                                                                      10
+Table 1: A set of values G̃(θ) normalized by C(0) = 2π p/2 /Γ(p/2) is shown, where θ is ((p − i)/(2p))pi=1 .
+The last column shows computational time [sec] of the power series.
+                           p                   G̃(θ)/C(0)                       time
+                           2    (1.137579, 0.604270)                              0.0
+                           3    (1.185742, 0.421987, 0.394412)                    0.0
+                           4    (1.210162, 0.321833, 0.308437, 0.295857)          0.0
+                           5    (1.224897, 0.259286, 0.251813, 0.244669,          0.2
+                                 0.237834)
+                           6    (1.234745, 0.216746, 0.212168, 0.207741,          1.0
+                                 0.203460, 0.199319)
+                           7    (1.241789, 0.186029, 0.183026, 0.180101,          5.3
+                                 0.177252, 0.174476, 0.171771)
+                           8    (1.247075, 0.162847, 0.160774, 0.158744,         26.4
+                                 0.156756, 0.154810, 0.152903, 0.151036)
+                           9    (1.251187, 0.144750, 0.143260, 0.141795,        127.5
+                                 0.140356, 0.138941, 0.137550, 0.136182,
+                                 0.134837)
+                           10   (1.254477, 0.130242, 0.129136, 0.128045,        589.5
+                                 0.126970, 0.125910, 0.124866, 0.123836,
+                                 0.122821, 0.121820)
+
+
+large. Both HG and HGD methods are very useful for this situations. Specifically, in order to compute
+the values of C(θ) for large θ, we first compute G̃(θ(0) ) for sufficiently small θ(0) and then apply the HG
+method with θ(1) = θ. To avoid singular points of the Pfaffian system, the order of the components of θ(0)
+(including multiplicities) should coincide with those of θ.
+   The initial point θ(0) of the HG algorithm can be arbitrarily selected independent of θ(1) as long as it
+avoids the singular points. In other words, we can run the HG algorithm for any possible choice of the
+generic parameter θ(1) , while we keep the initial value fixed at a specific point θ(0) . Hence for a given p, it
+suffices or the HG algorithm to provide in tabular form the relevant values G(θ0 ) for some fixed θ(0) . In
+Table 1 we show all necessary values for 2 ≤ p ≤ 10 for the generic case. Note that C(θ) = C(πθ) for any
+permutation π.
+
+4.2    The HG method
+Table 2 compares computational time of the power series expansion and the HG method. The parameter
+values examined are θ = (a(p − i)b )pi=1 for several p, a and b. For the HG method, the initial point is
+selected to θ(0) = θ/2kθk1 , which means kθ(0) k1 = 1/2, and the initial value G̃(θ(0) ) is calculated from the
+power series expansion. For each case in Table 2, numerical values of C(θ) computed by the two methods
+coincide up to 10−6 whenever the power series method returns the value in a practical time.
+   If θ is so large that the power series method fails, then we examine a logarithmic version of the Pfaffian
+system to confirm numerical accuracy indirectly. Let GL = (∂1 log C, . . . , ∂p log C) = G/C. Then GL
+satisfies the following non-linear system:
+
+                                          ∂i GL = (Pi GL )j − GL  L
+                                                               i Gj                                         (23)
+
+for i, j = 1, . . . , p, where Pi is the Pfaffian matrix defined by (11) and (12). This system is numerically
+more stable than that of G because G becomes quite large if θ is large. Figure 1 is the trajectory of G(θ̄(τ ))
+and GL (θ̄(τ )) against τ ∈ [0, 1], respectively, when θ(0) = (0.4, 0.1, 0) and θ(1) = (20, 5, 0).
+
+
+
+                                                       11
+Table 2: Computational time [sec] of the PS (power series) and HG algorithms. The parameter values
+examined are θ = (a(p − i)b )pi=1 . The symbol NA means that the PS method did not return an output in
+a practical time. For such cases, the logarithmic version (23) is used to confirm numerical accuracy.
+                           p        a    b kθk1       C(θ)/C(0)        PS     HG
+                           5     1/20 1       1/2         1.105961      0.1     0.3
+                           5     1/10 1         1         1.224897      0.2     0.3
+                           5        1    1     10         9.769432     17.1     0.3
+                           5       10    1    100     3.824 × 1014      NA      0.3
+                           5     1/60 2       1/2         1.106713      0.1     0.3
+                           5        1    2     30 5.253880 × 104       48.6     0.3
+                          10 1/90 1           1/2         1.051360     14.0 14.8
+                          10 1/45 1             1         1.105546     49.7 14.7
+                          10 2/45 1             2         1.223062 386.2 14.6
+                          10        1    1     45 1.757059 × 102        NA 14.6
+                          10 1/570 2          1/2         1.051466     13.9 14.1
+                          10        1    2    285     3.802 × 1028      NA 15.2
+                                       1.2e+07
+
+
+
+
+                                                                          G1
+                                                                          G2
+                                       6.0e+06
+                                  G
+
+
+
+
+                                                                          G3
+                                       0.0e+00
+
+
+
+
+                                                 0.0   0.2   0.4         0.6     0.8   1.0
+
+                                                                   tau
+
+
+                                                 (a) Trajectory of G(θ̄(τ )).
+                                       0.8
+                                       0.6
+
+
+
+
+                                                                               GL1
+                                  GL
+
+                                       0.4
+
+
+
+
+                                                                               GL2
+                                                                               GL3
+                                       0.2
+                                       0.0
+
+
+
+
+                                                 0.0   0.2   0.4         0.6     0.8   1.0
+
+                                                                   tau
+
+
+                                                 (b) Trajectory of GL (θ̄(τ )).
+
+Figure 1: Trajectory of G(θ̄(τ )) and GL (θ̄(τ )) against τ ∈ [0, 1], where θ̄(τ ) is the line segment connecting
+θ(0) = (0.4, 0.1, 0) and θ(1) = (20, 5, 0).
+
+
+                                                              12
+4.3    Comparison with the saddle point approximation
+One method which is used for likelihood inference on Bingham distributions is based on the saddle point
+approximations. The first order saddle point approximation of (3) is
+                                                 1            1
+                                        C(θ) ≈ √ Qp √
+                                                 2π k=1 −θk − t∗
+                                             ( p                )−1/2
+                                              X         1
+                                                                      e−t∗ ,                               (24)
+                                                   (−θℓ − t∗ )2
+                                               ℓ=1
+
+where t∗ = t∗ (θ) is the unique solution of
+                                  p
+                                  X        1
+                                                 =1      and t∗ < min(−θk ).                               (25)
+                                        −θk − t∗                      k
+                                  k=1
+
+Second order approximations are improvements of the one above (see (Kume and Wood, 2005) for more
+details). It is shown however, that these improved versions are adequate for many practical applications
+since it takes a very large sample size so that the MLE estimates differ significantly from those of saddle
+point approximations. Another nice feature of the saddle point approximation is that the whole method
+is fast and it involves only a single one dimensional optimization procedure. In Tables 3 and 4 we
+compare the second order saddle point approximation of the normalizing constant with HG algorithm. We
+also compare both of these methods in the cases of Complex Bingham distributions, whose normalizing
+constant is known in closed form. As can be seen the HG algorithm performs well and is exact in the
+complex Bingham case.
+
+
+Table 3: Columns 2 and 3 in the table compare the saddle point approximations (spa) of θ = (0, −1, −2, −κ)
+with that of hg algorithm; columns 4 and 5 compare the same quantities for θ = (0, −1, −2, −κ, −κ) and
+the last three columns compare respectively the saddle point, exact and hg of the complex Bingham with
+parameters φ = (0, −1, −2, −κ)
+              κ        spa         hg        spa          hg        spa         ex          hg
+              5 4.237006 4.238950 3.376766 3.372017 5.942975 5.936835 5.936835
+             10 2.982628 2.985576 1.689684 1.689355 3.429004 3.425468 3.425468
+             30 1.708766 1.711919 0.555494 0.556123 1.248280 1.246421 1.246421
+             50 1.321178 1.323994 0.332102 0.332661 0.761347 0.760180 0.760180
+            100 0.932895 0.935094 0.165587 0.165940 0.385272 0.384675 0.384675
+            200 0.659185 0.660814 0.082676 0.082871 0.193779 0.193477 0.193477
+
+
+
+4.4    The HGD method
+Table 5 compares computational time of the discrete- and continuous-time HGD methods. The data is
+                                                                  (0)      (0)
+s = (2i/p(p + 1))pi=1 for each p. The initial point θ(0) = (θ1 , . . . , θp ) is selected such that the order of
+                                                (0)
+(s1 , . . . , sp ) coincides with the order of θ . This avoids singularity. The numerical error of the MLE θ̂ is
+evaluated by max1≤i≤p |∂i log C(θ̂) − si |, which must be zero if θ̂ is correct.
+  Figure 2 shows an example of the trajectories of θ(k) (for discrete algorithm) and θ̄(τ ) (for continuous
+algorithm). The data is
+                                                                     
+                                                      1 2 3 4 5
+                                                s=      , , , ,
+                                                      15 15 15 15 15
+
+
+                                                        13
+Table 4: Columns 2 and 3 in the table compare the saddle point approximations (spa) of θ =
+(0, −1, −22, −κ); columns 4 and 5 compare the same quantities for θ = (0, −1, −22, −κ, −κ) and the
+last three columns compare respectively the saddle point, exact and hg of the complex Bingham with
+parameters φ = (0, −1, −22, −κ)
+              κ       spa        hg        spa         hg        spa         ex       hg
+              5 1.258672 1.273161 1.032128 1.044072 0.921027 0.921726 0.921726
+             10 0.874523 0.883394 0.500707 0.505223 0.506236 0.506341 0.506341
+             30 0.497757 0.503213 0.162251 0.163901 0.177602 0.177495 0.177495
+             50 0.384440 0.388775 0.096784 0.097828 0.107526 0.107458 0.107458
+            100 0.271249 0.274375 0.048182 0.048725 0.054115 0.054081 0.054081
+            200 0.191595 0.193826 0.024039 0.024316 0.027144 0.027127 0.027127
+
+
+Table 5: Computational time [sec] and numerical error of the HGD algorithm are shown. The data is
+s = (2i/p(p+1))pi=1 for each p. The error is evaluated by maxi |∂i log C(θ̂)−si |. Here ∂i log C(θ̂) is obtained
+by the power series expansion with accuracy 10−8 for p ≤ 5. Just for information, the error evaluated by
+the HG method is displayed for p ≥ 6.
+                         p       error          error       time            time
+                              (discrete) (continuous) (discrete) (continuous)
+                         2     2.41e-07       1.04e-08      0.01            0.16
+                         3     6.53e-07       1.81e-08      0.02            0.21
+                         4     5.40e-07       1.41e-08      0.05            0.37
+                         5     1.45e-06       1.78e-08      0.14            0.60
+                         6 (1.69e-06)        (1.09e-08)     0.44            0.99
+                         7 (2.76e-06)        (1.17e-08)     1.15            1.76
+                         8 (6.14e-06)        (1.29e-08)     2.82            3.81
+                         9 (1.65e-05)        (2.29e-08)     6.60            7.64
+                         10 (1.69e-05)       (2.06e-08)     14.1            15.7
+
+
+and the MLE computed by the continuous-time HGD algorithm is
+
+                           θ̂ = (−7.188333, −3.120184, −1.543555, −0.628081, 0).
+
+The initial parameter is
+                                                                  
+                                                      4   3  2  1
+                                     θ(0) =       −     ,− ,− ,− ,0 .
+                                                      20 20 20 20
+
+
+5    Discussion
+In this paper, we show that it is possible to perform statistical inference on Bingham distributions based
+on the exact maximum likelihood method. This is due to the fact that the normalising constants can
+be calculated accurately using the standard theory of holonomic functions. The only requirement for the
+algorithm to generate the correct value is to start from some exact initial point of the curve along which the
+final solution located. In our examples, the Taylor expansion method can be easily utilized to generate an
+acceptable starting point. For example, as shown in Section 4.2, one starting point could be c(θ/r) where
+r is such that the entries of the rescaled vector θ/r are so small so that the Taylor expansion estimation
+can be very accurate at θ/r. Alternatively, one could use the starting points given in Table 1. While the
+method proposed is rather more computationally demanding than the saddle point approximation, it is in
+
+                                                         14
+                                           −0.5
+                                           −1.5
+                                  theta2
+
+                                           −2.5
+                                           −3.5
+
+
+
+
+                                                  −7   −6   −5   −4      −3   −2   −1   0
+
+                                                                 theta1
+
+
+                                                       (a) (θ1 , θ2 )-plane.
+                                           0.19
+                                           0.17
+                                  eta2
+
+                                           0.15
+                                           0.13
+
+
+
+
+                                                   0.08 0.10 0.12 0.14 0.16 0.18 0.20
+
+                                                                  eta1
+
+
+                                                       (b) (η1 , η2 )-plane.
+
+Figure 2: Trajectories of θ(k) for discrete algorithm (white circles) and θ̄(τ ) for continuous algorithm (dashed
+line): (a) (θ1 , θ2 )-plane and (b) (η1 (θ), η2 (θ))-plane, where ηi (θ) = ∂i log C(θ) denotes the expectation
+parameter. The black circle denotes the MLE.
+
+
+
+
+                                                                 15
+fact very fast in the R package implementations and behaves well even for extreme values of the parameter
+θ. We also show how the algorithms can be easily adopted in the degenerate cases of multiplicities in the
+parameter vector θ.
+
+
+Appendices
+A      One-dimensional representation
+First we briefly describe derivation of the one-dimensional representation (3) according to Kume and Wood
+(2005). Note that the parameter λi in their paper is our −θi . Consider p independent     Ppnormal random
+variables xi ∼ N (0, (−2θi )−1 ), where θi < 0 for all i. Then the marginal density of r = i=1 x2i is directly
+calculated as
+                                                        Q √
+                                                rp/2−1 k −θk C(rθ)
+                                        f (r) =                        .                                  (26)
+                                                     Γ(p/2)       C(0)
+On the other hand, the characteristic function of r is
+                                                         P
+                                                                           r
+                                                              2        Y        −θk
+                                          φ(s) = E[eis     i xi   ]=                    .                                   (27)
+                                                                               −θk − is
+                                                                       k
+
+In general, the density function is represented by its characteristic function as
+                                                   Z ∞
+                                             1                       2
+                                    f (r) =    lim      φ(s)e−isr−ǫs /2 ds                                                  (28)
+                                            2π ǫ→0 −∞
+
+at arbitrary continuous point of f (see e.g. Feller (1971)). By combining the equations (26) to (28), we
+have
+                                         Γ(p/2)C(0)
+                                  C(θ) = Q √        f (1)
+                                            k  −θk
+                                                  Z ∞
+                                         C(0)               1         2
+                                       =      lim       Q √    e−is−ǫs /2 ds.
+                                          2π ǫ→0 −∞ k −θk − is
+
+Note that this expression holds for any p ≥ 2. If p ≥ 3, then
+                                          C(0) ∞            1
+                                               Z
+                                  C(θ) =             Q √        e−is ds
+                                           2π −∞ k −θk − is
+       Qp
+since | k=1 (−θk − is)−1/2 | is integrable over (−∞, ∞). By analytic continuation with respect to s, we
+obtain
+                                      C(0) ∞              1
+                                            Z
+                              C(θ) =             Q √             e−t0 −is ds                       (29)
+                                       2π −∞ k −θk − t0 − is
+
+for any real number t0 less than mink (−θk ). Even if some θi ’s are not negative, the equation (29) still holds
+due to analytic continuation with respect to θ, as long as t0 < mink (−θk ). Hence we obtain (3).
+
+
+B      Truncation error of the power series
+We derive the power series expansion of C(θ) and evaluate the truncation error according to Koyama et al.
+(2012a). Let θ(φ, d) = (φ1 , . . . , φ1 , . . . , φq , . . . , φq ) be a parameter vector with multiplicities (d1 , . . . , dq ).
+
+                                                               16
+By Kume and Wood (2007), we have
+
+                      C(θ(φ, d))
+                                 Pp
+                        Z
+                                              2
+                      =        e i=1 θi (φ,d)xi dx
+                           S p−1
+                                   ∞         ∞             k
+                                               φk11 · · · φq q
+                                                                Q                  P
+                                   X         X
+                                                                 i Γ(ki + di /2) Γ( i di /2)
+                      = C(0)             ···                     P               Q           .
+                                               k1 ! · · · kq ! Γ( i (ki + di /2)) i Γ(di /2)
+                                 k1 =0       kq =0
+
+
+  Let
+
+                      CN (θ(φ, d))
+                                                                 k
+                                                     φk11 · · · φq q
+                                                                      Q                  P
+                                         X
+                                                                       i Γ(ki + di /2) Γ( i di /2)
+                      := C(0)                                          P               Q           .
+                                                     k1 ! · · · kq ! Γ( i (ki + di /2)) i Γ(di /2)
+                                   k1 +···+kq <N
+
+
+  Then the truncation error is evaluated as
+                       |C(θ(φ, d)) − CN (θ(θ, d))|
+                                  C(0)
+                                      |φ1 |k1 · · · |φq |kq
+                                                            Q                   P
+                             X
+                                                              i Γ(ki + di /2) Γ( i di /2)
+                        ≤                                    P                Q
+                                         k1 ! · · · kq ! Γ( i (ki + di /2)) i Γ(di /2)
+                           k1 +···+kq ≥N
+                               X             |φ1 |k1 · · · |φq |kq
+                       ≤
+                                                k1 ! · · · kq !
+                           k1 +···+kq ≥N
+                           ∞
+                           X 1              X                 n!
+                       =                                                |φ1 |k1 · · · |φq |kq
+                                   n!                   k1 ! · · · kq !
+                           n=N          k1 +···+kq =n
+                           ∞
+                           X       kφkn1
+                       =
+                                    n!
+                           n=N
+                                X kφkn−N∞
+                           kφkN
+                              1       1
+                       ≤
+                            N!   (N + 1)n−N
+                                    n=N
+                           kφkN
+                              1    N +1
+                       =                     .
+                            N ! N + 1 − kφk1
+
+
+
+Acknowledgments
+The first author is supported by JSPS Institutional Program for Young Researcher Overseas Visits.
+
+
+References
+Barndorff-Nielsen, O.: Information and Exponential Families. John Wiley & Sons Inc., New York, 1978.
+  Wiley Series in Probability and Mathematical Statistics.
+Feller, W.: An Introduction to Probability Theory and Its Applications, volume 2. John Wiley & Sons Ltd.,
+  1971.
+
+
+                                                                  17
+Hashiguchi, H., Numata, Y., Takayama, N. and Takemura, A.: Holonomic gradient method for the distri-
+ bution function of the largest root of a wishart matrix. arXiv:1201.0472, 2012.
+Koyama, T.: A holonomic ideal annihilating the Fisher-Bingham integral. arXiv:1104.1411, 2011.
+Koyama, T., Nakayama, H., Nishiyama, K. and Takayama, N.: Holonomic gradient descent for the Fisher-
+ Bingham distribution on the n-dimensional sphere. arXiv:1201.3239, 2012a.
+Kent, J.T., The complex Bingham distribution and shape analysis, J.R. Statist. Soc 56: 285-289,1994.
+Koyama, T., Nakayama, H., Nishiyama, K. and Takayama, N.: The holonomic rank of the Fisher-Bingham
+ system of differential equations. arXiv:1205.6144, 2012b.
+Kume, A. and Wood, A. T. A.: Saddlepoint approximations for the Bingham and Fisher-Bingham nor-
+ malising constants. Biometrika, 92:465–476, 2005.
+Kume, A. and Wood, A. T. A.: On the derivatives of the normalising constant of the Bingham distribution.
+ Statistics and Probability Letters, 77:832–837, 2007.
+Mardia, K. V. and Jupp, P. E.: Directional Statistics. Wiley Series in Probability and Statistics. John
+ Wiley & Sons Ltd., Chichester, 2000. ISBN 0-471-95333-4.
+Nakayama, H., Nishiyama, K., Noro, M., Ohara, K., Sei, T., Takayama, N. and Takemura, A.: Holonomic
+ gradient descent and its application to the Fisher-Bingham integral. Advances in Applied Mathematics,
+ 47:639–658, 2011.
+Sei, T., Shibata, H., Takemura, A., Ohara, K. and Takayama, N.: Properties and applications of Fisher
+  distribution on the rotation group. arXiv:1110.0721, 2011.
+Takayama, N.: Propagation of singularities of solutions of the Euler-Darboux equation and a global
+  structure of the space of holonomic functions I. Funkcialaj Ekvacioj, 35:343–403, 1992.
+
+
+
+
+                                                   18
+

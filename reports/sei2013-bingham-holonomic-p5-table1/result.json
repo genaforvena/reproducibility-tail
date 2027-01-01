@@ -1,0 +1,50 @@
+{
+  "paper": {
+    "short": "sei2013-bingham-holonomic-p5-table1",
+    "title": "Calculating the normalising constant of the Bingham distribution on the sphere using the holonomic gradient method",
+    "year": 2013,
+    "doi": null
+  },
+  "field": "computational statistics: normalising constants for directional distributions",
+  "field_class": "statistics",
+  "stack": "not-stated (no code found; the paper's method is a power series, reimplemented in Python 3)",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Table 1 (p. 11, arXiv v1), row p=5: first component of G~(theta)/C(0) at theta=((p-i)/(2p)), i.e. (0.4, 0.3, 0.2, 0.1, 0); paper value 1.224897; absolute tolerance 1e-5, fixed in the queue before the rerun. G~_1 = C (Corollary 2), so the value is C(theta)/C(0).",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "p5_first_component",
+        "paper": 1.224897,
+        "tol_abs": 1e-05,
+        "ours": 1.224896642578
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "attempt": "No authors' code exists (queue: 'none found'), so the value was computed from eq. (21) of the paper with all multiplicities d_i=1: C(theta)/C(0) = sum_k prod(theta_i^k_i/k_i!) prod(Gamma(k_i+1/2)/Gamma(1/2)) Gamma(p/2)/Gamma(|k|+p/2), summed to total degree 12 where a whole degree contributes < 1e-15. The sandbox run printed 1.224896642578, which differs from 1.224897 by 3.6e-7, inside tolerance 1e-5. Cross-check on the paper's own p=2 row: the same code gives 1.137579139 for theta=(1/4,0), matching Table 1 (1.137579); an independent closed form, C(theta)/C(0) = exp(1/8) I0(1/8) for p=2, gives 1.13758, also agreeing.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "No code, software or repository link in arXiv:1304.7973v1 (queue entry 'code.url: none found'), so there was no authors' artifact to run.",
+    "log": "reports/sei2013-bingham-holonomic-p5-table1/evidence/paper-text-check.log"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "Same-code check on the paper's p=2 row (1.137579139 vs printed 1.137579), and the closed form exp(1/8) I0(1/8) for p=2 (about 1.13758). The p=5 value is not checked by a second method here; the holonomic gradient method of the paper was not implemented."
+  },
+  "recipe": "reports/sei2013-bingham-holonomic-p5-table1/recipe.sh",
+  "queue_commit": "d930b971829961d1c2732c2043648f3e8e929a16",
+  "evidence": [
+    "reports/sei2013-bingham-holonomic-p5-table1/evidence/run-sandbox-1.log",
+    "reports/sei2013-bingham-holonomic-p5-table1/evidence/paper-text-check.log",
+    "reports/sei2013-bingham-holonomic-p5-table1/impl/bingham_series.py"
+  ],
+  "replayed": [],
+  "cause": null
+}

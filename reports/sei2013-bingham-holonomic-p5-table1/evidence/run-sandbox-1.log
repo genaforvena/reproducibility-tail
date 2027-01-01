@@ -1,0 +1,4 @@
+CHECK p=2 first component 1.137579139 (paper 1.137579), degree 12
+theta [0.4, 0.3, 0.2, 0.1, 0.0]
+degree_stop 12
+VALUE p5_first_component 1.224896642578

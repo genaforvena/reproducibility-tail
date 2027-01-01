@@ -72,6 +72,25 @@
       "why": "agrees with the record",
       "log": "reports/aoki2010-fractional-factorial-groebner-basis/evidence/replay-2026-12-14T061819Z.log",
       "seconds": 1
+    },
+    {
+      "utc": "2027-01-01T19:07:22Z",
+      "kind": "not-run",
+      "exit": 127,
+      "log": "reports/aoki2010-fractional-factorial-groebner-basis/evidence/replay-not-run-2027-01-01T190722Z.log",
+      "why": "recipe exited 127 before printing any value",
+      "seconds": 21
+    },
+    {
+      "utc": "2027-01-01T19:08:09Z",
+      "kind": "clean",
+      "values": {
+        "basis_polynomials": 7.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/aoki2010-fractional-factorial-groebner-basis/evidence/replay-2027-01-01T190809Z.log",
+      "seconds": 3
     }
   ]
 }

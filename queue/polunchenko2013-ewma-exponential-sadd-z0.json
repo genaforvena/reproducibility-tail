@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Optimal Design and Analysis of the Exponentially Weighted Moving Average Chart for Exponential Data",
+    "authors": [
+      "A. S. Polunchenko",
+      "G. Sokolov",
+      "A. G. Tartakovsky"
+    ],
+    "year": 2013,
+    "venue": "arXiv:1307.7126v3 [stat.CO]; journal header 'IASSL, ISSN 1391-4987' (text read 2027-01-01 from the arXiv PDF)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1307.7126"
+  },
+  "code": {
+    "url": "none found",
+    "commit": null,
+    "note": "No code, software or repository link in the arXiv v3 text (searched for code, software, Matlab, R, implement, available). The method is given as integral equations (3.1)-(3.12) with a numerical procedure for ADD_k and SADD (Section 3), so rerun must reimplement it; the generic framework is cited to Polunchenko et al. 2013a/2014a,b and Moustakides et al. 2011."
+  },
+  "field": "statistics: quickest change-point detection, EWMA control charts",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Section 4 (numerical comparison), Table 4.1(a) 'Supremum average detection delay', shift in mean theta = 0.5, row 'EWMA z=0', column gamma = 10^2, entry SADD = 17.7 (the lambda for this cell is printed as 0.275; lambda is chosen optimally for the given z and gamma).",
+    "metric": "SADD (supremum average detection delay) of the one-sided EWMA chart with headstart z=0, for ARL-to-false-alarm constraint gamma = 10^2, exponential model with shift theta = 0.5",
+    "paper_value": "17.7",
+    "values": [
+      {
+        "name": "SADD, EWMA z=0, gamma=10^2, theta=0.5, Table 4.1(a)",
+        "paper": "17.7",
+        "tol_abs": 0.1
+      }
+    ],
+    "tolerance": {
+      "abs": 0.1,
+      "basis": "Set before any run. The paper prints SADD to one decimal place (rounding alone is +-0.05), so 0.1 absolute (about 0.6 relative) allows for discretisation differences in the integral-equation solver and for the optimisation over lambda. Neighbouring cells differ by several units (EWMA z=1 gives 14.8, SR-r gives 14.7 in the same column), so a different design fails the check. Not to be loosened after a run. Reading caveat: the row labelled 'A' (2.07 for this cell) is read as the threshold; if the rerun's reading of A or of the gamma scale disagrees with the printed SADD, record that as a reading finding, not a tolerance change."
+    }
+  },
+  "cost": {
+    "cpu_minutes_estimate": "a few CPU minutes (not measured): integral equations solved on a grid for one headstart, with one optimisation over lambda per gamma",
+    "data_size": "none: synthetic exponential model with parameters stated in Section 4",
+    "data_licence": "not applicable (arXiv article)"
+  },
+  "why": "A deterministic numerical performance measure (SADD) from integral equations that the rerun must implement and optimise over lambda, so the run tests the method rather than a closed form; the printed cell is a direct output of the paper's numerical framework.",
+  "registered": "2027-01-01T19:13:00Z"
+}

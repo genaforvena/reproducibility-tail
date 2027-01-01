@@ -62,8 +62,7 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 | Fortran | 647 (37%) | 166 (56%) |
 | Java | 7 (0%) | 3 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
-| MATLAB/Octave | 112 (6%) | 22 (7%) |
-| Matlab/Octave | 1 (0%) | 0 (0%) |
+| MATLAB/Octave | 113 (6%) | 22 (7%) |
 | Python | 18 (1%) | 3 (1%) |
 | R | 129 (7%) | 41 (14%) |
 | not-stated | 654 (37%) | 19 (6%) |

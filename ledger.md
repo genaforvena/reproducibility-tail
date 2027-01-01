@@ -20,7 +20,7 @@ By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, 
 By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 23, Python 3, R 38, not-stated 15, other 4
 By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 100, 2020 1, unclassified 2
 
-Data as of 2027-01-01T10:56:05Z (the newest replay or funnel entry).
+Data as of 2027-01-01T11:01:38Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -727,7 +727,7 @@ Authors' original artifact, among all attempted papers: failed 158 (did not run)
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (root_2) [shipped reference output] | 2 ± 1e-09 | 2 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-07 ok |
 | [zeng2004-multroot-835](reports/zeng2004-multroot-835/result.md) | numerics · 2004 · MATLAB/Octave | multroot(f) on the readme's worked example f = poly([ones(1,20),2*ones(1,20),3*ones(1,10),4*ones(1,5)]) returns multiplicities 5, 10, 20, 20 for roots 4, 3, 2, 1 (exact), and the roots within 1e-9 absolute of the printed values. The registered claim's values are split per root here: same numbers and tolerances, one numeric value per root so the gates can judge them. (root_1) [shipped reference output] | 1 ± 1e-09 | 1 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-07 ok |
 | [zioutas2015-ltad-forbes-assets](reports/zioutas2015-ltad-forbes-assets/result.md) | statistics · 2017 · Fortran | Section 6.2, Table 2, row LP-LTAD, column Assets: 2677.21 million for the Forbes data. (lp_ltad_assets_location_millions) | 2677.21 ± 0.01 | – | – | – | - | · · · · | - | blocked | never clean |
-| [zwolak2007-odrpack95-869](reports/zwolak2007-odrpack95-869/result.md) | numerics · 2007 · Fortran | BETA(1) of the explicit ODR fit in F95/Drivers/simple_example.f90, as printed in the shipped reference output F95/Drivers/simple_example.out (section 'Estimated BETA(J)', row J = 1), against the registered value 1.63337057 (BETA(1) (ODR, simple example)) [shipped reference output] | 1.63337 ± 1e-06 | 1.63337 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-27 ok |
+| [zwolak2007-odrpack95-869](reports/zwolak2007-odrpack95-869/result.md) | numerics · 2007 · Fortran | BETA(1) of the explicit ODR fit in F95/Drivers/simple_example.f90, as printed in the shipped reference output F95/Drivers/simple_example.out (section 'Estimated BETA(J)', row J = 1), against the registered value 1.63337057 (BETA(1) (ODR, simple example)) [shipped reference output] | 1.63337 ± 1e-06 | 1.63337 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2027-01-01 ok |
 
 Margin is |our value − paper value| as a share of the tolerance registered before the run; ⚠ marks 80% or more, a result that a different environment could flip.
 

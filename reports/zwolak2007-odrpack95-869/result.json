@@ -69,6 +69,17 @@
       "why": "agrees with the record",
       "log": "reports/zwolak2007-odrpack95-869/evidence/replay-2026-11-27T113216Z.log",
       "seconds": 85
+    },
+    {
+      "utc": "2027-01-01T11:01:38Z",
+      "kind": "clean",
+      "values": {
+        "BETA(1) (ODR, simple example)": 1.63337057
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/zwolak2007-odrpack95-869/evidence/replay-2027-01-01T110138Z.log",
+      "seconds": 51
     }
   ]
 }

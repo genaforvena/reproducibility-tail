@@ -1,0 +1,44 @@
+{
+  "paper": {
+    "title": "Measuring and estimating interaction between exposures on dichotomous outcome of a population",
+    "authors": [
+      "Xiaoqin Wang",
+      "Weimin Ye",
+      "Li Yin"
+    ],
+    "year": 2015,
+    "venue": "arXiv:1501.05119v1 [stat]; text read 2027-01-01 from the arXiv PDF",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1501.05119"
+  },
+  "code": {
+    "url": "none found",
+    "commit": null,
+    "note": "No code or software link in the arXiv v1 text (searched for code, software, available, SAS, R, stata). The method is given in Sections 2.2-4.2: ML fit of logistic model (25) and the conditional measure RCOR = exp(beta3) (formula 9). The data are the stratum counts of Table 1 (H. pylori eradication, Vietnamese children), so rerun must transcribe Table 1 and refit the model."
+  },
+  "field": "epidemiology: interaction measures on a population (causal interaction for dichotomous outcomes)",
+  "stack": "not-stated",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Section 4.2 text ('we obtain the ML estimates RCOR = 8.85 and RCRR = 1.60, which are presented in Table 3'), Table 3 point estimate for RCOR under model (25); the data are Table 1 and the model parameters are Table 2.",
+    "metric": "Point estimate of the conditional odds ratio RCOR = exp(beta3), where beta3 is the ML estimate of the z1*z2 coefficient in logistic model (25): logit pr(y=1|z,x) = alpha + b1 z1 + b2 z2 + b3 z1 z2 + t1 x1 + t2 x2 + t3 x3 + t4 z1 x2, fitted by maximum likelihood to the stratum counts of Table 1 (x1 age<9 vs >=9, x2 gender, x3 metronidazole resistance; z1 therapy, z2 environment). The paper's ML estimates are in Table 2.",
+    "paper_value": "RCOR = 8.85 (Section 4.2, Table 3)",
+    "values": [
+      {
+        "name": "RCOR (point estimate, model 25, ML on Table 1 counts)",
+        "paper": "8.85",
+        "tol_abs": 0.005
+      }
+    ],
+    "tolerance_reason": "The paper prints RCOR to two decimals, so a correct refit agrees with 8.85 to rounding (half a unit in the second decimal, 0.005). Table 2 prints beta3 = 2.18 and exp(2.18) = 8.846, which is inside this tolerance. Fixed at registration; not to be loosened after a run."
+  },
+  "cost": {
+    "cpu_minutes_estimate": 0.01,
+    "data_size": "24 binomial cells in Table 1 (eight covariate strata by four treatment cells), printed in the paper",
+    "data_licence": "not applicable (counts printed in the paper)"
+  },
+  "why": "A maximum-likelihood fit the code must compute from published counts (not a closed form on the page): the point estimate RCOR = 8.85 in Section 4.2 depends on an ML fit of an 8-parameter logistic model to 24 binomial cells. Scout's own pre-registration refit from a transcription of Table 1 (not the paper's code, not a run record) gives beta3 = 2.1805, RCOR = 8.8511, and alpha 1.191, b1 -0.8725, b2 0.0976, t1 -0.5734, t2 -1.8268, t3 0.5521, t4 1.9568, all consistent with Table 2.",
+  "registered": "2027-01-01T21:40:51Z"
+}

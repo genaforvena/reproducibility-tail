@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "short": "warr2012-dft-fpt-pmf-t13-mean",
+    "title": "Numerical Approximation of Probability Mass Functions Via the Inverse Discrete Fourier Transform",
+    "year": 2012,
+    "doi": null
+  },
+  "field": "statistics and numerics (inversion of characteristic functions, semi-Markov first-passage times)",
+  "field_class": "statistics",
+  "stack": "R (appendix code printed in the arXiv v1 PDF; R 4.6.2 from conda-forge)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 1 (page 11), row T13*, column Mean = 67.191: the mean of the first-passage PMF returned by the appendix script, N = 2^17, tol_abs 0.001 (fixed before the run).",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "mean of T13* (first passage, state 1 to state 3)",
+        "paper": 67.191,
+        "tol_abs": 0.001,
+        "ours": 63.243624
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "not-reproduced",
+  "cause": "other",
+  "attempt": "The printed appendix R script ran as printed in a sandboxed R 4.6.2 environment (pass 1 and pass 2, both 63.243624). PMF sums to 1.0000000000. Diagnostic: the printed code builds T12 with p = 0.95 (mean 1.0526), while the text and Table 1 state T12 ~ geometric(0.8) (mean 1.25). With that substitution the same FFT route gives 67.190992, matching the paper. The registered claim is the script's own output, so the verdict stays not-reproduced (cause: other): the printed code is inconsistent with its stated model for T12. Diagnostic not used as the verdict.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "The printed listing ran as printed; no workaround. The CHECK and VALUE output lines are harness output and do not change the computation.",
+    "log": "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/pass1-run.log"
+  },
+  "second_pass": {
+    "description": "Full recipe.sh from scratch with a fresh micromamba and R environment re-fetched in the sandbox (no seed exists in the code; this checks environment and determinism, not a different seed).",
+    "command": "reports/warr2012-dft-fpt-pmf-t13-mean/recipe.sh",
+    "value": 63.243624,
+    "log": "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/pass2-run.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "Diagnostic (impl/diagnostic-means.R, evidence/diagnostic-means.log): T21 and T23 means and variances match Table 1; the geometric(0.8) substitution for T12 gives 67.190992. This locates the discrepancy in the printed F12 and does not change the registered verdict."
+  },
+  "recipe": "reports/warr2012-dft-fpt-pmf-t13-mean/recipe.sh",
+  "queue_commit": "d4a9699",
+  "evidence": [
+    "reports/warr2012-dft-fpt-pmf-t13-mean/impl/warr2012.R",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/impl/diagnostic-means.R",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/pass1-run.log",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/pass1-values.txt",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/pass1-fetch.log",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/pass2-run.log",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/pass2-values.txt",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/pass2-fetch.log",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/evidence/diagnostic-means.log",
+    "reports/warr2012-dft-fpt-pmf-t13-mean/result.md"
+  ],
+  "replayed": [],
+  "patch": null
+}

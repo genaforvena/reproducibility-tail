@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-293 papers attempted.
+294 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,12 +13,12 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 122 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 20 |
-| X | not reproduced, cause diagnosed | 15 |
+| X | not reproduced, cause diagnosed | 16 |
 | - | blocked or not yet run | 71 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 187, other 5, physics 28, statistics 65
-By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 40, not-stated 17, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 105, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 187, other 5, physics 28, statistics 66
+By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 41, not-stated 17, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 106, 2020 1, unclassified 2
 
 Data as of 2027-01-01T17:01:10Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T17:01:10Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-293 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+294 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1678 candidates considered from 4 of 4 frames: 290 attempted (17%), 211 unreachable, 1177 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 163 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 40 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 163 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 40 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
 
 ## Results
 
@@ -723,6 +723,7 @@ Authors' original artifact, among all attempted papers: failed 163 (did not run)
 | [waki2008-sparsepop-883](reports/waki2008-sparsepop-883/result.md) | numerics · 2008 · MATLAB/Octave | Shipped user manual Doc/UserManual/sect3.tex (section 'The GAMS scalar format'): the printed output of sparsePOP('example1.gms', param) with param.relaxOrder = 3 and SeDuMi eps 1e-9 (SparsePOP 2.00). The example is the POP of example1.m (minimize -2x1+3x2-2x3 subject to a quadratic inequality, two linear inequalities, one linear equality and box bounds). The claim is the line POP.objValue, the approximated optimal value of that POP. (POP.objValue, example1.gms, relaxOrder 3) [shipped reference output] | -7.9551 ± 1e-06 | -7.9551 | 4e-08 | 4% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-07 ok |
 | [wang2008-bacolr-874](reports/wang2008-bacolr-874/result.md) | numerics · 2008 · Fortran | driver1 (single PDE, KCOL = 2, NINT = 42 at TOUT = 1.0) prints UOUT = 0.6602 at XOUT = 0.91, as in the shipped reference output res1; tolerance 1e-3 absolute, fixed in the queue entry. (UOUT(XOUT=0.91) at TOUT=1.0, KCOL=2, NINT=42) [shipped reference output] | 0.6602 ± 0.001 | 0.6602 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [wang2011-species-butterfly-ace](reports/wang2011-species-butterfly-ace/result.md) | ecology · 2011 · R | ChaoLee1992(butterfly, t = 10, method = "all") $Nhat[1], ACE estimate of species richness (JSS p. 8) (ACE) | 712 ± 0.5 | 712 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
+| [warr2012-dft-fpt-pmf-t13-mean](reports/warr2012-dft-fpt-pmf-t13-mean/result.md) | statistics · 2012 · R | Table 1 (page 11), row T13*, column Mean = 67.191: the mean of the first-passage PMF returned by the appendix script, N = 2^17, tol_abs 0.001 (fixed before the run). (mean of T13* (first passage, state 1 to state 3)) | 67.191 ± 0.001 | 63.2436 | -3.94738 | 394738% ⚠ | original | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [watson1997-hompack90-777](reports/watson1997-hompack90-777/result.md) | numerics · 1997 · Fortran | The shipped driver3 output RES3, block 'TESTING FIXPQS WITH STORAGE MODE = 1', prints the first solution component Y(1) at lambda = 1 as 4.00864019E-01. Rebuilt from the archive and run, the same block gives Y(1) within tol_abs 1e-8. Registered in the queue entry before any run; the TOMS article was not read (paywalled), so the claim rests on the shipped RES3. (FIXPQS storage mode 1, solution component Y(1) at lambda=1) [shipped reference output] | 0.400864 ± 1e-08 | 0.400864 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-07 ok |
 | [wenzien1995-fhi93g0-adae](reports/wenzien1995-fhi93g0-adae/result.md) | physics · 1995 · Fortran | Section 6 test-run output, File on UNIT ISO: total k-resolved local density of states for layer index 1, sublayer 1, E=8.8 eV and Gamma point (total k-resolved LDOS, layer 1, E=8.8 eV, Gamma) | 0.06992 ± 1e-05 | – | – | – | - | · · · · | - | blocked | never clean |
 | [west1983-qap-608](reports/west1983-qap-608/result.md) | other · 1983 · Fortran | HGW on the 4x4 instance hard-coded in the shipped test PROGRAM MAIN returns OBJ = 406 (driver comment), assignment 4,1,3,2, absolute tolerance 0.005 (fixed in the queue entry). The paper was not read (paywalled). (HGW objective on the driver instance (driver comment OBJ=406; assignment 4,1,3,2)) [shipped reference output] | 406 ± 0.005 | – | – | – |  | ✗ ? · · | - | blocked | never clean |
@@ -758,4 +759,4 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | numerical-discrepancy | 15 |
 | nondeterminism | 0 |
 | platform | 1 |
-| other | 9 |
+| other | 10 |

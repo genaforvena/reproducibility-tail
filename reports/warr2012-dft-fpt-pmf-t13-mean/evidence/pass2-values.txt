@@ -1,0 +1,1 @@
+VALUE mean of T13* (first passage, state 1 to state 3) 63.243624

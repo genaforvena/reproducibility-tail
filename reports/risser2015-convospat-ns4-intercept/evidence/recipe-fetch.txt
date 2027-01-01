@@ -1,0 +1,28 @@
+bin/micromamba: OK
+[1] "R version 4.6.2 (2026-10-29)"
+[1] ‘17.3’
+[1] ‘1.9.6’
+convoSPAT_1.1.1.tar.gz: OK
+* installing *source* package ‘StatMatch’ ...
+** this is package ‘StatMatch’ version ‘1.4.2’
+** package ‘StatMatch’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+* DONE (StatMatch)
+* installing *source* package ‘convoSPAT’ ...
+** this is package ‘convoSPAT’ version ‘1.1.1’
+** package ‘convoSPAT’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+* DONE (convoSPAT)

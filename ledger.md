@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-294 papers attempted.
+295 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 20 |
 | X | not reproduced, cause diagnosed | 16 |
-| - | blocked or not yet run | 71 |
+| - | blocked or not yet run | 72 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 187, other 5, physics 28, statistics 66
-By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 41, not-stated 17, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 106, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 187, other 5, physics 28, statistics 67
+By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 42, not-stated 17, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 107, 2020 1, unclassified 2
 
 Data as of 2027-01-01T17:24:16Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T17:24:16Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-294 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+295 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1730 candidates considered from 4 of 4 frames: 293 attempted (17%), 211 unreachable, 1226 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 163 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 40 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 163 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 40 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
 
 ## Results
 
@@ -682,6 +682,7 @@ Authors' original artifact, among all attempted papers: failed 163 (did not run)
 | [richardson1973-jconsx-454](reports/richardson1973-jconsx-454/result.md) | numerics · 1973 · Fortran | JCONSX complex method on the Box problem, driver1 seeded starts (seed 123456789 in source): ITERATION 20 corrected point 3.0000 1.7320, and the run ends at ITERATION 21. Shipped reference res1 (artifact-reference), tol 6e-5 on coordinates, exact on count. (x2 at ITERATION 20) [shipped reference output] | 1.732 ± 6e-05 | 1.732 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [richardson1973-jconsx-454](reports/richardson1973-jconsx-454/result.md) | numerics · 1973 · Fortran | JCONSX complex method on the Box problem, driver1 seeded starts (seed 123456789 in source): ITERATION 20 corrected point 3.0000 1.7320, and the run ends at ITERATION 21. Shipped reference res1 (artifact-reference), tol 6e-5 on coordinates, exact on count. (ITERATION count) [shipped reference output] | 21 ± 0 | 21 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [rios2013-dwsolver-928](reports/rios2013-dwsolver-928/result.md) | numerics · 2013 · C/C++ | Final master objective of the book_test example, printed as '#### Master objective value = -3.666667e+01' in the shipped Doc/exampleOutput.pdf (registered -36.666667, tol_abs 1e-5). Blocked: the shipped reference does not come from the shipped book_test input (3-row master in the log, 5-row master from the input). See note-to-scout.md. (final master objective, book_test) [shipped reference output] | -36.6667 ± 1e-05 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
+| [risser2015-convospat-ns4-intercept](reports/risser2015-convospat-ns4-intercept/result.md) | statistics · 2015 · R | Table 4, column NS4, row beta0 (int.), with the model configuration of Table 3 row NS4 (coarse grid K=15, lambda_w=6.0, r=3.9). (NS4 beta0 (intercept), USprecip97 log annual precipitation, coarse grid K=15, lambda_w=6.0, r=3.9) | -1.167 ± 0.01 | – | – | – | - | · · · · | - | blocked | never clean |
 | [robinson2002-r2d2lri-816](reports/robinson2002-r2d2lri-816/result.md) | numerics · 2002 · C/C++ | The computed value of I30 printed by the authors' r2d2lri_sample.cpp for 'Requested accuracy = 6 significant figures' in the block 'COMPUTATION OF I30 TO 2, 4, 6 AND 10 FIGURES' of the shipped C++/Dp/Drivers/res: 3.14159259152384e+00. The integrand and requested accuracy are the authors'; the I1 block and the 2-, 4- and 10-figure blocks are outside the claim. (i30_6fig) [shipped reference output] | 3.14159 ± 1e-08 | 3.14159 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-11-30 ok |
 | [robinson2014-broom-tidy-lm](reports/robinson2014-broom-tidy-lm/result.md) | statistics · 2014 · R | Section 2, output of tidy(fit), row term=wt, column estimate; the same coefficient is repeated with confidence intervals in Section 3.1. (wt coefficient estimate) | -5.04798 ± 5e-07 | -5.04798 | 1.71567e-08 | 3% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [rohart2013-highdim-lmm-lasso-plus-m1-tp](reports/rohart2013-highdim-lmm-lasso-plus-m1-tp/result.md) | statistics · 2013 · R | Appendix A, Table 3, model M1, Lasso+ row, TP column: mean true fixed-effect positives over 100 simulation runs. (lasso_plus_m1_mean_true_positives_seed_20261214) | 5 ± 0.005 | – | – | – | - | · · · · | - | blocked | never clean |

@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "short": "risser2015-convospat-ns4-intercept",
+    "title": "Local Likelihood Estimation for Covariance Functions with Spatially-Varying Parameters: The convoSPAT Package for R",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "spatial statistics (nonstationary covariance, convolution-based spatial modelling)",
+  "stack": "R",
+  "field_class": "statistics",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 4, column NS4, row beta0 (int.), with the model configuration of Table 3 row NS4 (coarse grid K=15, lambda_w=6.0, r=3.9).",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "NS4 beta0 (intercept), USprecip97 log annual precipitation, coarse grid K=15, lambda_w=6.0, r=3.9",
+        "paper": -1.167,
+        "tol_abs": 0.01,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "The authors' CRAN convoSPAT 1.1.1 installed in the sandbox and its NS4 fit started on the package's USprecip97 data. The run was stopped at about 6 min per mixture component (about 55 min projected against the 9.49 min estimate), which exceeds the cost cap. No value was produced.",
+  "queue_commit": "23d5c5c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "partial",
+    "reason": "The package loaded and the NS4 fit ran as documented through mixture component 2 of 9, then was stopped at the cost cap. No fit value was produced.",
+    "log": "reports/risser2015-convospat-ns4-intercept/evidence/run-1-stopped-at-cost-cap.txt"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/risser2015-convospat-ns4-intercept/recipe.sh",
+  "evidence": [
+    "reports/risser2015-convospat-ns4-intercept/claimed",
+    "reports/risser2015-convospat-ns4-intercept/evidence/recipe-fetch.txt",
+    "reports/risser2015-convospat-ns4-intercept/evidence/run-1-stopped-at-cost-cap.txt",
+    "reports/risser2015-convospat-ns4-intercept/impl/run_ns4.R",
+    "reports/risser2015-convospat-ns4-intercept/recipe.sh",
+    "reports/risser2015-convospat-ns4-intercept/result.md"
+  ]
+}

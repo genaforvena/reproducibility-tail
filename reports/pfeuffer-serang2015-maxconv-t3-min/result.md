@@ -1,0 +1,18 @@
+# pfeuffer-serang2015-maxconv-t3-min: Table 1 minimum for t(3)
+
+**Verdict: blocked.** Basis: `-` (no run value). Cause: `null` (blocked, not a not-reproduced diagnosis). The registered claim, as written in the queue, cannot be reproduced: its metric has no minimum over the stated domain. The claim is mis-specified, not the paper's arithmetic being shown wrong. See `note-to-scout.md`.
+
+- **Claim (registered, unchanged):** minimum of t(3) = 0.935537, tolerance abs 1e-5, from arXiv:1505.07519v2 Table 1, row Minimum, k_m = 3. Metric: v_1 fixed at 1, the other two entries in [0, 1], denominator nonzero, closed-form objective numerically minimised.
+- **Our value:** none. Under the registered procedure the infimum is 0, approached as a = b → 0 (the denominator also tends to 0 there), so no minimum exists at 0.935537. Numbers are in `evidence/scan-output.txt`.
+- **Paper's formula:** transcribed from the PDF text (`evidence/paper-excerpt.txt`, pdftotext -layout). The printed denominator is 2(S2² − S1·S3). The paper also says 2γ2 ≥ 0 with γ2 = S1·S3 − S2², which has the opposite sign, so the printed text is internally inconsistent. Both sign conventions are in the scan: the printed sign gives values in (0, 1) with max 0.9975 on the grid (the paper's stated upper bound is 1), and the flipped sign gives values in (−1, 0).
+- **Scan results (`recipe.sh`, run through `tools/sandbox.sh`, no network):**
+  - Grid 401 × 401 over [0, 1]² (boundary included), printed sign: min 0.0025 at (a, b) = (0, 0.0025); the smallest values sit on the corner.
+  - Points on the diagonal a = b = ε: t = 0.01 at ε = 1e-2, 1e-3 at 1e-3, 1e-4 at 1e-4, 1e-5 at 1e-5.
+  - Open-box grid 1000 × 1000: min 0.001 at (0.001, 0.001). 60 points lie within 2e-4 of 0.935537, but none is a local minimum.
+  - Interior local-minimum search (300 × 300 grid, 8-neighbourhood): 0 interior local minima, so NMinimize-style local search from the interior would not stop at 0.935537 either.
+- **Original attempt (G1):** the authors' artifact was fetched inside the sandbox from `bitbucket.org/orserang/fast-numerical-max-convolution/get/master.tar.gz`. Its sha256 is `2883c7f646df079f6ce2d0222dca8b5e2dd0e520dd886bce5fa1a59e4d3bd3e1`, equal to the registered archive sha256 (`evidence/artifact-fetch.log`). It contains one file, `MaxConvolution.py`. The file is Python 2 (`print` statements), and it has no t(k_m) computation, no NMinimize and no 0.935 value (`evidence/artifact-inspect.log`). Outcome: `not-possible` for this claim. The artifact does not compute the claimed value, so no run was made.
+- **Command:** `reports/pfeuffer-serang2015-maxconv-t3-min/recipe.sh` (runs `impl/t3_scan.py` in the sandbox). It prints the scan and ends with `scan_exit=0`.
+- **Environment pins:** system `python3` inside the sandbox (`/usr/bin/python3`, no third-party packages); `pdftotext` from the host, used only to read the PDF text. PDF sha256 is in `evidence/paper-excerpt.txt`.
+- **Limits:** the PDF-extracted formula is a transcription, checked by the grid and the corner values only, not by a symbolic derivation. The sign inconsistency in the paper is not resolved by our reading. Float cancellation near the corner is not analysed analytically. The authors' Mathematica notebook is not in the archive, so their NMinimize start point and domain handling are unknown.
+- **Gates:** G1 `not-possible` (artifact inspected; the claim's code does not exist there). G2 na. G3 na (no second pass, because no value was produced). G5 na. Not a reproduction and not a not-reproduced verdict.
+- **Evidence:** `reports/pfeuffer-serang2015-maxconv-t3-min/evidence/` (`scan-output.txt`, `paper-excerpt.txt`, `artifact-fetch.log`, `artifact-inspect.log`).

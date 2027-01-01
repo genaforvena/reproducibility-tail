@@ -1,0 +1,14 @@
+== 1. grid over the registered domain, paper sign (sign=+1), 401x401 including boundary
+sign=+1 valid=160797 min=0.002500000 at a=0.0 b=0.0025 max=0.997500000 at a=0.9975 b=0.0
+sign=-1 valid=160797 min=-0.997500000 at a=0.0 b=0.9975 max=-0.002500000 at a=0.0025 b=0.0025
+== 2. values at points approaching the corner (a=b=eps), paper sign
+a=b=0.01: t=0.009999999999998075
+a=b=0.001: t=0.0010000000000634094
+a=b=0.0001: t=0.00010000000105547807
+a=b=1e-05: t=1.0000000986341862e-05
+== 3. interior-only grid (open box, 1000x1000 step), paper sign
+interior valid=998001 min=0.001000000 at a=0.001 b=0.001 max=0.998999999
+points within 2e-4 of paper value 0.935537: 60
+== 4. interior grid local minima (N=300, 8-neighbourhood), paper sign
+interior local minima: 0 []
+scan_exit=0

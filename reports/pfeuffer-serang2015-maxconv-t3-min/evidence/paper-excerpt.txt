@@ -1,0 +1,72 @@
+Source: https://arxiv.org/pdf/1505.07519v2 fetched by the web-fetch agent on 2027-01-01 (WebFetch cache; pdftotext -layout). PDF sha256: a62083a5ad451f9dd57227443b687938f66915c24170ad935548d1b3f9433fc1
+
+== pdftotext lines 1925-1965 (Table 1, and the t(k_m) bound with domain)
+                               (m)                p∗
+a change of variables vi              = v (m) i , thereby eliminating references to p∗ :
+                                            
+ t(km ) ≥                 min                  kv (m) k22 kv (m) k33 − kv (m) k11 kv (m) k44
+            v∈Rkm :∃i,vi =1,∃j,vj ∈(0,1)
+                
+            +       (kv (m) k22 kv (m) k33 − kv (m) k11 kv (m) k44 )2
+                                                       2                                    2
+                                                                                                 0.5 
+            −4      (kv (m) k11 kv (m) k33 − kv (m) k22 )(kv (m) k22 kv (m) k44 − kv (m) k33 )
+                                  2
+             ÷ 2(kv (m) k22 − kv (m) k11 kv (m) k33 ).
+
+
+                                                           33
+                km             3                4              5               6                7
+
+       Minimum            0.935537        0.902161        0.895671        0.880487       0.85343
+       Maximum                1               1               1               1             1
+
+Table 1: Exact bounds of t(km ) for short vectors of length km . This
+table shows the results of numerical minimization techniques performed on the
+symbolic closed-form of t(km ) in Mathematica (using NMinimize). All km − 1
+entries (excluding the first that was set to 1.0) were left symbolic and constrained
+to [0, 1], with restriction that the denominator of t(km ) was nonzero.
+
+                                            
+ t(km ) ≤                 max                   kv (m) k22 kv (m) k33 − kv (m) k11 kv (m) k44
+            v∈Rkm :∃i,vi =1,∃j,vj ∈(0,1)
+                
+            +       (kv (m) k22 kv (m) k33 − kv (m) k11 kv (m) k44 )2
+                                                   2
+                                                                                           
+                                                                                        2 0.5
+            − 4 (kv (m) k11 kv (m) k33 − kv (m) k22 )(kv (m) k22 kv (m) k44 − kv (m) k33 )
+                               2
+             ÷ 2(kv (m) k22 − kv (m) k11 kv (m) k33 ).
+
+    For small vector lengths, the exact bounds of t(km ) are shown in Table 1.
+Notice that the upper bound is fixed, but the lower bound grows monotonically
+smaller as km , the length of the vector considered, increases. For larger vectors,
+
+== pdftotext lines 1730-1745 (denominator 2*gamma2 >= 0 sentence)
+                                                                      ∗
+ ∗
+p used by the piecewise algorithm at that index). Note that ku(m) kp∞ can
+be factored out because the exponents in every term in the numerator will be
+5p∗ (i.e., 10p∗ in the square root). Similarly the terms in the denominator
+                       ∗
+each contain ku(m) k4p
+                    ∞ . Factoring out the maximum value is then the same as
+operating on scaled vectors v (instead of u) with the maximum entry being 1,
+and at least one element of value 1.
+   Furthermore, the denominator 2γ2 ≥ 0; even though the terms summed to
+compute γ2 are not exclusively nonnegative, symmetry can be used to demon-
+
+
+
+
+                                                31
+
+== pdftotext lines 1780-1790
+
+
+Thus, for well-defined problems (i.e., when γ2 6= 0), the denominator 2γ2 > 0,
+and therefore, the maximum root of the quadratic polynomial will correspond
+to the term that adds (rather than subtracts) the square root term:
+                                    ∗           ∗               ∗           ∗
+                    

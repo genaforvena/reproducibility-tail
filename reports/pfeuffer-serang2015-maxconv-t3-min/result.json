@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "short": "pfeuffer-serang2015-maxconv-t3-min",
+    "title": "A Bounded p-norm Approximation of Max-Convolution for Sub-Quadratic Bayesian Inference on Additive Factors",
+    "year": 2015,
+    "doi": ""
+  },
+  "field": "statistics (numerical algorithms for Bayesian inference)",
+  "stack": "Python (artifact is Python 2)",
+  "field_class": "statistics",
+  "stack_class": "Python",
+  "claim": {
+    "text": "Table 1, row Minimum, k_m=3 (arXiv:1505.07519v2): minimum of t(3) = 0.935537 over v=(1, a, b), a and b in [0,1], denominator nonzero, closed-form objective numerically minimised.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "t3_minimum",
+        "paper": 0.935537,
+        "tol_abs": 1e-05,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "Blocked: the registered metric has no minimum over its stated domain. Under the paper's printed formula the infimum is 0, approached as a=b goes to 0 where the denominator also goes to 0; there is no interior local minimum near 0.935537 on a 300x300 grid. The authors' archive (sha256 matches the registry) holds one Python 2 file, MaxConvolution.py, with no t(k_m) computation. Nothing was reproduced; the claim is returned to the scout (note-to-scout.md).",
+  "queue_commit": "dbc406c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The archive contains MaxConvolution.py only (Python 2), with no code that computes t(k_m) or its minimum; the claim's computation exists only as the paper's formula.",
+    "log": "reports/pfeuffer-serang2015-maxconv-t3-min/evidence/artifact-inspect.log"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/pfeuffer-serang2015-maxconv-t3-min/recipe.sh",
+  "evidence": [
+    "reports/pfeuffer-serang2015-maxconv-t3-min/claimed",
+    "reports/pfeuffer-serang2015-maxconv-t3-min/evidence/scan-output.txt",
+    "reports/pfeuffer-serang2015-maxconv-t3-min/evidence/paper-excerpt.txt",
+    "reports/pfeuffer-serang2015-maxconv-t3-min/evidence/artifact-fetch.log",
+    "reports/pfeuffer-serang2015-maxconv-t3-min/evidence/artifact-inspect.log",
+    "reports/pfeuffer-serang2015-maxconv-t3-min/impl/t3_scan.py"
+  ],
+  "replayed": []
+}

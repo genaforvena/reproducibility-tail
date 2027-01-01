@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-284 papers attempted.
+285 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 17 |
 | X | not reproduced, cause diagnosed | 15 |
-| - | blocked or not yet run | 68 |
+| - | blocked or not yet run | 69 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 59
-By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 23, Python 2, R 38, not-stated 15, other 4
-By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 99, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 60
+By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 23, Python 3, R 38, not-stated 15, other 4
+By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 100, 2020 1, unclassified 2
 
 Data as of 2027-01-01T10:56:05Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T10:56:05Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-284 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+285 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1521 candidates considered from 4 of 4 frames: 285 attempted (19%), 211 unreachable, 1025 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 158 (did not run), none 1 (not recorded), not-possible 37 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 158 (did not run), none 1 (not recorded), not-possible 38 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -633,6 +633,7 @@ Authors' original artifact, among all attempted papers: failed 158 (did not run)
 | [peters1998-pcp2nurb-783](reports/peters1998-pcp2nurb-783/result.md) | numerics · 1998 · C/C++ | The first control point of the first NurbsSurface printed by driver1 with blend ratio 0.5 is (0.493056, 1.868056, 0.972222), as in the shipped reference output RES1 (first Coordinate3 block, point 1). Absolute tolerance 1e-5 per component. (driver1 0.5, first patch control point 1 x) [shipped reference output] | 0.493056 ± 1e-05 | 0.493056 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [peters1998-pcp2nurb-783](reports/peters1998-pcp2nurb-783/result.md) | numerics · 1998 · C/C++ | The first control point of the first NurbsSurface printed by driver1 with blend ratio 0.5 is (0.493056, 1.868056, 0.972222), as in the shipped reference output RES1 (first Coordinate3 block, point 1). Absolute tolerance 1e-5 per component. (driver1 0.5, first patch control point 1 y) [shipped reference output] | 1.86806 ± 1e-05 | 1.86806 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [peters1998-pcp2nurb-783](reports/peters1998-pcp2nurb-783/result.md) | numerics · 1998 · C/C++ | The first control point of the first NurbsSurface printed by driver1 with blend ratio 0.5 is (0.493056, 1.868056, 0.972222), as in the shipped reference output RES1 (first Coordinate3 block, point 1). Absolute tolerance 1e-5 per component. (driver1 0.5, first patch control point 1 z) [shipped reference output] | 0.972222 ± 1e-05 | 0.972222 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
+| [pfeuffer-serang2015-maxconv-t3-min](reports/pfeuffer-serang2015-maxconv-t3-min/result.md) | statistics · 2015 · Python | Table 1, row Minimum, k_m=3 (arXiv:1505.07519v2): minimum of t(3) = 0.935537 over v=(1, a, b), a and b in [0,1], denominator nonzero, closed-form objective numerically minimised. (t3_minimum) | 0.935537 ± 1e-05 | – | – | – | - | · · · · | - | blocked | never clean |
 | [piessens1973-bromin-453](reports/piessens1973-bromin-453/result.md) | numerics · 1973 · Fortran | The shipped driver's TEST01 (N = 6, S = 0.00000) prints the 12 values in the shipped res file (XR, XI, WR, WI for three abscissas); the run must reproduce them to absolute tolerance 1e-3 (fixed in the queue entry). The claim is artifact-reference: the paper's own values were not located (paywalled), so this checks the shipped code against its shipped output. (TEST01 N=6 S=0 row 1 XR) [shipped reference output] | 6.48253 ± 0.001 | 6.48253 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [piessens1973-bromin-453](reports/piessens1973-bromin-453/result.md) | numerics · 1973 · Fortran | The shipped driver's TEST01 (N = 6, S = 0.00000) prints the 12 values in the shipped res file (XR, XI, WR, WI for three abscissas); the run must reproduce them to absolute tolerance 1e-3 (fixed in the queue entry). The claim is artifact-reference: the paper's own values were not located (paywalled), so this checks the shipped code against its shipped output. (TEST01 N=6 S=0 row 1 XI) [shipped reference output] | 1.49931 ± 0.001 | 1.49931 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [piessens1973-bromin-453](reports/piessens1973-bromin-453/result.md) | numerics · 1973 · Fortran | The shipped driver's TEST01 (N = 6, S = 0.00000) prints the 12 values in the shipped res file (XR, XI, WR, WI for three abscissas); the run must reproduce them to absolute tolerance 1e-3 (fixed in the queue entry). The claim is artifact-reference: the paper's own values were not located (paywalled), so this checks the shipped code against its shipped output. (TEST01 N=6 S=0 row 1 WR) [shipped reference output] | -27.8412 ± 0.001 | -27.8412 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |

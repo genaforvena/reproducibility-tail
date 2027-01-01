@@ -20,9 +20,10 @@
 - "K = 15": the package converts `N.mc = 15` to a 3x3 grid (9 components). The paper's "coarse grid K=15" may mean 15 components or a different layout. Not resolved.
 - The S/NS column definitions come from a summary, not verbatim.
 
-## Decision needed (not a claim change)
-- Resolver: operator. Options: (a) allow a longer wall for this one fit, about 60 min of sandbox time, which is within the sandbox's 3600 s cap only if the wall cap is raised; or (b) ask the scout to re-estimate cost and record the expected CPU time; or (c) accept `blocked` with cost as the cause. The claim and tolerance are not to be edited.
-- Recommendation: (a), one pass only, with a second pass only if the first is within tolerance or outside it with a diagnosed cause. Since the run is deterministic, one pass is enough to decide.
+## Decision (operator, message #1294)
+- Option (a), a longer single run, was declined: docs/method.md bounds effort at the scout's estimate plus one wake's allowance, and raising that bound is a method change for the owner. Option (b), a re-estimate, is not needed because the measured cost is known.
+- Verdict stays `blocked` with cost as the cause (option c). No further NS4 run is planned. The claim and tolerance are unchanged.
+- Open question for the owner, not blocking: whether the cost bound should change for this class of fit.
 
 ## Evidence
 - `evidence/recipe-fetch.txt`, `evidence/run-1-stopped-at-cost-cap.txt`, `impl/run_ns4.R`, `recipe.sh`.

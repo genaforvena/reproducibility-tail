@@ -85,6 +85,33 @@
       "why": "agrees with the record",
       "log": "reports/benner1995-carex16-x11/evidence/replay-2026-12-14T084710Z.log",
       "seconds": 36
+    },
+    {
+      "utc": "2027-01-01T15:26:10Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/benner1995-carex16-x11/evidence/replay-not-run-2027-01-01T152610Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 71
+    },
+    {
+      "utc": "2027-01-01T15:30:07Z",
+      "kind": "not-run",
+      "exit": 35,
+      "log": "reports/benner1995-carex16-x11/evidence/replay-not-run-2027-01-01T153007Z.log",
+      "why": "recipe exited 35 before printing any value",
+      "seconds": 100
+    },
+    {
+      "utc": "2027-01-01T15:32:01Z",
+      "kind": "clean",
+      "values": {
+        "CARE example 16 X(1,1)": 0.3793
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benner1995-carex16-x11/evidence/replay-2027-01-01T153201Z.log",
+      "seconds": 61
     }
   ],
   "patch": {

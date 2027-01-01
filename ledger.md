@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-288 papers attempted.
+289 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
 | B | authors' code with build fixes | 119 |
 | C | reimplemented, with an independent cross-check | 7 |
-| D | reimplemented only | 19 |
+| D | reimplemented only | 20 |
 | X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 70 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 63
-By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 24, Python 3, R 39, not-stated 16, other 4
-By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 103, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 64
+By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 24, Python 3, R 39, not-stated 17, other 4
+By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 104, 2020 1, unclassified 2
 
 Data as of 2027-01-01T13:17:21Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T13:17:21Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-288 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+289 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1529 candidates considered from 4 of 4 frames: 286 attempted (19%), 211 unreachable, 1032 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 160 (did not run), none 1 (not recorded), not-possible 39 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 160 (did not run), none 1 (not recorded), not-possible 40 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -325,6 +325,7 @@ Authors' original artifact, among all attempted papers: failed 160 (did not run)
 | [atkinson1998-laplace-788](reports/atkinson1998-laplace-788/result.md) | numerics · ? · Fortran | U(0.1112, 1.3695) from NEUMAN on data1 (boundary function 3, curve 1, EPS 1e-7, NTHETA 5, NR 10), as printed in the shipped RES1 (D format, 11 decimals). Registered tolerance abs 5e-12 (half unit of the printed 11th decimal). (neuman_u_0p1112_1p3695) [shipped reference output] | -0.776557 ± 5e-12 | -0.776557 | 5.861e-08 | 1172200% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [bach1969-crf-365](reports/bach1969-crf-365/result.md) | numerics · 1969 · Fortran | The real component of TEST01's final estimate ZE for F(z)=z+1, starting at (2.0,0.5) with hs=0.25, hm=1e-4 and dm=1e-5, as printed in the shipped res. The exact root is not the claim. (TEST01 real component of final estimate ZE) [shipped reference output] | -0.999964 ± 1e-06 | -0.999964 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-14 ok |
 | [bai1997-srrit-776](reports/bai1997-srrit-776/result.md) | numerics · 1997 · Fortran | WR, first converged real eigenvalue, of the BWM problem (test matrix size 200, after 2000 SRRIT iterations) printed by the authors' double-precision driver, registered as -1235.506919564 (tol_abs 1e-6). Revised by scout in 9e8879b from the earlier RWK 496 location, which prints 1.0 first; the value is in the BWM block. (WR, first converged eigenvalue, BWM 200x200 (double precision)) [shipped reference output] | -1235.51 ± 1e-06 | -1235.51 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-14 ok |
+| [barabesi-pratelli-2012-universal-generator-poisson-lambda100](reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/result.md) | statistics · 2012 · not-stated | Section 3, Table I, row A_m*, column lambda=100: expected proposal iterations per accepted Poisson(100) variate with m=round(lambda)=100, from the expected-complexity formula of Section 2. Paper value 1.58, tol 0.005. (poisson_lambda_100_expected_proposals) | 1.58 ± 0.005 | 1.5764 | -0.00359766 | 72% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [bartolucci2012-multilcirt-naep-final-merge](reports/bartolucci2012-multilcirt-naep-final-merge/result.md) | statistics · 2012 · R | Section 5.1, Table 3, step h=11 (final NAEP item-clustering aggregation): LR statistic, the third column of class_item's output height. (NAEP final clustering LR statistic) | 45.408 ± 0.0005 | – | – | – | - | · · · · | - | blocked | never clean |
 | [belson2014-modred-945](reports/belson2014-modred-945/result.md) | numerics · 2014 · Python | The second SISO Markov parameter computed by the authors' OKID implementation from the fixed archived SISO input and output series. (SISO second OKID Markov parameter) [shipped reference output] | 0.660148 ± 0.001 | 0.660148 | 2.67564e-14 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-14 ok |
 | [benham2015-ceoptim-peaks-optimum](reports/benham2015-ceoptim-peaks-optimum/result.md) | statistics · 2015 · R | Best objective value returned by CEoptim when maximizing the paper’s two-variable peaks function from mean (-3,-3) and standard deviations (10,10), using the package defaults and seed 1234. (peaks_maximum_seed_1234) | 8.10621 ± 5e-07 | 8.10621 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-14 ok |

@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "short": "barabesi-pratelli-2012-universal-generator-poisson-lambda100",
+    "title": "A note on a universal random variate generator for integer-valued random variables",
+    "year": 2012,
+    "doi": "10.48550/arXiv.1211.0815"
+  },
+  "field": "statistics (random variate generation)",
+  "field_class": "statistics",
+  "stack": "not-stated (no author code; reimplemented in Python from the paper's equations)",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 3, Table I, row A_m*, column lambda=100: expected proposal iterations per accepted Poisson(100) variate with m=round(lambda)=100, from the expected-complexity formula of Section 2. Paper value 1.58, tol 0.005.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "poisson_lambda_100_expected_proposals",
+        "paper": 1.58,
+        "tol_abs": 0.005,
+        "ours": 1.5764023381
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "attempt": "No author code exists: the arXiv v1 PDF is paper text. impl/barabesi_eci.py computes E_tau=2(sig~*rho+sigma/sig~) with rho,sigma from the Poisson characteristic function over [0,pi], sig~=Round(sqrt(sigma/rho))+1/2. Result 1.5764023381 (200000 panels) and 1.5764023415 (400000 panels); difference from 1.58 is 0.0036 against tol 0.005. Table I's other seven columns also agree to two decimals.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "The arXiv v1 PDF contains the paper text and no executable author code.",
+    "log": "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/evidence/fetch.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/recipe.sh",
+  "queue_commit": "a9233dda9ca8511f353b8a611217636f91f10b08",
+  "evidence": [
+    "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/evidence/fetch.log",
+    "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/evidence/run-pass1.log",
+    "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/evidence/run-pass2.log",
+    "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/evidence/recipe-run.log",
+    "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/impl/barabesi_eci.py",
+    "reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/result.md"
+  ],
+  "replayed": [],
+  "g2_basis": "Paper check against the arXiv v1 text: Section 2 (Result 1, inequality (3), Result 2 and the definitions of rho, sigma, sigma-tilde, E_tau) and Section 3 (Poisson c.f.). The text extraction garbles the square root in sigma-tilde; the reading was confirmed by dimensional analysis, by the paper's stated asymptote 4*sqrt(rho*sigma), and by matching all seven Table I Poisson columns at tau=round(lambda)."
+}

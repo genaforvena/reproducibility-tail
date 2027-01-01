@@ -1,0 +1,53 @@
+{
+  "paper": {
+    "short": "kosmidis-2014-cumlink-biasred-beta",
+    "title": "Improved estimation in cumulative link models",
+    "year": 2014,
+    "doi": "10.1111/rssb.12025"
+  },
+  "field": "statistics (ordinal regression)",
+  "field_class": "statistics",
+  "stack": "R (authors' supplementary code not recovered; reimplemented from paper text)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 4, Example 4.1 (lines 825-829): bias-reduced estimate of the common slope beta in the proportional-odds cumulative link model on both representations of the Table 4.1 counts; paper value -1.761; absolute tolerance 0.0005 fixed in the queue entry.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "bias_reduced_po_beta",
+        "paper": -1.761,
+        "tol_abs": 0.0005,
+        "ours": -1.76089377
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "attempt": "Authors' code not recovered: the arXiv source has paper text only, and the UCL supplement returns a Cloudflare 403 challenge. Reimplemented in R from the paper's adjusted-score equations (adjustedScore2, add.adj, adjustment, adjustment2) in impl/rbcumlink.R, with the two table representations in impl/run_example41.R. Reduced-bias slope -1.76089377 on both representations, SE 0.850349 (paper 0.850), ML slope -1.944498 (paper -1.944).",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' supplementary R code is linked from the UCL software page, which returns an HTTP 403 Cloudflare challenge to the sandbox fetch; the arXiv source archive contains no executable code.",
+    "log": "reports/kosmidis-2014-cumlink-biasred-beta/evidence/fetch.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": "reports/kosmidis-2014-cumlink-biasred-beta/recipe.sh",
+  "queue_commit": "1747efeb2d9b8a5d443164ebdeda7be994f363ea",
+  "evidence": [
+    "reports/kosmidis-2014-cumlink-biasred-beta/evidence/fetch.log",
+    "reports/kosmidis-2014-cumlink-biasred-beta/evidence/fetch-probe.log",
+    "reports/kosmidis-2014-cumlink-biasred-beta/evidence/recipe-run.log",
+    "reports/kosmidis-2014-cumlink-biasred-beta/evidence/run-pass1.log",
+    "reports/kosmidis-2014-cumlink-biasred-beta/evidence/run-pass2.log",
+    "reports/kosmidis-2014-cumlink-biasred-beta/impl/rbcumlink.R",
+    "reports/kosmidis-2014-cumlink-biasred-beta/impl/run_example41.R"
+  ],
+  "replayed": []
+}

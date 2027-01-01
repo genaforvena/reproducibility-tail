@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-286 papers attempted.
+287 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
 | B | authors' code with build fixes | 119 |
 | C | reimplemented, with an independent cross-check | 7 |
-| D | reimplemented only | 17 |
+| D | reimplemented only | 18 |
 | X | not reproduced, cause diagnosed | 15 |
 | - | blocked or not yet run | 70 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 61
-By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 24, Python 3, R 38, not-stated 15, other 4
-By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 101, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 184, other 5, physics 28, statistics 62
+By stack: C/C++ 34, Fortran 165, Java 3, MATLAB/Octave 24, Python 3, R 39, not-stated 15, other 4
+By decade: 1960 8, 1970 26, 1980 27, 1990 66, 2000 55, 2010 102, 2020 1, unclassified 2
 
 Data as of 2027-01-01T11:01:38Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T11:01:38Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-286 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+287 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1521 candidates considered from 4 of 4 frames: 285 attempted (19%), 211 unreachable, 1025 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 159 (did not run), none 1 (not recorded), not-possible 38 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 160 (did not run), none 1 (not recorded), not-possible 38 (no code exists to run), partial 22 (ran only through a workaround or for part of the claim), succeeded 66 (ran as documented).
 
 ## Results
 
@@ -552,6 +552,7 @@ Authors' original artifact, among all attempted papers: failed 159 (did not run)
 | [kong2013-sbs-ffcm-mean-f100](reports/kong2013-sbs-ffcm-mean-f100/result.md) | biology · 2013 · C/C++ | Figure 2, complete nucleotide incorporation, fixed flow cycle f=100: the mean sequence length, using Figure 1 base-composition probabilities. (mean_read_length_f100) | 296.645 ± 5e-05 | 296.645 | 7e-06 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [kong2014-pyrosequencing-frlm-u9](reports/kong2014-pyrosequencing-frlm-u9/result.md) | biology · 2014 · C/C++ | Section 2.3 displayed expansion of G(1,y): FRLM normalization coefficient u(9) for pa=1/3, pb=1/11, pc=100/231, pd=1/7 (FRLM normalization coefficient u(9)) | 1.48662 ± 5e-10 | 1.48662 | -4.7e-10 | 94% ⚠ | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-06 ok |
 | [kosiorowski-zawadzki2014-depthproc-un-mortality-l2median](reports/kosiorowski-zawadzki2014-depthproc-un-mortality-l2median/result.md) | statistics · 2014 · R | Section 5, empirical example, MED(1990): first coordinate of the reported L2 median for (Y1,Y2,Y3) is 73.7. (1990_under5_mortality_L2_median) | 73.7 ± 0.05 | 73.7 | 0 | 0% | original | ✓ ✓ ✓ ✓ | A | reproduced | 2026-12-05 ok |
+| [kosmidis-2014-cumlink-biasred-beta](reports/kosmidis-2014-cumlink-biasred-beta/result.md) | statistics · 2014 · R | Section 4, Example 4.1 (lines 825-829): bias-reduced estimate of the common slope beta in the proportional-odds cumulative link model on both representations of the Table 4.1 counts; paper value -1.761; absolute tolerance 0.0005 fixed in the queue entry. (bias_reduced_po_beta) | -1.761 ± 0.0005 | -1.76089 | 0.00010623 | 21% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [kraft1994-tomp-733](reports/kraft1994-tomp-733/result.md) | numerics · 1994 · Fortran | Final cost of the constrained brachistochrone test driver, iteration 27, 1.7952392, tol_abs 1e-5 (shipped TOMP.OUT block, 733.f lines 77-109) (value) | 1.79524 ± 1e-05 | 1.79524 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [Kravanja et al. ZEBEC](reports/kravanja1998-zebec-adio/result.md) | numerics · 1998 · Fortran | Section 5, Test Run Output 1, p. 233: reproduce the imaginary component of the final approximate zero for J_{-1.4}(z). (test run 1 imaginary zero) | 1.11878 ± 1e-10 | 1.11878 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [krogh2014-fortran-message-processor-936](reports/krogh2014-fortran-message-processor-936/result.md) | numerics · 2014 · Fortran | The message processor formats the third real argument, fixed input 17.123456789_rk, as 17.123457 in the shipped tmessy.out reference. (formatted r3) [shipped reference output] | 17.1235 ± 1e-06 | 17.1235 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |

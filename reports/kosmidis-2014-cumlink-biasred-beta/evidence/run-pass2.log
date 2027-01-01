@@ -1,0 +1,16 @@
+Warning messages:
+1: In log(rp$pi[nz]) : NaNs produced
+2: In log(rp$pi[nz]) : NaNs produced
+3: In log(rp$pi[nz]) : NaNs produced
+4: In log(rp$pi[nz]) : NaNs produced
+5: In log(rp$pi[nz]) : NaNs produced
+6: In log(rp$pi[nz]) : NaNs produced
+CHECK ML_slope_repB -1.944498 (paper -1.944)  ML_value_loglik -21.944034
+CHECK start1 iterations 7 residual_max 8.438e-15 slope -1.76089377
+CHECK start2 iterations 7 residual_max 6.217e-15 slope -1.76089377
+CHECK start3 iterations 7 residual_max 2.243e-14 slope -1.76089377
+CHECK representationA_slope -1.76089377  representationB_slope -1.76089377
+CHECK RB_alpha 1.083553 2.781240 4.457172
+CHECK RB_se_slope 0.850349 (paper 0.850)
+VALUE bias_reduced_po_beta -1.76089377
+rscript_exit=0

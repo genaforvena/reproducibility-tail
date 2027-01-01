@@ -87,6 +87,17 @@
       "why": "agrees with the record",
       "log": "reports/bach1969-crf-365/evidence/replay-2026-12-14T062150Z.log",
       "seconds": 48
+    },
+    {
+      "utc": "2027-01-01T20:16:06Z",
+      "kind": "clean",
+      "values": {
+        "TEST01 real component of final estimate ZE": -0.999964
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/bach1969-crf-365/evidence/replay-2027-01-01T201606Z.log",
+      "seconds": 42
     }
   ],
   "patch": {

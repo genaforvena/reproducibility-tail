@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "A Quantile Variant of the EM Algorithm and Its Applications to Parameter Estimation with Interval Data",
+    "authors": [
+      "Chanseok Park"
+    ],
+    "year": 2012,
+    "venue": "arXiv:1203.4468v2 [stat.CO] (v2 dated 11 May 2018; text read 2027-01-01 from the arXiv PDF)",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1203.4468"
+  },
+  "code": {
+    "url": "none found",
+    "commit": null,
+    "note": "No code, software or repository link in the arXiv v2 text (searched for code, software, R package, Matlab, Fortran, github, available). The paper does name R (proc.time() in R, Section 6 timing). The method is given in closed form as the QEM updates (23)-(26) and (29)-(30) and (33) with quantiles at the deterministic grid xi_k = (k - 1/2)/K, so rerun must reimplement it."
+  },
+  "field": "statistics: EM algorithm for censored and interval-censored data (computational statistics)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Section 7.1 (censored normal data, Gupta's 10 observations with the largest three right-censored), Table 5, QEM column, 'Iterations of the EM, MCEM, and QEM sequences using data from Gupta'. Rows s = 10 of the mu(s) block and the sigma(s) block. The QEM column is used; the MCEM column is stochastic and is not part of this claim.",
+    "metric": "QEM iterate after s = 10 steps, with K = 1000 quantile points xi_k = (k - 1/2)/K, starting values mu(0) = 0 and sigma(0) = 1, for the Type-II right-censored data 1.613, 1.644, 1.663, 1.732, 1.740, 1.763, 1.778, 1.778+, 1.778+, 1.778+ (the three '+' are right-censored at 1.778).",
+    "paper_value": "mu(10) = 1.7424 and sigma(10) = 0.0793 (QEM column of Table 5, printed to four decimals)",
+    "values": [
+      {
+        "name": "QEM mu(10), Gupta censored normal, K=1000, 10 iterations",
+        "paper": "1.7424",
+        "tol_abs": 0.0005
+      },
+      {
+        "name": "QEM sigma(10), Gupta censored normal, K=1000, 10 iterations",
+        "paper": "0.0793",
+        "tol_abs": 0.0005
+      }
+    ],
+    "tolerance_reason": "The paper prints four decimals, so a correct implementation of the same QEM with the same K and the same grid agrees with the printed values to rounding (at most 0.00005). 0.0005 is one unit in the third decimal: it allows for the authors' rounding and for the unstated detail of how the truncated normal quantiles are computed, and it is still tight enough that the QEM estimate is distinguishable from the MCEM estimate in the same table (which differs by about 0.0003 in mu and 0.0004 in sigma at s = 10 and would not be separated by a looser tolerance). Fixed at registration; not to be loosened after a run."
+  },
+  "cost": {
+    "cpu_minutes_estimate": 0.1,
+    "data_size": "10 numbers, printed in Section 7.1 of the paper",
+    "data_licence": "not applicable (data printed in the paper)"
+  },
+  "why": "Deterministic QEM iteration that the code must compute (closed-form QEM updates on a fixed quantile grid, not a constant from the paper), with the final values printed at a known place in Table 5 and a small, fixed data set.",
+  "registered": "2027-01-01T20:19:56Z"
+}

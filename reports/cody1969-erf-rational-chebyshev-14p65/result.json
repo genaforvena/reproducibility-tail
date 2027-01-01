@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "short": "cody1969-erf-rational-chebyshev-14p65",
+    "title": "Rational Chebyshev Approximations for the Error Function",
+    "year": 1969,
+    "doi": "10.1090/S0025-5718-1969-0247736-4"
+  },
+  "field": "numerics (special functions)",
+  "stack": "Fortran",
+  "field_class": "numerics",
+  "stack_class": "Fortran",
+  "claim": {
+    "text": "Cody (1969), p. 632, Table I, starred erf(x) entry 14.65 for |x|<0.5.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "erf starred rational approximation accuracy digits over |x|<0.5",
+        "paper": 14.65,
+        "tol_abs": 0.005,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "Netlib SPECFUN erf (1990 revision) fetched; it is not the paper's starred approximant. The paper (Tables II-IV) is unreachable: AMS and DOI return 403. No value measured.",
+  "queue_commit": "533de4c",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-applicable",
+    "reason": "The authors' archive is a later revision without the starred coefficient set; the paper's coefficients are required and unavailable.",
+    "log": "reports/cody1969-erf-rational-chebyshev-14p65/evidence/paper-access-2026-01-01.log"
+  },
+  "gates": {
+    "G1": "pending",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/cody1969-erf-rational-chebyshev-14p65/claimed",
+    "reports/cody1969-erf-rational-chebyshev-14p65/evidence/netlib-specfun-erf-2026-01-01.f",
+    "reports/cody1969-erf-rational-chebyshev-14p65/evidence/netlib-specfun-erf.sha256",
+    "reports/cody1969-erf-rational-chebyshev-14p65/evidence/paper-access-2026-01-01.log"
+  ],
+  "replayed": []
+}

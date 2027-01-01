@@ -1,0 +1,3 @@
+quantreg 5.24  hqreg 1.2 
+lambda_1 = 0.30075  elapsed_s = 228.30  iterations-coef-len = 1001
+lambda_100 = 0.01504  elapsed_s = 64.40  iterations-coef-len = 1001

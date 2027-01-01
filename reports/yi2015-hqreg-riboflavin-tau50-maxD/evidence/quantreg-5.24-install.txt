@@ -1,0 +1,6 @@
+1adb2f42620a77bdfccda920437a7b5c03299896d4bc34b9ff0ac7c018eccbc1  quantreg_5.24.tar.gz
+install_exit=0
+** installing vignettes
+** checking absolute paths in shared objects and dynamic libraries
+* DONE (quantreg)
+[1] ‘5.24’

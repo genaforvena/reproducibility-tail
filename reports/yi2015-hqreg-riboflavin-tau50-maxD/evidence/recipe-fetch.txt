@@ -1,0 +1,222 @@
+bin/micromamba: OK
+[1] "R version 4.6.2 (2026-10-29)"
+[1] ‘6.1’
+* installing *source* package ‘hqreg’ ...
+** this is package ‘hqreg’ version ‘1.2’
+** package ‘hqreg’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 16.2.0-10) 16.2.0’
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c hqreg.c -o hqreg.o
+hqreg.c: In function 'sncd_huber':
+hqreg.c:143:16: error: implicit declaration of function 'Calloc'; did you mean 'calloc'? [-Wimplicit-function-declaration]
+  143 |   double *x2 = Calloc(n*p, double); // x^2
+      |                ^~~~~~
+      |                calloc
+hqreg.c:143:28: error: expected expression before 'double'
+  143 |   double *x2 = Calloc(n*p, double); // x^2
+      |                            ^~~~~~
+hqreg.c:145:30: error: expected expression before 'double'
+  145 |   double *center = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:146:29: error: expected expression before 'double'
+  146 |   double *scale = Calloc(p, double);
+      |                             ^~~~~~
+hqreg.c:147:30: error: expected expression before 'double'
+  147 |   double *colMin = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:148:32: error: expected expression before 'double'
+  148 |   double *colRange = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:149:32: error: expected expression before 'double'
+  149 |   double *beta_old = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:150:25: error: expected expression before 'double'
+  150 |   double *r = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:151:25: error: expected expression before 'double'
+  151 |   double *w = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:152:25: error: expected expression before 'double'
+  152 |   double *s = Calloc(p, double);
+      |                         ^~~~~~
+hqreg.c:153:26: error: expected expression before 'double'
+  153 |   double *dk = Calloc(n, double);
+      |                          ^~~~~~
+hqreg.c:154:27: error: expected expression before 'double'
+  154 |   double *ddk = Calloc(n, double);
+      |                           ^~~~~~
+hqreg.c:155:25: error: expected expression before 'double'
+  155 |   double *z = Calloc(p, double); // partial derivative used for screening: X^t*dk/n
+      |                         ^~~~~~
+hqreg.c:157:24: error: expected expression before 'int'
+  157 |   int *ind = Calloc(p, int);
+      |                        ^~~
+hqreg.c:358:3: error: implicit declaration of function 'Free'; did you mean 'free'? [-Wimplicit-function-declaration]
+  358 |   Free(x2);
+      |   ^~~~
+      |   free
+hqreg.c: In function 'sncd_quantile':
+hqreg.c:382:28: error: expected expression before 'double'
+  382 |   double *x2 = Calloc(n*p, double); // x^2
+      |                            ^~~~~~
+hqreg.c:384:30: error: expected expression before 'double'
+  384 |   double *center = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:385:29: error: expected expression before 'double'
+  385 |   double *scale = Calloc(p, double);
+      |                             ^~~~~~
+hqreg.c:386:30: error: expected expression before 'double'
+  386 |   double *colMin = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:387:32: error: expected expression before 'double'
+  387 |   double *colRange = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:388:32: error: expected expression before 'double'
+  388 |   double *beta_old = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:389:25: error: expected expression before 'double'
+  389 |   double *r = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:390:25: error: expected expression before 'double'
+  390 |   double *w = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:391:25: error: expected expression before 'double'
+  391 |   double *s = Calloc(p, double);
+      |                         ^~~~~~
+hqreg.c:392:26: error: expected expression before 'double'
+  392 |   double *dk = Calloc(n, double);
+      |                          ^~~~~~
+hqreg.c:393:27: error: expected expression before 'double'
+  393 |   double *ddk = Calloc(n, double);
+      |                           ^~~~~~
+hqreg.c:394:25: error: expected expression before 'double'
+  394 |   double *z = Calloc(p, double); // partial derivative used for screening: X^t*dk/n
+      |                         ^~~~~~
+hqreg.c:396:24: error: expected expression before 'int'
+  396 |   int *ind = Calloc(p, int);
+      |                        ^~~
+hqreg.c: In function 'sncd_squared':
+hqreg.c:633:28: error: expected expression before 'double'
+  633 |   double *x2 = Calloc(n*p, double); // x^2
+      |                            ^~~~~~
+hqreg.c:635:29: error: expected expression before 'double'
+  635 |   double *x2bar = Calloc(p, double); // Col Mean of x2
+      |                             ^~~~~~
+hqreg.c:637:30: error: expected expression before 'double'
+  637 |   double *center = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:638:29: error: expected expression before 'double'
+  638 |   double *scale = Calloc(p, double);
+      |                             ^~~~~~
+hqreg.c:639:30: error: expected expression before 'double'
+  639 |   double *colMin = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:640:32: error: expected expression before 'double'
+  640 |   double *colRange = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:641:32: error: expected expression before 'double'
+  641 |   double *beta_old = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:642:25: error: expected expression before 'double'
+  642 |   double *r = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:643:25: error: expected expression before 'double'
+  643 |   double *s = Calloc(p, double);
+      |                         ^~~~~~
+hqreg.c:644:25: error: expected expression before 'double'
+  644 |   double *z = Calloc(p, double); // X^t * r/n
+      |                         ^~~~~~
+hqreg.c:646:24: error: expected expression before 'int'
+  646 |   int *ind = Calloc(p, int);
+      |                        ^~~
+hqreg.c: In function 'sncd_huber_l2':
+hqreg.c:831:28: error: expected expression before 'double'
+  831 |   double *x2 = Calloc(n*p, double); // x^2
+      |                            ^~~~~~
+hqreg.c:833:30: error: expected expression before 'double'
+  833 |   double *center = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:834:29: error: expected expression before 'double'
+  834 |   double *scale = Calloc(p, double);
+      |                             ^~~~~~
+hqreg.c:835:30: error: expected expression before 'double'
+  835 |   double *colMin = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:836:32: error: expected expression before 'double'
+  836 |   double *colRange = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:837:32: error: expected expression before 'double'
+  837 |   double *beta_old = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:838:25: error: expected expression before 'double'
+  838 |   double *r = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:839:25: error: expected expression before 'double'
+  839 |   double *w = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:840:26: error: expected expression before 'double'
+  840 |   double *dk = Calloc(n, double);
+      |                          ^~~~~~
+hqreg.c:841:27: error: expected expression before 'double'
+  841 |   double *ddk = Calloc(n, double);
+      |                           ^~~~~~
+hqreg.c: In function 'sncd_quantile_l2':
+hqreg.c:971:28: error: expected expression before 'double'
+  971 |   double *x2 = Calloc(n*p, double); // x^2
+      |                            ^~~~~~
+hqreg.c:973:30: error: expected expression before 'double'
+  973 |   double *center = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:974:29: error: expected expression before 'double'
+  974 |   double *scale = Calloc(p, double);
+      |                             ^~~~~~
+hqreg.c:975:30: error: expected expression before 'double'
+  975 |   double *colMin = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:976:32: error: expected expression before 'double'
+  976 |   double *colRange = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:977:32: error: expected expression before 'double'
+  977 |   double *beta_old = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:978:25: error: expected expression before 'double'
+  978 |   double *r = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:979:25: error: expected expression before 'double'
+  979 |   double *w = Calloc(n, double);
+      |                         ^~~~~~
+hqreg.c:980:26: error: expected expression before 'double'
+  980 |   double *dk = Calloc(n, double);
+      |                          ^~~~~~
+hqreg.c:981:27: error: expected expression before 'double'
+  981 |   double *ddk = Calloc(n, double);
+      |                           ^~~~~~
+hqreg.c: In function 'sncd_squared_l2':
+hqreg.c:1122:28: error: expected expression before 'double'
+ 1122 |   double *x2 = Calloc(n*p, double); // x^2
+      |                            ^~~~~~
+hqreg.c:1124:29: error: expected expression before 'double'
+ 1124 |   double *x2bar = Calloc(p, double); // Col Mean of x2
+      |                             ^~~~~~
+hqreg.c:1126:30: error: expected expression before 'double'
+ 1126 |   double *center = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:1127:29: error: expected expression before 'double'
+ 1127 |   double *scale = Calloc(p, double);
+      |                             ^~~~~~
+hqreg.c:1128:30: error: expected expression before 'double'
+ 1128 |   double *colMin = Calloc(p, double);
+      |                              ^~~~~~
+hqreg.c:1129:32: error: expected expression before 'double'
+ 1129 |   double *colRange = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:1130:32: error: expected expression before 'double'
+ 1130 |   double *beta_old = Calloc(p, double);
+      |                                ^~~~~~
+hqreg.c:1131:25: error: expected expression before 'double'
+ 1131 |   double *r = Calloc(n, double);
+      |                         ^~~~~~
+make: *** [/work/env/lib/R/etc/Makeconf:192: hqreg.o] Error 1
+ERROR: compilation failed for package ‘hqreg’
+* removing ‘/work/lib/hqreg’

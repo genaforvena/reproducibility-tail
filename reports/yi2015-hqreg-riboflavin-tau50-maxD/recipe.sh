@@ -28,8 +28,8 @@ if [ "$step" = fetch ] || [ "$step" = all ]; then
     R CMD INSTALL --no-test-load --no-docs -l /work/lib hqreg_1.2.tar.gz; \
     curl -fsSL https://cran.r-project.org/src/contrib/Archive/hdi/hdi_0.1-7.tar.gz -o hdi_0.1-7.tar.gz; \
     mkdir -p /work/hdi && tar -xzf hdi_0.1-7.tar.gz -C /work/hdi; ls -l /work/hdi/hdi/data; \
-    sha256sum hqreg_1.2.tar.gz hdi_0.1-7.tar.gz" > "$E/recipe-fetch.log" 2>&1
-  cat "$E/recipe-fetch.log"
+    sha256sum hqreg_1.2.tar.gz hdi_0.1-7.tar.gz" > "$E/recipe-fetch.txt" 2>&1
+  cat "$E/recipe-fetch.txt"
 fi
 if [ "$step" = patch ] || [ "$step" = all ]; then
   cd "$root"
@@ -37,13 +37,13 @@ if [ "$step" = patch ] || [ "$step" = all ]; then
     rm -rf hqreg-src lib-patched; mkdir -p hqreg-src lib-patched; tar -xzf hqreg_1.2.tar.gz -C hqreg-src; \
     sed -i 's/\\bCalloc(/R_Calloc(/g; s/\\bFree(/R_Free(/g' hqreg-src/hqreg/src/hqreg.c; \
     R CMD INSTALL --no-test-load --no-docs -l /work/lib-patched hqreg-src/hqreg; \
-    Rscript -e '.libPaths(c(\"/work/lib-patched\", .libPaths())); packageVersion(\"hqreg\")'" > "$E/patched-build.log" 2>&1
-  cat "$E/patched-build.log" | tail -5
+    Rscript -e '.libPaths(c(\"/work/lib-patched\", .libPaths())); packageVersion(\"hqreg\")'" > "$E/patched-build.txt" 2>&1
+  cat "$E/patched-build.txt" | tail -5
 fi
 if [ "$step" = probe ]; then
   # Not part of 'all': the full run is not started while the probe shows the cost cap (see result.md).
   cd "$root"
   cp "$here/impl/time_lambda.R" "$SCR/time_lambda.R"
-  SANDBOX_WALL_SECONDS=420 tools/sandbox.sh "$ID" -- bash -c 'export PATH=/work/env/bin:$PATH; Rscript /work/time_lambda.R' > "$E/time-lambda.log" 2>&1 || true
-  cat "$E/time-lambda.log"
+  SANDBOX_WALL_SECONDS=420 tools/sandbox.sh "$ID" -- bash -c 'export PATH=/work/env/bin:$PATH; Rscript /work/time_lambda.R' > "$E/time-lambda.txt" 2>&1 || true
+  cat "$E/time-lambda.txt"
 fi

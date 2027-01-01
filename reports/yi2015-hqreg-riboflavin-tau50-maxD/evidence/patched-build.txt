@@ -1,0 +1,18 @@
+* installing *source* package ‘hqreg’ ...
+** this is package ‘hqreg’ version ‘1.2’
+file ‘src/hqreg.c’ has the wrong MD5 checksum
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 16.2.0-10) 16.2.0’
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c hqreg.c -o hqreg.o
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c ksav.c -o ksav.o
+x86_64-conda-linux-gnu-cc -shared -L/work/env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/env/lib -Wl,-rpath-link,/work/env/lib -L/work/env/lib -o hqreg.so hqreg.o ksav.o -L/work/env/lib/R/lib -lR
+installing to /work/lib-patched/00LOCK-hqreg/00new/hqreg/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** checking absolute paths in shared objects and dynamic libraries
+* DONE (hqreg)
+[1] ‘1.2’

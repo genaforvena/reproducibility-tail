@@ -1,0 +1,11 @@
+install_exit=0
+installing to /work/lib-patched/00LOCK-hqreg/00new/hqreg/libs
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** checking absolute paths in shared objects and dynamic libraries
+* DONE (hqreg)
+[1] ‘1.2’
+ok

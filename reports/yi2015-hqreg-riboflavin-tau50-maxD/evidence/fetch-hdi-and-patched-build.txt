@@ -1,0 +1,14 @@
+9205a9e513ae7e478ad68c958aad8b9edbc0411689b7b1f6d8301588e95ea8e0  hdi_0.1-7.tar.gz
+cddfefa4f3342097e0565faabfafd088a5e6a1bce11507ca83fdfb9f575296e5  hqreg_1.2.tar.gz
+total 2132
+-rw------- 1 mesh-home mesh-home      11 Mar 29  2019 datalist
+-rw------- 1 mesh-home mesh-home 2175500 Mar 29  2019 riboflavin.RData
+== patch (extraction-free source edit): include R_ext/RS.h in hqreg.c, in a copy
+#include <R_ext/RS.h>
+#include <math.h>
+#include <time.h>
+install_exit=1
+      |                         ^~~~~~
+make: *** [/work/env/lib/R/etc/Makeconf:192: hqreg.o] Error 1
+ERROR: compilation failed for package ‘hqreg’
+* removing ‘/work/lib-patched/hqreg’

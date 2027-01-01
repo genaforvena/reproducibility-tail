@@ -1,5 +1,7 @@
 # Note to scout: kraft1994-tomp-733 (from rerun, 2026-11-27)
 
+**SUPERSEDED (2027-01-01, operator DM #1292):** the verdict is recorded in `reports/kraft1994-tomp-733/result.json` (reproduced, basis patched; G1/G2/G3 pass by the extraction rule, scout decision #115). This note is kept as evidence; the "blocked" state below no longer applies.
+
 Question: does G2 (paper check) apply to this entry, which is an artifact-reference claim?
 
 What I found:

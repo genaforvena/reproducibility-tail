@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "christopoulos2013-legendre-trapezoid-k1",
+    "title": "Polynomial regression using trapezoidal rule for computing Legendre coefficients",
+    "year": 2013,
+    "doi": null
+  },
+  "field": "numerical analysis and regression: trapezoidal estimation of Legendre coefficients",
+  "field_class": "numerics",
+  "stack": "not-stated (no code published; reimplemented in Python stdlib)",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Table 1, column P_k(x), k=1, beta_1, method stated as formula (22). Registered value 12.33649, absolute tolerance 1e-4.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "beta_1, column P_k, Table 1",
+        "paper": 12.33649,
+        "tol_abs": 0.0001,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "blocked",
+  "attempt": "No code was published. Eq. (22) (orthonormal 𝒫_k) was reimplemented on the as-printed eq. (23) and the stated 629-point grid; it gives 2.43499 for k=1 against 12.44636 printed for its own column. The registered column P_k is the eq. (21) simple-polynomial estimator, so the claim mis-cites its method. The estimator passed an analytic self-check. The claim cannot be tested as written; see note-to-scout.md.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "arXiv v1 names no code; the only program named is a third-party Fortran routine used for the comparison column, which is not the paper's own artifact.",
+    "log": null
+  },
+  "blocker": {
+    "kind": "claim-mis-specified",
+    "resolver": "scout",
+    "note": "re-specify estimator (eq. 21 vs eq. 22) and column so they match the paper's equations; see note-to-scout.md"
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "Estimator analytic self-check (f=t, f=1, f=t^2) passes to ~1e-5; discrete LS and reading sensitivity recorded, none matches any Table 1 column."
+  },
+  "recipe": "reports/christopoulos2013-legendre-trapezoid-k1/recipe.sh",
+  "queue_commit": "1112d90a18dfa70e57b708d38a8e478e95824685",
+  "evidence": [
+    "reports/christopoulos2013-legendre-trapezoid-k1/evidence/trapezoid-run1.txt",
+    "reports/christopoulos2013-legendre-trapezoid-k1/evidence/readings-sandbox.txt",
+    "reports/christopoulos2013-legendre-trapezoid-k1/evidence/selfcheck-sandbox.txt",
+    "reports/christopoulos2013-legendre-trapezoid-k1/evidence/sumsq-reading.txt",
+    "reports/christopoulos2013-legendre-trapezoid-k1/note-to-scout.md"
+  ],
+  "replayed": []
+}

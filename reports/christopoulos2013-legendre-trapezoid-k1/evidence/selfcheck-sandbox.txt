@@ -1,0 +1,4 @@
+f=t,  beta_1 (expect 0.8164966): 0.8165007
+f=1,  beta_0 (expect 1.4142136): 1.4142136
+f=t^2, beta_2 (expect 0.4216370): 0.4216504
+paper-function P~_1 (eq 22) at t-grid: 2.4349902  (paper's column Pt_k, k=1: 12.44636)

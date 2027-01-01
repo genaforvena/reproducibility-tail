@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-297 papers attempted.
+298 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 20 |
 | X | not reproduced, cause diagnosed | 17 |
-| - | blocked or not yet run | 73 |
+| - | blocked or not yet run | 74 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 187, other 5, physics 28, statistics 69
-By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 43, not-stated 18, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 109, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 69
+By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 43, not-stated 19, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 110, 2020 1, unclassified 2
 
 Data as of 2027-01-01T20:19:56Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-01T20:19:56Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-297 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+298 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1737 candidates considered from 4 of 4 frames: 295 attempted (17%), 211 unreachable, 1231 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 41 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 42 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
 
 ## Results
 
@@ -397,6 +397,7 @@ Authors' original artifact, among all attempted papers: failed 164 (did not run)
 | [chase1969-filon-quadrature-353-corrected](reports/chase1969-filon-quadrature-353-corrected/result.md) | numerics · 1969 · Fortran | The FSER1 approximate value for the driver’s first integral case, F(X)=1 and M=1, taken from the shipped output reference. (FSER1 approximate integral, F(X)=1, M=1) [shipped reference output] | -4.28771e-08 ± 5e-14 | -4.28771e-08 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
 | [chavent2014-pcamixdata-housing-cum-inertia-dim2](reports/chavent2014-pcamixdata-housing-cum-inertia-dim2/result.md) | statistics · 2014 · R | Section 3.5, printed output of res.pcamix$eig for gironde$housing, dim 2, Cumulative column. (housing_cumulative_inertia_dim2_percent) | 71.9231 ± 5e-06 | 71.9231 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [chen1998-pad3-o-ni-90-0](reports/chen1998-pad3-o-ni-90-0/result.md) | physics · 1998 · Fortran | Test run output, p. 99, pattern.dat first row: O-1s intensity at theta=90 degrees and phi=0 degrees for 60 eV photoemission from O/Ni(001)-p(2x2). (PAD3 O-1s intensity (theta=90, phi=0)) | 0.11 ± 0.0005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
+| [christopoulos2013-legendre-trapezoid-k1](reports/christopoulos2013-legendre-trapezoid-k1/result.md) | numerics · 2013 · not-stated | Table 1, column P_k(x), k=1, beta_1, method stated as formula (22). Registered value 12.33649, absolute tolerance 1e-4. (beta_1, column P_k, Table 1) | 12.3365 ± 0.0001 | – | – | – | reimplemented | · · · · | - | blocked | never clean |
 | [cintra-de-oliveira-tavora-campello2015-ffht-8-complexity](reports/cintra-de-oliveira-tavora-campello2015-ffht-8-complexity/result.md) | numerics · 2015 · not-stated | Section 3.3, Table 2, Proposed algorithm, 8-point FFHT: total finite-field multiplications plus additions M(8)+A(8). (Total arithmetic operations for proposed 8-point FFHT) | 24 ± 0 | 24 | 0 | exact | reimplemented | ✓ ✓ ✓ ✓ | C | reproduced | 2026-12-04 ok |
 | [clemm1969-mathieu-352](reports/clemm1969-mathieu-352/result.md) | numerics · 1969 · Fortran | a_5(5), the even Mathieu characteristic value at R = 5, Q = 5, as printed in the Computed column of TEST05 in the shipped reference output res. Registered tolerance: abs 1e-5. (a_5(5) (even)) [shipped reference output] | 25.55 ± 1e-05 | 25.55 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [cody1969-erf-rational-chebyshev-14p65](reports/cody1969-erf-rational-chebyshev-14p65/result.md) | numerics · 1969 · Fortran | Cody (1969), p. 632, Table I, starred erf(x) entry 14.65 for |x|<0.5. (erf starred rational approximation accuracy digits over |x|<0.5) | 14.65 ± 0.005 | – | – | – | - | ? · · · | - | blocked | never clean |

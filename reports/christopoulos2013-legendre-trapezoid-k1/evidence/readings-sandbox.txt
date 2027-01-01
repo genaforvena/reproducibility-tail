@@ -1,0 +1,12 @@
+as_printed_e^-x_and_e^x/2 k=0 unnorm 0.1115051 norm 0.0788460
+as_printed_e^-x_and_e^x/2 k=1 unnorm 1.9881612 norm 2.4349902
+as_printed_e^-x_and_e^x/2 k=2 unnorm 0.3569694 norm 0.5644182
+as_printed_e^-x_and_e^x/2 k=3 unnorm 0.4383965 norm 0.8201647
+exponents_swapped k=0 unnorm -4.6239361 norm -3.2696165
+exponents_swapped k=1 unnorm 4.5886571 norm 5.6199342
+exponents_swapped k=2 unnorm -2.9927904 norm -4.7320171
+exponents_swapped k=3 unnorm 1.4548709 norm 2.7218141
+no_exp_on_first_term k=0 unnorm 1.1296799 norm 0.7988043
+no_exp_on_first_term k=1 unnorm 1.2683484 norm 1.5534032
+no_exp_on_first_term k=2 unnorm 0.8088300 norm 1.2788726
+no_exp_on_first_term k=3 unnorm 0.5846780 norm 1.0938323

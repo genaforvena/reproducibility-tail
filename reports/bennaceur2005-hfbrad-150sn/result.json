@@ -76,6 +76,17 @@
       "why": "agrees with the record",
       "log": "reports/bennaceur2005-hfbrad-150sn/evidence/replay-2026-12-14T082859Z.log",
       "seconds": 47
+    },
+    {
+      "utc": "2027-01-02T00:06:34Z",
+      "kind": "clean",
+      "values": {
+        "150Sn Dirichlet total binding energy (MeV)": -1131.8630723
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/bennaceur2005-hfbrad-150sn/evidence/replay-2027-01-02T000634Z.log",
+      "seconds": 40
     }
   ]
 }

@@ -210,6 +210,40 @@
    },
    "replaces": [],
    "covers": "the spare drive under 60 GiB free, or this plant's scratch tree over 20 GiB: rerun takes no new entry and only cleans scratch"
+  },
+  {
+   "name": "human-typed-relayed",
+   "command": [
+    "{python}",
+    "{repo}/checks/human-typed-relayed.py",
+    "--home",
+    "{home}",
+    "--repo",
+    "{repo}",
+    "--require-timer",
+    "rtail-human-typed-relay.timer",
+    "--require-service",
+    "rtail-human-typed-relay.service"
+   ],
+   "every": 120,
+   "timeout": 60,
+   "max_age": 600,
+   "red_codes": [
+    2
+   ],
+   "unknown_codes": [
+    3
+   ],
+   "resolver": "operator",
+   "signal": {
+    "max_age": 600,
+    "subscribers": [
+     "operator"
+    ],
+    "wake_on": "state"
+   },
+   "replaces": [],
+   "covers": "the human's typed lines in Claude Code transcripts reach the operator chat. Observer for this plant's relay: its --require-timer and --require-service name the rtail- relay unit (the pinned release's copy names the main plant's mishe-human-typed-relay units, which this plant must not read). RED when an unrelayed human line is older than the limit or the relay timer is inactive or its last run failed; UNKNOWN when transcripts, cursor, timer or service state cannot be read."
   }
  ],
  "retired": [],

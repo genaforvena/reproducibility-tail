@@ -28,10 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 304 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**2000 candidates considered from 4 of 4 frames: 298 attempted (15%), 211 unreachable, 1491 rejected.**
+**2000 candidates considered from 4 of 5 frames: 298 attempted (15%), 211 unreachable, 1491 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
+| arxiv-physics-comp-ph-2000-2012 | 4523 | 0 | 0 | – | 0 | 0 | 0 |
 | cpc-library | 2767 | 440 | 380 | 86% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 23 | 1 | 136 |
 | stat-co-2010-2015 | 1872 | 920 | 890 | 97% | 84 | 0 | 806 |

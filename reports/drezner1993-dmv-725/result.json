@@ -84,6 +84,17 @@
       "why": "agrees with the record",
       "log": "reports/drezner1993-dmv-725/evidence/replay-2026-11-30T133836Z.log",
       "seconds": 70
+    },
+    {
+      "utc": "2027-01-02T06:23:34Z",
+      "kind": "clean",
+      "values": {
+        "dmv_bivariate_prob_case1": 0.72437
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/drezner1993-dmv-725/evidence/replay-2027-01-02T062334Z.log",
+      "seconds": 63
     }
   ]
 }

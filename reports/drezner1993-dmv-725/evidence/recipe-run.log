@@ -1,6 +1,6 @@
 == fetch: 725.gz (sha256 checked), unpack, gfortran 16 in /work/env if missing
 /work/725.gz: OK
-GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+GNU Fortran (conda-forge gcc 16.2.0-10) 16.2.0
 == G1 original attempt: authors' unmodified self-contained source
 build_exit=0
 run_exit=0

@@ -1,0 +1,10 @@
+Warning message:
+In RNGkind(sample.kind = samp) : non-uniform 'Rounding' sampler used
+Loading required package: mgcv
+Loading required package: nlme
+This is mgcv 1.9-4. For overview type '?mgcv'.
+R: R version 4.6.2 (2026-10-29) | ibr: 2.4.2 | mgcv: 1.9.4 | sample.kind: Rounding 
+Error in model.frame.default(formula = XXA, data = YA, drop.unused.levels = TRUE,  : 
+  'data' must be a data.frame, environment, or list
+Calls: ibr -> eval -> eval -> <Anonymous> -> model.frame.default
+Execution halted

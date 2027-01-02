@@ -1,0 +1,12 @@
+/work/env/bin/x86_64-conda-linux-gnu-cc
+* installing *source* package ‘ibr’ ...
+** this is package ‘ibr’ version ‘2.4-2’
+** package ‘ibr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+sh: 1: x86_64-conda-linux-gnu-cc: not found
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c dssplines.c -o dssplines.o
+/bin/sh: 1: x86_64-conda-linux-gnu-cc: not found
+make: *** [/work/env/lib/R/etc/Makeconf:192: dssplines.o] Error 127
+ERROR: compilation failed for package ‘ibr’
+* removing ‘/work/rlib/ibr’

@@ -1,0 +1,41 @@
+* installing *source* package ‘ibr’ ...
+** this is package ‘ibr’ version ‘2.4-2’
+** package ‘ibr’ successfully unpacked and MD5 sums checked
+** using staged installation
+** libs
+using C compiler: ‘x86_64-conda-linux-gnu-cc (conda-forge gcc 15.3.0-10) 15.3.0’
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c dssplines.c -o dssplines.o
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c ibr.c -o ibr.o
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c init.c -o init.o
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c kernel.c -o kernel.o
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c polynomlocaux.c -o polynomlocaux.o
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c product.c -o product.o
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c regression.c -o regression.o
+x86_64-conda-linux-gnu-cc -I"/work/env/lib/R/include" -DNDEBUG   -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /work/env/include -I/work/env/include -Wl,-rpath-link,/work/env/lib    -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/env/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1796332145915/work=/usr/local/src/conda/r-base-4.6.2 -fdebug-prefix-map=/work/env=/usr/local/src/conda-prefix  -c smoother.c -o smoother.o
+x86_64-conda-linux-gnu-cc -shared -L/work/env/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/work/env/lib -Wl,-rpath-link,/work/env/lib -L/work/env/lib -o ibr.so dssplines.o ibr.o init.o kernel.o polynomlocaux.o product.o regression.o smoother.o -llapack -lblas -lgfortran -lm -lquadmath -L/work/env/lib/R/lib -lR
+installing to /work/rlib/00LOCK-ibr/00new/ibr/libs
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (ibr)
+Loading required package: mgcv
+Loading required package: nlme
+This is mgcv 1.9-4. For overview type '?mgcv'.
+'data.frame':	330 obs. of  9 variables:
+ $ Ozone          : num  3 5 5 6 4 4 6 7 4 6 ...
+ $ Pressure.Vand  : num  5710 5700 5760 5720 5790 5790 5700 5700 5770 5720 ...
+ $ Wind           : num  4 3 3 4 6 3 3 3 8 3 ...
+ $ Humidity       : num  28 37 51 69 19 25 73 59 27 44 ...
+ $ Temp.Sand      : num  40 45 54 35 45 55 41 44 54 51 ...
+ $ Inv.Base.height: num  2693 590 1450 1568 2631 ...
+ $ Pressure.Grad  : num  -25 -24 25 15 -33 -28 23 -2 -19 9 ...
+ $ Inv.Base.Temp  : num  47.7 55 57 53.8 54.1 ...
+ $ Visilibity     : num  250 100 60 60 100 250 120 120 120 150 ...

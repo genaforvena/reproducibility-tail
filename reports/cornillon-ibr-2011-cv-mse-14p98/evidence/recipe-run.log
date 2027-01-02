@@ -1,0 +1,8 @@
+Warning message:
+In RNGkind(sample.kind = samp) : non-uniform 'Rounding' sampler used
+Loading required package: mgcv
+Loading required package: nlme
+This is mgcv 1.9-4. For overview type '?mgcv'.
+R: R version 4.6.2 (2026-10-29) | ibr: 2.4.2 | mgcv: 1.9.4 | sample.kind: Rounding 
+MSE 14.981460 (n=1650 residuals)
+VALUE pooled out-of-sample MSE of ibr on 50 random splits of ozone 14.981460

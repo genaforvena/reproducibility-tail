@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-308 papers attempted.
+309 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
 | B | authors' code with build fixes | 124 |
 | C | reimplemented, with an independent cross-check | 7 |
-| D | reimplemented only | 25 |
+| D | reimplemented only | 26 |
 | X | not reproduced, cause diagnosed | 19 |
 | - | blocked or not yet run | 75 |
 
-By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other 5, physics 31, statistics 75
-By stack: C/C++ 36, Fortran 168, Java 3, MATLAB/Octave 24, Python 4, R 46, not-stated 23, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 56, 2010 119, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other 5, physics 32, statistics 75
+By stack: C/C++ 36, Fortran 168, Java 3, MATLAB/Octave 24, Python 5, R 46, not-stated 23, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 56, 2010 120, 2020 1, unclassified 2
 
 Data as of 2027-01-02T10:18:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-02T10:18:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-308 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+309 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **2160 candidates considered from 6 of 6 frames: 303 attempted (14%), 211 unreachable, 1646 rejected.**
 
@@ -288,7 +288,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 166 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 49 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 68 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 166 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 50 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 68 (ran as documented).
 
 ## Results
 
@@ -348,6 +348,7 @@ Authors' original artifact, among all attempted papers: failed 166 (did not run)
 | [benner2016-shheig-961](reports/benner2016-shheig-961/result.md) | numerics · 2016 · Fortran | The ALPHAR, ALPHAI and BETA vectors printed by the shipped DGHFDF example driver (TDGHFDF.f, input examples/DGHFDF.dat: real 8 by 8 skew-Hamiltonian/Hamiltonian pencil) agree elementwise with the shipped reference output examples/DGHFDF.res within absolute tolerance 1e-3 (registered before any run; the claim is the code's own reference output, not a value from the paper). Z, Q and U are not part of the claim. (BETA_3) [shipped reference output] | 11.3137 ± 0.001 | 11.3137 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-15 ok |
 | [benner2016-shheig-961](reports/benner2016-shheig-961/result.md) | numerics · 2016 · Fortran | The ALPHAR, ALPHAI and BETA vectors printed by the shipped DGHFDF example driver (TDGHFDF.f, input examples/DGHFDF.dat: real 8 by 8 skew-Hamiltonian/Hamiltonian pencil) agree elementwise with the shipped reference output examples/DGHFDF.res within absolute tolerance 1e-3 (registered before any run; the claim is the code's own reference output, not a value from the paper). Z, Q and U are not part of the claim. (BETA_4) [shipped reference output] | 11.3137 ± 0.001 | 11.3137 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-15 ok |
 | [benson2008-dsdp5-875](reports/benson2008-dsdp5-875/result.md) | numerics · 2008 · C/C++ | theta graph1 (Lovasz theta SDP of the 6-node, 8-edge graph shipped as bin/graph1): the DD Objective of the last iteration, as a magnitude, is 3.00000012 (shipped reference log bin/output.theta, iteration 4). Absolute tolerance 1e-5. (theta graph1 final DD objective (magnitude)) [shipped reference output] | 3 ± 1e-05 | 3 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-14 ok |
+| [berland2010-sp-hardwall-k-table2](reports/berland2010-sp-hardwall-k-table2/result.md) | physics · 2010 · Python | Table II (row E = gamma K, parameter K): printed value -0.25902; absolute tolerance 5e-5 fixed in the queue before the run. (K, bound-state eigenvalue of the scaled model (Table II)) | -0.25902 ± 5e-05 | -0.259028 | -8.0151e-06 | 16% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [berntsen1991-dcuhre-698](reports/berntsen1991-dcuhre-698/result.md) | numerics · 1991 · Fortran | Live sample PROGRAM DTEST1 (5-dimensional integral over the unit cube of exp(-sum n z_n^2/2), ABSREQ=0, RELREQ=1E-3, MINCLS=0, MAXCLS=10000, KEY=0, NW=5000) prints the integral components 1 to 6 as 0.13850818, 0.06369469, 0.05861748, 0.05407034, 0.05005614, 0.04654608, FTEST CALLS = 3549 and IFAIL = 0 (printed output, Sun 3/50). Registered by scout (artifact-reference). (integral 1) [shipped reference output] | 0.138508 ± 1e-07 | 0.138508 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-14 ok |
 | [berntsen1991-dcuhre-698](reports/berntsen1991-dcuhre-698/result.md) | numerics · 1991 · Fortran | Live sample PROGRAM DTEST1 (5-dimensional integral over the unit cube of exp(-sum n z_n^2/2), ABSREQ=0, RELREQ=1E-3, MINCLS=0, MAXCLS=10000, KEY=0, NW=5000) prints the integral components 1 to 6 as 0.13850818, 0.06369469, 0.05861748, 0.05407034, 0.05005614, 0.04654608, FTEST CALLS = 3549 and IFAIL = 0 (printed output, Sun 3/50). Registered by scout (artifact-reference). (integral 2) [shipped reference output] | 0.0636947 ± 1e-07 | 0.0636947 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-14 ok |
 | [berntsen1991-dcuhre-698](reports/berntsen1991-dcuhre-698/result.md) | numerics · 1991 · Fortran | Live sample PROGRAM DTEST1 (5-dimensional integral over the unit cube of exp(-sum n z_n^2/2), ABSREQ=0, RELREQ=1E-3, MINCLS=0, MAXCLS=10000, KEY=0, NW=5000) prints the integral components 1 to 6 as 0.13850818, 0.06369469, 0.05861748, 0.05407034, 0.05005614, 0.04654608, FTEST CALLS = 3549 and IFAIL = 0 (printed output, Sun 3/50). Registered by scout (artifact-reference). (integral 3) [shipped reference output] | 0.0586175 ± 1e-07 | 0.0586175 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-14 ok |

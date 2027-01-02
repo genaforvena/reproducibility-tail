@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "short": "berland2010-sp-hardwall-k-table2",
+    "title": "A general solution to the Schrodinger-Poisson equation for charged hard wall: Application to potential profile of an AlN/GaN barrier structure",
+    "year": 2010,
+    "doi": null,
+    "arxiv": "1011.1896"
+  },
+  "field": "physics (semiconductor heterostructures, parabolic Schrodinger-Poisson model, numerical solution)",
+  "field_class": "physics",
+  "stack": "Python 3 (stdlib only), reimplementation written from the paper's method text; no authors' code released",
+  "stack_class": "Python",
+  "claim": {
+    "text": "Table II (row E = gamma K, parameter K): printed value -0.25902; absolute tolerance 5e-5 fixed in the queue before the run.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "K, bound-state eigenvalue of the scaled model (Table II)",
+        "paper": -0.25902,
+        "tol_abs": 5e-05,
+        "ours": -0.2590280151
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "attempt": "No authors' code exists (queue code.url = none), so there was no original run to try. The reimplementation follows Eq. (3) and the text after it: finite differences on a uniform grid with phi(0)=0, the asymptotic boundary condition phi(L+dx)=exp(-kappa dx) phi(L) with kappa = sqrt(-K), self-consistent iteration of U(x) = x - int (x-x')|phi|^2 - <x>, and a lowest-eigenpair solver (Sturm bisection plus Rayleigh-quotient iteration). The recipe runs dx = 1/400 on L = 50 (the converged reference of the paper's Table I). Result -0.2590280151: 8.0e-6 from the printed -0.25902, inside tol_abs 5e-5. Grid sweep: dx 1/100 -0.2590261221, 1/200 -0.2590276365, 1/300 -0.2590279169. Table II cross-checks: <x> = 2.2543443 (paper 2.2543), g = 2 kappa = 1.017896 (paper 1.0179).",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "No authors' code or archive exists: queue code.url = none; none located on arXiv, in the paper text, or in the author's listing. Checked by fetching arXiv:1011.1896 (abs and HTML v1); neither links code or data.",
+    "log": "reports/berland2010-sp-hardwall-k-table2/evidence/original-attempt.txt"
+  },
+  "queue_commit": "e5cb7ddf6aab5e1ae3d5fd5c2877264a5a040310",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "G2: every new piece cites the paper: Eq. (3) and the U(x) definition; the asymptotic boundary condition from the text after Eq. (3) (sqrt(K) read as sqrt(-K) because K<0 and Table II's g = 2 sqrt(-K) confirms it); normalisation int|phi|^2=1; phi(0)=0. Parameters checked against the paper's Table II: <x> 2.2543443 vs 2.2543 and g 1.017896 vs 1.0179. Not stated in the paper and chosen by us: mixing factor 0.3, the initial guess, the tail treatment beyond L, and a decay-constant floor on early iterations. G3: recipe.sh was run once (evidence/recipe-run.log) and the grid sweep in evidence/reimpl-grid-convergence.log; a clean-directory replay is still to run (G5 scheduled). Three implementation bugs were found and fixed during the build (see result.md); none was tuned to the printed number."
+  },
+  "recipe": "reports/berland2010-sp-hardwall-k-table2/recipe.sh",
+  "env_pins": {
+    "python": "3.12.3 (/usr/bin/python3), stdlib only",
+    "sandbox": "tools/sandbox.sh without --fetch"
+  },
+  "evidence": [
+    "reports/berland2010-sp-hardwall-k-table2/impl/hardwall_scf.py",
+    "reports/berland2010-sp-hardwall-k-table2/evidence/original-attempt.txt",
+    "reports/berland2010-sp-hardwall-k-table2/evidence/recipe-run.log",
+    "reports/berland2010-sp-hardwall-k-table2/evidence/reimpl-grid-convergence.log",
+    "reports/berland2010-sp-hardwall-k-table2/evidence/grid-dx100-run.log"
+  ],
+  "replayed": [],
+  "cause": null
+}

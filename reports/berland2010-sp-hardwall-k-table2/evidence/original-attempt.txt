@@ -1,0 +1,6 @@
+G1 original attempt, berland2010-sp-hardwall-k-table2 (recorded 2027-01-02)
+
+Outcome: not possible. No authors' code exists to run.
+- queue/berland2010-sp-hardwall-k-table2.json: code.url = "none"; code.archive = "none located on arXiv, the paper text, or the author's listing in the text".
+- Web fetch of arXiv:1011.1896 (abs and HTML v1) found no code or data link; the paper describes the algorithm in text and cites an external banded eigensolver (SciPy), not its own code.
+- The reimplementation therefore cannot be compared against an original artifact, and the basis is `reimplemented`.

@@ -1,0 +1,3 @@
+inv=100 dx=0.01 N=5000 L=50
+K=-0.2590261221 kappa=0.5089460896 <x>=2.2543378942 U0=-2.2543378942
+VALUE K, bound-state eigenvalue of the scaled model (Table II) -0.2590261221

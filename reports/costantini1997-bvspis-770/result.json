@@ -89,6 +89,17 @@
       "why": "agrees with the record",
       "log": "reports/costantini1997-bvspis-770/evidence/replay-2026-11-30T143944Z.log",
       "seconds": 66
+    },
+    {
+      "utc": "2027-01-02T05:26:06Z",
+      "kind": "clean",
+      "values": {
+        "EXAMPLE 1 D(0) (shipped RES)": -0.159087947
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/costantini1997-bvspis-770/evidence/replay-2027-01-02T052606Z.log",
+      "seconds": 65
     }
   ]
 }

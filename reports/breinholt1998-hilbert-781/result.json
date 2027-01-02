@@ -78,7 +78,7 @@
     "G1": "pass",
     "G2": "na",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "na"
   },
@@ -97,7 +97,25 @@
     "reports/breinholt1998-hilbert-781/evidence/manifest.post",
     "reports/breinholt1998-hilbert-781/evidence/reference-Res.txt"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2027-01-02T11:42:45Z",
+      "kind": "clean",
+      "values": {
+        "Hilbert coordinate count": 256.0,
+        "Hilbert sum of x": 1920.0,
+        "Hilbert sum of y": 1920.0,
+        "Hilbert point 128 x": 7.0,
+        "Hilbert point 128 y": 8.0,
+        "Hilbert point 129 x": 8.0,
+        "Hilbert point 129 y": 8.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/breinholt1998-hilbert-781/evidence/replay-2027-01-02T114245Z.log",
+      "seconds": 85
+    }
+  ],
   "patch": {
     "kind": "build-only",
     "archive_sha256": "169bd8ff5244adecfb3c234aeddc660796a54a3e91af72d4c639d616f5ca8c7b",

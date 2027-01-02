@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-300 papers attempted.
+301 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
 | B | authors' code with build fixes | 122 |
 | C | reimplemented, with an independent cross-check | 7 |
-| D | reimplemented only | 21 |
+| D | reimplemented only | 22 |
 | X | not reproduced, cause diagnosed | 18 |
 | - | blocked or not yet run | 74 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 71
-By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 43, not-stated 21, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 112, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 72
+By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 44, not-stated 21, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 113, 2020 1, unclassified 2
 
 Data as of 2027-01-02T00:06:34Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-02T00:06:34Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-300 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+301 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1790 candidates considered from 4 of 4 frames: 298 attempted (17%), 211 unreachable, 1281 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 44 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 45 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
 
 ## Results
 
@@ -635,6 +635,8 @@ Authors' original artifact, among all attempted papers: failed 164 (did not run)
 | [owen2017-efficient-thinning-ar1-k](reports/owen2017-efficient-thinning-ar1-k/result.md) | statistics · 2017 · R | Table 1, row θ=1, column ρ=0.99: optimal thinning factor k=39 for the AR(1) efficiency formula. (optimal thinning factor at theta 1 rho 0.99) | 39 ± 0.5 | 39 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-13 ok |
 | [paciorek1970-dei-385](reports/paciorek1970-dei-385/result.md) | numerics · 1970 · Fortran | TEST01 of the shipped driver: DEI(2.0), the exponential integral, as printed in the Computed column of the shipped res file (row X = 2.0000), is 4.9542344. Registered by scout from the artifact's own reference output. Tolerance 2e-7 absolute, fixed before any run. (DEI_TEST01_X2) [shipped reference output] | 4.95423 ± 2e-07 | 4.95423 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [pardalos1997-grasp-769](reports/pardalos1997-grasp-769/result.md) | numerics · 1997 · Fortran | Cost of the best permutation found by GRASP for the 6-by-6 QAP test instance, seed 270001, 1000 iterations, alpha 0.25, beta 0.50, look4 -1, as printed in the shipped reference output RES. Registered tolerance: abs 0.5 (integer cost, exact match). (best QAP cost (GRASP, seed 270001)) [shipped reference output] | 4490 ± 0.5 | 4490 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-06 ok |
+| [park2012-quantile-em-gupta-censored-normal](reports/park2012-quantile-em-gupta-censored-normal/result.md) | statistics · 2012 · R | Section 7.1, Table 5, QEM column, s=10: mu(10)=1.7424 and sigma(10)=0.0793, K=1000, start mu(0)=0, sigma(0)=1, Gupta censored normal data (largest three right-censored at 1.778). (QEM mu(10), Gupta censored normal, K=1000, 10 iterations) | 1.7424 ± 0.0005 | 1.74236 | -4.02338e-05 | 8% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
+| [park2012-quantile-em-gupta-censored-normal](reports/park2012-quantile-em-gupta-censored-normal/result.md) | statistics · 2012 · R | Section 7.1, Table 5, QEM column, s=10: mu(10)=1.7424 and sigma(10)=0.0793, K=1000, start mu(0)=0, sigma(0)=1, Gupta censored normal data (largest three right-censored at 1.778). (QEM sigma(10), Gupta censored normal, K=1000, 10 iterations) | 0.0793 ± 0.0005 | 0.0793267 | 2.67102e-05 | 5% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [pashov2000-ipa-adlv](reports/pashov2000-ipa-adlv/result.md) | physics · 2000 · Fortran | The first computed-energy record for v=0, J=10 in the authors' shipped Energout.tst is 54.09668, with an absolute tolerance of 5e-6. (EOUT_V0_J10) [shipped reference output] | 54.0967 ± 5e-06 | 54.0967 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-02 ok |
 | [patterson1973-quad-468](reports/patterson1973-quad-468/result.md) | numerics · 1973 · Fortran | QUAD results printed by TEST01 for f07, f08, f12, f13 (EPSIL 0.001), against the registered values (QUAD integral of f07 on [0, 1]) [shipped reference output] | 0.777505 ± 0.000777505 | 0.777505 | 3.659e-07 | 0% | patched | ✓ · ✓ · | X | partial | never clean |
 | [patterson1973-quad-468](reports/patterson1973-quad-468/result.md) | numerics · 1973 · Fortran | QUAD results printed by TEST01 for f07, f08, f12, f13 (EPSIL 0.001), against the registered values (QUAD integral of f08 on [0.1, 1]) [shipped reference output] | 0.00909865 ± 9.09865e-06 | 0.00909898 | 3.34744e-07 | 4% | patched | ✓ · ✓ · | X | partial | never clean |

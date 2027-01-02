@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "short": "park2012-quantile-em-gupta-censored-normal",
+    "title": "A Quantile Variant of the EM Algorithm and Its Applications to Parameter Estimation with Interval Data",
+    "year": 2012,
+    "doi": null
+  },
+  "field": "statistics: EM algorithm for censored and interval-censored data (computational statistics)",
+  "field_class": "statistics",
+  "stack": "R (named in the paper for timing only; no code published; reimplemented in Python stdlib)",
+  "stack_class": "R",
+  "claim": {
+    "text": "Section 7.1, Table 5, QEM column, s=10: mu(10)=1.7424 and sigma(10)=0.0793, K=1000, start mu(0)=0, sigma(0)=1, Gupta censored normal data (largest three right-censored at 1.778).",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "QEM mu(10), Gupta censored normal, K=1000, 10 iterations",
+        "paper": 1.7424,
+        "tol_abs": 0.0005,
+        "ours": 1.7423597662
+      },
+      {
+        "name": "QEM sigma(10), Gupta censored normal, K=1000, 10 iterations",
+        "paper": 0.0793,
+        "tol_abs": 0.0005,
+        "ours": 0.0793267102
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "attempt": "No code is published for this paper (arXiv v2 text has no code link). The QEM updates were reimplemented from the paper's equations (impl/qem.py, stdlib Python) and run in tools/sandbox.sh. Both values agree with the registered paper values within tolerance 0.0005 (differences 4e-5 and 3e-5).",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "No code, software or repository is published for the paper (searched arXiv v2 text).",
+    "log": "reports/park2012-quantile-em-gupta-censored-normal/evidence/original-attempt.log"
+  },
+  "second_pass": null,
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "Paper pages checked as images (evidence/paper-1203.4468v2.pdf): eqs. (23)-(26) and A_i/B_i on p.13-14, Table 5 and Section 7.1 parameters on p.21. The QEM iterates of the reimplementation match Table 5 QEM column at every step s=1..10 (to 4 decimals) in a scratch run (not part of the recipe). One implementation; no sensitivity study."
+  },
+  "recipe": "reports/park2012-quantile-em-gupta-censored-normal/recipe.sh",
+  "queue_commit": "0504b16",
+  "evidence": [
+    "reports/park2012-quantile-em-gupta-censored-normal/evidence/pass1-recipe.log",
+    "reports/park2012-quantile-em-gupta-censored-normal/evidence/original-attempt.log",
+    "reports/park2012-quantile-em-gupta-censored-normal/evidence/source-equations.md",
+    "reports/park2012-quantile-em-gupta-censored-normal/evidence/paper-1203.4468v2.pdf",
+    "reports/park2012-quantile-em-gupta-censored-normal/evidence/source-equations.md"
+  ]
+}

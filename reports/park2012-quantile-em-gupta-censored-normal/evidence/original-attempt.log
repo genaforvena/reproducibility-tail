@@ -1,0 +1,6 @@
+original attempt (G1), park2012-quantile-em-gupta-censored-normal
+queue/park2012-quantile-em-gupta-censored-normal.json, code.url: "none found"
+Searched the arXiv v2 text (arXiv:1203.4468v2, via the arxiv HTML version read 2027-01-02) for
+code, software, R package, Matlab, Fortran, github, available: no code, software or repository link.
+The paper names R only for its timing (proc.time(), Section 6).
+Outcome: not-possible (no code exists for the authors' artifact). Nothing to run in the sandbox.

@@ -1,0 +1,44 @@
+{
+ "paper": {
+  "title": "Numerical resolution of the Vlasov equation for the Hamiltonian Mean-Field model",
+  "authors": [
+   "Pierre de Buyl"
+  ],
+  "year": 2009,
+  "venue": "arXiv preprint (journal version not checked by scout)",
+  "doi": null,
+  "url": "https://arxiv.org/abs/0905.3647"
+ },
+ "code": {
+  "url": "none",
+  "commit": "none released: the paper's Vlasov code is not linked from the text or the arXiv abstract page; the paper states the computations were performed in Fortran 90",
+  "archive": "none; the rerun reimplements the semi-Lagrangian scheme from Section 3 of the paper"
+ },
+ "field": "physics (plasma and long-range interacting systems; numerical Vlasov solver)",
+ "stack": "Fortran",
+ "claim": {
+  "source": "paper-text",
+  "determinism": "deterministic: semi-Lagrangian Vlasov integration of a fixed, slightly perturbed Gaussian initial condition (epsilon = 1e-4, U = 0.51); no random numbers are involved",
+  "location": "Section 4.1 and Table 1 (Conservation properties at different resolutions), arXiv v1. The value is the G512 row, U column: max |U(t)-U(0)|/U(0) = 2.0e-4 with Delta t = 0.1 and N_theta = N_p = 512.",
+  "metric": "Maximum relative energy drift, max_t |U(t)-U(0)|/U(0), of the Vlasov run G512 (N_theta = N_p = 512, Delta t = 0.1, p in [-4.5, 4.5]).",
+  "paper_value": "2.0e-4",
+  "values": [
+   {
+    "name": "HMF Vlasov run G512: max relative energy drift |U(t)-U(0)|/U(0)",
+    "paper": 2.0e-4,
+    "tol_abs": 5e-6
+   }
+  ],
+  "tolerance": {
+   "abs": 5e-6,
+   "basis": "The paper prints the value to two significant figures (2.0 x 10^-4); half of the last printed unit (0.1 x 10^-4) is the rounding allowance. The paper itself says this drift is set by Delta t, not by resolution, so a rerun with the same Delta t should land within this allowance."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Unmeasured estimate: a 512 x 512 semi-Lagrangian grid with Delta t = 0.1 over the run length used for Table 1; expected well under 60 CPU minutes in compiled code. Not timed by scout.",
+  "data_size": "No external dataset; the simulation is self-contained. Output is grid arrays only.",
+  "data_licence": "Not applicable (no external data)."
+ },
+ "why": "Deterministic numerical Vlasov run whose reported conservation drift is a single printed number in Table 1, with the scheme, grid, time step and initial condition all stated in the paper. No code is released, so the rerun reimplements the scheme from the text; the value is tied to the paper's stated Delta t, which makes it a fair test of an independent implementation.",
+ "registered": "2027-01-02T07:16:41Z"
+}

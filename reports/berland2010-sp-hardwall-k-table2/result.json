@@ -36,7 +36,7 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
     "cross_check": "G2: every new piece cites the paper: Eq. (3) and the U(x) definition; the asymptotic boundary condition from the text after Eq. (3) (sqrt(K) read as sqrt(-K) because K<0 and Table II's g = 2 sqrt(-K) confirms it); normalisation int|phi|^2=1; phi(0)=0. Parameters checked against the paper's Table II: <x> 2.2543443 vs 2.2543 and g 1.017896 vs 1.0179. Not stated in the paper and chosen by us: mixing factor 0.3, the initial guess, the tail treatment beyond L, and a decay-constant floor on early iterations. G3: recipe.sh was run once (evidence/recipe-run.log) and the grid sweep in evidence/reimpl-grid-convergence.log; a clean-directory replay is still to run (G5 scheduled). Three implementation bugs were found and fixed during the build (see result.md); none was tuned to the printed number."
   },
@@ -52,6 +52,18 @@
     "reports/berland2010-sp-hardwall-k-table2/evidence/reimpl-grid-convergence.log",
     "reports/berland2010-sp-hardwall-k-table2/evidence/grid-dx100-run.log"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2027-01-02T11:15:50Z",
+      "kind": "clean",
+      "values": {
+        "K, bound-state eigenvalue of the scaled model (Table II)": -0.2590280151
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/berland2010-sp-hardwall-k-table2/evidence/replay-2027-01-02T111550Z.log",
+      "seconds": 8
+    }
+  ],
   "cause": null
 }

@@ -1,0 +1,6 @@
+iter 50 K=-0.259028015402 dK=1.334e-10 dphi=1.243e-09 <x>=2.2543443246
+iter 67 K=-0.259028015092 dK=2.165e-14 dphi=2.749e-12 <x>=2.2543443251
+converged at iter 67
+inv=400 dx=0.0025 N=20000 L=50
+K=-0.2590280151 kappa=0.5089479493 <x>=2.2543443251 U0=-2.2543443251
+VALUE K, bound-state eigenvalue of the scaled model (Table II) -0.2590280151

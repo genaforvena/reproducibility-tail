@@ -79,6 +79,17 @@
       "why": "agrees with the record",
       "log": "reports/festa2001-grasp-feedback-set-815/evidence/replay-2026-11-30T155559Z.log",
       "seconds": 63
+    },
+    {
+      "utc": "2027-01-02T08:34:39Z",
+      "kind": "clean",
+      "values": {
+        "GFAS best cutset size (shipped res1.1, driver1.f on data1)": 3.0
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/festa2001-grasp-feedback-set-815/evidence/replay-2027-01-02T083439Z.log",
+      "seconds": 50
     }
   ],
   "patch": {

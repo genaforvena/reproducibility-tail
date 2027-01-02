@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-307 papers attempted.
+308 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
-| B | authors' code with build fixes | 123 |
+| B | authors' code with build fixes | 124 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 25 |
 | X | not reproduced, cause diagnosed | 19 |
 | - | blocked or not yet run | 75 |
 
-By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other 5, physics 30, statistics 75
-By stack: C/C++ 36, Fortran 168, Java 3, MATLAB/Octave 24, Python 3, R 46, not-stated 23, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 56, 2010 118, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other 5, physics 31, statistics 75
+By stack: C/C++ 36, Fortran 168, Java 3, MATLAB/Octave 24, Python 4, R 46, not-stated 23, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 56, 2010 119, 2020 1, unclassified 2
 
 Data as of 2027-01-02T10:18:00Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-02T10:18:00Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-307 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+308 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **2160 candidates considered from 6 of 6 frames: 303 attempted (14%), 211 unreachable, 1646 rejected.**
 
@@ -288,7 +288,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 165 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 49 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 68 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 166 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 49 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 68 (ran as documented).
 
 ## Results
 
@@ -442,6 +442,7 @@ Authors' original artifact, among all attempted papers: failed 165 (did not run)
 | [fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik](reports/fernandez-duran-gregorio-2010-nnts-turtles-m2-loglik/result.md) | statistics · 2010 · R | Table 1, Turtle data, NNTS model M=2: maximized log-likelihood l_M = -107.97; absolute tolerance 0.005 (turtles_m2_loglik) | -107.97 ± 0.005 | -107.97 | -0.000102074 | 2% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [festa2001-grasp-feedback-set-815](reports/festa2001-grasp-feedback-set-815/result.md) | other · 2001 · Fortran | The authors' shipped Fortran/Sp/Drivers/res1.1, produced by driver1.f on data1 with dflset defaults (seedd=270001, alpha=-1, maxitr=10, prttyp=1, look4=0), prints 'size of feedback arc cutset: 3'. The registered claim is that integer cardinality, with abs tol 0 fixed by the scout at 2026-11-30T14:59:30Z. Deterministic: the Schrage integer generator is seeded and has no clock input. (GFAS best cutset size (shipped res1.1, driver1.f on data1)) [shipped reference output] | 3 ± 0 | 3 | 0 | exact | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2027-01-02 ok |
 | [filippone-engler2015-ulisse-concrete-ess](reports/filippone-engler2015-ulisse-concrete-ess/result.md) | statistics · 2015 · C/C++ | Section 5.1 reports an effective sample size of about 0.1% for the 40,000-iteration SGLD chain on Concrete data. (Concrete-data SGLD effective sample size fraction) | 0.001 ± 0.0005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
+| [fischbacher2012-flowpy-ek-lambda1](reports/fischbacher2012-flowpy-ek-lambda1/result.md) | physics · 2012 · Python | FlowPy column of the E_k comparison table (FlowPy.tex, line 983): E_k at lambda Lambda = 1 is 0.527365; absolute tolerance 5e-6 fixed in the queue before the rerun. (FlowPy E_k at lambda Lambda = 1) | 0.527365 ± 5e-06 | 0.527365 | 3.47e-07 | 7% | patched | ✓ ✓ ✓ · | B | reproduced | never clean |
 | [fisher2014-interadapt-mistie-ad-power](reports/fisher2014-interadapt-mistie-ad-power/result.md) | statistics · 2014 · R | Section 5, MISTIE Phase III planning example; scenario (a), where the treatment effect is 12.5% in both subpopulations (MISTIE adaptive design H0C power at 12.5% treatment effect in both subpopulations) | 0.8 ± 0.02 | 0.8049 | 0.0049 | 24% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [fop2017-lcavarsel-lowbackpain-bic](reports/fop2017-lcavarsel-lowbackpain-bic/result.md) | statistics · 2017 · R | Table 1, proposed Swap-stepwise variable selection row: BIC for the three-class model on the 11 selected criteria (swap_stepwise_3class_bic_seed_1) | -3946.31 ± 0.005 | – | – | – | - | · · · · | - | blocked | never clean |
 | [fouskakis2013-pcep-uscrime-x1](reports/fouskakis2013-pcep-uscrime-x1/result.md) | statistics · 2013 · not-stated | Section 7.2, Table 2, row X1 (percentage of males aged 14-24), PCEP posterior marginal inclusion probability for transformed and centered UScrime data. (PCEP posterior inclusion probability for X1) | 0.828 ± 0.0005 | 0.827562 | -0.000438436 | 88% ⚠ | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-05 ok |

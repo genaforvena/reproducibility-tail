@@ -1,0 +1,60 @@
+{
+  "paper": {
+    "short": "fischbacher2012-flowpy-ek-lambda1",
+    "title": "FlowPy - a numerical solver for functional renormalization group equations",
+    "year": 2012,
+    "doi": null
+  },
+  "field": "physics (functional renormalisation group, numerical solver)",
+  "field_class": "physics",
+  "stack": "Python 2 (FlowPy, shipped with the arXiv e-print 1202.5984)",
+  "stack_class": "Python",
+  "claim": {
+    "text": "FlowPy column of the E_k comparison table (FlowPy.tex, line 983): E_k at lambda Lambda = 1 is 0.527365; absolute tolerance 5e-6 fixed in the queue before the rerun.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "FlowPy E_k at lambda Lambda = 1",
+        "paper": 0.527365,
+        "tol_abs": 5e-6,
+        "ours": 0.527365347
+      }
+    ]
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "attempt": "The shipped FlowPy with its default interpolation_kind=4 fails on scipy 0.19.1 (\"Odd degree for now only. Got 4.\"), so the authors' default run does not complete in a modern scipy. Two changes were made, neither to FlowPy source: (1) the driver run_ek.py, written from the paper's equations, sets the starting lambda at the cut-off scale to the paper's lambda Lambda = 1 and keeps the shipped anharmonic-oscillator equations verbatim and the shipped default flow range; (2) the run uses Python 2.7.15 with scipy 0.17.1 and numpy 1.11.3 (the era of the paper's code), where interp1d accepts kind=4. The driver prints VALUE E_k_lambda_Lambda_1 0.527365347, difference 3.5e-7 from the paper, inside tol_abs 5e-6. The value was reproduced twice (run-scipy017.log and recipe-run.log).",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "With the shipped FlowPy and its default interpolation_kind=4, the run halts in scipy.interpolate.interp1d on scipy 0.19.1 (py2 env): ValueError 'Odd degree for now only. Got 4.' The same error is raised on scipy 1.2.1 per the earlier wake note (not re-run in this wake).",
+    "log": "reports/fischbacher2012-flowpy-ek-lambda1/evidence/original-attempt-scipy-py2-env.log"
+  },
+  "queue_commit": "7e511c35cea4e6a4e3703c7811c5328627a633f4",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "G2: the driver's new pieces are (a) the FLOWSTART lambda value set to the paper's lambda Lambda = 1 (paper FlowPy.tex, table of E_k against lambda Lambda, line 983) and (b) the compiler include path. The equations are the shipped ones, verbatim. The flow range ks=grange(1e5,1e-3,20) is not stated in the paper text; it is the shipped default. Checked against the paper: at lambda Lambda = 0 the shipped range gives E(k_end) ~ (1/pi)(arctan 1e5 - arctan 1e-3) = 0.49968, matching the paper's FlowPy column at lambda = 0, so the default range is consistent with the paper's table. G3: recipe.sh ran twice (run-scipy017.log and recipe-run.log) with identical output 0.527365347; these were not clean-directory replays, and the clean replay (tools/replay.py) is still due under G5."
+  },
+  "recipe": "reports/fischbacher2012-flowpy-ek-lambda1/recipe.sh",
+  "env_pins": {
+    "python": "2.7.15 (conda-forge)",
+    "numpy": "1.11.3",
+    "scipy": "0.17.1 (np111py27_blas_openblas_205)",
+    "libgfortran": "3.0.0",
+    "simpleparse": "2.2.4 (from arXiv source)",
+    "compile_headers": "Python 2.7 headers from the py2 env (/work/py2/include), see driver cc_call"
+  },
+  "evidence": [
+    "reports/fischbacher2012-flowpy-ek-lambda1/evidence/original-attempt-scipy-py2-env.log",
+    "reports/fischbacher2012-flowpy-ek-lambda1/evidence/run-scipy017.log",
+    "reports/fischbacher2012-flowpy-ek-lambda1/evidence/recipe-run.log",
+    "reports/fischbacher2012-flowpy-ek-lambda1/impl/run_ek.py",
+    "reports/fischbacher2012-flowpy-ek-lambda1/impl/setup_env.sh"
+  ],
+  "replayed": [],
+  "cause": null
+}

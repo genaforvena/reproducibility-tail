@@ -1,0 +1,15 @@
+0.19.1
+Traceback (most recent call last):
+  File "run_ek.py", line 41, in <module>
+    verbose=0)
+  File "/work/run/anc/FlowPy.py", line 379, in __init__
+    for n in range(len(self.ff_names))]
+  File "/work/run/anc/FlowPy.py", line 460, in interpolated
+    f0=scipy.interpolate.interp1d(self.xs,ys,kind=kind,copy=False)
+  File "/work/py2/lib/python2.7/site-packages/scipy/interpolate/interpolate.py", line 496, in __init__
+    check_finite=False)
+  File "/work/py2/lib/python2.7/site-packages/scipy/interpolate/_bsplines.py", line 654, in make_interp_spline
+    t = _not_a_knot(x, k)
+  File "/work/py2/lib/python2.7/site-packages/scipy/interpolate/_bsplines.py", line 500, in _not_a_knot
+    raise ValueError("Odd degree for now only. Got %s." % k)
+ValueError: Odd degree for now only. Got 4.

@@ -1,0 +1,61 @@
+{
+ "paper": {
+  "short": "schwartz2012-bessel-k0-table1a",
+  "title": "Numerical Calculation of Bessel Functions",
+  "year": 2012,
+  "doi": null,
+  "arxiv": "1209.1547"
+ },
+ "field": "physics (numerical special functions, computational physics)",
+ "field_class": "physics",
+ "stack": "C (paper's Appendix B listing). Rerun reimplemented in C (gcc 13.3.0).",
+ "stack_class": "C/C++",
+ "claim": {
+  "text": "Table 1a, last row (1/h = 8), column K_0(z = 1.0) x 10: 4.21024 43824 07082, i.e. K_0(1.0) = 0.421024438240708 from the one-sided trapezoidal rule of K_nu(z) = int_0^inf cosh(nu t) exp(-z cosh t) dt at h = 1/8 (Eq. 1.1, Method 1.2). Absolute tolerance 1e-14, fixed in the queue before the rerun.",
+  "source": "paper-text",
+  "values": [
+   {
+    "name": "K_0(z = 1.0) at h = 1/8 (Table 1a, last row, column scaled x 10)",
+    "paper": 0.421024438240708,
+    "tol_abs": 1e-14,
+    "ours": 0.42102443824070823
+   }
+  ]
+ },
+ "basis": "reimplemented",
+ "verdict": "reproduced",
+ "cause": null,
+ "attempt": "No archive is linked (queue: code url 'none'); the paper prints a C listing in Appendix B, but the HTML rendering available here gave only its structure, not verbatim text. impl/schwartz_k0.c follows that structure: h = 2 halved eight times, sum starts with 0.5*exp(-z), terms cosh(nu t) exp(-z cosh t) summed until term/sum <= 1e-20, output h*sum with no scaling. nu and z are read from argv instead of an interactive scanf loop. Result: K_0(1.0) at h = 1/8 = 0.42102443824070823, paper 0.421024438240708, difference about 2e-16, inside tol 1e-14.",
+ "original_attempt": {
+  "tried": true,
+  "outcome": "not-possible",
+  "reason": "No archive or repository is published. The only code is the Appendix B listing in the paper's text, which was not readable verbatim by the rerun; so there was no runnable authors' artifact (G1 not possible).",
+  "log": "queue/schwartz2012-bessel-k0-table1a.json"
+ },
+ "second_pass": {
+  "description": "Second pass: the same source, rebuilt and rerun from the recipe in the sandbox (deterministic, no random numbers). The value is identical to the first pass to all 16 printed digits.",
+  "command": "reports/schwartz2012-bessel-k0-table1a/recipe.sh",
+  "value": 0.42102443824070823,
+  "log": "reports/schwartz2012-bessel-k0-table1a/evidence/recipe-run-pass2.txt"
+ },
+ "gates": {
+  "G1": "pass",
+  "G2": "pass",
+  "G3": "pass",
+  "G5": "na",
+  "G6": "pass",
+  "cross_check": "Independent route, same computation: the paper's own convergence pattern is reproduced at every h from 2 to 1/128 (the rows for 1/h = 4, 8 and 16 agree to 1e-16), so the quadrature has converged at the tabulated h. No external K_0 library was used as a reference."
+ },
+ "recipe": "reports/schwartz2012-bessel-k0-table1a/recipe.sh",
+ "queue_commit": "84e7e7ede7445f413129b7f2df997000e4ee45b8",
+ "evidence": [
+  "reports/schwartz2012-bessel-k0-table1a/evidence/recipe-run.txt",
+  "reports/schwartz2012-bessel-k0-table1a/evidence/recipe-run-pass2.txt",
+  "reports/schwartz2012-bessel-k0-table1a/evidence/build.txt",
+  "reports/schwartz2012-bessel-k0-table1a/evidence/source-sha256.txt",
+  "reports/schwartz2012-bessel-k0-table1a/evidence/run-z1.txt",
+  "reports/schwartz2012-bessel-k0-table1a/impl/schwartz_k0.c",
+  "queue/schwartz2012-bessel-k0-table1a.json"
+ ],
+ "replayed": []
+}

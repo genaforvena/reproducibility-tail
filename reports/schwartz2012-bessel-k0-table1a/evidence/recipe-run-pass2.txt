@@ -1,0 +1,17 @@
+== copy source into scratch (reimplementation, impl/schwartz_k0.c)
+2002db5ffd4e6a2c0cf69ccfce4ff4a50e01849e382a0473639e99dcdecb3628  /mnt/mishe-scratch/reproducibility-tail/schwartz2012-bessel-k0-table1a/src/schwartz_k0.c
+== build in sandbox
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+build_exit=0
+== run: nu=0, z=1.0
+exit=0
+h= 2.000000, n=4, ans =   4.1434478629191063e-01
+h= 1.000000, n=6, ans =   4.2093651061485915e-01
+h= 0.500000, n=11, ans =   4.2102443651111415e-01
+h= 0.250000, n=20, ans =   4.2102443824070834e-01
+h= 0.125000, n=37, ans =   4.2102443824070823e-01
+h= 0.062500, n=73, ans =   4.2102443824070862e-01
+h= 0.031250, n=144, ans =   4.2102443824070834e-01
+h= 0.015625, n=286, ans =   4.2102443824070807e-01
+== claimed value (h = 1/8)
+VALUE K_0(z = 1.0) at h = 1/8 (Table 1a, last row, column scaled x 10) 4.2102443824070823e-01

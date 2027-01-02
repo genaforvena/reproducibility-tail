@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-306 papers attempted.
+307 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
 | B | authors' code with build fixes | 123 |
 | C | reimplemented, with an independent cross-check | 7 |
-| D | reimplemented only | 24 |
+| D | reimplemented only | 25 |
 | X | not reproduced, cause diagnosed | 19 |
 | - | blocked or not yet run | 75 |
 
-By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other 5, physics 29, statistics 75
-By stack: C/C++ 35, Fortran 168, Java 3, MATLAB/Octave 24, Python 3, R 46, not-stated 23, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 56, 2010 117, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other 5, physics 30, statistics 75
+By stack: C/C++ 36, Fortran 168, Java 3, MATLAB/Octave 24, Python 3, R 46, not-stated 23, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 56, 2010 118, 2020 1, unclassified 2
 
 Data as of 2027-01-02T08:34:39Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-02T08:34:39Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-306 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+307 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **2100 candidates considered from 5 of 5 frames: 303 attempted (14%), 211 unreachable, 1586 rejected.**
 
@@ -287,7 +287,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 165 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 48 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 68 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 165 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 49 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 68 (ran as documented).
 
 ## Results
 
@@ -712,6 +712,7 @@ Authors' original artifact, among all attempted papers: failed 165 (did not run)
 | [saylor1973-adip-460](reports/saylor1973-adip-460/result.md) | numerics · 1973 · Fortran | The DMU printed by the shipped driver for ITNS = 1 agrees with the shipped reference output value 0.0775958 within absolute tolerance 1e-7 (registered before any run; the claim is the code's own printed output, not a value read from the paper). (DMU_ITNS1) [shipped reference output] | 0.0775958 ± 1e-07 | 0.0775958 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [schmidt2015-sag4crf-ocr-mixed-memory](reports/schmidt2015-sag4crf-ocr-mixed-memory/result.md) | statistics · 2015 · MATLAB/Octave | Section 6, Table 1, OCR row, Mixed column: Mixed-to-naive-SAG memory ratio (OCR Mixed-to-naive-SAG memory ratio) | 0.21 ± 0.005 | 0.214041 | 0.00404066 | 81% ⚠ | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-06 ok |
 | [schrauf1988-gbsol-664](reports/schrauf1988-gbsol-664/result.md) | numerics · 1988 · Fortran | Third bundled test's GBSOL error status JERR for M=21, NA=7, N=1000; shipped sample output reports 1, absolute tolerance 0.5. (GBSOL JERR, test 3) [shipped reference output] | 1 ± 0.5 | 1 | 0 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-01 ok |
+| [schwartz2012-bessel-k0-table1a](reports/schwartz2012-bessel-k0-table1a/result.md) | physics · 2012 · C/C++ | Table 1a, last row (1/h = 8), column K_0(z = 1.0) x 10: 4.21024 43824 07082, i.e. K_0(1.0) = 0.421024438240708 from the one-sided trapezoidal rule of K_nu(z) = int_0^inf cosh(nu t) exp(-z cosh t) dt at h = 1/8 (Eq. 1.1, Method 1.2). Absolute tolerance 1e-14, fixed in the queue before the rerun. (K_0(z = 1.0) at h = 1/8 (Table 1a, last row, column scaled x 10)) | 0.421024 ± 1e-14 | 0.421024 | 2.22045e-16 | 2% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [scrucca2014-clustvarsel-crabs-bic](reports/scrucca2014-clustvarsel-crabs-bic/result.md) | statistics · 2014 · R | Section 4.2 printed BIC at step 5 after accepting BD for the four-feature Gaussian mixture on all MASS::crabs specimens. (crabs_four_feature_clustering_bic) | -2609.78 ± 0.01 | -2661.07 | -51.2907 | 512907% ⚠ | patched | ✓ ✓ · ✓ | X | not-reproduced | never clean |
 | [sei2013-bingham-holonomic-p5-table1](reports/sei2013-bingham-holonomic-p5-table1/result.md) | statistics · 2013 · not-stated | Table 1 (p. 11, arXiv v1), row p=5: first component of G~(theta)/C(0) at theta=((p-i)/(2p)), i.e. (0.4, 0.3, 0.2, 0.1, 0); paper value 1.224897; absolute tolerance 1e-5, fixed in the queue before the rerun. G~_1 = C (Corollary 2), so the value is C(theta)/C(0). (p5_first_component) | 1.2249 ± 1e-05 | 1.2249 | -3.57422e-07 | 4% | reimplemented | · ✓ ✓ · | D | reproduced | never clean |
 | [seshadri2016-densitymatching-simple-optimum](reports/seshadri2016-densitymatching-simple-optimum/result.md) | numerics · 2016 · MATLAB/Octave | Section 5.1, Table 1, row for 10,000 quadrature points: optimal s for f(s,omega)=s*omega+3.5 against the uniform target density on [3,4]. (simple_response_optimal_s_10000) | 0.3467 ± 5e-05 | 0.346734 | 3.4173e-05 | 68% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-05 ok |

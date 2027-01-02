@@ -20,7 +20,7 @@ By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other
 By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 46, not-stated 23, other 4
 By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 117, 2020 1, unclassified 2
 
-Data as of 2027-01-02T07:44:00Z (the newest replay or funnel entry).
+Data as of 2027-01-02T07:46:00Z (the newest replay or funnel entry).
 
 ## The funnel
 
@@ -41,7 +41,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | why a candidate was not attempted | candidates |
 |---|---|
 | paywalled | 216 |
-| figure-only | 88 |
+| figure-only | 89 |
 | no-numeric-claim | 241 |
 | claim-not-located | 200 |
 | no-method-description | 9 |
@@ -51,7 +51,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | machine-dependent | 102 |
 | restricted-data | 11 |
 | gpu | 11 |
-| other | 37 |
+| other | 36 |
 | unreachable-code | 211 |
 | unreachable-data | 0 |
 

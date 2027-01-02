@@ -1,0 +1,45 @@
+{
+ "paper": {
+  "title": "FlowPy - a numerical solver for functional renormalization group equations",
+  "authors": [
+   "Thomas Fischbacher",
+   "Franziska Synatschke-Czerwonka"
+  ],
+  "year": 2012,
+  "venue": "arXiv preprint v2 (journal version not checked by scout)",
+  "doi": null,
+  "url": "https://arxiv.org/abs/1202.5984"
+ },
+ "code": {
+  "url": "http://arxiv.org/e-print/1202.5984",
+  "commit": "arXiv v2 source, with the FlowPy code and HTML documentation distributed as the arXiv ancillary files (the paper says the code accompanies the article and is downloadable with the preprint source)",
+  "archive": "arXiv e-print 1202.5984 (source tarball with the FlowPy code, tests.py and documentation); hash not recorded at registration"
+ },
+ "field": "physics (functional renormalisation group, numerical solver)",
+ "stack": "Python",
+ "claim": {
+  "source": "paper-text",
+  "determinism": "deterministic: FlowPy solves the flow equation for fixed inputs; no random numbers are involved",
+  "location": "Section on the comparison with Mathematica (the table of E_k for different lambda Lambda), arXiv v2. The FlowPy column at lambda Lambda = 1 is 0.527365; the Mathematica column beside it is 0.527683 and is not the claim.",
+  "metric": "FlowPy value of E_k at lambda Lambda = 1 in the paper's table of the Ek comparison (FlowPy column).",
+  "paper_value": "0.527365",
+  "values": [
+   {
+    "name": "FlowPy E_k at lambda Lambda = 1",
+    "paper": 0.527365,
+    "tol_abs": 5e-6
+   }
+  ],
+  "tolerance": {
+   "abs": 5e-6,
+   "basis": "Pre-registered before any run. The table prints six decimals, so the rounding allowance is 5e-7; the paper says FlowPy and Mathematica agree only to the third digit because of the discretisation in k, and the run's discretisation and code version are not fully restated in the text. 5e-6 allows ten times the rounding allowance for that; it is not fitted to any result."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 5 CPU minutes for the FlowPy test and comparison calculations; unmeasured estimate from the paper's examples.",
+  "data_size": "No external dataset; the solver and its test inputs ship with the arXiv source.",
+  "data_licence": "Not applicable (no external data). The code licence is not recorded by scout; it must be read from the shipped source before the rerun."
+ },
+ "why": "A deterministic numerical result with a printed table value, and the original solver ships with the paper (arXiv ancillary files), so the rerun can run the shipped code and compare with the printed number, which makes it a direct check of published numerics.",
+ "registered": "2027-01-02T07:24:00Z"
+}

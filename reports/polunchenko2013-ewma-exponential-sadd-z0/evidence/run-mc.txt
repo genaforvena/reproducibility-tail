@@ -1,0 +1,2 @@
+pass 1: MC ARL = 100.090 (se 0.213)   MC ADD_0 (SADD at z=0, P_0) = 18.299 (se 0.024)
+pass 2: MC ARL = 100.037 (se 0.214)   MC ADD_0 (SADD at z=0, P_0) = 18.293 (se 0.024)

@@ -1,0 +1,5 @@
+reading check: ARL series at (0.275, 2.07) = 99.6092
+reading check: A giving ARL=100 at lambda=0.275 = 2.0714
+reading check: SADD at (0.275, 2.07), theta=0.5, N=241 = 18.2719
+optimum under ARL=100: lambda = 0.2847, A = 2.1054
+VALUE SADD, EWMA z=0, gamma=10^2, theta=0.5, Table 4.1(a) 18.3045

@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-299 papers attempted.
+300 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -13,20 +13,20 @@ Method and gates: [docs/method.md](docs/method.md).
 | B | authors' code with build fixes | 122 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 21 |
-| X | not reproduced, cause diagnosed | 17 |
+| X | not reproduced, cause diagnosed | 18 |
 | - | blocked or not yet run | 74 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 70
-By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 43, not-stated 20, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 111, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 71
+By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 43, not-stated 21, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 112, 2020 1, unclassified 2
 
-Data as of 2027-01-01T23:53:29Z (the newest replay or funnel entry).
+Data as of 2027-01-02T00:01:03Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-299 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+300 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1782 candidates considered from 4 of 4 frames: 297 attempted (17%), 211 unreachable, 1274 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 43 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 44 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
 
 ## Results
 
@@ -328,7 +328,7 @@ Authors' original artifact, among all attempted papers: failed 164 (did not run)
 | [barabesi-pratelli-2012-universal-generator-poisson-lambda100](reports/barabesi-pratelli-2012-universal-generator-poisson-lambda100/result.md) | statistics · 2012 · not-stated | Section 3, Table I, row A_m*, column lambda=100: expected proposal iterations per accepted Poisson(100) variate with m=round(lambda)=100, from the expected-complexity formula of Section 2. Paper value 1.58, tol 0.005. (poisson_lambda_100_expected_proposals) | 1.58 ± 0.005 | 1.5764 | -0.00359766 | 72% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2027-01-01 ok |
 | [bartolucci2012-multilcirt-naep-final-merge](reports/bartolucci2012-multilcirt-naep-final-merge/result.md) | statistics · 2012 · R | Section 5.1, Table 3, step h=11 (final NAEP item-clustering aggregation): LR statistic, the third column of class_item's output height. (NAEP final clustering LR statistic) | 45.408 ± 0.0005 | – | – | – | - | · · · · | - | blocked | never clean |
 | [belson2014-modred-945](reports/belson2014-modred-945/result.md) | numerics · 2014 · Python | The second SISO Markov parameter computed by the authors' OKID implementation from the fixed archived SISO input and output series. (SISO second OKID Markov parameter) [shipped reference output] | 0.660148 ± 0.001 | 0.660148 | 2.67564e-14 | 0% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2027-01-01 ok |
-| [benham2015-ceoptim-peaks-optimum](reports/benham2015-ceoptim-peaks-optimum/result.md) | statistics · 2015 · R | Best objective value returned by CEoptim when maximizing the paper’s two-variable peaks function from mean (-3,-3) and standard deviations (10,10), using the package defaults and seed 1234. (peaks_maximum_seed_1234) | 8.10621 ± 5e-07 | 8.10621 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-14 ok |
+| [benham2015-ceoptim-peaks-optimum](reports/benham2015-ceoptim-peaks-optimum/result.md) | statistics · 2015 · R | Best objective value returned by CEoptim when maximizing the paper’s two-variable peaks function from mean (-3,-3) and standard deviations (10,10), using the package defaults and seed 1234. (peaks_maximum_seed_1234) | 8.10621 ± 5e-07 | 8.10621 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2027-01-02 ok |
 | [bennaceur2005-hfbrad-150sn](reports/bennaceur2005-hfbrad-150sn/result.md) | physics · 2005 · Fortran | Section 8.1, Table 5: 150Sn, force SLy4ρ+δρ, Dirichlet boundary condition; total binding energy E = -1131.863 MeV. The registered case is N=100, Z=50 in a 30 fm box at 0.2 fm mesh spacing, with SLy4ρ+δρ pairing. (150Sn Dirichlet total binding energy (MeV)) | -1131.86 ± 0.0005 | -1131.86 | -7.23e-05 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-14 ok |
 | [benner1995-carex16-x11](reports/benner1995-carex16-x11/result.md) | numerics · 1995 · Fortran | The first diagonal entry X(1,1) of the CARE solution generated by the authors' CAREX example 16 input (Laub 1979 example 5, N=6) matches the shipped reference output within 0.00005 absolute. (CARE example 16 X(1,1)) [shipped reference output] | 0.3793 ± 5e-05 | 0.3793 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2027-01-01 ok |
 | [benner2000-hamiltonian-square-reduced-800](reports/benner2000-hamiltonian-square-reduced-800/result.md) | numerics · 2000 · Fortran | First eigenvalue real part printed as 11.5734 in the authors' shipped Fortran77/Dp/Drivers/res1 by driver1.f on the fixed 3x3 Hamiltonian in data1 after DHABL, DHASRD and DHAEVS; absolute tolerance 5e-5 (first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)) [shipped reference output] | 11.5734 ± 5e-05 | 11.5734 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-15 ok |
@@ -662,6 +662,7 @@ Authors' original artifact, among all attempted papers: failed 164 (did not run)
 | [piessens1973-bromin-453](reports/piessens1973-bromin-453/result.md) | numerics · 1973 · Fortran | The shipped driver's TEST01 (N = 6, S = 0.00000) prints the 12 values in the shipped res file (XR, XI, WR, WI for three abscissas); the run must reproduce them to absolute tolerance 1e-3 (fixed in the queue entry). The claim is artifact-reference: the paper's own values were not located (paywalled), so this checks the shipped code against its shipped output. (TEST01 N=6 S=0 row 3 WI) [shipped reference output] | 13.1079 ± 0.001 | 13.1079 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-06 ok |
 | [piessens1991-quadpack-691](reports/piessens1991-quadpack-691/result.md) | numerics · 1991 · Fortran | The DQXGS numerical approximation for the integral of sqrt(x/(1-x))*log(x) on (0,1), at RTOL=1e-13 and ATOL=1e-20, compared with the exact integral printed in the authors' DTEST driver. (DQXGS integral estimate at RTOL=1e-13) [shipped reference output] | -0.60679 ± 1e-12 | -0.606789 | 1.23326e-06 | 123325991% ⚠ | patched | ✓ ✓ ✓ · | X | not-reproduced | never clean |
 | [pillai-stuart-thiery-2012-mala-opt-accept](reports/pillai-stuart-thiery-2012-mala-opt-accept/result.md) | statistics · 2012 · not-stated | Section 3.3, implications after Theorem 3.2 and the Figure 1 caption (aap828.tex lines 1197-1199 and 1229-1231): the maximizer of the MALA speed function h(l) = l*alpha(l), alpha(l) = E[min(1, exp(Z_l))], Z_l ~ N(-l^3/4, l^3/2), gives optimal mean acceptance probability 0.574 (to three decimals). Paper value 0.574; absolute tolerance 0.0005 fixed in the queue entry. (optimal_mala_acceptance_probability) | 0.574 ± 0.0005 | 0.574236 | 0.000235632 | 47% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
+| [polunchenko2013-ewma-exponential-sadd-z0](reports/polunchenko2013-ewma-exponential-sadd-z0/result.md) | statistics · 2013 · not-stated | Table 4.1(a), row 'EWMA z=0', column gamma = 10^2, shift theta = 0.5: SADD = 17.7 (the paper prints lambda = 0.275 and A = 2.07 for this cell). Tolerance 0.1 absolute, fixed in the queue before the rerun. (SADD, EWMA z=0, gamma=10^2, theta=0.5, Table 4.1(a)) | 17.7 ± 0.1 | 18.3045 | 0.6045 | 605% ⚠ | reimplemented | · ✓ ✓ · | X | not-reproduced | never clean |
 | [preusser1990-c1c2-684](reports/preusser1990-c1c2-684/result.md) | numerics · 1990 · Fortran | PROGRAM DFC1C2 (default REAL build) prints COMPUTED VALUE for Z(44,3) on the example's rectangular grid that agrees with the author's expected constant 3.035646151154, tolerance 1e-3 absolute, fixed in the queue entry. (Z(44,3) of DFC1C2 (default REAL build)) [shipped reference output] | 3.03565 ± 0.001 | 3.03551 | -0.000138949 | 14% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-03 ok |
 | [pumi2012-gaussian-ar1-estimate](reports/pumi2012-gaussian-ar1-estimate/result.md) | statistics · 2012 · not-stated | Section 6.2 and Table 6.1, Gaussian AR(1) with true coefficient phi=0.5: mean estimated coefficient across 1,000 replications of length n=1,000, maximum lag m=1, seed 1; target is absent from the registered paper source. (AR(1) mean estimate at phi=0.5) | 0.497 ± 0.001 | – | – | – | not-applicable | ✓ · · · | - | blocked | never clean |
 | [punzo2016-wine-cnm-bic](reports/punzo2016-wine-cnm-bic/result.md) | statistics · 2016 · R | Section 7.3 (wine data), Table 11, CNMs row: BIC-selected (G, parsimonious structure) over G in {1,2,3,4} and the 14 structures, labels ignored, seed 1 (selected_G) | 3 ± 0 | 3 | 0 | exact | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
@@ -764,4 +765,4 @@ Cause of every attempted paper that is `not-reproduced` or `blocked` (the funnel
 | numerical-discrepancy | 15 |
 | nondeterminism | 0 |
 | platform | 1 |
-| other | 11 |
+| other | 12 |

@@ -12,7 +12,7 @@ SCRATCH=/mnt/mishe-scratch/reproducibility-tail/$ID
 mkdir -p "$SCRATCH"
 cp "$E/conda-explicit.txt" "$SCRATCH/conda-explicit.txt"
 cp "$E/peaks.R" "$SCRATCH/peaks.R"
-cp "$E/micromamba-2.10.0.tar.bz2" "$SCRATCH/micromamba.tar.bz2"
+# micromamba is fetched from the versioned URL in the fetch step (the local copy in evidence is from the old latest tarball, sha 9a97...).
 LOG="${LOG:-$E/recipe-run.txt}"
 exec > >(tee "$LOG") 2>&1
 cd "$root"
@@ -21,6 +21,7 @@ echo '== fetch and verify CEoptim 1.1 source archive; build pinned R environment
 tools/sandbox.sh --fetch "$ID" -- bash -c "set -euo pipefail; cd /work; \
   curl -fsSL --max-time 120 -o CEoptim_1.1.tar.gz '$ARCHIVE_URL'; \
   echo '$ARCHIVE_SHA  CEoptim_1.1.tar.gz' | sha256sum -c -; \
+  curl -fsSL --max-time 120 -o micromamba.tar.bz2 https://micro.mamba.pm/api/micromamba/linux-64/2.10.0; \
   echo '$MICROMAMBA_SHA  micromamba.tar.bz2' | sha256sum -c -; \
   tar -xjf micromamba.tar.bz2 bin/micromamba; \
   ./bin/micromamba --version; \

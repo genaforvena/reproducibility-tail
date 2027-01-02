@@ -74,6 +74,25 @@
       "why": "agrees with the record",
       "log": "reports/benham2015-ceoptim-peaks-optimum/evidence/replay-2026-12-14T081014Z.log",
       "seconds": 60
+    },
+    {
+      "utc": "2027-01-02T00:00:14Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/benham2015-ceoptim-peaks-optimum/evidence/replay-not-run-2027-01-02T000014Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 3
+    },
+    {
+      "utc": "2027-01-02T00:01:03Z",
+      "kind": "clean",
+      "values": {
+        "peaks_maximum_seed_1234": 8.106214
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benham2015-ceoptim-peaks-optimum/evidence/replay-2027-01-02T000103Z.log",
+      "seconds": 96
     }
   ]
 }

@@ -1,0 +1,261 @@
+We first set down some notation. Following Moustakides et al. (2011), let
+TAx = inf{n ⩾ 1 : Vnx ⩾ A} be a generic detection procedure, whose
+detection statistic, {Vnx }n⩾0 , admits the recursion
+
+
+                       x
+                      Vn+1 = Ψ(Vnx ) + Xn          for n ⩾ 0
+
+
+with V0x = x, a fixed value (headstart), and Ψ(x) a sufficiently smooth
+function such that Ψ(x) ⩾ 0 for x ⩾ 0. Let `(x) = ARL(TAx ), ρk (x) =
+P∞ (T x > k), k ⩾ 0, δk (x) = Ek [(TAx − k)+ ], k ⩾ 0, ψ(x) =
+P∞ A         x      +
+                         P∞
+  k=0 Ek [(TA − k) ] =      k=0 δk (x). From Moustakides et al. (2011),
+
+
+IASSL                            ISSN -1391-4987                                 65
+                               A.S. Polunchenko, G. Sokolov and A.G. Tartakovsky
+
+
+
+we have the following integral equations and relations:
+                   Z A
+                      ∂
+      `(x) = 1 +        P∞ (X1 < y − Ψ(x)) `(y) dy,                       (3.1)
+                  0  ∂y
+                 Z A
+                      ∂
+    δ0 (x) = 1 +        P0 (X1 < y − Ψ(x)) δ0 (y) dy,                     (3.2)
+                  0 ∂y
+                     Z A
+                         ∂
+     ψ(x) = δ0 (x) +        P∞ (X1 < y − Ψ(x)) ψ(y) dy,                   (3.3)
+                      0 ∂y
+             Z A
+                  ∂
+  ρk+1 (x) =        P∞ (X1 < y − Ψ(x)) ρk (y) dy, ρ0 (x) = 1,             (3.4)
+              0 ∂y
+             Z A
+                  ∂
+  δk+1 (x) =        P∞ (X1 < y − Ψ(x)) δk (y) dy.                         (3.5)
+              0  ∂y
+
+     Since ADDk (TAx ) = Ek [(TAx − k)+ ]/P∞ (TAx > k) and
+                             ∞
+                             X
+            STADD(TAx ) =          Ek [(TAx − k)+ ] /ARL(TAx ) ,
+                             k=0
+
+from the above equations we obtain that
+
+ ADDk (TAx ) = δk (x)/ρk (x) and        STADD(TAx ) = ψ(x)/`(x). (3.6)
+
+We will now narrow down the above equations to the EWMA chart assum-
+ing the exponential iid model introduced at the beginning of this section.
+To this end, we first remark that the integral equations presented above are
+Fredholm equations of the second kind. Usually, such equations do not
+allow for an analytical solution and should be solved numerically. How-
+ever, as we will show shortly, in the case of EWMA and exponential iid
+model, one can compute explicitly every single performance measure we
+are after.
+Our goal is twofold. First, we would like to optimize EWMA over the
+smoothing parameter λ and the headstart z with respect to supremum av-
+erage detection delay (2.2) and see how its performance compares to that
+of the SR–r procedure. Second, we would like to optimize the EWMA
+
+66                            ISSN -1391-4987                            IASSL
+Optimal Design and Analysis of the Exponentially Weighted Moving Average Chart
+
+
+
+procedure with respect to stationary average detection delay (2.3) and
+compare it to the SR procedure. As we will see, sloppily chosen λ and z
+may result in considerable performance degradation.
+To optimize performance in the minimax sense, choose
+                                             λ,z
+                  (λ0 , z0 ) = arg min SADD(TEWMA (A))
+                                    λ,z
+
+subject to ARL = γ for a given γ > 1. To optimize performance in the
+stationary sense, choose
+                                             λ,z
+                 (λ0 , z0 ) = arg min STADD(TEWMA (A))
+                                    λ,z
+
+subject to ARL = γ for a given γ > 1.
+Throughout the rest of the paper we will write α for 1 − λ. We will
+also be using the q-analogues notation, namely a special case of the q-
+Pochhammer symbol, q-brackets and q-factorials:
+                      n
+                      Y
+        (q; q)n =         (1 − q j ),     (q; q)0 = 1,
+                      j=1
+                       n
+                      Y            1 − q 1 − q2     1 − qn    (q; q)n
+           [n]q ! =       [j]q =                ···        =          .
+                                   1−q 1−q           1−q     (1 − q)n
+                      j=1
+
+
+
+
+3.1. Recovering ARL
+Let `(z) denote the average run length to false alarm, ARL, of the EWMA
+procedure initialized from point z. Then (3.1) becomes
+                                      Z A
+                              1 1              1
+                   `(z) = 1 + e λ αz       e− λ y `(y) dy.
+                              λ         αz
+
+Looking for a solution in the form
+                                               ∞
+                                               X          zn
+                              `(z) = B0 +            Bn
+                                                          n!
+                                               n=1
+
+
+IASSL                               ISSN -1391-4987                              67
+                              A.S. Polunchenko, G. Sokolov and A.G. Tartakovsky
+
+
+
+one obtains
+                ∞
+              1 X An [n − 1]α !         1
+ B0 = 1 +                       , Bn = − αn [n − 1]α !, n ⩾ 1. (3.7)
+              λ   n (n − 1)!            λ
+               n=1
+
+Finally,
+                   "∞                         #
+                 1 X (An − (αz)n ) [n − 1]α !
+      `(z) = 1 +                                1{αz⩽A} .                (3.8)
+                 λ        n         (n − 1)!
+                      n=1
+
+
+
+3.2. Recovering SADD
+Since SADD = sup0⩽k<∞ ADDk , we first start with ADD0 , and (3.2)
+becomes
+                                          Z A
+                        1          1
+                                       αz      − 1 y
+        δ0 (z) = 1 +          e λ(1+θ)        e λ(1+θ) δ0 (y) dy.
+                     λ(1 + θ)              αz
+
+Looking for a solution in the form
+                                       ∞
+                                (0)
+                                       X             zn
+                      δ0 (z) = B0 +          Bn(0)      ,
+                                                     n!
+                                       n=1
+
+one gets
+                             ∞
+                 (0)     1   X    An     [n − 1]α !
+                B0 = 1 +               n
+                                                    ,
+                         λ     n(1 + θ) (n − 1)!
+                           n=1
+                               n
+                 (0)   1    α
+                Bn = −             [n − 1]α !, n ⩾ 1,                    (3.9)
+                       λ 1+θ
+so
+                    "∞                         #
+                  1 X (An − (αz)n ) [n − 1]α !
+     δ0 (z) = 1 +                                1{αz⩽A} .              (3.10)
+                  λ     n(1 + θ)n (n − 1)!
+                      n=1
+
+In order to obtain ADDk for k ⩾ 1, recall that ADDk = δk /ρk (3.6), so
+we have to compute δk and ρk . From (3.4) and (3.5),
+                                   Z A
+                           1 1            1
+      ρ0 (z) = 1, ρk (z) = e λ αz      e− λ y ρk−1 (y) dy, k ⩾ 1,
+                           λ        αz
+
+
+68                           ISSN -1391-4987                            IASSL
+Optimal Design and Analysis of the Exponentially Weighted Moving Average Chart
+
+
+
+and
+                                   Z A
+                         1 1 αz                  1
+              δk (z) =     eλ              e− λ y δk−1 (y) dy,            k ⩾ 1.
+                         λ          αz
+
+Introduce auxiliary functions
+                                                      1   m
+                                                     eλα z
+                            hm (z) =                          1     .
+                                            (α; α)m e λ A
+Then for k ⩾ 1,
+                              k
+                              X
+               ρk (z) = 1 −         cn hk−n+1 (z) (1 − αk−n+1 ),                   (3.11)
+                              n=1
+
+where the constants {ck }k⩾1 can be found from solving the following
+linear system for ~c = (c1 , c2 , · · · , ck )> :
+
+                         ~c = (1, 1, · · · , 1)> − M ~c,
+
+where M is a lower-triangular k-by-k Toeplitz matrix with coefficients
+M i,i = 0, and
+                               1   i
+                              eλα A
+   M i+j,j = hi (A) =                  1     ,        1 ⩽ i ⩽ k − 1, 1 ⩽ j ⩽ k − i.
+                          (α; α)i e λ A
+
+To get {δk }k⩾1 we will look for solutions in the form
+                                                     ∞
+                                   (k)
+                                                     X             zn
+                         δk (z) = B0 +                     Bn(k)      ,            (3.12)
+                                                                   n!
+                                                     n=1
+
+subject to δk (A/α) = 0. The coefficients have the form
+                  ∞
+                             An
+                                                                 
+     (k)       1  X                               1 (k)
+   B0 = e− λ A       Sn(k−1)    , Bn(k) = αn         B  − Sn
+                                                            (k−1)
+                                                                    ,
+                             n!                  λn 0
+                   n=1
+
+where
+                                       n  j
+                                       X  1                       (k−1)
+                         Sn(k−1) =                            Bn−j
+                                                     λ
+                                       j=1
+
+
+IASSL                              ISSN -1391-4987                                    69
+                                                                   A.S. Polunchenko, G. Sokolov and A.G. Tartakovsky
+
+
+
+
+depends on the coefficients from the previous step. When k = 1, coeffi-
+cients from (3.9) are used. Knowing {ρk }k⩾1 and {δk }k⩾1 from (3.11)
+and (3.12) respectively, one computes ADDk recursively, resulting in
+SADD = sup0⩽k<∞ ADDk . It can be shown that when the headstart
+is fixed at z = 0 the maximal ADD of EWMA is attained at ν = 0, i.e.,
+SADD = ADD0 . On the other hand, for other initialization points this
+need not be the case. An example of how ADDν behaves as a function ν
+is shown in Figure 3.1. For each headstart, (3.8) was used to numerically
+get ARL at a fixed level.
+
+

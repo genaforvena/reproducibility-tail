@@ -79,6 +79,18 @@
       "why": "agrees with the record",
       "log": "reports/erricolo2013-mathieu-934/evidence/replay-2026-11-30T115750Z.log",
       "seconds": 61
+    },
+    {
+      "utc": "2027-01-02T00:55:46Z",
+      "kind": "clean",
+      "values": {
+        "angular_re": 0.3779270959195549,
+        "angular_im": 0.10917827825327119
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/erricolo2013-mathieu-934/evidence/replay-2027-01-02T005546Z.log",
+      "seconds": 87
     }
   ],
   "patch": {

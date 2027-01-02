@@ -16,7 +16,7 @@
       {
         "name": "FlowPy E_k at lambda Lambda = 1",
         "paper": 0.527365,
-        "tol_abs": 5e-6,
+        "tol_abs": 5e-06,
         "ours": 0.527365347
       }
     ]
@@ -35,9 +35,9 @@
     "G1": "pass",
     "G2": "pass",
     "G3": "pass",
-    "G5": "na",
+    "G5": "pass",
     "G6": "na",
-    "cross_check": "G2: the driver's new pieces are (a) the FLOWSTART lambda value set to the paper's lambda Lambda = 1 (paper FlowPy.tex, table of E_k against lambda Lambda, line 983) and (b) the compiler include path. The equations are the shipped ones, verbatim. The flow range ks=grange(1e5,1e-3,20) is not stated in the paper text; it is the shipped default. Checked against the paper: at lambda Lambda = 0 the shipped range gives E(k_end) ~ (1/pi)(arctan 1e5 - arctan 1e-3) = 0.49968, matching the paper's FlowPy column at lambda = 0, so the default range is consistent with the paper's table. G3: recipe.sh ran twice (run-scipy017.log and recipe-run.log) with identical output 0.527365347; these were not clean-directory replays, and the clean replay (tools/replay.py) is still due under G5."
+    "cross_check": "G2: the driver's new pieces are (a) the FLOWSTART lambda value set to the paper's lambda Lambda = 1 (paper FlowPy.tex, table of E_k against lambda Lambda, line 983) and (b) the compiler include path. The equations are the shipped ones, verbatim. The flow range ks=grange(1e5,1e-3,20) is not stated in the paper text; it is the shipped default. Checked against the paper: at lambda Lambda = 0 the shipped range gives E(k_end) ~ (1/pi)(arctan 1e5 - arctan 1e-3) = 0.49968, matching the paper's FlowPy column at lambda = 0, so the default range is consistent with the paper's table. G3: recipe.sh ran twice (run-scipy017.log and recipe-run.log) with identical output 0.527365347. G5: the clean-directory replay (tools/replay.py, 2027-01-02T11:23:50Z, from an empty scratch directory, environment rebuilt by impl/prepare.sh) printed the same value and AGREES. Two earlier replay attempts in the same wake failed on the recipe's own gaps (compiler include path; VALUE name) before any value was produced; they are not counted and their logs are kept under evidence/."
   },
   "recipe": "reports/fischbacher2012-flowpy-ek-lambda1/recipe.sh",
   "env_pins": {
@@ -53,8 +53,22 @@
     "reports/fischbacher2012-flowpy-ek-lambda1/evidence/run-scipy017.log",
     "reports/fischbacher2012-flowpy-ek-lambda1/evidence/recipe-run.log",
     "reports/fischbacher2012-flowpy-ek-lambda1/impl/run_ek.py",
-    "reports/fischbacher2012-flowpy-ek-lambda1/impl/setup_env.sh"
+    "reports/fischbacher2012-flowpy-ek-lambda1/impl/prepare.sh",
+    "reports/fischbacher2012-flowpy-ek-lambda1/evidence/replay-attempt-1-compile-include-path-2027-01-02T112135Z.log",
+    "reports/fischbacher2012-flowpy-ek-lambda1/evidence/replay-attempt-2-value-name-mismatch-2027-01-02T112258Z.log"
   ],
-  "replayed": [],
+  "replayed": [
+    {
+      "utc": "2027-01-02T11:23:50Z",
+      "kind": "clean",
+      "values": {
+        "FlowPy E_k at lambda Lambda = 1": 0.527365347
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/fischbacher2012-flowpy-ek-lambda1/evidence/replay-2027-01-02T112350Z.log",
+      "seconds": 44
+    }
+  ],
   "cause": null
 }

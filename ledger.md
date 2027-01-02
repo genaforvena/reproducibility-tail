@@ -28,11 +28,11 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 309 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
-**2200 candidates considered from 6 of 6 frames: 304 attempted (14%), 211 unreachable, 1685 rejected.**
+**2200 candidates considered from 6 of 6 frames: 305 attempted (14%), 211 unreachable, 1684 rejected.**
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| arxiv-cs-ms-2000-2012 | 386 | 80 | 80 | 100% | 1 | 0 | 79 |
+| arxiv-cs-ms-2000-2012 | 386 | 80 | 80 | 100% | 2 | 0 | 78 |
 | arxiv-physics-comp-ph-2000-2012 | 4523 | 120 | 120 | 100% | 5 | 0 | 115 |
 | cpc-library | 2767 | 440 | 380 | 86% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 23 | 1 | 136 |
@@ -52,7 +52,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | machine-dependent | 119 |
 | restricted-data | 11 |
 | gpu | 15 |
-| other | 48 |
+| other | 47 |
 | unreachable-code | 211 |
 | unreachable-data | 0 |
 
@@ -60,12 +60,12 @@ Survivorship: each stack's count (and share) among all candidates considered, an
 
 | stack | considered | attempted |
 |---|---|---|
-| C/C++ | 163 (7%) | 36 (12%) |
+| C/C++ | 162 (7%) | 36 (12%) |
 | Fortran | 658 (30%) | 168 (55%) |
 | Java | 8 (0%) | 3 (1%) |
 | Julia | 1 (0%) | 0 (0%) |
 | MATLAB/Octave | 144 (7%) | 22 (7%) |
-| Python | 25 (1%) | 4 (1%) |
+| Python | 26 (1%) | 5 (2%) |
 | R | 159 (7%) | 42 (14%) |
 | not-stated | 975 (44%) | 22 (7%) |
 | other | 67 (3%) | 7 (2%) |

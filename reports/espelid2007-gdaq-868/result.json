@@ -83,6 +83,18 @@
       "why": "agrees with the record",
       "log": "reports/espelid2007-gdaq-868/evidence/replay-2026-11-30T153529Z.log",
       "seconds": 118
+    },
+    {
+      "utc": "2027-01-02T07:29:53Z",
+      "kind": "clean",
+      "values": {
+        "da3glob_q": 0.013492485649489407,
+        "da3glob q_estimate(3) (shipped Matlab/Drivers/simple_test.m)": 0.0134924856494894
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/espelid2007-gdaq-868/evidence/replay-2027-01-02T072953Z.log",
+      "seconds": 102
     }
   ]
 }

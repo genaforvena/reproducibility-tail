@@ -1,2 +1,2 @@
-octave: X11 DISPLAY environment variable not set
+octave: No working Wayland or X11 display is connected or X11 DISPLAY environment variable not set
 octave: disabling GUI features

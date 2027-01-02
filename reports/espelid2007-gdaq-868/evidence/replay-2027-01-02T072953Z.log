@@ -1,0 +1,34 @@
+espelid2007-gdaq-868: AGREES: agrees with the record; log reports/espelid2007-gdaq-868/evidence/replay-2027-01-02T072953Z.log
+gnu) version 11.3.0
+eafe8e6b01807b4cf6876cca5b0ea0a27fd37a34a1cce8879a81de9951ee00f6  /work/tree/868/Matlab/Drivers/simple_test.m
+86dd8612fa5fe4a68c7945b3c6e7b6c08571b43e4ad858c3933257051a45b622  /work/tree/868/Matlab/Drivers/simple_example.m
+8ece7c946fcc3a0c93b4dbfd3aa893c6b6b0f633fab1e91303bc83f2a1fa0fe9  /work/tree/868/Matlab/Src/da3glob.m
+7130aa2497405ff03f8d1bf9af8755a2dd45aceab5d0a412b3dd1ae9f4cf74f2  /work/tree/868/Matlab/Src/da2glob.m
+/home/mesh-home/reproducibility-tail/reports/espelid2007-gdaq-868/evidence/reference/simple_test.m: OK
+/home/mesh-home/reproducibility-tail/reports/espelid2007-gdaq-868/evidence/da3glob.shipped.m: OK
+/home/mesh-home/reproducibility-tail/reports/espelid2007-gdaq-868/evidence/reference/da2glob.m: OK
+35734 /work/868.zip
+GNU Octave (x86_64-conda-linux-gnu) version 11.3.0
+eafe8e6b01807b4cf6876cca5b0ea0a27fd37a34a1cce8879a81de9951ee00f6  /work/tree/868/Matlab/Drivers/simple_test.m
+86dd8612fa5fe4a68c7945b3c6e7b6c08571b43e4ad858c3933257051a45b622  /work/tree/868/Matlab/Drivers/simple_example.m
+8ece7c946fcc3a0c93b4dbfd3aa893c6b6b0f633fab1e91303bc83f2a1fa0fe9  /work/tree/868/Matlab/Src/da3glob.m
+7130aa2497405ff03f8d1bf9af8755a2dd45aceab5d0a412b3dd1ae9f4cf74f2  /work/tree/868/Matlab/Src/da2glob.m
+== G1 original attempt: the authors' simple_test.m, unmodified
+G1 original attempt exit: run_exit=1
+== pass 1: one-line EOF closure on a copy of da3glob.m
+run_exit=0
+VALUE da3glob_q 0.013492485649489407
+nfun=337
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit
+== pass 2: fresh unpack of the same archive bytes, same one-line patch
+fresh_unpack_exit=0
+run_exit=0
+VALUE da3glob_q 0.013492485649489407
+nfun=337
+error: ignoring const execution_exception& while preparing to exit
+error: ignoring const execution_exception& while preparing to exit
+== value: parse the shipped reference and both runs
+VALUE da3glob q_estimate(3) (shipped Matlab/Drivers/simple_test.m) 0.0134924856494894
+reference_q=0.01349248564949 pass1=0.013492485649489407 pass2=0.013492485649489407 tol=1e-12
+== done; scratch at /mnt/mishe-scratch/reproducibility-tail/espelid2007-gdaq-868

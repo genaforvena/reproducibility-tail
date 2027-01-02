@@ -1,6 +1,6 @@
 == fetch: 793.gz (sha256 checked) and gfortran in /work/env if missing
 /work/793.gz: OK
-GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0
+GNU Fortran (conda-forge gcc 16.2.0-10) 16.2.0
 == unpack the authors' shell archive in an empty tree
 /work/tree/Doc/Makefile_dp
 /work/tree/Doc/Makefile_sp

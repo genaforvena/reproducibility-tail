@@ -1,0 +1,44 @@
+{
+ "paper": {
+  "title": "Numerical Calculation of Bessel Functions",
+  "authors": [
+   "Charles Schwartz"
+  ],
+  "year": 2012,
+  "venue": "arXiv v2 (submitted to International Journal of Modern Physics C); journal version not checked by scout",
+  "doi": null,
+  "url": "https://arxiv.org/abs/1209.1547"
+ },
+ "code": {
+  "url": "none",
+  "commit": "listing printed in Appendix B of the paper (C program with stdio.h and math.h, the trapezoidal quadrature for K_nu(z) with halving h); no separate repository or archive is linked in the text",
+  "archive": "none; the listing in Appendix B is the code the paper used for Tables 1a and 1b, and the rerun may use it verbatim or reimplement it"
+ },
+ "field": "physics (numerical special functions, computational physics)",
+ "stack": "C/C++",
+ "claim": {
+  "source": "paper-text",
+  "determinism": "deterministic: a fixed trapezoidal quadrature of an integral representation of K_0 at z = 1.0, with the step h halved each time; no random numbers are involved",
+  "location": "Table 1a (Computations of Equation (1.1) using Method (1.2)), the last row, 1/h = 8 (h = 1/8), column K_0(z = 1.0) x 10. The printed digits are 4.21024 43824 07082, so K_0(1.0) = 0.421024438240708 after the x 10 scale.",
+  "metric": "Value of K_0(1.0) from the quadrature at h = 1/8, as printed in Table 1a (column scaled by 10).",
+  "paper_value": "0.421024438240708",
+  "values": [
+   {
+    "name": "K_0(z = 1.0) at h = 1/8 (Table 1a, last row, column scaled x 10)",
+    "paper": 0.421024438240708,
+    "tol_abs": 1e-14
+   }
+  ],
+  "tolerance": {
+   "abs": 1e-14,
+   "basis": "Pre-registered before any run. The table prints 15 significant digits, so the rounding allowance is about 5e-17 in K_0 units. The listing uses double-precision arithmetic, whose round-off over about 100 terms is of order 1e-15, so 1e-14 is about ten times that round-off. The value is not fitted to any result."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Well under 1 CPU minute: one K_0 evaluation with about 100 quadrature points per h.",
+  "data_size": "No external dataset.",
+  "data_licence": "Not applicable (no external data)."
+ },
+ "why": "A deterministic numerical-method check with a 15-digit printed value and the code printed in the paper, so the rerun can compile the listing (or reimplement the same quadrature) and compare with the table. The value is not closed-form on paper, so the test needs the method to run.",
+ "registered": "2027-01-02T07:27:00Z"
+}

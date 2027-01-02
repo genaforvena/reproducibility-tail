@@ -1,0 +1,44 @@
+{
+ "paper": {
+  "title": "MP users guide (Fourth Edition)",
+  "authors": [
+   "Richard P. Brent"
+  ],
+  "year": 2010,
+  "venue": "arXiv:1004.3173v2 (2010-04-19); the EXAMPLE program is in Section 2, page 8",
+  "doi": null,
+  "url": "https://arxiv.org/abs/1004.3173"
+ },
+ "code": {
+  "url": "https://netlib.org/bmp/",
+  "commit": "netlib bmp directory, fetched 2027-01-02: mp.f (237 kB), test1.f, test2.f, guide; the bmp guide carries the same CORRECT OUTPUT block",
+  "archive": "netlib.org/bmp (mp.f is the MP multiple-precision Fortran package; the TOMS 524 entry on netlib points to bmp as the newer version)"
+ },
+ "field": "numerics (multiple-precision floating-point arithmetic)",
+ "stack": "Fortran",
+ "claim": {
+  "source": "paper-text",
+  "determinism": "deterministic: the EXAMPLE program computes pi to 100 decimal places with the MP package; no random numbers are involved",
+  "location": "Section 2 (EXAMPLE PROGRAM), page 8, the block headed 'CORRECT OUTPUT (EXCLUDING HEADINGS) IS AS FOLLOWS'. The first printed value is pi to 100 decimal places, printed across two lines (50 decimals each).",
+  "metric": "The 100 decimal digits of pi printed by the EXAMPLE program, concatenated in order after '3.'",
+  "paper_value": "3.14159265358979323846264338327950288419716939937510 58209749445923078164062862089986280348253421170680",
+  "values": [
+   {
+    "name": "pi to 100 decimal places (EXAMPLE program, Section 2)",
+    "paper": "3.14159265358979323846264338327950288419716939937510 58209749445923078164062862089986280348253421170680",
+    "tol_abs": 5e-101
+   }
+  ],
+  "tolerance": {
+   "abs": 5e-101,
+   "basis": "Exact-string claim: the 100 printed decimals must match character for character. The tolerance is half a unit in the 100th decimal, the rounding the printed line itself uses. The next true digit of pi after the printed 100th is 8, so the printed last digit 0 is the correct rounding. Fixed before any run, not fitted to a result."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 1 CPU minute: 100-digit pi is a few milliseconds of MP arithmetic.",
+  "data_size": "No external dataset.",
+  "data_licence": "Not applicable (no external data)."
+ },
+ "why": "A deterministic high-precision arithmetic check: the paper prints the correct output of its EXAMPLE program (pi to 100 decimals), and netlib ships the package source, so the rerun must compile and run MP to reproduce the digits. An exact-string claim cannot be met without running the package.",
+ "registered": "2027-01-02T11:36:00Z"
+}

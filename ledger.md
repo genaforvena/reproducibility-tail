@@ -32,7 +32,7 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 
 | frame | size | drawn | considered | coverage | attempted | unreachable | rejected |
 |---|---|---|---|---|---|---|---|
-| arxiv-cs-ms-2000-2012 | 386 | 80 | 80 | 100% | 2 | 0 | 78 |
+| arxiv-cs-ms-2000-2012 | 386 | 120 | 80 | 67% | 2 | 0 | 78 |
 | arxiv-physics-comp-ph-2000-2012 | 4523 | 120 | 120 | 100% | 5 | 0 | 115 |
 | cpc-library | 2767 | 440 | 380 | 86% | 32 | 210 | 138 |
 | netlib-liblist | 160 | 160 | 160 | 100% | 23 | 1 | 136 |
@@ -51,8 +51,8 @@ Every candidate is drawn from a named frame in a seeded order and none is skippe
 | runtime | 24 |
 | machine-dependent | 119 |
 | restricted-data | 11 |
-| gpu | 15 |
-| other | 47 |
+| gpu | 14 |
+| other | 48 |
 | unreachable-code | 211 |
 | unreachable-data | 0 |
 

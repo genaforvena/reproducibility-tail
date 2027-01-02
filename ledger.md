@@ -5,7 +5,7 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-301 papers attempted.
+302 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
@@ -14,11 +14,11 @@ Method and gates: [docs/method.md](docs/method.md).
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 22 |
 | X | not reproduced, cause diagnosed | 18 |
-| - | blocked or not yet run | 74 |
+| - | blocked or not yet run | 75 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 72
-By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 44, not-stated 21, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 113, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 73
+By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 44, not-stated 22, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 114, 2020 1, unclassified 2
 
 Data as of 2027-01-02T01:23:49Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-02T01:23:49Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-301 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+302 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1830 candidates considered from 4 of 4 frames: 298 attempted (16%), 211 unreachable, 1321 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 45 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 46 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
 
 ## Results
 
@@ -424,6 +424,7 @@ Authors' original artifact, among all attempted papers: failed 164 (did not run)
 | [donnelly1973-bivnor-462](reports/donnelly1973-bivnor-462/result.md) | numerics · 1973 · Fortran | BIVNOR(h=0.8, k=-1.5, r=-0.9), the standard bivariate normal CDF, as the shipped reference output (archive file Fortran/Dp/Drivers/res) prints it in its first row: 0.147355, printed with g14.6 (six significant digits). (BIVNOR(0.8, -1.5, -0.9)) [shipped reference output] | 0.147355 ± 5e-07 | 0.147355 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [dorrer1968-fdist-322](reports/dorrer1968-fdist-322/result.md) | numerics · 1968 · Fortran | Shipped test driver (PROGRAM tstprob, 322.txt lines 190-192 and 210): the upper-tail probability p = 1 - PROB(nf1, nf2, f) for two F-ratios in the 0.05 block of the DATA tables, F=161.45 with (1,1) df (entry 51) and F=2.9782 with (10,10) df (entry 63), against the printed expected 0.05. tol_abs 5e-4, fixed in the queue entry. Artifact-reference claim: the shipped expected values, not a value read from the CACM article. (p for F=161.45 with (1,1) df) | 0.05 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
 | [dorrer1968-fdist-322](reports/dorrer1968-fdist-322/result.md) | numerics · 1968 · Fortran | Shipped test driver (PROGRAM tstprob, 322.txt lines 190-192 and 210): the upper-tail probability p = 1 - PROB(nf1, nf2, f) for two F-ratios in the 0.05 block of the DATA tables, F=161.45 with (1,1) df (entry 51) and F=2.9782 with (10,10) df (entry 63), against the printed expected 0.05. tol_abs 5e-4, fixed in the queue entry. Artifact-reference claim: the shipped expected values, not a value read from the CACM article. (p for F=2.9782 with (10,10) df) | 0.05 ± 0.0005 | – | – | – | patched | ✓ · ✓ · | - | blocked | never clean |
+| [dou2013-bernstein-em-mouse-aic-2-3](reports/dou2013-bernstein-em-mouse-aic-2-3/result.md) | statistics · 2013 · not-stated | Section 4 text and Table 1, row m=2, column n=3: minimum AIC of the EM-fitted Bernstein copula over the (m,n) grid, female consomic mouse TG-HDL data, 5210.52. (minimum AIC over the (m,n) grid, mouse TG-HDL data) | 5210.52 ± 0.05 | – | – | – | - | · · · · | - | blocked | never clean |
 | [drake1993-stswm-test2-t42-height-error](reports/drake1993-stswm-test2-t42-height-error/result.md) | numerics · 1993 · Fortran | Table 1, Spectral, T42, Y-MP, one processor: normalized l2(h) accuracy 10^-10 after the five-day integration. (T42_case2_normalized_l2_height_error) | 1e-10 ± 5e-11 | 1.28142e-11 | -8.71858e-11 | 174% ⚠ | patched (build-only) | ✓ ✓ ✓ ✓ | X | not-reproduced | never clean |
 | [drezner1993-dmv-725](reports/drezner1993-dmv-725/result.md) | numerics · 1993 · Fortran | The shipped no-input driver in 725.f prints CALCULATED 0.72437 for case 1 (M=2, K=0, H=(1,1), R=((1,0.25),(0.25,1)), EPS=1.D-5, CUT=15). Its DATA RESULT(1)=.72437 is the authors' TRUE value for that case; only the DMV Cholesky/inverse and progressive Gaussian quadrature can produce the calculated number. Registered tolerance 1e-5 absolute. Shipped reference output, not a number printed in the paper. (dmv_bivariate_prob_case1) [shipped reference output] | 0.72437 ± 1e-05 | 0.72437 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [du2015-shiryaev-roberts-stadd-0p1-1p0](reports/du2015-shiryaev-roberts-stadd-0p1-1p0/result.md) | statistics · 2015 · MATLAB/Octave | Section 3, Table 2, row putative post-change mean 0.1 and column true post-change mean 1.0, for ARL target 100: stationary average detection delay (STADD). (STADD at theta_tilde 0.1, theta 1.0, ARL 100) | 9.86 ± 0.05 | 9.8685 | 0.008496 | 17% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-05 ok |

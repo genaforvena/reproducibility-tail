@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "short": "dou2013-bernstein-em-mouse-aic-2-3",
+    "title": "EM algorithms for estimating the Bernstein copula",
+    "year": 2013,
+    "doi": null
+  },
+  "field": "statistics: copula density estimation by EM (semiparametric, Bernstein copula)",
+  "stack": "not-stated",
+  "field_class": "statistics",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 4 text and Table 1, row m=2, column n=3: minimum AIC of the EM-fitted Bernstein copula over the (m,n) grid, female consomic mouse TG-HDL data, 5210.52.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "minimum AIC over the (m,n) grid, mouse TG-HDL data",
+        "paper": 5210.52,
+        "tol_abs": 0.05,
+        "ours": null
+      }
+    ]
+  },
+  "basis": "-",
+  "verdict": "blocked",
+  "cause": null,
+  "attempt": "No run. Data reachability was probed repeatedly on 2027-01-02 (00:55Z, 00:58Z, 02:00Z to 02:02Z). The paper's data host 301-redirects to a host that does not answer, and the older target returns no response; the Wayback snapshot is unavailable from this host. Without the data the claim cannot be computed.",
+  "queue_commit": "71c274e",
+  "original_attempt": {
+    "tried": false,
+    "outcome": "not-possible",
+    "reason": "No code exists (queue entry: 'none found'). Reimplementation was not started because the data are unreachable.",
+    "log": null
+  },
+  "gates": {
+    "G1": "na",
+    "G2": "na",
+    "G3": "na",
+    "G5": "na",
+    "G6": "na",
+    "cross_check": "na"
+  },
+  "recipe": null,
+  "evidence": [
+    "reports/dou2013-bernstein-em-mouse-aic-2-3/claimed",
+    "reports/dou2013-bernstein-em-mouse-aic-2-3/evidence/data-host-probe-2027-01-02T0200Z.log"
+  ],
+  "replayed": []
+}

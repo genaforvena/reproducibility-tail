@@ -131,7 +131,7 @@ def main(argv=None) -> int:
     shutil.rmtree(work, ignore_errors=True)        # the cap is for what is in flight
     new = parse_values(out, values)
     stamp_name = stamp.replace(':', '')
-    if code != 0 and not new:
+    if not new:   # no VALUE line matched a claim name: nothing to compare, whatever the exit code
         # A recipe that exits before printing any VALUE line (fetch, unpack or build failed) did not
         # produce a number, so there is nothing to compare: it could not be run (exit 3), not DIFFERS.
         log_rel = f"reports/{a.id}/evidence/replay-not-run-{stamp_name}.log"
@@ -140,10 +140,10 @@ def main(argv=None) -> int:
         # Visible in result.json so replay-due can flag it; G5 and the recorded values are untouched.
         result.setdefault("replayed", []).append(
             {"utc": stamp, "kind": "not-run", "exit": code, "log": log_rel,
-             "why": f"recipe exited {code} before printing any value", "seconds": round(time.time() - started)})
+             "why": f"recipe exited {code} and printed no VALUE line for a claim name", "seconds": round(time.time() - started)})
         result_path.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         (repo / "ledger.md").write_text(build_ledger.build(repo), encoding="utf-8")
-        print(f"{a.id}: NOT RUN: recipe exited {code} before printing any value; not-run entry written; "
+        print(f"{a.id}: NOT RUN: recipe exited {code} and printed no VALUE line for a claim name; not-run entry written; "
               f"log {log_rel}", file=sys.stderr)
         return 3
     ok, why = agrees(values, new) if code == 0 else (False, f"recipe exited {code} after printing values")

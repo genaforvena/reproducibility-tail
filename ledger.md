@@ -5,28 +5,28 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-302 papers attempted.
+303 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
-| B | authors' code with build fixes | 122 |
+| B | authors' code with build fixes | 123 |
 | C | reimplemented, with an independent cross-check | 7 |
 | D | reimplemented only | 22 |
 | X | not reproduced, cause diagnosed | 18 |
 | - | blocked or not yet run | 75 |
 
-By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 73
-By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 44, not-stated 22, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 114, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, numerics 188, other 5, physics 28, statistics 74
+By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 45, not-stated 22, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 115, 2020 1, unclassified 2
 
-Data as of 2027-01-02T04:57:39Z (the newest replay or funnel entry).
+Data as of 2027-01-02T05:18:49Z (the newest replay or funnel entry).
 
 ## The funnel
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-302 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+303 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **1990 candidates considered from 4 of 4 frames: 298 attempted (15%), 211 unreachable, 1481 rejected.**
 
@@ -286,7 +286,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 164 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 46 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 165 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 46 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 67 (ran as documented).
 
 ## Results
 
@@ -597,6 +597,7 @@ Authors' original artifact, among all attempted papers: failed 164 (did not run)
 | [linhart2008-lnnorm-885](reports/linhart2008-lnnorm-885/result.md) | numerics · 2008 · C/C++ | -lnnorm(-5.0) computed by the authors' C/lnnorm.c, against the Sheppard (1939) Table IV row x = 5.0 in the shipped C/sheppard.txt: 15.0649983939887257, absolute tolerance 1.5e-8 (-lnnorm(-5.0) against Sheppard Table IV row 5.0) | 15.065 ± 1.5e-08 | 15.065 | 0 | 0% | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-03 ok |
 | [linz1972-fourier-cosine-integral-427](reports/linz1972-fourier-cosine-integral-427/result.md) | numerics · 1972 · Fortran | In the authors' shipped Fortran/Sp/Drivers/res member of Netlib 427.gz, TEST01 (f(x)=1/(X*X+1), effect of the upper limit T) first data row prints W=1, T=5, VALUE=0.571638 under FORMAT 4(2x,g14.6). The VALUE column is computed by the authors' FRCOS adaptive quadrature from literal constants in driver.f (ET=1e-4, HL=1); the neighbouring EXACT column 0.577864 is a closed-form integral and is not the claim. Absolute tolerance 5e-5, fixed by the scout before any run. (TEST01 W=1 T=5 VALUE (shipped res)) [shipped reference output] | 0.571638 ± 5e-05 | 0.571638 | 0 | 0% | original | ✓ · ✓ ✓ | A | reproduced | 2026-11-30 ok |
 | [liu-luo2012-scio-decay-p50-spectral-loss](reports/liu-luo2012-scio-decay-p50-spectral-loss/result.md) | statistics · 2012 · R | Section 5.2, Table 1, Spectral Norm panel, Decay model, p=50, SCIO column: mean spectral norm loss across 100 simulations; the scout fixed seed 1 in the pre-registration. (SCIO mean spectral norm loss, decay p=50) | 10 ± 0.3 | – | – | – | - | ✓ · · · | - | blocked | never clean |
+| [lme4-sleepstudy-days-slope](reports/lme4-sleepstudy-days-slope/result.md) | statistics · 2014 · R | Sec. 1.2-1.3 (around line 136 of arXiv v1): fixed-effects slope on Days for fm1 <- lmer(Reaction ~ Days + (Days | Subject), sleepstudy), printed as 10.47 ms/day. The sentence also prints the intercept 251.4 ms, which is not a registered value. (days_slope) [shipped reference output] | 10.47 ± 0.01 | 10.4673 | -0.002714 | 27% | patched | ✓ ✓ ✓ ✓ | B | reproduced | 2027-01-02 ok |
 | [lozanoduran2016-genus-964](reports/lozanoduran2016-genus-964/result.md) | numerics · 2016 · Fortran | Genus of the Random2 case (128 x 128 x 128 voxel array, shipped as Fortran90/data/random.128.dat), paper Table III value 87325, absolute tolerance 0 (integer count). (genus, Random2) | 87325 ± 0 | 87325 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-06 ok |
 | [lund2016-glam-taxi-objective-gap](reports/lund2016-glam-taxi-objective-gap/result.md) | statistics · 2017 · R | Section 4.2.2, Figure 5: maximum relative objective deviation for the January 2013 Manhattan taxi benchmark. (NYC taxi maximum relative objective deviation) | 0.015 ± 0.005 | – | – | – | - | ✓ · · · | - | blocked | never clean |
 | [lustig1989-netlib-afiro-optimal-objective](reports/lustig1989-netlib-afiro-optimal-objective/result.md) | numerics · 1989 · Fortran | AFIRO minimum objective value from the Netlib LP/data PROBLEM SUMMARY TABLE, reported for MINOS 5.3. (AFIRO minimum objective value) [shipped reference output] | -464.753 ± 5e-09 | -464.753 | 3.00003e-09 | 60% | reimplemented | ✓ ✓ ✓ ✓ | D | reproduced | 2026-12-06 ok |

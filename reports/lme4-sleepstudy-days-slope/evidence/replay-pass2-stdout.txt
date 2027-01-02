@@ -1,0 +1,1 @@
+lme4-sleepstudy-days-slope: NOT RUN: recipe exited 1 before printing any value; not-run entry written; log reports/lme4-sleepstudy-days-slope/evidence/replay-not-run-2027-01-02T051336Z.log

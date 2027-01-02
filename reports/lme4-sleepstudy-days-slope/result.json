@@ -1,0 +1,101 @@
+{
+  "paper": {
+    "short": "lme4-sleepstudy-days-slope",
+    "title": "Fitting Linear Mixed-Effects Models using lme4",
+    "authors": [
+      "Douglas Bates",
+      "Martin Mächler",
+      "Benjamin M. Bolker",
+      "Steven C. Walker"
+    ],
+    "year": 2014,
+    "doi": null,
+    "url": "https://arxiv.org/abs/1406.5823"
+  },
+  "field": "statistics software: linear mixed-effects models (R)",
+  "field_class": "statistics",
+  "stack": "R",
+  "stack_class": "R",
+  "claim": {
+    "text": "Sec. 1.2-1.3 (around line 136 of arXiv v1): fixed-effects slope on Days for fm1 <- lmer(Reaction ~ Days + (Days | Subject), sleepstudy), printed as 10.47 ms/day. The sentence also prints the intercept 251.4 ms, which is not a registered value.",
+    "source": "artifact-reference",
+    "values": [
+      {
+        "name": "days_slope",
+        "paper": 10.47,
+        "tol_abs": 0.01,
+        "ours": 10.467286
+      }
+    ],
+    "reference": {
+      "file": "reports/lme4-sleepstudy-days-slope/evidence/paper-claim-excerpt.txt",
+      "sha256": "3405dbc3470e7805798c2b7a70c2c632a2437733a2846bc44679ec201c4e1689",
+      "note": "the paper's printed value (text, arXiv v1 source lmer.tex lines 336-337); no shipped output file exists for this claim",
+      "archive": "arxiv.org/e-print/1406.5823v1 (gzip tar of lmer.tex and figures), sha256 46e1e0cc209a84a162705a1ecceb2b6a62be4c9f5b12611a8e93004f5df336c3; the claim lines are quoted in the evidence excerpt"
+    }
+  },
+  "basis": "patched",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "G1 first: the authors' unmodified lme4 1.1-7 source does not compile against R 4.4.3 with RcppEigen 0.3.3.9.4 and Matrix 1.7.6 (C++ errors in lme4CholmodDecomposition.h: cholmod_factor undefined, then PI undeclared in external.cpp; evidence/original-attempt-2027-01-02T0510Z.log, INSTALL_EXIT=1). R was then installed in the sandbox with micromamba (conda-forge, R 4.4.3) during the fetch step. Patched build (impl/build-lme4.sh, four edits: RcppEigenCholmod include and cholmod macro mapping, PI to M_PI, Matrix stubs.c compiled in, and rBind to rbind at every call site). The unmodified model formula, data (sleepstudy shipped with lme4) and estimator are used unchanged; fit.R is the paper's fm1 call. Value 10.467286 vs registered 10.47 with tol 1e-2: difference 2.7e-3, inside tolerance. Printed intercept 251.405 agrees with the paper's 251.4.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "failed",
+    "reason": "The authors' source does not compile against the current R toolchain: lme4CholmodDecomposition.h does not declare the cholmod types it uses, and PI is undefined in external.cpp. Log kept before any patch.",
+    "log": "reports/lme4-sleepstudy-days-slope/evidence/original-attempt-2027-01-02T0510Z.log"
+  },
+  "patch": null,
+  "second_pass": null,
+  "queue_commit": "d930b971829961d1c2732c2043648f3e8e929a16",
+  "recipe": "reports/lme4-sleepstudy-days-slope/recipe.sh",
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "pass",
+    "G6": "na",
+    "cross_check": "Intercept 251.405 (not a registered value) agrees with the paper's printed 251.4. G2 judgement: the four patches are compile and Matrix-1.7 compatibility edits and change no model formula, data or estimator path; the rBind-to-rbind rename is the only runtime change and is checked by the reproduced slope itself. Reviewer should confirm this reading. Two runs from the recipe agree: recipe pass (VALUE 10.467286) and a clean replay from an emptied scratch directory (AGREES, evidence/replay-2027-01-02T051849Z.log)."
+  },
+  "environment": {
+    "R": "R 4.4.3 (conda-forge r-base 4.4.3)",
+    "lme4": "1.1-7 (CRAN archive, sha256 d7eb99783f96fe68dd7d23eef6a007e1511b365cb450569be07eaaab73a23b6d)",
+    "Matrix": "1.7.6",
+    "RcppEigen": "0.3.3.9.4 (CRAN archive, sha256 41eabb8d034ffae0fcfcf23ca92b8f0fba5aec8f1ba108d922e19db7e10d5fb9)",
+    "Rcpp": "1.1.2",
+    "lattice": "0.23.1",
+    "nloptr": "2.2.1",
+    "minqa": "1.2.8",
+    "sandbox": "tools/sandbox.sh"
+  },
+  "evidence": {
+    "original_attempt_log": "reports/lme4-sleepstudy-days-slope/evidence/original-attempt-2027-01-02T0510Z.log",
+    "patched_build_log": "reports/lme4-sleepstudy-days-slope/evidence/patched-build.log",
+    "run_output": "reports/lme4-sleepstudy-days-slope/evidence/run-pass1-fit.log",
+    "recipe_run_log": "reports/lme4-sleepstudy-days-slope/evidence/recipe-run.log",
+    "patch_diff": "reports/lme4-sleepstudy-days-slope/impl/lme4-patches.diff",
+    "build_script": "reports/lme4-sleepstudy-days-slope/impl/build-lme4.sh",
+    "fit_script": "reports/lme4-sleepstudy-days-slope/impl/fit.R",
+    "paper_source_grep": "reports/lme4-sleepstudy-days-slope/evidence/paper-grep.txt"
+  },
+  "replayed": [
+    {
+      "utc": "2027-01-02T05:13:36Z",
+      "kind": "not-run",
+      "exit": 1,
+      "log": "reports/lme4-sleepstudy-days-slope/evidence/replay-not-run-2027-01-02T051336Z.log",
+      "why": "recipe exited 1 before printing any value",
+      "seconds": 83
+    },
+    {
+      "utc": "2027-01-02T05:18:49Z",
+      "kind": "clean",
+      "values": {
+        "days_slope": 10.467286
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/lme4-sleepstudy-days-slope/evidence/replay-2027-01-02T051849Z.log",
+      "seconds": 139
+    }
+  ]
+}

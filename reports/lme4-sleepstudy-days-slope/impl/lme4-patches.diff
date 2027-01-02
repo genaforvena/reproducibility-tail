@@ -1,0 +1,103 @@
+diff -ruN /work/orig/lme4/R/lmer.R /work/src/lme4/R/lmer.R
+--- /work/orig/lme4/R/lmer.R	2014-06-28 20:11:36.000000000 +0000
++++ /work/src/lme4/R/lmer.R	2027-01-02 05:21:39.967088499 +0000
+@@ -2077,7 +2077,7 @@
+ 	maxlen <- max(reLens)
+ 	recorr <- lapply(varc, attr, "correlation")
+ 	corr <-
+-	    do.call("rBind",
++	    do.call("rbind",
+ 		    lapply(recorr,
+ 			   function(x) {
+ 			       x <- as(x, "matrix")
+diff -ruN /work/orig/lme4/R/utilities.R /work/src/lme4/R/utilities.R
+--- /work/orig/lme4/R/utilities.R	2014-06-22 00:46:52.000000000 +0000
++++ /work/src/lme4/R/utilities.R	2027-01-02 05:21:39.968088499 +0000
+@@ -59,7 +59,7 @@
+     nseq <- seq_len(nc)
+     sm <- as(ff, "sparseMatrix")
+     if (nc > 1)
+-      sm <- do.call(rBind, lapply(nseq, function(i) sm))
++      sm <- do.call(rbind, lapply(nseq, function(i) sm))
+     ## hack for NA values contained in factor (FIXME: test elsewhere for consistency?)
+     sm@x[] <- t(mm[!is.na(ff),])
+     ## When nc > 1 switch the order of the rows of sm
+@@ -81,7 +81,7 @@
+     nl <- nl[ord]
+   }
+   Ztlist <- lapply(blist, "[[", "sm")
+-  Zt <- do.call(rBind, Ztlist)
++  Zt <- do.call(rbind, Ztlist)
+   names(Ztlist) <- term.names
+   q <- nrow(Zt)
+ 
+@@ -103,7 +103,7 @@
+   ### instead of generating Lambda first then transposing?
+   Lambdat <-
+     t(do.call(sparseMatrix,
+-              do.call(rBind,
++              do.call(rbind,
+                       lapply(seq_along(blist), function(i)
+                       {
+                         mm <- matrix(seq_len(nb[i]), ncol = nc[i],
+diff -ruN /work/orig/lme4/src/Makevars /work/src/lme4/src/Makevars
+--- /work/orig/lme4/src/Makevars	2014-05-23 23:26:22.000000000 +0000
++++ /work/src/lme4/src/Makevars	2027-01-02 05:21:39.970088499 +0000
+@@ -1,13 +1 @@
+-## -*- mode: makefile; -*-
+-
+-PKG_LIBS = `$(R_HOME)/bin/Rscript --vanilla -e "Rcpp:::LdFlags()"`
+-PKG_CXXFLAGS = -DEIGEN_DONT_VECTORIZE
+-
+-## For a release, uncomment the following line to suppress package
+-## check warnings about __assert_fail.  During development we retain
+-## the debugging checks even though they cause R to terminate, which
+-## is bad form.  Better to learn of bugs in an impolite way than not
+-## to learn of them.
+-PKG_CXXFLAGS = -DNDEBUG -DEIGEN_DONT_VECTORIZE
+-
+-
++PKG_CPPFLAGS = -I/work/r-env/lib/R/library/Matrix/include
+diff -ruN /work/orig/lme4/src/external.cpp /work/src/lme4/src/external.cpp
+--- /work/orig/lme4/src/external.cpp	2014-07-19 17:33:54.000000000 +0000
++++ /work/src/lme4/src/external.cpp	2027-01-02 05:21:39.962088499 +0000
+@@ -386,7 +386,7 @@
+         return ans;
+     }
+ 
+-    static double sqrt2pi = std::sqrt(2. * PI);
++    static double sqrt2pi = std::sqrt(2. * M_PI);
+ 
+     SEXP glmerAGQ(SEXP pp_, SEXP rp_, SEXP tol_, SEXP GQmat_, SEXP fac_, SEXP verbose_) {
+         BEGIN_RCPP;
+diff -ruN /work/orig/lme4/src/lme4CholmodDecomposition.h /work/src/lme4/src/lme4CholmodDecomposition.h
+--- /work/orig/lme4/src/lme4CholmodDecomposition.h	2014-07-19 17:33:54.000000000 +0000
++++ /work/src/lme4/src/lme4CholmodDecomposition.h	2027-01-02 05:21:39.963088499 +0000
+@@ -10,6 +10,10 @@
+ #define LME4_CHOLMODDECOMPOSITION_H
+ 
+ #include <RcppEigen.h>
++#include <RcppEigenCholmod.h>
++#define cholmod_solve R_MATRIX_CHOLMOD(solve)
++#define cholmod_free_dense R_MATRIX_CHOLMOD(free_dense)
++#define cholmod_factorize_p R_MATRIX_CHOLMOD(factorize_p)
+ 
+ namespace lme4 {
+ 
+diff -ruN /work/orig/lme4/src/matrix_stubs.c /work/src/lme4/src/matrix_stubs.c
+--- /work/orig/lme4/src/matrix_stubs.c	1970-01-01 00:00:00.000000000 +0000
++++ /work/src/lme4/src/matrix_stubs.c	2027-01-02 05:21:39.964088499 +0000
+@@ -0,0 +1 @@
++#include "/work/r-env/lib/R/library/Matrix/include/Matrix/stubs.c"
+diff -ruN /work/orig/lme4/src/respModule.cpp /work/src/lme4/src/respModule.cpp
+--- /work/orig/lme4/src/respModule.cpp	2014-07-19 17:33:54.000000000 +0000
++++ /work/src/lme4/src/respModule.cpp	2027-01-02 05:21:39.963088499 +0000
+@@ -199,7 +199,7 @@
+     }
+ 
+     double nlsResp::Laplace(double ldL2, double ldRX2, double sqrL) const {
+-	double lnum = 2.* PI * (d_wrss + sqrL), n = d_y.size();
++	double lnum = 2.* M_PI * (d_wrss + sqrL), n = d_y.size();
+ 	return ldL2 + n * (1 + std::log(lnum / n));
+     }
+ 

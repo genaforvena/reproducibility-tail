@@ -1,0 +1,1 @@
+lme4-sleepstudy-days-slope: AGREES: agrees with the record; log reports/lme4-sleepstudy-days-slope/evidence/replay-2027-01-02T051849Z.log

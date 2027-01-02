@@ -1,0 +1,15 @@
+# arXiv:1406.5823v1 source (e-print), lmer.tex, fetched in the sandbox 2027-01-02 05:13Z. Lines 333-339 carry the registered claim; 2557-2562 is the paper's own printed fit table (not registered).
+and
+5.92 ms/day. % $
+The fixed-effects coefficients, $\betavec$, are
+251.4 ms and
+10.47 ms/day
+for the intercept and slope.  In this model, one interpretation of
+these fixed effects is that they are the estimated population mean values of the
+...
+\begin{verbatim}
+Fixed effects:
+            Estimate Std. Error t value
+(Intercept)   251.41       6.82    36.8
+Days           10.47       1.55     6.8
+\end{verbatim}

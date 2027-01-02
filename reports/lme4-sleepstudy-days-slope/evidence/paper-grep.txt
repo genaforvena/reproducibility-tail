@@ -1,0 +1,11 @@
+src.tar: gzip compressed data, last modified: Tue Jun 24 00:12:10 2014, from Unix, original size modulo 2^32 358400
+figure
+jss.cls
+lmer.bbl
+lmer.tex
+src.tar
+./lmer.tex:336:251.4 ms and
+./lmer.tex:337:10.47 ms/day
+./lmer.tex:2560:(Intercept)   251.41       6.82    36.8
+./lmer.tex:2561:Days           10.47       1.55     6.8
+./lmer.tex:3347:      251.4         10.5  

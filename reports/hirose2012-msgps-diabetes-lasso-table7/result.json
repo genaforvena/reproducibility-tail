@@ -1,0 +1,144 @@
+{
+  "paper": {
+    "short": "reports/hirose2012-msgps-diabetes-lasso-table7",
+    "title": "Efficient algorithm to select tuning parameters in sparse regression modeling with regularization",
+    "year": 2012,
+    "doi": null,
+    "arxiv": "1109.2411v3"
+  },
+  "field": "statistics: sparse regression, regularisation path, model selection (Mallows Cp with degrees of freedom)",
+  "field_class": "statistics",
+  "stack": "R: CRAN msgps 1.3.5 (2022-10-20, the version read in the queue entry) on R 4.6.2 (conda-forge), lars 1.3 for the diabetes data",
+  "stack_class": "R",
+  "claim": {
+    "text": "Table 7 lasso row: coefficients at the Cp-selected tuning parameter, diabetes data, columns (Intercept) age sex bmi map tc ldl hdl tch ltg glu, as printed (152, 0, -209, 522, 303, -120, 0, -224, 12, 518, 58). Tolerance 0.5 absolute per coefficient (half the printed unit), fixed at registration. Elastic net and generalized elastic net rows not claimed.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "lasso_cp_table7_intercept",
+        "paper": 152,
+        "tol_abs": 0.5,
+        "ours": 152.133484,
+        "label": "Table 7 lasso row, intercept (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_age",
+        "paper": 0,
+        "tol_abs": 0.5,
+        "ours": 0.0,
+        "label": "Table 7 lasso row, age (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_sex",
+        "paper": -209,
+        "tol_abs": 0.5,
+        "ours": -208.068202,
+        "label": "Table 7 lasso row, sex (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_bmi",
+        "paper": 522,
+        "tol_abs": 0.5,
+        "ours": 522.277115,
+        "label": "Table 7 lasso row, bmi (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_map",
+        "paper": 303,
+        "tol_abs": 0.5,
+        "ours": 302.37949,
+        "label": "Table 7 lasso row, map (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_tc",
+        "paper": -120,
+        "tol_abs": 0.5,
+        "ours": -118.13218,
+        "label": "Table 7 lasso row, tc (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_ldl",
+        "paper": 0,
+        "tol_abs": 0.5,
+        "ours": 0.0,
+        "label": "Table 7 lasso row, ldl (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_hdl",
+        "paper": -224,
+        "tol_abs": 0.5,
+        "ours": -224.110844,
+        "label": "Table 7 lasso row, hdl (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_tch",
+        "paper": 12,
+        "tol_abs": 0.5,
+        "ours": 11.019188,
+        "label": "Table 7 lasso row, tch (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_ltg",
+        "paper": 518,
+        "tol_abs": 0.5,
+        "ours": 517.739803,
+        "label": "Table 7 lasso row, ltg (registered array entry split per coefficient; same numbers and tolerance)"
+      },
+      {
+        "name": "lasso_cp_table7_glu",
+        "paper": 58,
+        "tol_abs": 0.5,
+        "ours": 58.012785,
+        "label": "Table 7 lasso row, glu (registered array entry split per coefficient; same numbers and tolerance)"
+      }
+    ]
+  },
+  "basis": "original",
+  "verdict": "partial",
+  "cause": "other",
+  "attempt": "Single deterministic run of the authors' msgps package (CRAN 1.3.5) on the lars copy of the diabetes data (n=442, p=10), penalty enet with alpha=0 (the package's lasso), tau2 = sum of squared OLS residuals / (n-p-1) = 2932.675537 (the paper's Section 2 text: the unbiased error-variance estimate of the most complex model), Cp column of coef(). Seven of eleven coefficients agree within 0.5 (intercept, age, bmi, ldl, hdl, ltg, glu) and the zero pattern agrees (age and ldl zero, as in the paper). Four fall outside the registered tolerance: sex -208.07 vs -209 (delta 0.93), map 302.38 vs 303 (0.62), tc -118.13 vs -120 (1.87), tch 11.02 vs 12 (0.98). The verdict is partial: no value was tuned to match; the cause of the four differences is not established (candidates, untested: the lars copy of the diabetes data versus the paper's data file; msgps 1.3.5 (2022) versus the 2012 code; the paper's exact tau2 and df computation). Scale: the paper's Table 7 says standardized coefficients; the lars copy is already standardized and the intercept (152.13 against the printed 152) confirms the same scale, so no rescaling was applied. Note that the stand.coef option of msgps() produced identical output (fit-run-stand.log), so it does not change the values here. A second pass (msgps 1.3 of 2012 on R 4.2.3, see second_pass) gives the same values to six decimals. The cause is recorded as 'other': the discrepancy is stable across package and R versions, and the remaining candidates (the lars copy of the data, the paper's exact tau2/df route, or a printed-table difference) are not tested here.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "succeeded",
+    "reason": "the package ran as documented once the lasso is written as penalty enet with alpha = 0 (the package rejects alpha = 1, see fit-run1.log); no source was edited. The invocation (tau2 and the Cp extraction) is our script, written from the paper's text.",
+    "log": "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/fit-run2.log"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "na",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "na"
+  },
+  "recipe": "reports/hirose2012-msgps-diabetes-lasso-table7/recipe.sh",
+  "queue_commit": "0f1827f",
+  "evidence": [
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/fetch.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/run.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/recipe-run.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/fit-run1.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/fit-run2.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/fit-run3.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/fit-run-stand.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/install-r-pkgs.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/fetch-probe.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/r-install.log",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/paper-excerpt.txt",
+    "reports/hirose2012-msgps-diabetes-lasso-table7/impl/fit-lasso-cp.R"
+  ],
+  "stack_note": "R 4.6.2 from conda-forge; msgps compiled with the conda gcc 16.2.0 in the sandbox; default BLAS/LAPACK of the conda R",
+  "registered_values_note": "The queue entry registers one claim value with an array of eleven paper numbers. The gates and the ledger need one numeric paper value per claim value, so the same eleven numbers and the same 0.5 tolerance are recorded one per coefficient. No number or tolerance was changed.",
+  "second_pass": {
+    "what": "different msgps release and R: CRAN msgps 1.3 (2012-05-17, the release contemporary with arXiv:1109.2411v3) on R 4.2.3 (conda-forge), same lars 1.3 diabetes copy and the same impl/fit-lasso-cp.R",
+    "result": "identical to the first pass to six decimals for all eleven coefficients; the same four values are outside the 0.5 tolerance",
+    "log": "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/pass2-run.log",
+    "install_logs": [
+      "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/pass2-fetch.log",
+      "reports/hirose2012-msgps-diabetes-lasso-table7/evidence/pass2-r42-install.log"
+    ],
+    "r_versions": "R 4.6.2 (pass 1), R 4.2.3 (pass 2)",
+    "msgps_build_note": "msgps 1.3 does not compile against R 4.6.2 headers (GPS_v3.2.c, F77_NAME/BLAS prototypes; evidence/pass2-fetch.log is the install attempt); it builds on R 4.2.3"
+  },
+  "cause_note": "cause 'other': not established. Stable across msgps 1.3 (2012) and 1.3.5 (2022) and across R 4.2.3 and 4.6.2. Not tested: a raw Efron et al. diabetes file (the lars copy is already standardized), a different tau2 estimator, a different df route. No value was tuned."
+}

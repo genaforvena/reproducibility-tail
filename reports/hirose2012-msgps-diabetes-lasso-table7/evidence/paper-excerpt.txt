@@ -1,0 +1,61 @@
+
+                                Cp = ky − µ̂k2 + 2τ 2 df,
+
+which is an unbiased estimator of the expected error in (5). The optimal model is selected
+by minimizing Cp . As an estimator of the true variance of τ 2 , the unbiased estimator of
+error variance of the most complex model is usually used.
+
+====
+4.2    Application to diabetes data
+The proposed algorithm was applied to diabetes data (Efron et al., 2004), which has
+N = 442 and p = 10. Ten baseline predictors include age, sex, body mass index (bmi),
+average blood pressure (bp), and six blood serum measurements (tc, ldl, hdl, tch, ltg, glu).
+The response is a quantitative measure of disease progression one year after baseline. We
+considered the following three penalties: the lasso, elastic net (α = 0.5), and generalized
+elastic net (α = 0.5). The entire solution path along with the solution selected by Cp
+criterion, and the degrees of freedom are presented in Figure 1. On the lasso penalty,
+the degrees of freedom of the lasso (Zou et al., 2007) is also depicted. The degrees of
+freedom of our procedure was smaller than that of the lasso (Zou et al., 2007) except for
+kβ̂(t)k ∈ [2838, 2851], where the degrees of freedom of the lasso decreased because the
+non-zero coefficient of 7th variable became zero at t = 2838.
+    On the elastic net penalty with α = 0.5, the degrees of freedom increased rapidly at
+some points. For example, when kβ̂(t)k = 343.76, the degrees of freedom increased by
+about 0.864. Figure 2 shows the solution path of 2nd variable and g2 (t), which is helpful
+for understanding why the degrees of freedom rapidly increased. When kβ̂(t)k attained
+343.76, the sign of g2 (t) changed. At this point, β̂2 (t) > 0. Thus, g2 (t)β̂2 (t) < 0 at
+kβ̂(t)k = 343.76, which means β̂2 (t) was updated because the set S in line 4 in Algorithm
+1 became S={2}. When |g(t)| was sufficiently small, m in (19) became very large, which
+made a substantial change in the degrees of freedom.
+    The estimated standardized coefficients for the diabetes data based on the lasso, elastic
+net (α = 0.5) and generalized elastic net (α = 0.5) are reported in Table 7. The tuning
+parameter was selected by Cp criterion, where the degrees of freedom was computed via
+the proposed procedure. The generalized elastic net yielded the sparsest solution. On the
+other hand, the elastic net did not produce sparse solution.
+
+
+
+
+                                             17
+                                                                                                                lasso
+                                                                                                                        10
+                            Standardized coefficients
+====
+                                      Standardized coefficients
+
+
+
+
+                                                                                                                         8
+                                                                      500
+
+                                                                                                                         6
+                                                                                                                   df
+
+
+
+
+                                                                          0
+                                                                                                                         4
+
+
+                                                                  ï                                                      2

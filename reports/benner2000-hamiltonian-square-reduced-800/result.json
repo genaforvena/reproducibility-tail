@@ -98,6 +98,17 @@
       "why": "agrees with the record",
       "log": "reports/benner2000-hamiltonian-square-reduced-800/evidence/replay-2026-12-15T003809Z.log",
       "seconds": 76
+    },
+    {
+      "utc": "2027-01-02T02:07:23Z",
+      "kind": "clean",
+      "values": {
+        "first eigenvalue real part, DHABL/DHASRD/DHAEVS example (res1)": 11.5734
+      },
+      "ok": true,
+      "why": "agrees with the record",
+      "log": "reports/benner2000-hamiltonian-square-reduced-800/evidence/replay-2027-01-02T020723Z.log",
+      "seconds": 67
     }
   ]
 }

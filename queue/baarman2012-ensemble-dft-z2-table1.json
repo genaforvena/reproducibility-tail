@@ -1,0 +1,46 @@
+{
+ "paper": {
+  "title": "Direct Minimization for Ensemble Electronic Structure Calculations",
+  "authors": [
+   "K. Baarman",
+   "V. Havu",
+   "T. Eirola"
+  ],
+  "year": 2012,
+  "venue": "arXiv preprint v2 (journal version not checked by scout)",
+  "doi": null,
+  "url": "https://arxiv.org/abs/1204.1205"
+ },
+ "code": {
+  "url": "none",
+  "commit": "none released: no code link appears in the arXiv text; the paper describes the discretisation and the optimisers in enough detail to reimplement (Section on the model, 625-point first-order finite-difference Z2 model, regularisation alpha = 5e-2 and delta = 1e-3)",
+  "archive": "none; the rerun reimplements the direct-minimisation ensemble DFT solver from the paper"
+ },
+ "field": "physics (electronic structure, ensemble density functional theory)",
+ "stack": "not-stated",
+ "claim": {
+  "source": "paper-text",
+  "determinism": "deterministic: a converged ensemble-DFT minimisation of a fixed external potential (single nucleus Z = 2 in the unit square, two electrons, 25 interior points per dimension, m = 625); no random numbers are involved",
+  "location": "the numerical-examples section and Table 1 (Orbital energy levels with occupation for Z2 at varying temperatures), arXiv v2. The value is the first orbital energy at T = 0: E = 4.172259.",
+  "metric": "Lowest orbital energy of the Z2 model at T = 0 (ensemble DFT, Hartree-type potential regularised with alpha = 5e-2, entropy regularisation delta = 1e-3).",
+  "paper_value": "4.172259",
+  "values": [
+   {
+    "name": "Z2 model: lowest orbital energy at T = 0",
+    "paper": 4.172259,
+    "tol_abs": 1e-4
+   }
+  ],
+  "tolerance": {
+   "abs": 1e-4,
+   "basis": "Pre-registered before any run. The table prints six decimals (half of the last printed unit is 5e-7), but the minimiser's stopping criterion is not printed as a number; the paper measures convergence by energy difference to a reference run. 1e-4 is a reasoned allowance for that stopping difference and is about 2.4e-5 relative, not fitted to any rerun."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 10 CPU minutes for a 625-point 2D-grid run with a few thousand optimisation steps; unmeasured estimate from grid size and step counts given in the paper.",
+  "data_size": "No external dataset; the problem is self-contained.",
+  "data_licence": "Not applicable (no external data)."
+ },
+ "why": "A deterministic ensemble-DFT minimisation with a single printed eigenvalue in Table 1 that the rerun has to reproduce from the paper's model definition, regularisation and discretisation. No code is released, so the rerun must reimplement the solver; the registered tolerance is set in advance.",
+ "registered": "2027-01-02T07:21:00Z"
+}

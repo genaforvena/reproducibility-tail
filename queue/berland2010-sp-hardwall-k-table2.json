@@ -1,0 +1,44 @@
+{
+ "paper": {
+  "title": "A general solution to the Schrödinger-Poisson equation for charged hard wall: Application to potential profile of an AlN/GaN barrier structure",
+  "authors": [
+   "Kristian Berland"
+  ],
+  "year": 2010,
+  "venue": "arXiv:1011.1896v1 [cond-mat.mes-hall], 8 Nov 2010; journal version not checked by scout",
+  "doi": null,
+  "url": "https://arxiv.org/abs/1011.1896"
+ },
+ "code": {
+  "url": "none",
+  "commit": "no code released; the paper describes the algorithm in the text and cites an external banded eigenvalue solver (its reference 17), not its own code",
+  "archive": "none located on arXiv, the paper text, or the author's listing in the text"
+ },
+ "field": "physics (semiconductor heterostructures, parabolic Schrodinger-Poisson model, numerical solution)",
+ "stack": "not-stated",
+ "claim": {
+  "source": "paper-text",
+  "determinism": "deterministic: finite-difference discretisation of the parabolic Schrodinger-Poisson equation on a uniform grid, solved by iteration with a banded eigenvalue solver and asymptotic boundary conditions; no random numbers are involved",
+  "location": "Table II (Parameters extracted from the numerical solution), row 'E = gamma K', parameter K, printed value -0.25902. Section 'Numerical solution' describes the method: K equals the minimal eigenvalue of the finite-difference matrix.",
+  "metric": "Value of the bound-state eigenvalue K in the scaled hard-wall model, as printed in Table II.",
+  "paper_value": "-0.25902",
+  "values": [
+   {
+    "name": "K, bound-state eigenvalue of the scaled model (Table II)",
+    "paper": -0.25902,
+    "tol_abs": 5e-5
+   }
+  ],
+  "tolerance": {
+   "abs": 5e-5,
+   "basis": "Pre-registered before any run. The table prints five decimal places, so rounding allowance is 5e-6. Table I shows the discretisation error of the paper's method at grid spacing 1/100 is about 1e-4 relative (107e-6 at L = 50), which is about 3e-5 absolute on K = -0.259. 5e-5 covers the printed rounding plus a reimplementation at that resolution. It is not fitted to any result."
+  }
+ },
+ "cost": {
+  "cpu_minutes_estimate": "Under 1 CPU minute: a banded eigenproblem on a grid of a few thousand points, iterated a few dozen times.",
+  "data_size": "No external dataset.",
+  "data_licence": "Not applicable (no external data)."
+ },
+ "why": "A deterministic numerical-method check: the paper gives the method in the text (finite differences, banded eigensolver, iteration) and prints a five-digit eigenvalue. No code is released, so the rerun reimplements from the text and labels the basis as a reimplementation. The value is not closed-form on paper, so the test needs the method to run.",
+ "registered": "2027-01-02T07:41:00Z"
+}

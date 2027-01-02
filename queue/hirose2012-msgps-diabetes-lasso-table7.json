@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "title": "Efficient algorithm to select tuning parameters in sparse regression modeling with regularization",
+    "authors": [
+      "Kei Hirose",
+      "Shohei Tateishi",
+      "Sadanori Konishi"
+    ],
+    "year": 2012,
+    "venue": "arXiv:1109.2411v3 [stat.ME], 4 Jan 2012; text read 2027-01-01 from the arXiv PDF",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1109.2411"
+  },
+  "code": {
+    "url": "https://cran.r-project.org/package=msgps",
+    "commit": "CRAN msgps 1.3.5 (published 2022-10-20); the paper names the package msgps (Model Selection criteria via extension of Generalized Path Seeking) in Section 3",
+    "note": "The paper is from 2012; the CRAN version read 2027-01-01 is 1.3.5, later than the paper. Rerun must record the installed version and check that the lasso Cp selection in that version is the one the paper describes. The data are the diabetes data of Efron et al. (2004), which the R package lars also ships as diabetes; rerun uses that copy and states which it used."
+  },
+  "field": "statistics: sparse regression, regularisation path, model selection (Mallows Cp with degrees of freedom)",
+  "stack": "R",
+  "claim": {
+    "source": "paper-text",
+    "determinism": "deterministic",
+    "seed": null,
+    "location": "Section 4.2 (Application to diabetes data), Table 7, row lasso: the estimated coefficients for the diabetes data with the tuning parameter selected by Cp (the degrees of freedom from the proposed procedure).",
+    "metric": "Estimated coefficients of the lasso fit at the Cp-selected tuning parameter, in the column order (Intercept) age sex bmi map tc ldl hdl tch ltg glu, as printed in Table 7. The paper labels them standardized coefficients; the scale in which the printed numbers are reproduced must be determined by rerun before any comparison and stated in its report. Rerun must not choose the scale to fit the printed values.",
+    "paper_value": "lasso row of Table 7: 152, 0, -209, 522, 303, -120, 0, -224, 12, 518, 58",
+    "values": [
+      {
+        "name": "lasso coefficients at Cp-selected lambda, diabetes data, Table 7 lasso row",
+        "paper": [
+          152,
+          0,
+          -209,
+          522,
+          303,
+          -120,
+          0,
+          -224,
+          12,
+          518,
+          58
+        ],
+        "tol_abs": 0.5
+      }
+    ],
+    "tolerance_reason": "Table 7 prints each coefficient as an integer, so 0.5 is the half-unit of the printed rounding; fixed at registration and not to be loosened after a run. Only the lasso row is the claim; the elastic net and generalized elastic net rows in the same table are not claimed here."
+  },
+  "cost": {
+    "cpu_minutes_estimate": 2,
+    "data_size": "442 rows, 10 predictors (diabetes data)",
+    "data_licence": "diabetes data public (Efron et al. 2004; lars R package, GPL-2); msgps CRAN package GPL"
+  },
+  "why": "A single deterministic Cp-selected lasso fit on a public 442-row data set, printed to integer precision; the method is a modified path-seeking algorithm described in Sections 2-3, and the reported row needs the model-selection criterion to run.",
+  "registered": "2027-01-02T00:05:59Z"
+}

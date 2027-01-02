@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "short": "wang2015-interaction-rcor-ml-h-pylori",
+    "title": "Measuring and estimating interaction between exposures on dichotomous outcome of a population",
+    "year": 2015,
+    "doi": null
+  },
+  "field": "epidemiology: interaction measures on a population (causal interaction for dichotomous outcomes)",
+  "field_class": "epidemiology",
+  "stack": "not-stated (no code published; reimplemented in Python stdlib)",
+  "stack_class": "not-stated",
+  "claim": {
+    "text": "Section 4.2 and Table 3, model (25): the ML estimate of RCOR = exp(beta3) = 8.85, on the Table 1 counts (H. pylori eradication, Vietnamese children; z1 therapy, z2 environment). Absolute tolerance 0.005, fixed in the queue before the rerun.",
+    "source": "paper-text",
+    "values": [
+      {
+        "name": "RCOR",
+        "paper": 8.85,
+        "tol_abs": 0.005,
+        "ours": 8.8510886
+      }
+    ]
+  },
+  "basis": "reimplemented",
+  "verdict": "reproduced",
+  "cause": null,
+  "attempt": "No code was published (queue: 'none found'; arXiv v1 text has no code or software link), so there was no authors' artifact to run. Model (25) was fitted by ML to the 30 non-blank Table 1 cells (impl/fit.py, stdlib Newton-Raphson): RCOR = exp(2.1805405) = 8.8510886, difference +0.0011 against the paper's 8.85, inside tolerance 0.005. Parameters agree with the paper's Table 2 to two decimals.",
+  "original_attempt": {
+    "tried": true,
+    "outcome": "not-possible",
+    "reason": "arXiv:1501.05119v1 has no code or software link (queue entry: 'No code or software link in the arXiv v1 text'). No authors' artifact exists to run.",
+    "log": "reports/wang2015-interaction-rcor-ml-h-pylori/evidence/arxiv1501.05119v1-pdftotext.txt"
+  },
+  "second_pass": {
+    "description": "Second start of the same ML fit: Newton-Raphson from the paper's Table 2 vector instead of zero. Deterministic, no seed. Log-likelihood and estimates agree with pass 1 to 4e-16 in beta.",
+    "command": "reports/wang2015-interaction-rcor-ml-h-pylori/recipe.sh",
+    "value": 8.8510886,
+    "log": "reports/wang2015-interaction-rcor-ml-h-pylori/evidence/fit-run1.txt"
+  },
+  "gates": {
+    "G1": "pass",
+    "G2": "pass",
+    "G3": "pass",
+    "G5": "na",
+    "G6": "pass",
+    "cross_check": "Pass 2 starts from the paper's Table 2 vector and converges to the same ML point (max |beta diff| 4.4e-16, loglik -58.7921657613). Table 1 is a text-extract transcription, not image-checked; agreement of all eight parameters with Table 2 to two decimals is the indirect check. The scout's pre-registration refit gives the same value but is not independent (same transcription source)."
+  },
+  "recipe": "reports/wang2015-interaction-rcor-ml-h-pylori/recipe.sh",
+  "queue_commit": "21118a33c5d6ee174760823bee4587c21a25765b",
+  "evidence": [
+    "reports/wang2015-interaction-rcor-ml-h-pylori/evidence/arxiv1501.05119v1-pdftotext.txt",
+    "reports/wang2015-interaction-rcor-ml-h-pylori/evidence/fit-run1.txt",
+    "reports/wang2015-interaction-rcor-ml-h-pylori/impl/fit.py"
+  ],
+  "replayed": []
+}

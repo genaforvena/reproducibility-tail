@@ -1,0 +1,27 @@
+cells used: 30 (30 non-blank of the 16x4 printed table)
+pass1 from zero iter 1: max|step|=1.748e+00 loglik=-59.6275254481
+pass1 from zero iter 2: max|step|=5.825e-01 loglik=-58.8296091536
+pass1 from zero iter 3: max|step|=1.790e-01 loglik=-58.7923611471
+pass1 from zero iter 4: max|step|=1.450e-02 loglik=-58.7921657683
+pass1 from zero iter 5: max|step|=8.757e-05 loglik=-58.7921657613
+pass1 from zero iter 6: max|step|=3.167e-09 loglik=-58.7921657613
+pass1 from zero iter 7: max|step|=5.542e-16 loglik=-58.7921657613
+pass1 from zero final score max|g|=2.442e-15
+  alpha = 1.1910384803
+  beta1 = -0.8724635900
+  beta2 = 0.0976040135
+  beta3 = 2.1805404532
+  theta1 = -0.5733525874
+  theta2 = -1.8267778060
+  theta3 = 0.5520696774
+  theta4 = 1.9568054142
+  RCOR = exp(beta3) = 8.8510885656
+VALUE RCOR 8.8510885656
+pass2 from Table 2 iter 1: max|step|=6.766e-03 loglik=-58.7921657633
+pass2 from Table 2 iter 2: max|step|=3.411e-05 loglik=-58.7921657613
+pass2 from Table 2 iter 3: max|step|=4.489e-10 loglik=-58.7921657613
+pass2 from Table 2 iter 4: max|step|=8.203e-16 loglik=-58.7921657613
+pass2 from Table 2 final score max|g|=3.109e-15
+  RCOR = exp(beta3) = 8.8510885656
+VALUE RCOR_pass2 8.8510885656
+max|beta(pass1)-beta(pass2)| = 4.441e-16

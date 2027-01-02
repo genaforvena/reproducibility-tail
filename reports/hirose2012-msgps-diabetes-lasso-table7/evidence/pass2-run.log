@@ -1,0 +1,26 @@
+Loaded lars 1.3
+
+msgps 1.3, lars 1.3, tau2 = 2932.675537
+                    Cp        AICc        GCV        BIC
+(Intercept)  152.13348  152.133484  152.13348  152.13348
+age            0.00000    0.000000    0.00000    0.00000
+sex         -208.06820 -206.123640 -209.04048 -152.97226
+bmi          522.27712  522.277115  522.27712  516.92957
+map          302.37949  301.407209  302.86563  273.85924
+tc          -118.13218 -115.377383 -119.42856  -49.58635
+ldl            0.00000    0.000000    0.00000    0.00000
+hdl         -224.11084 -224.110844 -224.11084 -209.36458
+tch           11.01919    8.750532   11.99147    0.00000
+ltg          517.73980  517.253662  518.06390  482.25153
+glu           58.01279   57.364598   58.33688   32.40938
+VALUE lasso_cp_table7_intercept 152.133484
+VALUE lasso_cp_table7_age 0.000000
+VALUE lasso_cp_table7_sex -208.068202
+VALUE lasso_cp_table7_bmi 522.277115
+VALUE lasso_cp_table7_map 302.379490
+VALUE lasso_cp_table7_tc -118.132180
+VALUE lasso_cp_table7_ldl 0.000000
+VALUE lasso_cp_table7_hdl -224.110844
+VALUE lasso_cp_table7_tch 11.019188
+VALUE lasso_cp_table7_ltg 517.739803
+VALUE lasso_cp_table7_glu 58.012785

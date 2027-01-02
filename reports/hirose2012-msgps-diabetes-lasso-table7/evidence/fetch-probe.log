@@ -1,0 +1,22 @@
+sha256 2eda002d55ae47a544de2ed63e2853e1a17c7fae865e954deb796edbc27573bd
+msgps/
+msgps/NAMESPACE
+msgps/man/
+msgps/man/plot.msgps.Rd
+msgps/man/predict.msgps.Rd
+msgps/man/msgps.Rd
+msgps/man/summary.msgps.Rd
+msgps/DESCRIPTION
+msgps/src/
+msgps/src/Makevars
+msgps/src/registerDynamicSymbol.c
+msgps/src/GPS_v3.2.c
+msgps/R/
+msgps/R/coef.msgps.R
+msgps/R/predict.msgps.R
+msgps/R/dfgps.R
+msgps/R/print.msgps.R
+msgps/R/msgps.R
+msgps/R/coef.dfgps.R
+msgps/R/plot.df.R
+micromamba_ok

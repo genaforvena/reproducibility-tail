@@ -1,0 +1,6 @@
+Loaded lars 1.3
+
+tau2 (OLS residual variance) = 2932.675537
+Error in msgps(X, y, penalty = "enet", alpha = 1, tau2 = tau2, stand.coef = FALSE) : 
+  "alpha" must be in [0,1).
+Execution halted

@@ -5,20 +5,20 @@ Method and gates: [docs/method.md](docs/method.md).
 
 ## Scoreboard
 
-305 papers attempted.
+306 papers attempted.
 
 | grade | meaning | papers |
 |---|---|---|
 | A | authors' code, run clean | 58 |
 | B | authors' code with build fixes | 123 |
 | C | reimplemented, with an independent cross-check | 7 |
-| D | reimplemented only | 23 |
+| D | reimplemented only | 24 |
 | X | not reproduced, cause diagnosed | 19 |
 | - | blocked or not yet run | 75 |
 
-By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other 5, physics 28, statistics 75
-By stack: C/C++ 35, Fortran 167, Java 3, MATLAB/Octave 24, Python 3, R 46, not-stated 23, other 4
-By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 55, 2010 117, 2020 1, unclassified 2
+By field: astronomy 1, biology 6, ecology 1, epidemiology 1, numerics 188, other 5, physics 29, statistics 75
+By stack: C/C++ 35, Fortran 168, Java 3, MATLAB/Octave 24, Python 3, R 46, not-stated 23, other 4
+By decade: 1960 9, 1970 26, 1980 27, 1990 68, 2000 56, 2010 117, 2020 1, unclassified 2
 
 Data as of 2027-01-02T08:34:39Z (the newest replay or funnel entry).
 
@@ -26,7 +26,7 @@ Data as of 2027-01-02T08:34:39Z (the newest replay or funnel entry).
 
 Every candidate is drawn from a named frame in a seeded order and none is skipped, so the denominator is the frame, not what looked tractable (docs/method.md).
 
-305 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
+306 papers have been attempted in total. 8 of them were chosen before frames existed (chase1969-filon-quadrature-353-corrected, fay2010-interval-npmle-example1, freund-grigas-mazumder2015-ifrank-movielens10m-rank, grun2012-gasoline-loglik, purcell2011-fig5-hopf, rbg08-pds-table1-counts, varadhan2009-bb-hdp-multistart, wang2011-species-butterfly-ace), so they are not in the numbers below, which count only frame-drawn candidates.
 
 **2100 candidates considered from 5 of 5 frames: 303 attempted (14%), 211 unreachable, 1586 rejected.**
 
@@ -287,7 +287,7 @@ The artifact cannot be obtained, and the method is not described well enough to 
 | None | None · not-stated | unreachable-code: The fixed CPC catalogue item is identified only by code ACHN. The summary and code are not recoverable through the official migrated catalog or the archive checks, and no method description or paper identity is available to rebuild it. No paper code was run. | wayback, publisher-supplement, zenodo | 2026-12-03 |
 | Computer Solution of Large Sparse Positive Definite Systems, Alan George and Joseph Liu, https://netlib.org/sparspak/readme | None · not-stated | unreachable-code: Netlib states that the SPARSPAK subroutines are no longer available. The only cited source is an out-of-print book, and the item provides no method text from which to rebuild the routines, so neither the original code nor a paper-specified reimplementation can be attempted from the available material. | fixed-draw, netlib-index, paper-availability, wayback, software-heritage | 2026-12-05 |
 
-Authors' original artifact, among all attempted papers: failed 165 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 47 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 68 (ran as documented).
+Authors' original artifact, among all attempted papers: failed 165 (did not run), none 1 (not recorded), not-applicable 1 (not recorded), not-possible 48 (no code exists to run), partial 23 (ran only through a workaround or for part of the claim), succeeded 68 (ran as documented).
 
 ## Results
 
@@ -410,6 +410,7 @@ Authors' original artifact, among all attempted papers: failed 165 (did not run)
 | [davis2004-umfpack-832](reports/davis2004-umfpack-832/result.md) | numerics · 2004 · C/C++ | The 'numeric factorization flops' value printed for the west0067 matrix (HB/west0067.rua, 67 by 67, 294 entries) by the shipped reference output UMFPACK/Demo/umf4.out, 1.41920e+04, agrees with the value the rerun prints for the same matrix within absolute tolerance 0.05 (registered before any run; the claim is the code's own shipped reference output, not a value from the paper). (flops_west0067) [shipped reference output] | 14192 ± 0.05 | 14192 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2027-01-02 ok |
 | [davis2010-klu-907](reports/davis2010-klu-907/result.md) | numerics · 2010 · C/C++ | KLU demo, condest for ../Matrix/w156.mtx: 1.79787e+09, as printed by the shipped Matlab/KLU/Demo/kludemo.out. Registered by scout from the artifact's own reference output. Tolerance 5e4 absolute, fixed before any run. (KLU_CONDEST_W156) [shipped reference output] | 1.79787e+09 ± 50000 | 1.79787e+09 | 0 | 0% | patched (build-only) | ✓ · ✓ ✓ | B | reproduced | 2026-12-05 ok |
 | [deboor1980-solveblok-546](reports/deboor1980-solveblok-546/result.md) | numerics · 1980 · Fortran | The DETERMINANT printed by the shipped test program for its fixed 11 by 11 almost block diagonal test matrix agrees with the program's own reference constant 2.418821899E6 within absolute tolerance 5.0 (registered before any run; the claim is the code's own reference constant, not a value from the paper). (DETERMINANT_546_TEST) [shipped reference output] | 2.41882e+06 ± 5 | 2.41882e+06 | 0.901 | 18% | original | ✓ · ✓ ✓ | A | reproduced | 2026-12-05 ok |
+| [debuyl2009-vlasov-hmf-table1](reports/debuyl2009-vlasov-hmf-table1/result.md) | physics · 2009 · Fortran | Section 4.1 and Table 1 (arXiv v1), G512 row, U column: max_t |U(t)-U(0)|/U(0) = 2.0e-4 for Vlasov run with N_theta = N_p = 512, dt = 0.1, p in [-4.5,4.5], initial Gaussian Eq. (7) with U = 0.51, eps = 1e-4. Horizon: Table 1 does not state T; the rerun uses T = 400 (the paper's figure time axis). Absolute tolerance 5e-6, fixed in the queue before the rerun. (HMF Vlasov run G512: max relative energy drift |U(t)-U(0)|/U(0)) | 0.0002 ± 5e-06 | 0.0002022 | 2.20039e-06 | 44% | reimplemented | ✓ ✓ ✓ · | D | reproduced | never clean |
 | [demetriou2007-l2wpma-863](reports/demetriou2007-l2wpma-863/result.md) | numerics · 2007 · Fortran | Shipped reference Data/Appndx_B/WIVAPP (Appendix B of Doc/INSTDE04.txt): the data indices of the extrema of the best monotone fit, DRIVER1 on Data/Appndx_B/XFWDAT with KSECTN 5, default weights. Claim values: indices 0..5 = 1, 8, 27, 46, 69, 75, exact match (tolerance 0). (extremum index 0) [shipped reference output] | 1 ± 0 | 1 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [demetriou2007-l2wpma-863](reports/demetriou2007-l2wpma-863/result.md) | numerics · 2007 · Fortran | Shipped reference Data/Appndx_B/WIVAPP (Appendix B of Doc/INSTDE04.txt): the data indices of the extrema of the best monotone fit, DRIVER1 on Data/Appndx_B/XFWDAT with KSECTN 5, default weights. Claim values: indices 0..5 = 1, 8, 27, 46, 69, 75, exact match (tolerance 0). (extremum index 1) [shipped reference output] | 8 ± 0 | 8 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |
 | [demetriou2007-l2wpma-863](reports/demetriou2007-l2wpma-863/result.md) | numerics · 2007 · Fortran | Shipped reference Data/Appndx_B/WIVAPP (Appendix B of Doc/INSTDE04.txt): the data indices of the extrema of the best monotone fit, DRIVER1 on Data/Appndx_B/XFWDAT with KSECTN 5, default weights. Claim values: indices 0..5 = 1, 8, 27, 46, 69, 75, exact match (tolerance 0). (extremum index 2) [shipped reference output] | 27 ± 0 | 27 | 0 | exact | patched (build-only) | ✓ ✓ ✓ ✓ | B | reproduced | 2026-12-04 ok |

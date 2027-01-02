@@ -1,0 +1,64 @@
+{
+ "paper": {
+  "short": "debuyl2009-vlasov-hmf-table1",
+  "title": "Numerical resolution of the Vlasov equation for the Hamiltonian Mean-Field model",
+  "year": 2009,
+  "doi": null,
+  "arxiv": "0905.3647"
+ },
+ "field": "physics (plasma and long-range interacting systems; numerical Vlasov solver)",
+ "field_class": "physics",
+ "stack": "Fortran 90 (per paper; no code released). Rerun reimplemented in C (gcc 13.3.0).",
+ "stack_class": "Fortran",
+ "claim": {
+  "text": "Section 4.1 and Table 1 (arXiv v1), G512 row, U column: max_t |U(t)-U(0)|/U(0) = 2.0e-4 for Vlasov run with N_theta = N_p = 512, dt = 0.1, p in [-4.5,4.5], initial Gaussian Eq. (7) with U = 0.51, eps = 1e-4. Horizon: Table 1 does not state T; the rerun uses T = 400 (the paper's figure time axis). Absolute tolerance 5e-6, fixed in the queue before the rerun.",
+  "source": "paper-text",
+  "values": [
+   {
+    "name": "HMF Vlasov run G512: max relative energy drift |U(t)-U(0)|/U(0)",
+    "paper": 0.0002,
+    "tol_abs": 5e-06,
+    "ours": 0.0002022003875
+   }
+  ]
+ },
+ "basis": "reimplemented",
+ "verdict": "reproduced",
+ "cause": null,
+ "attempt": "No code released (queue: 'none'); the paper's Fortran 90 is not available, so there was no authors' artifact to run (G1 not possible). The scheme of Section 3 (Strang split: theta drift dt/2, p kick from the drifted-state force, theta drift dt/2; cubic splines, periodic in theta, natural at the p-box ends) was reimplemented in C (impl/hmf_vlasov.c). Result: G512 drift 2.022e-4 vs paper 2.0e-4, difference 2.2e-6 inside tol 5e-6. Other resolutions (context, not the claim): G128 2.017e-4, G256 2.022e-4 (paper 2.0e-4); G64 5.22e-4 (paper 3.2e-4, not matched). The maximum occurs at t = 17.9, so the drift does not depend on the horizon choice (same value for max over t <= 100).",
+ "original_attempt": {
+  "tried": true,
+  "outcome": "not-possible",
+  "reason": "No code or archive is published; the paper's Fortran 90 source is not linked from the arXiv text (queue entry: code url 'none'), so there is no authors' artifact to run.",
+  "log": "queue/debuyl2009-vlasov-hmf-table1.json"
+ },
+ "second_pass": {
+  "description": "Second pass with the same scheme and source, rebuilt and rerun from the recipe in the sandbox; deterministic (no random numbers). The value equals the first pass.",
+  "command": "reports/debuyl2009-vlasov-hmf-table1/recipe.sh",
+  "value": 0.0002022003875,
+  "log": "reports/debuyl2009-vlasov-hmf-table1/evidence/recipe-run.txt"
+ },
+ "gates": {
+  "G1": "pass",
+  "G2": "pass",
+  "G3": "pass",
+  "G5": "na",
+  "G6": "pass",
+  "cross_check": "Resolution series G128/G256/G512 agree at 2.02e-4 (the paper's value is the same at each resolution), consistent with the paper's statement that the drift is set by dt. The reimplementation's free choices (p grid inclusive on [-4.5,4.5], natural end conditions in p, normalisation of f to unit mass) are not stated exactly in the text; the G512 value is stable against them only as far as this run shows (not separately varied)."
+ },
+ "recipe": "reports/debuyl2009-vlasov-hmf-table1/recipe.sh",
+ "queue_commit": "5faa99d63e90899f1280617c880eb36ca41922cb",
+ "evidence": [
+  "reports/debuyl2009-vlasov-hmf-table1/evidence/recipe-run.txt",
+  "reports/debuyl2009-vlasov-hmf-table1/evidence/build.txt",
+  "reports/debuyl2009-vlasov-hmf-table1/evidence/source-sha256.txt",
+  "reports/debuyl2009-vlasov-hmf-table1/evidence/run-G512.txt",
+  "reports/debuyl2009-vlasov-hmf-table1/evidence/run-G512.csv",
+  "reports/debuyl2009-vlasov-hmf-table1/evidence/run-G256.txt",
+  "reports/debuyl2009-vlasov-hmf-table1/evidence/run-G128.txt",
+  "reports/debuyl2009-vlasov-hmf-table1/evidence/run-G64.txt",
+  "reports/debuyl2009-vlasov-hmf-table1/impl/hmf_vlasov.c",
+  "queue/debuyl2009-vlasov-hmf-table1.json"
+ ],
+ "replayed": []
+}

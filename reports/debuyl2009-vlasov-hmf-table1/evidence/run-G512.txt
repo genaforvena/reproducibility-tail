@@ -1,0 +1,3 @@
+N=512 dt=0.1 T=400 eps=0.0001 U0=0.51 beta=50 U(0)=5.099999987500e-01
+steps=4000 max_rel_energy_drift=2.022004e-04
+VALUE HMF Vlasov run G512: max relative energy drift |U(t)-U(0)|/U(0) 2.022003875e-04

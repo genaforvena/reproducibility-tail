@@ -1,0 +1,28 @@
+== copy source into scratch (reimplementation, impl/hmf_vlasov.c)
+e175bf0a5c4b99d17f2a180ae28b76970cc3e9b9f1c74ee2d2258bf58cbf5654  /mnt/mishe-scratch/reproducibility-tail/debuyl2009-vlasov-hmf-table1/src/hmf_vlasov.c
+== build in sandbox: gcc 13.3.0, -O2, no fast-math
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+build_exit=0
+== runs: T=400, dt=0.1, eps=1e-4, U=0.51 (G64, G128, G256, G512)
+G64 exit=0
+G128 exit=0
+G256 exit=0
+G512 exit=0
+-- G64:
+N=64 dt=0.1 T=400 eps=0.0001 U0=0.51 beta=50 U(0)=5.099999977724e-01
+steps=4000 max_rel_energy_drift=5.222149e-04
+VALUE HMF Vlasov run G64: max relative energy drift |U(t)-U(0)|/U(0) 5.222149281e-04
+-- G128:
+N=128 dt=0.1 T=400 eps=0.0001 U0=0.51 beta=50 U(0)=5.099999987500e-01
+steps=4000 max_rel_energy_drift=2.017076e-04
+VALUE HMF Vlasov run G128: max relative energy drift |U(t)-U(0)|/U(0) 2.017076352e-04
+-- G256:
+N=256 dt=0.1 T=400 eps=0.0001 U0=0.51 beta=50 U(0)=5.099999987500e-01
+steps=4000 max_rel_energy_drift=2.021699e-04
+VALUE HMF Vlasov run G256: max relative energy drift |U(t)-U(0)|/U(0) 2.021698883e-04
+-- G512:
+N=512 dt=0.1 T=400 eps=0.0001 U0=0.51 beta=50 U(0)=5.099999987500e-01
+steps=4000 max_rel_energy_drift=2.022004e-04
+VALUE HMF Vlasov run G512: max relative energy drift |U(t)-U(0)|/U(0) 2.022003875e-04
+== claimed value (G512)
+VALUE HMF Vlasov run G512: max relative energy drift |U(t)-U(0)|/U(0) 2.022003875e-04
